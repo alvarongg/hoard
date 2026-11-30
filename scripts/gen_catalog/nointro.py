@@ -42,8 +42,11 @@ _REGION_TAG = {
     "italy": "PAL", "uk": "PAL", "sweden": "PAL", "netherlands": "PAL", "scandinavia": "PAL",
     "japan": "JP", "asia": "ASIA", "korea": "KR", "china": "CN", "taiwan": "TW", "hong kong": "ASIA",
     "brazil": "BR", "world": "WORLD",
+    "russia": "RU", "greece": "PAL", "portugal": "PAL", "poland": "PAL", "denmark": "PAL",
+    "norway": "PAL", "finland": "PAL", "belgium": "PAL", "switzerland": "PAL", "austria": "PAL",
+    "new zealand": "PAL", "mexico": "NA", "latin america": "NA", "india": "ASIA",
 }
-_LANG = re.compile(r"^(?:[A-Z][a-z](?:-[A-Z][a-z])?)(?:,[A-Z][a-z](?:-[A-Z][a-z])?)*$")
+_LANG = re.compile(r"^[A-Z][a-z](?:-[A-Z][a-z])?(?:[,+][A-Z][a-z](?:-[A-Z][a-z])?)*$")
 _REV = re.compile(r"^(rev\s*\w+|v\d[\w.]*)$", re.IGNORECASE)
 _THUMB_BAD_CHARS = re.compile(r'[&*/:`<>?\\|"]')
 
@@ -165,7 +168,9 @@ def classify_tags(tags: list[str]) -> dict:
             countries.extend(parts)
             regions.extend(r for r in mapped if r and r not in regions)
         elif _LANG.match(tag):
-            languages.extend(tag.split(","))
+            for code in re.split(r"[,+]", tag):
+                if code not in languages:
+                    languages.append(code)
         elif tag.lower() == "unl":
             unlicensed = True
         else:

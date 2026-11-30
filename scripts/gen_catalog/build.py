@@ -39,6 +39,17 @@ NOINTRO_SYSTEMS = {
              "thumbs": "Nintendo_-_Game_Boy_Color"},
         ],
     },
+    "gba": {
+        "name": "Nintendo Game Boy Advance",
+        "description": "Todas las ediciones de Game Boy Advance (No-Intro)",
+        "sub_category": "Game Boy Advance",
+        "file": "gba.v1.json",
+        "version": "1.0.0",
+        "platforms": [
+            {"label": "Game Boy Advance", "id": "gba", "dat": "Nintendo - Game Boy Advance",
+             "thumbs": "Nintendo_-_Game_Boy_Advance"},
+        ],
+    },
 }
 
 SYSTEMS = {

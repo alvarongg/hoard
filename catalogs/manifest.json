@@ -8,7 +8,18 @@
       "name": "Nintendo Game Boy / Game Boy Color",
       "path": "gameboy.v1.json",
       "system": "gameboy",
-      "updated_at": "2026-11-30T20:27:43Z",
+      "updated_at": "2026-11-30T20:35:23Z",
+      "version": "1.0.0"
+    },
+    {
+      "checksum": "sha256:983e149e442c6b46cd9e258df0a85fa26a3ce84b72be75c82f10cc48460798dc",
+      "description": "Todas las ediciones de Game Boy Advance (No-Intro)",
+      "id": "gba",
+      "item_count": 2867,
+      "name": "Nintendo Game Boy Advance",
+      "path": "gba.v1.json",
+      "system": "gba",
+      "updated_at": "2026-11-30T20:35:23Z",
       "version": "1.0.0"
     },
     {
@@ -34,6 +45,6 @@
       "version": "1.1.0"
     }
   ],
-  "generated_at": "2026-11-30T20:27:43Z",
+  "generated_at": "2026-11-30T20:35:23Z",
   "schema_version": "1.0"
 }
