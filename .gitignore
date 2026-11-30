@@ -52,3 +52,6 @@ backups/*
 # Docker
 postgres_data/
 scripts/gen_catalog/.cache/
+
+# Hypothesis cache
+.hypothesis/

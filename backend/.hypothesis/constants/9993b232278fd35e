@@ -1,4 +1,0 @@
-# file: /Users/alvaronicolasgarciaguillen/Documents/GitHub/hoard/backend/api/models/catalog.py
-# hypothesis_version: 6.151.9
-
-[100, 200, 500, 1000, 'CASCADE', 'CatalogPriceHistory', 'RESTRICT', 'all, delete-orphan', 'catalog', 'catalog_item', 'catalog_items', 'catalogs', 'catalogs.id', 'items', 'sub_categories.id']
