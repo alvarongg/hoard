@@ -1,0 +1,75 @@
+"""Price watches (URL + selectors set from the browser extension) and readings."""
+
+from __future__ import annotations
+
+from datetime import datetime
+from decimal import Decimal
+
+from sqlalchemy import Boolean, DateTime, ForeignKey, Integer, Numeric, String, func
+from sqlalchemy.dialects.postgresql import JSONB
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+from sqlalchemy.types import JSON
+
+from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
+
+_JSON = JSONB().with_variant(JSON(), "sqlite")
+
+
+class PriceWatch(Base, UUIDMixin, TimestampMixin):
+    __tablename__ = "price_watches"
+
+    wishlist_item_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("wishlist_items.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    url: Mapped[str] = mapped_column(String(2000), nullable=False)
+    domain: Mapped[str] = mapped_column(String(255), nullable=False)
+    # {"name": {...}, "price": {...}, "stock": {...} | null} built by the extension.
+    selectors: Mapped[dict] = mapped_column(_JSON, nullable=False, default=dict)
+    interval_minutes: Mapped[int] = mapped_column(Integer, default=360, nullable=False)
+    enabled: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
+    currency_hint: Mapped[str | None] = mapped_column(String(3), nullable=True)
+    check_requested_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+
+    last_checked_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    last_status: Mapped[str | None] = mapped_column(String(10), nullable=True)
+    last_error: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    last_name: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    last_price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
+    last_currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
+    last_in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+
+    created_by: Mapped[str | None] = mapped_column(
+        DBUUID(), ForeignKey("users.id", ondelete="SET NULL"), nullable=True
+    )
+
+    observations: Mapped[list[PriceObservation]] = relationship(
+        back_populates="watch", cascade="all, delete-orphan", passive_deletes=True
+    )
+
+    def __repr__(self) -> str:
+        return f"<PriceWatch(domain={self.domain!r}, item={self.wishlist_item_id!r})>"
+
+
+class PriceObservation(Base, UUIDMixin):
+    __tablename__ = "price_observations"
+
+    watch_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("price_watches.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    observed_at: Mapped[datetime] = mapped_column(
+        DateTime, server_default=func.now(), nullable=False, index=True
+    )
+    ok: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
+    error: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    name_text: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    stock_text: Mapped[str | None] = mapped_column(String(300), nullable=True)
+    price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
+    currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
+    in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    price_usd: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
+    price_ars: Mapped[Decimal | None] = mapped_column(Numeric(16, 2), nullable=True)
+    fx_rate: Mapped[Decimal | None] = mapped_column(Numeric(14, 4), nullable=True)
+    fx_type: Mapped[str | None] = mapped_column(String(24), nullable=True)
+
+    watch: Mapped[PriceWatch] = relationship(back_populates="observations")

@@ -150,6 +150,9 @@ async def test_extension_token_scope(client: AsyncClient) -> None:
     h = {"Authorization": f"Bearer {plain}"}
     assert (await client.get("/api/auth/me", headers=h)).status_code == 200
     assert (await client.get("/api/collections", headers=h)).status_code == 403
+    assert (await client.get("/api/price-watches", headers=h)).status_code == 403
+    ping = await client.get("/api/extension/ping", headers=h)
+    assert ping.status_code == 200 and ping.json()["user"] == "root"
 
     client.cookies.clear()
     await _login(client, "root", "rootpass1")

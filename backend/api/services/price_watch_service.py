@@ -1,0 +1,215 @@
+"""Price watches: creation, due-scheduling, observations and move analysis."""
+
+from __future__ import annotations
+
+from datetime import UTC, datetime, timedelta
+from decimal import Decimal
+from typing import Any
+
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from api.models.catalog import CatalogItem
+from api.models.price_watch import PriceObservation, PriceWatch
+from api.models.wishlist import WishlistItem
+from api.schemas.price_watch import ObservationIn, WatchCreate, WatchUpdate
+from api.services.fx_service import FxService, analyze_move
+from api.services.price_parse import default_currency_for, domain_of, parse_price, parse_stock
+from core.exceptions import NotFoundError, ValidationError
+
+
+def _now() -> datetime:
+    return datetime.now(UTC).replace(tzinfo=None)
+
+
+def is_due(watch: PriceWatch, now: datetime | None = None) -> bool:
+    now = now or _now()
+    if not watch.enabled:
+        return False
+    if watch.last_checked_at is None:
+        return True
+    if watch.check_requested_at and watch.check_requested_at > watch.last_checked_at:
+        return True
+    return now - watch.last_checked_at >= timedelta(minutes=watch.interval_minutes)
+
+
+class PriceWatchService:
+    def __init__(self, session: AsyncSession) -> None:
+        self._s = session
+        self._fx = FxService(session)
+
+    async def _item_title(self, wishlist_item_id: str) -> str | None:
+        return (
+            await self._s.execute(
+                select(CatalogItem.title)
+                .join(WishlistItem, WishlistItem.catalog_item_id == CatalogItem.id)
+                .where(WishlistItem.id == wishlist_item_id)
+            )
+        ).scalar_one_or_none()
+
+    async def candidates(self, q: str | None, limit: int = 30) -> list[dict[str, Any]]:
+        stmt = (
+            select(
+                WishlistItem.id, CatalogItem.title, WishlistItem.max_price, WishlistItem.currency
+            )
+            .join(CatalogItem, WishlistItem.catalog_item_id == CatalogItem.id)
+            .where(WishlistItem.is_active.is_(True), WishlistItem.is_acquired.is_(False))
+            .order_by(CatalogItem.title)
+            .limit(limit)
+        )
+        if q:
+            stmt = stmt.where(CatalogItem.title.ilike(f"%{q}%"))
+        rows = await self._s.execute(stmt)
+        return [
+            {"id": r[0], "title": r[1], "max_price": r[2], "currency": r[3]} for r in rows.all()
+        ]
+
+    async def get(self, watch_id: str) -> PriceWatch:
+        watch = await self._s.get(PriceWatch, watch_id)
+        if watch is None:
+            raise NotFoundError(f"PriceWatch {watch_id} not found")
+        return watch
+
+    async def create(self, data: WatchCreate, user_id: str | None) -> PriceWatch:
+        if await self._item_title(data.wishlist_item_id) is None:
+            raise NotFoundError(f"WishlistItem {data.wishlist_item_id} not found")
+        domain = domain_of(data.url)
+        if not domain:
+            raise ValidationError("Invalid url")
+        existing = (
+            await self._s.execute(
+                select(PriceWatch).where(
+                    PriceWatch.wishlist_item_id == data.wishlist_item_id,
+                    PriceWatch.url == data.url,
+                )
+            )
+        ).scalar_one_or_none()
+        if existing:
+            existing.selectors = data.selectors
+            existing.interval_minutes = data.interval_minutes
+            existing.enabled = True
+            existing.currency_hint = data.currency_hint or existing.currency_hint
+            watch = existing
+        else:
+            watch = PriceWatch(
+                wishlist_item_id=data.wishlist_item_id,
+                url=data.url,
+                domain=domain,
+                selectors=data.selectors,
+                interval_minutes=data.interval_minutes,
+                currency_hint=data.currency_hint or default_currency_for(domain),
+                created_by=user_id,
+            )
+            self._s.add(watch)
+        await self._s.commit()
+        await self._s.refresh(watch)
+        return watch
+
+    async def update(self, watch_id: str, data: WatchUpdate) -> PriceWatch:
+        watch = await self.get(watch_id)
+        for key, value in data.model_dump(exclude_unset=True).items():
+            setattr(watch, key, value)
+        await self._s.commit()
+        await self._s.refresh(watch)
+        return watch
+
+    async def delete(self, watch_id: str) -> None:
+        await self._s.delete(await self.get(watch_id))
+        await self._s.commit()
+
+    async def request_check(self, watch_id: str) -> PriceWatch:
+        watch = await self.get(watch_id)
+        watch.check_requested_at = _now()
+        await self._s.commit()
+        await self._s.refresh(watch)
+        return watch
+
+    async def list(self, wishlist_item_id: str | None = None, only_enabled: bool = False):
+        stmt = select(PriceWatch).order_by(PriceWatch.created_at.desc())
+        if wishlist_item_id:
+            stmt = stmt.where(PriceWatch.wishlist_item_id == wishlist_item_id)
+        if only_enabled:
+            stmt = stmt.where(PriceWatch.enabled.is_(True))
+        return list((await self._s.execute(stmt)).scalars())
+
+    async def record(self, watch_id: str, data: ObservationIn) -> PriceObservation:
+        watch = await self.get(watch_id)
+        now = _now()
+        obs = PriceObservation(
+            watch_id=watch.id,
+            observed_at=now,
+            ok=data.ok,
+            error=data.error,
+            name_text=data.name_text,
+            price_text=data.price_text,
+            stock_text=data.stock_text,
+        )
+        parsed = parse_price(data.price_text, watch.currency_hint) if data.ok else None
+        if data.ok and parsed is None and data.price_text is not None:
+            obs.ok, obs.error = False, "Could not read a price from the selected text"
+        if parsed:
+            obs.price, obs.currency = parsed[0], parsed[1]
+            obs.in_stock = parse_stock(data.stock_text)
+            if obs.currency:
+                cfg = await self._fx.get_settings()
+                conv = await self._fx.convert(
+                    parsed[0], obs.currency, now.date(), cfg["rate_type"], cfg["side"]
+                )
+                if conv["usd"] is not None:
+                    obs.price_usd = Decimal(str(round(conv["usd"], 2)))
+                if conv["ars"] is not None:
+                    obs.price_ars = Decimal(str(round(conv["ars"], 2)))
+                if conv["rate"] is not None:
+                    obs.fx_rate = Decimal(str(conv["rate"]))
+                obs.fx_type = cfg["rate_type"]
+        elif data.ok:
+            obs.in_stock = parse_stock(data.stock_text)
+
+        self._s.add(obs)
+        watch.last_checked_at = now
+        watch.last_status = "ok" if obs.ok else "error"
+        watch.last_error = obs.error
+        if obs.ok:
+            watch.last_name = data.name_text or watch.last_name
+            watch.last_price = obs.price
+            watch.last_currency = obs.currency
+            watch.last_in_stock = obs.in_stock
+        await self._s.commit()
+        await self._s.refresh(obs)
+        return obs
+
+    async def observations(self, watch_id: str, days: int = 365) -> list[PriceObservation]:
+        since = _now() - timedelta(days=days)
+        rows = await self._s.execute(
+            select(PriceObservation)
+            .where(PriceObservation.watch_id == watch_id, PriceObservation.observed_at >= since)
+            .order_by(PriceObservation.observed_at)
+        )
+        return list(rows.scalars())
+
+    async def analysis(self, watch_id: str, days: int = 365) -> dict[str, Any]:
+        obs = [o for o in await self.observations(watch_id, days) if o.ok and o.price is not None]
+        priced = [o for o in obs if o.price_usd is not None and o.price_ars is not None]
+        if len(priced) < 2:
+            return {"points": len(priced), "verdict": "insufficient_data"}
+        first, last = priced[0], priced[-1]
+        result = analyze_move(
+            {"usd": float(first.price_usd), "ars": float(first.price_ars)},
+            {"usd": float(last.price_usd), "ars": float(last.price_ars)},
+        )
+        return {
+            "points": len(priced),
+            "from": first.observed_at.isoformat(),
+            "to": last.observed_at.isoformat(),
+            "first": {"usd": float(first.price_usd), "ars": float(first.price_ars)},
+            "last": {"usd": float(last.price_usd), "ars": float(last.price_ars)},
+            "min_usd": float(min(o.price_usd for o in priced)),
+            "max_usd": float(max(o.price_usd for o in priced)),
+            **result,
+        }
+
+    async def serialize(self, watch: PriceWatch) -> dict[str, Any]:
+        data = {c.name: getattr(watch, c.name) for c in watch.__table__.columns}
+        data["item_title"] = await self._item_title(watch.wishlist_item_id)
+        data["due"] = is_due(watch)
+        return data
