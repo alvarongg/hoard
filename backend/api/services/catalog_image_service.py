@@ -317,6 +317,9 @@ class ImageMirrorRunner:
     def __init__(self) -> None:
         self._task: asyncio.Task | None = None
         self._stop = False
+        self._rescan = False
+        # Serialises queue scans: two scans racing would insert the same URL twice.
+        self._enqueue_lock = asyncio.Lock()
         self.reset_state()
 
     def reset_state(self) -> None:
@@ -353,37 +356,41 @@ class ImageMirrorRunner:
         Raises:
             ToolUnavailableError: If less than the configured free space would remain.
         """
-        if self.running:
-            return self.status()
         settings = get_settings()
-        async with session_factory() as db:
-            svc = CatalogImageService(db, upload_dir)
-            if retry_failed:
-                await svc.reset_failed()
-            # Queue before the space check so the estimate sees the real backlog.
-            await svc.enqueue(catalog_id)
-            pending = (
-                await db.execute(
-                    select(func.count()).select_from(CatalogImage).where(
-                        CatalogImage.status == STATUS_PENDING
+        async with self._enqueue_lock:
+            async with session_factory() as db:
+                svc = CatalogImageService(db, upload_dir)
+                if retry_failed:
+                    await svc.reset_failed()
+                # Queue before the space check so the estimate sees the real backlog.
+                await svc.enqueue(catalog_id)
+                pending = (
+                    await db.execute(
+                        select(func.count()).select_from(CatalogImage).where(
+                            CatalogImage.status == STATUS_PENDING
+                        )
                     )
-                )
-            ).scalar_one()
-        self._check_space(upload_dir, pending)
-        self.reset_state()
-        self._stop = False
-        self.state.update(
-            running=True, phase="downloading",
-            started_at=datetime.now(UTC).isoformat(),
-        )
-        self._task = asyncio.create_task(
-            self._run(
-                session_factory, upload_dir, settings,
-                client_factory or self._default_client,
-                host_check or (lambda h: True if settings.IMAGE_MIRROR_ALLOW_PRIVATE
-                               else _host_is_public(h)),
+                ).scalar_one()
+            if self.running:
+                # New URLs (another catalog was just loaded): the feeder rescans.
+                self._rescan = True
+                return self.status()
+            self._check_space(upload_dir, pending)
+            self.reset_state()
+            self._stop = False
+            self._rescan = False
+            self.state.update(
+                running=True, phase="downloading",
+                started_at=datetime.now(UTC).isoformat(),
             )
-        )
+            self._task = asyncio.create_task(
+                self._run(
+                    session_factory, upload_dir, settings,
+                    client_factory or self._default_client,
+                    host_check or (lambda h: True if settings.IMAGE_MIRROR_ALLOW_PRIVATE
+                                   else _host_is_public(h)),
+                )
+            )
         return self.status()
 
     def stop(self) -> None:
@@ -421,19 +428,25 @@ class ImageMirrorRunner:
         queue: asyncio.Queue = asyncio.Queue(maxsize=200)
         try:
             async with client_factory() as client:
-                workers = [
-                    asyncio.create_task(
-                        self._worker(queue, client, session_factory, upload_dir,
-                                     settings, host_check)
-                    )
-                    for _ in range(max(1, settings.IMAGE_MIRROR_WORKERS))
-                ]
-                try:
-                    await self._feed(queue, session_factory, upload_dir)
-                finally:
-                    for _ in workers:
-                        await queue.put(None)
-                    await asyncio.gather(*workers, return_exceptions=True)
+                while True:
+                    workers = [
+                        asyncio.create_task(
+                            self._worker(queue, client, session_factory, upload_dir,
+                                         settings, host_check)
+                        )
+                        for _ in range(max(1, settings.IMAGE_MIRROR_WORKERS))
+                    ]
+                    try:
+                        await self._feed(queue, session_factory, upload_dir)
+                    finally:
+                        for _ in workers:
+                            await queue.put(None)
+                        await asyncio.gather(*workers, return_exceptions=True)
+                    # URLs queued while we were running (another catalog loaded).
+                    if self._rescan and not self._stop:
+                        self._rescan = False
+                        continue
+                    break
         except asyncio.CancelledError:
             raise
         except Exception as exc:  # pragma: no cover - defensive
@@ -460,6 +473,10 @@ class ImageMirrorRunner:
                     stmt = stmt.where(CatalogImage.id > last_id)
                 batch = (await db.execute(stmt)).all()
             if not batch:
+                if self._rescan and not self._stop:
+                    self._rescan = False
+                    last_id = None
+                    continue
                 return
             last_id = batch[-1][0]
             for row in batch:

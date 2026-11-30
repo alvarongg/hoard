@@ -232,6 +232,47 @@ async def test_git_symlink_text_files_are_followed(factory, tmp_path: Path) -> N
     assert any("Real Name (USA).png" in p for p in seen)
 
 
+async def test_concurrent_starts_do_not_duplicate_the_queue(factory, tmp_path: Path) -> None:
+    await _load(factory)
+    runner = ImageMirrorRunner()
+    kwargs = dict(
+        session_factory=factory, upload_dir=str(tmp_path),
+        client_factory=_client_factory(lambda r: httpx.Response(200, content=png_bytes())),
+        host_check=lambda h: True,
+    )
+    await asyncio.gather(runner.start(**kwargs), runner.start(**kwargs), runner.start(**kwargs))
+    await runner.wait()
+    async with factory() as s:
+        assert (await CatalogImageService(s, str(tmp_path)).stats())["total"] == 3
+
+
+async def test_urls_added_while_running_are_picked_up(factory, tmp_path: Path) -> None:
+    await _load(factory, items=[{"external_id": "a", "title": "A",
+                                 "cover_image_url": "https://img.example.test/a.png"}])
+    gate = asyncio.Event()
+
+    async def slow(request: httpx.Request) -> httpx.Response:
+        await gate.wait()
+        return httpx.Response(200, content=png_bytes())
+
+    runner = ImageMirrorRunner()
+    kwargs = dict(
+        session_factory=factory, upload_dir=str(tmp_path),
+        client_factory=lambda: httpx.AsyncClient(transport=httpx.MockTransport(slow)),
+        host_check=lambda h: True,
+    )
+    await runner.start(**kwargs)
+    # a second catalog is loaded while the first download is still in flight
+    await _load(factory, items=[{"external_id": "b", "title": "B",
+                                 "cover_image_url": "https://img.example.test/b.png"}])
+    await runner.start(**kwargs)
+    gate.set()
+    await runner.wait()
+    async with factory() as s:
+        stats = await CatalogImageService(s, str(tmp_path)).stats()
+    assert (stats["total"], stats["done"], stats["pending"]) == (2, 2, 0)
+
+
 async def test_non_http_urls_are_not_queued(factory, tmp_path: Path) -> None:
     await _load(factory, items=[{"external_id": "x", "title": "X",
                                  "cover_image_url": "ftp://a/b.png"}])
