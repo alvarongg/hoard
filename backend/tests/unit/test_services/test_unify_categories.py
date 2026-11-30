@@ -37,6 +37,9 @@ async def _tree(db: AsyncSession) -> None:
     famicom = SubCategory(main_category_id=seed.id, name="Famicom", slug="famicom")
     genesis_seed = SubCategory(main_category_id=seed.id, name="Sega Genesis", slug="sega-genesis")
     nes = SubCategory(main_category_id=imported.id, name="NES", slug="nes")
+    # same slug in both mains: moving it must not violate (main, slug) uniqueness
+    db.add(SubCategory(main_category_id=seed.id, name="Game Boy", slug="game-boy"))
+    db.add(SubCategory(main_category_id=imported.id, name="Game Boy", slug="game-boy"))
     genesis = SubCategory(main_category_id=imported.id, name="Genesis", slug="genesis")
     gba = SubCategory(main_category_id=imported.id, name="Game Boy Advance", slug="gba")
     db.add_all([famicom, genesis_seed, nes, genesis, gba])
@@ -73,7 +76,7 @@ async def test_dry_run_changes_nothing(db: AsyncSession) -> None:
     log = await unify(db, apply=False)
     assert any("merge main 'Video Games'" in line for line in log)
     assert (await db.execute(select(func.count()).select_from(MainCategory))).scalar_one() == 2
-    assert (await db.execute(select(func.count()).select_from(SubCategory))).scalar_one() == 5
+    assert (await db.execute(select(func.count()).select_from(SubCategory))).scalar_one() == 7
 
 
 async def test_apply_merges_and_is_idempotent(db: AsyncSession) -> None:
@@ -88,7 +91,7 @@ async def test_apply_merges_and_is_idempotent(db: AsyncSession) -> None:
             await db.execute(select(SubCategory).where(SubCategory.main_category_id == games.id))
         ).scalars()
     }
-    assert set(subs) == {"NES / Famicom", "Mega Drive / Genesis", "Game Boy Advance"}
+    assert set(subs) == {"NES / Famicom", "Mega Drive / Genesis", "Game Boy Advance", "Game Boy"}
     assert subs["NES / Famicom"].slug == "nes-famicom"
 
     nes_cat = (await db.execute(select(Catalog).where(Catalog.name == "NES"))).scalar_one()

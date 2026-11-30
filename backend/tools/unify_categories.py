@@ -177,7 +177,10 @@ async def unify(db: AsyncSession, *, apply: bool) -> list[str]:
                 ).scalars()
             )
             for sub in subs:
+                # (main, slug) is unique: avoid clashing with the survivor's subs.
+                sub.slug = await _unique_slug(db, keep.id, sub.slug, sub.id)
                 sub.main_category_id = keep.id
+                await db.flush()
                 log.append(f"  sub '{sub.name}' moves to '{keep.name}'")
             await db.flush()
             await db.refresh(drop)
