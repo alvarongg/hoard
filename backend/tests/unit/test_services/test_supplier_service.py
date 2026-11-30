@@ -325,7 +325,6 @@ class TestSupplierUpdate:
     ) -> None:
         """Partial update only changes provided fields."""
         original_country = existing_supplier.country
-        original_city = existing_supplier.city
 
         data = SupplierUpdate(city="Los Angeles")
         result = await supplier_service.update(existing_supplier.id, data)

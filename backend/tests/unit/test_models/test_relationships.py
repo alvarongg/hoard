@@ -20,18 +20,17 @@ import pytest
 from sqlalchemy import inspect, select, text
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
+from api.models.accessory import AccessoryStock, ItemAccessory, ItemComponent
 from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
 from api.models.category_field_schema import CategoryFieldSchema
 from api.models.collection import Collection, CollectionItem
 from api.models.price_history import CatalogPriceHistory
+from api.models.standard_component import StandardComponent
 from api.models.supplier import Supplier
-from api.models.accessory import AccessoryStock, ItemAccessory, ItemComponent
 from api.models.transaction import ItemTransaction
 from api.models.wishlist import WishlistItem, WishlistSighting
-from api.models.standard_component import StandardComponent
-
 
 # ---------------------------------------------------------------------------
 # Test fixtures

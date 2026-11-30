@@ -13,7 +13,6 @@ from api.schemas.search import CatalogSearchParams, SearchMode
 from api.services.search_service import SearchService
 from core.config import Settings
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

@@ -10,8 +10,8 @@ from __future__ import annotations
 import re
 
 from sqlalchemy import select
-from sqlalchemy.orm import selectinload
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import selectinload
 
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory

@@ -19,7 +19,6 @@ from api.schemas.collection import CollectionCreate, CollectionUpdate
 from api.services.collection_service import CollectionService
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

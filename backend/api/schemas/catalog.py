@@ -8,7 +8,6 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from api.schemas._types import StrUUID
 
-
 # ---------------------------------------------------------------------------
 # Catalog schemas
 # ---------------------------------------------------------------------------

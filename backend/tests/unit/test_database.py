@@ -2,7 +2,7 @@
 
 import inspect
 
-from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker
+from sqlalchemy.ext.asyncio import AsyncEngine, async_sessionmaker
 
 from core.database import async_session_factory, engine, get_async_session
 

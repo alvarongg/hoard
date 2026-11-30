@@ -3,16 +3,15 @@
 import uuid
 
 import pytest
-from sqlalchemy import Boolean, Date, DateTime, Integer, Numeric, String, Text, inspect, select
+from sqlalchemy import Boolean, Date, Integer, Numeric, String, Text, inspect, select
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.types import JSON
 
-from api.models.base import StringArray,   Base
+from api.models.base import Base, StringArray
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
 from api.models.collection import Collection, CollectionItem
 from api.models.supplier import Supplier  # noqa: F401 — needed for FK resolution
-
 
 # ---------------------------------------------------------------------------
 # Collection column tests

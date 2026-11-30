@@ -5,8 +5,6 @@ Validates: Requirements 11.5, 12.9, 7.7, 5.5, 19.10
 
 from decimal import Decimal
 
-import pytest
-
 from utils.computations import (
     available_stock,
     is_item_complete,

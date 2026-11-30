@@ -7,7 +7,7 @@ from datetime import date, datetime
 from sqlalchemy import Computed, Date, DateTime, ForeignKey, Numeric, String, Text, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
+from api.models.base import DBUUID, Base, UUIDMixin
 
 
 class ItemTransaction(UUIDMixin, Base):

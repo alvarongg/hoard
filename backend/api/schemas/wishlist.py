@@ -4,13 +4,11 @@ from __future__ import annotations
 
 from datetime import date, datetime
 from decimal import Decimal
-from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from api.schemas._types import StrUUID
 from api.schemas.collection_item import CollectionItemCreate
-
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -269,7 +267,7 @@ class WishlistAcquireAndAdd(BaseModel):
     collection_item payload's catalog_item_id is ignored/overridden.
     """
 
-    collection_item: "CollectionItemCreate" = Field(
+    collection_item: CollectionItemCreate = Field(
         ..., description="Collection-item data to create"
     )
     remove_from_wishlist: bool = Field(

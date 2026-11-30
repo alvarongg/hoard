@@ -18,7 +18,6 @@ from api.models.collection import Collection, CollectionItem
 from api.models.wishlist import WishlistItem
 from main import app
 
-
 # ------------------------------------------------------------------
 # Database setup
 # ------------------------------------------------------------------

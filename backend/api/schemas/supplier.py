@@ -4,12 +4,10 @@ from __future__ import annotations
 
 from datetime import date, datetime
 from decimal import Decimal
-from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field, field_validator
 
 from api.schemas._types import StrUUID
-
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -37,7 +35,10 @@ class SupplierBase(BaseModel):
     type: str | None = Field(
         None,
         max_length=50,
-        description="Type of supplier (online, physical_store, marketplace, private_seller, auction)",
+        description=(
+            "Type of supplier (online, physical_store, marketplace, "
+            "private_seller, auction)"
+        ),
     )
     country: str | None = Field(
         None,

@@ -18,7 +18,6 @@ from api.models.collection import Collection, CollectionItem
 from api.services.collection_stats_service import CollectionStatsService
 from core.exceptions import NotFoundError
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

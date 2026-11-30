@@ -23,7 +23,6 @@ from api.schemas.catalog import (
 from api.services.catalog_service import CatalogService
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

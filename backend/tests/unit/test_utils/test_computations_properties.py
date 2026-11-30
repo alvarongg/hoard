@@ -11,7 +11,6 @@ from hypothesis import strategies as st
 
 from utils.computations import roi_percentage, transaction_total
 
-
 # Strategy for non-negative decimals (0.00 to 999999.99, with 2 decimal places)
 non_negative_decimal = st.decimals(
     min_value=Decimal("0"),

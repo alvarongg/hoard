@@ -6,11 +6,9 @@ from fastapi import APIRouter, Depends, Query, Response
 
 from api.dependencies import get_wishlist_service
 from api.schemas.wishlist import (
-    PriceAggregates,
     SightingBody,
     SightingCreate,
     SightingResponse,
-    SightingUpdate,
     WishlistAcquire,
     WishlistAcquireAndAdd,
     WishlistItemCreate,

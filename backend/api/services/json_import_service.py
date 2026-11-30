@@ -12,8 +12,10 @@ from api.models.collection import Collection, CollectionItem
 from api.schemas.csv_import import BatchImportResult
 from api.schemas.import_data import (
     ImportEntityChange,
-    ImportError as ImportErrorEntry,
     ImportPreview,
+)
+from api.schemas.import_data import (
+    ImportError as ImportErrorEntry,
 )
 from core.exceptions import ValidationError
 

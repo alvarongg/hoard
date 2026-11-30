@@ -11,7 +11,6 @@ from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
 
-
 # ---------------------------------------------------------------------------
 # Catalog column tests
 # ---------------------------------------------------------------------------

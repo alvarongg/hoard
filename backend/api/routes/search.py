@@ -7,9 +7,8 @@ from fastapi import APIRouter, Depends, Query
 
 from api.dependencies import get_search_service
 from api.schemas.search import (
-    CatalogSearchResult,
     CatalogSearchParams,
-    SearchMode,
+    CatalogSearchResult,
 )
 from api.services.search_service import SearchService
 

@@ -5,7 +5,17 @@ from __future__ import annotations
 from datetime import datetime
 from typing import TYPE_CHECKING
 
-from sqlalchemy import Boolean, Computed, ForeignKey, Integer, Numeric, String, Text, UniqueConstraint, func
+from sqlalchemy import (
+    Boolean,
+    Computed,
+    ForeignKey,
+    Integer,
+    Numeric,
+    String,
+    Text,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON, DateTime
 
@@ -72,7 +82,7 @@ class AccessoryStock(UUIDMixin, TimestampMixin, Base):
     supplier: Mapped[Supplier | None] = relationship(
         back_populates="accessories",
     )
-    assignments: Mapped[list["ItemAccessory"]] = relationship(
+    assignments: Mapped[list[ItemAccessory]] = relationship(
         back_populates="accessory",
         passive_deletes=True,
     )

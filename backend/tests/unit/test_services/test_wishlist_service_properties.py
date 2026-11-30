@@ -7,12 +7,11 @@ across a wide range of inputs.
 from __future__ import annotations
 
 from collections.abc import AsyncGenerator
-from datetime import date, datetime
 from decimal import Decimal
 from uuid import uuid4
 
 import pytest
-from hypothesis import HealthCheck, assume, given, settings
+from hypothesis import HealthCheck, given, settings
 from hypothesis import strategies as st
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import (
@@ -25,9 +24,7 @@ from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem
 from api.models.wishlist import WishlistItem, WishlistSighting
 from api.schemas.wishlist import (
-    SightingCreate,
     WishlistAcquire,
-    WishlistItemCreate,
 )
 from api.services.wishlist_service import WishlistService
 from core.exceptions import DuplicateError

@@ -20,7 +20,7 @@ from api.models.category import MainCategory, SubCategory
 from api.models.collection import Collection, CollectionItem
 from api.schemas.transaction import TransactionCreate, TransactionUpdate
 from api.services.transaction_service import TransactionService
-from core.exceptions import NotFoundError, ValidationError
+from core.exceptions import NotFoundError
 from utils.computations import transaction_total
 
 

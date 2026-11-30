@@ -21,7 +21,6 @@ from api.dependencies import get_db
 from api.models.base import Base
 from main import app
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

@@ -15,11 +15,10 @@ from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_asyn
 from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
-from api.models.collection import Collection, CollectionItem
+from api.models.collection import Collection
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.collection_item_service import CollectionItemService
 from core.exceptions import NotFoundError, ValidationError
-
 
 # ---------------------------------------------------------------------------
 # Fixtures

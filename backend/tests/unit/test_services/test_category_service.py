@@ -23,7 +23,6 @@ from api.schemas.category import (
 from api.services.category_service import CategoryService
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

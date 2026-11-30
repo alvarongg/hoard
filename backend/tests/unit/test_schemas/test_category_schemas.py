@@ -7,16 +7,13 @@ import pytest
 from pydantic import ValidationError
 
 from api.schemas.category import (
-    MainCategoryBase,
     MainCategoryCreate,
     MainCategoryResponse,
     MainCategoryUpdate,
-    SubCategoryBase,
     SubCategoryCreate,
     SubCategoryResponse,
     SubCategoryUpdate,
 )
-
 
 # ---------------------------------------------------------------------------
 # Helpers
