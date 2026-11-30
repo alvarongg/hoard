@@ -12,6 +12,18 @@ const MAX_ATTEMPTS = 5;
 
 let draining = false;
 
+type Invalidator = (entityType: string) => void;
+let invalidator: Invalidator | null = null;
+
+/** Register the callback that invalidates the query keys of an entityType. */
+export function setInvalidator(fn: Invalidator | null): void {
+  invalidator = fn;
+}
+
+export function isDraining(): boolean {
+  return draining;
+}
+
 interface DrainResult {
   applied: number;
   conflicts: number;
@@ -45,6 +57,7 @@ export async function drainQueue(): Promise<DrainResult> {
         if (await _hasConflict(op)) {
           await markConflict(op.id);
           result.conflicts += 1;
+          invalidator?.(op.entityType);
           continue;
         }
         const response = await fetch(`${API_BASE_URL}${op.endpoint}`, {
@@ -58,9 +71,11 @@ export async function drainQueue(): Promise<DrainResult> {
         if (response.ok) {
           await markApplied(op.id);
           result.applied += 1;
+          invalidator?.(op.entityType);
         } else if (response.status === 409) {
           await markConflict(op.id);
           result.conflicts += 1;
+          invalidator?.(op.entityType);
         } else if (response.status >= 400 && response.status < 500) {
           await markFailed(op.id, `HTTP ${response.status}`);
           result.failed += 1;
@@ -97,10 +112,13 @@ async function _hasConflict(op: QueuedOperation): Promise<boolean> {
     });
     if (!response.ok) return false;
     const data: unknown = await response.json();
-    const serverUpdated =
-      typeof data === "object" && data !== null && "updatedAt" in data
-        ? String((data as { updatedAt: unknown }).updatedAt)
-        : null;
+    // The API returns snake_case; accept camelCase too.
+    const record =
+      typeof data === "object" && data !== null
+        ? (data as { updated_at?: unknown; updatedAt?: unknown })
+        : {};
+    const raw = record.updated_at ?? record.updatedAt;
+    const serverUpdated = raw == null ? null : String(raw);
     if (serverUpdated === null) return false;
     return new Date(serverUpdated) > new Date(op.entityUpdatedAt);
   } catch {

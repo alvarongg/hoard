@@ -1,5 +1,10 @@
 import { Suspense } from "react";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { QueryClient } from "@tanstack/react-query";
+import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";
+import { createIdbPersister } from "./offline/queryPersister";
+import { setInvalidator } from "./offline/sync";
+import { applyOptimisticUpdate, normalizeKey, type QueuedDetail } from "./offline/optimistic";
+import { OPERATION_QUEUED_EVENT } from "./offline/offlineMutation";
 import {
   createBrowserRouter,
   RouterProvider,
@@ -26,10 +31,14 @@ import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
 
+const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
+
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       staleTime: 5 * 60 * 1000,
+      // Must be >= the persister maxAge so cached pages survive offline.
+      gcTime: CACHE_MAX_AGE_MS,
       retry: 1,
     },
   },
@@ -68,12 +77,36 @@ export const appRoutes: RouteObject[] = [
 
 const router = createBrowserRouter(appRoutes);
 
+const persister = createIdbPersister();
+
+const normalize = normalizeKey;
+
+// Reflect offline mutations in the cache right away.
+window.addEventListener(OPERATION_QUEUED_EVENT, (event) => {
+  applyOptimisticUpdate(queryClient, (event as CustomEvent<QueuedDetail>).detail);
+});
+
+// After the queue applies or conflicts an operation, refresh the queries of
+// the affected entity type (endpoint segment vs. query key, loosely matched).
+setInvalidator((entityType) => {
+  const target = normalize(entityType);
+  void queryClient.invalidateQueries({
+    predicate: (query) => {
+      const head = normalize(query.queryKey[0]);
+      return head.includes(target) || target.includes(head);
+    },
+  });
+});
+
 export function App() {
   return (
-    <QueryClientProvider client={queryClient}>
+    <PersistQueryClientProvider
+      client={queryClient}
+      persistOptions={{ persister, maxAge: CACHE_MAX_AGE_MS }}
+    >
       <Suspense fallback={<div role="status">Loading...</div>}>
         <RouterProvider router={router} />
       </Suspense>
-    </QueryClientProvider>
+    </PersistQueryClientProvider>
   );
 }
