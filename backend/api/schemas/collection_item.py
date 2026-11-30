@@ -180,6 +180,9 @@ class CollectionItemResponse(BaseModel):
     catalog_name: str | None = Field(
         None, description="Name of the catalog the item belongs to"
     )
+    catalog_cover_image_url: str | None = Field(
+        None, description="Cover image URL of the linked catalog item"
+    )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
@@ -201,10 +204,11 @@ class CollectionItemResponse(BaseModel):
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
-            if c not in ("catalog_title", "catalog_name")
+            if c not in ("catalog_title", "catalog_name", "catalog_cover_image_url")
             and hasattr(data, c)
         }
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         catalog = getattr(catalog_item, "catalog", None)
         fields["catalog_name"] = getattr(catalog, "name", None) if catalog else None
+        fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
         return fields

@@ -256,4 +256,5 @@ class SearchService:
             title=item.title,
             subtitle=item.subtitle,
             catalog_id=item.catalog_id,
+            cover_image_url=item.cover_image_url,
         )
