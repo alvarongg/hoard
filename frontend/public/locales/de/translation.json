@@ -717,10 +717,19 @@
     "conflict": {
       "title": "Synchronisierungskonflikt",
       "keepLocal": "Meine Änderung behalten",
-      "keepServer": "Meine Änderung verwerfen"
+      "keepServer": "Meine Änderung verwerfen",
+      "local": "Deine Änderung",
+      "server": "Serverversion",
+      "loading": "Lädt…"
     },
     "failed": {
       "title": "Fehlgeschlagene Operationen"
+    },
+    "queued": "Offline gespeichert. Wird beim erneuten Verbinden synchronisiert.",
+    "syncing": "Synchronisiere…",
+    "panel": {
+      "open": "Sync-Status",
+      "title": "Sync-Status"
     }
   },
   "settings": {

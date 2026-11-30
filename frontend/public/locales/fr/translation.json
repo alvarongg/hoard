@@ -717,10 +717,19 @@
     "conflict": {
       "title": "Conflit de synchronisation",
       "keepLocal": "Conserver ma modification",
-      "keepServer": "Ignorer ma modification"
+      "keepServer": "Ignorer ma modification",
+      "local": "Votre modification",
+      "server": "Version du serveur",
+      "loading": "Chargement…"
     },
     "failed": {
       "title": "Opérations échouées"
+    },
+    "queued": "Enregistré hors ligne. Synchronisation à la reconnexion.",
+    "syncing": "Synchronisation…",
+    "panel": {
+      "open": "État de la synchronisation",
+      "title": "État de la synchronisation"
     }
   },
   "settings": {

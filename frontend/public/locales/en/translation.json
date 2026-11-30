@@ -717,10 +717,19 @@
     "conflict": {
       "title": "Sync conflict",
       "keepLocal": "Keep my change",
-      "keepServer": "Discard my change"
+      "keepServer": "Discard my change",
+      "local": "Your change",
+      "server": "Server version",
+      "loading": "Loading…"
     },
     "failed": {
       "title": "Failed operations"
+    },
+    "queued": "Saved offline. It will sync when you reconnect.",
+    "syncing": "Syncing…",
+    "panel": {
+      "open": "Sync status",
+      "title": "Sync status"
     }
   },
   "settings": {
