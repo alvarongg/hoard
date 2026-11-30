@@ -40,6 +40,12 @@ class Catalog(UUIDMixin, TimestampMixin, Base):
     source_name: Mapped[str | None] = mapped_column(String(200), nullable=True)
     source_url: Mapped[str | None] = mapped_column(String(500), nullable=True)
     total_items: Mapped[int] = mapped_column(Integer, default=0)
+    # Format v2 template data (see docs: catalog format v2).
+    kind: Mapped[str | None] = mapped_column(String(30), nullable=True, index=True)
+    brand: Mapped[str | None] = mapped_column(String(200), nullable=True, index=True)
+    platform: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    media: Mapped[str | None] = mapped_column(String(30), nullable=True)
+    components: Mapped[list | None] = mapped_column(JSON, nullable=True)
     is_official: Mapped[bool] = mapped_column(Boolean, default=False)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
     is_public: Mapped[bool] = mapped_column(Boolean, default=False)
@@ -101,7 +107,14 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
     cover_image_url: Mapped[str | None] = mapped_column(
         String(1000), nullable=True,
     )
-    images: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+    images: Mapped[list | None] = mapped_column(JSON, nullable=True)
+    release_year: Mapped[int | None] = mapped_column(
+        Integer, nullable=True, index=True,
+    )
+    country: Mapped[str | None] = mapped_column(
+        String(100), nullable=True, index=True,
+    )
+    components: Mapped[list | None] = mapped_column(JSON, nullable=True)
     rarity: Mapped[str | None] = mapped_column(String(50), nullable=True)
     production_run: Mapped[int | None] = mapped_column(Integer, nullable=True)
     is_limited_edition: Mapped[bool] = mapped_column(Boolean, default=False)

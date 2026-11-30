@@ -16,6 +16,28 @@ class CatalogTargetSubCategory(BaseModel):
     sub_category: str = Field(..., description="Sub-category name")
 
 
+class ComponentPayload(BaseModel):
+    """One physical part in a component template (format v2)."""
+
+    key: str
+    name_es: str | None = None
+    name_en: str | None = None
+    role: str = "accessory"
+    default: bool = True
+
+    model_config = ConfigDict(extra="ignore")
+
+
+class ImagePayload(BaseModel):
+    """A typed catalog image (format v2)."""
+
+    url: str
+    type: str = "other"
+    source: str | None = None
+
+    model_config = ConfigDict(extra="ignore")
+
+
 class CatalogMeta(BaseModel):
     """The `catalog` object inside the envelope."""
 
@@ -27,6 +49,11 @@ class CatalogMeta(BaseModel):
     source_type: str | None = None
     source_name: str | None = None
     source_url: str | None = None
+    kind: str | None = None
+    brand: str | None = None
+    platform: str | None = None
+    media: str | None = None
+    components: list[ComponentPayload] | None = None
     target_sub_category: CatalogTargetSubCategory
 
     model_config = ConfigDict(extra="ignore")
@@ -60,6 +87,10 @@ class CatalogItemPayload(BaseModel):
     is_limited_edition: bool = False
     is_promotional: bool = False
     cover_image_url: str | None = None
+    release_year: int | None = None
+    country: str | None = None
+    images: list[ImagePayload] | None = None
+    components: list[ComponentPayload] | None = None
     custom_fields: dict = Field(default_factory=dict)
 
     model_config = ConfigDict(extra="ignore")

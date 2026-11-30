@@ -31,7 +31,7 @@ from core.exceptions import NotFoundError, ToolUnavailableError, ValidationError
 
 MANIFEST_NAME = "manifest.json"
 _HTTP_TIMEOUT = 30
-_MAX_DOWNLOAD = 10 * 1024 * 1024  # 10 MB per file
+_MAX_DOWNLOAD = 50 * 1024 * 1024  # 50 MB per file
 
 
 class CatalogSource(Protocol):
@@ -122,7 +122,7 @@ class RemoteCatalogSource:
                 f"Could not reach catalog library: {exc.reason}"
             ) from exc
         if len(data) > _MAX_DOWNLOAD:
-            raise ValidationError(f"'{rel}' exceeds the 10 MB limit")
+            raise ValidationError(f"'{rel}' exceeds the 50 MB limit")
         return data
 
     def read_manifest(self) -> dict:
@@ -143,6 +143,11 @@ class CatalogLibraryService:
     ) -> None:
         self._import = import_service
         self._source = source
+
+    @property
+    def last_catalog_id(self) -> str | None:
+        """Id of the catalog touched by the last ``load``."""
+        return self._import.last_catalog_id
 
     # ------------------------------------------------------------------
     # Manifest

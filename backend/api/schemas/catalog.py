@@ -31,6 +31,11 @@ class CatalogBase(BaseModel):
         True,
         description="Whether the catalog is active",
     )
+    kind: str | None = Field(None, max_length=30, description="Catalog kind (format v2)")
+    brand: str | None = Field(None, max_length=200, description="Brand / label / publisher")
+    platform: str | None = Field(None, max_length=100, description="Commercial platform")
+    media: str | None = Field(None, max_length=30, description="Physical media")
+    components: list[dict] | None = Field(None, description="Default component template")
 
 
 class CatalogCreate(CatalogBase):
@@ -66,6 +71,11 @@ class CatalogUpdate(BaseModel):
         None,
         description="Whether the catalog is active",
     )
+    kind: str | None = Field(None, max_length=30)
+    brand: str | None = Field(None, max_length=200)
+    platform: str | None = Field(None, max_length=100)
+    media: str | None = Field(None, max_length=30)
+    components: list[dict] | None = None
 
 
 class CatalogResponse(CatalogBase):
@@ -76,6 +86,7 @@ class CatalogResponse(CatalogBase):
         ..., description="UUID of the parent sub-category"
     )
     total_items: int = Field(0, description="Number of items in the catalog")
+    is_official: bool = Field(False, description="Loaded from the official library")
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
@@ -153,6 +164,15 @@ class CatalogItemBase(BaseModel):
         None,
         max_length=1000,
         description="URL to the cover image",
+    )
+    release_year: int | None = Field(
+        None, ge=1000, le=2200, description="First release year (filterable)"
+    )
+    country: str | None = Field(
+        None, max_length=100, description="Country of publication (music/books)"
+    )
+    components: list[dict] | None = Field(
+        None, description="Per-item override of the catalog component template"
     )
 
     @field_validator("title")
@@ -256,6 +276,50 @@ class CatalogItemUpdate(BaseModel):
         None,
         description="Shared id grouping an item with its variants",
     )
+    release_year: int | None = Field(None, ge=1000, le=2200)
+    country: str | None = Field(None, max_length=100)
+    components: list[dict] | None = None
+
+
+class CatalogImageOut(BaseModel):
+    """One image of a catalog item (``local_url`` set when mirrored offline)."""
+
+    url: str
+    type: str = "other"
+    source: str | None = None
+    manual: bool = False
+    local_url: str | None = None
+
+
+class CatalogImageIn(BaseModel):
+    """Image entry sent by the admin photo editor."""
+
+    url: str = Field(..., min_length=1, max_length=1000)
+    type: str = Field("other", max_length=30)
+    source: str | None = Field(None, max_length=100)
+    manual: bool = False
+
+
+IMAGE_TYPES = frozenset(
+    {
+        "box_front", "box_back", "cartridge", "disc", "manual", "title_screen",
+        "screenshot", "console", "photo", "other",
+    }
+)
+
+
+class CatalogItemImagesUpdate(BaseModel):
+    """Full replacement of an item's photo list (order = priority)."""
+
+    images: list[CatalogImageIn] = Field(default_factory=list, max_length=60)
+
+    @field_validator("images")
+    @classmethod
+    def _valid_types(cls, value: list[CatalogImageIn]) -> list[CatalogImageIn]:
+        for img in value:
+            if img.type not in IMAGE_TYPES:
+                raise ValueError(f"unknown image type '{img.type}'")
+        return value
 
 
 class CatalogItemResponse(CatalogItemBase):
@@ -272,8 +336,19 @@ class CatalogItemResponse(CatalogItemBase):
     related_items_group: str | None = Field(
         None, description="Shared id grouping variants"
     )
-    images: dict | None = Field(None, description="Reference images metadata")
+    images: list[CatalogImageOut] | None = Field(
+        None, description="Typed reference images, best first"
+    )
+    cover_local_url: str | None = Field(
+        None, description="Offline copy of the cover (preferred by the UI)"
+    )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
     model_config = ConfigDict(from_attributes=True)
+
+    @field_validator("images", mode="before")
+    @classmethod
+    def _images_list_only(cls, value: object) -> object:
+        # Legacy rows may hold a non-list JSON value.
+        return value if isinstance(value, list) else None

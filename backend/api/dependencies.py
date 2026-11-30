@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
 from api.services.backup_service import BackupService
+from api.services.catalog_image_service import CatalogImageService
 from api.services.catalog_import_service import CatalogImportService
 from api.services.catalog_library_service import (
     CatalogLibraryService,
@@ -14,6 +15,7 @@ from api.services.catalog_library_service import (
     LocalCatalogSource,
     RemoteCatalogSource,
 )
+from api.services.catalog_search_service import CatalogSearchService
 from api.services.catalog_service import CatalogService
 from api.services.category_service import CategoryService
 from api.services.collection_catalog_service import CollectionCatalogService
@@ -58,9 +60,26 @@ def get_category_service(
 
 def get_catalog_service(
     db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
 ) -> CatalogService:
     """Provide a CatalogService instance."""
-    return CatalogService(db)
+    return CatalogService(db, settings.UPLOAD_DIR)
+
+
+def get_catalog_search_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> CatalogSearchService:
+    """Provide a CatalogSearchService instance."""
+    return CatalogSearchService(db, settings.UPLOAD_DIR)
+
+
+def get_catalog_image_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> CatalogImageService:
+    """Provide a CatalogImageService instance."""
+    return CatalogImageService(db, settings.UPLOAD_DIR)
 
 
 def get_collection_service(

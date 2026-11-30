@@ -7,20 +7,29 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import SubCategory
+from api.models.standard_component import StandardComponent
 from api.schemas.catalog import (
     CatalogCreate,
+    CatalogImageIn,
     CatalogItemCreate,
+    CatalogItemResponse,
     CatalogItemUpdate,
     CatalogUpdate,
 )
+from api.services.catalog_image_service import CatalogImageService, is_local_url
+from api.services.catalog_import_service import EDITED_FIELDS_KEY
+from api.services.catalog_search_service import invalidate_cache
+from api.services.component_templates import ROLES, template_for
+from core.config import get_settings
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
 
 class CatalogService:
     """Handles CRUD operations and business rules for catalogs and catalog items."""
 
-    def __init__(self, db: AsyncSession) -> None:
+    def __init__(self, db: AsyncSession, upload_dir: str | None = None) -> None:
         self._db = db
+        self._upload_dir = upload_dir or get_settings().UPLOAD_DIR
 
     # ------------------------------------------------------------------
     # Catalogs
@@ -71,6 +80,7 @@ class CatalogService:
         self._db.add(catalog)
         await self._db.commit()
         await self._db.refresh(catalog)
+        invalidate_cache()
         return catalog
 
     async def update_catalog(
@@ -96,6 +106,7 @@ class CatalogService:
 
         await self._db.commit()
         await self._db.refresh(catalog)
+        invalidate_cache()
         return catalog
 
     async def delete_catalog(self, catalog_id: str) -> None:
@@ -107,6 +118,7 @@ class CatalogService:
         catalog = await self.get_catalog(catalog_id)
         await self._db.delete(catalog)
         await self._db.commit()
+        invalidate_cache()
 
     # ------------------------------------------------------------------
     # Catalog Items
@@ -156,24 +168,51 @@ class CatalogService:
         catalog.total_items = (catalog.total_items or 0) + 1
         await self._db.commit()
         await self._db.refresh(item)
+        invalidate_cache()
         return item
 
     async def update_item(
         self, item_id: str, data: CatalogItemUpdate
     ) -> CatalogItem:
-        """Partially update a catalog item.
+        """Partially update a catalog item and remember what was edited by hand.
+
+        Changed columns (and changed ``custom_fields`` keys) are recorded in
+        ``custom_fields.edited_fields`` so a later re-import of the official
+        catalog does not overwrite them.
 
         Raises:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_item(item_id)
         update_data = data.model_dump(exclude_unset=True)
+        old_cf = dict(item.custom_fields or {})
+        edited = set(old_cf.get(EDITED_FIELDS_KEY) or [])
 
+        new_cf: dict | None = None
         for field, value in update_data.items():
+            if field == "custom_fields":
+                new_cf = dict(value or {})
+                new_cf.pop(EDITED_FIELDS_KEY, None)
+                # The import identity must survive a full custom_fields replace.
+                if "external_id" in old_cf:
+                    new_cf["external_id"] = old_cf["external_id"]
+                for key in set(new_cf) | set(old_cf):
+                    if key != EDITED_FIELDS_KEY and new_cf.get(key) != old_cf.get(key):
+                        edited.add(f"custom_fields.{key}")
+                continue
+            if getattr(item, field) != value:
+                edited.add(field)
             setattr(item, field, value)
+
+        final_cf = new_cf if new_cf is not None else old_cf
+        if edited:
+            final_cf[EDITED_FIELDS_KEY] = sorted(edited)
+        if new_cf is not None or edited:
+            item.custom_fields = final_cf
 
         await self._db.commit()
         await self._db.refresh(item)
+        invalidate_cache()
         return item
 
     async def delete_item(self, item_id: str) -> None:
@@ -185,6 +224,123 @@ class CatalogService:
         item = await self.get_item(item_id)
         await self._db.delete(item)
         await self._db.commit()
+        invalidate_cache()
+
+    # ------------------------------------------------------------------
+    # Presentation (typed images with offline URLs)
+    # ------------------------------------------------------------------
+
+    async def present(self, items: list[CatalogItem]) -> list[CatalogItemResponse]:
+        """Build responses whose images carry the offline ``local_url``."""
+        svc = CatalogImageService(self._db, self._upload_dir)
+        urls = [u for it in items for u in svc.item_urls(it)]
+        mapping = await svc.local_urls(urls)
+        out: list[CatalogItemResponse] = []
+        for it in items:
+            resp = CatalogItemResponse.model_validate(it)
+            for img in resp.images or []:
+                img.local_url = img.url if is_local_url(img.url) else mapping.get(img.url)
+            cover = it.cover_image_url or (resp.images[0].url if resp.images else None)
+            if cover:
+                resp.cover_local_url = cover if is_local_url(cover) else mapping.get(cover)
+            out.append(resp)
+        return out
+
+    # ------------------------------------------------------------------
+    # Photos (admin)
+    # ------------------------------------------------------------------
+
+    async def add_photos(
+        self, item_id: str, files: list[bytes], image_type: str = "photo"
+    ) -> CatalogItem:
+        """Store uploaded photos and append them to the item (``manual``)."""
+        item = await self.get_item(item_id)
+        svc = CatalogImageService(self._db, self._upload_dir)
+        images = list(item.images or [])
+        for raw in files:
+            stored = await svc.store_upload(raw)
+            images.append(
+                {"url": stored["url"], "type": image_type, "source": "manual", "manual": True}
+            )
+        item.images = images
+        if not item.cover_image_url and images:
+            item.cover_image_url = images[0]["url"]
+        await self._db.commit()
+        await self._db.refresh(item)
+        invalidate_cache()
+        return item
+
+    async def replace_images(
+        self, item_id: str, images: list[CatalogImageIn]
+    ) -> CatalogItem:
+        """Reorder / delete / retype photos. The first one becomes the cover.
+
+        Only URLs the item already has, or locally stored uploads, are accepted.
+        Marks ``images`` as hand-edited so imports leave the list alone.
+        """
+        item = await self.get_item(item_id)
+        known = {i.get("url"): i for i in (item.images or []) if isinstance(i, dict)}
+        if item.cover_image_url:
+            known.setdefault(item.cover_image_url, {})
+        out: list[dict] = []
+        for img in images:
+            prev = known.get(img.url)
+            if prev is None and not is_local_url(img.url):
+                raise ValidationError(f"Unknown image url '{img.url}'")
+            manual = bool((prev or {}).get("manual")) or img.manual or is_local_url(img.url)
+            entry = {"url": img.url, "type": img.type, "source": img.source
+                     or (prev or {}).get("source"), "manual": manual}
+            out.append({k: v for k, v in entry.items() if v is not None})
+        item.images = out or None
+        item.cover_image_url = out[0]["url"] if out else None
+        cf = dict(item.custom_fields or {})
+        cf[EDITED_FIELDS_KEY] = sorted(
+            set(cf.get(EDITED_FIELDS_KEY) or []) | {"images", "cover_image_url"}
+        )
+        item.custom_fields = cf
+        await self._db.commit()
+        await self._db.refresh(item)
+        invalidate_cache()
+        return item
+
+    # ------------------------------------------------------------------
+    # Components (effective template)
+    # ------------------------------------------------------------------
+
+    async def effective_components(self, item_id: str) -> dict:
+        """Item override > catalog template > sub-category standard components >
+        kind default."""
+        item = await self.get_item(item_id)
+        catalog = await self.get_catalog(item.catalog_id)
+        if item.components:
+            return {"source": "item", "components": _normalize(item.components)}
+        if catalog.components:
+            return {"source": "catalog", "components": _normalize(catalog.components)}
+        rows = (
+            await self._db.execute(
+                select(StandardComponent)
+                .where(StandardComponent.sub_category_id == catalog.sub_category_id)
+                .order_by(StandardComponent.sort_order, StandardComponent.component_name)
+            )
+        ).scalars().all()
+        if rows:
+            comps = [
+                {
+                    "key": r.key or _slug(r.component_name),
+                    "name_es": r.component_name,
+                    "name_en": r.name_en,
+                    "role": r.component_type if r.component_type in ROLES else "accessory",
+                    "default": bool(r.is_default),
+                }
+                for r in rows
+            ]
+            if not any(c["role"] == "primary" for c in comps):
+                comps[0]["role"] = "primary"
+            return {"source": "sub_category", "components": comps}
+        return {
+            "source": "kind_default",
+            "components": template_for(catalog.kind, catalog.media),
+        }
 
     # ------------------------------------------------------------------
     # Search
@@ -223,3 +379,24 @@ class CatalogService:
                 f"A catalog named '{name}' already exists "
                 "in this sub-category"
             )
+
+
+def _slug(value: str) -> str:
+    import re
+
+    return re.sub(r"[^a-z0-9]+", "_", value.lower()).strip("_") or "component"
+
+
+def _normalize(components: list[dict]) -> list[dict]:
+    out = []
+    for c in components:
+        out.append(
+            {
+                "key": c.get("key"),
+                "name_es": c.get("name_es"),
+                "name_en": c.get("name_en"),
+                "role": c.get("role", "accessory"),
+                "default": bool(c.get("default", True)),
+            }
+        )
+    return out

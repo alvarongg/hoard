@@ -8,11 +8,10 @@ catalog + its items idempotently (create / update / skip by natural key).
 from __future__ import annotations
 
 import json
-import re
 from datetime import date
 
 from pydantic import ValidationError as PydanticValidationError
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
@@ -31,9 +30,10 @@ from api.schemas.import_data import (
     ImportError as ImportErrorEntry,
 )
 from core.exceptions import ValidationError
+from core.reference_data import slugify
 
-MAX_FILE_SIZE = 10 * 1024 * 1024  # 10 MB
-SUPPORTED_VERSIONS = frozenset({"1.0"})
+MAX_FILE_SIZE = 50 * 1024 * 1024  # 50 MB
+SUPPORTED_VERSIONS = frozenset({"1.0", "2.0"})
 
 # Columns that a payload item may set directly on CatalogItem.
 # NOTE: alternate_titles and language_codes are intentionally excluded here.
@@ -58,12 +58,16 @@ _ITEM_DIRECT_FIELDS = (
     "is_limited_edition",
     "is_promotional",
     "cover_image_url",
+    "country",
 )
+
+#: Key inside ``custom_fields`` that lists the fields an admin edited by hand.
+#: Entries are column names (``"title"``) or ``"custom_fields.<key>"``.
+EDITED_FIELDS_KEY = "edited_fields"
 
 
 def _slugify(value: str) -> str:
-    slug = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
-    return slug or "item"
+    return slugify(value)
 
 
 def _parse_release_date(raw: str | None) -> date | None:
@@ -76,11 +80,61 @@ def _parse_release_date(raw: str | None) -> date | None:
         return None
 
 
+def _components_to_json(components) -> list[dict] | None:
+    if not components:
+        return None
+    return [c.model_dump(exclude_none=True) for c in components]
+
+
+def _images_to_json(images) -> list[dict] | None:
+    if not images:
+        return None
+    return [i.model_dump(exclude_none=True) for i in images]
+
+
+def merge_preserving_edits(existing: CatalogItem, fields: dict) -> dict:
+    """Drop from ``fields`` whatever an admin edited by hand on ``existing``.
+
+    * Columns listed in ``custom_fields.edited_fields`` are never overwritten.
+    * ``custom_fields.<key>`` entries keep their current value.
+    * Photos flagged ``manual`` survive a re-import (appended after the
+      official ones); if the admin reordered/deleted official photos
+      (``images`` in ``edited_fields``) the whole photo list is kept as is.
+    """
+    old_cf = dict(existing.custom_fields or {})
+    edited = set(old_cf.get(EDITED_FIELDS_KEY) or [])
+    out: dict = {}
+    for key, value in fields.items():
+        if key in edited or (key == "cover_image_url" and "images" in edited):
+            continue
+        if key == "custom_fields":
+            merged = dict(value or {})
+            for entry in edited:
+                if entry.startswith("custom_fields."):
+                    sub = entry.split(".", 1)[1]
+                    if sub in old_cf:
+                        merged[sub] = old_cf[sub]
+                    else:
+                        merged.pop(sub, None)
+            if EDITED_FIELDS_KEY in old_cf:
+                merged[EDITED_FIELDS_KEY] = old_cf[EDITED_FIELDS_KEY]
+            out[key] = merged
+        elif key == "images":
+            manual = [i for i in (existing.images or []) if i.get("manual")]
+            official = list(value or [])
+            out[key] = (official + manual) or None
+        else:
+            out[key] = value
+    return out
+
+
 class CatalogImportService:
     """Imports a catalog envelope idempotently."""
 
     def __init__(self, db: AsyncSession) -> None:
         self._db = db
+        #: Id of the catalog touched by the last ``execute`` (for follow-up jobs).
+        self.last_catalog_id: str | None = None
 
     # ------------------------------------------------------------------
     # Public API
@@ -98,6 +152,7 @@ class CatalogImportService:
         plan, actions = await self._plan(envelope, is_official=is_official)
 
         created = updated = skipped = 0
+        catalog_obj: Catalog | None = None
         for action in actions:
             op = action["op"]
             if op in ("create_sub_category", "create_main_category",
@@ -105,7 +160,9 @@ class CatalogImportService:
                 self._db.add(action["obj"])
                 if op == "create_item":
                     created += 1
-            elif op == "update_catalog":
+            if op in ("create_catalog", "update_catalog"):
+                catalog_obj = action["obj"]
+            if op == "update_catalog":
                 for k, v in action["fields"].items():
                     setattr(action["obj"], k, v)
             elif op == "update_item":
@@ -116,6 +173,16 @@ class CatalogImportService:
                 skipped += 1
 
         await self._db.commit()
+        if catalog_obj is not None:
+            catalog_obj.total_items = (
+                await self._db.execute(
+                    select(func.count())
+                    .select_from(CatalogItem)
+                    .where(CatalogItem.catalog_id == catalog_obj.id)
+                )
+            ).scalar_one()
+            await self._db.commit()
+            self.last_catalog_id = catalog_obj.id
         return BatchImportResult(
             created_count=created,
             updated_count=updated,
@@ -129,7 +196,7 @@ class CatalogImportService:
 
     def _parse_envelope(self, file_content: bytes) -> CatalogEnvelope:
         if len(file_content) > MAX_FILE_SIZE:
-            raise ValidationError("Import file exceeds the 10 MB limit")
+            raise ValidationError("Import file exceeds the 50 MB limit")
         try:
             data = json.loads(file_content.decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
@@ -177,20 +244,9 @@ class CatalogImportService:
             changes.append(catalog_change)
 
         # Plan items by natural key (catalog, external_id) or (catalog, title, region).
+        by_ext, by_title = await self._load_existing_items(catalog)
         for payload in envelope.items:
-            try:
-                existing_item = await self._find_existing_item(
-                    catalog, payload
-                )
-            except Exception as exc:  # pragma: no cover - defensive
-                errors.append(
-                    ImportErrorEntry(
-                        entity_type="catalog_item",
-                        identifier=payload.external_id or payload.title,
-                        message=str(exc),
-                    )
-                )
-                continue
+            existing_item = self._match_existing(by_ext, by_title, payload)
 
             fields = self._payload_to_fields(payload)
             if existing_item is None:
@@ -204,10 +260,12 @@ class CatalogImportService:
                     )
                 )
                 to_create += 1
-            elif self._item_needs_update(existing_item, fields):
+            elif self._item_needs_update(
+                existing_item, merged := merge_preserving_edits(existing_item, fields)
+            ):
                 actions.append(
                     {"op": "update_item", "obj": existing_item,
-                     "fields": fields}
+                     "fields": merged}
                 )
                 changes.append(
                     ImportEntityChange(
@@ -308,6 +366,11 @@ class CatalogImportService:
             "source_url": meta.source_url,
             "description": meta.description,
             "is_official": is_official,
+            "kind": meta.kind,
+            "brand": meta.brand,
+            "platform": meta.platform,
+            "media": meta.media,
+            "components": _components_to_json(meta.components),
         }
 
         if existing is None:
@@ -329,25 +392,39 @@ class CatalogImportService:
             ),
         )
 
-    async def _find_existing_item(
-        self, catalog: Catalog, payload: CatalogItemPayload
-    ) -> CatalogItem | None:
+    async def _load_existing_items(
+        self, catalog: Catalog
+    ) -> tuple[dict[str, CatalogItem], dict[tuple[str, str | None], CatalogItem]]:
+        """Load the catalog's items once (instead of one query per payload item)."""
+        by_ext: dict[str, CatalogItem] = {}
+        by_title: dict[tuple[str, str | None], CatalogItem] = {}
         # A freshly-created catalog has no persisted id yet -> no existing items.
         if catalog.id is None:
-            return None
+            return by_ext, by_title
+        result = await self._db.execute(
+            select(CatalogItem).where(CatalogItem.catalog_id == catalog.id)
+        )
+        for item in result.scalars():
+            ext = (item.custom_fields or {}).get("external_id")
+            if ext:
+                by_ext.setdefault(ext, item)
+            by_title.setdefault((item.title, item.region), item)
+        return by_ext, by_title
 
-        stmt = select(CatalogItem).where(CatalogItem.catalog_id == catalog.id)
+    @staticmethod
+    def _match_existing(
+        by_ext: dict[str, CatalogItem],
+        by_title: dict[tuple[str, str | None], CatalogItem],
+        payload: CatalogItemPayload,
+    ) -> CatalogItem | None:
         if payload.external_id:
-            # Cross-dialect JSON key comparison (works on SQLite + PostgreSQL).
-            stmt = stmt.where(
-                CatalogItem.custom_fields["external_id"].as_string()
-                == payload.external_id
-            )
-        else:
-            stmt = stmt.where(CatalogItem.title == payload.title)
-            if payload.region is not None:
-                stmt = stmt.where(CatalogItem.region == payload.region)
-        return (await self._db.execute(stmt)).scalars().first()
+            return by_ext.get(payload.external_id)
+        if payload.region is not None:
+            return by_title.get((payload.title, payload.region))
+        for (title, _region), item in by_title.items():  # pragma: no cover - rare
+            if title == payload.title:
+                return item
+        return None
 
     # ------------------------------------------------------------------
     # Field mapping
@@ -358,6 +435,14 @@ class CatalogImportService:
         for name in _ITEM_DIRECT_FIELDS:
             fields[name] = getattr(payload, name)
         fields["release_date"] = _parse_release_date(payload.release_date)
+        fields["release_year"] = payload.release_year or (
+            fields["release_date"].year if fields["release_date"] else None
+        )
+        images = _images_to_json(payload.images)
+        fields["images"] = images
+        fields["components"] = _components_to_json(payload.components)
+        if images and not fields.get("cover_image_url"):
+            fields["cover_image_url"] = images[0]["url"]
 
         custom = dict(payload.custom_fields or {})
         if payload.external_id:
