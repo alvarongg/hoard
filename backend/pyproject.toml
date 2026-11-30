@@ -30,6 +30,7 @@ python_classes = ["Test*"]
 python_functions = ["test_*"]
 markers = [
     "postgres: requiere un PostgreSQL real (opt-in)",
+    "real_auth: usa la autenticacion real (sin admin falso)",
 ]
 addopts = "-m 'not postgres'"
 

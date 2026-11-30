@@ -12,6 +12,8 @@ from sqlalchemy.ext.asyncio import (
     create_async_engine,
 )
 
+from api.auth import get_current_user
+from api.models.user import User
 from core.database import get_async_session
 from main import app
 
@@ -107,6 +109,27 @@ async def postgres_session() -> AsyncGenerator[AsyncSession, None]:
         yield session
 
     await pg_engine.dispose()
+
+
+# ---------------------------------------------------------------------------
+# Authentication: all routers require a user. Tests run as an admin unless
+# they opt in to the real flow with @pytest.mark.real_auth.
+# ---------------------------------------------------------------------------
+
+
+@pytest.fixture(autouse=True)
+def _fake_admin(request: pytest.FixtureRequest) -> None:
+    if request.node.get_closest_marker("real_auth"):
+        return
+    admin = User(
+        id="00000000-0000-0000-0000-000000000001",
+        username="test-admin",
+        password_hash="x",
+        role="admin",
+        is_active=True,
+        must_change_password=False,
+    )
+    app.dependency_overrides[get_current_user] = lambda: admin
 
 
 # ---------------------------------------------------------------------------

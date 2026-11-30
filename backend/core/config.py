@@ -28,6 +28,10 @@ class Settings(BaseSettings):
     PRICE_LOOKUP_ENABLED: bool = True
     PRICE_LOOKUP_ALLOWED_HOSTS: str = "pricecharting.com,www.pricecharting.com"
     SEARCH_SIMILARITY_THRESHOLD: float = 0.3
+    # First-run admin. If ADMIN_PASSWORD is empty a random one is generated and
+    # written to BACKUP_DIR/initial_admin_password.txt (mode 0600).
+    ADMIN_USERNAME: str = "admin"
+    ADMIN_PASSWORD: str = ""
 
     @cached_property
     def cors_origins_list(self) -> list[str]:
