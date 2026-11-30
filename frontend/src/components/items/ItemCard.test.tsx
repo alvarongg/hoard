@@ -59,7 +59,8 @@ describe("ItemCard", () => {
 
   it("renders purchase price when present", () => {
     render(<ItemCard item={mockItem} />);
-    expect(screen.getByText(/Price.*USD.*45/)).toBeInTheDocument();
+    expect(screen.getByText(/^Price:/)).toBeInTheDocument();
+    expect(screen.getByText("$45.00")).toBeInTheDocument();
   });
 
   it("does not render price when null", () => {

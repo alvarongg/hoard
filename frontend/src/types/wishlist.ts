@@ -4,6 +4,8 @@ export type SightingDecision = "buy" | "pass" | "wait" | "negotiate";
 
 export interface WishlistItem {
   id: string;
+  catalogTitle?: string | null;
+  catalogCoverImageUrl?: string | null;
   collectionId: string;
   catalogItemId: string;
   desiredCondition: string | null;

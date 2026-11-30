@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { ItemCover } from "../ui/ItemCover";
+import { Money } from "../ui/Money";
 import { Link } from "react-router-dom";
 import type { WishlistItem } from "../../types/wishlist";
 import { Badge } from "../ui/Badge";
@@ -25,14 +27,6 @@ export function WishlistCard({ item, onEdit, onDelete, onView }: WishlistCardPro
   const { t } = useTranslation();
   const headingId = `wishlist-item-${item.id}`;
 
-  const formatPrice = (price: number | null, currency: string) => {
-    if (price === null) return null;
-    return new Intl.NumberFormat(undefined, {
-      style: "currency",
-      currency,
-    }).format(price);
-  };
-
   return (
     <article
       aria-labelledby={headingId}
@@ -42,11 +36,16 @@ export function WishlistCard({ item, onEdit, onDelete, onView }: WishlistCardPro
           : "border-gray-200 bg-white"
       }`}
     >
-      <div className="flex items-start justify-between gap-2">
+      <div className="flex items-start justify-between gap-3">
+        <ItemCover
+          src={item.catalogCoverImageUrl}
+          title={item.catalogTitle ?? ""}
+          size="md"
+        />
         <div className="flex-1">
           <div className="flex items-center gap-2">
             <h2 id={headingId} className="text-lg font-semibold text-gray-900">
-              {t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
+              {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
             </h2>
             {item.isAcquired && (
               <Badge label={t("wishlist.acquired")} tone="success" />
@@ -67,7 +66,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView }: WishlistCardPro
         {item.maxPrice !== null && (
           <p>
             <span className="font-medium">{t("wishlist.budget")}:</span>{" "}
-            {formatPrice(item.maxPrice, item.currency)}
+            <Money amount={item.maxPrice} currency={item.currency} />
           </p>
         )}
 

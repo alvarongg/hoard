@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { Money } from "../ui/Money";
+import { MarketplaceLink } from "../ui/MarketplaceTag";
 import type { Sighting } from "../../types/wishlist";
 import { Badge } from "../ui/Badge";
 
@@ -34,13 +36,6 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
     return new Date(b.sightedAt).getTime() - new Date(a.sightedAt).getTime();
   });
 
-  const formatPrice = (price: number, currency: string) => {
-    return new Intl.NumberFormat(undefined, {
-      style: "currency",
-      currency,
-    }).format(price);
-  };
-
   const formatDate = (dateStr: string | null) => {
     if (!dateStr) return null;
     return new Date(dateStr).toLocaleDateString();
@@ -57,7 +52,11 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
             <div className="flex-1">
               <div className="flex items-center gap-2">
                 <span className="text-lg font-semibold text-gray-900">
-                  {formatPrice(sighting.price, sighting.currency)}
+                  <Money
+                    amount={sighting.price}
+                    currency={sighting.currency}
+                    date={sighting.sightedAt?.slice(0, 10)}
+                  />
                 </span>
                 {sighting.isAvailable ? (
                   <Badge label={t("wishlist.sightings.available")} tone="success" />
@@ -73,14 +72,11 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
               )}
 
               {sighting.url && (
-                <a
-                  href={sighting.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 block text-sm text-blue-600 hover:underline"
-                >
-                  {t("wishlist.sightings.viewListing")}
-                </a>
+                <p className="mt-1 text-sm">
+                  <MarketplaceLink url={sighting.url}>
+                    {t("wishlist.sightings.viewListing")}
+                  </MarketplaceLink>
+                </p>
               )}
 
               <div className="mt-2 flex flex-wrap gap-2 text-xs text-gray-500">
