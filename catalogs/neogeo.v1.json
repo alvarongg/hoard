@@ -1,0 +1,4228 @@
+{
+  "catalog": {
+    "brand": "SNK",
+    "components": [
+      {
+        "default": true,
+        "key": "cartridge",
+        "name_en": "Cartridge",
+        "name_es": "Cartucho",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "tray",
+        "name_en": "Tray / inner protector",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "protective_sleeve",
+        "name_en": "Protective sleeve / bag",
+        "name_es": "Funda / bolsa",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Juegos de Neo Geo AES/MVS (Wikipedia)",
+    "id": "neogeo",
+    "kind": "videogame",
+    "media": "cartridge",
+    "name": "SNK Neo Geo AES / MVS",
+    "platform": "Neo Geo AES / MVS",
+    "source_name": "Wikipedia (lists of games)",
+    "source_type": "wikipedia",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "neogeo",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Neo Geo AES / MVS"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5e/3_Count_Bout_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-04-23",
+        "mvs_release": "1993-03-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-04-23",
+          "MVS": "1993-03-25"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:3countbout",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/3_Count_Bout_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "b366ef38-0196-5c64-b826-e4fc471eaf97",
+      "release_date": "1993-03-25",
+      "release_year": 1993,
+      "title": "3 Count Bout"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Aero_Fighters_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-08-26",
+        "mvs_release": "1994-07-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-08-26",
+          "MVS": "1994-07-18"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Video System",
+      "external_id": "wikipedia:neogeo:aerofighters2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Aero_Fighters_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d7c3d505-ca64-54a6-8224-ea71bf52441b",
+      "release_date": "1994-07-18",
+      "release_year": 1994,
+      "title": "Aero Fighters 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/19/Aero_Fighters_3_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-11-17",
+        "mvs_release": "1995-10-12",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-11-17",
+          "MVS": "1995-10-12"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Video System",
+      "external_id": "wikipedia:neogeo:aerofighters3",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/19/Aero_Fighters_3_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Video System",
+      "region": null,
+      "related_items_group": "095c5baa-3a91-52b8-8c78-7ab70db813d6",
+      "release_date": "1995-10-12",
+      "release_year": 1995,
+      "title": "Aero Fighters 3"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Aggressors_of_Dark_Kombat_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-08-26",
+        "mvs_release": "1994-07-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-08-26",
+          "MVS": "1994-07-26"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:aggressorsofdarkkombat",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Aggressors_of_Dark_Kombat_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "a4f65273-a03e-5892-8e5c-fa3f76fc1a77",
+      "release_date": "1994-07-26",
+      "release_year": 1994,
+      "title": "Aggressors of Dark Kombat"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Alpha_Mission_II_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1991-03-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1991-03-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:alphamissionii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Alpha_Mission_II_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "3dc2862a-c170-5720-b61c-a0ba2ab26117",
+      "release_date": "1991-03-25",
+      "release_year": 1991,
+      "title": "Alpha Mission II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Andro_Dunos_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-07-17",
+        "mvs_release": "1992-06-15",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-07-17",
+          "MVS": "1992-06-15"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:androdunos",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Andro_Dunos_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "33b3d9fc-efc7-56c1-bd90-4a5d8654d994",
+      "release_date": "1992-06-15",
+      "release_year": 1992,
+      "title": "Andro Dunos"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Art_of_Fighting_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-12-11",
+        "mvs_release": "1992-09-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-12-11",
+          "MVS": "1992-09-24"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:artoffighting",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Art_of_Fighting_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "dd58f8ae-37ac-5bde-bf49-fd6487105ee6",
+      "release_date": "1992-09-24",
+      "release_year": 1992,
+      "title": "Art of Fighting"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/40/Art_of_Fighting_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-03-11",
+        "mvs_release": "1994-02-03",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-03-11",
+          "MVS": "1994-02-03"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:artoffighting2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/40/Art_of_Fighting_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "ce6fb9f6-81b8-5466-8b74-47e5306bc85d",
+      "release_date": "1994-02-03",
+      "release_year": 1994,
+      "title": "Art of Fighting 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Art_of_Fighting_3_-_The_Path_of_the_Warrior_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-04-26",
+        "mvs_release": "1996-03-12",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-04-26",
+          "MVS": "1996-03-12"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:artoffighting3thepathofthewarrior",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Art_of_Fighting_3_-_The_Path_of_the_Warrior_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "4f98e46c-2ec6-5c22-9b1c-4425713a264f",
+      "release_date": "1996-03-12",
+      "release_year": 1996,
+      "title": "Art of Fighting 3: The Path of the Warrior"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1991-12-20",
+        "mvs_release": "1991-12-13",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-12-20",
+          "MVS": "1991-12-13"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Monolith",
+      "external_id": "wikipedia:neogeo:bakatonosamamahjongmanyuki",
+      "images": [],
+      "publisher": "Monolith",
+      "region": null,
+      "related_items_group": "bd5124dd-e8c5-5c7d-9fd0-ace60519c86d",
+      "release_date": "1991-12-13",
+      "release_year": 1991,
+      "title": "Bakatono-sama Mahjong Manyūki"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "2000",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "2000"
+        },
+        "release_year": 2000,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:bangbead",
+      "images": [],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "c969cebb-c252-5a91-a8cd-062b6c4f85e6",
+      "release_date": null,
+      "release_year": 2000,
+      "title": "Bang Bead"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Baseball_Stars_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-04-28",
+        "mvs_release": "1992-04-15",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-04-28",
+          "MVS": "1992-04-15"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:baseballstars2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Baseball_Stars_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d69fcf94-9a83-5810-9a0b-502f435f7514",
+      "release_date": "1992-04-15",
+      "release_year": 1992,
+      "title": "Baseball Stars 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/89/Baseball_Stars_Professional_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-04-26"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:baseballstarsprofessional",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Baseball_Stars_Professional_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "497955f9-25fb-55bb-8e91-8e2837f69d47",
+      "release_date": "1990-04-26",
+      "release_year": 1990,
+      "title": "Baseball Stars Professional"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "1998-12-08",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1998-12-08"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:battleflipshot",
+      "images": [],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "528add5a-d080-520d-94be-c3aba1cddc38",
+      "release_date": "1998-12-08",
+      "release_year": 1998,
+      "title": "Battle Flip Shot"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Blazing_Star_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-02-26",
+        "mvs_release": "1998-01-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-02-26",
+          "MVS": "1998-01-19"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "Yumekobo",
+      "external_id": "wikipedia:neogeo:blazingstar",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Blazing_Star_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Yumekobo",
+      "region": null,
+      "related_items_group": "a4dba72d-0ed6-518d-ab02-0ce91f781c2e",
+      "release_date": "1998-01-19",
+      "release_year": 1998,
+      "title": "Blazing Star"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Blue%27s_Journey_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-12-31",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-12-31"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:bluesjourney",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Blue%27s_Journey_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "9292042e-1691-5b7c-bfda-068414549293",
+      "release_date": "1990-12-31",
+      "release_year": 1990,
+      "title": "Blue's Journey"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/dc/BombermanPanicBomber_frontcover.png",
+      "custom_fields": {
+        "mvs_release": "1995-01-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1995-01-18"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "8ing, Hudson Soft",
+      "external_id": "wikipedia:neogeo:bombermanpanicbomber",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/BombermanPanicBomber_frontcover.png"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "0b7ebf5c-5300-5c6b-918b-9f54ae177bdd",
+      "release_date": "1995-01-18",
+      "release_year": 1995,
+      "title": "Bomberman: Panic Bomber"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Breakers_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1997-03-21",
+        "mvs_release": "1996-12-17",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1997-03-21",
+          "MVS": "1996-12-17"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:breakers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Breakers_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "2489ada1-5fba-560b-8074-4c8c540659ca",
+      "release_date": "1996-12-17",
+      "release_year": 1996,
+      "title": "Breakers"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "1998-07-03",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1998-07-03"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:breakersrevenge",
+      "images": [],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "9e6703b5-1d07-5252-91db-87b693e6ca3c",
+      "release_date": "1998-07-03",
+      "release_year": 1998,
+      "title": "Breakers Revenge"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/64/Burning_Fight_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-08-09",
+        "mvs_release": "1991-05-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-08-09",
+          "MVS": "1991-05-20"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:burningfight",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/64/Burning_Fight_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "bce379b7-cd3c-5453-8fdf-07a4da1d35ee",
+      "release_date": "1991-05-20",
+      "release_year": 1991,
+      "title": "Burning Fight"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "1999-05-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1999-05-27"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:captaintomaday",
+      "images": [],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "be7ab5dd-0681-5d82-a6ea-87cb2dec1406",
+      "release_date": "1999-05-27",
+      "release_year": 1999,
+      "title": "Captain Tomaday"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1996-01-26",
+        "mvs_release": "1995-11-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-01-26",
+          "MVS": "1995-11-27"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Be Top",
+      "external_id": "wikipedia:neogeo:chibimarukochanmarukodeluxequiz",
+      "images": [],
+      "publisher": "SNK, Takara",
+      "region": null,
+      "related_items_group": "45be635c-e2dd-5c61-9f14-d260129975de",
+      "release_date": "1995-11-27",
+      "release_year": 1995,
+      "title": "Chibi Maruko-chan: Maruko Deluxe Quiz"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Crossed_Swords_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-10-01",
+        "mvs_release": "1991-07-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-10-01",
+          "MVS": "1991-07-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:crossedswords",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Crossed_Swords_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "bd4b61b2-4b82-5dd3-b4df-acd890130e75",
+      "release_date": "1991-07-25",
+      "release_year": 1991,
+      "title": "Crossed Swords"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Cyber-Lip_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-11-07",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-11-07"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:cyberlip",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Cyber-Lip_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d8979115-e86d-551d-9d4a-cbcd9d8a6631",
+      "release_date": "1990-11-07",
+      "release_year": 1990,
+      "title": "Cyber-Lip"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/64/Double_Dragon_%28Double_Dragon_%2795%29_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-03-31",
+        "mvs_release": "1995-03-03",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-03-31",
+          "MVS": "1995-03-03"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Technōs Japan",
+      "external_id": "wikipedia:neogeo:doubledragon",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/64/Double_Dragon_%28Double_Dragon_%2795%29_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Technōs Japan",
+      "region": null,
+      "related_items_group": "bdeb6ac4-565e-5aea-af8f-fbc3aee1de76",
+      "release_date": "1995-03-03",
+      "release_year": 1995,
+      "title": "Double Dragon"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Eight_Man_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-11-20",
+        "mvs_release": "1991-06-07",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-11-20",
+          "MVS": "1991-06-07"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Pallas, SNK",
+      "external_id": "wikipedia:neogeo:eightman",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Eight_Man_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "de607748-7395-54b0-acf3-a898ec7e0e11",
+      "release_date": "1991-06-07",
+      "release_year": 1991,
+      "title": "Eight Man"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/27/Far_East_of_Eden_-_Kabuki_Klash_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-07-28",
+        "mvs_release": "1995-06-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-07-28",
+          "MVS": "1995-06-20"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Racjin, Red Entertainment",
+      "external_id": "wikipedia:neogeo:fareastofedenkabukiklash",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Far_East_of_Eden_-_Kabuki_Klash_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Hudson Soft",
+      "region": null,
+      "related_items_group": "75150b6f-d58a-5297-ad16-7c88764cbf4f",
+      "release_date": "1995-06-20",
+      "release_year": 1995,
+      "title": "Far East of Eden: Kabuki Klash"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/30/Fatal_Fury_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-03-05",
+        "mvs_release": "1992-12-10",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-03-05",
+          "MVS": "1992-12-10"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:fatalfury2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/30/Fatal_Fury_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "a1ceb0ca-b4a4-5c85-821e-ea18be35ae33",
+      "release_date": "1992-12-10",
+      "release_year": 1992,
+      "title": "Fatal Fury 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Fatal_Fury_3_-_Road_to_the_Final_Victory_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-04-21",
+        "mvs_release": "1995-03-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-04-21",
+          "MVS": "1995-03-27"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:fatalfury3roadtothefinalvictory",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Fatal_Fury_3_-_Road_to_the_Final_Victory_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "70170225-941a-5660-847e-6bc89d02dc0a",
+      "release_date": "1995-03-27",
+      "release_year": 1995,
+      "title": "Fatal Fury 3: Road to the Final Victory"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Fatal_Fury_Special_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-12-22",
+        "mvs_release": "1993-09-16",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-12-22",
+          "MVS": "1993-09-16"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:fatalfuryspecial",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Fatal_Fury_Special_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e0eb673f-dc86-53d8-a2c1-900486f982ca",
+      "release_date": "1993-09-16",
+      "release_year": 1993,
+      "title": "Fatal Fury Special"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Fatal_Fury_-_King_of_Fighters_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-12-20",
+        "mvs_release": "1991-11-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-12-20",
+          "MVS": "1991-11-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:fatalfurykingoffighters",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Fatal_Fury_-_King_of_Fighters_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "0c20c8f8-f526-51ae-8abe-c7076ce3e595",
+      "release_date": "1991-11-25",
+      "release_year": 1991,
+      "title": "Fatal Fury: King of Fighters"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/76/Fight_Fever_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1994-06-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-06-28"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Viccom, SNK",
+      "external_id": "wikipedia:neogeo:fightfever",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Fight_Fever_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Viccom",
+      "region": null,
+      "related_items_group": "6e8e0aeb-9deb-59cf-b186-4f2ee5dd36eb",
+      "release_date": "1994-06-28",
+      "release_year": 1994,
+      "title": "Fight Fever"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Football_Frenzy_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-02-21",
+        "mvs_release": "1992-01-31",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-02-21",
+          "MVS": "1992-01-31"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:footballfrenzy",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Football_Frenzy_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "16870595-bd24-56d4-bf26-08cfb3711220",
+      "release_date": "1992-01-31",
+      "release_year": 1992,
+      "title": "Football Frenzy"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Galaxy_Fight_-_Universal_Warriors_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-02-25",
+        "mvs_release": "1995-01-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-02-25",
+          "MVS": "1995-01-24"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Sunsoft",
+      "external_id": "wikipedia:neogeo:galaxyfightuniversalwarriors",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Galaxy_Fight_-_Universal_Warriors_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Sunsoft",
+      "region": null,
+      "related_items_group": "ba4a9b16-6b10-5f77-b26b-a5cd3f715684",
+      "release_date": "1995-01-24",
+      "release_year": 1995,
+      "title": "Galaxy Fight: Universal Warriors"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Ganryu_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1999",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1999"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:ganryu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Ganryu_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "7edccc31-bc04-54be-8dc8-77ee5d8b8a81",
+      "release_date": null,
+      "release_year": 1999,
+      "title": "Ganryu"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Garou_-_Mark_of_the_Wolves_arcade_flyer.png",
+      "custom_fields": {
+        "aes_release": "2000-02-25",
+        "mvs_release": "1999-11-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2000-02-25",
+          "MVS": "1999-11-26"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:garoumarkofthewolves",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Garou_-_Mark_of_the_Wolves_arcade_flyer.png"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "1ecadec4-585b-5342-9793-7a930fcb807d",
+      "release_date": "1999-11-26",
+      "release_year": 1999,
+      "title": "Garou: Mark of the Wolves"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Ghost_Pilots_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1991-01-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1991-01-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:ghostpilots",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Ghost_Pilots_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "5d6599a5-f490-568f-a583-49517cf5403b",
+      "release_date": "1991-01-25",
+      "release_year": 1991,
+      "title": "Ghost Pilots"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Goal%21_Goal%21_Goal%21_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1995",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1995"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:goalgoalgoal",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Goal%21_Goal%21_Goal%21_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Visco",
+      "region": null,
+      "related_items_group": "a29a2c33-368a-5870-885f-b3a3b22ee862",
+      "release_date": null,
+      "release_year": 1995,
+      "title": "Goal! Goal! Goal!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/51/Gururin_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1994-05-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-05-25"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Face",
+      "external_id": "wikipedia:neogeo:gururin",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Gururin_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Face",
+      "region": null,
+      "related_items_group": "d272512b-6b4f-51d4-b388-6c6584a98e60",
+      "release_date": "1994-05-25",
+      "release_year": 1994,
+      "title": "Gururin"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "1994-06-29",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-06-29"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Aicom",
+      "external_id": "wikipedia:neogeo:janshindensetsuquestofjongmaster",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "c80f48c2-7572-52b4-9940-52ba0a4d0712",
+      "release_date": "1994-06-29",
+      "release_year": 1994,
+      "title": "Janshin Densetsu: Quest of Jongmaster"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/22/Karnov%27s_Revenge_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-04-28",
+        "mvs_release": "1994-03-17",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-04-28",
+          "MVS": "1994-03-17"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:karnovsrevenge",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Karnov%27s_Revenge_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "d7482dcf-5648-55cb-8f49-3b43dae899ee",
+      "release_date": "1994-03-17",
+      "release_year": 1994,
+      "title": "Karnov's Revenge"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e2/King_of_the_Monsters_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1991-02-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1991-02-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingofthemonsters",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/King_of_the_Monsters_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d893bd77-ff89-54d2-817d-79b4f1c7a430",
+      "release_date": "1991-02-25",
+      "release_year": 1991,
+      "title": "King of the Monsters"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f4/King_of_the_Monsters_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-06-01",
+        "mvs_release": "1992-05-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-06-01",
+          "MVS": "1992-05-25"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingofthemonsters2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/King_of_the_Monsters_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "f234e166-ee93-5220-8e15-4e1eee667603",
+      "release_date": "1992-05-25",
+      "release_year": 1992,
+      "title": "King of the Monsters 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Kizuna_Encounter_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1996-11-08",
+        "mvs_release": "1996-09-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-11-08",
+          "MVS": "1996-09-20"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kizunaencounter",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Kizuna_Encounter_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "b81bab5c-8841-5e99-8f1f-a290a3323e44",
+      "release_date": "1996-09-20",
+      "release_year": 1996,
+      "title": "Kizuna Encounter"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Last_Resort_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-04-24",
+        "mvs_release": "1992-03-23",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-04-24",
+          "MVS": "1992-03-23"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:lastresort",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Last_Resort_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "4f1b0949-ece0-555c-a989-ac5e109b4b09",
+      "release_date": "1992-03-23",
+      "release_year": 1992,
+      "title": "Last Resort"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/39/League_Bowling_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-12-10",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-12-10"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:leaguebowling",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/39/League_Bowling_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "a1ed143c-3613-5355-85fb-d555b9c8f7de",
+      "release_date": "1990-12-10",
+      "release_year": 1990,
+      "title": "League Bowling"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Legend_of_Success_Joe_flyer.png",
+      "custom_fields": {
+        "aes_release": "1991-08-30",
+        "mvs_release": "1991",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-08-30",
+          "MVS": "1991"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Wave",
+      "external_id": "wikipedia:neogeo:legendofsuccessjoe",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Legend_of_Success_Joe_flyer.png"
+        }
+      ],
+      "publisher": "SNK, Wave",
+      "region": null,
+      "related_items_group": "7ec4ad19-6b89-51bc-84be-f3d3751b7a6a",
+      "release_date": "1991-08-30",
+      "release_year": 1991,
+      "title": "Legend of Success Joe"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/55/Magical_Drop_II_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-04-19",
+        "mvs_release": "1996-03-21",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-04-19",
+          "MVS": "1996-03-21"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:magicaldropii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/55/Magical_Drop_II_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "370776ee-9219-5f27-ab66-3cab75d5b0aa",
+      "release_date": "1996-03-21",
+      "release_year": 1996,
+      "title": "Magical Drop II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/23/Magical_Drop_III_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1997-04-25",
+        "mvs_release": "1997-02-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1997-04-25",
+          "MVS": "1997-02-25"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:magicaldropiii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/23/Magical_Drop_III_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "dfde4a36-a5c6-5954-80f4-9b4f73d3e9e5",
+      "release_date": "1997-02-25",
+      "release_year": 1997,
+      "title": "Magical Drop III"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/51/Magician_Lord_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-04-26"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:magicianlord",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Magician_Lord_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "7cc2beee-b672-5e6c-b5a6-2fe0806dbfc7",
+      "release_date": "1990-04-26",
+      "release_year": 1990,
+      "title": "Magician Lord"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-04-26"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:mahjongkyoretsudennishinihonhen",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "3030cdaa-763b-54dd-9943-0a0dc6954c01",
+      "release_date": "1990-04-26",
+      "release_year": 1990,
+      "title": "Mahjong-kyō Retsuden: Nishi Nihon Hen"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Master_of_Syougi_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1995-10-13",
+        "mvs_release": "1995-09-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-10-13",
+          "MVS": "1995-09-28"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK, SNK",
+      "external_id": "wikipedia:neogeo:masterofsyougi",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Master_of_Syougi_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "2f8b3500-ff4f-5d13-a54c-8c462e4805a2",
+      "release_date": "1995-09-28",
+      "release_year": 1995,
+      "title": "Master of Syougi"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/00/Matrimelee_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2003-05-29",
+        "mvs_release": "2003-03-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2003-05-29",
+          "MVS": "2003-03-20"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "Noise Factory",
+      "external_id": "wikipedia:neogeo:matrimelee",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/00/Matrimelee_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Playmore, Sun Amusement",
+      "region": null,
+      "related_items_group": "c3641274-5273-5c48-8165-46552be595f7",
+      "release_date": "2003-03-20",
+      "release_year": 2003,
+      "title": "Matrimelee"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Metal_Slug_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-05-24",
+        "mvs_release": "1996-04-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-05-24",
+          "MVS": "1996-04-19"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Nazca Corporation",
+      "external_id": "wikipedia:neogeo:metalslug",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Metal_Slug_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e1e53929-9942-5d52-b080-d59664f0ee8f",
+      "release_date": "1996-04-19",
+      "release_year": 1996,
+      "title": "Metal Slug"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/4f/Metal_Slug_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-04-02",
+        "mvs_release": "1998-02-23",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-04-02",
+          "MVS": "1998-02-23"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:metalslug2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/4f/Metal_Slug_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "3a8dca4c-8a04-509f-a753-2435ad623c8c",
+      "release_date": "1998-02-23",
+      "release_year": 1998,
+      "title": "Metal Slug 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/50/Metal_Slug_3_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2000-06-01",
+        "mvs_release": "2000-03-23",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2000-06-01",
+          "MVS": "2000-03-23"
+        },
+        "release_year": 2000,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:metalslug3",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/50/Metal_Slug_3_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "23ab6f5a-70a6-5694-9cbe-2e45b3b9fc2d",
+      "release_date": "2000-03-23",
+      "release_year": 2000,
+      "title": "Metal Slug 3"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Metal_Slug_4_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2002-06-13",
+        "mvs_release": "2002-03-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2002-06-13",
+          "MVS": "2002-03-27"
+        },
+        "release_year": 2002,
+        "source": "Wikipedia"
+      },
+      "developer": "MEGA, Noise Factory",
+      "external_id": "wikipedia:neogeo:metalslug4",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Metal_Slug_4_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Playmore, Sun Amusement, BrezzaSoft",
+      "region": null,
+      "related_items_group": "bf1a9c7f-e3dd-5e0c-8378-ac5b83b9385f",
+      "release_date": "2002-03-27",
+      "release_year": 2002,
+      "title": "Metal Slug 4"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/15/Metal_Slug_5_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2004-02-19",
+        "mvs_release": "2003-11-13",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2004-02-19",
+          "MVS": "2003-11-13"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK Playmore",
+      "external_id": "wikipedia:neogeo:metalslug5",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/15/Metal_Slug_5_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK Playmore",
+      "region": null,
+      "related_items_group": "7c0df0cf-bb19-5932-a005-17d23ef4b442",
+      "release_date": "2003-11-13",
+      "release_year": 2003,
+      "title": "Metal Slug 5"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1999-05-27",
+        "mvs_release": "1999-03-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1999-05-27",
+          "MVS": "1999-03-19"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:metalslugx",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "c800364d-49a7-5599-a019-71fd5b8b85dc",
+      "release_date": "1999-03-19",
+      "release_year": 1999,
+      "title": "Metal Slug X"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1991-07-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1991-07-25"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Monolith",
+      "external_id": "wikipedia:neogeo:minasannookagesamadesudaisugorokutaikai",
+      "images": [],
+      "publisher": "SNK, Monolith",
+      "region": null,
+      "related_items_group": "edfc1c06-64bb-5228-a8c7-6773897e4c89",
+      "release_date": "1991-07-01",
+      "release_year": 1991,
+      "title": "Mina-san no Okage-sama Desu! Dai Sugoroku Taikai"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Money_Puzzle_Exchanger_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1997-01-17",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997-01-17"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Face",
+      "external_id": "wikipedia:neogeo:moneypuzzleexchanger",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Money_Puzzle_Exchanger_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Face",
+      "region": null,
+      "related_items_group": "c880ad4e-c6bb-56dd-9564-2071dc8ff8e6",
+      "release_date": "1997-01-17",
+      "release_year": 1997,
+      "title": "Money Puzzle Exchanger"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Mutation_Nation_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-04-17",
+        "mvs_release": "1992-03-16",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-04-17",
+          "MVS": "1992-03-16"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:mutationnation",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Mutation_Nation_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "b7500e9e-16ae-5cdc-a3e1-d62fda09a7cc",
+      "release_date": "1992-03-16",
+      "release_year": 1992,
+      "title": "Mutation Nation"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/82/NAM-1975_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-04-26"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:nam1975",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/82/NAM-1975_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "4c6d38cf-87a5-5ca5-8ffd-46eac74300cc",
+      "release_date": "1990-04-26",
+      "release_year": 1990,
+      "title": "NAM-1975"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Neo_Bomberman_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1997-05-01",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997-05-01"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Hudson Soft",
+      "external_id": "wikipedia:neogeo:neobomberman",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Neo_Bomberman_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Hudson Soft",
+      "region": null,
+      "related_items_group": "e83e6724-6f78-5ea2-8292-ef07f6ebf174",
+      "release_date": "1997-05-01",
+      "release_year": 1997,
+      "title": "Neo Bomberman"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Neo_Drift_Out_-_New_Technology_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1996-03-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1996-03-28"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:neodriftoutnewtechnology",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Neo_Drift_Out_-_New_Technology_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "01aaab68-82bb-5694-a4a3-ddf8f224baf5",
+      "release_date": "1996-03-28",
+      "release_year": 1996,
+      "title": "Neo Drift Out: New Technology"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Neo_Geo_Cup_%2798_-_The_Road_to_the_Victory_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-07-30",
+        "mvs_release": "1998-05-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-07-30",
+          "MVS": "1998-05-28"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:neogeocup98theroadtothevictory",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Neo_Geo_Cup_%2798_-_The_Road_to_the_Victory_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "4fa7eae2-8f78-5721-8c33-09b45e51acfa",
+      "release_date": "1998-05-28",
+      "release_year": 1998,
+      "title": "Neo Geo Cup '98: The Road to the Victory"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Mr_do_arcade.png",
+      "custom_fields": {
+        "mvs_release": "1997-06-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997-06-26"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:neomrdo",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Mr_do_arcade.png"
+        }
+      ],
+      "publisher": "Visco",
+      "region": null,
+      "related_items_group": "257b20c6-9a87-5fd9-9f63-e0f3c2b2f7a6",
+      "release_date": "1997-06-26",
+      "release_year": 1997,
+      "title": "Neo Mr. Do!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/81/Neo_Turf_Masters_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-03-01",
+        "mvs_release": "1996-01-29",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-03-01",
+          "MVS": "1996-01-29"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Nazca Corporation",
+      "external_id": "wikipedia:neogeo:neoturfmasters",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Neo_Turf_Masters_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "bcf1bc6a-2d6b-57e9-9a15-a1bebe3af759",
+      "release_date": "1996-01-29",
+      "release_year": 1996,
+      "title": "Neo Turf Masters"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/40/Nightmare_in_the_Dark_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "2000-01-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "2000-01-27"
+        },
+        "release_year": 2000,
+        "source": "Wikipedia"
+      },
+      "developer": "AM Factory, Paon",
+      "external_id": "wikipedia:neogeo:nightmareinthedark",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/40/Nightmare_in_the_Dark_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Eleven, Gavaking",
+      "region": null,
+      "related_items_group": "7520c54b-d65c-5cf3-a636-31d1171c5d0e",
+      "release_date": "2000-01-27",
+      "release_year": 2000,
+      "title": "Nightmare in the Dark"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Ninja_Combat_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-07-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-07-24"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:ninjacombat",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Ninja_Combat_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "92da1fa0-2167-5e3d-bc10-b97f42c319d6",
+      "release_date": "1990-07-24",
+      "release_year": 1990,
+      "title": "Ninja Combat"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Ninja_Commando_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-05-29",
+        "mvs_release": "1992-04-30",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-05-29",
+          "MVS": "1992-04-30"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:ninjacommando",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Ninja_Commando_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "34570539-804e-5bf3-bbb9-b657a2428540",
+      "release_date": "1992-04-30",
+      "release_year": 1992,
+      "title": "Ninja Commando"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Ninja_Master%27s_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1996-06-28",
+        "mvs_release": "1996-05-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-06-28",
+          "MVS": "1996-05-27"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK, SNK",
+      "external_id": "wikipedia:neogeo:ninjamastershaoninpocho",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Ninja_Master%27s_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "3652f6dc-e490-5c78-94a9-11379b9f4f54",
+      "release_date": "1996-05-27",
+      "release_year": 1996,
+      "title": "Ninja Master's: Haō Ninpō Chō"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Over_Top_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1996-05-24",
+        "mvs_release": "1996-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-05-24",
+          "MVS": "1996-04-26"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:overtop",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Over_Top_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "a24a94c4-6ea4-57e8-a409-406a778c1ab6",
+      "release_date": "1996-04-26",
+      "release_year": 1996,
+      "title": "Over Top"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Pleasure_Goal_Arcade_Flyer.png",
+      "custom_fields": {
+        "mvs_release": "1996-07-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1996-07-19"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus",
+      "external_id": "wikipedia:neogeo:pleasuregoal5on5minisoccer",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Pleasure_Goal_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK, Saurus",
+      "region": null,
+      "related_items_group": "fedd7675-97a5-5c10-94cb-28231b3db47e",
+      "release_date": "1996-07-19",
+      "release_year": 1996,
+      "title": "Pleasure Goal: 5 on 5 Mini Soccer"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Pochi_and_Nyaa_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "2003-12-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "2003-12-24"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "Aiky, Taito",
+      "external_id": "wikipedia:neogeo:pochiandnyaa",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Pochi_and_Nyaa_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Taito",
+      "region": null,
+      "related_items_group": "8310ef02-6493-5902-a4c1-8cc069930943",
+      "release_date": "2003-12-24",
+      "release_year": 2003,
+      "title": "Pochi and Nyaa"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Pop%27n_Bounce_Arcade_Flyer.png",
+      "custom_fields": {
+        "mvs_release": "1997",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Video System",
+      "external_id": "wikipedia:neogeo:popnbounce",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Pop%27n_Bounce_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "Video System, Visco",
+      "region": null,
+      "related_items_group": "117b9b25-9955-5f86-8d76-58821262bc19",
+      "release_date": null,
+      "release_year": 1997,
+      "title": "Pop'n Bounce"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Power_Spikes_II_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1994-10-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-10-19"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Video System",
+      "external_id": "wikipedia:neogeo:powerspikesii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Power_Spikes_II_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Taito, Video System",
+      "region": null,
+      "related_items_group": "db162340-e581-553e-bfe7-c7d79d1a5ef4",
+      "release_date": "1994-10-19",
+      "release_year": 1994,
+      "title": "Power Spikes II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Prehistoric_Isle_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1999-09-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1999-09-27"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus, Yumekobo",
+      "external_id": "wikipedia:neogeo:prehistoricisle2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Prehistoric_Isle_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "eecf486e-bce1-5e37-80b6-9d17c23111b1",
+      "release_date": "1999-09-27",
+      "release_year": 1999,
+      "title": "Prehistoric Isle 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Pulstar_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-09-29",
+        "mvs_release": "1995-08-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-09-29",
+          "MVS": "1995-08-28"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Aicom",
+      "external_id": "wikipedia:neogeo:pulstar",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Pulstar_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "a03551eb-8887-5f71-b753-75ef2f5ab836",
+      "release_date": "1995-08-28",
+      "release_year": 1995,
+      "title": "Pulstar"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Puzzle_Bobble_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1994-12-21",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-12-21"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Taito",
+      "external_id": "wikipedia:neogeo:puzzlebobble",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Puzzle_Bobble_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Taito",
+      "region": null,
+      "related_items_group": "cd945f8d-f30b-50ea-8717-0c8c57bd7eab",
+      "release_date": "1994-12-21",
+      "release_year": 1994,
+      "title": "Puzzle Bobble"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/85/Puzzle_Bobble_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1999",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1999"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "Ukiyotei",
+      "external_id": "wikipedia:neogeo:puzzlebobble2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Puzzle_Bobble_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "41c05ff9-c445-569d-b5a2-844c7f6e38b6",
+      "release_date": null,
+      "release_year": 1999,
+      "title": "Puzzle Bobble 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Puzzle_de_Pon%21_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1995-11-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1995-11-28"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:puzzledepon",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Puzzle_de_Pon%21_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "23a5f2ce-0690-53d3-834a-8351895bf9a0",
+      "release_date": "1995-11-28",
+      "release_year": 1995,
+      "title": "Puzzle de Pon!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Puzzle_de_Pon%21_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1997",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Visco",
+      "external_id": "wikipedia:neogeo:puzzledeponr",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Puzzle_de_Pon%21_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Visco",
+      "region": null,
+      "related_items_group": "ebc95037-f5d7-5073-bcb4-4ef67e1f6cc0",
+      "release_date": null,
+      "release_year": 1997,
+      "title": "Puzzle de Pon! R"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Puzzled_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-11-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-11-20"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:puzzled",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Puzzled_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "656d9c16-305e-5f68-9446-fb6bfb28e328",
+      "release_date": "1990-11-20",
+      "release_year": 1990,
+      "title": "Puzzled"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1991-08-30",
+        "mvs_release": "1991",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-08-30",
+          "MVS": "1991"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:quizdaisosasenthelastcountdown",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d4bddb4e-c479-5ff6-80f5-c7343a817556",
+      "release_date": "1991-08-30",
+      "release_year": 1991,
+      "title": "Quiz Daisōsasen: The Last Count Down"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1995-03-10",
+        "mvs_release": "1995-02-01",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-03-10",
+          "MVS": "1995-02-01"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus, SNK",
+      "external_id": "wikipedia:neogeo:quizkingoffighters",
+      "images": [],
+      "publisher": "SNK, Saurus",
+      "region": null,
+      "related_items_group": "67bad724-91f9-5b24-b14e-ef6c18fd1b2d",
+      "release_date": "1995-02-01",
+      "release_year": 1995,
+      "title": "Quiz King of Fighters"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "aes_release": "1992-04-24",
+        "mvs_release": "1992",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-04-24",
+          "MVS": "1992"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:quizmeitanteineoandgeoquizdaisosasenpart2",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "df05e45b-101f-51e5-83aa-582ade24e3ed",
+      "release_date": "1992-04-24",
+      "release_year": 1992,
+      "title": "Quiz Meitantei Neo & Geo: Quiz Daisōsasen Part 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/93/Rage_of_the_Dragons_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2002-09-26",
+        "mvs_release": "2002-06-06",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2002-09-26",
+          "MVS": "2002-06-06"
+        },
+        "release_year": 2002,
+        "source": "Wikipedia"
+      },
+      "developer": "Evoga Entertainment, Noise Factory",
+      "external_id": "wikipedia:neogeo:rageofthedragons",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/93/Rage_of_the_Dragons_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Playmore, BrezzaSoft",
+      "region": null,
+      "related_items_group": "c3ee8846-2967-5ac0-a840-e4b9f7afd7af",
+      "release_date": "2002-06-06",
+      "release_year": 2002,
+      "title": "Rage of the Dragons"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Ragnagard_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-07-26",
+        "mvs_release": "1996-06-13",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-07-26",
+          "MVS": "1996-06-13"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus, System Vision",
+      "external_id": "wikipedia:neogeo:ragnagard",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Ragnagard_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Saurus",
+      "region": null,
+      "related_items_group": "4c6f6261-5a7b-53b8-980d-eb6bebe87d8f",
+      "release_date": "1996-06-13",
+      "release_year": 1996,
+      "title": "Ragnagard"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Real_Bout_Fatal_Fury_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-01-26",
+        "mvs_release": "1995-12-21",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-01-26",
+          "MVS": "1995-12-21"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:realboutfatalfury",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Real_Bout_Fatal_Fury_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "6fca82a3-2a8f-5f89-adfa-77458940a1bc",
+      "release_date": "1995-12-21",
+      "release_year": 1995,
+      "title": "Real Bout Fatal Fury"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/Real_Bout_Fatal_Fury_2_-_The_Newcomers_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-04-29",
+        "mvs_release": "1998-03-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-04-29",
+          "MVS": "1998-03-20"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:realboutfatalfury2thenewcomers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/Real_Bout_Fatal_Fury_2_-_The_Newcomers_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e404d1b4-f30a-5a19-bafe-2c84a6bc7c57",
+      "release_date": "1998-03-20",
+      "release_year": 1998,
+      "title": "Real Bout Fatal Fury 2: The Newcomers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Real_Bout_Fatal_Fury_Special_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1997-02-28",
+        "mvs_release": "1997-01-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1997-02-28",
+          "MVS": "1997-01-28"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:realboutfatalfuryspecial",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Real_Bout_Fatal_Fury_Special_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "796a76a8-d0ce-51c8-a0f5-7dc727431eaa",
+      "release_date": "1997-01-28",
+      "release_year": 1997,
+      "title": "Real Bout Fatal Fury Special"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Riding_Hero_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-07-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-07-24"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:ridinghero",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Riding_Hero_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "59fc7da9-866f-5f16-ac5b-5c0c667097f9",
+      "release_date": "1990-07-24",
+      "release_year": 1990,
+      "title": "Riding Hero"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Robo_Army_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-12-20",
+        "mvs_release": "1991-10-30",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-12-20",
+          "MVS": "1991-10-30"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:roboarmy",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Robo_Army_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "57bda9cb-dff6-51a9-9be7-3e658ca2c1c1",
+      "release_date": "1991-10-30",
+      "release_year": 1991,
+      "title": "Robo Army"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Samurai_Shodown_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-08-11",
+        "mvs_release": "1993-07-07",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-08-11",
+          "MVS": "1993-07-07"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:samuraishodown",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Samurai_Shodown_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "55c44d95-6bed-5382-8aac-53bd3d6e9330",
+      "release_date": "1993-07-07",
+      "release_year": 1993,
+      "title": "Samurai Shodown"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e8/Samurai_Shodown_II_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-12-02",
+        "mvs_release": "1994-10-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-12-02",
+          "MVS": "1994-10-28"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:samuraishodownii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e8/Samurai_Shodown_II_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "63988282-2cae-5eec-b96a-7e120b2bd155",
+      "release_date": "1994-10-28",
+      "release_year": 1994,
+      "title": "Samurai Shodown II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/70/Samurai_Shodown_III_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-12-01",
+        "mvs_release": "1995-11-15",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-12-01",
+          "MVS": "1995-11-15"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:samuraishodowniiibladesofblood",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/70/Samurai_Shodown_III_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "bda66b4e-79d8-579e-8975-69759d091e38",
+      "release_date": "1995-11-15",
+      "release_year": 1995,
+      "title": "Samurai Shodown III: Blades of Blood"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Samurai_Shodown_IV_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-11-29",
+        "mvs_release": "1996-10-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-11-29",
+          "MVS": "1996-10-25"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:samuraishodownivamakusasrevenge",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Samurai_Shodown_IV_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "110c16c4-c34d-5a1c-8030-ec9d6cccdee8",
+      "release_date": "1996-10-25",
+      "release_year": 1996,
+      "title": "Samurai Shodown IV: Amakusa's Revenge"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Samurai_Shodown_V_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2003-12-11",
+        "mvs_release": "2003-10-10",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2003-12-11",
+          "MVS": "2003-10-10"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "Yuki Enterprise",
+      "external_id": "wikipedia:neogeo:samuraishodownv",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Samurai_Shodown_V_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK Playmore",
+      "region": null,
+      "related_items_group": "bf29661c-b6ac-5d22-81b7-9567c40bfe80",
+      "release_date": "2003-10-10",
+      "release_year": 2003,
+      "title": "Samurai Shodown V"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/77/Samurai_Shodown_V_Special_arcade_flyer.png",
+      "custom_fields": {
+        "aes_release": "2004-07-15",
+        "mvs_release": "2004-04-22",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2004-07-15",
+          "MVS": "2004-04-22"
+        },
+        "release_year": 2004,
+        "source": "Wikipedia"
+      },
+      "developer": "Yuki Enterprise",
+      "external_id": "wikipedia:neogeo:samuraishodownvspecial",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/77/Samurai_Shodown_V_Special_arcade_flyer.png"
+        }
+      ],
+      "publisher": "SNK Playmore",
+      "region": null,
+      "related_items_group": "38e1c983-e1d4-5f8f-91ce-a33ade550c51",
+      "release_date": "2004-04-22",
+      "release_year": 2004,
+      "title": "Samurai Shodown V Special"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/02/Savage_Reign_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-05-26",
+        "mvs_release": "1995-04-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-05-26",
+          "MVS": "1995-04-25"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:savagereign",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/02/Savage_Reign_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "9c986069-98a3-58bc-9b5e-81a9c7d1510e",
+      "release_date": "1995-04-25",
+      "release_year": 1995,
+      "title": "Savage Reign"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3a/Sengoku_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1991-02-12",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1991-02-12"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:sengoku",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3a/Sengoku_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "1f5d9398-3690-5ade-83bf-50651b7fc776",
+      "release_date": "1991-02-12",
+      "release_year": 1991,
+      "title": "Sengoku"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/63/Sengoku_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-04-09",
+        "mvs_release": "1993-02-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-04-09",
+          "MVS": "1993-02-18"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:sengoku2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Sengoku_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "5ef1e2f7-632f-5eb2-82a8-be9e633060ea",
+      "release_date": "1993-02-18",
+      "release_year": 1993,
+      "title": "Sengoku 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/40/Sengoku_3_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2001-10-25",
+        "mvs_release": "2001-07-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2001-10-25",
+          "MVS": "2001-07-18"
+        },
+        "release_year": 2001,
+        "source": "Wikipedia"
+      },
+      "developer": "Noise Factory",
+      "external_id": "wikipedia:neogeo:sengoku3",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/40/Sengoku_3_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "c1e53f3c-7fcc-5a29-a6a6-94df04da96ea",
+      "release_date": "2001-07-18",
+      "release_year": 2001,
+      "title": "Sengoku 3"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Shock_Troopers_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1997-11-11",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997-11-11"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus",
+      "external_id": "wikipedia:neogeo:shocktroopers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Shock_Troopers_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "06a742d6-e641-5ea2-9ea6-82863fb6b307",
+      "release_date": "1997-11-11",
+      "release_year": 1997,
+      "title": "Shock Troopers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Shock_Troopers_-_2nd_Squad_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1999-06-24",
+        "mvs_release": "1998-11-06",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1999-06-24",
+          "MVS": "1998-11-06"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus",
+      "external_id": "wikipedia:neogeo:shocktroopers2ndsquad",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Shock_Troopers_-_2nd_Squad_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "30acc669-3540-5747-9cbb-799d188e85c2",
+      "release_date": "1998-11-06",
+      "release_year": 1998,
+      "title": "Shock Troopers: 2nd Squad"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/30/SNK_vs._Capcom_-_SVC_Chaos_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2003-11-13",
+        "mvs_release": "2003-07-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2003-11-13",
+          "MVS": "2003-07-24"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK Playmore",
+      "external_id": "wikipedia:neogeo:snkvscapcomsvcchaos",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/30/SNK_vs._Capcom_-_SVC_Chaos_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK Playmore",
+      "region": null,
+      "related_items_group": "edc61180-c335-5054-90ad-9ecdc80596cc",
+      "release_date": "2003-07-24",
+      "release_year": 2003,
+      "title": "SNK vs. Capcom: SVC Chaos"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Soccer_Brawl_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-03-13",
+        "mvs_release": "1992-02-14",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-03-13",
+          "MVS": "1992-02-14"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:soccerbrawl",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Soccer_Brawl_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "f05dcf8e-6294-5f7b-94f6-b2ec40a4639d",
+      "release_date": "1992-02-14",
+      "release_year": 1992,
+      "title": "Soccer Brawl"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/63/Spinmaster_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-02-18",
+        "mvs_release": "1993-12-16",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-02-18",
+          "MVS": "1993-12-16"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:spinmaster",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Spinmaster_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "f5094dec-ec55-5a01-a3b9-e58b498d436a",
+      "release_date": "1993-12-16",
+      "release_year": 1993,
+      "title": "Spinmaster"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Stakes_Winner_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1995-10-27",
+        "mvs_release": "1995-09-27",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-10-27",
+          "MVS": "1995-09-27"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus",
+      "external_id": "wikipedia:neogeo:stakeswinner",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Stakes_Winner_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK, Saurus",
+      "region": null,
+      "related_items_group": "581a2df9-2988-5802-ab66-3ae75e2700ce",
+      "release_date": "1995-09-27",
+      "release_year": 1995,
+      "title": "Stakes Winner"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Stakes_Winner_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-12-13",
+        "mvs_release": "1996-09-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-12-13",
+          "MVS": "1996-09-24"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus",
+      "external_id": "wikipedia:neogeo:stakeswinner2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Stakes_Winner_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "caeeac81-efa7-5822-b4c4-160b7861b938",
+      "release_date": "1996-09-24",
+      "release_year": 1996,
+      "title": "Stakes Winner 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Street_Slam_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-12-09",
+        "mvs_release": "1994-12-08",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-12-09",
+          "MVS": "1994-12-08"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:streetslam",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Street_Slam_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "ae1abf7b-b222-53b8-90b2-a739f1bf9b46",
+      "release_date": "1994-12-08",
+      "release_year": 1994,
+      "title": "Street Slam"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Strikers_1945_Plus_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1999-12-24",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1999-12-24"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "Psikyo",
+      "external_id": "wikipedia:neogeo:strikers1945plus",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Strikers_1945_Plus_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Psikyo",
+      "region": null,
+      "related_items_group": "ce888bf1-9334-5471-a569-671389ab86c7",
+      "release_date": "1999-12-24",
+      "release_year": 1999,
+      "title": "Strikers 1945 Plus"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ef/Super_Baseball_2020_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-10-25",
+        "mvs_release": "1991-09-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-10-25",
+          "MVS": "1991-09-20"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Pallas, SNK",
+      "external_id": "wikipedia:neogeo:superbaseball2020",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ef/Super_Baseball_2020_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "8378b943-14ce-51e4-9765-c1e5a9006a54",
+      "release_date": "1991-09-20",
+      "release_year": 1991,
+      "title": "Super Baseball 2020"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Super_Dodge_Ball_%28Neo_Geo_cover%29.jpg",
+      "custom_fields": {
+        "mvs_release": "1996",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1996"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Technōs Japan",
+      "external_id": "wikipedia:neogeo:superdodgeball",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Super_Dodge_Ball_%28Neo_Geo_cover%29.jpg"
+        }
+      ],
+      "publisher": "SNK, Technōs Japan",
+      "region": null,
+      "related_items_group": "12f70146-5c11-5f45-b73c-bd86ff2ca332",
+      "release_date": null,
+      "release_year": 1996,
+      "title": "Super Dodge Ball"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Super_Sidekicks_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-02-19",
+        "mvs_release": "1992-12-14",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-02-19",
+          "MVS": "1992-12-14"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:supersidekicks",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Super_Sidekicks_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "96b21a22-0d1f-58d3-945c-39a84633559e",
+      "release_date": "1992-12-14",
+      "release_year": 1992,
+      "title": "Super Sidekicks"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6f/Super_Sidekicks_2_-_The_World_Championship_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-05-27",
+        "mvs_release": "1994-04-19",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-05-27",
+          "MVS": "1994-04-19"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:supersidekicks2theworldchampionship",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6f/Super_Sidekicks_2_-_The_World_Championship_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "70effacb-3083-5a5e-a7f5-393c736bcd37",
+      "release_date": "1994-04-19",
+      "release_year": 1994,
+      "title": "Super Sidekicks 2: The World Championship"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Super_Sidekicks_3_-_The_Next_Glory_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-04-07",
+        "mvs_release": "1995-03-07",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-04-07",
+          "MVS": "1995-03-07"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:supersidekicks3thenextglory",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Super_Sidekicks_3_-_The_Next_Glory_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "87565059-6d7c-55c3-a71f-bc0b4d40818e",
+      "release_date": "1995-03-07",
+      "release_year": 1995,
+      "title": "Super Sidekicks 3: The Next Glory"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Tecmo_World_Soccer_%2796_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1996",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1996"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Tecmo",
+      "external_id": "wikipedia:neogeo:tecmoworldsoccer96",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Tecmo_World_Soccer_%2796_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Tecmo",
+      "region": null,
+      "related_items_group": "8d012c14-4a08-50a2-90ac-213a58ae74fb",
+      "release_date": null,
+      "release_year": 1996,
+      "title": "Tecmo World Soccer '96"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "mvs_release": "1997-08-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1997-08-25"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "Saurus, SNK",
+      "external_id": "wikipedia:neogeo:irritatingmaze",
+      "images": [],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "bf8f09bd-d012-5c81-a7c2-76c092f34018",
+      "release_date": "1997-08-25",
+      "release_year": 1997,
+      "title": "The Irritating Maze"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_King_of_Fighters_%2794_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-10-01",
+        "mvs_release": "1994-08-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-10-01",
+          "MVS": "1994-08-25"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters94",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_King_of_Fighters_%2794_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "d6ff339f-c883-5c35-b023-a0ffcf6b327e",
+      "release_date": "1994-08-25",
+      "release_year": 1994,
+      "title": "The King of Fighters '94"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/28/The_King_of_Fighters_%2795_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-09-01",
+        "mvs_release": "1995-07-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-09-01",
+          "MVS": "1995-07-25"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters95",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/28/The_King_of_Fighters_%2795_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "24ae7223-9064-5660-80a0-7b25b806d3a4",
+      "release_date": "1995-07-25",
+      "release_year": 1995,
+      "title": "The King of Fighters '95"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ef/The_King_of_Fighters_%2796_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-09-27",
+        "mvs_release": "1996-07-30",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-09-27",
+          "MVS": "1996-07-30"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters96",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ef/The_King_of_Fighters_%2796_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "30b4f42f-5415-579c-a4d7-4dc852de6889",
+      "release_date": "1996-07-30",
+      "release_year": 1996,
+      "title": "The King of Fighters '96"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/23/The_King_of_Fighters_%2797_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1997-09-25",
+        "mvs_release": "1997-07-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1997-09-25",
+          "MVS": "1997-07-28"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters97",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/23/The_King_of_Fighters_%2797_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "5dea058e-6dcd-5ea2-a159-d87a93866c49",
+      "release_date": "1997-07-28",
+      "release_year": 1997,
+      "title": "The King of Fighters '97"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/18/The_King_of_Fighters_%2798_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-09-23",
+        "mvs_release": "1998-07-23",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-09-23",
+          "MVS": "1998-07-23"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters98theslugfest",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/18/The_King_of_Fighters_%2798_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "fe3b3c9e-8dcf-5f4e-b896-cbe8617e76d0",
+      "release_date": "1998-07-23",
+      "release_year": 1998,
+      "title": "The King of Fighters '98: The Slugfest"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9f/The_King_of_Fighters_%2799_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1999-09-23",
+        "mvs_release": "1999-07-22",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1999-09-23",
+          "MVS": "1999-07-22"
+        },
+        "release_year": 1999,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters99millenniumbattle",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/The_King_of_Fighters_%2799_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "b4253543-70ce-52f6-bf03-f45b66a81d9f",
+      "release_date": "1999-07-22",
+      "release_year": 1999,
+      "title": "The King of Fighters '99: Millennium Battle"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/24/The_King_of_Fighters_2000_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2000-12-21",
+        "mvs_release": "2000-07-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2000-12-21",
+          "MVS": "2000-07-26"
+        },
+        "release_year": 2000,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:kingoffighters2000",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/24/The_King_of_Fighters_2000_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "b6d3fade-9d3a-565a-9718-b08108f94ec7",
+      "release_date": "2000-07-26",
+      "release_year": 2000,
+      "title": "The King of Fighters 2000"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ea/The_King_of_Fighters_2001_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2002-03-14",
+        "mvs_release": "2001-11-15",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2002-03-14",
+          "MVS": "2001-11-15"
+        },
+        "release_year": 2001,
+        "source": "Wikipedia"
+      },
+      "developer": "Eolith, BrezzaSoft",
+      "external_id": "wikipedia:neogeo:kingoffighters2001",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/The_King_of_Fighters_2001_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Playmore, Sun Amusement",
+      "region": null,
+      "related_items_group": "138e06be-1f8e-5ad6-b7ef-f8a8c16e8f4c",
+      "release_date": "2001-11-15",
+      "release_year": 2001,
+      "title": "The King of Fighters 2001"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3b/The_King_of_Fighters_2002_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2002-12-19",
+        "mvs_release": "2002-10-10",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2002-12-19",
+          "MVS": "2002-10-10"
+        },
+        "release_year": 2002,
+        "source": "Wikipedia"
+      },
+      "developer": "Eolith, Playmore",
+      "external_id": "wikipedia:neogeo:kingoffighters2002challengetoultimatebattle",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/The_King_of_Fighters_2002_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Playmore, Eolith",
+      "region": null,
+      "related_items_group": "62cfea8f-a933-5b9b-87d3-20606beb47ff",
+      "release_date": "2002-10-10",
+      "release_year": 2002,
+      "title": "The King of Fighters 2002: Challenge to Ultimate Battle"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/09/The_King_of_Fighters_2003_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "2004-03-18",
+        "mvs_release": "2003-12-12",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "2004-03-18",
+          "MVS": "2003-12-12"
+        },
+        "release_year": 2003,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK NeoGeo",
+      "external_id": "wikipedia:neogeo:kingoffighters2003",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/09/The_King_of_Fighters_2003_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK Playmore",
+      "region": null,
+      "related_items_group": "e67fe4a5-8d2b-551e-8196-d46200dab0fb",
+      "release_date": "2003-12-12",
+      "release_year": 2003,
+      "title": "The King of Fighters 2003"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Last_Blade_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1998-01-29",
+        "mvs_release": "1997-12-05",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1998-01-29",
+          "MVS": "1997-12-05"
+        },
+        "release_year": 1997,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:lastblade",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Last_Blade_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "6cef8787-9236-5671-864c-169ca4bebe98",
+      "release_date": "1997-12-05",
+      "release_year": 1997,
+      "title": "The Last Blade"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/77/The_Last_Blade_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1999-01-28",
+        "mvs_release": "1998-11-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1999-01-28",
+          "MVS": "1998-11-25"
+        },
+        "release_year": 1998,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:lastblade2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/77/The_Last_Blade_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e844519e-3eaf-5774-ba1d-b40f0211fd70",
+      "release_date": "1998-11-25",
+      "release_year": 1998,
+      "title": "The Last Blade 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b9/The_Super_Spy_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-10-08",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-10-08"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:superspy",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/The_Super_Spy_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "3b304d44-b7df-5bf0-b914-9f53fa183ae6",
+      "release_date": "1990-10-08",
+      "release_year": 1990,
+      "title": "The Super Spy"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/The_Ultimate_11_Arcade_Flyer.png",
+      "custom_fields": {
+        "aes_release": "1996-12-20",
+        "mvs_release": "1996-10-16",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-12-20",
+          "MVS": "1996-10-16"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:ultimate11snkfootballchampionship",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f1/The_Ultimate_11_Arcade_Flyer.png"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "be5214f8-5cb4-56c9-a237-1578f54688b0",
+      "release_date": "1996-10-16",
+      "release_year": 1996,
+      "title": "The Ultimate 11: SNK Football Championship"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Thrash_Rally_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-12-20",
+        "mvs_release": "1991-11-08",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-12-20",
+          "MVS": "1991-11-08"
+        },
+        "release_year": 1991,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:thrashrally",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Thrash_Rally_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "8c35c94a-d50e-5572-9c43-782d35a447aa",
+      "release_date": "1991-11-08",
+      "release_year": 1991,
+      "title": "Thrash Rally"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Top_Hunter_-_Roddy_%26_Cathy_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-06-24",
+        "mvs_release": "1994-05-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-06-24",
+          "MVS": "1994-05-18"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:tophunterroddyandcathy",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Top_Hunter_-_Roddy_%26_Cathy_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "cb56ab0e-2bb4-5bcb-b971-c7db1667c7af",
+      "release_date": "1994-05-18",
+      "release_year": 1994,
+      "title": "Top Hunter: Roddy & Cathy"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Top_Player%27s_Golf_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1991-07-01",
+        "mvs_release": "1990-05-23",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1991-07-01",
+          "MVS": "1990-05-23"
+        },
+        "release_year": 1990,
+        "source": "Wikipedia"
+      },
+      "developer": "SNK",
+      "external_id": "wikipedia:neogeo:topplayersgolf",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Top_Player%27s_Golf_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e89f737b-a2bc-5beb-a1aa-6a7d18764ba9",
+      "release_date": "1990-05-23",
+      "release_year": 1990,
+      "title": "Top Player's Golf"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/28/Twinkle_Star_Sprites_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1997-01-31",
+        "mvs_release": "1996-11-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1997-01-31",
+          "MVS": "1996-11-25"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:twinklestarsprites",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Twinkle_Star_Sprites_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "c895f6c3-b82d-5e35-9f0b-dbcd2288f84e",
+      "release_date": "1996-11-25",
+      "release_year": 1996,
+      "title": "Twinkle Star Sprites"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Viewpoint_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-12-11",
+        "mvs_release": "1992-11-20",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-12-11",
+          "MVS": "1992-11-20"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "Aicom, Sammy",
+      "external_id": "wikipedia:neogeo:viewpoint",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Viewpoint_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Sammy",
+      "region": null,
+      "related_items_group": "161ce3bd-9e54-5427-8be4-d79153ac1641",
+      "release_date": "1992-11-20",
+      "release_year": 1992,
+      "title": "Viewpoint"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Voltage_Fighter_Gowcaizer_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-10-20",
+        "mvs_release": "1995-09-18",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-10-20",
+          "MVS": "1995-09-18"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "Technōs Japan",
+      "external_id": "wikipedia:neogeo:voltagefightergowcaizer",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Voltage_Fighter_Gowcaizer_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Technōs Japan",
+      "region": null,
+      "related_items_group": "7a8ad242-a174-5971-8504-8ec5e685794a",
+      "release_date": "1995-09-18",
+      "release_year": 1995,
+      "title": "Voltage Fighter Gowcaizer"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/6e/Waku_Waku_7_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1996-12-27",
+        "mvs_release": "1996-11-21",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1996-12-27",
+          "MVS": "1996-11-21"
+        },
+        "release_year": 1996,
+        "source": "Wikipedia"
+      },
+      "developer": "Sunsoft",
+      "external_id": "wikipedia:neogeo:wakuwaku7",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/6e/Waku_Waku_7_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Sunsoft",
+      "region": null,
+      "related_items_group": "fd035757-adff-58e2-a9cb-b078a29a9699",
+      "release_date": "1996-11-21",
+      "release_year": 1996,
+      "title": "Waku Waku 7"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/53/Windjammers_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-04-08",
+        "mvs_release": "1994-02-17",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-04-08",
+          "MVS": "1994-02-17"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "Data East",
+      "external_id": "wikipedia:neogeo:windjammers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Windjammers_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Data East",
+      "region": null,
+      "related_items_group": "60a3f7ea-7829-5161-b43a-a42f0dd945bc",
+      "release_date": "1994-02-17",
+      "release_year": 1994,
+      "title": "Windjammers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f5/World_Heroes_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1992-09-11",
+        "mvs_release": "1992-07-28",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1992-09-11",
+          "MVS": "1992-07-28"
+        },
+        "release_year": 1992,
+        "source": "Wikipedia"
+      },
+      "developer": "Alpha Denshi",
+      "external_id": "wikipedia:neogeo:worldheroes",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f5/World_Heroes_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, Alpha Denshi",
+      "region": null,
+      "related_items_group": "50416acd-cdc7-5015-808c-d3cb1f5de5c2",
+      "release_date": "1992-07-28",
+      "release_year": 1992,
+      "title": "World Heroes"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5c/World_Heroes_2_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1993-06-04",
+        "mvs_release": "1993-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1993-06-04",
+          "MVS": "1993-04-26"
+        },
+        "release_year": 1993,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:worldheroes2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/World_Heroes_2_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "a672a824-a7fe-541a-beab-9683a71d899d",
+      "release_date": "1993-04-26",
+      "release_year": 1993,
+      "title": "World Heroes 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b1/World_Heroes_2_Jet_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1994-06-10",
+        "mvs_release": "1994-04-26",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1994-06-10",
+          "MVS": "1994-04-26"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:worldheroes2jet",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/World_Heroes_2_Jet_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "247a586b-c989-5613-8b7b-c093fe161c0a",
+      "release_date": "1994-04-26",
+      "release_year": 1994,
+      "title": "World Heroes 2 Jet"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d7/World_Heroes_Perfect_arcade_flyer.jpg",
+      "custom_fields": {
+        "aes_release": "1995-06-30",
+        "mvs_release": "1995-05-25",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "AES": "1995-06-30",
+          "MVS": "1995-05-25"
+        },
+        "release_year": 1995,
+        "source": "Wikipedia"
+      },
+      "developer": "ADK",
+      "external_id": "wikipedia:neogeo:worldheroesperfect",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/World_Heroes_Perfect_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK, ADK",
+      "region": null,
+      "related_items_group": "3dc95e96-d690-588c-96bf-e9418f2ac278",
+      "release_date": "1995-05-25",
+      "release_year": 1995,
+      "title": "World Heroes Perfect"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/98/Zed_Blade_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "1994-09-13",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "1994-09-13"
+        },
+        "release_year": 1994,
+        "source": "Wikipedia"
+      },
+      "developer": "NMK",
+      "external_id": "wikipedia:neogeo:zedblade",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/98/Zed_Blade_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "80ab6792-91ca-568c-bb42-d923e319beb2",
+      "release_date": "1994-09-13",
+      "release_year": 1994,
+      "title": "Zed Blade"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/45/ZuPaPa%21_arcade_flyer.jpg",
+      "custom_fields": {
+        "mvs_release": "2001-09-01",
+        "platform": "Neo Geo AES / MVS",
+        "release_dates": {
+          "MVS": "2001-09-01"
+        },
+        "release_year": 2001,
+        "source": "Wikipedia"
+      },
+      "developer": "Face",
+      "external_id": "wikipedia:neogeo:zupapa",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/45/ZuPaPa%21_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "SNK",
+      "region": null,
+      "related_items_group": "e2a69fb3-f9c6-5cf0-8882-c1cb3606a357",
+      "release_date": "2001-09-01",
+      "release_year": 2001,
+      "title": "ZuPaPa!"
+    }
+  ],
+  "schema_version": "2.0"
+}

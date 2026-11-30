@@ -1,0 +1,5679 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "disc",
+        "name_en": "Disc",
+        "name_es": "Disco",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "case",
+        "name_en": "Case",
+        "name_es": "Estuche",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Juegos físicos de Wii U (Wikipedia)",
+    "id": "wiiu",
+    "kind": "videogame",
+    "media": "disc",
+    "name": "Nintendo Wii U",
+    "platform": "Wii U",
+    "source_name": "Wikipedia (lists of games)",
+    "source_type": "wikipedia",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "wiiu",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Wii U"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/58/007Legends.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2012-12-07",
+          "NA": "2012-12-11"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Eurocom",
+      "external_id": "wikipedia:wiiu:007legends",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/58/007Legends.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "a35dc9f9-b57f-52cb-9f83-2b50483b4fb9",
+      "release_date": "2012-12-07",
+      "release_year": 2012,
+      "title": "007 Legends"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/97/Adventure_Time_Explore_the_Dunegon_Because_I_DON%27T_KNOW.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-12-12",
+          "EU": "2013-12-13",
+          "NA": "2013-11-19"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "WayForward Technologies",
+      "external_id": "wikipedia:wiiu:adventuretimeexplorethedungeonbecauseidontknow",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/97/Adventure_Time_Explore_the_Dunegon_Because_I_DON%27T_KNOW.jpg"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "09e207d2-f4a1-5d74-af41-c5fce5f0e5b7",
+      "release_date": "2013-11-19",
+      "release_year": 2013,
+      "title": "Adventure Time: Explore the Dungeon Because I Don't Know!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c5/Adventure_Time_FaJI_WiiUboxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2015-11-06",
+          "NA": "2015-10-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicious Cycle Software",
+      "external_id": "wikipedia:wiiu:adventuretimefinnandjakeinvestigations",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/Adventure_Time_FaJI_WiiUboxart.png"
+        }
+      ],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "fe761e4f-eb2d-558c-9aa6-bd672bf455ae",
+      "release_date": "2015-10-20",
+      "release_year": 2015,
+      "title": "Adventure Time: Finn & Jake Investigations"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Angry_Birds_Star_Wars.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-10-29",
+          "NA": "2013-10-29"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Exient Entertainment",
+      "external_id": "wikipedia:wiiu:angrybirdsstarwars",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Angry_Birds_Star_Wars.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "7b794a1e-1973-5884-9cad-622bc8eed162",
+      "release_date": "2013-10-29",
+      "release_year": 2013,
+      "title": "Angry Birds Star Wars"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/18/Angry_Birds_Trilogy_3DS.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-08-16",
+          "NA": "2013-08-13"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Fun Labs",
+      "external_id": "wikipedia:wiiu:angrybirdstrilogy",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Angry_Birds_Trilogy_3DS.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "d59e990a-2ce0-5cb7-886b-cc5558b4afc2",
+      "release_date": "2013-08-13",
+      "release_year": 2013,
+      "title": "Angry Birds Trilogy"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/df/Animal_Crossing_amiibo_Festival.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-11-21",
+          "EU": "2015-11-20",
+          "JP": "2015-11-21",
+          "NA": "2015-11-13"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Planning & Development, Nintendo EPD, NDcube",
+      "external_id": "wikipedia:wiiu:animalcrossingamiibofestival",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Animal_Crossing_amiibo_Festival.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "aaf8b36a-f26f-5e25-8f37-e0be8c643892",
+      "release_date": "2015-11-13",
+      "release_year": 2015,
+      "title": "Animal Crossing: Amiibo Festival"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-07-04",
+          "EU": "2015-06-26",
+          "JP": "2015-11-12",
+          "NA": "2015-06-25"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Headstrong Games",
+      "external_id": "wikipedia:wiiu:artacademyhomestudioartacademyatelier",
+      "images": [],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "976000b3-5695-567a-8c36-49441e59a516",
+      "release_date": "2015-06-25",
+      "release_year": 2015,
+      "title": "Art Academy: Home Studio / Art Academy: Atelier"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/29/Assassin%27s_Creed_III_Game_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Montreal",
+      "external_id": "wikipedia:wiiu:assassinscreediii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Assassin%27s_Creed_III_Game_Cover.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "e621a304-c101-5bde-abc5-84c5bf868729",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Assassin's Creed III"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/28/Assassin%27s_Creed_IV_-_Black_Flag_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-21",
+          "EU": "2013-11-22",
+          "JP": "2013-11-28",
+          "NA": "2013-10-29"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Montreal",
+      "external_id": "wikipedia:wiiu:assassinscreedivblackflag",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Assassin%27s_Creed_IV_-_Black_Flag_cover.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "86aaaa6a-9fee-5c87-bfc1-a35cc115aea0",
+      "release_date": "2013-10-29",
+      "release_year": 2013,
+      "title": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Axiom_Verge_Title.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-09-01",
+          "EU": "2016-09-01",
+          "NA": "2016-09-01"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Tom Happ Games",
+      "external_id": "wikipedia:wiiu:axiomverge",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Axiom_Verge_Title.png"
+        }
+      ],
+      "publisher": "Tom Happ Games",
+      "region": "NA/PAL",
+      "related_items_group": "197c3c1e-2a65-54dc-a324-21d8dea38f81",
+      "release_date": "2016-09-01",
+      "release_year": 2016,
+      "title": "Axiom Verge"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2015-05-21",
+          "NA": "2015-05-28"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "O2 Games",
+      "external_id": "wikipedia:wiiu:bailalatino",
+      "images": [],
+      "publisher": "O2 Games",
+      "region": "NA/PAL",
+      "related_items_group": "229c66a5-118d-5c04-8ed0-f1e4dce3adc4",
+      "release_date": "2015-05-21",
+      "release_year": 2015,
+      "title": "Baila Latino"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2015-11-19",
+          "NA": "2015-11-03"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:barbieandhersisterspuppyrescue",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "aad810a7-72c1-52dc-a75a-48ee382801a3",
+      "release_date": "2015-11-03",
+      "release_year": 2015,
+      "title": "Barbie and Her Sisters: Puppy Rescue"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-11-22",
+          "NA": "2013-11-19"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:barbiedreamhouseparty",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "3c059fdf-12fe-5619-b9f7-b2d31a51d048",
+      "release_date": "2013-11-19",
+      "release_year": 2013,
+      "title": "Barbie Dreamhouse Party"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/00/Batman_Arkham_City_Game_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "WB Games Montréal",
+      "external_id": "wikipedia:wiiu:batmanarkhamcityarmorededition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/00/Batman_Arkham_City_Game_Cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "9e0710f0-3d67-513d-a5d7-0b75c716d67b",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Batman: Arkham City – Armored Edition"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Batman-Arkham-Origins-Box-Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-06",
+          "EU": "2013-11-08",
+          "JP": "2013-10-25",
+          "NA": "2013-10-25"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "WB Games Montréal",
+      "external_id": "wikipedia:wiiu:batmanarkhamorigins",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Batman-Arkham-Origins-Box-Art.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8c7d4a2b-4d6c-59fa-b599-bf9e84071297",
+      "release_date": "2013-10-25",
+      "release_year": 2013,
+      "title": "Batman: Arkham Origins"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-10-25",
+          "EU": "2014-10-24",
+          "JP": "2014-09-20",
+          "NA": "2014-10-24"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Bee Tribe",
+      "external_id": "wikipedia:wiiu:bayonetta",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8cfa72a2-4655-56b2-88fb-2a3e266d451b",
+      "release_date": "2014-09-20",
+      "release_year": 2014,
+      "title": "Bayonetta"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Bayonetta_2_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-10-25",
+          "EU": "2014-10-24",
+          "JP": "2014-09-20",
+          "NA": "2014-10-24"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "PlatinumGames",
+      "external_id": "wikipedia:wiiu:bayonetta2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Bayonetta_2_box_artwork.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "0cc8c099-2fc7-502b-abf6-9ec7beaf8e20",
+      "release_date": "2014-09-20",
+      "release_year": 2014,
+      "title": "Bayonetta 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b3/Ben10OmiverseBoxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicious Cycle Software",
+      "external_id": "wikipedia:wiiu:ben10omniverse",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/Ben10OmiverseBoxart.png"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "c84c6853-e60a-5bcd-8a04-af4bcbb1fd67",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Ben 10: Omniverse"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Ben10omiverse2gameart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-28",
+          "EU": "2013-11-22",
+          "NA": "2013-11-05"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "High Voltage Software",
+      "external_id": "wikipedia:wiiu:ben10omniverse2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Ben10omiverse2gameart.png"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "91cfc5d8-123f-5ade-8c4f-53ebc00bbe04",
+      "release_date": "2013-11-05",
+      "release_year": 2013,
+      "title": "Ben 10: Omniverse 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Brunswick_Pro_Bowling.JPG",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2016-01-21"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Alliance Digital Media",
+      "external_id": "wikipedia:wiiu:brunswickprobowling",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Brunswick_Pro_Bowling.JPG"
+        }
+      ],
+      "publisher": "Alliance Digital Media",
+      "region": "NA",
+      "related_items_group": "03db4e2b-2cb8-5a13-b1c1-88977e9180a3",
+      "release_date": "2016-01-21",
+      "release_year": 2016,
+      "title": "Brunswick Pro Bowling"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Cabela%27s_Big_Game_Hunter_Pro_Hunts_coverart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2014-03-25"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Cauldron",
+      "external_id": "wikipedia:wiiu:cabelasbiggamehunterprohunts",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Cabela%27s_Big_Game_Hunter_Pro_Hunts_coverart.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "e311c39a-7dbb-503d-85a2-9335e2b54e11",
+      "release_date": "2014-03-25",
+      "release_year": 2014,
+      "title": "Cabela's Big Game Hunter: Pro Hunts"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2c/CDH_Image_boxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2012-12-04",
+          "NA": "2012-12-04"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Cauldron",
+      "external_id": "wikipedia:wiiu:cabelasdangeroushunts2013",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/CDH_Image_boxart.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "f3530be5-6804-5bda-8808-990243e9564b",
+      "release_date": "2012-12-04",
+      "release_year": 2012,
+      "title": "Cabela's Dangerous Hunts 2013"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/05/Call_of_Duty_Black_Ops_II_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-20",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Treyarch",
+      "external_id": "wikipedia:wiiu:callofdutyblackopsii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Call_of_Duty_Black_Ops_II_box_artwork.png"
+        }
+      ],
+      "publisher": "Activision, Square Enix",
+      "region": "JP/NA/PAL",
+      "related_items_group": "40612a66-568d-5b3f-a34a-009c58ced2e2",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Call of Duty: Black Ops II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-05",
+          "EU": "2013-11-05",
+          "JP": "2013-11-14",
+          "NA": "2013-11-05"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Treyarch",
+      "external_id": "wikipedia:wiiu:callofdutyghosts",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg"
+        }
+      ],
+      "publisher": "Activision, Square Enix",
+      "region": "JP/NA/PAL",
+      "related_items_group": "6c5ebe11-e21c-5462-b269-8c638721f623",
+      "release_date": "2013-11-05",
+      "release_year": 2013,
+      "title": "Call of Duty: Ghosts"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/90/CaptainToadtreasuretracker.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-01-03",
+          "EU": "2015-01-02",
+          "JP": "2014-11-13",
+          "NA": "2014-12-05"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development#Tokyo Software Development Department, Nintendo EAD Tokyo, 1-Up Studio",
+      "external_id": "wikipedia:wiiu:captaintoadtreasuretracker",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/90/CaptainToadtreasuretracker.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d263b8a0-b101-59a9-b9ca-51e1ad80724e",
+      "release_date": "2014-11-13",
+      "release_year": 2014,
+      "title": "Captain Toad: Treasure Tracker"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Cars_3_Driven_to_Win.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2017-06-14",
+          "EU": "2017-07-14",
+          "NA": "2017-06-13"
+        },
+        "release_year": 2017,
+        "source": "Wikipedia"
+      },
+      "developer": "Avalanche Software",
+      "external_id": "wikipedia:wiiu:cars3driventowin",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Cars_3_Driven_to_Win.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "67e5b89d-193f-5139-9f29-4f33c1c81a88",
+      "release_date": "2017-06-13",
+      "release_year": 2017,
+      "title": "Cars 3: Driven to Win"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/29/Chronicles_of_Teddy.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-04-07",
+          "EU": "2016-04-08",
+          "JP": "2018-02-14",
+          "NA": "2016-03-31"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Storybird Games",
+      "external_id": "wikipedia:wiiu:chroniclesofteddyharmonyofexidus",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Chronicles_of_Teddy.jpg"
+        }
+      ],
+      "publisher": "Aksys Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "72a3bc77-c544-533a-b1e8-dcf79ba7b28b",
+      "release_date": "2016-03-31",
+      "release_year": 2016,
+      "title": "Chronicles of Teddy: Harmony of Exidus"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Cocoto_Funfair.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-12-27",
+          "EU": "2013-12-26",
+          "JP": "2014-07-02",
+          "NA": "2014-01-09"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Neko Entertainment",
+      "external_id": "wikipedia:wiiu:cocotomagiccircus2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Cocoto_Funfair.jpg"
+        }
+      ],
+      "publisher": "Bigben Interactive, Rainy Frog",
+      "region": "JP/NA/PAL",
+      "related_items_group": "46c88692-9c0c-5972-9de8-d7eb090f0e64",
+      "release_date": "2013-12-26",
+      "release_year": 2013,
+      "title": "Cocoto Magic Circus 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5c/DarksidersII.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Vigil Games",
+      "external_id": "wikipedia:wiiu:darksidersii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/DarksidersII.jpg"
+        }
+      ],
+      "publisher": "THQ",
+      "region": "NA/PAL",
+      "related_items_group": "ec6079ff-7f28-5962-bef6-8f9f994d558b",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Darksiders II"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/42/Darksiders_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2017-05-23",
+          "EU": "2017-05-23",
+          "NA": "2017-05-23"
+        },
+        "release_year": 2017,
+        "source": "Wikipedia"
+      },
+      "developer": "Kaiko",
+      "external_id": "wikipedia:wiiu:darksiderswarmasterededition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Darksiders_Cover.jpg"
+        }
+      ],
+      "publisher": "THQ Nordic",
+      "region": "NA/PAL",
+      "related_items_group": "e828f025-f4b7-54d2-8b68-3482f847dd99",
+      "release_date": "2017-05-23",
+      "release_year": 2017,
+      "title": "Darksiders: Warmastered Edition"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-24",
+          "EU": "2013-10-25",
+          "NA": "2013-10-22"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Eidos-Montréal, Straight Right, Snowed In Studios",
+      "external_id": "wikipedia:wiiu:deusexhumanrevolutiondirectorscut",
+      "images": [],
+      "publisher": "Square Enix Europe",
+      "region": "NA/PAL",
+      "related_items_group": "a28a0f33-519a-5b68-9a11-b3a2e8009d77",
+      "release_date": "2013-10-22",
+      "release_year": 2013,
+      "title": "Deus Ex: Human Revolution – Director's Cut"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5a/Devils_Third_boxart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-08-29",
+          "EU": "2015-08-28",
+          "JP": "2015-08-04",
+          "NA": "2015-12-11"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Valhalla Game Studios, Nintendo Software Planning & Development, Nintendo SPD",
+      "external_id": "wikipedia:wiiu:devilsthird",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5a/Devils_Third_boxart.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "b385f61f-407d-5f5e-a83f-a53f002e096d",
+      "release_date": "2015-08-04",
+      "release_year": 2015,
+      "title": "Devil's Third"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Disney_Infinity_%282013%29_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-08-22",
+          "EU": "2013-08-23",
+          "JP": "2013-11-28",
+          "NA": "2013-08-18"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Heavy Iron Studios",
+      "external_id": "wikipedia:wiiu:disneyinfinity",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Disney_Infinity_%282013%29_cover.jpg"
+        }
+      ],
+      "publisher": "Disney Interactive Studios, Namco Bandai Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "99b15b12-8786-52a6-b5c7-8b60532b001f",
+      "release_date": "2013-08-18",
+      "release_year": 2013,
+      "title": "Disney Infinity"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/63/Disney_Infinity_2.0_%282014%29_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-09-18",
+          "EU": "2014-09-18",
+          "NA": "2014-09-23"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Avalanche Software",
+      "external_id": "wikipedia:wiiu:disneyinfinity20",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Disney_Infinity_2.0_%282014%29_cover.jpg"
+        }
+      ],
+      "publisher": "Disney Interactive Studios",
+      "region": "NA/PAL",
+      "related_items_group": "b9e08348-0df1-5c63-8b7c-f126c50ae99d",
+      "release_date": "2014-09-18",
+      "release_year": 2014,
+      "title": "Disney Infinity 2.0"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/61/Disney_Infinity_3.0_%282015%29_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-09-03",
+          "EU": "2015-08-28",
+          "JP": "2015-11-12",
+          "NA": "2015-08-30"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Avalanche Software",
+      "external_id": "wikipedia:wiiu:disneyinfinity30",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/61/Disney_Infinity_3.0_%282015%29_cover.jpg"
+        }
+      ],
+      "publisher": "Disney Interactive Studios, Bandai Namco Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "598ab91b-ffe9-5721-870d-883e2b1eb5a8",
+      "release_date": "2015-08-28",
+      "release_year": 2015,
+      "title": "Disney Infinity 3.0"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/fb/DKC5_box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-02-22",
+          "EU": "2014-02-21",
+          "JP": "2014-02-13",
+          "NA": "2014-02-21"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Retro Studios, Monster Games",
+      "external_id": "wikipedia:wiiu:donkeykongcountrytropicalfreeze",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/DKC5_box_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "9df0fba6-6b09-5566-9848-3199492156a7",
+      "release_date": "2014-02-13",
+      "release_year": 2014,
+      "title": "Donkey Kong Country: Tropical Freeze"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2017-11-16"
+        },
+        "release_year": 2017,
+        "source": "Wikipedia"
+      },
+      "developer": "Square Enix",
+      "external_id": "wikipedia:wiiu:dragonquestx5000nennoharukanarukokyoueonline",
+      "images": [],
+      "publisher": "Square Enix",
+      "region": "JP",
+      "related_items_group": "e2ae5642-d932-536f-9501-58f1474d9038",
+      "release_date": "2017-11-16",
+      "release_year": 2017,
+      "title": "Dragon Quest X: 5000-nen no Harukanaru Kokyou e Online"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-04-30"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Square Enix",
+      "external_id": "wikipedia:wiiu:dragonquestxinishienoryuunodenshouonline",
+      "images": [],
+      "publisher": "Square Enix",
+      "region": "JP",
+      "related_items_group": "74a9c2b1-0d65-5e3c-9d23-a975a078dbef",
+      "release_date": "2015-04-30",
+      "release_year": 2015,
+      "title": "Dragon Quest X: Inishie no Ryuu no Denshou Online"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/67/Dragon_Quest_X_Box_Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-03-30"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Square Enix",
+      "external_id": "wikipedia:wiiu:dragonquestxmezameshiitsutsunoshuzokuonline",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/67/Dragon_Quest_X_Box_Art.jpg"
+        }
+      ],
+      "publisher": "Square Enix",
+      "region": "JP",
+      "related_items_group": "855a30d9-7671-5e15-9354-4eee1ec38a20",
+      "release_date": "2013-03-30",
+      "release_year": 2013,
+      "title": "Dragon Quest X: Mezameshi Itsutsu no Shuzoku Online"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-12-05"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Square Enix",
+      "external_id": "wikipedia:wiiu:dragonquestxnemureruyushatomichibikinomeiyuonline",
+      "images": [],
+      "publisher": "Square Enix",
+      "region": "JP",
+      "related_items_group": "5ee7d989-f5f8-51bd-a172-cb87fc98608f",
+      "release_date": "2013-12-05",
+      "release_year": 2013,
+      "title": "Dragon Quest X: Nemureru Yūsha to Michibiki no Meiyū Online"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/15/DuckTales_Remastered.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-08-15",
+          "EU": "2013-08-15",
+          "NA": "2013-08-13"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "WayForward Technologies",
+      "external_id": "wikipedia:wiiu:ducktalesremastered",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/15/DuckTales_Remastered.jpg"
+        }
+      ],
+      "publisher": "Capcom",
+      "region": "NA/PAL",
+      "related_items_group": "346890f9-56cf-519b-a1b6-b33f2ed4fed9",
+      "release_date": "2013-08-13",
+      "release_year": 2013,
+      "title": "DuckTales: Remastered"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Epic_Mickey_2_Boxart.PNG",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-12-13",
+          "EU": "2012-11-30",
+          "JP": "2013-09-26",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Heavy Iron Studios",
+      "external_id": "wikipedia:wiiu:epicmickey2thepoweroftwo",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Epic_Mickey_2_Boxart.PNG"
+        }
+      ],
+      "publisher": "Disney Interactive Studios, Spike Chunsoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "4b03e505-0fc9-5d1f-9751-b0030b893fd4",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Epic Mickey 2: The Power of Two"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-20",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Barcelona, Longtail Studios",
+      "external_id": "wikipedia:wiiu:espnsportsconnectionsportsconnection",
+      "images": [],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "4287c365-524c-5b2f-b9c6-ba1497d3de50",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "ESPN Sports Connection / Sports Connection"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/53/F1_Race_Stars_EU.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-01-17",
+          "EU": "2014-01-16",
+          "JP": "2013-06-27",
+          "NA": "2014-01-16"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Codemasters Birmingham",
+      "external_id": "wikipedia:wiiu:f1racestarspoweredupedition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/53/F1_Race_Stars_EU.png"
+        }
+      ],
+      "publisher": "Codemasters",
+      "region": "JP/NA/PAL",
+      "related_items_group": "4f07350f-dc20-5a81-a205-00d158b00e67",
+      "release_date": "2013-06-27",
+      "release_year": 2013,
+      "title": "F1 Race Stars: Powered Up Edition"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Family_Party_-_30_Great_Games_Obstacle_Arcade_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-20",
+          "NA": "2012-12-04"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Art Co., Ltd",
+      "external_id": "wikipedia:wiiu:familyparty30greatgamesobstaclearcade",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Family_Party_-_30_Great_Games_Obstacle_Arcade_cover_art.jpg"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "6b9409a8-c87d-5870-8197-272d6830ee3e",
+      "release_date": "2012-11-30",
+      "release_year": 2012,
+      "title": "Family Party: 30 Great Games Obstacle Arcade"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9f/FastFuriousShowdown.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-05-22",
+          "EU": "2013-05-24",
+          "NA": "2013-05-21"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Firebrand Games",
+      "external_id": "wikipedia:wiiu:fastandfuriousshowdown",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/FastFuriousShowdown.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "d412ad0d-27cc-5f1c-931e-84237d4e8581",
+      "release_date": "2013-05-21",
+      "release_year": 2013,
+      "title": "Fast & Furious: Showdown"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/96/FAST_Racing_Neo_Coverart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-12-11",
+          "EU": "2015-12-10",
+          "JP": "2015-12-22",
+          "NA": "2015-12-10"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Shin'en Multimedia",
+      "external_id": "wikipedia:wiiu:fastracingneo",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/96/FAST_Racing_Neo_Coverart.png"
+        }
+      ],
+      "publisher": "Shin'en Multimedia, Arc System Works",
+      "region": "JP/NA/PAL",
+      "related_items_group": "4183507e-b0c1-51e5-ac56-f729d3f32c76",
+      "release_date": "2015-12-10",
+      "release_year": 2015,
+      "title": "Fast Racing Neo"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/77/Project_Zero_MOBW_PAL_box.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-10-31",
+          "EU": "2015-10-30",
+          "JP": "2014-09-27",
+          "NA": "2015-10-22"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Koei Tecmo, Nintendo Software Planning & Development, Nintendo SPD",
+      "external_id": "wikipedia:wiiu:fatalframemaidenofblackwaterprojectzeromaidenofblackwater",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/77/Project_Zero_MOBW_PAL_box.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "ef95064b-12c1-58f9-8c6b-9b556e47699c",
+      "release_date": "2014-09-27",
+      "release_year": 2014,
+      "title": "Fatal Frame: Maiden of Black Water / Project Zero: Maiden of Black Water"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/51/FIFA_13_Global_Cover.jpeg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "EA Canada",
+      "external_id": "wikipedia:wiiu:fifa13",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/51/FIFA_13_Global_Cover.jpeg"
+        }
+      ],
+      "publisher": "EA Sports",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d8b54abd-a8f0-548f-bdac-9379faf587b2",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "FIFA 13"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/be/KensRage2.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-02-07",
+          "EU": "2013-02-07",
+          "JP": "2013-01-31",
+          "NA": "2013-02-07"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Koei",
+      "external_id": "wikipedia:wiiu:fistofthenorthstarkensrage2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/be/KensRage2.jpg"
+        }
+      ],
+      "publisher": "Tecmo Koei",
+      "region": "JP/NA/PAL",
+      "related_items_group": "2ec16548-6722-5cc4-b4d3-f38716411e36",
+      "release_date": "2013-01-31",
+      "release_year": 2013,
+      "title": "Fist of the North Star: Ken's Rage 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-05-15",
+          "NA": "2014-05-22"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Reward Studios",
+      "external_id": "wikipedia:wiiu:fitmusicforwiiu",
+      "images": [],
+      "publisher": "O2 Games",
+      "region": "NA/PAL",
+      "related_items_group": "d23a8bfe-6f27-5969-a4e8-e8704273f203",
+      "release_date": "2014-05-15",
+      "release_year": 2014,
+      "title": "Fit Music for Wii U"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-11-20"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Games",
+      "external_id": "wikipedia:wiiu:fujikoffujiocharactersdaishuugousfdotabataparty",
+      "images": [],
+      "publisher": "Bandai Namco Games",
+      "region": "JP",
+      "related_items_group": "c8ceb745-0c7d-512b-8208-288b012b2e12",
+      "release_date": "2014-11-20",
+      "release_year": 2014,
+      "title": "Fujiko F. Fujio Characters: Daishuugou! SF Dotabata Party!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Funky_Barn_Wii_U_North_American_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Tantalus Media",
+      "external_id": "wikipedia:wiiu:funkybarn",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Funky_Barn_Wii_U_North_American_Cover.jpg"
+        }
+      ],
+      "publisher": "505 Games",
+      "region": "NA/PAL",
+      "related_items_group": "263a7aaf-fb46-5c28-941a-89bb2227d05e",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Funky Barn"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Game_%26_Wario_box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-06-29",
+          "EU": "2013-06-28",
+          "JP": "2013-03-28",
+          "NA": "2013-06-23"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Software Planning & Development, Nintendo SPD, Intelligent Systems",
+      "external_id": "wikipedia:wiiu:gameandwario",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Game_%26_Wario_box_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8662e6cb-ca9a-563e-aa6c-e9480a91e228",
+      "release_date": "2013-03-28",
+      "release_year": 2013,
+      "title": "Game & Wario"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/11/Gane_Party_Champions_Wii_U.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Phosphor",
+      "external_id": "wikipedia:wiiu:gamepartychampions",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/11/Gane_Party_Champions_Wii_U.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "b0026324-6e07-5c48-8869-25da197025bc",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Game Party Champions"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2015-09-08"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Black Forest Games",
+      "external_id": "wikipedia:wiiu:gianasisterstwisteddreamsdirectorscut",
+      "images": [],
+      "publisher": "Alliance Digital Media",
+      "region": "NA",
+      "related_items_group": "f677f3bd-9b0e-5974-b4de-2413b44b6255",
+      "release_date": "2015-09-08",
+      "release_year": 2015,
+      "title": "Giana Sisters: Twisted Dreams Director's Cut"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2016-02-25"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "SilverStar",
+      "external_id": "wikipedia:wiiu:ginseishogikyoutendotoufuuraijin",
+      "images": [],
+      "publisher": "SilverStar",
+      "region": "JP",
+      "related_items_group": "0acbe708-329f-5e98-9e4b-a8aaf882fa6c",
+      "release_date": "2016-02-25",
+      "release_year": 2016,
+      "title": "Ginsei Shogi: Kyoutendotou Fuuraijin"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-11-27"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Grounding Inc.",
+      "external_id": "wikipedia:wiiu:gotouchitetsudougotouchikyaratonihonzenkokunotabi",
+      "images": [],
+      "publisher": "Bandai Namco Games",
+      "region": "JP",
+      "related_items_group": "fd33156e-7135-59d3-86d9-723ebe67156b",
+      "release_date": "2014-11-27",
+      "release_year": 2014,
+      "title": "Gotouchi Tetsudou: Gotouchi Kyara to Nihon Zenkoku no Tabi"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/18/GHLiveboxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-10-20",
+          "EU": "2015-10-23",
+          "NA": "2015-10-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "FreeStyleGames",
+      "external_id": "wikipedia:wiiu:guitarherolive",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/18/GHLiveboxart.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "5f22069d-ad15-5ed3-86ef-c42f6f576ae4",
+      "release_date": "2015-10-20",
+      "release_year": 2015,
+      "title": "Guitar Hero Live"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/05/Hello_kitty_character_portrait.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-11-07",
+          "EU": "2015-11-06",
+          "NA": "2014-03-21"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Scarab Entertainment",
+      "external_id": "wikipedia:wiiu:hellokittykruisers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Hello_kitty_character_portrait.png"
+        }
+      ],
+      "publisher": "Bergsala Lightweight",
+      "region": "NA/PAL",
+      "related_items_group": "d73d750d-916f-580d-a62c-2c27b57a1187",
+      "release_date": "2014-03-21",
+      "release_year": 2014,
+      "title": "Hello Kitty Kruisers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/25/HotWheelsWorldsBestDriver.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-02",
+          "EU": "2013-09-20",
+          "NA": "2013-09-17"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Firebrand Games",
+      "external_id": "wikipedia:wiiu:hotwheelsworldsbestdriver",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/25/HotWheelsWorldsBestDriver.png"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "0067831b-28d6-5ba6-94a0-24b17f6b9852",
+      "release_date": "2013-09-17",
+      "release_year": 2013,
+      "title": "Hot Wheels: World's Best Driver"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-06-12",
+          "NA": "2014-06-10"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:howtotrainyourdragon2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg"
+        }
+      ],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "d4778953-e8d8-5594-8ea6-d165497b6a2a",
+      "release_date": "2014-06-10",
+      "release_year": 2014,
+      "title": "How to Train Your Dragon 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-10-25"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Kylotonn",
+      "external_id": "wikipedia:wiiu:hunterstrophy2europa",
+      "images": [],
+      "publisher": "Neko Entertainment",
+      "region": "PAL",
+      "related_items_group": "45f77c94-38f6-57f9-a7e7-1db917dab56a",
+      "release_date": "2013-10-25",
+      "release_year": 2013,
+      "title": "Hunter's Trophy 2: Europa"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Hyrule_Warriors_NA_game_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-09-20",
+          "EU": "2014-09-19",
+          "JP": "2014-08-14",
+          "NA": "2014-09-26"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Omega Force, Team Ninja",
+      "external_id": "wikipedia:wiiu:hyrulewarriors",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Hyrule_Warriors_NA_game_cover.png"
+        }
+      ],
+      "publisher": "Koei Tecmo, Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "76e0da6b-a60a-5550-8ddb-df8baba3054e",
+      "release_date": "2014-08-14",
+      "release_year": 2014,
+      "title": "Hyrule Warriors"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-04-24",
+          "EU": "2013-04-26",
+          "JP": "2013-06-27",
+          "NA": "2013-04-16"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "NetherRealm Studios",
+      "external_id": "wikipedia:wiiu:injusticegodsamongus",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "c2b2efdf-84cb-56f3-8287-4444bfeb0e64",
+      "release_date": "2013-04-16",
+      "release_year": 2013,
+      "title": "Injustice: Gods Among Us"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2012-12-14"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Pipeworks Software",
+      "external_id": "wikipedia:wiiu:jeopardy",
+      "images": [],
+      "publisher": "THQ",
+      "region": "NA",
+      "related_items_group": "d5b91cc8-b07b-5c83-8c6a-ffbdad8148c2",
+      "release_date": "2012-12-14",
+      "release_year": 2012,
+      "title": "Jeopardy!"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-10-30",
+          "NA": "2014-08-07"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Hoplite Research, Ilusis Interactive Graphics",
+      "external_id": "wikipedia:wiiu:jetttailfin",
+      "images": [],
+      "publisher": "HR Games",
+      "region": "NA/PAL",
+      "related_items_group": "045fac88-07eb-5174-a61b-c3e5854a64ca",
+      "release_date": "2014-08-07",
+      "release_year": 2014,
+      "title": "Jett Tailfin"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/81/Just_Dance_2014_Official_NTSC_Cover_Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-01",
+          "EU": "2013-10-01",
+          "NA": "2013-10-08"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Reflections, Ubisoft Montpellier, Ubisoft Bucharest, Ubisoft Milan, Ubisoft Pune",
+      "external_id": "wikipedia:wiiu:justdance2014",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Just_Dance_2014_Official_NTSC_Cover_Art.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "dc81b8de-c26a-56b3-986b-bf61e3a7ab91",
+      "release_date": "2013-10-01",
+      "release_year": 2013,
+      "title": "Just Dance 2014"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Just_Dance_2015.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-10-23",
+          "EU": "2014-10-23",
+          "NA": "2014-10-21"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Reflections, Ubisoft Pune, Ubisoft Milan, Ubisoft Bucharest",
+      "external_id": "wikipedia:wiiu:justdance2015",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Just_Dance_2015.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "c423cf29-4ad9-5b04-b2ba-4b102523003b",
+      "release_date": "2014-10-21",
+      "release_year": 2014,
+      "title": "Just Dance 2015"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e3/JustDance2016_NAboxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-10-22",
+          "EU": "2015-10-22",
+          "NA": "2015-10-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Pune",
+      "external_id": "wikipedia:wiiu:justdance2016",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/JustDance2016_NAboxart.png"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "e4933479-655c-5f8d-8b17-d4a4b59bd675",
+      "release_date": "2015-10-20",
+      "release_year": 2015,
+      "title": "Just Dance 2016"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Just_Dance_2017.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-10-27",
+          "EU": "2016-10-27",
+          "NA": "2016-10-25"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Pune",
+      "external_id": "wikipedia:wiiu:justdance2017",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Just_Dance_2017.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "84c0bd72-8539-5083-9744-09a419fb3abc",
+      "release_date": "2016-10-25",
+      "release_year": 2016,
+      "title": "Just Dance 2017"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Just_Dance_2018_Switch_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2017-10-26",
+          "EU": "2017-10-26",
+          "NA": "2017-10-24"
+        },
+        "release_year": 2017,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Pune, Ubisoft Shanghai",
+      "external_id": "wikipedia:wiiu:justdance2018",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Just_Dance_2018_Switch_cover.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "277b19bf-9263-5e38-9d15-a62a308bfec2",
+      "release_date": "2017-10-24",
+      "release_year": 2017,
+      "title": "Just Dance 2018"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/65/Just_Dance_2019.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2018-10-25",
+          "EU": "2018-10-25",
+          "NA": "2018-10-23"
+        },
+        "release_year": 2018,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Pune, Ubisoft Shanghai",
+      "external_id": "wikipedia:wiiu:justdance2019",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/65/Just_Dance_2019.png"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "f008264e-9389-5c11-a783-84fe68a33cbe",
+      "release_date": "2018-10-23",
+      "release_year": 2018,
+      "title": "Just Dance 2019"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Just_Dance_4%2C_PS3_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Reflections, Ubisoft Bucharest, Ubisoft Pune, Ubisoft Milan",
+      "external_id": "wikipedia:wiiu:justdance4",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Just_Dance_4%2C_PS3_Cover.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "7c2fe4cf-6973-5b35-a661-97883dca3070",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Just Dance 4"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Just_Dance_Kids_2014.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-24",
+          "EU": "2013-10-25",
+          "NA": "2013-10-22"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Osaka",
+      "external_id": "wikipedia:wiiu:justdancekids2014",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Just_Dance_Kids_2014.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "d1c7bbf6-868d-53db-affd-aebc89e83a8e",
+      "release_date": "2013-10-22",
+      "release_year": 2013,
+      "title": "Just Dance Kids 2014"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Just_Dance_Wii_U_cover.jpeg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-04-03"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Reflections, Ubisoft Montpellier, Ubisoft Bucharest, Ubisoft Milan, Ubisoft Pune",
+      "external_id": "wikipedia:wiiu:justdancewiiu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Just_Dance_Wii_U_cover.jpeg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP",
+      "related_items_group": "996f4e53-d36b-561e-9139-87fd9d027516",
+      "release_date": "2014-04-03",
+      "release_year": 2014,
+      "title": "Just Dance Wii U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/61/Just_Dance_Disney_Party_2_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-10-23",
+          "EU": "2015-10-23",
+          "NA": "2015-10-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft San Francisco",
+      "external_id": "wikipedia:wiiu:justdancedisneyparty2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/61/Just_Dance_Disney_Party_2_cover.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "7d3c93c6-1c46-5347-a246-20d8a8399e1e",
+      "release_date": "2015-10-20",
+      "release_year": 2015,
+      "title": "Just Dance: Disney Party 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-06-26"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Eighting, Bandai Namco Studios",
+      "external_id": "wikipedia:wiiu:kamenriderbattridewarii",
+      "images": [],
+      "publisher": "Bandai Namco Games",
+      "region": "JP",
+      "related_items_group": "2d28fc7b-3deb-5b5b-8f76-88faba89d128",
+      "release_date": "2014-06-26",
+      "release_year": 2014,
+      "title": "Kamen Rider: Battride War II"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-12-08"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Eighting",
+      "external_id": "wikipedia:wiiu:kamenridersummonride",
+      "images": [],
+      "publisher": "Bandai Namco Games",
+      "region": "JP",
+      "related_items_group": "5ed55d97-d30e-5fdc-8eb6-159377260ff7",
+      "release_date": "2014-12-08",
+      "release_year": 2014,
+      "title": "Kamen Rider: Summonride"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/22/Kirby_and_the_rainbow_curse_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-05-09",
+          "EU": "2015-05-08",
+          "JP": "2015-01-22",
+          "NA": "2015-02-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "HAL Laboratory, Nintendo Software Planning & Development, Nintendo SPD",
+      "external_id": "wikipedia:wiiu:kirbyandtherainbowcursekirbyandtherainbowpaintbrush",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Kirby_and_the_rainbow_curse_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "dad87e24-9cce-55e6-965c-94af27311940",
+      "release_date": "2015-01-22",
+      "release_year": 2015,
+      "title": "Kirby and the Rainbow Curse / Kirby and the Rainbow Paintbrush"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e8/KungFuPanda_Showdown_of_Legendary_Legends_North_American_Cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-12-15",
+          "EU": "2015-12-15",
+          "NA": "2015-12-15"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicious Cycle Software",
+      "external_id": "wikipedia:wiiu:kungfupandashowdownoflegendarylegends",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e8/KungFuPanda_Showdown_of_Legendary_Legends_North_American_Cover.png"
+        }
+      ],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "232da321-ac17-5ec7-8a53-cd1ce3f462e4",
+      "release_date": "2015-12-15",
+      "release_year": 2015,
+      "title": "Kung Fu Panda: Showdown of Legendary Legends"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Legend_of_Kay_Coverart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-07-28",
+          "EU": "2015-07-28",
+          "NA": "2015-07-28"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Kaiko",
+      "external_id": "wikipedia:wiiu:legendofkayanniversary",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Legend_of_Kay_Coverart.png"
+        }
+      ],
+      "publisher": "Nordic Games",
+      "region": "NA/PAL",
+      "related_items_group": "d94799bb-582b-54b4-ae81-aefc3817646f",
+      "release_date": "2015-07-28",
+      "release_year": 2015,
+      "title": "Legend of Kay Anniversary"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/43/Legobatman2.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-05-24",
+          "EU": "2013-05-24",
+          "NA": "2013-05-21"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legobatman2dcsuperheroes",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Legobatman2.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "6cf5f8f7-e4a2-511d-b305-e5ff5adae4d3",
+      "release_date": "2013-05-21",
+      "release_year": 2013,
+      "title": "Lego Batman 2: DC Super Heroes"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Lego_Batman_3_-_Beyond_Gotham_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-11-26",
+          "EU": "2014-11-14",
+          "JP": "2015-04-02",
+          "NA": "2014-11-11"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legobatman3beyondgotham",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Lego_Batman_3_-_Beyond_Gotham_cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "38974949-26b9-5cae-879d-1f3d686064ca",
+      "release_date": "2014-11-11",
+      "release_year": 2014,
+      "title": "Lego Batman 3: Beyond Gotham"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5b/LegoCityUndercover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-03-28",
+          "EU": "2013-03-28",
+          "JP": "2013-07-25",
+          "NA": "2013-03-18"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "TT Fusion",
+      "external_id": "wikipedia:wiiu:legocityundercover",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/LegoCityUndercover.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d8450d05-d533-5244-881d-c53639eb80e6",
+      "release_date": "2013-03-18",
+      "release_year": 2013,
+      "title": "Lego City Undercover"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Lego_Dimensions_PS4_Box_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-09-28",
+          "EU": "2015-09-29",
+          "NA": "2015-09-27"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legodimensions",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Lego_Dimensions_PS4_Box_Cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "afa9f8f4-3eda-528e-bd9b-62dc0e86ad2c",
+      "release_date": "2015-09-27",
+      "release_year": 2015,
+      "title": "Lego Dimensions"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Lego_Jurassic_World_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-07-08",
+          "EU": "2015-07-03",
+          "JP": "2015-11-05",
+          "NA": "2015-06-12"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "TT Fusion",
+      "external_id": "wikipedia:wiiu:legojurassicworld",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Lego_Jurassic_World_cover.png"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "58df93fa-4fa0-527f-9ca5-88cd20933984",
+      "release_date": "2015-06-12",
+      "release_year": 2015,
+      "title": "Lego Jurassic World"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Lego-Marvel-cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-13",
+          "EU": "2013-11-15",
+          "JP": "2015-01-22",
+          "NA": "2013-10-22"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legomarvelsuperheroes",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Lego-Marvel-cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "cdbf9c92-6f0a-5f18-9adb-72e0423b5eea",
+      "release_date": "2013-10-22",
+      "release_year": 2013,
+      "title": "Lego Marvel Super Heroes"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/96/Lego_Marvel%27s_Avengers_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-01-30",
+          "EU": "2016-01-29",
+          "JP": "2016-01-26",
+          "NA": "2016-01-26"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legomarvelsavengers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/96/Lego_Marvel%27s_Avengers_cover_art.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "391b48de-2478-531a-9878-aa505d22ddd4",
+      "release_date": "2016-01-26",
+      "release_year": 2016,
+      "title": "Lego Marvel's Avengers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/df/LegoStarWarsTheForceAwakens.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-28",
+          "EU": "2016-06-28",
+          "JP": "2016-10-13",
+          "NA": "2016-06-28"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "TT Fusion",
+      "external_id": "wikipedia:wiiu:legostarwarstheforceawakens",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/df/LegoStarWarsTheForceAwakens.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "bbd95cdf-b1c7-5d32-b621-19891768ff6a",
+      "release_date": "2016-06-28",
+      "release_year": 2016,
+      "title": "Lego Star Wars: The Force Awakens"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/99/LegoTheHobbitVideoGameBoxart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-05-07",
+          "EU": "2014-04-11",
+          "NA": "2014-04-22"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Traveller's Tales",
+      "external_id": "wikipedia:wiiu:legothehobbit",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/99/LegoTheHobbitVideoGameBoxart.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "bcb50afd-6373-5338-b0fb-436d64ac264a",
+      "release_date": "2014-04-11",
+      "release_year": 2014,
+      "title": "Lego The Hobbit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-06-26",
+          "NA": "2014-05-29"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Reward Studios",
+      "external_id": "wikipedia:wiiu:luvmebuddieswonderland",
+      "images": [],
+      "publisher": "O2 Games",
+      "region": "NA/PAL",
+      "related_items_group": "810c454b-99c7-5c35-90a7-a64a72f3f1a3",
+      "release_date": "2014-05-29",
+      "release_year": 2014,
+      "title": "Luv Me Buddies Wonderland"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Madden_NFL_13_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "EA Tiburon",
+      "external_id": "wikipedia:wiiu:maddennfl13",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Madden_NFL_13_cover.png"
+        }
+      ],
+      "publisher": "EA Sports",
+      "region": "NA",
+      "related_items_group": "7c259fff-fdbe-5585-9d9d-8045034b746f",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Madden NFL 13"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a8/M%26s_rio_2016_wii_u_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-25",
+          "EU": "2016-06-24",
+          "JP": "2016-06-23",
+          "NA": "2016-06-24"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Sega",
+      "external_id": "wikipedia:wiiu:marioandsonicattherio2016olympicgames",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/M%26s_rio_2016_wii_u_cover_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "1c64366c-8ecb-575e-bb1b-729c157d17d3",
+      "release_date": "2016-06-23",
+      "release_year": 2016,
+      "title": "Mario & Sonic at the Rio 2016 Olympic Games"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Mario_%26_Sonic_Sochi_2014.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-09",
+          "EU": "2013-11-08",
+          "JP": "2013-12-05",
+          "NA": "2013-11-15"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Sega",
+      "external_id": "wikipedia:wiiu:marioandsonicatthesochi2014olympicwintergames",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Mario_%26_Sonic_Sochi_2014.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "a00674b7-d744-5770-878e-f1ee47e7b84b",
+      "release_date": "2013-11-08",
+      "release_year": 2013,
+      "title": "Mario & Sonic at the Sochi 2014 Olympic Winter Games"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-05-31",
+          "EU": "2014-05-30",
+          "JP": "2014-05-29",
+          "NA": "2014-05-30"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development, Nintendo EAD, Bandai Namco Studios",
+      "external_id": "wikipedia:wiiu:mariokart8",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "4cec9f26-8a80-5c0e-8132-a361baf70ded",
+      "release_date": "2014-05-29",
+      "release_year": 2014,
+      "title": "Mario Kart 8"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_10_Small_Official_Boxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-03-21",
+          "EU": "2015-03-20",
+          "JP": "2015-03-12",
+          "NA": "2015-03-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "NDcube",
+      "external_id": "wikipedia:wiiu:marioparty10",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_10_Small_Official_Boxart.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "a947abf8-4f2a-513d-8279-8bf4c63009d4",
+      "release_date": "2015-03-12",
+      "release_year": 2015,
+      "title": "Mario Party 10"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/19/Mario_Tennis_Ultra_Smash.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-11-21",
+          "EU": "2015-11-20",
+          "JP": "2016-01-28",
+          "NA": "2015-11-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Camelot Software Planning",
+      "external_id": "wikipedia:wiiu:mariotennisultrasmash",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/19/Mario_Tennis_Ultra_Smash.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8c2f0a2a-f219-57ed-9979-ac5d95d90b99",
+      "release_date": "2015-11-20",
+      "release_year": 2015,
+      "title": "Mario Tennis: Ultra Smash"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Mario_vs._Donkey_Kong_Tipping_Stars_cover_artwork.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-03-21",
+          "EU": "2015-03-20",
+          "JP": "2015-03-19",
+          "NA": "2015-03-05"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Software Technology",
+      "external_id": "wikipedia:wiiu:mariovsdonkeykongtippingstars",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Mario_vs._Donkey_Kong_Tipping_Stars_cover_artwork.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "9e004c2d-cd67-56e8-996c-2ac32ecbfbad",
+      "release_date": "2015-03-05",
+      "release_year": 2015,
+      "title": "Mario vs. Donkey Kong: Tipping Stars"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/44/Avengers_Battle_for_Earth_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-02-14",
+          "EU": "2013-01-24",
+          "NA": "2012-12-04"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Quebec",
+      "external_id": "wikipedia:wiiu:marvelavengersbattleforearth",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Avengers_Battle_for_Earth_cover_art.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "97c2a7c7-676a-5d89-b3be-6e54d1067058",
+      "release_date": "2012-12-04",
+      "release_year": 2012,
+      "title": "Marvel Avengers: Battle for Earth"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Mass_Effect_3_Game_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Straight Right",
+      "external_id": "wikipedia:wiiu:masseffect3specialedition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Mass_Effect_3_Game_Cover.jpg"
+        }
+      ],
+      "publisher": "Electronic Arts",
+      "region": "JP/NA/PAL",
+      "related_items_group": "e7053249-f56a-5f55-8cf9-0676dc757b06",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Mass Effect 3: Special Edition"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/03/Mighty_No._9_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-24",
+          "EU": "2016-06-24",
+          "JP": "2016-06-21",
+          "NA": "2016-06-21"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Level-5 Comcept, Comcept, Inti Creates",
+      "external_id": "wikipedia:wiiu:mightyno9",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/03/Mighty_No._9_cover_art.jpg"
+        }
+      ],
+      "publisher": "Deep Silver, Spike Chunsoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "837736aa-d13e-525b-887a-355efc23701f",
+      "release_date": "2016-06-21",
+      "release_year": 2016,
+      "title": "Mighty No. 9"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/04/Minecraft_Story_Mode_cover.jpeg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-12-16",
+          "EU": "2016-12-16",
+          "NA": "2016-12-13"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Telltale Games",
+      "external_id": "wikipedia:wiiu:minecraftstorymodethecompleteadventure",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/04/Minecraft_Story_Mode_cover.jpeg"
+        }
+      ],
+      "publisher": "Telltale Games",
+      "region": "NA/PAL",
+      "related_items_group": "af2ff02b-70df-58c4-bc9d-4534aadf3dd8",
+      "release_date": "2016-12-13",
+      "release_year": 2016,
+      "title": "Minecraft: Story Mode - The Complete Adventure"
+    },
+    {
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/4J_Studios.svg/500px-4J_Studios.svg.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-12-18",
+          "EU": "2015-12-17",
+          "JP": "2015-12-17",
+          "NA": "2015-12-17"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "4J Studios",
+      "external_id": "wikipedia:wiiu:minecraftwiiuedition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/4J_Studios.svg/500px-4J_Studios.svg.png"
+        }
+      ],
+      "publisher": "Mojang",
+      "region": "JP/NA/PAL",
+      "related_items_group": "7266ff0b-7ffc-51eb-86e6-b02f3ec3277a",
+      "release_date": "2015-12-17",
+      "release_year": 2015,
+      "title": "Minecraft: Wii U Edition"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-11-22",
+          "NA": "2013-10-29"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Game Machine Studios",
+      "external_id": "wikipedia:wiiu:monsterhigh13wishes",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "97a4175e-5934-5e18-addf-652bbc7595f2",
+      "release_date": "2013-10-29",
+      "release_year": 2013,
+      "title": "Monster High: 13 Wishes"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2015-11-23",
+          "NA": "2015-11-17"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:monsterhighnewghoulinschool",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "d955818f-261e-5068-a479-eec98be7c874",
+      "release_date": "2015-11-17",
+      "release_year": 2015,
+      "title": "Monster High: New Ghoul in School"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Monster_Hunter_Tri_Box_Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-03-23",
+          "EU": "2013-03-22",
+          "JP": "2012-12-08",
+          "NA": "2013-03-19"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunter3ultimate",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Monster_Hunter_Tri_Box_Art.jpg"
+        }
+      ],
+      "publisher": "Capcom",
+      "region": "JP/NA/PAL",
+      "related_items_group": "13579104-4f2e-53ce-be5b-00d596c2b736",
+      "release_date": "2012-12-08",
+      "release_year": 2012,
+      "title": "Monster Hunter 3 Ultimate"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/06/Monster_Hunter_Frontier_G_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-12-11"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Monster_Hunter_Frontier_G_cover.jpg"
+        }
+      ],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "52f541b6-b557-5799-8364-cd3f22061566",
+      "release_date": "2013-12-11",
+      "release_year": 2013,
+      "title": "Monster Hunter Frontier G"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2016-04-21"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg10",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "39542557-f72e-5fb3-8234-37486225b407",
+      "release_date": "2016-04-21",
+      "release_year": 2016,
+      "title": "Monster Hunter Frontier G10"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-07-23"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg5",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "4089412c-b4a0-59f7-b993-195d8a34b8b9",
+      "release_date": "2014-07-23",
+      "release_year": 2014,
+      "title": "Monster Hunter Frontier G5"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-11-19"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg6",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "0359c8cf-459a-599f-b6f1-1c9a3a76a22c",
+      "release_date": "2014-11-19",
+      "release_year": 2014,
+      "title": "Monster Hunter Frontier G6"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-04-15"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg7",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "73011b38-af21-51e9-90de-d856575da620",
+      "release_date": "2015-04-15",
+      "release_year": 2015,
+      "title": "Monster Hunter Frontier G7"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-07-22"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg8",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "fd200463-c2a6-566e-9250-e733ca2b8463",
+      "release_date": "2015-07-22",
+      "release_year": 2015,
+      "title": "Monster Hunter Frontier G8"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-11-18"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontierg9",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "b65ed444-acb9-52f9-ad7b-0ade25a1bca4",
+      "release_date": "2015-11-18",
+      "release_year": 2015,
+      "title": "Monster Hunter Frontier G9"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-04-23"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:monsterhunterfrontiergg",
+      "images": [],
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "cb9cbe5a-82e0-543c-a54e-6eebf81746f6",
+      "release_date": "2014-04-23",
+      "release_year": 2014,
+      "title": "Monster Hunter Frontier GG"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b9/NBA_2K13_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-12-27",
+          "EU": "2012-12-15",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Visual Concepts",
+      "external_id": "wikipedia:wiiu:nba2k13",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/NBA_2K13_Cover.jpg"
+        }
+      ],
+      "publisher": "2K Sports",
+      "region": "NA/PAL",
+      "related_items_group": "eec80c8f-69ad-5a24-a709-dadd037925a6",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "NBA 2K13"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Nfs-most-wanted-2012-gen-packart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-03-21",
+          "EU": "2013-03-22",
+          "JP": "2013-03-20",
+          "NA": "2013-03-19"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Criterion Games",
+      "external_id": "wikipedia:wiiu:needforspeedmostwantedu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Nfs-most-wanted-2012-gen-packart.jpg"
+        }
+      ],
+      "publisher": "Electronic Arts",
+      "region": "JP/NA/PAL",
+      "related_items_group": "b137a48a-d916-5417-90f8-0fc2482ff916",
+      "release_date": "2013-03-19",
+      "release_year": 2013,
+      "title": "Need for Speed: Most Wanted U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/36/NESRemixLogoIntro2.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-12-19",
+          "EU": "2013-12-18",
+          "JP": "2013-12-19",
+          "NA": "2013-12-18"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development#Tokyo Software Development Department, Nintendo EAD Tokyo, indieszero",
+      "external_id": "wikipedia:wiiu:nesremix",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/36/NESRemixLogoIntro2.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "db9eb812-b224-50e5-84c2-85d5b0ac4d3b",
+      "release_date": "2013-12-18",
+      "release_year": 2013,
+      "title": "NES Remix"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/36/NESRemixLogoIntro2.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-04-25",
+          "EU": "2014-04-25",
+          "JP": "2014-04-24",
+          "NA": "2014-04-25"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development#Tokyo Software Development Department, Nintendo EAD Tokyo, indieszero",
+      "external_id": "wikipedia:wiiu:nesremix2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/36/NESRemixLogoIntro2.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d0cc0f99-2c80-54e0-ab16-b7ca025c65f4",
+      "release_date": "2014-04-24",
+      "release_year": 2014,
+      "title": "NES Remix 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/fe/New_Super_Luigi_U.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-06-21",
+          "EU": "2013-06-20",
+          "JP": "2013-06-19",
+          "NA": "2013-06-20"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:newsuperluigiu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/fe/New_Super_Luigi_U.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "2d0167c3-81fc-5521-854b-a64fafcb9da7",
+      "release_date": "2013-06-19",
+      "release_year": 2013,
+      "title": "New Super Luigi U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:newsupermariobrosu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "bbc849b6-5acd-5b44-8f80-b3e779e7667d",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "New Super Mario Bros. U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/41/Ninja_Gaiden_3_RE_box_artwork.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-05-11",
+          "EU": "2013-01-11",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Team Ninja",
+      "external_id": "wikipedia:wiiu:ninjagaiden3razorsedge",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Ninja_Gaiden_3_RE_box_artwork.jpg"
+        }
+      ],
+      "publisher": "Nintendo, Tecmo Koei",
+      "region": "JP/NA/PAL",
+      "related_items_group": "19639839-51df-5ae5-a3a5-a295ebc54f06",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Ninja Gaiden 3: Razor's Edge"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_Land_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:nintendoland",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_Land_box_artwork.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "a3cadc9c-a8f1-5ffa-a2e9-fc9b91bc41e4",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Nintendo Land"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0f/One_Piece_Unlimited_World_RED_cover_art.jpeg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-06-26",
+          "EU": "2014-06-27",
+          "JP": "2014-06-12",
+          "NA": "2014-07-08"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Ganbarion",
+      "external_id": "wikipedia:wiiu:onepieceunlimitedworldred",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/One_Piece_Unlimited_World_RED_cover_art.jpeg"
+        }
+      ],
+      "publisher": "Bandai Namco Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "0a4ae4f9-a774-51d5-b183-fe660fda6104",
+      "release_date": "2014-06-12",
+      "release_year": 2014,
+      "title": "One Piece: Unlimited World Red"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/78/PacManandtheGhostlyAdventures2013VideoGameBoxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-03-06",
+          "EU": "2014-03-06",
+          "JP": "2014-06-25",
+          "NA": "2013-10-29"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Monkey Bar Games",
+      "external_id": "wikipedia:wiiu:pacmanandtheghostlyadventures",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/78/PacManandtheGhostlyAdventures2013VideoGameBoxart.png"
+        }
+      ],
+      "publisher": "Namco Bandai Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "ef81e2d6-efb1-55b5-a955-57d7f3122e9e",
+      "release_date": "2013-10-29",
+      "release_year": 2013,
+      "title": "Pac-Man and the Ghostly Adventures"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/74/PACMANAGA2Update.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-10-14",
+          "EU": "2014-10-14",
+          "JP": "2014-10-14",
+          "NA": "2014-10-14"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Monkey Bar Games",
+      "external_id": "wikipedia:wiiu:pacmanandtheghostlyadventures2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/74/PACMANAGA2Update.png"
+        }
+      ],
+      "publisher": "Bandai Namco Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "e5a77493-bd6d-5965-9c19-de97d544604d",
+      "release_date": "2014-10-14",
+      "release_year": 2014,
+      "title": "Pac-Man and the Ghostly Adventures 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/be/Paper_Mario_Color_Splash.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-10-08",
+          "EU": "2016-10-07",
+          "JP": "2016-10-13",
+          "NA": "2016-10-07"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Intelligent Systems",
+      "external_id": "wikipedia:wiiu:papermariocolorsplash",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Paper_Mario_Color_Splash.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "911fb714-8646-5be2-9985-4ea24acf3736",
+      "release_date": "2016-10-07",
+      "release_year": 2016,
+      "title": "Paper Mario: Color Splash"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-11-28",
+          "NA": "2014-11-18"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:penguinsofmadagascar",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "c99abd26-7440-5b47-96f6-7ef1ab84e392",
+      "release_date": "2014-11-18",
+      "release_year": 2014,
+      "title": "Penguins of Madagascar"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/13/Phineas_and_Ferb_Quest_for_Cool_Stuff_NA_game_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-03-07",
+          "NA": "2013-08-13"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Interactive",
+      "external_id": "wikipedia:wiiu:phineasandferbquestforcoolstuff",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/13/Phineas_and_Ferb_Quest_for_Cool_Stuff_NA_game_cover.jpg"
+        }
+      ],
+      "publisher": "Majesco, 505 Games",
+      "region": "NA/PAL",
+      "related_items_group": "2e5ddd3a-bd53-5e77-853f-d45218f85010",
+      "release_date": "2013-08-13",
+      "release_year": 2013,
+      "title": "Phineas and Ferb: Quest for Cool Stuff"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/53/Pikmin_3_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-07-27",
+          "EU": "2013-07-26",
+          "JP": "2013-07-13",
+          "NA": "2013-08-04"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:pikmin3",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Pikmin_3_box_artwork.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "9a8a973e-5860-50c3-b123-81c20e97c1cf",
+      "release_date": "2013-07-13",
+      "release_year": 2013,
+      "title": "Pikmin 3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-09-05",
+          "EU": "2013-08-16",
+          "NA": "2013-08-06"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Interactive",
+      "external_id": "wikipedia:wiiu:planes",
+      "images": [],
+      "publisher": "Disney Interactive Studios",
+      "region": "NA/PAL",
+      "related_items_group": "58d099f7-f434-5f86-acd3-a2d210efe7b8",
+      "release_date": "2013-08-06",
+      "release_year": 2013,
+      "title": "Planes"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2014-11-07",
+          "NA": "2014-11-04"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Game Machine Studios",
+      "external_id": "wikipedia:wiiu:planesfireandrescue",
+      "images": [],
+      "publisher": "Little Orbit",
+      "region": "NA/PAL",
+      "related_items_group": "177504f9-75a2-5a27-92c0-6ce8846325ac",
+      "release_date": "2014-11-04",
+      "release_year": 2014,
+      "title": "Planes: Fire & Rescue"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/99/PokkenTournamentBoxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-03-19",
+          "EU": "2016-03-18",
+          "JP": "2016-03-18",
+          "NA": "2016-03-18"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Studios",
+      "external_id": "wikipedia:wiiu:pokkentournament",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/99/PokkenTournamentBoxart.png"
+        }
+      ],
+      "publisher": "The Pokémon Company, Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8f29eca0-242d-5e15-844a-06fa376b39c8",
+      "release_date": "2016-03-18",
+      "release_year": 2016,
+      "title": "Pokkén Tournament"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Puyo_Puyo_Tetris_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-02-06"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Sonic Team",
+      "external_id": "wikipedia:wiiu:puyopuyotetris",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Puyo_Puyo_Tetris_cover.jpg"
+        }
+      ],
+      "publisher": "Sega",
+      "region": "JP",
+      "related_items_group": "baf7c4f2-283a-5c80-8eba-e3c881ad558b",
+      "release_date": "2014-02-06",
+      "release_year": 2014,
+      "title": "Puyo Puyo Tetris"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Rabbids_Land.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2013-06-06",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris",
+      "external_id": "wikipedia:wiiu:rabbidsland",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Rabbids_Land.png"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "667140b4-e42c-59c6-953f-bd797b2e18ab",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Rabbids Land"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2012-12-04"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Fun Labs",
+      "external_id": "wikipedia:wiiu:rapalaprobassfishing",
+      "images": [],
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "875a0734-3bfa-52f6-b3a8-76394edd2663",
+      "release_date": "2012-12-04",
+      "release_year": 2012,
+      "title": "Rapala Pro Bass Fishing"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Rayman_Legends_Box_Art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-08-29",
+          "EU": "2013-08-30",
+          "JP": "2013-10-17",
+          "NA": "2013-09-03"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Montpellier",
+      "external_id": "wikipedia:wiiu:raymanlegends",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Rayman_Legends_Box_Art.jpg"
+        }
+      ],
+      "publisher": "Ubisoft, Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "8dc74273-aee1-5860-b227-5c7dedf3e3c4",
+      "release_date": "2013-08-29",
+      "release_year": 2013,
+      "title": "Rayman Legends"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f9/Resident_evil_rev._2012_Capcom.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-05-23",
+          "EU": "2013-05-24",
+          "JP": "2013-05-23",
+          "NA": "2013-05-21"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Capcom",
+      "external_id": "wikipedia:wiiu:residentevilrevelations",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f9/Resident_evil_rev._2012_Capcom.png"
+        }
+      ],
+      "publisher": "Capcom",
+      "region": "JP/NA/PAL",
+      "related_items_group": "f1efc900-1815-51a0-bfcb-813804300200",
+      "release_date": "2013-05-21",
+      "release_year": 2013,
+      "title": "Resident Evil: Revelations"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/90/Rise_of_the_Guardians_%28video_game%29_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-12-13",
+          "EU": "2012-12-14",
+          "NA": "2012-12-04"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:riseoftheguardiansthevideogame",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Rise_of_the_Guardians_%28video_game%29_cover.jpg"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "b61b96c6-54aa-5026-93db-6e5d91a33a49",
+      "release_date": "2012-12-04",
+      "release_year": 2012,
+      "title": "Rise of the Guardians: The Video Game"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/87/Rodeaboxartna.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-11-19",
+          "EU": "2015-11-13",
+          "JP": "2015-04-02",
+          "NA": "2015-11-10"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Kadokawa Games",
+      "external_id": "wikipedia:wiiu:rodeatheskysoldier",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/87/Rodeaboxartna.png"
+        }
+      ],
+      "publisher": "Kadokawa Games, NIS America",
+      "region": "JP/NA/PAL",
+      "related_items_group": "5249ced6-ba13-589b-a7c6-18f1b9059148",
+      "release_date": "2015-04-02",
+      "release_year": 2015,
+      "title": "Rodea the Sky Soldier"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/be/Sangokushi_12_design_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2012-12-13"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Koei Tecmo",
+      "external_id": "wikipedia:wiiu:romanceofthethreekingdoms12",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Sangokushi_12_design_cover.jpg"
+        }
+      ],
+      "publisher": "Koei Tecmo",
+      "region": "JP",
+      "related_items_group": "a5e66bf5-268c-5421-aa2f-4e6f2ecab97e",
+      "release_date": "2012-12-13",
+      "release_year": 2012,
+      "title": "Romance of the Three Kingdoms 12"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-09-26"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Koei Tecmo",
+      "external_id": "wikipedia:wiiu:romanceofthethreekingdoms12withpowerupkit",
+      "images": [],
+      "publisher": "Koei Tecmo",
+      "region": "JP",
+      "related_items_group": "238f681d-5c81-5d79-9520-b906da5aacbd",
+      "release_date": "2013-09-26",
+      "release_year": 2013,
+      "title": "Romance of the Three Kingdoms 12 with Power Up Kit"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/65/Runbow.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-10-23",
+          "EU": "2015-09-03",
+          "JP": "2015-11-25",
+          "NA": "2015-08-27"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "13AM Games",
+      "external_id": "wikipedia:wiiu:runbow",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/65/Runbow.jpg"
+        }
+      ],
+      "publisher": "13AM Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d19599e0-ce23-54ba-a7ae-1c34b3442e69",
+      "release_date": "2015-08-27",
+      "release_year": 2015,
+      "title": "Runbow"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-08-08"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Sega",
+      "external_id": "wikipedia:wiiu:ryugagotoku1and2hdforwiiu",
+      "images": [],
+      "publisher": "Sega",
+      "region": "JP",
+      "related_items_group": "2f53a077-316a-51b9-869f-1d9c667701da",
+      "release_date": "2013-08-08",
+      "release_year": 2013,
+      "title": "Ryū ga Gotoku 1&2 HD for Wii U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Scribblenauts_Unlimited_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2013-12-06",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "5th Cell",
+      "external_id": "wikipedia:wiiu:scribblenautsunlimited",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Scribblenauts_Unlimited_cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment, Nintendo",
+      "region": "NA/PAL",
+      "related_items_group": "bb11fc12-689b-571a-aba2-f4d5ae90b708",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Scribblenauts Unlimited"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/80/ScribblenautsUnmasked.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-09-25",
+          "NA": "2013-09-24"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "5th Cell",
+      "external_id": "wikipedia:wiiu:scribblenautsunmaskedadccomicsadventure",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/80/ScribblenautsUnmasked.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "NA/PAL",
+      "related_items_group": "2ae3ccd9-42fb-53d0-8926-652726186f66",
+      "release_date": "2013-09-24",
+      "release_year": 2013,
+      "title": "Scribblenauts Unmasked: A DC Comics Adventure"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Shakedown_Hawaii_logo.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2020-08-20"
+        },
+        "release_year": 2020,
+        "source": "Wikipedia"
+      },
+      "developer": "Vblank Entertainment",
+      "external_id": "wikipedia:wiiu:shakedownhawaii",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Shakedown_Hawaii_logo.png"
+        }
+      ],
+      "publisher": "Vblank Entertainment",
+      "region": "NA",
+      "related_items_group": "e0e758a2-1516-5a00-8a80-879e01dc0536",
+      "release_date": "2020-08-20",
+      "release_year": 2020,
+      "title": "Shakedown: Hawaii"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Shantae_Half-Genie_Hero.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-12-21",
+          "EU": "2016-12-20",
+          "NA": "2016-09-30"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "WayForward, WayForward Technologies, Inti Creates",
+      "external_id": "wikipedia:wiiu:shantaehalfgeniehero",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Shantae_Half-Genie_Hero.png"
+        }
+      ],
+      "publisher": "WayForward Technologies, Xseed Games",
+      "region": "NA/PAL",
+      "related_items_group": "4aa5e9e6-2045-50e5-8add-2288ef4336ca",
+      "release_date": "2016-09-30",
+      "release_year": 2016,
+      "title": "Shantae: Half-Genie Hero"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2020-05-15"
+        },
+        "release_year": 2020,
+        "source": "Wikipedia"
+      },
+      "developer": "Astro Port",
+      "external_id": "wikipedia:wiiu:shmupcollection",
+      "images": [],
+      "publisher": "PixelHeart",
+      "region": "PAL",
+      "related_items_group": "1cf56700-5e14-5727-b2b8-ab0acc98ac24",
+      "release_date": "2020-05-15",
+      "release_year": 2020,
+      "title": "SHMUP Collection"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-11-06",
+          "EU": "2014-11-05",
+          "JP": "2016-06-30",
+          "NA": "2014-06-26"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Yacht Club Games",
+      "external_id": "wikipedia:wiiu:shovelknight",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg"
+        }
+      ],
+      "publisher": "Yacht Club Games, Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "db585150-3154-56fd-8fb5-4bd6164eb7f4",
+      "release_date": "2014-06-26",
+      "release_year": 2014,
+      "title": "Shovel Knight"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/28/Sing_Party_Covertart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-01-19",
+          "EU": "2013-01-18",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Software Planning & Development, Nintendo SPD, FreeStyleGames",
+      "external_id": "wikipedia:wiiu:singparty",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Sing_Party_Covertart.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "NA/PAL",
+      "related_items_group": "730b4193-3461-5b80-a8b3-2358707ebd3f",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Sing Party"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Skylanders_Giants_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicarious Visions",
+      "external_id": "wikipedia:wiiu:skylandersgiants",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Skylanders_Giants_cover.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "a1c4586f-75a6-5898-ac42-3db433a9c7d2",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Skylanders: Giants"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/45/Skylanders_Imaginators_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-10-13",
+          "EU": "2016-10-14",
+          "NA": "2016-10-16"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Toys for Bob",
+      "external_id": "wikipedia:wiiu:skylandersimaginators",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Skylanders_Imaginators_cover_art.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "1ff71a73-d83e-5b9e-a367-3261d5e57252",
+      "release_date": "2016-10-13",
+      "release_year": 2016,
+      "title": "Skylanders: Imaginators"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Skylanders-spyros-adventure-cover-okladka.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-07-12"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Toys for Bob",
+      "external_id": "wikipedia:wiiu:skylandersspyrosadventure",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Skylanders-spyros-adventure-cover-okladka.jpg"
+        }
+      ],
+      "publisher": "Square Enix",
+      "region": "JP",
+      "related_items_group": "a0b98586-ab7b-54fb-9fec-4118fd1541a8",
+      "release_date": "2013-07-12",
+      "release_year": 2013,
+      "title": "Skylanders: Spyro's Adventure"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Skylanders_SuperChargers_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-09-24",
+          "EU": "2015-09-25",
+          "NA": "2015-09-20"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicarious Visions, Beenox",
+      "external_id": "wikipedia:wiiu:skylanderssuperchargers",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Skylanders_SuperChargers_cover_art.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "1920397f-bb72-533b-a15f-57eb521ccdf9",
+      "release_date": "2015-09-20",
+      "release_year": 2015,
+      "title": "Skylanders: SuperChargers"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/77/Skylanders_Swap_Force.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-16",
+          "EU": "2013-10-18",
+          "NA": "2013-10-13"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Vicarious Visions, Beenox",
+      "external_id": "wikipedia:wiiu:skylandersswapforce",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/77/Skylanders_Swap_Force.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "ad71c5ea-a00f-5368-8dfb-1af8725b4a5e",
+      "release_date": "2013-10-13",
+      "release_year": 2013,
+      "title": "Skylanders: Swap Force"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Skylanders_Trap_Team_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-10-02",
+          "EU": "2014-10-10",
+          "NA": "2014-10-05"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Toys for Bob, Beenox",
+      "external_id": "wikipedia:wiiu:skylanderstrapteam",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Skylanders_Trap_Team_cover_art.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "82ebd163-1bef-5988-aded-e531f1be5d87",
+      "release_date": "2014-10-02",
+      "release_year": 2014,
+      "title": "Skylanders: Trap Team"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Sniper_Elite_V2_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-05-30",
+          "EU": "2013-05-24",
+          "JP": "2013-07-18",
+          "NA": "2013-05-21"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Rebellion Developments",
+      "external_id": "wikipedia:wiiu:sniperelitev2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Sniper_Elite_V2_cover_art.jpg"
+        }
+      ],
+      "publisher": "505 Games, Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "428d5db5-be49-59d5-9810-4904cc0a7e5f",
+      "release_date": "2013-05-21",
+      "release_year": 2013,
+      "title": "Sniper Elite V2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/8/89/Sonic_%26_All-Stars_Racing_Transformed_box_artwork.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2014-05-15",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Sumo Digital",
+      "external_id": "wikipedia:wiiu:sonicandallstarsracingtransformed",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Sonic_%26_All-Stars_Racing_Transformed_box_artwork.png"
+        }
+      ],
+      "publisher": "Sega",
+      "region": "JP/NA/PAL",
+      "related_items_group": "a1e6144f-7690-520f-af95-0fc65b368e26",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Sonic & All-Stars Racing Transformed"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Sonicboomwiiu.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-11-29",
+          "EU": "2014-11-21",
+          "JP": "2014-12-18",
+          "NA": "2014-11-11"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Big Red Button",
+      "external_id": "wikipedia:wiiu:sonicboomriseoflyric",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Sonicboomwiiu.jpg"
+        }
+      ],
+      "publisher": "Sega",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d942d380-b3f7-511a-b344-3371555c5465",
+      "release_date": "2014-11-11",
+      "release_year": 2014,
+      "title": "Sonic Boom: Rise of Lyric"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Sonic_Lost_World_Wii_U_Box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-19",
+          "EU": "2013-10-18",
+          "JP": "2013-10-24",
+          "NA": "2013-10-29"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Sonic Team",
+      "external_id": "wikipedia:wiiu:soniclostworld",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Sonic_Lost_World_Wii_U_Box_art.jpg"
+        }
+      ],
+      "publisher": "Sega",
+      "region": "JP/NA/PAL",
+      "related_items_group": "020610ec-196c-5ad9-afe4-f6ba3b6d1ac9",
+      "release_date": "2013-10-18",
+      "release_year": 2013,
+      "title": "Sonic Lost World"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/bb/Splatoon.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-05-30",
+          "EU": "2015-05-29",
+          "JP": "2015-05-28",
+          "NA": "2015-05-29"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:splatoon",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/bb/Splatoon.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "26e9c21b-7c0e-5d11-965e-6695f77a4e4a",
+      "release_date": "2015-05-28",
+      "release_year": 2015,
+      "title": "Splatoon"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/93/SpongeBob_SquarePants_Planktons_Robotic_Revenge_NA_game_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-10-11",
+          "NA": "2013-10-22"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Interactive",
+      "external_id": "wikipedia:wiiu:spongebobsquarepantsplanktonsroboticrevenge",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/93/SpongeBob_SquarePants_Planktons_Robotic_Revenge_NA_game_cover.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "4b6c23e5-bd60-5107-bcf8-35363f290ec1",
+      "release_date": "2013-10-11",
+      "release_year": 2013,
+      "title": "SpongeBob SquarePants: Plankton's Robotic Revenge"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Star_Fox_Guard_2.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-04-23",
+          "EU": "2016-04-22",
+          "JP": "2016-04-21",
+          "NA": "2016-04-22"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Planning & Development, Nintendo EPD, PlatinumGames",
+      "external_id": "wikipedia:wiiu:starfoxguard",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Star_Fox_Guard_2.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "d380d60d-4f68-5867-93a8-cbdfb569c45d",
+      "release_date": "2016-04-21",
+      "release_year": 2016,
+      "title": "Star Fox Guard"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Star_Fox_Zero.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-04-23",
+          "EU": "2016-04-22",
+          "JP": "2016-04-21",
+          "NA": "2016-04-22"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Planning & Development, Nintendo EPD, PlatinumGames",
+      "external_id": "wikipedia:wiiu:starfoxzero",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Star_Fox_Zero.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "483f2043-e96c-5abf-a4db-81efea2db2af",
+      "release_date": "2016-04-21",
+      "release_year": 2016,
+      "title": "Star Fox Zero"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/9/98/SteamWorld_Dig_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-08-28",
+          "EU": "2014-08-28",
+          "NA": "2014-08-28"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Image & Form",
+      "external_id": "wikipedia:wiiu:steamworlddig",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/9/98/SteamWorld_Dig_cover.png"
+        }
+      ],
+      "publisher": "Image & Form",
+      "region": "NA/PAL",
+      "related_items_group": "80908b75-02b2-5ed2-add6-c7a104bb00b7",
+      "release_date": "2014-08-28",
+      "release_year": 2014,
+      "title": "SteamWorld Dig"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/12/SteamWorld_Heist_logo.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-09-30",
+          "EU": "2016-09-30",
+          "NA": "2016-10-20"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Image & Form",
+      "external_id": "wikipedia:wiiu:steamworldheist",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/12/SteamWorld_Heist_logo.jpg"
+        }
+      ],
+      "publisher": "Image & Form",
+      "region": "NA/PAL",
+      "related_items_group": "5fbedabd-e815-5b76-aff5-cb15848f62b7",
+      "release_date": "2016-09-30",
+      "release_year": 2016,
+      "title": "SteamWorld Heist"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-30",
+          "EU": "2013-11-29",
+          "JP": "2013-11-21",
+          "NA": "2013-11-22"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development#Tokyo Software Development Department, Nintendo EAD Tokyo, 1-Up Studio",
+      "external_id": "wikipedia:wiiu:supermario3dworld",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "a3f07bf9-fcb5-51c0-bb63-b6e96ae70817",
+      "release_date": "2013-11-21",
+      "release_year": 2013,
+      "title": "Super Mario 3D World"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/da/Super_Mario_Maker_Artwork.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-09-12",
+          "EU": "2015-09-11",
+          "JP": "2015-09-10",
+          "NA": "2015-09-11"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:supermariomaker",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/da/Super_Mario_Maker_Artwork.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "3cccd175-b9ea-5b67-8771-43a65d4c8413",
+      "release_date": "2015-09-10",
+      "release_year": 2015,
+      "title": "Super Mario Maker"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-11-29",
+          "EU": "2014-11-28",
+          "JP": "2014-12-06",
+          "NA": "2014-11-21"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Studios, Sora Ltd.",
+      "external_id": "wikipedia:wiiu:supersmashbrosforwiiu",
+      "images": [],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "6175d1e3-776f-5eb0-ab3e-89774dda7e69",
+      "release_date": "2014-11-21",
+      "release_year": 2014,
+      "title": "Super Smash Bros. for Wii U"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-11-26"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Studios",
+      "external_id": "wikipedia:wiiu:taikonotatsujinatsumetetomodachidaisakusen",
+      "images": [],
+      "publisher": "Bandai Namco Entertainment",
+      "region": "JP",
+      "related_items_group": "3877dd08-042f-569d-879b-2121abe23f7d",
+      "release_date": "2015-11-26",
+      "release_year": 2015,
+      "title": "Taiko no Tatsujin: Atsumete ☆ Tomodachi Daisakusen!"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2014-11-20"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Studios",
+      "external_id": "wikipedia:wiiu:taikonotatsujintokumori",
+      "images": [],
+      "publisher": "Bandai Namco Games",
+      "region": "JP",
+      "related_items_group": "9f8b5c32-5edf-5d5f-8ff2-236ddbcc08f5",
+      "release_date": "2014-11-20",
+      "release_year": 2014,
+      "title": "Taiko no Tatsujin: Tokumori!"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2013-11-21"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Namco Bandai Studios",
+      "external_id": "wikipedia:wiiu:taikonotatsujinwiiuversion",
+      "images": [],
+      "publisher": "Namco Bandai Games",
+      "region": "JP",
+      "related_items_group": "e31936af-21b4-5d4c-8516-55fef8bcd3f9",
+      "release_date": "2013-11-21",
+      "release_year": 2013,
+      "title": "Taiko no Tatsujin: Wii U Version"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Tank%21_Tank%21_Tank%21_arcade_flyer.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-26",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Namco Bandai Games",
+      "external_id": "wikipedia:wiiu:tanktanktank",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "other",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Tank%21_Tank%21_Tank%21_arcade_flyer.jpg"
+        }
+      ],
+      "publisher": "Namco Bandai Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "c3485eb9-8294-5834-ba4b-c565cadd5fef",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Tank! Tank! Tank!"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Namco Bandai Games",
+      "external_id": "wikipedia:wiiu:tekkentagtournament2wiiuedition",
+      "images": [],
+      "publisher": "Namco Bandai Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "18c48077-cb45-56c6-b687-2452bc92235f",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Tekken Tag Tournament 2: Wii U Edition"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Terraria_Steam_artwork.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-23",
+          "EU": "2016-06-24",
+          "JP": "2016-09-15",
+          "NA": "2016-06-28"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Engine Software",
+      "external_id": "wikipedia:wiiu:terraria",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Terraria_Steam_artwork.jpg"
+        }
+      ],
+      "publisher": "505 Games, Spike Chunsoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "c9a4c570-1cbc-5165-86f9-aeb7586b9793",
+      "release_date": "2016-06-23",
+      "release_year": 2016,
+      "title": "Terraria"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-09-11",
+          "EU": "2014-09-11",
+          "JP": "2015-03-11",
+          "NA": "2014-09-11"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Rain Games",
+      "external_id": "wikipedia:wiiu:teslagrad",
+      "images": [],
+      "publisher": "Rain Games",
+      "region": "JP/NA/PAL",
+      "related_items_group": "19ce4d7e-bd69-5302-824f-8e4fb109e6e5",
+      "release_date": "2014-09-11",
+      "release_year": 2014,
+      "title": "Teslagrad"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/5/53/The_Amazing_Spider-Man_2_%282014_video_game%29_cover.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-05-07",
+          "EU": "2014-05-02",
+          "NA": "2014-04-29"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Beenox",
+      "external_id": "wikipedia:wiiu:amazingspiderman2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/5/53/The_Amazing_Spider-Man_2_%282014_video_game%29_cover.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "6b418dbd-e1c7-53ea-8157-997407e717c2",
+      "release_date": "2014-04-29",
+      "release_year": 2014,
+      "title": "The Amazing Spider-Man 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/The_Amazing_Spider-Man_%282012_video_game%29_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-03-08",
+          "NA": "2013-03-05"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Beenox",
+      "external_id": "wikipedia:wiiu:amazingspidermanultimateedition",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/The_Amazing_Spider-Man_%282012_video_game%29_cover.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "aa4d3a18-0116-55d5-9811-e6d09703ddf1",
+      "release_date": "2013-03-05",
+      "release_year": 2013,
+      "title": "The Amazing Spider-Man: Ultimate Edition"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0d/The_Book_of_Unwritten_Tales_2_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-07",
+          "EU": "2016-06-07",
+          "NA": "2016-06-07"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "King Art Games",
+      "external_id": "wikipedia:wiiu:bookofunwrittentales2",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/The_Book_of_Unwritten_Tales_2_cover.jpg"
+        }
+      ],
+      "publisher": "Nordic Games",
+      "region": "NA/PAL",
+      "related_items_group": "cf516c2c-9e08-5bc0-b8ff-5fa39fc2060f",
+      "release_date": "2016-06-07",
+      "release_year": 2016,
+      "title": "The Book of Unwritten Tales 2"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/6/63/The_Croods.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-04-11",
+          "EU": "2013-03-29",
+          "NA": "2013-03-19"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Torus Games",
+      "external_id": "wikipedia:wiiu:croodsprehistoricparty",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/6/63/The_Croods.png"
+        }
+      ],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "59c4afa7-778d-5e65-b70e-0801803b5e2a",
+      "release_date": "2013-03-19",
+      "release_year": 2013,
+      "title": "The Croods: Prehistoric Party!"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2017-03-03",
+          "EU": "2017-03-03",
+          "JP": "2017-03-03",
+          "NA": "2017-03-03"
+        },
+        "release_year": 2017,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Planning & Development, Nintendo EPD, Monolith Soft",
+      "external_id": "wikipedia:wiiu:legendofzeldabreathofthewild",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "b511721e-505e-54a0-8ca9-17ecd79792f4",
+      "release_date": "2017-03-03",
+      "release_year": 2017,
+      "title": "The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-05",
+          "EU": "2013-10-04",
+          "JP": "2013-09-26",
+          "NA": "2013-09-20"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo EAD",
+      "external_id": "wikipedia:wiiu:legendofzeldathewindwakerhd",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "da024cab-0c92-59e6-b8c8-53c0de761c72",
+      "release_date": "2013-09-20",
+      "release_year": 2013,
+      "title": "The Legend of Zelda: The Wind Waker HD"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-03-05",
+          "EU": "2016-03-04",
+          "JP": "2016-03-10",
+          "NA": "2016-03-04"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "Tantalus Media, Nintendo Entertainment Planning & Development, Nintendo EPD",
+      "external_id": "wikipedia:wiiu:legendofzeldatwilightprincesshd",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "ade3ca1c-aebe-5407-be7f-663e85df978b",
+      "release_date": "2016-03-04",
+      "release_year": 2016,
+      "title": "The Legend of Zelda: Twilight Princess HD"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/aa/The_Lego_Movie_Videogame_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-04-03",
+          "EU": "2014-02-14",
+          "JP": "2014-11-06",
+          "NA": "2014-02-07"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "TT Fusion",
+      "external_id": "wikipedia:wiiu:legomovievideogame",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/The_Lego_Movie_Videogame_cover.jpg"
+        }
+      ],
+      "publisher": "Warner Bros. Interactive Entertainment",
+      "region": "JP/NA/PAL",
+      "related_items_group": "e70bc398-e7d0-5b28-b77a-a97872c6f260",
+      "release_date": "2014-02-07",
+      "release_year": 2014,
+      "title": "The Lego Movie Videogame"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Snoopy%27s_Grand_Adventure_Peanut_Movie_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2015-11-06",
+          "NA": "2015-11-03"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Santiago",
+      "external_id": "wikipedia:wiiu:peanutsmoviesnoopysgrandadventure",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Snoopy%27s_Grand_Adventure_Peanut_Movie_cover_art.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "7eff6726-5deb-56a6-9012-97a174b00579",
+      "release_date": "2015-11-03",
+      "release_year": 2015,
+      "title": "The Peanuts Movie: Snoopy's Grand Adventure"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-07-18",
+          "EU": "2013-07-19",
+          "NA": "2013-07-23"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "WayForward Technologies",
+      "external_id": "wikipedia:wiiu:smurfs2",
+      "images": [],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "16294d62-05e1-5d91-97e8-39148308c945",
+      "release_date": "2013-07-18",
+      "release_year": 2013,
+      "title": "The Smurfs 2"
+    },
+    {
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Voice_logo.svg/500px-The_Voice_logo.svg.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2014-10-21"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Zoë Mode",
+      "external_id": "wikipedia:wiiu:voiceiwantyou",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Voice_logo.svg/500px-The_Voice_logo.svg.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "c025de60-958b-5b78-a899-4b5b679377a7",
+      "release_date": "2014-10-21",
+      "release_year": 2014,
+      "title": "The Voice: I Want You"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/4e/TWD-SI-cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-03-22",
+          "NA": "2013-03-19"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Terminal Reality",
+      "external_id": "wikipedia:wiiu:walkingdeadsurvivalinstinct",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/TWD-SI-cover.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "f3dde5e4-c5a2-5df3-9ea6-053dd76b8a1f",
+      "release_date": "2013-03-19",
+      "release_year": 2013,
+      "title": "The Walking Dead: Survival Instinct"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Wonderful_101_box_artwork.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-08-24",
+          "EU": "2013-08-23",
+          "JP": "2013-08-24",
+          "NA": "2013-09-15"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "PlatinumGames",
+      "external_id": "wikipedia:wiiu:wonderful101",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Wonderful_101_box_artwork.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "b931e9a4-0b27-50f1-9154-278476c15009",
+      "release_date": "2013-08-23",
+      "release_year": 2013,
+      "title": "The Wonderful 101"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Genei_Ibun_Roku_cover_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-06-25",
+          "EU": "2016-06-24",
+          "JP": "2015-12-26",
+          "NA": "2016-06-24"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Atlus",
+      "external_id": "wikipedia:wiiu:tokyomiragesessionsfe",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Genei_Ibun_Roku_cover_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "285ffeb2-5d08-507d-a487-8cec74343651",
+      "release_date": "2015-12-26",
+      "release_year": 2015,
+      "title": "Tokyo Mirage Sessions ♯FE"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-08-22",
+          "EU": "2013-08-23",
+          "JP": "2013-09-05",
+          "NA": "2013-08-20"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Shanghai",
+      "external_id": "wikipedia:wiiu:tomclancyssplintercellblacklist",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "379e4b1c-fe67-5f0a-bdb2-21cc0a39b78b",
+      "release_date": "2013-08-20",
+      "release_year": 2013,
+      "title": "Tom Clancy's Splinter Cell: Blacklist"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/0/06/Transformers_-_Prime_-_The_Game.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Now Production",
+      "external_id": "wikipedia:wiiu:transformersprimethegame",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Transformers_-_Prime_-_The_Game.jpg"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "e8d1e971-51f6-5f23-aaea-a936d41572a7",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Transformers: Prime – The Game"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Transfromersgame.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-06-25",
+          "EU": "2014-06-27",
+          "NA": "2014-06-24"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Edge of Reality",
+      "external_id": "wikipedia:wiiu:transformersriseofthedarkspark",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Transfromersgame.png"
+        }
+      ],
+      "publisher": "Activision",
+      "region": "NA/PAL",
+      "related_items_group": "03550c03-cdd7-5ca4-aa35-66a886c5bafb",
+      "release_date": "2014-06-24",
+      "release_year": 2014,
+      "title": "Transformers: Rise of the Dark Spark"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Tumblestone_cover.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2016-07-12",
+          "EU": "2016-07-12",
+          "NA": "2016-07-12"
+        },
+        "release_year": 2016,
+        "source": "Wikipedia"
+      },
+      "developer": "The Quantum Astrophysicists Guild",
+      "external_id": "wikipedia:wiiu:tumblestone",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Tumblestone_cover.jpg"
+        }
+      ],
+      "publisher": "The Quantum Astrophysicists Guild",
+      "region": "NA/PAL",
+      "related_items_group": "91169497-934a-5d05-87f9-a3f33a07c166",
+      "release_date": "2016-07-12",
+      "release_year": 2016,
+      "title": "Tumblestone"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-09-12",
+          "EU": "2013-10-11",
+          "NA": "2013-07-16"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Monkey Bar Games",
+      "external_id": "wikipedia:wiiu:turbosuperstuntsquad",
+      "images": [],
+      "publisher": "D3 Publisher, Namco Bandai Games",
+      "region": "NA/PAL",
+      "related_items_group": "39bec58e-5566-59a1-bec9-916ac56b3806",
+      "release_date": "2013-07-16",
+      "release_year": 2013,
+      "title": "Turbo: Super Stunt Squad"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Omega Force",
+      "external_id": "wikipedia:wiiu:warriorsorochi3hyper",
+      "images": [],
+      "publisher": "Tecmo Koei",
+      "region": "JP/NA/PAL",
+      "related_items_group": "e15dac23-edf4-54b7-8845-093278de068e",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Warriors Orochi 3 Hyper"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Watch_Dogs_box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2014-11-20",
+          "EU": "2014-11-21",
+          "JP": "2014-12-04",
+          "NA": "2014-11-18"
+        },
+        "release_year": 2014,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Montreal",
+      "external_id": "wikipedia:wiiu:watchdogs",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Watch_Dogs_box_art.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "09abe9c1-936f-5246-9daa-d85b60cc44e0",
+      "release_date": "2014-11-18",
+      "release_year": 2014,
+      "title": "Watch Dogs"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2012-12-14"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Pipeworks Software",
+      "external_id": "wikipedia:wiiu:wheeloffortune",
+      "images": [],
+      "publisher": "THQ",
+      "region": "NA",
+      "related_items_group": "a28f7c16-d590-5293-8106-942ad699fe2a",
+      "release_date": "2012-12-14",
+      "release_year": 2012,
+      "title": "Wheel of Fortune"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/a/a8/NA_Wii_Fit_U_Boxart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-02",
+          "EU": "2013-11-01",
+          "JP": "2013-10-31",
+          "NA": "2013-11-01"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Nintendo Entertainment Analysis & Development, Nintendo EAD, Ganbarion",
+      "external_id": "wikipedia:wiiu:wiifitu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/NA_Wii_Fit_U_Boxart.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "2752688a-56a0-5736-adfa-b341ac4957dd",
+      "release_date": "2013-10-31",
+      "release_year": 2013,
+      "title": "Wii Fit U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Wii_Karaoke_U_Logo_Used_in_Europe.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "EU": "2013-10-04",
+          "JP": "2012-12-08"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Xing",
+      "external_id": "wikipedia:wiiu:wiikaraokeu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Wii_Karaoke_U_Logo_Used_in_Europe.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/PAL",
+      "related_items_group": "69ad4e86-ff93-54d5-a26a-77c07da46a3d",
+      "release_date": "2012-12-08",
+      "release_year": 2012,
+      "title": "Wii Karaoke U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/3/33/Wii_Party_U_Box_art.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-10-26",
+          "EU": "2013-10-25",
+          "JP": "2013-10-31",
+          "NA": "2013-10-25"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "NDcube, Nintendo Software Planning & Development, Nintendo SPD",
+      "external_id": "wikipedia:wiiu:wiipartyu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/3/33/Wii_Party_U_Box_art.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "2eaa4802-0bd7-50d8-8ae1-eb625ea4d3d2",
+      "release_date": "2013-10-25",
+      "release_year": 2013,
+      "title": "Wii Party U"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Wii_Sports_Club_boxart.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-07",
+          "EU": "2013-11-07",
+          "JP": "2013-10-30",
+          "NA": "2013-11-07"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Bandai Namco Studios, Nintendo Entertainment Analysis & Development, Nintendo EAD",
+      "external_id": "wikipedia:wiiu:wiisportsclub",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Wii_Sports_Club_boxart.png"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "5d8f4a35-8566-5969-8fcf-aed464d8de0b",
+      "release_date": "2013-10-30",
+      "release_year": 2013,
+      "title": "Wii Sports Club"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Interactive",
+      "external_id": "wikipedia:wiiu:wipeout3",
+      "images": [],
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "adfe218b-94c2-5b81-af76-56dddcf052b9",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Wipeout 3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "NA": "2013-10-15"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Behaviour Interactive",
+      "external_id": "wikipedia:wiiu:wipeoutcreateandcrash",
+      "images": [],
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "ccdcca31-6638-5921-bc1c-a3cd79a0b870",
+      "release_date": "2013-10-15",
+      "release_year": 2013,
+      "title": "Wipeout: Create & Crash"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Xenoblade_Chronicles_X_-_Boxart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-12-05",
+          "EU": "2015-12-04",
+          "JP": "2015-04-29",
+          "NA": "2015-12-04"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Monolith Soft, Nintendo Software Planning & Development, Nintendo SPD",
+      "external_id": "wikipedia:wiiu:xenobladechroniclesx",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Xenoblade_Chronicles_X_-_Boxart.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "141a794e-b36a-5a23-8c93-dc0b1a28dd7a",
+      "release_date": "2015-04-29",
+      "release_year": 2015,
+      "title": "Xenoblade Chronicles X"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Yo-kai_Watch_Dance_Just_Dance_Special_Version_cover_art.jpeg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "JP": "2015-12-05"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Paris, Ubisoft Reflections, Ubisoft Montpellier, Ubisoft Bucharest, Ubisoft Milan, Ubisoft Pune, Level-5 (company), Level-5",
+      "external_id": "wikipedia:wiiu:yokaiwatchdancejustdancespecialversion",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Yo-kai_Watch_Dance_Just_Dance_Special_Version_cover_art.jpeg"
+        }
+      ],
+      "publisher": "Nintendo, Level-5",
+      "region": "JP",
+      "related_items_group": "d44442a1-c35a-511b-a8a4-56df0434ab04",
+      "release_date": "2015-12-05",
+      "release_year": 2015,
+      "title": "Yo-kai Watch Dance: Just Dance Special Version"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/b/b9/UK_box_art_of_Yoshi%27s_Woolly_World.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2015-06-25",
+          "EU": "2015-06-26",
+          "JP": "2015-07-16",
+          "NA": "2015-10-16"
+        },
+        "release_year": 2015,
+        "source": "Wikipedia"
+      },
+      "developer": "Good-Feel",
+      "external_id": "wikipedia:wiiu:yoshiswoollyworld",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/UK_box_art_of_Yoshi%27s_Woolly_World.jpg"
+        }
+      ],
+      "publisher": "Nintendo",
+      "region": "JP/NA/PAL",
+      "related_items_group": "b786a0da-0e52-5d4c-b85d-4fa4fa7756d5",
+      "release_date": "2015-06-25",
+      "release_year": 2015,
+      "title": "Yoshi's Woolly World"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/7/79/Your_Shape_Fitness_Evolved_2013_Coverart.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Blue Byte",
+      "external_id": "wikipedia:wiiu:yourshapefitnessevolved2013",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/7/79/Your_Shape_Fitness_Evolved_2013_Coverart.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "NA/PAL",
+      "related_items_group": "a67bee3f-4507-5ffd-b3d9-d9bcb0700b28",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "Your Shape: Fitness Evolved 2013"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/1/10/ZombiU_Box_Art_%28Final%29.jpg",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2012-11-30",
+          "EU": "2012-11-30",
+          "JP": "2012-12-08",
+          "NA": "2012-11-18"
+        },
+        "release_year": 2012,
+        "source": "Wikipedia"
+      },
+      "developer": "Ubisoft Montpellier",
+      "external_id": "wikipedia:wiiu:zombiu",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/1/10/ZombiU_Box_Art_%28Final%29.jpg"
+        }
+      ],
+      "publisher": "Ubisoft",
+      "region": "JP/NA/PAL",
+      "related_items_group": "c28b4454-10da-5eb2-8543-4f9a6d7308e5",
+      "release_date": "2012-11-18",
+      "release_year": 2012,
+      "title": "ZombiU"
+    },
+    {
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Zumba_Fitness_World_Party.png",
+      "custom_fields": {
+        "platform": "Wii U",
+        "release_dates": {
+          "AU": "2013-11-22",
+          "EU": "2013-11-22",
+          "JP": "2014-10-23",
+          "NA": "2013-11-05"
+        },
+        "release_year": 2013,
+        "source": "Wikipedia"
+      },
+      "developer": "Zoë Mode",
+      "external_id": "wikipedia:wiiu:zumbafitnessworldparty",
+      "images": [
+        {
+          "source": "wikipedia",
+          "type": "box_front",
+          "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Zumba_Fitness_World_Party.png"
+        }
+      ],
+      "publisher": "Majesco, Hamster Corporation",
+      "region": "JP/NA/PAL",
+      "related_items_group": "509e6f9f-6088-57a5-a756-2d04ce900303",
+      "release_date": "2013-11-05",
+      "release_year": 2013,
+      "title": "Zumba Fitness: World Party"
+    }
+  ],
+  "schema_version": "2.0"
+}
