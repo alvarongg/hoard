@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>HOARD Price Watch</title>
+    <style>
+      body { width: 340px; margin: 0; padding: 12px; font: 14px/1.4 system-ui, sans-serif; background: #14110f; color: #f5ecd7; }
+      h1 { font-size: 15px; margin: 0 0 8px; color: #d4a017; }
+      button, select, input { font: inherit; }
+      button { cursor: pointer; border: 1px solid #d4a017; background: #2a2420; color: #f5ecd7; border-radius: 4px; padding: 4px 8px; }
+      button.primary { background: #d4a017; color: #14110f; }
+      button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+      input, select { width: 100%; box-sizing: border-box; margin: 4px 0; padding: 4px; }
+      ul { list-style: none; margin: 4px 0; padding: 0; max-height: 180px; overflow: auto; }
+      li button { width: 100%; text-align: left; margin-bottom: 2px; }
+      .muted { color: #b8ad95; font-size: 12px; }
+      .err { color: #ff8a80; }
+      .row { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+      section { margin-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <h1>HOARD Price Watch</h1>
+    <div id="status" role="status" aria-live="polite" class="muted">Conectando…</div>
+    <section id="pending" hidden></section>
+    <section id="picker" hidden>
+      <label for="q">Ítem de la wishlist</label>
+      <input id="q" type="search" placeholder="Buscar…" autocomplete="off" />
+      <ul id="results"></ul>
+    </section>
+    <div class="row">
+      <button id="watch" class="primary" type="button">Vigilar esta página</button>
+      <button id="check" type="button">Revisar ahora</button>
+      <button id="pause" type="button" aria-pressed="false">Pausar</button>
+      <button id="options" type="button">Opciones</button>
+    </div>
+    <div id="msg" role="status" aria-live="polite" class="muted"></div>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
