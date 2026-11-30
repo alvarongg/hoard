@@ -41,6 +41,10 @@ const queryClient = new QueryClient({
       gcTime: CACHE_MAX_AGE_MS,
       retry: 1,
     },
+    mutations: {
+      // Do not pause mutations while offline: fetchApi queues them instead.
+      networkMode: "always",
+    },
   },
 });
 
