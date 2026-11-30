@@ -125,6 +125,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Hong Kong"
+        ],
+        "crc32": "561BBD96",
+        "genre": "Board",
+        "no_intro_name": "16 Zhang Mahjong II - Xingzuo Nulang Pian (Hong Kong)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:561BBD96",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "75133d9c-9a3a-5663-b365-df8dbfe7f3c6",
+      "release_year": null,
+      "title": "16 Zhang Mahjong II: Xingzuo Nulang Pian",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/2020%20Super%20Baseball%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -3764,6 +3791,39 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "72839930",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Amazing Tennis (Japan) (En)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1992,
+        "serial": "SHVC-ZT",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Imagineering",
+      "external_id": "nointro:snes:72839930",
+      "images": [],
+      "language": "En",
+      "publisher": "Absolute Entertainment",
+      "region": "JP",
+      "related_items_group": "f1342d30-f8be-5c24-a4a8-b17fb0c47dc3",
+      "release_year": 1992,
+      "title": "Amazing Tennis",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/America%20Oudan%20Ultra%20Quiz%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -4188,6 +4248,37 @@
       "related_items_group": "22dd3462-08c1-5baa-8ffe-557b8c406084",
       "release_year": 1994,
       "title": "Angelique",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3DA108C4",
+        "franchise": "Angelique",
+        "genre": "Simulation",
+        "no_intro_name": "Angelique - Premium Box (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1994,
+        "serial": "SHVC-QE",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Koei",
+      "external_id": "nointro:snes:3DA108C4",
+      "images": [],
+      "language": null,
+      "publisher": "Koei",
+      "region": "JP",
+      "related_items_group": "bee64c2c-7b5d-57d0-84f1-03df03f3f8ab",
+      "release_year": 1994,
+      "title": "Angelique: Premium Box",
       "variation": null
     },
     {
@@ -5422,6 +5513,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5577DE70",
+        "genre": "Action",
+        "no_intro_name": "Armored Police - Metal Jack (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1992,
+        "serial": "SHVC-MJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atlus",
+      "external_id": "nointro:snes:5577DE70",
+      "images": [],
+      "language": null,
+      "publisher": "Atlus",
+      "region": "JP",
+      "related_items_group": "f1c5400d-0a8d-55c3-8382-81b872ce7049",
+      "release_year": 1992,
+      "title": "Armored Police: Metal Jack",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Art%20of%20Fighting%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -5832,6 +5953,32 @@
       "related_items_group": "f2c951b1-8101-5115-867c-09efa541b9e5",
       "release_year": 1995,
       "title": "Asterix & Obelix",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "183E3BBF",
+        "no_intro_name": "Astrohawk (World)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:183E3BBF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e586c1d7-a211-5606-aa5c-7e52b699fa3d",
+      "release_year": null,
+      "title": "Astrohawk",
       "variation": null
     },
     {
@@ -16048,6 +16195,68 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "56D63328",
+        "franchise": "Godzilla",
+        "genre": "Strategy",
+        "no_intro_name": "Chou Gojira (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1993,
+        "serial": "SHVC-7G",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Advance Communication Company",
+      "external_id": "nointro:snes:56D63328",
+      "images": [],
+      "language": null,
+      "publisher": "Toho Company",
+      "region": "JP",
+      "related_items_group": "667a15c4-4af7-5093-b42d-8100a5b6490e",
+      "release_year": 1993,
+      "title": "Chou Gojira",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "47EC317E",
+        "franchise": "Godzilla",
+        "genre": "Strategy",
+        "no_intro_name": "Chou Gojira (Japan) (Rev 1)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1993,
+        "serial": "SHVC-7G",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Advance Communication Company",
+      "external_id": "nointro:snes:47EC317E",
+      "images": [],
+      "language": null,
+      "publisher": "Toho Company",
+      "region": "JP",
+      "related_items_group": "667a15c4-4af7-5093-b42d-8100a5b6490e",
+      "release_year": 1993,
+      "title": "Chou Gojira",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -18536,6 +18745,32 @@
       "related_items_group": "eb6e9a3c-c249-5239-937b-b0c879592474",
       "release_year": 1996,
       "title": "Cu-On-Pa SFC",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "30A73CE4",
+        "no_intro_name": "Cute Angela (World)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:30A73CE4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "dae8dc8e-9a31-5f27-afa2-d9fef9c53cab",
+      "release_year": null,
+      "title": "Cute Angela",
       "variation": null
     },
     {
@@ -21997,6 +22232,36 @@
       "related_items_group": "93fbbdb4-37d2-5c35-a90b-79b6704b71c2",
       "release_year": 1993,
       "title": "Destructive",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "052167CC",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Dezaemon (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1994,
+        "serial": "SHVC-66",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Athena",
+      "external_id": "nointro:snes:052167CC",
+      "images": [],
+      "language": null,
+      "publisher": "Athena",
+      "region": "JP",
+      "related_items_group": "e3d02f4c-cf57-5aba-ac68-7d57f5d8c9aa",
+      "release_year": 1994,
+      "title": "Dezaemon",
       "variation": null
     },
     {
@@ -26479,6 +26744,32 @@
       "variation": "Enhancement Chip"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "D18A00CD",
+        "no_intro_name": "DSP1 Tech Demo (World) (Tech Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:D18A00CD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "bacc9854-a8e3-5501-b12e-e75c7b8626e6",
+      "release_year": null,
+      "title": "DSP1 Tech Demo",
+      "variation": "Tech Demo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/DSP2%20%28World%29%20%28Enhancement%20Chip%29.png",
       "custom_fields": {
         "countries": [
@@ -27818,6 +28109,36 @@
       "related_items_group": "d15e6120-08d6-5d12-aa55-4fafc80acd6a",
       "release_year": 1995,
       "title": "Elfaria II: The Quest of the Meld",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "75993355",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Elfaria - A Fantastic Theater (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 1,
+        "release_year": 1993,
+        "serial": "SHVC-H5",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Red Entertainment",
+      "external_id": "nointro:snes:75993355",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "JP",
+      "related_items_group": "8f5a70e4-649a-5488-947c-5be12d468841",
+      "release_year": 1993,
+      "title": "Elfaria: A Fantastic Theater",
       "variation": null
     },
     {
@@ -34058,6 +34379,39 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1A895B24",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Frank Thomas Big Hurt (Japan) (En)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "SHVC-AFKJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Iguana Entertainment",
+      "external_id": "nointro:snes:1A895B24",
+      "images": [],
+      "language": "En",
+      "publisher": "Acclaim",
+      "region": "JP",
+      "related_items_group": "52b73ddd-cdda-59b8-9b91-2d6f94abcd46",
+      "release_year": 1995,
+      "title": "Frank Thomas Big Hurt",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Frank%20Thomas%20Big%20Hurt%20Baseball%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -34285,6 +34639,32 @@
       "related_items_group": "71b1a704-2ec2-57e4-9395-cac7d81b8d35",
       "release_year": 1998,
       "title": "Frogger",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2BA40B80",
+        "no_intro_name": "FrogNES (World)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:2BA40B80",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "cb7b43d3-7018-5865-9404-deef598a6d80",
+      "release_year": null,
+      "title": "FrogNES",
       "variation": null
     },
     {
@@ -35503,6 +35883,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F36B620D",
+        "no_intro_name": "Gamars Puzzle (Taiwan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:F36B620D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "c0ce0220-f354-5426-9a2f-63c3b4ba1c28",
+      "release_year": null,
+      "title": "Gamars Puzzle",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Gambler%20Jiko%20Chuushinha%202%20-%20Dorapon%20Quest%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -35644,6 +36050,84 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "58CBF2FE",
+        "no_intro_name": "Game Genie (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:58CBF2FE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d3d88187-71b5-5039-8c79-61cca4e614e0",
+      "release_year": null,
+      "title": "Game Genie",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F8D4C303",
+        "no_intro_name": "Game Genie (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:F8D4C303",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d3d88187-71b5-5039-8c79-61cca4e614e0",
+      "release_year": null,
+      "title": "Game Genie",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AC94F94A",
+        "no_intro_name": "Game Genie (USA) (v2.0)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:AC94F94A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d3d88187-71b5-5039-8c79-61cca4e614e0",
+      "release_year": null,
+      "title": "Game Genie",
+      "variation": "v2.0"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Game%20no%20Tatsujin%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -35738,6 +36222,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9DA23B4A",
+        "no_intro_name": "Game Saver (Europe) (v1.6)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:9DA23B4A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5408b20e-aab0-57c5-9d36-fc80f05e21a5",
+      "release_year": null,
+      "title": "Game Saver",
+      "variation": "v1.6"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "F2225203",
+        "no_intro_name": "Game Saver (Europe) (v1.7)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:F2225203",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5408b20e-aab0-57c5-9d36-fc80f05e21a5",
+      "release_year": null,
+      "title": "Game Saver",
+      "variation": "v1.7"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Gamera%20-%20Gyaos%20Gekimetsu%20Sakusen%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -35782,6 +36318,37 @@
       "related_items_group": "e692a7c7-b259-5d45-9969-f158066e5afd",
       "release_year": 1995,
       "title": "Gamera: Gyaos Gekimetsu Sakusen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CA4C0219",
+        "franchise": "Ganbare Goemon",
+        "genre": "Action",
+        "no_intro_name": "Ganbare Goemon 2 - Kiteretsu Shougun McGuiness (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1993,
+        "serial": "SHVC-KL",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Konami",
+      "external_id": "nointro:snes:CA4C0219",
+      "images": [],
+      "language": null,
+      "publisher": "Konami",
+      "region": "JP",
+      "related_items_group": "76018289-8ac0-5b87-94ce-5108b9461d84",
+      "release_year": 1993,
+      "title": "Ganbare Goemon 2: Kiteretsu Shougun McGuiness",
       "variation": null
     },
     {
@@ -40882,6 +41449,96 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D6227D35",
+        "genre": "Sports",
+        "no_intro_name": "Harukanaru Augusta 2 - Masters (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1993,
+        "serial": "SHVC-O2",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "T&E Soft",
+      "external_id": "nointro:snes:D6227D35",
+      "images": [],
+      "language": null,
+      "publisher": "T&E Soft",
+      "region": "JP",
+      "related_items_group": "91b5c833-c6b5-53c9-80fc-36adb5c23d53",
+      "release_year": 1993,
+      "title": "Harukanaru Augusta 2: Masters",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E5612567",
+        "genre": "Sports",
+        "no_intro_name": "Harukanaru Augusta 3 - Masters New (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "SHVC-AO3J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "T&E Soft",
+      "external_id": "nointro:snes:E5612567",
+      "images": [],
+      "language": null,
+      "publisher": "T&E Soft",
+      "region": "JP",
+      "related_items_group": "e77e7f14-49ba-57f2-becf-06cf961fe0dc",
+      "release_year": 1995,
+      "title": "Harukanaru Augusta 3: Masters New",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C1281F9B",
+        "genre": "Sports",
+        "no_intro_name": "Harukanaru Augusta 3 - Masters New (Japan) (Rev 1)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "SHVC-AO3J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "T&E Soft",
+      "external_id": "nointro:snes:C1281F9B",
+      "images": [],
+      "language": null,
+      "publisher": "T&E Soft",
+      "region": "JP",
+      "related_items_group": "e77e7f14-49ba-57f2-becf-06cf961fe0dc",
+      "release_year": 1995,
+      "title": "Harukanaru Augusta 3: Masters New",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Harvest%20Moon%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -43327,6 +43984,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "11A6E64B",
+        "genre": "Shooter",
+        "no_intro_name": "Hong Kong '97 (Japan) (En,Ja,Zh-Hant)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HappySoft",
+      "external_id": "nointro:snes:11A6E64B",
+      "images": [],
+      "language": null,
+      "publisher": "HappySoft",
+      "region": "JP",
+      "related_items_group": "3ba06fb2-af81-5995-9592-b5bd6144eae5",
+      "release_year": null,
+      "title": "Hong Kong '97",
+      "variation": "En,Ja,Zh-Hant"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C6A95816",
+        "genre": "Shooter",
+        "no_intro_name": "Hong Kong '97 (Japan) (En,Ja,Zh-Hant) (CM)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HappySoft",
+      "external_id": "nointro:snes:C6A95816",
+      "images": [],
+      "language": null,
+      "publisher": "HappySoft",
+      "region": "JP",
+      "related_items_group": "3ba06fb2-af81-5995-9592-b5bd6144eae5",
+      "release_year": null,
+      "title": "Hong Kong '97",
+      "variation": "En,Ja,Zh-Hant, CM"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Honkaku%20Mahjong%20-%20Tetsuman%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -43512,6 +44223,36 @@
       "related_items_group": "147e4b93-4f4a-5d3c-a349-b3a54445bdf1",
       "release_year": 1994,
       "title": "Honkakuha Igo: Gosei",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F9C79B45",
+        "genre": "Board",
+        "no_intro_name": "Honkakuha Taikyoku Shougi - Shougi Club (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 2,
+        "release_year": 1995,
+        "serial": "SHVC-A9HJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Natsu System",
+      "external_id": "nointro:snes:F9C79B45",
+      "images": [],
+      "language": null,
+      "publisher": "HectorSoft",
+      "region": "JP",
+      "related_items_group": "6d4b1c8d-fd19-5fc2-acab-1113987917f3",
+      "release_year": 1995,
+      "title": "Honkakuha Taikyoku Shougi: Shougi Club",
       "variation": null
     },
     {
@@ -43887,6 +44628,35 @@
       "related_items_group": "34ee9c09-03f7-5242-9f31-a1fb53e0d5e7",
       "release_year": 1993,
       "title": "Hook",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A7DA7773",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Hori GameCube Controller Test (Japan) (En)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:A7DA7773",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1977ad00-eaa4-5f55-903f-929237f4481e",
+      "release_year": null,
+      "title": "Hori GameCube Controller Test",
       "variation": null
     },
     {
@@ -46293,6 +47063,111 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "B82E8499",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Iron Commando (Europe) (Piko Interactive)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Arcade Zone",
+      "external_id": "nointro:snes:B82E8499",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "PAL",
+      "related_items_group": "15e1cdde-c395-5bb8-874b-057d0a5af9ac",
+      "release_year": null,
+      "title": "Iron Commando",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0A5B8444",
+        "no_intro_name": "Iron Commando (World) (QUByte Classics) (PAL)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:0A5B8444",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "15e1cdde-c395-5bb8-874b-057d0a5af9ac",
+      "release_year": null,
+      "title": "Iron Commando",
+      "variation": "QUByte Classics, PAL"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "CD7C58D4",
+        "no_intro_name": "Iron Commando (World) (Steam)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:CD7C58D4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "15e1cdde-c395-5bb8-874b-057d0a5af9ac",
+      "release_year": null,
+      "title": "Iron Commando",
+      "variation": "Steam"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2D911B58",
+        "no_intro_name": "Iron Commando (World) (v1.1) (Steam)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:2D911B58",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "15e1cdde-c395-5bb8-874b-057d0a5af9ac",
+      "release_year": null,
+      "title": "Iron Commando",
+      "variation": "v1.1, Steam"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Iron%20Commando%20-%20Koutetsu%20no%20Senshi%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -46384,6 +47259,36 @@
       "related_items_group": "333ac9ca-e46c-5b33-8040-a6fcc453f8b3",
       "release_year": 1996,
       "title": "Isozuri: Ritou Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "95310032",
+        "genre": "Board",
+        "no_intro_name": "Itadaki Street 2 - Neon Sign ha Barairo Ni (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 2,
+        "release_year": 1994,
+        "serial": "SHVC-I2",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tomcat System",
+      "external_id": "nointro:snes:95310032",
+      "images": [],
+      "language": null,
+      "publisher": "Enix",
+      "region": "JP",
+      "related_items_group": "407cb2f0-326d-5a45-939a-731d8220460e",
+      "release_year": 1994,
+      "title": "Itadaki Street 2: Neon Sign ha Barairo Ni",
       "variation": null
     },
     {
@@ -48713,6 +49618,37 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E17C5C97",
+        "franchise": "Powerful Pro Baseball",
+        "genre": "Sports",
+        "no_intro_name": "Jikkyou Powerful Pro Yakyuu - Basic '98 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 1998,
+        "serial": "SHVC-AJ5J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Diamond Head",
+      "external_id": "nointro:snes:E17C5C97",
+      "images": [],
+      "language": null,
+      "publisher": "Konami",
+      "region": "JP",
+      "related_items_group": "01edb9a2-aed9-5496-aa00-a29cb0cb1bcc",
+      "release_year": 1998,
+      "title": "Jikkyou Powerful Pro Yakyuu: Basic '98",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Jikkyou%20World%20Soccer%202%20-%20Fighting%20Eleven%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -50015,6 +50951,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8617F7B9",
+        "no_intro_name": "Joe & Mac 2 - Lost in the Tropics (World) (Evercade)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:8617F7B9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "7692c37f-803f-5b1d-8f5d-194adaf33883",
+      "release_year": null,
+      "title": "Joe & Mac 2: Lost in the Tropics",
+      "variation": "Evercade"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Joe%20_%20Mac%203%20-%20Lost%20in%20the%20Tropics%20%28Europe%29%20%28En%2CFr%2CDe%29.png",
       "custom_fields": {
         "countries": [
@@ -50165,6 +51127,32 @@
       "release_year": 1991,
       "title": "Joe & Mac: Tatakae Genshijin",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "184312F8",
+        "no_intro_name": "Joe & Mac - Ultimate Caveman Collection (Europe) (Retro-Bit)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:184312F8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "470df763-d249-54cf-b5f9-8e6158cbf470",
+      "release_year": null,
+      "title": "Joe & Mac: Ultimate Caveman Collection",
+      "variation": "Retro-Bit"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/John%20Madden%20Football%20%28USA%29.png",
@@ -50352,6 +51340,37 @@
       "related_items_group": "246a432c-b067-5243-ab9a-4b2c6caaa3a7",
       "release_year": null,
       "title": "John Madden Football '93",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1E4B3858",
+        "franchise": "Madden NFL",
+        "genre": "Sports",
+        "no_intro_name": "John Madden NFL Pro Football '94 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1993,
+        "serial": "SHVC-9M",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "High Score Productions",
+      "external_id": "nointro:snes:1E4B3858",
+      "images": [],
+      "language": null,
+      "publisher": "Electronic Arts",
+      "region": "JP",
+      "related_items_group": "6f57bac2-b144-5f27-bcd7-c7e9b9e172db",
+      "release_year": 1993,
+      "title": "John Madden NFL Pro Football '94",
       "variation": null
     },
     {
@@ -51749,6 +52768,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "B4923E4A",
+        "no_intro_name": "Justice Ninja Casey (World) (Ratalaika Games)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:B4923E4A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1e323bd8-1664-5ecf-8108-13688f7c43c8",
+      "release_year": null,
+      "title": "Justice Ninja Casey",
+      "variation": "Ratalaika Games"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Jutei%20Senki%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -52167,6 +53212,36 @@
       "related_items_group": "069d3b18-2bd8-59f6-9e60-d12dc39fa462",
       "release_year": 1994,
       "title": "Kachiuma Yosou Soft: Baken Renkinjutsu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B9DCA26D",
+        "genre": "Adventure",
+        "no_intro_name": "Kachou Shima Kousaku - Super Business Adventure (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1993,
+        "serial": "SHVC-UK",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tom Create",
+      "external_id": "nointro:snes:B9DCA26D",
+      "images": [],
+      "language": null,
+      "publisher": "Yutaka",
+      "region": "JP",
+      "related_items_group": "f232f12a-0d15-5fdc-b65f-334980677060",
+      "release_year": 1993,
+      "title": "Kachou Shima Kousaku: Super Business Adventure",
       "variation": null
     },
     {
@@ -61383,6 +62458,37 @@
       "variation": "Evercade"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "569A1CEC",
+        "franchise": "Magical Drop",
+        "genre": "Puzzle",
+        "no_intro_name": "Magical Drop 2 - Bunka Housou Special Version (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1996,
+        "serial": "SHVC-AOKJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Data East",
+      "external_id": "nointro:snes:569A1CEC",
+      "images": [],
+      "language": null,
+      "publisher": "Data East",
+      "region": "JP",
+      "related_items_group": "ca244c0d-3e0f-502c-8b9f-60df49a5dbda",
+      "release_year": 1996,
+      "title": "Magical Drop 2: Bunka Housou Special Version",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Magical%20Pop%27n%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -61662,6 +62768,36 @@
       "related_items_group": "72f2ee9f-414e-5f0c-8cb0-97772dde8fc1",
       "release_year": 1995,
       "title": "Mahjong Hanjouki",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CF2C0800",
+        "genre": "Board",
+        "no_intro_name": "Mahjong Hishouden - Naki no Ryuu (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1992,
+        "serial": "SHVC-RY",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "IGS",
+      "external_id": "nointro:snes:CF2C0800",
+      "images": [],
+      "language": null,
+      "publisher": "IGS",
+      "region": "JP",
+      "related_items_group": "fc17771a-3ee7-552d-b8ee-04449a6c9f25",
+      "release_year": 1992,
+      "title": "Mahjong Hishouden: Naki no Ryuu",
       "variation": null
     },
     {
@@ -63928,6 +65064,32 @@
       "release_year": 1993,
       "title": "Mecarobot Golf",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "8D9C1036",
+        "no_intro_name": "Mechanoids 2 - The Final Conflict (Europe) (Auto Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:8D9C1036",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "cafe1e26-bfa4-5193-8f22-15543eeb52f4",
+      "release_year": null,
+      "title": "Mechanoids 2: The Final Conflict",
+      "variation": "Auto Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/MechWarrior%20%28USA%29.png",
@@ -66986,6 +68148,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AB82EBBE",
+        "genre": "Platform",
+        "no_intro_name": "Miracle Girls - Tomomi to Mikage no Fushigi Sekai no Daibouken (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1993,
+        "serial": "SHVC-QP",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Takara",
+      "external_id": "nointro:snes:AB82EBBE",
+      "images": [],
+      "language": null,
+      "publisher": "Takara",
+      "region": "JP",
+      "related_items_group": "d721753a-b60d-5919-93bf-23556a7e6c52",
+      "release_year": 1993,
+      "title": "Miracle Girls: Tomomi to Mikage no Fushigi Sekai no Daibouken",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Miyaji%20Shachou%20no%20Pachinko%20Fan%20-%20Shouri%20Sengen%202%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -68356,6 +69548,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "235A86D2",
+        "genre": "Educational",
+        "no_intro_name": "Mr. Bloppy Saves the World (USA) (Piko Interactive)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Copmedia",
+      "external_id": "nointro:snes:235A86D2",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "NA",
+      "related_items_group": "a67b612e-6643-5de1-b348-2586fbf792f7",
+      "release_year": null,
+      "title": "Mr. Bloppy Saves the World",
+      "variation": "Piko Interactive"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mr.%20Do%21%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -68644,6 +69863,39 @@
       "release_year": null,
       "title": "Mr. Nutz",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "5C8A87B6",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "Mr. Tuff (World) (En,Fr,De,Es,It) (The Retro Room)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:5C8A87B6",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b706ef1-3cb6-510e-bf64-9812b4382e5f",
+      "release_year": null,
+      "title": "Mr. Tuff",
+      "variation": "The Retro Room"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Ms.%20Pac-Man%20%28USA%29.png",
@@ -73480,6 +74732,35 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "ABAAFF79",
+        "genre": "Action",
+        "no_intro_name": "Nightmare Busters (World) (Super Fighter Team)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "release_month": 12,
+        "release_year": 2013,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Arcade Zone",
+      "external_id": "nointro:snes:ABAAFF79",
+      "images": [],
+      "language": null,
+      "publisher": "Nichibutsu",
+      "region": "WORLD",
+      "related_items_group": "f4cdba2e-f2df-5bce-b9e1-e57062b2437d",
+      "release_year": 2013,
+      "title": "Nightmare Busters",
+      "variation": "Super Fighter Team"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Ninja%20Gaiden%20Trilogy%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -74692,6 +75973,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "EE56DEDC",
+        "no_intro_name": "Noughts & Crosses (USA) (Possible Proto) (Nintendo Gateway System)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:EE56DEDC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "bd8590b6-2ead-5b8f-bf19-f88982cba593",
+      "release_year": null,
+      "title": "Noughts & Crosses",
+      "variation": "Possible Proto, Nintendo Gateway System"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C0C35B72",
+        "no_intro_name": "Nuke Your Mum! (World)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:C0C35B72",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5b9a01ed-6055-5fca-981f-18bba9791538",
+      "release_year": null,
+      "title": "Nuke Your Mum!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Numbers%20Paradise%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -75714,6 +77047,32 @@
       "release_year": 1993,
       "title": "Operation Logic Bomb: The Ultimate Search & Destroy",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "B29A80E7",
+        "no_intro_name": "Operation Logic Bomb - The Ultimate Search & Destroy (World) (Evercade)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:B29A80E7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "91a62bdf-8820-511c-8bf1-a1d187f57beb",
+      "release_year": null,
+      "title": "Operation Logic Bomb: The Ultimate Search & Destroy",
+      "variation": "Evercade"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Operation%20Starfi5h%20%28Europe%29.png",
@@ -78254,6 +79613,136 @@
       "related_items_group": "6e67501b-69d9-5c39-8150-4c286d860680",
       "release_year": 1992,
       "title": "Paperboy 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4C4BC223",
+        "no_intro_name": "Parame ROM Cassette Vol. 1 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:4C4BC223",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8a283555-a99b-5e49-8a17-d779d77633e3",
+      "release_year": null,
+      "title": "Parame ROM Cassette Vol. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DCF534F1",
+        "no_intro_name": "Parame ROM Cassette Vol. 2 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:DCF534F1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5266c080-c440-553c-92cf-21b389ac8409",
+      "release_year": null,
+      "title": "Parame ROM Cassette Vol. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9F14E993",
+        "no_intro_name": "Parame ROM Cassette Vol. 3 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:9F14E993",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0c45b00d-dc17-5c9b-9068-c8b26539b3d0",
+      "release_year": null,
+      "title": "Parame ROM Cassette Vol. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9A30C538",
+        "no_intro_name": "Parame ROM Cassette Vol. 4 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:9A30C538",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d4d80d48-062b-5214-acd5-4518bbf4a27d",
+      "release_year": null,
+      "title": "Parame ROM Cassette Vol. 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "69150D4C",
+        "no_intro_name": "Parame ROM Cassette Vol. 5 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:69150D4C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a1275522-ddd5-524a-9192-5cea596c3d3a",
+      "release_year": null,
+      "title": "Parame ROM Cassette Vol. 5",
       "variation": null
     },
     {
@@ -83961,6 +85450,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "0D7F770A",
+        "no_intro_name": "Pro Action Replay MK3 (Europe)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:0D7F770A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ade95c2e-4ee1-5556-b476-b1106da91bb9",
+      "release_year": null,
+      "title": "Pro Action Replay MK3",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Pro%20Football%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -86946,6 +88461,34 @@
       "variation": "v1.1, Evercade"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3A426A4A",
+        "genre": "Board",
+        "no_intro_name": "Reverse Kids (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "EJ Corporation",
+      "external_id": "nointro:snes:3A426A4A",
+      "images": [],
+      "language": null,
+      "publisher": "JAP!",
+      "region": "JP",
+      "related_items_group": "210062b3-295d-55ad-b053-42760194e526",
+      "release_year": 1996,
+      "title": "Reverse Kids",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Revolution%20X%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -88770,6 +90313,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "655C13DF",
+        "no_intro_name": "Rockfall (World)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:655C13DF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "17b33edc-d787-503e-ac69-d7a750351963",
+      "release_year": null,
+      "title": "Rockfall",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Rockman%20_%20Forte%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -90521,6 +92090,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "239D2862",
+        "no_intro_name": "SA1 Demonstration Program (World) (Tech Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:239D2862",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6890833f-eac7-5551-a38b-a2bd4d1b321c",
+      "release_year": null,
+      "title": "SA1 Demonstration Program",
+      "variation": "Tech Demo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Saibara%20Rieko%20no%20Mahjong%20Hourouki%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -91414,6 +93009,36 @@
       "related_items_group": "c66d1f00-a942-5d67-b42b-143a3e943a0d",
       "release_year": 1993,
       "title": "Sangokushi Seishi: Tenbu Spirits",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "04E9D205",
+        "genre": "Gambling",
+        "no_intro_name": "Sankyo Fever! Fever! - Pachinko Jikki Simulation Game (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1994,
+        "serial": "SHVC-AFFJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Telenet",
+      "external_id": "nointro:snes:04E9D205",
+      "images": [],
+      "language": null,
+      "publisher": "Telenet",
+      "region": "JP",
+      "related_items_group": "05022300-83a9-57ce-a1f9-5ddfe0ce9768",
+      "release_year": 1994,
+      "title": "Sankyo Fever! Fever!: Pachinko Jikki Simulation Game",
       "variation": null
     },
     {
@@ -95873,6 +97498,34 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "FCB661E6",
+        "no_intro_name": "Shockman Zero (USA, Europe) (Retro-Bit)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:FCB661E6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "9781791b-bdce-543a-bbca-9f51c038f386",
+      "release_year": null,
+      "title": "Shockman Zero",
+      "variation": "Retro-Bit"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Shodai%20Nekketsu%20Kouha%20Kunio-kun%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -97789,6 +99442,149 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D12D3529",
+        "franchise": "SM Choukyoushi Hitomi",
+        "genre": "Adult",
+        "no_intro_name": "SM Choukyoushi Hitomi Vol. 1 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Seibu Kikaku",
+      "external_id": "nointro:snes:D12D3529",
+      "images": [],
+      "language": null,
+      "publisher": "Medic Corporation",
+      "region": "JP",
+      "related_items_group": "db0b85b5-76ac-51e1-b9c0-8888b7ce5636",
+      "release_year": 1994,
+      "title": "SM Choukyoushi Hitomi Vol. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4A55CFB8",
+        "franchise": "SM Choukyoushi Hitomi",
+        "genre": "Adult",
+        "no_intro_name": "SM Choukyoushi Hitomi Vol. 2 (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "EJ Corporation",
+      "external_id": "nointro:snes:4A55CFB8",
+      "images": [],
+      "language": null,
+      "publisher": "Seibu Kikaku",
+      "region": "JP",
+      "related_items_group": "cc43d272-849d-5bde-830b-9f9307aee630",
+      "release_year": null,
+      "title": "SM Choukyoushi Hitomi Vol. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4B280DFA",
+        "genre": "Adult",
+        "no_intro_name": "SM Choukyoushi Hitomi Vol. 2 Remix (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "EJ Corporation",
+      "external_id": "nointro:snes:4B280DFA",
+      "images": [],
+      "language": null,
+      "publisher": "EJ Corporation",
+      "region": "JP",
+      "related_items_group": "d2efec19-ea8b-5947-a8b0-f36700753018",
+      "release_year": 1994,
+      "title": "SM Choukyoushi Hitomi Vol. 2 Remix",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E7A659E0",
+        "franchise": "SM Choukyoushi Hitomi",
+        "genre": "Adult",
+        "no_intro_name": "SM Choukyoushi Hitomi - Bangai Hen (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "EJ Corporation",
+      "external_id": "nointro:snes:E7A659E0",
+      "images": [],
+      "language": null,
+      "publisher": "Seibu Kikaku",
+      "region": "JP",
+      "related_items_group": "76c39164-24e6-5ec1-8c4d-f20c0a81aa13",
+      "release_year": null,
+      "title": "SM Choukyoushi Hitomi: Bangai Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0504F733",
+        "franchise": "SM Choukyoushi Hitomi",
+        "genre": "Adult",
+        "no_intro_name": "SM Choukyoushi Hitomi - Bangai Hen 2 - Maki no Love Love Panic (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1997,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "EJ Corporation",
+      "external_id": "nointro:snes:0504F733",
+      "images": [],
+      "language": null,
+      "publisher": "JAP!",
+      "region": "JP",
+      "related_items_group": "b51ba922-3a0b-5b7e-ab8b-1c0b5a002cd3",
+      "release_year": 1997,
+      "title": "SM Choukyoushi Hitomi: Bangai Hen 2: Maki no Love Love Panic",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Smart%20Ball%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -98312,6 +100108,37 @@
       "release_year": 1994,
       "title": "Soccer Shootout",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "CAC6521F",
+        "genre": "Action",
+        "no_intro_name": "Socks the Cat Rocks the Hill (USA, Europe) (Second Dimension)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_month": 2,
+        "release_year": 2018,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Realtime Associates",
+      "external_id": "nointro:snes:CAC6521F",
+      "images": [],
+      "language": null,
+      "publisher": "Second Dimension",
+      "region": "NA/PAL",
+      "related_items_group": "1b90bde1-0ef8-505a-8156-b44f38c11ff3",
+      "release_year": 2018,
+      "title": "Socks the Cat Rocks the Hill",
+      "variation": "Second Dimension"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Soldiers%20of%20Fortune%20%28USA%29.png",
@@ -101044,6 +102871,32 @@
       "release_year": 1995,
       "title": "Sprinter Monogatari: Mezase!! Ikkakusenkin",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "855907A3",
+        "no_intro_name": "Squaresoft Mode 7 Demo (USA) (Tech Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:855907A3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4c5bc047-b4e5-5f26-b092-96b263ea2b45",
+      "release_year": null,
+      "title": "Squaresoft Mode 7 Demo",
+      "variation": "Tech Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/St.%20Andrews%20-%20Eikou%20to%20Rekishi%20no%20Old%20Course%20%28Japan%29.png",
@@ -104363,6 +106216,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "DFBAC4F2",
+        "no_intro_name": "Super 8 (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:DFBAC4F2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "0dee5499-4b8a-53da-803f-2446eae2d128",
+      "release_year": null,
+      "title": "Super 8",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Adventure%20Island%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -105685,6 +107564,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "6865F663",
+        "genre": "Adult",
+        "no_intro_name": "Super Big 2 (China)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:6865F663",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "617e14bb-752d-59bc-9fbc-0db89a13667e",
+      "release_year": null,
+      "title": "Super Big 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bikkuriman%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -106354,6 +108260,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2AA1DDF8",
+        "franchise": "Bomberman",
+        "genre": "Puzzle",
+        "no_intro_name": "Super Bomberman 2 - Caravan You Taikenban (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 4,
+        "release_year": 1994,
+        "serial": "SHVC-M4",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson Soft",
+      "external_id": "nointro:snes:2AA1DDF8",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "JP",
+      "related_items_group": "66c5ed73-96ef-5b53-9e75-d2843633ae0a",
+      "release_year": 1994,
+      "title": "Super Bomberman 2: Caravan You Taikenban",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%203%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -106543,6 +108480,68 @@
       "related_items_group": "4b8ae265-8c5e-5db9-bfb1-6fef4b1032a1",
       "release_year": 1997,
       "title": "Super Bomberman 5",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4590AE9D",
+        "franchise": "Bomberman",
+        "genre": "Puzzle",
+        "no_intro_name": "Super Bomberman 5 - Caravan Event Ban (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 2,
+        "release_year": 1997,
+        "serial": "SHVC-A5SJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson Soft",
+      "external_id": "nointro:snes:4590AE9D",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "JP",
+      "related_items_group": "ceb2cfe1-e423-5ebc-8d1a-3d74c1c09f87",
+      "release_year": 1997,
+      "title": "Super Bomberman 5: Caravan Event Ban",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FC633ECB",
+        "franchise": "Bomberman",
+        "genre": "Puzzle",
+        "no_intro_name": "Super Bomberman - Panic Bomber World (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 1995,
+        "serial": "SHVC-APBJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Raizing",
+      "external_id": "nointro:snes:FC633ECB",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "JP",
+      "related_items_group": "5b2f5274-c3c4-5bc8-b95a-d91eb6c3b739",
+      "release_year": 1995,
+      "title": "Super Bomberman: Panic Bomber World",
       "variation": null
     },
     {
@@ -108345,6 +110344,39 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EC8C1CCA",
+        "genre": "Racing",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Drift Out (Japan) (En)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 2,
+        "release_year": 1995,
+        "serial": "SHVC-ADOJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dragnet",
+      "external_id": "nointro:snes:EC8C1CCA",
+      "images": [],
+      "language": "En",
+      "publisher": "Accolade",
+      "region": "JP",
+      "related_items_group": "8621a92d-a34c-5cc0-a045-97ff46ee74bf",
+      "release_year": 1995,
+      "title": "Super Drift Out",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Dunk%20Shot%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -108727,6 +110759,61 @@
       "related_items_group": "a4bf4baf-0c18-5f6a-9d9c-a0eec4ff6cb8",
       "release_year": 1992,
       "title": "Super F1 Circus Limited",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BCBABD55",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Famicom Aging Program Ver. 1.00 (Japan) (En)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:BCBABD55",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "275b0f71-3fc9-593a-92fa-d3bc9db4b7f1",
+      "release_year": null,
+      "title": "Super Famicom Aging Program Ver. 1.00",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AD3EC05C",
+        "no_intro_name": "Super Famicom Box 4S Attraction (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:AD3EC05C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5b6bde2b-52a3-5822-8f7c-4fe6f2277f0e",
+      "release_year": null,
+      "title": "Super Famicom Box 4S Attraction",
       "variation": null
     },
     {
@@ -109341,6 +111428,36 @@
       "release_year": 1992,
       "title": "Super Fire Pro Wrestling 2",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "10D71B45",
+        "franchise": "Fire Pro Wrestling",
+        "genre": "Sports",
+        "no_intro_name": "Super Fire Pro Wrestling 3 (Japan) (Auto Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Human Club",
+      "external_id": "nointro:snes:10D71B45",
+      "images": [],
+      "language": null,
+      "publisher": "Human",
+      "region": "JP",
+      "related_items_group": "acf29e3c-22ae-5527-ae13-aa3e33f49129",
+      "release_year": 1993,
+      "title": "Super Fire Pro Wrestling 3",
+      "variation": "Auto Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Fire%20Pro%20Wrestling%20III%20-%20Easy%20Type%20%28Japan%29.png",
@@ -109959,6 +112076,36 @@
       "related_items_group": "0526e10f-b33c-5fa8-bec7-6bf2c91c9b59",
       "release_year": 1995,
       "title": "Super Formation Soccer 95: della Serie A",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1CF83BC2",
+        "genre": "Sports",
+        "no_intro_name": "Super Formation Soccer 95 - della Serie A - UCC Xaqua Version (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 1995,
+        "serial": "SHVC-A95J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Human Entertainment",
+      "external_id": "nointro:snes:1CF83BC2",
+      "images": [],
+      "language": null,
+      "publisher": "Human",
+      "region": "JP",
+      "related_items_group": "8722f320-79b3-5e75-950d-21a4a7947c17",
+      "release_year": 1995,
+      "title": "Super Formation Soccer 95: della Serie A: UCC Xaqua Version",
       "variation": null
     },
     {
@@ -115260,6 +117407,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B6891571",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super NES Control Deck Tester (Japan) (En) (Rev 1)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:B6891571",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3da1718e-63a3-52c5-b6e6-6a784cabe2b2",
+      "release_year": null,
+      "title": "Super NES Control Deck Tester",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Nichibutsu%20Mahjong%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -115540,6 +117716,87 @@
       "release_year": 1994,
       "title": "Super Ninja-kun",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A2315A14",
+        "genre": "Shooter",
+        "no_intro_name": "Super Noah's Ark 3D (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Wisdom Tree",
+      "external_id": "nointro:snes:A2315A14",
+      "images": [],
+      "language": null,
+      "publisher": "Wisdom Tree",
+      "region": "NA",
+      "related_items_group": "4d8a992a-16b4-5617-bd86-3d48b3ac3551",
+      "release_year": 1994,
+      "title": "Super Noah's Ark 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2B691DED",
+        "genre": "Shooter",
+        "no_intro_name": "Super Noah's Ark 3D (USA) (Piko Interactive)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Wisdom Tree",
+      "external_id": "nointro:snes:2B691DED",
+      "images": [],
+      "language": null,
+      "publisher": "Wisdom Tree",
+      "region": "NA",
+      "related_items_group": "4d8a992a-16b4-5617-bd86-3d48b3ac3551",
+      "release_year": null,
+      "title": "Super Noah's Ark 3D",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "643D5097",
+        "no_intro_name": "Super Noah's Ark 3D (World) (Steam)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:643D5097",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "4d8a992a-16b4-5617-bd86-3d48b3ac3551",
+      "release_year": null,
+      "title": "Super Noah's Ark 3D",
+      "variation": "Steam"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Nobunaga%20no%20Yabou%20-%20Bushou%20Fuuunroku%20%28Japan%29.png",
@@ -121287,6 +123544,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "02EF410D",
+        "no_intro_name": "Super Turrican Collection (USA) (Strictly Limited Games)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:02EF410D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f5a1c618-7ca1-5498-a706-a53cd157b892",
+      "release_year": null,
+      "title": "Super Turrican Collection",
+      "variation": "Strictly Limited Games"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Ultra%20Baseball%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -122083,6 +124366,36 @@
       "release_year": 1994,
       "title": "Super!! Pachinko",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "26A050C4",
+        "franchise": "Superman",
+        "genre": "Action",
+        "no_intro_name": "Superman (USA) (Auto Demo)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 8,
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sunsoft",
+      "external_id": "nointro:snes:26A050C4",
+      "images": [],
+      "language": null,
+      "publisher": "Blizzard Entertainment",
+      "region": "NA",
+      "related_items_group": "77297634-5b12-58f1-a65a-156d75c36178",
+      "release_year": 1994,
+      "title": "Superman",
+      "variation": "Auto Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Sutobasu%20Yarou%20Show%20%28Japan%29.png",
@@ -125684,6 +127997,36 @@
       "related_items_group": "1d753a8e-8597-5535-9c4b-c58dda1221c5",
       "release_year": 1995,
       "title": "Tengai Makyou Zero",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BF8FEF7A",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Tengai Makyou Zero - Shounen Jump no Shou (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "SHVC-AZRJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Red Company",
+      "external_id": "nointro:snes:BF8FEF7A",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "JP",
+      "related_items_group": "65e1c4aa-dbfd-5bab-830e-d43312627b9b",
+      "release_year": 1995,
+      "title": "Tengai Makyou Zero: Shounen Jump no Shou",
       "variation": null
     },
     {
@@ -132901,6 +135244,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "315AF696",
+        "genre": "Sports",
+        "no_intro_name": "Sporting News, The - Baseball (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 6,
+        "release_year": 1995,
+        "serial": "SNS-AWBE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson Soft",
+      "external_id": "nointro:snes:315AF696",
+      "images": [],
+      "language": null,
+      "publisher": "Hudson",
+      "region": "NA",
+      "related_items_group": "76e9651a-0f7e-5035-a922-24159c111083",
+      "release_year": 1995,
+      "title": "The Sporting News: Baseball",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Aquatic%20Games%20Starring%20the%20Aquabats%2C%20The%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -134126,6 +136499,35 @@
       "release_year": 1994,
       "title": "Tin Star",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "BFD26228",
+        "genre": "Platform",
+        "no_intro_name": "Tinhead (World) (Piko Interactive)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "release_month": 4,
+        "release_year": 2019,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "MicroProse",
+      "external_id": "nointro:snes:BFD26228",
+      "images": [],
+      "language": null,
+      "publisher": "MicroProse",
+      "region": "WORLD",
+      "related_items_group": "51900958-ac70-5536-835e-3fbabdfdba4d",
+      "release_year": 2019,
+      "title": "Tinhead",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Tintin%20in%20Tibet%20%28Europe%29%20%28En%2CEs%2CSv%29.png",
@@ -135832,6 +138234,58 @@
       "variation": "Piko Interactive"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "39F11CB4",
+        "no_intro_name": "Top Racer Crossroads (World) (QUByte Classics)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:39F11CB4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "be94de25-4c03-5b3b-83fa-0436ff0c2a80",
+      "release_year": null,
+      "title": "Top Racer Crossroads",
+      "variation": "QUByte Classics"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "CABD55E6",
+        "no_intro_name": "Top Racer Crossroads (World) (v1.1) (QUByte Classics)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:snes:CABD55E6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "be94de25-4c03-5b3b-83fa-0436ff0c2a80",
+      "release_year": null,
+      "title": "Top Racer Crossroads",
+      "variation": "v1.1, QUByte Classics"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Toride%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -136717,6 +139171,32 @@
       "related_items_group": "041d5c4b-99ec-53b1-970c-5499906bb890",
       "release_year": 1996,
       "title": "Treasure Hunter G",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8E647468",
+        "no_intro_name": "Tri-Star (USA)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:snes:8E647468",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "e5dd7e2b-48da-524c-8997-7e9a76037868",
+      "release_year": null,
+      "title": "Tri-Star",
       "variation": null
     },
     {
@@ -138316,6 +140796,40 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "43B1AAD9",
+        "genre": "Puzzle",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Ugoku E Ver. 2.0 - Aryol (Japan) (En,Ja)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1994,
+        "serial": "SHVC-X3",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Altron",
+      "external_id": "nointro:snes:43B1AAD9",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "Altron",
+      "region": "JP",
+      "related_items_group": "e9cfe94c-717b-519c-acf9-8e51b6f24896",
+      "release_year": 1994,
+      "title": "Ugoku E Ver. 2.0: Aryol",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Ultima%20Gaiden%20-%20Kuro%20Kishi%20no%20Inbou%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -138454,6 +140968,36 @@
       "related_items_group": "c40e6b33-02f0-5dea-99b9-590f943c3228",
       "release_year": 1994,
       "title": "Ultima VII: The Black Gate",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DDDB20AD",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Ultima - Kyouryuu Teikoku - The Savage Empire (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1995,
+        "serial": "SHVC-AVGJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Origin Systems",
+      "external_id": "nointro:snes:DDDB20AD",
+      "images": [],
+      "language": null,
+      "publisher": "Pony Canyon",
+      "region": "JP",
+      "related_items_group": "b63d3ce1-cf1c-5ade-b720-2d26950db0e6",
+      "release_year": 1995,
+      "title": "Ultima: Kyouryuu Teikoku: The Savage Empire",
       "variation": null
     },
     {
@@ -140859,6 +143403,40 @@
       "related_items_group": "27397af0-b632-55af-bf4a-b8bbc9c77d3e",
       "release_year": 1994,
       "title": "Vortex",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "51E8A19C",
+        "genre": "Racing",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Vortex - The FX Robot Battle (Japan) (En,Ja)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1994,
+        "serial": "SHVC-4V",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Argonaut Software",
+      "external_id": "nointro:snes:51E8A19C",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "Electro Brain Corp.",
+      "region": "JP",
+      "related_items_group": "b38c425f-110b-5538-afa3-fbcd54b17921",
+      "release_year": 1994,
+      "title": "Vortex: The FX Robot Battle",
       "variation": null
     },
     {
@@ -146489,6 +149067,36 @@
       "variation": "v1.0.1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B5292147",
+        "genre": "Adventure",
+        "no_intro_name": "Yadamon - Wonderland Dream (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 1993,
+        "serial": "SHVC-YA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sting Entertainment",
+      "external_id": "nointro:snes:B5292147",
+      "images": [],
+      "language": null,
+      "publisher": "Tokuma Shoten",
+      "region": "JP",
+      "related_items_group": "752f76ce-5870-5740-984d-d3af76115e00",
+      "release_year": 1993,
+      "title": "Yadamon: Wonderland Dream",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Yakouchuu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -148598,6 +151206,36 @@
       "release_year": 1991,
       "title": "Zelda no Densetsu: Kamigami no Triforce",
       "variation": "Rev 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5409D4F4",
+        "genre": "Racing",
+        "no_intro_name": "Zen-Nihon GT Senshuken - Hyper Battle Game (Japan)",
+        "platform": "SNES / Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1995,
+        "serial": "SHVC-AGVJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "C.P. Brain",
+      "external_id": "nointro:snes:5409D4F4",
+      "images": [],
+      "language": null,
+      "publisher": "Kaneko",
+      "region": "JP",
+      "related_items_group": "19034ccd-9d46-500e-b5cd-173b3ff8afaf",
+      "release_year": 1995,
+      "title": "Zen-Nihon GT Senshuken: Hyper Battle Game",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Zen-Nihon%20Pro%20Wres%20%28Japan%29.png",

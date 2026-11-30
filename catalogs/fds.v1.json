@@ -243,6 +243,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "672B7F6C",
+        "genre": "Puzzle",
+        "no_intro_name": "Aki to Tsukasa no Fushigi no Kabe (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:672B7F6C",
+      "images": [],
+      "language": null,
+      "publisher": "New System House Oh!",
+      "region": "JP",
+      "related_items_group": "0f536814-c310-5d92-9e8d-3e187ae51884",
+      "release_year": 1988,
+      "title": "Aki to Tsukasa no Fushigi no Kabe",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Akumajou%20Dracula%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -683,6 +712,68 @@
       "release_year": 1988,
       "title": "Akuu Senki Raijin",
       "variation": "Disk Writer"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "43E7FE95",
+        "franchise": "Mario Bros",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "All Night Nippon Super Mario Bros. (Japan) (En) (Promo)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1986,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nintendo",
+      "external_id": "nointro:fds:43E7FE95",
+      "images": [],
+      "language": "En",
+      "publisher": "Fuji Television Network",
+      "region": "JP",
+      "related_items_group": "8f645866-14a6-5005-b11d-3be7a1409581",
+      "release_year": 1986,
+      "title": "All Night Nippon Super Mario Bros.",
+      "variation": "Promo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CA2DD5C5",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "All Night Nippon Super Mario Bros. (Japan) (En) (Promo)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:CA2DD5C5",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8f645866-14a6-5005-b11d-3be7a1409581",
+      "release_year": null,
+      "title": "All Night Nippon Super Mario Bros.",
+      "variation": "Promo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Apple%20Town%20Monogatari%20-%20Little%20Computer%20People%20%28Japan%29.png",
@@ -1841,6 +1932,387 @@
       "variation": "Wii and Wii U Virtual Console"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E89FED10",
+        "genre": "Card",
+        "no_intro_name": "Bishoujo Alien Battle (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:E89FED10",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "a4c22ab3-c70e-5912-afe1-4dca4e77f2b4",
+      "release_year": 1990,
+      "title": "Bishoujo Alien Battle",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "058330FE",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Bishoujo Control (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Wild",
+      "external_id": "nointro:fds:058330FE",
+      "images": [],
+      "language": null,
+      "publisher": "Wild",
+      "region": "JP",
+      "related_items_group": "a81efcdf-a57e-514a-8867-1af060023acc",
+      "release_year": 1990,
+      "title": "Bishoujo Control",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "798BEA42",
+        "franchise": "Bishoujo Hanafuda Club",
+        "genre": "Board",
+        "no_intro_name": "Bishoujo Hanafuda Club Vol.1 - Oichokabu Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:798BEA42",
+      "images": [],
+      "language": null,
+      "publisher": "Super Pig",
+      "region": "JP",
+      "related_items_group": "1f9975ac-52b9-5714-9562-f7d4ecc0feb9",
+      "release_year": 1989,
+      "title": "Bishoujo Hanafuda Club Vol.1: Oichokabu Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "478F36D6",
+        "franchise": "Bishoujo Hanafuda Club",
+        "genre": "Board",
+        "no_intro_name": "Bishoujo Hanafuda Club Vol.2 - Koikoi Bakappana Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:478F36D6",
+      "images": [],
+      "language": null,
+      "publisher": "Super Pig",
+      "region": "JP",
+      "related_items_group": "dff842d0-e3d7-5c59-ae39-91d6bdbe6f8b",
+      "release_year": 1989,
+      "title": "Bishoujo Hanafuda Club Vol.2: Koikoi Bakappana Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FF06EB11",
+        "genre": "Board",
+        "no_intro_name": "Bishoujo Kachinuki Renju - Gomoku Narabe (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:FF06EB11",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "1a0da79e-dc0a-5bf1-b9b1-3946f0402d9e",
+      "release_year": 1989,
+      "title": "Bishoujo Kachinuki Renju: Gomoku Narabe",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DEAEF7E0",
+        "genre": "Board",
+        "no_intro_name": "Bishoujo Mahjong Club (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:DEAEF7E0",
+      "images": [],
+      "language": null,
+      "publisher": "Mimi-Pro",
+      "region": "JP",
+      "related_items_group": "a0abf709-fcb8-5253-a3cb-dca34c0c595a",
+      "release_year": 1988,
+      "title": "Bishoujo Mahjong Club",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BEB6DD2A",
+        "genre": "Adult",
+        "no_intro_name": "Bishoujo Sexy Derby (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:BEB6DD2A",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "170d64ac-c49b-58cf-9e51-68f6f3cf1114",
+      "release_year": 1988,
+      "title": "Bishoujo Sexy Derby",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6B0F343E",
+        "genre": "Puzzle",
+        "no_intro_name": "Bishoujo Sexy Puzzle (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:6B0F343E",
+      "images": [],
+      "language": null,
+      "publisher": "Super Pig",
+      "region": "JP",
+      "related_items_group": "89536148-d600-5465-828e-a1efc14bcb10",
+      "release_year": 1988,
+      "title": "Bishoujo Sexy Puzzle",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BC15B7F1",
+        "genre": "Adult",
+        "no_intro_name": "Bishoujo Sexy Slot (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:BC15B7F1",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "d5f9977e-9956-5883-b56e-618e5ac76bae",
+      "release_year": 1988,
+      "title": "Bishoujo Sexy Slot",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8E0BBA37",
+        "franchise": "Bishoujo Shashinkan",
+        "genre": "Adult",
+        "no_intro_name": "Bishoujo Shashinkan - Moving School (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HARD",
+      "external_id": "nointro:fds:8E0BBA37",
+      "images": [],
+      "language": null,
+      "publisher": "Phoenix Games",
+      "region": "JP",
+      "related_items_group": "0f3f9ad9-8675-5916-af2f-bba979584cf6",
+      "release_year": 1988,
+      "title": "Bishoujo Shashinkan: Moving School",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D761A49C",
+        "franchise": "Bishoujo Shashinkan",
+        "genre": "Simulation",
+        "no_intro_name": "Bishoujo Shashinkan - Studio Cut (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HARD",
+      "external_id": "nointro:fds:D761A49C",
+      "images": [],
+      "language": null,
+      "publisher": "Phoenix Games",
+      "region": "JP",
+      "related_items_group": "4b4eee30-2a23-5996-93e5-4d7428b90bc3",
+      "release_year": 1988,
+      "title": "Bishoujo Shashinkan: Studio Cut",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6E59EC4F",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Bodyconquest I - Abakareshi Musumetachi (Japan) (Disk 1)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:6E59EC4F",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "4eef9fee-04a0-579c-96ed-38b92ddec176",
+      "release_year": 1987,
+      "title": "Bodyconquest I: Abakareshi Musumetachi",
+      "variation": "Disk 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DD80EA36",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Bodyconquest I - Abakareshi Musumetachi (Japan) (Disk 2)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:DD80EA36",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "4eef9fee-04a0-579c-96ed-38b92ddec176",
+      "release_year": 1987,
+      "title": "Bodyconquest I: Abakareshi Musumetachi",
+      "variation": "Disk 2"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Bomberman%20%28Japan%29%20%28Disk%20Writer%29.png",
       "custom_fields": {
         "countries": [
@@ -2828,6 +3300,156 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6F298C83",
+        "franchise": "Comic Sakka Series Touma Senki",
+        "genre": "Adult",
+        "no_intro_name": "Comic Sakka Series Touma Senki #1 - Mashoujo Gakuen Evil (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:6F298C83",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "48971c8f-294b-58ad-a96c-45b18b855074",
+      "release_year": 1990,
+      "title": "Comic Sakka Series Touma Senki #1: Mashoujo Gakuen Evil",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6532906E",
+        "franchise": "Comic Sakka Series Touma Senki",
+        "genre": "Shooter",
+        "no_intro_name": "Comic Sakka Series Touma Senki #2 - Mermaid no Gyakushuu (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:6532906E",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "5ea05673-f06e-5a21-b925-253fad09a939",
+      "release_year": 1990,
+      "title": "Comic Sakka Series Touma Senki #2: Mermaid no Gyakushuu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6880B1F3",
+        "franchise": "Comic Sakka Series Touma Senki",
+        "genre": "Shooter",
+        "no_intro_name": "Comic Sakka Series Touma Senki #3 - Ryuujin Sensei Kikiippatsu (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:6880B1F3",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "3330a0f4-1375-5c84-8fc4-64bf49cdd832",
+      "release_year": 1990,
+      "title": "Comic Sakka Series Touma Senki #3: Ryuujin Sensei Kikiippatsu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EDDB3816",
+        "franchise": "Comic Sakka Series Touma Senki",
+        "genre": "Card",
+        "no_intro_name": "Comic Sakka Series Touma Senki #4 - Tenkuu Ryuumaou Fukkatsu (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:EDDB3816",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "90d0c1aa-2e44-5352-b1bb-0f8bc1d7c35a",
+      "release_year": 1990,
+      "title": "Comic Sakka Series Touma Senki #4: Tenkuu Ryuumaou Fukkatsu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A3BD4E0B",
+        "franchise": "Comic Sakka Series Touma Senki",
+        "genre": "Card",
+        "no_intro_name": "Comic Sakka Series Touma Senki #5 - Youjuu Rudo no Chousen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:A3BD4E0B",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "d9a828d3-105c-5f74-b2a9-76b9f5839f15",
+      "release_year": 1990,
+      "title": "Comic Sakka Series Touma Senki #5: Youjuu Rudo no Chousen",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Dandy%20-%20Zeuon%20no%20Fukkatsu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -2914,6 +3536,35 @@
       "related_items_group": "b5ad7f99-0736-525c-8afe-4a7bd18c08ec",
       "release_year": 1988,
       "title": "Dandy: Zeuon no Fukkatsu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AD361F32",
+        "genre": "Gambling",
+        "no_intro_name": "Date de Blackjack (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 5,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:AD361F32",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "fb1dfdba-bed7-53d5-b0b6-fde525ed25ed",
+      "release_year": 1990,
+      "title": "Date de Blackjack",
       "variation": null
     },
     {
@@ -3361,6 +4012,136 @@
       "release_year": 1987,
       "title": "Dirty Pair: Project Eden",
       "variation": "Rev 1, Disk Writer"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0DD82733",
+        "no_intro_name": "Disk Hacker II - Copy Plus 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:0DD82733",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5621adc7-a4d8-56b1-b341-f1c71c55a051",
+      "release_year": null,
+      "title": "Disk Hacker II: Copy Plus 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "853A611F",
+        "no_intro_name": "Disk Hacker - Version 1.0 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:853A611F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1f4724c9-67b5-5639-99b2-ade55dd31c54",
+      "release_year": null,
+      "title": "Disk Hacker: Version 1.0",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "35039547",
+        "no_intro_name": "Disk Hacker - Version 1.2 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:35039547",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d6a9e3af-d8e7-569d-bb3e-efa435d285ce",
+      "release_year": null,
+      "title": "Disk Hacker: Version 1.2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9C3790D3",
+        "no_intro_name": "Disk Hacker - Version 1.3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:9C3790D3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "19b58462-e988-5408-acf2-9d9304913a1b",
+      "release_year": null,
+      "title": "Disk Hacker: Version 1.3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9F87B85B",
+        "no_intro_name": "Disk Keeper (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:9F87B85B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "401e87e8-19c4-5801-b97c-5714150dc5e9",
+      "release_year": null,
+      "title": "Disk Keeper",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Donkey%20Kong%20%28Japan%29%20%28Disk%20Writer%29.png",
@@ -4295,6 +5076,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "13B688B4",
+        "genre": "Adult",
+        "no_intro_name": "Emi-chan no Moero Yakyuuken! (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:13B688B4",
+      "images": [],
+      "language": null,
+      "publisher": "New System House Oh!",
+      "region": "JP",
+      "related_items_group": "429abe3e-4483-5ddb-b4e4-4d267d22eab7",
+      "release_year": 1987,
+      "title": "Emi-chan no Moero Yakyuuken!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Esper%20Dream%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -5004,6 +5814,35 @@
       "related_items_group": "95f87a30-e4de-5ea2-ad99-afec9963af29",
       "release_year": 1988,
       "title": "Exciting Soccer: Konami Cup",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AC7ED005",
+        "genre": "Pinball",
+        "no_intro_name": "Fairy Pinball - Yousei Tachi no Pinball (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:AC7ED005",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "1606a92f-91f9-554e-ae9e-f8a07132c2be",
+      "release_year": 1987,
+      "title": "Fairy Pinball: Yousei Tachi no Pinball",
       "variation": null
     },
     {
@@ -8147,6 +8986,224 @@
       "variation": "Rev 2, Developer Card"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "722ECA6D",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 1 - Disk 1 - Mahjong Game Hontai (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:722ECA6D",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "9d9eb950-ab0c-5aeb-a84e-4d4a82c0ad55",
+      "release_year": 1987,
+      "title": "Fruits Mahjong 1: Disk 1: Mahjong Game Hontai",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F4300462",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 1 - Disk 2 - Dai H Taikai (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:F4300462",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "7b97df0d-39d6-5471-855d-f08459be4543",
+      "release_year": 1987,
+      "title": "Fruits Mahjong 1: Disk 2: Dai H Taikai",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D065DFCF",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 2 - Disk 1 - Tokimeki Gals (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:D065DFCF",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "500683ee-2729-53ee-b5c4-5a8d810e9939",
+      "release_year": null,
+      "title": "Fruits Mahjong 2: Disk 1: Tokimeki Gals",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EFF1B027",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 2 - Disk 2 - Yonin to Dai H Taikai (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:EFF1B027",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "78543250-fc14-56d9-b863-2da1eca63fc0",
+      "release_year": null,
+      "title": "Fruits Mahjong 2: Disk 2: Yonin to Dai H Taikai",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1F0E3CBC",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 3 - Disk 1 - Yonin no Tenshi Tachi (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:1F0E3CBC",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "3c06f6e7-4051-5374-819c-65ebb08327c0",
+      "release_year": null,
+      "title": "Fruits Mahjong 3: Disk 1: Yonin no Tenshi Tachi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7D853EEC",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 3 - Disk 2 - Tottemo H na Gogo (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:7D853EEC",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "c74af4cf-e530-5d86-8821-c92739daaf87",
+      "release_year": null,
+      "title": "Fruits Mahjong 3: Disk 2: Tottemo H na Gogo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F5DE88B1",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 4 - Disk 1 - Bishoujo Connection (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:F5DE88B1",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "fd58ce78-9ef4-5ce3-bb97-03793c79ad4c",
+      "release_year": null,
+      "title": "Fruits Mahjong 4: Disk 1: Bishoujo Connection",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4A42467D",
+        "genre": "Board",
+        "no_intro_name": "Fruits Mahjong 4 - Disk 2 - Daitan H na Hirusagari (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:4A42467D",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "831da1ad-b75b-596e-a2c3-e2bc93f1a0d0",
+      "release_year": null,
+      "title": "Fruits Mahjong 4: Disk 2: Daitan H na Hirusagari",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Fuuun%20Shourin%20Ken%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -8594,6 +9651,35 @@
       "related_items_group": "474c894e-a305-560a-a683-b02cff369784",
       "release_year": null,
       "title": "Gall Force: Eternal Story",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DA1E66C9",
+        "genre": "Adult",
+        "no_intro_name": "Game no Tatsujin - Money Wars (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:DA1E66C9",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "35f9920f-b12f-5f70-ad28-57a94e9c5fd3",
+      "release_year": 1987,
+      "title": "Game no Tatsujin: Money Wars",
       "variation": null
     },
     {
@@ -9938,6 +11024,32 @@
       "variation": "Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1D234703",
+        "no_intro_name": "Graphic Editor Hokusai - Ver 1.2 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:1D234703",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9b9cd978-5ed0-571c-a747-790a097d8846",
+      "release_year": null,
+      "title": "Graphic Editor Hokusai: Ver 1.2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Green%20Beret%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -10381,6 +11493,35 @@
       "related_items_group": "a03846ed-cefd-5afc-a633-2ae4f4236626",
       "release_year": 1987,
       "title": "Hao-kun no Fushigi na Tabi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E918A01A",
+        "genre": "Gambling",
+        "no_intro_name": "Hayama Reiko no Date de Blackjack (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 5,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:E918A01A",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "63cbb2c0-cbaa-554a-a422-89c02383e2d4",
+      "release_year": 1990,
+      "title": "Hayama Reiko no Date de Blackjack",
       "variation": null
     },
     {
@@ -11716,6 +12857,34 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "72A0BD81",
+        "genre": "Various",
+        "no_intro_name": "Jingorou (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "I2 (Aitsu)",
+      "external_id": "nointro:fds:72A0BD81",
+      "images": [],
+      "language": null,
+      "publisher": "I2 (Aitsu)",
+      "region": "JP",
+      "related_items_group": "54716956-8f36-58ac-b167-f8546ae1b5f8",
+      "release_year": 1988,
+      "title": "Jingorou",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Kaettekita%20Mario%20Bros.%20%28Japan%29%20%28Disk%20Writer%29.png",
       "custom_fields": {
         "countries": [
@@ -12607,6 +13776,64 @@
       "variation": "Rev 1, Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "66686B06",
+        "genre": "Adventure",
+        "no_intro_name": "Kind Gal's (Japan) (Disk 1)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HARD",
+      "external_id": "nointro:fds:66686B06",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "eb7455bb-3e7b-5db1-ace9-e5031ef03ea8",
+      "release_year": 1987,
+      "title": "Kind Gal's",
+      "variation": "Disk 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "65C5AAEC",
+        "genre": "Adventure",
+        "no_intro_name": "Kind Gal's (Japan) (Disk 2)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HARD",
+      "external_id": "nointro:fds:65C5AAEC",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "eb7455bb-3e7b-5db1-ace9-e5031ef03ea8",
+      "release_year": 1987,
+      "title": "Kind Gal's",
+      "variation": "Disk 2"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Kinnikuman%20-%20Kinnikusei%20Oui%20Soudatsusen%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -13055,6 +14282,64 @@
       "variation": "Rev 1, Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8A286B73",
+        "genre": "Adult",
+        "no_intro_name": "Kobayashi Hitomi no Hold Up (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:8A286B73",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "a873ca4f-a731-5e80-9ee2-bb57b1f40ca0",
+      "release_year": 1990,
+      "title": "Kobayashi Hitomi no Hold Up",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "187EC24C",
+        "genre": "Sports",
+        "no_intro_name": "Kobayashi Hitomi Shocking Tennis (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:187EC24C",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "604a904a-c5bc-5963-810c-88a30854b1e4",
+      "release_year": 1990,
+      "title": "Kobayashi Hitomi Shocking Tennis",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Konamic%20Ice%20Hockey%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -13323,6 +14608,32 @@
       "related_items_group": "ad0f843f-0f6f-5502-9076-7e0c70834a2c",
       "release_year": null,
       "title": "Koneko Monogatari: The Adventures of Chatran",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2AEF8CC2",
+        "no_intro_name": "Kosodate Gokko (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:2AEF8CC2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2cbf98f5-4088-564d-98b4-29b1327f5d6a",
+      "release_year": null,
+      "title": "Kosodate Gokko",
       "variation": null
     },
     {
@@ -13668,6 +14979,146 @@
       "release_year": null,
       "title": "Link no Bouken: The Legend of Zelda 2",
       "variation": "Rev 1, Wii and Wii U Virtual Console"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "25F0A30F",
+        "genre": "Adult",
+        "no_intro_name": "Lipstick #1 - Lolita Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:25F0A30F",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "36621f8e-52de-5c1a-8bfc-f7732c035aa0",
+      "release_year": 1988,
+      "title": "Lipstick #1: Lolita Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "784EE9C5",
+        "genre": "Adult",
+        "no_intro_name": "Lipstick #2 - Joshi Gakusei Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:784EE9C5",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "4cdf6ac8-093d-51c9-8f59-e940ae8b6c2e",
+      "release_year": 1988,
+      "title": "Lipstick #2: Joshi Gakusei Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "416315EC",
+        "genre": "Adult",
+        "no_intro_name": "Lipstick #3 - OL Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:416315EC",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "63ba258c-1c6f-5b6c-b310-4ae65ccc6f6d",
+      "release_year": 1988,
+      "title": "Lipstick #3: OL Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3C636CE0",
+        "genre": "Adult",
+        "no_intro_name": "Lipstick #4 - Hakui no Tenshi Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:3C636CE0",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "116f626a-3e3e-58cd-83e2-b032031327c4",
+      "release_year": 1988,
+      "title": "Lipstick #4: Hakui no Tenshi Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "30472B1E",
+        "genre": "Adult",
+        "no_intro_name": "Lipstick #5 - Stewardess Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:30472B1E",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "b5154b63-b8b6-55b4-8f10-1fb95955af4e",
+      "release_year": 1988,
+      "title": "Lipstick #5: Stewardess Hen",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Lutter%20%28Japan%29%20%28Disk%20Writer%29.png",
@@ -14205,6 +15656,35 @@
       "related_items_group": "4d377d4b-9e66-5c6f-9d4a-0ca047aa64cc",
       "release_year": 1986,
       "title": "Mahjong",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "19AE50DD",
+        "genre": "Adult",
+        "no_intro_name": "Mahjong Goraku - Bishoujo Meijinsen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Indies Soft",
+      "external_id": "nointro:fds:19AE50DD",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "124f08c9-2a43-5abd-9465-431941952922",
+      "release_year": 1987,
+      "title": "Mahjong Goraku: Bishoujo Meijinsen",
       "variation": null
     },
     {
@@ -17777,6 +19257,58 @@
       "variation": "Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3056129D",
+        "no_intro_name": "Quick Hunter (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:3056129D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9be5fc77-cc16-59c9-a24c-26f1fbb5dda2",
+      "release_year": null,
+      "title": "Quick Hunter",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "20CC5678",
+        "no_intro_name": "Quick Hunter - Parameter Disk Vol.1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:20CC5678",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7609a00a-3708-5c32-882a-a9beabd48111",
+      "release_year": null,
+      "title": "Quick Hunter: Parameter Disk Vol.1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Radical%20Bomber%21%21%20Jirai-kun%20%28Japan%29%20%28Disk%20Writer%29.png",
       "custom_fields": {
         "countries": [
@@ -18351,6 +19883,174 @@
       "related_items_group": "bbf9c41c-b219-545a-98d6-d70cb5a7dac4",
       "release_year": null,
       "title": "Roger Rabbit",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A6B85A58",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:A6B85A58",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "76302aa6-c836-5252-ac9d-2b17e351ccd8",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5FF683AF",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 2 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:5FF683AF",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "aa94c6bd-0e61-5971-a304-afa44f350365",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DA347669",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:DA347669",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "e5a3327b-57be-58e7-98ab-e69b86a3252f",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A887BC15",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 4 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:A887BC15",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "f2d837af-b76c-5e51-ad0e-fffd20387671",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C09721A9",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 5 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:C09721A9",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "9eb09428-241c-59e9-9a3d-4fa80b04cfdc",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 5",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "69B6AFED",
+        "genre": "Adult",
+        "no_intro_name": "Sailor Fuku Bishoujo Zukan Vol. 6 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:69B6AFED",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "da5d0e60-7e95-560c-9b57-f40822231f60",
+      "release_year": 1989,
+      "title": "Sailor Fuku Bishoujo Zukan Vol. 6",
       "variation": null
     },
     {
@@ -19235,6 +20935,63 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "413E49DA",
+        "genre": "Adult",
+        "no_intro_name": "Sexy Invaders (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:413E49DA",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "52884d2d-88a8-58ca-9d46-4a4c756e96a9",
+      "release_year": 1990,
+      "title": "Sexy Invaders",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FAA53B67",
+        "genre": "Adult",
+        "no_intro_name": "Sexy Yakyuuken Adventure II - Gal's Dungeon Part II (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:FAA53B67",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "e81dfbf8-ac54-57d5-9edc-d3d59a12b322",
+      "release_year": 1989,
+      "title": "Sexy Yakyuuken Adventure II: Gal's Dungeon Part II",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Silviana%20-%20Ai%20Ippai%20no%20Little%20Angel%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -19596,6 +21353,32 @@
       "variation": "Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "837A5D11",
+        "no_intro_name": "Souseiki Fammy - ROM-QD for 256K+64K (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:837A5D11",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f42871a6-5f9f-5bef-ac9a-5fb48eca78b8",
+      "release_year": null,
+      "title": "Souseiki Fammy: ROM-QD for 256K+64K",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Suishou%20no%20Dragon%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -19683,6 +21466,448 @@
       "related_items_group": "5d4fe15c-36ab-55ab-9680-6d1f5981f3cd",
       "release_year": null,
       "title": "Suishou no Dragon",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8AD85107",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:8AD85107",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1e9509b1-b001-5358-a474-5fd95c5bfbda",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2815D134",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 2 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:2815D134",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d2f1d237-690b-5fe4-a305-302002226869",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7054AF28",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:7054AF28",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ef17e8f8-2c7b-5f88-8efd-43fd748b862f",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4A650886",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 4 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:4A650886",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "57d89af1-508d-5518-909c-d1932a639894",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7590F76C",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 5 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:7590F76C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "32dd4372-ea3f-509b-bbd5-5ecfd58c120e",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 5",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "547DE15E",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'D167B23' no. 6 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:547DE15E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "77b61feb-5e0c-5b28-b9da-b4fa4705ea67",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'D167B23' no. 6",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9810A7D0",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'E180L05' no. 1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:9810A7D0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "52f9b109-3a2d-5745-b7f7-98c5c87fbca5",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'E180L05' no. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "238D88E4",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'E180L05' no. 2 and no. 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:238D88E4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2f0c315c-6957-5c34-a817-a107dc6d7a96",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'E180L05' no. 2 and no. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7828517A",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'E180L05' no. 4 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:7828517A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b6b5729c-1512-5fd9-b075-abc5ce2bc1cf",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'E180L05' no. 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A4FE33BF",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'F087D22' (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:A4FE33BF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cacd066f-4641-5ec9-bafd-164976f3f25a",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'F087D22'",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "91BFF1E3",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'F266F13' (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:91BFF1E3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "22ee664a-6487-529a-960c-82a5ef01045d",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'F266F13'",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2F0D5D42",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'G188D21N' no. 1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:2F0D5D42",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0694baf9-2490-5d32-973d-e6b145868e55",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'G188D21N' no. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4FF0793D",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'G188D21N' no. 2 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:4FF0793D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fc3e09ea-a62d-54d0-80db-dcfe8ed429d1",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'G188D21N' no. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3FEA310E",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'G188D21N' no. 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:3FEA310E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "342f0f5c-d403-51b6-beba-dceb40625cc3",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'G188D21N' no. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "45D4A8A7",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'J226I22' no. 1 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:45D4A8A7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "80cea141-323c-5edd-aa03-fb9aa162f985",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'J226I22' no. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2DFFCF5E",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'J226I22' no. 3 (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:2DFFCF5E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9e61410c-ce67-5363-8766-3fb2f58683ca",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'J226I22' no. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0858AA6B",
+        "no_intro_name": "Sunsoft Dev Disk Lot - 'K057G06' (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:fds:0858AA6B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4b27f9aa-4e58-52db-b3a7-94ad85ef540f",
+      "release_year": null,
+      "title": "Sunsoft Dev Disk Lot: 'K057G06'",
       "variation": null
     },
     {
@@ -21231,6 +23456,89 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0082D965",
+        "genre": "Adult",
+        "no_intro_name": "Tenshitachi no Houkago (Japan) (Disk 1)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:0082D965",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "1cd0f354-b183-5569-a2e9-4a6ad79c0b19",
+      "release_year": 1989,
+      "title": "Tenshitachi no Houkago",
+      "variation": "Disk 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1D47C48F",
+        "genre": "Adult",
+        "no_intro_name": "Tenshitachi no Houkago (Japan) (Disk 2)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Mimi-Pro",
+      "external_id": "nointro:fds:1D47C48F",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "1cd0f354-b183-5569-a2e9-4a6ad79c0b19",
+      "release_year": 1989,
+      "title": "Tenshitachi no Houkago",
+      "variation": "Disk 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6781C413",
+        "genre": "Sports",
+        "no_intro_name": "Golf, The - Bishoujo Classic (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hacker International",
+      "external_id": "nointro:fds:6781C413",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "de5af93c-6bbc-5d2c-a016-c5170f980de1",
+      "release_year": null,
+      "title": "The Golf: Bishoujo Classic",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Monitor%20Puzzle%20Kineko%2C%20The%20-%20Kinetic%20Connection%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -21846,6 +24154,32 @@
       "release_year": null,
       "title": "Tobidase Daisakusen",
       "variation": "Famicom 3D System"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BEA8B9A2",
+        "no_intro_name": "Tonkachi Editor (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:fds:BEA8B9A2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "05125344-ebb8-55c9-9d7e-8b24bcf7613f",
+      "release_year": null,
+      "title": "Tonkachi Editor",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Tooyama%20no%20Kinsan%20Space%20Chou%20-%20Mr.%20Gold%20%28Japan%29.png",
@@ -23332,6 +25666,34 @@
       "variation": "Disk Writer"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "616B9385",
+        "genre": "Adult",
+        "no_intro_name": "Yakyuuken Part II - Gal's Dungeon (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Super Pig",
+      "external_id": "nointro:fds:616B9385",
+      "images": [],
+      "language": null,
+      "publisher": "Hacker International",
+      "region": "JP",
+      "related_items_group": "22f7a1ef-09a2-5fd6-9eab-8b21c30aadb8",
+      "release_year": 1989,
+      "title": "Yakyuuken Part II: Gal's Dungeon",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Youkai%20Yashiki%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -23999,6 +26361,62 @@
       "release_year": null,
       "title": "Zanac",
       "variation": "AI, Project EGG"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D69A4D87",
+        "genre": "Adult",
+        "no_intro_name": "Zatsugaku Olympic Quiz Part II (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Phoenix Games",
+      "external_id": "nointro:fds:D69A4D87",
+      "images": [],
+      "language": null,
+      "publisher": "Phoenix Games",
+      "region": "JP",
+      "related_items_group": "373bd41d-ccc8-58f8-95c1-fd1b1f7177ba",
+      "release_year": 1988,
+      "title": "Zatsugaku Olympic Quiz Part II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A646F79E",
+        "genre": "Adult",
+        "no_intro_name": "Zatsugaku Olympic Quiz - Watanabe Wataru Hen (Japan)",
+        "platform": "Famicom Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Phoenix Games",
+      "external_id": "nointro:fds:A646F79E",
+      "images": [],
+      "language": null,
+      "publisher": "Phoenix Games",
+      "region": "JP",
+      "related_items_group": "1740f69c-a715-559a-815a-85efc48d8d13",
+      "release_year": 1988,
+      "title": "Zatsugaku Olympic Quiz: Watanabe Wataru Hen",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Boxarts/Zelda%20no%20Densetsu%20-%20The%20Hyrule%20Fantasy%20%28Japan%29.png",

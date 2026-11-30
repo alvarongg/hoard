@@ -514,6 +514,61 @@
       "variation": "English Logo"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "CE5648C3",
+        "no_intro_name": "Bomberman Special (Taiwan) (Chinese Logo)",
+        "platform": "SG-1000",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sg1000:CE5648C3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "c36ffdda-25fe-573a-ad10-dee157567283",
+      "release_year": null,
+      "title": "Bomberman Special",
+      "variation": "Chinese Logo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "69FC1494",
+        "franchise": "Bomberman",
+        "genre": "Action",
+        "no_intro_name": "Bomberman Special (Taiwan) (English Logo)",
+        "platform": "SG-1000",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1986,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hudson",
+      "external_id": "nointro:sg1000:69FC1494",
+      "images": [],
+      "language": null,
+      "publisher": "DahJee",
+      "region": "TW",
+      "related_items_group": "c36ffdda-25fe-573a-ad10-dee157567283",
+      "release_year": 1986,
+      "title": "Bomberman Special",
+      "variation": "English Logo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Borderline%20%28Japan%2C%20Europe%2C%20Australia%2C%20New%20Zealand%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -4152,6 +4207,61 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "89BAFEC5",
+        "no_intro_name": "I.Q. (Korea)",
+        "platform": "SG-1000",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sg1000:89BAFEC5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "4dc592b3-e17d-5dbc-94d2-9069b6a9298a",
+      "release_year": null,
+      "title": "I.Q.",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "7654E077",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Kamikaze (France) (En) (SF-7000)",
+        "platform": "SG-1000",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sg1000:7654E077",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "e0bcca55-17c8-569c-900c-d22e42f18b8a",
+      "release_year": null,
+      "title": "Kamikaze",
+      "variation": "SF-7000"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Snaps/King%27s%20Valley%20%28Taiwan%29.png",
       "custom_fields": {
         "countries": [
@@ -5804,6 +5914,35 @@
       "release_year": null,
       "title": "Pop Flamer",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "5CA7B5C4",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Poseidon Wars + Space Panic + Rambo (France) (En) (SF-7000)",
+        "platform": "SG-1000",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sg1000:5CA7B5C4",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f4533c9f-d295-582d-bd22-680dc074c76a",
+      "release_year": null,
+      "title": "Poseidon Wars + Space Panic + Rambo",
+      "variation": "SF-7000"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Q-bert%20%28Japan%29%20%28Othello%20Multivision%29.png",
@@ -8002,6 +8141,32 @@
       "release_year": null,
       "title": "The Castle",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "New Zealand"
+        ],
+        "crc32": "AD19C0A0",
+        "no_intro_name": "Complete Arcade Pack Collection, The (New Zealand) (SF-7000)",
+        "platform": "SG-1000",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:sg1000:AD19C0A0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "4458fd74-d1b8-517f-aaef-fb37e98d216a",
+      "release_year": null,
+      "title": "The Complete Arcade Pack Collection",
+      "variation": "SF-7000"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Snaps/Legend%20of%20Kage%2C%20The%20%28Taiwan%29.png",

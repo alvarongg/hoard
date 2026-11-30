@@ -2441,6 +2441,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7D2E5CF4",
+        "platform": "Saturn",
+        "redump_name": "Aqua-world - Umi Monogatari (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-30301G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:7D2E5CF4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0be658a4-1e38-5e13-8971-d851a207f31e",
+      "release_year": null,
+      "title": "Aqua-world: Umi Monogatari",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Aquazone%20-%20Desktop%20Life%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -3676,6 +3703,33 @@
       "related_items_group": "079081dc-f1f7-542b-949f-ce3903893e44",
       "release_year": null,
       "title": "Ayakashi Ninden Kunoichiban Plus",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1B5F4181",
+        "platform": "Saturn",
+        "redump_name": "Ayrton Senna Personal Talk - Message for the Future (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9020",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:1B5F4181",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c3ea672b-9aca-5c75-89d2-a1cd27f2b856",
+      "release_year": null,
+      "title": "Ayrton Senna Personal Talk: Message for the Future",
       "variation": null
     },
     {
@@ -8586,6 +8640,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "76140996",
+        "platform": "Saturn",
+        "redump_name": "CD-G Test Disc (Japan) (v1.0)",
+        "regions": [
+          "JP"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:76140996",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "33b44ae7-a0eb-514b-90b0-f088e2f705f9",
+      "release_year": null,
+      "title": "CD-G Test Disc",
+      "variation": "v1.0"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D231CDC8",
+        "platform": "Saturn",
+        "redump_name": "CD-G Test Disc (Japan) (v2.0)",
+        "regions": [
+          "JP"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D231CDC8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "33b44ae7-a0eb-514b-90b0-f088e2f705f9",
+      "release_year": null,
+      "title": "CD-G Test Disc",
+      "variation": "v2.0"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Center%20Ring%20Boxing%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -8808,6 +8914,48 @@
       "related_items_group": "6f1312ef-653c-54dd-9f79-f63c99c57e5f",
       "release_year": null,
       "title": "Chibi Maruko-chan no Taisen Puzzle-dama",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "66878D0F",
+        "disc_count": 2,
+        "discs": [
+          {
+            "crc32": "66878D0F",
+            "disc": 1,
+            "redump_name": "Chisato Moritaka - Watarase Bashi & Lala Sunshine (Japan) (Disc 1)",
+            "serial": "GS-9172"
+          },
+          {
+            "crc32": "5C2BD7B3",
+            "disc": 2,
+            "redump_name": "Chisato Moritaka - Watarase Bashi & Lala Sunshine (Japan) (Disc 2)",
+            "serial": "GS-9172"
+          }
+        ],
+        "platform": "Saturn",
+        "redump_name": "Chisato Moritaka - Watarase Bashi & Lala Sunshine (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9172",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:66878D0F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0e1b44e7-d526-5d51-80b9-97b3af0cc6b3",
+      "release_year": null,
+      "title": "Chisato Moritaka: Watarase Bashi & Lala Sunshine",
       "variation": null
     },
     {
@@ -9087,6 +9235,33 @@
       "related_items_group": "aeaa854f-41af-5960-b04c-c47c9014bbee",
       "release_year": null,
       "title": "Christmas Nights into Dreams...",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "20BC5871",
+        "platform": "Saturn",
+        "redump_name": "Cleaning Kit for Sega Saturn (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "T-25901H",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:20BC5871",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c0138604-94b1-58fe-b6b0-b62199c9b386",
+      "release_year": null,
+      "title": "Cleaning Kit for Sega Saturn",
       "variation": null
     },
     {
@@ -10201,6 +10376,33 @@
       "related_items_group": "1913930d-153b-51f9-b2bf-0f37d2d3c0ae",
       "release_year": null,
       "title": "Contra: Legacy of War",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "F6336F96",
+        "platform": "Saturn",
+        "redump_name": "Core Demo Disc (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "610-6576",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:F6336F96",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "fa3ea31c-cd6e-5c0c-bbe5-929c467d670e",
+      "release_year": null,
+      "title": "Core Demo Disc",
       "variation": null
     },
     {
@@ -11424,6 +11626,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F239264F",
+        "platform": "Saturn",
+        "redump_name": "Cubic Gallery - Edy & Disy (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-19401G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:F239264F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cef86ce0-ee92-50d6-82dd-447ece7663d6",
+      "release_year": null,
+      "title": "Cubic Gallery: Edy & Disy",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Culdcept%20%28Japan%29%20%28Rev%20A%29%20%2810M%29.png",
       "custom_fields": {
         "countries": [
@@ -11510,6 +11739,60 @@
       "release_year": null,
       "title": "Culdcept",
       "variation": "Rev B, 20M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "99E4DAB7",
+        "platform": "Saturn",
+        "redump_name": "Custom Web Browser (Version 2) (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "80118",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:99E4DAB7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "1217575f-cdfd-5f8e-a819-ae15c8774cb4",
+      "release_year": null,
+      "title": "Custom Web Browser",
+      "variation": "Version 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9B0DECD9",
+        "platform": "Saturn",
+        "redump_name": "Custom Web Browser (Version 3.0) (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "80118D",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:9B0DECD9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "1217575f-cdfd-5f8e-a819-ae15c8774cb4",
+      "release_year": null,
+      "title": "Custom Web Browser",
+      "variation": "Version 3.0"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Cyber%20Doll%20%28Japan%29.png",
@@ -15442,6 +15725,33 @@
       "variation": "3M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6C28C67B",
+        "platform": "Saturn",
+        "redump_name": "Develo Magazine Appendix CD-ROM for SegaSaturn (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6458-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:6C28C67B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fa75b396-e19e-59d1-a78e-d327a2af3d02",
+      "release_year": null,
+      "title": "Develo Magazine Appendix CD-ROM for SegaSaturn",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Device%20Reign%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -18305,6 +18615,87 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FC1313B9",
+        "platform": "Saturn",
+        "redump_name": "EGWord (Japan) (1M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-7626G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:FC1313B9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0ddeff5a-272f-5ef5-8f79-d5b99bd429e8",
+      "release_year": null,
+      "title": "EGWord",
+      "variation": "1M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D0C1C7A0",
+        "platform": "Saturn",
+        "redump_name": "EGWord (Japan) (Rev A) (10M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-7626G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D0C1C7A0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0ddeff5a-272f-5ef5-8f79-d5b99bd429e8",
+      "release_year": null,
+      "title": "EGWord",
+      "variation": "Rev A, 10M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "51226423",
+        "platform": "Saturn",
+        "redump_name": "EGWord Ver 2.00 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-7642G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:51226423",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "11b565c3-61dc-562e-a2d2-aeb20246738d",
+      "release_year": null,
+      "title": "EGWord Ver 2.00",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Eisei%20Meijin%20%28Japan%29%20%282M%29.png",
       "custom_fields": {
         "countries": [
@@ -19991,6 +20382,33 @@
       "related_items_group": "b21990dc-74e4-554a-9610-2879e376b164",
       "release_year": null,
       "title": "Exhumed",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FF52E834",
+        "platform": "Saturn",
+        "redump_name": "Eyeful Home (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9083",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:FF52E834",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5ec65cec-91b2-58d7-add2-e28d8efce915",
+      "release_year": null,
+      "title": "Eyeful Home",
       "variation": null
     },
     {
@@ -24534,6 +24952,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "08B7E1D2",
+        "platform": "Saturn",
+        "redump_name": "Game Basic for SegaSaturn (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-2111G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:08B7E1D2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1e0efa8d-c72e-5172-9807-88ea695869b3",
+      "release_year": null,
+      "title": "Game Basic for SegaSaturn",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Game%20de%20Seishun%20%28Japan%29%20%28Rev%20A%29.png",
       "custom_fields": {
         "countries": [
@@ -25073,6 +25518,60 @@
       "related_items_group": "90c20c7f-4dc9-57ff-ba0d-9fd6928fc4c9",
       "release_year": null,
       "title": "Game-Ware Vol. 4",
+      "variation": "Disc B"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A58D5288",
+        "platform": "Saturn",
+        "redump_name": "Game-Ware Vol. 5 (Japan) (Disc A)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-17006G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:A58D5288",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7524869d-b688-5117-b5fd-a40815c357bf",
+      "release_year": null,
+      "title": "Game-Ware Vol. 5",
+      "variation": "Disc A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BC3B1393",
+        "platform": "Saturn",
+        "redump_name": "Game-Ware Vol. 5 (Japan) (Disc B)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-17006G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:BC3B1393",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7524869d-b688-5117-b5fd-a40815c357bf",
+      "release_year": null,
+      "title": "Game-Ware Vol. 5",
       "variation": "Disc B"
     },
     {
@@ -27159,6 +27658,60 @@
       "variation": "Rev A, 10M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "89D3FC2C",
+        "platform": "Saturn",
+        "redump_name": "Gremlin Interactive Demo Disc (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "610-6675",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:89D3FC2C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "78a2a819-7a41-5181-84e4-89fddf9bcdb0",
+      "release_year": null,
+      "title": "Gremlin Interactive Demo Disc",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "E9492BFB",
+        "platform": "Saturn",
+        "redump_name": "Gremlin Interactive Demo Disk (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "610-6384-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:E9492BFB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9eb065bc-4b96-5951-a7e5-8aa092d7da83",
+      "release_year": null,
+      "title": "Gremlin Interactive Demo Disk",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Grid%20Run%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -28547,6 +29100,33 @@
       "release_year": null,
       "title": "Hebereke's Popoitto",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F44C8F55",
+        "platform": "Saturn",
+        "redump_name": "Heim Waltz (Japan) (Rev A)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9121",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:F44C8F55",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a3ebaf99-e83b-5875-9549-117efd46fcde",
+      "release_year": null,
+      "title": "Heim Waltz",
+      "variation": "Rev A"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Heir%20of%20Zendor%20-%20The%20Legend%20and%20The%20Land%20%28USA%29.png",
@@ -30565,6 +31145,33 @@
       "related_items_group": "db4fbe76-0f3a-503d-a6c3-af13237f928c",
       "release_year": null,
       "title": "Idol Mahjong: Final Romance 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0234E5BF",
+        "platform": "Saturn",
+        "redump_name": "Idol Mahjong - Final Romance 4 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-3003G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:0234E5BF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "26b8f11f-81c8-5a3e-aeb9-718c5e0b7b90",
+      "release_year": null,
+      "title": "Idol Mahjong: Final Romance 4",
       "variation": null
     },
     {
@@ -33408,6 +34015,33 @@
       "variation": "2M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B9A4F966",
+        "platform": "Saturn",
+        "redump_name": "Kamen Rider - Sakusen File 1 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-14101G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:B9A4F966",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "50f79236-319a-517e-813f-6ba6f82f9431",
+      "release_year": null,
+      "title": "Kamen Rider: Sakusen File 1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Kanazawa%20Shougi%20%28Japan%29%20%282M%29.png",
       "custom_fields": {
         "countries": [
@@ -33625,6 +34259,33 @@
       "related_items_group": "5beb0cfc-f137-50a3-b0c4-599b13035f98",
       "release_year": null,
       "title": "Keiou Yuugekitai: Katsugeki-hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2941A568",
+        "platform": "Saturn",
+        "redump_name": "Keiou Yuugekitai - Okiraku Tamatebako (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6321-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2941A568",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9ab2730a-f1c3-503d-a4b9-e08ed1522b06",
+      "release_year": null,
+      "title": "Keiou Yuugekitai: Okiraku Tamatebako",
       "variation": null
     },
     {
@@ -38253,6 +38914,60 @@
       "variation": "Rev A, 10M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "58196036",
+        "platform": "Saturn",
+        "redump_name": "Mahjong Tenshi - Angel Lips (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-27001G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:58196036",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ea9cfcfc-f6a6-5e71-96d0-1996f112f928",
+      "release_year": null,
+      "title": "Mahjong Tenshi: Angel Lips",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BBF49954",
+        "platform": "Saturn",
+        "redump_name": "Mahjong Yon Shimai - Wakakusa Monogatari (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-18704G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:BBF49954",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "001fdcdb-1e26-57c2-8a96-fade5da29e3d",
+      "release_year": null,
+      "title": "Mahjong Yon Shimai: Wakakusa Monogatari",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Mahjong-kyou%20Jidai%20Cebu%20Island%20%2796%20%28Japan%29%20%28Disc%201%29.png",
       "custom_fields": {
         "countries": [
@@ -41080,6 +41795,168 @@
       "release_year": null,
       "title": "Moero!! Pro Yakyuu '95: Double Header",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "78E908F4",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn Vol. 2 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-02",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:78E908F4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b79b7f6c-8e01-5692-a22b-d7b6c371f9ff",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn Vol. 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "23C23E65",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn Vol. 3 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-03",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:23C23E65",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "016ddd94-04a2-583f-8430-df6df9298249",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn Vol. 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "107BF9E7",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn Vol. 4 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-04",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:107BF9E7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "149970bf-2dce-57e4-b15f-010ae261c25a",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn Vol. 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "81F384AB",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn Vol. 5 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-05",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:81F384AB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "961dbf3f-2f68-5ed8-b15d-75c15bd442df",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn Vol. 5",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AABD7165",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn Vol. 6 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-06",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:AABD7165",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "10e604f3-1bb8-5492-8954-07083a051b67",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn Vol. 6",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E98C9152",
+        "platform": "Saturn",
+        "redump_name": "Mogitate SegaSaturn - Special Movie (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6929",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:E98C9152",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1a79ebec-90f1-5d91-8361-df1a98c916d8",
+      "release_year": null,
+      "title": "Mogitate SegaSaturn: Special Movie",
+      "variation": "2M"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Momotarou%20Douchuuki%20%28Japan%29%20%282M%29.png",
@@ -46746,6 +47623,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D9F5C53B",
+        "platform": "Saturn",
+        "redump_name": "Pad Nifty (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-7101",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D9F5C53B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "47cd1d79-8a6d-5a19-98c1-7e57a2b75ae5",
+      "release_year": null,
+      "title": "Pad Nifty",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FD27F7B2",
+        "platform": "Saturn",
+        "redump_name": "Pad Nifty 1.1 & Habitat II (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-7109",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:FD27F7B2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a660433e-7623-5edf-8c62-33b011245854",
+      "release_year": null,
+      "title": "Pad Nifty 1.1 & Habitat II",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Pandemonium%21%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -46831,6 +47762,33 @@
       "related_items_group": "afcc22b3-7114-55f7-b035-d2adaf6e57b5",
       "release_year": null,
       "title": "Pandemonium!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F4F98E4F",
+        "platform": "Saturn",
+        "redump_name": "Paneltia Story - Koln no Daibouken (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-21510G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:F4F98E4F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8e9f99cb-0180-5026-8007-9a18238cb6da",
+      "release_year": null,
+      "title": "Paneltia Story: Koln no Daibouken",
       "variation": null
     },
     {
@@ -47920,6 +48878,76 @@
       "variation": "5M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "D1950763",
+        "languages": [
+          "En",
+          "Ja",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Saturn",
+        "redump_name": "Photo CD Operating System (Europe) (En,Ja,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "MK81681-50",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D1950763",
+      "images": [],
+      "language": "En,Ja,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9fc53ca5-060b-5976-8c52-8bf8cc338e78",
+      "release_year": null,
+      "title": "Photo CD Operating System",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "D59C30CC",
+        "languages": [
+          "En",
+          "Ja",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Saturn",
+        "redump_name": "Photo CD Operating System (Europe) (En,Ja,Fr,De,Es,It) (2S)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "MK81681-50",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D59C30CC",
+      "images": [],
+      "language": "En,Ja,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9fc53ca5-060b-5976-8c52-8bf8cc338e78",
+      "release_year": null,
+      "title": "Photo CD Operating System",
+      "variation": "2S"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Photo%20Genic%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -48575,6 +49603,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "C2A4016D",
+        "platform": "Saturn",
+        "redump_name": "Preview Sega Saturn Vol. 1 (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "610-6377",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:C2A4016D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "05684488-c9f8-5786-a5d7-7bc6a7e4b64a",
+      "release_year": null,
+      "title": "Preview Sega Saturn Vol. 1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/PriKura%20%28Princess%20Kurara%29%20Daisakusen%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -48756,6 +49811,33 @@
       "related_items_group": "e59787fa-e075-5caa-bb7c-ecc8533913d7",
       "release_year": null,
       "title": "Primal Rage",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "02EC9316",
+        "platform": "Saturn",
+        "redump_name": "Prime Selection Vol. 1 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6033",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:02EC9316",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "57c810d7-a947-57b8-a13a-43a60ae3f5fc",
+      "release_year": null,
+      "title": "Prime Selection Vol. 1",
       "variation": null
     },
     {
@@ -51986,6 +53068,58 @@
       "variation": "4M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2CD5506F",
+        "platform": "Saturn",
+        "redump_name": "Rebellion (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2CD5506F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "453ab953-9343-5012-b105-f1dcd556f094",
+      "release_year": null,
+      "title": "Rebellion",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4F7C0F73",
+        "platform": "Saturn",
+        "redump_name": "Rebellion (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:saturn:4F7C0F73",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "453ab953-9343-5012-b105-f1dcd556f094",
+      "release_year": null,
+      "title": "Rebellion",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Refrain%20Love%20-%20Anata%20ni%20Aitai%20%28Japan%29%20%28Disc%201%29.png",
       "custom_fields": {
         "countries": [
@@ -52892,6 +54026,37 @@
       "related_items_group": "d164159b-c44d-5bd9-9d3f-2bf1a31ceb98",
       "release_year": null,
       "title": "RMJ: The Mystery Hospital",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B5BE9C83",
+        "languages": [
+          "En",
+          "De"
+        ],
+        "platform": "Saturn",
+        "redump_name": "Road & Track Presents - The Need for Speed (USA) (En,De)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "T-5009H",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:B5BE9C83",
+      "images": [],
+      "language": "En,De",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "226d2861-7ff7-5c03-8e46-f449e6f8b501",
+      "release_year": null,
+      "title": "Road & Track Presents: The Need for Speed",
       "variation": null
     },
     {
@@ -54477,6 +55642,33 @@
       "variation": "Shokai Tokutenban, 3M, 4M, 5M, 6M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "035DB799",
+        "platform": "Saturn",
+        "redump_name": "Sakura Taisen Teikokukagekidan Taiin Meibo (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "SKR-00468",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:035DB799",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "155bb288-8514-539e-8d91-c0eb5455504f",
+      "release_year": null,
+      "title": "Sakura Taisen Teikokukagekidan Taiin Meibo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sakura%20Taisen%20-%20Hanagumi%20Taisen%20Columns%20%28Japan%29%20%282M%29.png",
       "custom_fields": {
         "countries": [
@@ -55490,6 +56682,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "04E4A6BC",
+        "platform": "Saturn",
+        "redump_name": "SatMag Sono CD (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6833",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:04E4A6BC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "864a2ade-9742-5927-ad0f-94e92c5a7539",
+      "release_year": null,
+      "title": "SatMag Sono CD",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Saturn%20Bomberman%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -55710,6 +56929,59 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FF67AD05",
+        "platform": "Saturn",
+        "redump_name": "Saturn CG Selection Vol. 1 (Japan) (Rev A)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6113",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:FF67AD05",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f302be02-473a-524c-9ed8-81ba7a66930d",
+      "release_year": null,
+      "title": "Saturn CG Selection Vol. 1",
+      "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B578BEBB",
+        "platform": "Saturn",
+        "redump_name": "Saturn FMV Video Vault (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:saturn:B578BEBB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "bbc0c8c6-7d17-5d93-a198-85f4072a469e",
+      "release_year": null,
+      "title": "Saturn FMV Video Vault",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Saturn%20Music%20School%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -55796,6 +57068,330 @@
       "release_year": null,
       "title": "Saturn Music School 2",
       "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2566F60A",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Henshuubu Hen - Taikenban Saturn Soft Taizen (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-04",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2566F60A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "583438a1-bf66-53a0-94c1-01db7f9ea46e",
+      "release_year": null,
+      "title": "Saturn Super Henshuubu Hen: Taikenban Saturn Soft Taizen",
+      "variation": "2M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "66D412F6",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 1 (Japan) (8M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:66D412F6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b23f1b80-d136-53a3-acc4-cfaf1ffbcbbb",
+      "release_year": null,
+      "title": "Saturn Super Vol. 1",
+      "variation": "8M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "91BC217E",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 10 Furoku CD-ROM (Japan) (2M, 3M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-11",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:91BC217E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d12b56d5-b117-5c96-be5d-9c858476aac0",
+      "release_year": null,
+      "title": "Saturn Super Vol. 10 Furoku CD-ROM",
+      "variation": "2M, 3M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6B1AA408",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 11 Furoku CD-ROM (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-12",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:6B1AA408",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "132ab8e9-7f7a-5dab-90b5-b17183c750d2",
+      "release_year": null,
+      "title": "Saturn Super Vol. 11 Furoku CD-ROM",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4B4A460C",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 2 (Japan) (6M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-02",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:4B4A460C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "47bcc0aa-1ddc-5673-a65f-a411df425439",
+      "release_year": null,
+      "title": "Saturn Super Vol. 2",
+      "variation": "6M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9588EA86",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 3 (Japan) (Rev A) (3M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-03",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:9588EA86",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ba7897ca-3766-5828-9616-003e5501dba7",
+      "release_year": null,
+      "title": "Saturn Super Vol. 3",
+      "variation": "Rev A, 3M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "407EDD7F",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 4 (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-05",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:407EDD7F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "e5c7bf17-9104-5c7a-ba21-2005ce2a2ba2",
+      "release_year": null,
+      "title": "Saturn Super Vol. 4",
+      "variation": "2M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "77A5B054",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 5 (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-006",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:77A5B054",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f07ca82f-06ce-5793-b817-76ae431fbfd6",
+      "release_year": null,
+      "title": "Saturn Super Vol. 5",
+      "variation": "2M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6F5A1996",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 6 (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-07",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:6F5A1996",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "193c89ef-0a1e-50be-9494-2029845054ac",
+      "release_year": null,
+      "title": "Saturn Super Vol. 6",
+      "variation": "2M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "858F1B38",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 7 (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-08",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:858F1B38",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f53fbd89-6723-5b41-82f2-ee193f3ab47b",
+      "release_year": null,
+      "title": "Saturn Super Vol. 7",
+      "variation": "2M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7609939F",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 8 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-09",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:7609939F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "23df4381-c0b1-5c00-a712-d57d24d8653f",
+      "release_year": null,
+      "title": "Saturn Super Vol. 8",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "79E41B60",
+        "platform": "Saturn",
+        "redump_name": "Saturn Super Vol. 9 Furoku CD-ROM (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6020-10",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:79E41B60",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b04af8ae-96bd-50d6-8aae-8fd86e827794",
+      "release_year": null,
+      "title": "Saturn Super Vol. 9 Furoku CD-ROM",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Savaki%20%28Japan%29%20%282M%29.png",
@@ -57263,6 +58859,33 @@
       "variation": "5M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Finland"
+        ],
+        "crc32": "E0711279",
+        "platform": "Saturn",
+        "redump_name": "Sega Internet-Selain (Finland)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "80124",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:E0711279",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3ab46a18-106d-5f7a-826b-66e3f3017ef9",
+      "release_year": null,
+      "title": "Sega Internet-Selain",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sega%20Rally%20Championship%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -57615,6 +59238,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "875A8456",
+        "platform": "Saturn",
+        "redump_name": "Sega Saturn Choice Cuts (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "81600",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:875A8456",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a5e7bc9d-dfe0-58f8-b10b-e588860f2933",
+      "release_year": null,
+      "title": "Sega Saturn Choice Cuts",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "318A1557",
+        "platform": "Saturn",
+        "redump_name": "Sega Saturn Choice Cuts (USA) (R2)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "81600",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:318A1557",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a5e7bc9d-dfe0-58f8-b10b-e588860f2933",
+      "release_year": null,
+      "title": "Sega Saturn Choice Cuts",
+      "variation": "R2"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sega%20Saturn%20de%20Hakken%21%21%20Tamagotchi%20Park%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -57656,6 +59333,33 @@
       "related_items_group": "377a4fc2-3973-5cab-91f0-ea02217a8811",
       "release_year": null,
       "title": "Sega Saturn de Hakken!! Tamagotchi Park",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4152D696",
+        "platform": "Saturn",
+        "redump_name": "Sega Screams Volume 2 (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "81077",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:4152D696",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "90131aaf-175c-5129-ab25-3b7fe8da7750",
+      "release_year": null,
+      "title": "Sega Screams Volume 2",
       "variation": null
     },
     {
@@ -58067,6 +59771,222 @@
       "related_items_group": "4b0a7fac-bc0b-5229-9c97-41aa06bbcbaa",
       "release_year": null,
       "title": "Sega Worldwide Soccer 97",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "192465EE",
+        "platform": "Saturn",
+        "redump_name": "Segakore Sega Bible Mogitate SegaSaturn Soukangou (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6805-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:192465EE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "bac6dad9-bf36-5a77-8147-5310ce9935eb",
+      "release_year": null,
+      "title": "Segakore Sega Bible Mogitate SegaSaturn Soukangou",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3DF40C00",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn Electronic Book Operator (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "HSS-0120",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:3DF40C00",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "28b7d1ca-3727-56de-b598-a797cb4b4213",
+      "release_year": null,
+      "title": "SegaSaturn Electronic Book Operator",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DA8F11AD",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn FDD Operator (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "HSS-0128",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:DA8F11AD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a5aa19ad-2592-5103-9608-e7055b50694a",
+      "release_year": null,
+      "title": "SegaSaturn FDD Operator",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "79231208",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn Internet 2 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-31302G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:79231208",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "83d0f02a-873b-525e-8898-79bba391d1bf",
+      "release_year": null,
+      "title": "SegaSaturn Internet 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "010D5320",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn Internet Vol. 1 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-31301G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:010D5320",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b34017b7-a8a0-5c64-8d7f-d92d99c80936",
+      "release_year": null,
+      "title": "SegaSaturn Internet Vol. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1B0BEA38",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn Photo CD Operator (Japan) (Rev A)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "HSS-0121",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:1B0BEA38",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1ac821e6-e498-5d55-b5c9-a86b95a7ee37",
+      "release_year": null,
+      "title": "SegaSaturn Photo CD Operator",
+      "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "63C12369",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn - SGL Tool Kit - Sega 3D Game Library (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "L15-1000",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:63C12369",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d6157c5e-72f0-55be-bd7a-7f9f3522fe89",
+      "release_year": null,
+      "title": "SegaSaturn: SGL Tool Kit: Sega 3D Game Library",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A6D4300E",
+        "platform": "Saturn",
+        "redump_name": "SegaSaturn - SGL Tool Kit - Sega 3D Game Library (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "L15-1001",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:A6D4300E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d6157c5e-72f0-55be-bd7a-7f9f3522fe89",
+      "release_year": null,
+      "title": "SegaSaturn: SGL Tool Kit: Sega 3D Game Library",
       "variation": null
     },
     {
@@ -60719,6 +62639,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "54B6D175",
+        "platform": "Saturn",
+        "redump_name": "Shinpi no Sekai El-Hazard - El-Hazard - The Magnificent World for Sega Saturn (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-22202G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:54B6D175",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f5e3373d-db8e-5ed0-b6d1-e8773444fa98",
+      "release_year": null,
+      "title": "Shinpi no Sekai El-Hazard: El-Hazard: The Magnificent World for Sega Saturn",
+      "variation": "2M"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Shinrei%20Jusatsushi%20Taroumaru%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -61319,6 +63266,33 @@
       "release_year": null,
       "title": "Shusse Mahjong Daisettai",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "82AF16FD",
+        "platform": "Saturn",
+        "redump_name": "Shutsudou! Miniskirt Police (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-30810G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:82AF16FD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5c058007-dbc5-5db4-b27a-998e5dcd719e",
+      "release_year": null,
+      "title": "Shutsudou! Miniskirt Police",
+      "variation": "2M"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sid%20Meier%27s%20Civilization%20-%20Shin%20Sekai%20Shichidai%20Bunmei%20%28Japan%29.png",
@@ -62426,6 +64400,33 @@
       "release_year": null,
       "title": "Solar Eclipse",
       "variation": "2S"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "55D6817A",
+        "platform": "Saturn",
+        "redump_name": "Soldnerschild (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9155",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:55D6817A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4b02a9e6-4c72-5175-93cb-7f7ff17a46c6",
+      "release_year": null,
+      "title": "Soldnerschild",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Solo%20Crisis%20%28Japan%29%20%282M%29.png",
@@ -64088,6 +66089,33 @@
       "related_items_group": "d1eec8e7-079b-59ed-935f-155f443c2e3c",
       "release_year": null,
       "title": "Space Jam",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "18DFE36B",
+        "platform": "Saturn",
+        "redump_name": "Special Disc with SegaSaturn Internet 2 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-31303G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:18DFE36B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4f93a0ab-1ef7-5296-8c67-76c2b5b7d7b4",
+      "release_year": null,
+      "title": "Special Disc with SegaSaturn Internet 2",
       "variation": null
     },
     {
@@ -67130,6 +69158,60 @@
       "variation": "Rev A, 10M"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7C4FDDD4",
+        "platform": "Saturn",
+        "redump_name": "System-Disc (KD02) (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5732-03",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:7C4FDDD4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c9ecee6e-bf0e-5514-bb72-10988091cf96",
+      "release_year": null,
+      "title": "System-Disc",
+      "variation": "KD02"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "739DE827",
+        "platform": "Saturn",
+        "redump_name": "System-Disc (KD02) (Japan) (16M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5732-06",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:739DE827",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c9ecee6e-bf0e-5514-bb72-10988091cf96",
+      "release_year": null,
+      "title": "System-Disc",
+      "variation": "KD02, 16M"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Tactical%20Fighter%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -67788,6 +69870,465 @@
       "release_year": null,
       "title": "Tantei Jinguuji Saburou: Yume no Owari ni",
       "variation": "3M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8DA969E7",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Apr.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-06",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:8DA969E7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "467daba5-23fd-5277-a461-3c762a85e052",
+      "release_year": null,
+      "title": "Tech Saturn Apr.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EB67FF49",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Aug.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-10",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:EB67FF49",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9d92bdbc-b411-52dc-969c-7fa8d6ac9786",
+      "release_year": null,
+      "title": "Tech Saturn Aug.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8DA64444",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Feb.1997 - E, Chocolate Kurereba Morau yo (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-04",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:8DA64444",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "63f6033f-f8dc-5a97-9552-7bc63099223c",
+      "release_year": null,
+      "title": "Tech Saturn Feb.1997: E, Chocolate Kurereba Morau yo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0F1E6337",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Jan.1997 - Kizuitara Gekkan-ka (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-03",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:0F1E6337",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "df576172-2941-5a44-a275-ee215fbf84db",
+      "release_year": null,
+      "title": "Tech Saturn Jan.1997: Kizuitara Gekkan-ka",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6AAA3494",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Jul.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-09",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:6AAA3494",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "743f4030-2e6b-5865-b54a-4bf1b0ff7967",
+      "release_year": null,
+      "title": "Tech Saturn Jul.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "90D4BDE6",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Jun.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-08",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:90D4BDE6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a76b1575-5a8d-59a2-a3a8-da91bd020362",
+      "release_year": null,
+      "title": "Tech Saturn Jun.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D8BC1A6E",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Mar.1997 - Okaeshi wa Marshmallow, Cookie, Howaito Choco (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-05",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D8BC1A6E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cb254bc1-37db-5d14-8ea3-5e2741b1b5a5",
+      "release_year": null,
+      "title": "Tech Saturn Mar.1997: Okaeshi wa Marshmallow, Cookie, Howaito Choco",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2DB82352",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn May.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-07",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2DB82352",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c920383b-e997-517d-9ca0-30fa6c3dc5e9",
+      "release_year": null,
+      "title": "Tech Saturn May.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AD607F6A",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Oct.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-12",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:AD607F6A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "86efa239-b2a8-5704-bffc-ff3e1e0d4856",
+      "release_year": null,
+      "title": "Tech Saturn Oct.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "38103136",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Sep.1997 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-11",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:38103136",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "347c4819-11aa-573b-9b8c-47ee65d81f23",
+      "release_year": null,
+      "title": "Tech Saturn Sep.1997",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CFD26195",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Tsuushin Vol. 4 - Spring 1996 - Youriyou Meippai Kikaku Tenkomori (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5913-04",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:CFD26195",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3b947ac2-c29c-56fe-a629-f3d898f119a6",
+      "release_year": null,
+      "title": "Tech Saturn Tsuushin Vol. 4: Spring 1996: Youriyou Meippai Kikaku Tenkomori",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "76CE0A51",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Tsuushin Vol. 5 - Summer 1996 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5913-05",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:76CE0A51",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "61600c49-1f62-50c4-819d-b005ac223e1e",
+      "release_year": null,
+      "title": "Tech Saturn Tsuushin Vol. 5: Summer 1996",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "462BDE41",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Tsuushin - Autumn 1995 - Special CD-ROM (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5913-02",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:462BDE41",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "39c4459b-0359-52c2-8354-7b9f0450d42f",
+      "release_year": null,
+      "title": "Tech Saturn Tsuushin: Autumn 1995: Special CD-ROM",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2380F996",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Tsuushin - Spring 1995 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5913-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2380F996",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2d761aee-5e2a-5a40-8302-8fec49ebd7ed",
+      "release_year": null,
+      "title": "Tech Saturn Tsuushin: Spring 1995",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4D31ACC3",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Tsuushin - Winter 1995 - Taikenban & Demo-ban ga Tenkomori! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-5913-03",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:4D31ACC3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cae3d16a-7f59-5880-b5e4-0807af89e70a",
+      "release_year": null,
+      "title": "Tech Saturn Tsuushin: Winter 1995: Taikenban & Demo-ban ga Tenkomori!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C02DBF9B",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Vol. 1-1996 - Yatchimatta! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-01",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:C02DBF9B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2df834c8-ab25-59f3-aa6e-c65653f769d2",
+      "release_year": null,
+      "title": "Tech Saturn Vol. 1-1996: Yatchimatta!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "20C7443B",
+        "platform": "Saturn",
+        "redump_name": "Tech Saturn Vol. 2-1996 - Maitsuki 8-nichi wa Tessa no Hi - Ataru to Sugo Iyo (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "610-6360-02",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:20C7443B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "933fe210-5a54-5625-8c07-23e78484f582",
+      "release_year": null,
+      "title": "Tech Saturn Vol. 2-1996: Maitsuki 8-nichi wa Tessa no Hi: Ataru to Sugo Iyo",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Techno%20Motor%20%28Japan%29.png",
@@ -69380,6 +71921,33 @@
       "release_year": null,
       "title": "The Game of Life: DX Jinsei Game",
       "variation": "Rev B"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "84F59227",
+        "platform": "Saturn",
+        "redump_name": "Game of Life, The - DX Jinsei Game II (Japan) (2M)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-10310G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:84F59227",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2927f832-7c0a-57ca-9a70-a1b7c56d3d7f",
+      "release_year": null,
+      "title": "The Game of Life: DX Jinsei Game II",
+      "variation": "2M"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Horde%2C%20The%20%28Japan%29.png",
@@ -71669,6 +74237,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D3AC159C",
+        "platform": "Saturn",
+        "redump_name": "Time Bokan Series - Bokan to Ippatsu! Doronbow Kanpekiban (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-20607G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:D3AC159C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5fdb3342-2749-52b5-b22f-f381e19b3b9e",
+      "release_year": null,
+      "title": "Time Bokan Series: Bokan to Ippatsu! Doronbow Kanpekiban",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Time%20Commando%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -71956,6 +74551,33 @@
       "related_items_group": "d5173937-7b4e-5761-9ce9-5dead8d4c058",
       "release_year": null,
       "title": "TNN Motor Sports Hardcore 4x4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7D92DF0B",
+        "platform": "Saturn",
+        "redump_name": "Tokimeki Mahjong Graffiti - Toshishita no Tenshitachi (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-20202G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:7D92DF0B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f108b03a-baad-525e-ba4e-0f0810f37d25",
+      "release_year": null,
+      "title": "Tokimeki Mahjong Graffiti: Toshishita no Tenshitachi",
       "variation": null
     },
     {
@@ -74016,6 +76638,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "206F73DC",
+        "platform": "Saturn",
+        "redump_name": "Umanari 1 Furlong Theater (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-35001G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:206F73DC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1e99b17d-61f8-538f-8e88-df6126656ca7",
+      "release_year": null,
+      "title": "Umanari 1 Furlong Theater",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Universal%20Nuts%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -74234,6 +76883,33 @@
       "release_year": null,
       "title": "Vampire Hunter: Darkstalkers' Revenge",
       "variation": "3M"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5B3BE220",
+        "platform": "Saturn",
+        "redump_name": "Vampire Savior - The Lord of Vampire (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-1228G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:5B3BE220",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cbece88f-09e1-5dd3-a688-7c505f10769e",
+      "release_year": null,
+      "title": "Vampire Savior: The Lord of Vampire",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Vandal%20Hearts%20-%20Ushinawareta%20Kodai%20Bunmei%20%28Japan%29.png",
@@ -75386,6 +78062,60 @@
       "release_year": null,
       "title": "Virtua Fighter 2",
       "variation": "Rev A, Made in USA"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6A34B997",
+        "platform": "Saturn",
+        "redump_name": "Virtua Fighter CG Portrait Collection (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "VFCG-001",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:6A34B997",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "73ba863e-3ec3-5ef7-bc8d-7bca8f2f6bfc",
+      "release_year": null,
+      "title": "Virtua Fighter CG Portrait Collection",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "573F6DE1",
+        "platform": "Saturn",
+        "redump_name": "Virtua Fighter CG Portrait Collection (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "610-6083",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:573F6DE1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "73ba863e-3ec3-5ef7-bc8d-7bca8f2f6bfc",
+      "release_year": null,
+      "title": "Virtua Fighter CG Portrait Collection",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Virtua%20Fighter%20CG%20Portrait%20Series%20Vol.%2010%20-%20Jeffry%20McWild%20%28Japan%29%20%284M%29.png",
@@ -77386,6 +80116,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2A2CCA93",
+        "platform": "Saturn",
+        "redump_name": "VirtuaNavi V2.00 Version Up CD (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "T-17809G",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:2A2CCA93",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7788a287-16ac-5f92-ae94-53f49e383fd8",
+      "release_year": null,
+      "title": "VirtuaNavi V2.00 Version Up CD",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Virus%20%28Japan%29%20%28Disc%201%29.png",
       "custom_fields": {
         "countries": [
@@ -77748,6 +80505,33 @@
       "related_items_group": "50d119e0-41ff-5cdc-8104-b926164b5f47",
       "release_year": null,
       "title": "VR Soccer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F6BB733F",
+        "platform": "Saturn",
+        "redump_name": "Wachenroder (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "GS-9183",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:saturn:F6BB733F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "50fafaaf-5101-54ac-84b2-8a25b896b69b",
+      "release_year": null,
+      "title": "Wachenroder",
       "variation": null
     },
     {

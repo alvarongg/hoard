@@ -98,7 +98,7 @@ def collect_items(
 
 
 def build_platform(
-    cid: str, *, use_network: bool = True, require_image: bool = True,
+    cid: str, *, use_network: bool = True, require_image: bool = False,
     today: _dt.date | None = None,
 ) -> dict:
     cfg = platforms.get_platform(cid)
@@ -171,7 +171,10 @@ def main() -> None:
         "--system", required=True, choices=["all", *platforms.all_ids(), *platforms.UNAVAILABLE]
     )
     parser.add_argument("--no-network", action="store_true")
-    parser.add_argument("--keep-imageless", action="store_true", help="keep DAT items with no image")
+    parser.add_argument(
+        "--require-image", action="store_true",
+        help="drop DAT items with no image (default: keep them; the app shows a placeholder)",
+    )
     args = parser.parse_args()
     ids = platforms.all_ids() if args.system == "all" else [args.system]
     failures: list[str] = []
@@ -181,7 +184,7 @@ def main() -> None:
             continue
         try:
             print(build_platform(cid, use_network=not args.no_network,
-                                 require_image=not args.keep_imageless), flush=True)
+                                 require_image=args.require_image), flush=True)
         except Exception as exc:  # noqa: BLE001 - keep building the other platforms
             failures.append(f"{cid}: {exc}")
             print(f"[{cid}] FAILED: {exc}", flush=True)

@@ -78,6 +78,84 @@
   "entity_type": "catalog",
   "items": [
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4342DB9D",
+        "no_intro_name": "11 Hap Gam-Boy (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:4342DB9D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "0abb26f4-61dd-5e4c-807d-4cbbf7d6da6b",
+      "release_year": null,
+      "title": "11 Hap Gam-Boy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "BA5EC0E3",
+        "no_intro_name": "128 Hap (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:BA5EC0E3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "36112e37-4945-510e-a618-306193fba165",
+      "release_year": null,
+      "title": "128 Hap",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "1B3E032E",
+        "no_intro_name": "2 Hap in 1 - Moai-ui Bomul + David II (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:1B3E032E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "08111aae-3e81-587a-9ad3-e402e9e4f615",
+      "release_year": null,
+      "title": "2 Hap in 1: Moai-ui Bomul + David II",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/20%20em%201%20%28Brazil%29.png",
       "custom_fields": {
         "countries": [
@@ -120,6 +198,357 @@
       "related_items_group": "72ae96cb-692a-5ca2-b7c6-9fcc5df28a2e",
       "release_year": 1995,
       "title": "20 em 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "98AF0236",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (A) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:98AF0236",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6EBFE1C3",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (B) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:6EBFE1C3",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "B"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "81A36A4F",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (C) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:81A36A4F",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "C"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8D2D695D",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (D) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:8D2D695D",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "D"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "82C09B57",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (E) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:82C09B57",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "E"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4088EEB4",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "3 in 1 - The Best Game Collection (F) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:4088EEB4",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "21b13c88-1e3d-5f86-999e-b8447a991d58",
+      "release_year": null,
+      "title": "3 in 1: The Best Game Collection",
+      "variation": "F"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Australia"
+        ],
+        "crc32": "A67F2A5C",
+        "genre": "Compilation",
+        "no_intro_name": "4 PAK All Action (Australia)",
+        "platform": "Master System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp",
+      "external_id": "nointro:sms:A67F2A5C",
+      "images": [],
+      "language": null,
+      "publisher": "Home Entertainment Suppliers",
+      "region": "PAL",
+      "related_items_group": "d76d3da6-95e9-59ac-9f87-71da01c9301d",
+      "release_year": 1995,
+      "title": "4 PAK All Action",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "FBA94148",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "8 in 1 - The Best Game Collection (A) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:FBA94148",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d75b26a2-35a7-5941-a732-967f952b24cf",
+      "release_year": null,
+      "title": "8 in 1: The Best Game Collection",
+      "variation": "A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8333C86E",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "8 in 1 - The Best Game Collection (B) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:8333C86E",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d75b26a2-35a7-5941-a732-967f952b24cf",
+      "release_year": null,
+      "title": "8 in 1: The Best Game Collection",
+      "variation": "B"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "00E9809F",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "8 in 1 - The Best Game Collection (C) (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:00E9809F",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d75b26a2-35a7-5941-a732-967f952b24cf",
+      "release_year": null,
+      "title": "8 in 1: The Best Game Collection",
+      "variation": "C"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "060D6A7C",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "94 Super World Cup Soccer (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 6,
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp",
+      "external_id": "nointro:sms:060D6A7C",
+      "images": [],
+      "language": "En",
+      "publisher": "Daou Infosys",
+      "region": "KR",
+      "related_items_group": "e9d4d141-f36b-5f11-af7c-8d16a2a4958c",
+      "release_year": 1994,
+      "title": "94 Super World Cup Soccer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6FE448A5",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "94-Nen Super Basketball (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:6FE448A5",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "TW",
+      "related_items_group": "2513f4f4-6cfe-5141-98be-5c77f9241f92",
+      "release_year": null,
+      "title": "94-Nen Super Basketball",
       "variation": null
     },
     {
@@ -204,6 +633,36 @@
       "release_year": null,
       "title": "Acerte o Alvo",
       "variation": "Mega Drive 4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "D0263024",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Action Boy (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:D0263024",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "TW",
+      "related_items_group": "495d629d-26f8-5a34-bc55-1ae8a5c86eb0",
+      "release_year": null,
+      "title": "Action Boy",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Action%20Fighter%20%28Japan%2C%20Europe%29%20%28En%29.png",
@@ -544,6 +1003,35 @@
       "related_items_group": "29a538e3-df54-5b3c-a320-8c776366dac2",
       "release_year": null,
       "title": "After Burner",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4F1BE9FA",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Agigongnyong Dooly (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 1,
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Daou Infosys",
+      "external_id": "nointro:sms:4F1BE9FA",
+      "images": [],
+      "language": null,
+      "publisher": "Innovation",
+      "region": "KR",
+      "related_items_group": "fdefad1a-aae5-5835-bfee-68b3455d1732",
+      "release_year": 1991,
+      "title": "Agigongnyong Dooly",
       "variation": null
     },
     {
@@ -1128,6 +1616,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6F8E46CF",
+        "franchise": "Alex Kidd",
+        "genre": "Action",
+        "languages": [
+          "Ja"
+        ],
+        "no_intro_name": "Alex Kido (Taiwan) (Ja)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:6F8E46CF",
+      "images": [],
+      "language": "Ja",
+      "publisher": "SEGA",
+      "region": "TW",
+      "related_items_group": "ea7949f4-7c5d-57bd-b602-adc0e3f98ed3",
+      "release_year": null,
+      "title": "Alex Kido",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Alf%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -1170,6 +1689,37 @@
       "related_items_group": "0c63360a-61de-544d-b08d-1f7007b5d8c3",
       "release_year": null,
       "title": "Alf",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "08BF3DE3",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Alibaba and 40 Thieves (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HiCom",
+      "external_id": "nointro:sms:08BF3DE3",
+      "images": [],
+      "language": "En",
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "1efe4f24-3b23-5d66-a50b-e3b1f6a70676",
+      "release_year": 1989,
+      "title": "Alibaba and 40 Thieves",
       "variation": null
     },
     {
@@ -1373,6 +1923,35 @@
       "related_items_group": "8bde743f-9736-5be6-ba2a-b7d58c2ffb65",
       "release_year": null,
       "title": "Alien Syndrome",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "5E4B454E",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Alocos (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:5E4B454E",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "8d9037b7-7516-5f7a-aa9d-4977bdc24bab",
+      "release_year": null,
+      "title": "Alocos",
       "variation": null
     },
     {
@@ -2215,6 +2794,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "FB163003",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Astro Adventure (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:FB163003",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "TW",
+      "related_items_group": "d2dc62f3-6783-5666-924c-2c94672c31e3",
+      "release_year": null,
+      "title": "Astro Adventure",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Astro%20Flash%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -2534,6 +3143,35 @@
       "related_items_group": "91bcc179-6241-583c-8d94-323ddc258e72",
       "release_year": null,
       "title": "Aztec Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "7CA37320",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Aztel Adventure (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:7CA37320",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "d068961e-184b-5145-afff-32d6ca6e2f07",
+      "release_year": null,
+      "title": "Aztel Adventure",
       "variation": null
     },
     {
@@ -3072,6 +3710,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "DBB3E1D4",
+        "no_intro_name": "Bloki (World) (v1.00)",
+        "platform": "Master System",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:DBB3E1D4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "36fb9a50-78ae-5cfa-a4b0-0a17d1edb0ff",
+      "release_year": null,
+      "title": "Bloki",
+      "variation": "v1.00"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/BMX%20Trial%20-%20Alex%20Kidd%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -3117,6 +3781,37 @@
       "related_items_group": "bcb9147f-3997-55e8-bfc9-68f05af1cac2",
       "release_year": null,
       "title": "BMX Trial: Alex Kidd",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "25EB9F80",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Bobble Bobble (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Clover",
+      "external_id": "nointro:sms:25EB9F80",
+      "images": [],
+      "language": "En",
+      "publisher": "Clover",
+      "region": "KR",
+      "related_items_group": "eab5e2fa-8bd1-5961-a175-5d98cdfb3057",
+      "release_year": 1990,
+      "title": "Bobble Bobble",
       "variation": null
     },
     {
@@ -3552,6 +4247,36 @@
       "related_items_group": "1a9d5eaf-a018-57a5-8b37-a614d2b0a749",
       "release_year": null,
       "title": "Buggy Run",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "0918FBA0",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "C_So! (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Compile",
+      "external_id": "nointro:sms:0918FBA0",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "KR",
+      "related_items_group": "3348f574-d29c-5408-9d17-7a510c1016e2",
+      "release_year": null,
+      "title": "C_So!",
       "variation": null
     },
     {
@@ -4798,6 +5523,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "1E1B9F59",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Con-Dori (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:1E1B9F59",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "15b6de04-f5eb-549a-9cfb-71df0f2c8a7a",
+      "release_year": null,
+      "title": "Con-Dori",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Cool%20Spot%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -4979,6 +5733,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "77EFE84A",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Cyborg Z (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:77EFE84A",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "c6aae586-2ac4-50cf-9f3c-884d42c5ab50",
+      "release_year": 1991,
+      "title": "Cyborg Z",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Daffy%20Duck%20in%20Hollywood%20%28Europe%2C%20Brazil%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -5030,6 +5815,34 @@
       "related_items_group": "c0e43a93-b41d-5b77-a69a-64dc45c26e37",
       "release_year": null,
       "title": "Daffy Duck in Hollywood",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "89B79E77",
+        "genre": "Sports",
+        "no_intro_name": "Dallyeora Pigu-Wang (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp",
+      "external_id": "nointro:sms:89B79E77",
+      "images": [],
+      "language": null,
+      "publisher": "Gameline",
+      "region": "KR",
+      "related_items_group": "65251dce-a5da-5b31-b476-4f577b8e38e8",
+      "release_year": 1995,
+      "title": "Dallyeora Pigu-Wang",
       "variation": null
     },
     {
@@ -5693,6 +6506,37 @@
       "variation": "Mega Drive 4"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "16537865",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Dr. HELLO (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Sis Co",
+      "external_id": "nointro:sms:16537865",
+      "images": [],
+      "language": "En",
+      "publisher": "Sis Co",
+      "region": "KR",
+      "related_items_group": "f60085c5-902d-5f35-8a34-0196bf9ab75a",
+      "release_year": 1991,
+      "title": "Dr. HELLO",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Dr.%20Robotnik%27s%20Mean%20Bean%20Machine%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -6091,6 +6935,67 @@
       "variation": "Rev A"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "DD74BCF1",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "E.I. - Exa Innova (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Compile",
+      "external_id": "nointro:sms:DD74BCF1",
+      "images": [],
+      "language": "En",
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "d2c7045c-5582-5d00-9ec1-b1cd7038998c",
+      "release_year": null,
+      "title": "E.I.: Exa Innova",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "F06F2CCB",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Eagles 5 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:F06F2CCB",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "19751d00-4d6c-5f33-9ea0-40137f89a67c",
+      "release_year": 1990,
+      "title": "Eagles 5",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Earthworm%20Jim%20%28Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -6333,6 +7238,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "06965ED9",
+        "genre": "Racing",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "F-1 Spirit - The Way to Formula-1 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:06965ED9",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "60c826a0-6227-5930-89c6-881c5549d041",
+      "release_year": 1987,
+      "title": "F-1 Spirit: The Way to Formula-1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Titles/F-16%20Fighter%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -6569,6 +7505,38 @@
       "related_items_group": "3b725806-6bfa-599b-bc9b-ccfa81f2fa49",
       "release_year": null,
       "title": "F1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "17AB6883",
+        "franchise": "Tetris",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "FA Tetris (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Fresh Fishes",
+      "external_id": "nointro:sms:17AB6883",
+      "images": [],
+      "language": "En",
+      "publisher": "FA Soft",
+      "region": "KR",
+      "related_items_group": "8019359d-9a75-50dc-8c1a-d271e181e137",
+      "release_year": 1990,
+      "title": "FA Tetris",
       "variation": null
     },
     {
@@ -7051,6 +8019,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "1DF0FC90",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Feiche Zhengba Zhan (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:1DF0FC90",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "4578d0eb-866a-5e76-a00d-42ad869d8df6",
+      "release_year": null,
+      "title": "Feiche Zhengba Zhan",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Ferias%20Frustradas%20do%20Pica%20Pau%20%28Brazil%29.png",
       "custom_fields": {
         "countries": [
@@ -7288,6 +8285,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "61E8806F",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Flashpoint (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:61E8806F",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "96b926cc-240c-5779-93a7-2945c0ac87ae",
+      "release_year": 1990,
+      "title": "Flashpoint",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Forgotten%20Worlds%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -7485,6 +8513,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8B40F6BF",
+        "genre": "Platform",
+        "no_intro_name": "Gaegujangi Kkachi (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 8,
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "HiCom",
+      "external_id": "nointro:sms:8B40F6BF",
+      "images": [],
+      "language": null,
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "c331a75e-1aff-5c22-941f-3c4c8ee79ef4",
+      "release_year": 1993,
+      "title": "Gaegujangi Kkachi",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Gain%20Ground%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -7580,6 +8637,37 @@
       "related_items_group": "e976d5af-6446-572a-aa20-426583d7dff7",
       "release_year": null,
       "title": "Galactic Protector",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "577EC227",
+        "franchise": "Galaxian",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Galaxian (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Namco",
+      "external_id": "nointro:sms:577EC227",
+      "images": [],
+      "language": "En",
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "e7f67003-8e56-5cf0-a77d-0846d665f78b",
+      "release_year": null,
+      "title": "Galaxian",
       "variation": null
     },
     {
@@ -7726,6 +8814,116 @@
       "related_items_group": "8615d61d-244c-5c5f-8eaf-0fa2c8196e9f",
       "release_year": 1989,
       "title": "Game Box Serie Esportes Radicais",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "38B3A72F",
+        "no_intro_name": "Game Chongjiphap 200 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:38B3A72F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "46837f1e-7712-5a08-963f-cd4b7d899545",
+      "release_year": null,
+      "title": "Game Chongjiphap 200",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "380D7400",
+        "no_intro_name": "Game Mo-eumjip 188 Hap (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:380D7400",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "5f6ab2e0-df6e-50e5-93c3-585e1d7c3938",
+      "release_year": null,
+      "title": "Game Mo-eumjip 188 Hap",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C76601E0",
+        "no_intro_name": "Game Mo-eumjip 188 Hap (Korea) (v1.1)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:C76601E0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "5f6ab2e0-df6e-50e5-93c3-585e1d7c3938",
+      "release_year": null,
+      "title": "Game Mo-eumjip 188 Hap",
+      "variation": "v1.1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "AD522EFD",
+        "franchise": "RoboCop",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Gangcheol RoboCop (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1992,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Sieco",
+      "external_id": "nointro:sms:AD522EFD",
+      "images": [],
+      "language": "En",
+      "publisher": "Sieco",
+      "region": "KR",
+      "related_items_group": "051916dd-604c-547b-8dbf-113471e7321a",
+      "release_year": 1992,
+      "title": "Gangcheol RoboCop",
       "variation": null
     },
     {
@@ -9209,6 +10407,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "3AF7CCAD",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Gun.Smoke (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Capcom",
+      "external_id": "nointro:sms:3AF7CCAD",
+      "images": [],
+      "language": "En",
+      "publisher": "Prosoft",
+      "region": "KR",
+      "related_items_group": "ca95d9fd-6fbe-5a31-b57e-48d325a64968",
+      "release_year": 1990,
+      "title": "Gun.Smoke",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Haja%20no%20Fuuin%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -9726,6 +10955,34 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8040B2FA",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Hong Kil Dong (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Clover",
+      "external_id": "nointro:sms:8040B2FA",
+      "images": [],
+      "language": null,
+      "publisher": "Clover",
+      "region": "KR",
+      "related_items_group": "7ea3e575-1ebb-554e-b2f8-967d4f387077",
+      "release_year": 1991,
+      "title": "Hong Kil Dong",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Hoshi%20wo%20Sagashite...%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -9770,6 +11027,34 @@
       "related_items_group": "626c257e-4624-5ebf-9d4b-620d95ab4279",
       "release_year": 1988,
       "title": "Hoshi wo Sagashite...",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E4B7C56A",
+        "genre": "Platform",
+        "no_intro_name": "Hwarang-ui Geom (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "serial": "GB-2358",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:E4B7C56A",
+      "images": [],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "KR",
+      "related_items_group": "a396c6b6-f262-5a03-9ba8-bb404e92e789",
+      "release_year": null,
+      "title": "Hwarang-ui Geom",
       "variation": null
     },
     {
@@ -10065,6 +11350,95 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "18FB98A3",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Jang Pung 3 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 10,
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp.",
+      "external_id": "nointro:sms:18FB98A3",
+      "images": [],
+      "language": "En",
+      "publisher": "Sieco",
+      "region": "KR",
+      "related_items_group": "6a6da9da-6bda-5fff-859f-7d1cc06b7e3d",
+      "release_year": 1994,
+      "title": "Jang Pung 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "929222C4",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Jang Pung II (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp.",
+      "external_id": "nointro:sms:929222C4",
+      "images": [],
+      "language": "En",
+      "publisher": "Sieco",
+      "region": "KR",
+      "related_items_group": "00c1285b-d6dd-5574-9645-971e61369789",
+      "release_year": null,
+      "title": "Jang Pung II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "192949D5",
+        "genre": "Action",
+        "no_intro_name": "Janggun-ui Adeul (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1992,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Daou Infosys",
+      "external_id": "nointro:sms:192949D5",
+      "images": [],
+      "language": null,
+      "publisher": "Daou Infosys",
+      "region": "KR",
+      "related_items_group": "b345052b-e8dd-5be0-8f22-848c9a144a42",
+      "release_year": 1992,
+      "title": "Janggun-ui Adeul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Joe%20Montana%20Football%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -10307,6 +11681,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "0AE470E5",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "King & Balloon (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Namco",
+      "external_id": "nointro:sms:0AE470E5",
+      "images": [],
+      "language": "En",
+      "publisher": "Namco",
+      "region": "KR",
+      "related_items_group": "a2cc6cbb-778c-5f2b-ade7-7c25d0c45031",
+      "release_year": null,
+      "title": "King & Balloon",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/King%27s%20Quest%20-%20Quest%20for%20the%20Crown%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -10391,6 +11795,36 @@
       "related_items_group": "8c31ab5f-43a1-5368-92c0-1f753ba2e1dd",
       "release_year": null,
       "title": "KLAX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "F89AF3CC",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Knightmare II (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:F89AF3CC",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1cb1b96b-8be9-5295-9f16-b4531552eb8a",
+      "release_year": null,
+      "title": "Knightmare II",
       "variation": null
     },
     {
@@ -11552,6 +12986,58 @@
       "variation": "Sega 3D Classics"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "7F667485",
+        "no_intro_name": "Mega Mode Super Game 138 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:7F667485",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "cc35925d-059a-5aba-bda0-3c80246a1e2a",
+      "release_year": null,
+      "title": "Mega Mode Super Game 138",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "919B4B6E",
+        "no_intro_name": "Mega Mode Super Game 30 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:919B4B6E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e823f138-012c-5110-ad9b-6cdb42a17e81",
+      "release_year": null,
+      "title": "Mega Mode Super Game 30",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Megumi%20Rescue%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -12281,6 +13767,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B49AA6FC",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Mopiranger (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:B49AA6FC",
+      "images": [],
+      "language": "En",
+      "publisher": "Konami",
+      "region": "KR",
+      "related_items_group": "22a00dc7-0a0a-5d77-aeac-e16f0224d22f",
+      "release_year": null,
+      "title": "Mopiranger",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Mortal%20Kombat%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -12482,6 +13998,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "FF5091E0",
+        "no_intro_name": "MSX Soccer (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:FF5091E0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1247899a-514b-57c4-9c44-967643d1b285",
+      "release_year": null,
+      "title": "MSX Soccer",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/My%20Hero%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -12577,6 +14119,99 @@
       "related_items_group": "515c51d1-b627-5c02-9737-7cc9c32fdf39",
       "release_year": 1988,
       "title": "Nekkyuu Koushien",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E316C06D",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Nemesis (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:E316C06D",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "84923721-9ee1-5e2c-a0f1-1fa2f43491d9",
+      "release_year": 1987,
+      "title": "Nemesis",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "0A77FA5E",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Nemesis 2 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1987,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:0A77FA5E",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "194a96d6-4162-5b1b-bb59-7e95c6d5896f",
+      "release_year": 1987,
+      "title": "Nemesis 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "DBBF4DD1",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "New Boggle Boggle 2 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "MBitM",
+      "external_id": "nointro:sms:DBBF4DD1",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "a00a6605-b2ae-5b54-82b1-06ee3f079c91",
+      "release_year": 1989,
+      "title": "New Boggle Boggle 2",
       "variation": null
     },
     {
@@ -12676,6 +14311,35 @@
       "related_items_group": "4798e828-7283-5561-ad72-d9768cabd375",
       "release_year": 1992,
       "title": "Ninja Gaiden",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B6207F0D",
+        "languages": [
+          "Ja"
+        ],
+        "no_intro_name": "Northen Ken (Taiwan) (Ja)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:B6207F0D",
+      "images": [],
+      "language": "Ja",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "77956df9-02fc-5c06-be99-90bff692c2db",
+      "release_year": null,
+      "title": "Northen Ken",
       "variation": null
     },
     {
@@ -13342,6 +15006,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "445525E2",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Penguin Adventure (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:445525E2",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "581f7e92-16b6-5f5e-8c96-3a81d4ecacdc",
+      "release_year": null,
+      "title": "Penguin Adventure",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Penguin%20Land%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -13809,6 +15503,61 @@
       "variation": "Sega Ages"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C0AC6956",
+        "no_intro_name": "Pigu-Wang 7 Hap - Jaemiiss-neun Game Mo-eumjip (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:C0AC6956",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "3c4233ba-c6bd-5e3b-ba4c-3d620204c535",
+      "release_year": null,
+      "title": "Pigu-Wang 7 Hap: Jaemiiss-neun Game Mo-eumjip",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "96E16FE4",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pili Zhan Jing (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:96E16FE4",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "64415e1f-2d17-5e3d-a2d6-66249fc01f5b",
+      "release_year": null,
+      "title": "Pili Zhan Jing",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Pit-Fighter%20%28Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -13899,6 +15648,36 @@
       "related_items_group": "1aa6bdf0-34d6-5087-bb8c-6ad900fd79f6",
       "release_year": null,
       "title": "Pit-Fighter",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "CA082218",
+        "genre": "Shooter",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pooyan (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:CA082218",
+      "images": [],
+      "language": "En",
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "63165249-0258-51c0-a340-5a6dfa6db6e8",
+      "release_year": null,
+      "title": "Pooyan",
       "variation": null
     },
     {
@@ -14004,6 +15783,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6D309AC5",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Power Boggle Boggle (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Screen Software",
+      "external_id": "nointro:sms:6D309AC5",
+      "images": [],
+      "language": "En",
+      "publisher": "YM Soft",
+      "region": "KR",
+      "related_items_group": "8b0eac65-a6e5-5348-a9d4-5568de438b29",
+      "release_year": null,
+      "title": "Power Boggle Boggle",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Power%20Strike%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -14106,6 +15915,36 @@
       "related_items_group": "ed991c3c-c44a-5d2b-b9f5-8f4ca042f4a4",
       "release_year": 1993,
       "title": "Power Strike II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "7778E256",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Ppang Gongjang (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:7778E256",
+      "images": [],
+      "language": "En",
+      "publisher": "Konami",
+      "region": "KR",
+      "related_items_group": "3aa96342-794b-54ff-8b92-d95fe690eac4",
+      "release_year": null,
+      "title": "Ppang Gongjang",
       "variation": null
     },
     {
@@ -14499,6 +16338,37 @@
       "related_items_group": "fe0626ee-6d55-5360-98a8-4d6abe4bffd1",
       "release_year": null,
       "title": "Putt & Putter",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "76E8265F",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Puzzle Game (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Taito",
+      "external_id": "nointro:sms:76E8265F",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "7da14b96-2d08-5ade-8b36-3e4260fe87e6",
+      "release_year": 1990,
+      "title": "Puzzle Game",
       "variation": null
     },
     {
@@ -15278,6 +17148,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8034BD27",
+        "genre": "Racing",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Road Fighter (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:8034BD27",
+      "images": [],
+      "language": "En",
+      "publisher": "Samsung",
+      "region": "KR",
+      "related_items_group": "71bc9bf7-449f-55e9-a911-6e410afecab1",
+      "release_year": null,
+      "title": "Road Fighter",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Road%20Rash%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -15619,6 +17519,65 @@
       "related_items_group": "deee0ed9-96cc-5003-8947-ea9fb232fd34",
       "release_year": null,
       "title": "Sagaia",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "643B6B76",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sagak-ui Bimil (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:643B6B76",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "f635fef4-edbf-5e54-ae1b-d5665d9c3c60",
+      "release_year": null,
+      "title": "Sagak-ui Bimil",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "97D03541",
+        "franchise": "Romance of the Three Kingdoms",
+        "genre": "Fighting",
+        "no_intro_name": "Samgukji III - Cheonha Jaengpae (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp.",
+      "external_id": "nointro:sms:97D03541",
+      "images": [],
+      "language": null,
+      "publisher": "Panda Software",
+      "region": "KR",
+      "related_items_group": "fc571b1e-4c54-5a98-903e-e5ab5dad0cc7",
+      "release_year": 1994,
+      "title": "Samgukji III: Cheonha Jaengpae",
       "variation": null
     },
     {
@@ -16335,6 +18294,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AB67C6BD",
+        "franchise": "Shinobi",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Shadow Dancer (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:AB67C6BD",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "TW",
+      "related_items_group": "c45456f6-c83d-5ceb-aaf3-70a4b11cc9f5",
+      "release_year": null,
+      "title": "Shadow Dancer",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Titles/Shadow%20Dancer%20-%20The%20Secret%20of%20Shinobi%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -16722,6 +18712,99 @@
       "release_year": 1997,
       "title": "Sitio do Picapau Amarelo",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "77BA2667",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sky Fighter (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Clover Soft",
+      "external_id": "nointro:sms:77BA2667",
+      "images": [],
+      "language": "En",
+      "publisher": "Clover Soft",
+      "region": "KR",
+      "related_items_group": "96774ce6-4af1-52f5-af5f-54811440d47f",
+      "release_year": 1990,
+      "title": "Sky Fighter",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E3F260CA",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sky Jaguar (Korea) (En) (HiCom)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1984,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:E3F260CA",
+      "images": [],
+      "language": "En",
+      "publisher": "Clover",
+      "region": "KR",
+      "related_items_group": "eb367e8b-78ec-5422-84e8-fbb3f5e45e01",
+      "release_year": 1984,
+      "title": "Sky Jaguar",
+      "variation": "HiCom"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "5B8E65E4",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sky Jaguar (Korea) (En) (Samsung)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1984,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Konami",
+      "external_id": "nointro:sms:5B8E65E4",
+      "images": [],
+      "language": "En",
+      "publisher": "Clover",
+      "region": "KR",
+      "related_items_group": "eb367e8b-78ec-5422-84e8-fbb3f5e45e01",
+      "release_year": 1984,
+      "title": "Sky Jaguar",
+      "variation": "Samsung"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Slap%20Shot%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
@@ -18139,6 +20222,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "83F0EEDE",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Street Master (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1992,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:83F0EEDE",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "6d794995-15be-5379-a50e-7a3110decec4",
+      "release_year": 1992,
+      "title": "Street Master",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Streets%20of%20Rage%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -18475,6 +20589,33 @@
       "variation": "Mega Drive 4"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "01686D67",
+        "no_intro_name": "Suho Jeonsa (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1994,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:01686D67",
+      "images": [],
+      "language": null,
+      "publisher": "Open Corp",
+      "region": "KR",
+      "related_items_group": "67403e11-26bf-52dd-b3ee-d94bd0455d48",
+      "release_year": 1994,
+      "title": "Suho Jeonsa",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Sukeban%20Deka%20II%20-%20Shoujo%20Tekkamen%20Densetsu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -18567,6 +20708,275 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C9DD4E5F",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Arkanoid (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:C9DD4E5F",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "KR",
+      "related_items_group": "d3e6ee8f-63be-57c0-bafd-855510917bd5",
+      "release_year": 1990,
+      "title": "Super Arkanoid",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0DBF3B4A",
+        "genre": "Sports",
+        "no_intro_name": "Super Basketball (USA) (Auto Demo)",
+        "platform": "Master System",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:0DBF3B4A",
+      "images": [],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "48625f9a-014a-5b1a-8851-f8449ebd4442",
+      "release_year": null,
+      "title": "Super Basketball",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A66D26CF",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Bioman I (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Hello Soft",
+      "external_id": "nointro:sms:A66D26CF",
+      "images": [],
+      "language": "En",
+      "publisher": "HiCom",
+      "region": "KR",
+      "related_items_group": "4c14d839-745a-5cc2-95f3-27fac89b7a1d",
+      "release_year": null,
+      "title": "Super Bioman I",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B995B4F0",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Boy 4 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1992,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:B995B4F0",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "29473425-38ae-5d48-a16f-59b7a76b8b61",
+      "release_year": 1992,
+      "title": "Super Boy 4",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "BF5A994A",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Boy I (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:BF5A994A",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "340d9414-1a17-5aea-879b-cef9f6b493a4",
+      "release_year": null,
+      "title": "Super Boy I",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "67C2F0FF",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Boy II (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:67C2F0FF",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "c42e1a10-6ee3-5ef7-8dd9-b1c5d89db6bd",
+      "release_year": 1989,
+      "title": "Super Boy II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "9195C34C",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Boy III (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:9195C34C",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "9932cf4b-bdf8-5a90-846d-7fa8b91c5f37",
+      "release_year": 1991,
+      "title": "Super Boy III",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "22C09CFD",
+        "franchise": "Bubble Bobble",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Bubble Bobble (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:22C09CFD",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "04283b73-063e-542d-80e7-e6a7ee007d05",
+      "release_year": null,
+      "title": "Super Bubble Bobble",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6CE7F694",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Columns & Tetris (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:6CE7F694",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "b6fc0b24-9b31-5d0d-9915-0a0dd6f092ba",
+      "release_year": null,
+      "title": "Super Columns & Tetris",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Titles/Super%20Futebol%20II%20%28Brazil%29.png",
       "custom_fields": {
         "countries": [
@@ -18603,6 +21013,188 @@
       "related_items_group": "502e653c-1e96-5ad8-a3e0-8743ed793bc4",
       "release_year": null,
       "title": "Super Futebol II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "1B8956D1",
+        "no_intro_name": "Super Game 150 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:1B8956D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "02adbfe7-4a63-5984-ad6d-d802ab6c6d6c",
+      "release_year": null,
+      "title": "Super Game 150",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4E202AA2",
+        "no_intro_name": "Super Game 180 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:4E202AA2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "83b7a239-7ac3-50b3-9bd0-d365f969121d",
+      "release_year": null,
+      "title": "Super Game 180",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "EDB13847",
+        "no_intro_name": "Super Game 45 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:EDB13847",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "8a002444-4067-54ea-837c-a51c7c269b71",
+      "release_year": null,
+      "title": "Super Game 45",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A841C0B7",
+        "no_intro_name": "Super Game 52 Hap (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:A841C0B7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d3abbb62-4ea7-50a2-9945-35a4294a2b97",
+      "release_year": null,
+      "title": "Super Game 52 Hap",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "0CDE0938",
+        "no_intro_name": "Super Game World 30 Hap (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:0CDE0938",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e3a96d26-9ba5-5bca-8159-a741ba36231d",
+      "release_year": null,
+      "title": "Super Game World 30 Hap",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E6AD4D4B",
+        "no_intro_name": "Super Game World 30 Hap (Korea) (v1.1)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:E6AD4D4B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e3a96d26-9ba5-5bca-8159-a741ba36231d",
+      "release_year": null,
+      "title": "Super Game World 30 Hap",
+      "variation": "v1.1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C29BB8CD",
+        "no_intro_name": "Super Game World 75 Hap (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:C29BB8CD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "bd9258f7-7e6c-5805-9f46-3873ed018d32",
+      "release_year": null,
+      "title": "Super Game World 75 Hap",
       "variation": null
     },
     {
@@ -18761,6 +21353,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "EB7790DE",
+        "no_intro_name": "Super Multi Game - Super 125 in 1 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:EB7790DE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "aa7e2319-836d-5001-91b9-a6e6b2521a6a",
+      "release_year": null,
+      "title": "Super Multi Game: Super 125 in 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "660BF6EC",
+        "no_intro_name": "Super Multi Game - Super 75 in 1 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:660BF6EC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "f465042a-9797-5459-be52-8dce6abc83de",
+      "release_year": null,
+      "title": "Super Multi Game: Super 75 in 1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Super%20Off%20Road%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -18803,6 +21447,32 @@
       "related_items_group": "00697cf0-7f1d-5828-8ba0-1500eecb381a",
       "release_year": null,
       "title": "Super Off Road",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "53D742DB",
+        "no_intro_name": "Super Penguin (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:53D742DB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e9475b72-0112-5219-9cbb-5da4b1996f76",
+      "release_year": null,
+      "title": "Super Penguin",
       "variation": null
     },
     {
@@ -18988,6 +21658,37 @@
       "related_items_group": "09387e20-2095-5aa3-9ae9-382085829b65",
       "release_year": null,
       "title": "Super Tennis",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "BD1CC7DF",
+        "franchise": "Tetris",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Tetris (Taiwan) (En)",
+        "platform": "Master System",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:BD1CC7DF",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "f3d58584-953e-5768-923c-54858d5b02dd",
+      "release_year": null,
+      "title": "Super Tetris",
       "variation": null
     },
     {
@@ -19212,6 +21913,35 @@
       "release_year": null,
       "title": "Tangram",
       "variation": "Mega Drive 4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "42D911F3",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tank Battalion (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:42D911F3",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "b00890cb-98f5-58ec-9ea3-938f10647468",
+      "release_year": null,
+      "title": "Tank Battalion",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Taz%20in%20Escape%20from%20Mars%20%28Brazil%29%20%28En%29.png",
@@ -19787,6 +22517,38 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "32F4B791",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Dinosaur Dooley, The (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 1,
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Daou Infosys",
+      "external_id": "nointro:sms:32F4B791",
+      "images": [],
+      "language": "En",
+      "publisher": "Innovation",
+      "region": "KR",
+      "related_items_group": "69092f32-3a39-597b-b456-f3d5a2ed89c4",
+      "release_year": 1991,
+      "title": "The Dinosaur Dooley",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Flash%2C%20The%20%28Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -20138,6 +22900,36 @@
       "related_items_group": "68ab7dfd-0b5d-57df-94e6-f28199a00daf",
       "release_year": 1991,
       "title": "The Lucky Dime Caper Starring Donald Duck",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "41CC2ADE",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Micro Xevious, The (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:41CC2ADE",
+      "images": [],
+      "language": "En",
+      "publisher": "Namco",
+      "region": "KR",
+      "related_items_group": "fbd9eede-c754-59c8-a1f8-6b21e72972a0",
+      "release_year": null,
+      "title": "The Micro Xevious",
       "variation": null
     },
     {
@@ -20673,6 +23465,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8640E7E8",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Three Dragon Story, The (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1989,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:8640E7E8",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "8790d84c-2b6c-509f-b6c1-131f1902e285",
+      "release_year": 1989,
+      "title": "The Three Dragon Story",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Thunder%20Blade%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -20923,6 +23746,38 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4F8D75EC",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Toto World 3 (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_month": 5,
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Open Corp.",
+      "external_id": "nointro:sms:4F8D75EC",
+      "images": [],
+      "language": "En",
+      "publisher": "Daou Infosys",
+      "region": "KR",
+      "related_items_group": "814c19c2-8113-5e7c-84f6-e7306ebef99a",
+      "release_year": 1995,
+      "title": "Toto World 3",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/TransBot%20%28USA%2C%20Europe%2C%20Brazil%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -21022,6 +23877,37 @@
       "related_items_group": "7528f2d6-293c-52a1-b48b-e123830abb2f",
       "release_year": null,
       "title": "Trivial Pursuit: Genus Edition",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "178801D2",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Ttoriui Moheom (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1986,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:178801D2",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "KR",
+      "related_items_group": "4671e361-17c5-5ba5-8e9d-6fd1a8bfd085",
+      "release_year": 1986,
+      "title": "Ttoriui Moheom",
       "variation": null
     },
     {
@@ -21998,6 +24884,65 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "5E7B18C8",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Wonder Kid (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:5E7B18C8",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "f6b7994c-ecaa-5d5c-bdbf-4ff21cb32ddd",
+      "release_year": null,
+      "title": "Wonder Kid",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A05258F5",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Wonsiin (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1991,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Zemina",
+      "external_id": "nointro:sms:A05258F5",
+      "images": [],
+      "language": "En",
+      "publisher": "Zemina",
+      "region": "KR",
+      "related_items_group": "90797858-091f-52c2-b588-abcc48afa90f",
+      "release_year": 1991,
+      "title": "Wonsiin",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Woody%20Pop%20-%20Shinjinrui%20no%20Block%20Kuzushi%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -22663,6 +25608,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "565C799F",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Xyzolog (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Compile",
+      "external_id": "nointro:sms:565C799F",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "2bff380b-5fa2-5222-acf4-9ffd9835427d",
+      "release_year": null,
+      "title": "Xyzolog",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Ys%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -22758,6 +25732,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "1203AFC9",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Yuyryeong-ui Jip (Korea) (En)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:sms:1203AFC9",
+      "images": [],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "KR",
+      "related_items_group": "ab1f4268-5752-57d7-aa1b-e2fe928f0e87",
+      "release_year": null,
+      "title": "Yuyryeong-ui Jip",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Zaxxon%203-D%20%28World%29.png",
       "custom_fields": {
         "countries": [
@@ -22801,6 +25805,110 @@
       "related_items_group": "9a9894d0-c919-5b61-8a05-dbd2b693b9bb",
       "release_year": null,
       "title": "Zaxxon 3-D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E6C9C046",
+        "no_intro_name": "Zemina Best 25 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:E6C9C046",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "ba73bb1e-ba32-50b9-81c8-cc17ea8bdb8b",
+      "release_year": null,
+      "title": "Zemina Best 25",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "D8169FE2",
+        "no_intro_name": "Zemina Best 39 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:D8169FE2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "3191a3b0-f051-5e50-99d1-3a974ab0a374",
+      "release_year": null,
+      "title": "Zemina Best 39",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "3C339D9E",
+        "no_intro_name": "Zemina Best 88 (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:3C339D9E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "a7a9c15a-1a07-54c4-a6af-9425fbcb4713",
+      "release_year": null,
+      "title": "Zemina Best 88",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "7CD51467",
+        "no_intro_name": "Zemina Rompack - Q-Bert + Sports 3 + Gulkave + Pooyan (Korea)",
+        "platform": "Master System",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:sms:7CD51467",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "71bb1c01-4833-50b8-8071-084f7d258650",
+      "release_year": null,
+      "title": "Zemina Rompack: Q-Bert + Sports 3 + Gulkave + Pooyan",
       "variation": null
     },
     {

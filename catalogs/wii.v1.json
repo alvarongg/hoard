@@ -560,6 +560,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "D5A6759E",
+        "platform": "Wii",
+        "redump_name": "2 in 1 - Meine Tierpension + Meine Tiersprechstunde (Germany)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SL7D-GER-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D5A6759E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "edcf0b7c-7b63-52b1-9b30-257d7c40bd70",
+      "release_year": null,
+      "title": "2 in 1: Meine Tierpension + Meine Tiersprechstunde",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/2%20in%201%20-%20Pony%20Friends%202%20%2B%20My%20Riding%20Stables%20-%20Life%20with%20Horses%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -964,6 +991,37 @@
       "related_items_group": "00515a05-ea4d-5b84-9ecf-cb4b5ac07dc2",
       "release_year": null,
       "title": "40 Principales, Los: Karaoke Party",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "DBBEDE7D",
+        "languages": [
+          "En",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "40 Principales, Los - Karaoke Party Vol. 2 (Spain) (En,Es)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SLMP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:DBBEDE7D",
+      "images": [],
+      "language": "En,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c3119dcd-abe3-5eac-a092-a52a97512263",
+      "release_year": null,
+      "title": "40 Principales, Los: Karaoke Party Vol. 2",
       "variation": null
     },
     {
@@ -1942,6 +2000,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AB47ACE6",
+        "platform": "Wii",
+        "redump_name": "Activision Demo Action Pack (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-R9AE-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:AB47ACE6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "09d3847e-5855-5858-8db1-2cbb79d29741",
+      "release_year": null,
+      "title": "Activision Demo Action Pack",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "7501D76B",
+        "languages": [
+          "Fr",
+          "De"
+        ],
+        "platform": "Wii",
+        "redump_name": "Adibou et les Saisons Magiques (Europe) (Fr,De)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-R8UX-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:7501D76B",
+      "images": [],
+      "language": "Fr,De",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "dd637e4f-8985-5f7f-8de1-aa9fa7d000dc",
+      "release_year": null,
+      "title": "Adibou et les Saisons Magiques",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/AFL%20%28Australia%29.png",
       "custom_fields": {
         "countries": [
@@ -1983,6 +2099,33 @@
       "related_items_group": "1bd90899-6fcb-5370-970e-84fbc332b3ec",
       "release_year": null,
       "title": "AFL",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Australia"
+        ],
+        "crc32": "3AD4E938",
+        "platform": "Wii",
+        "redump_name": "AFL - Game of the Year Edition (Australia)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SS6U-AUS-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3AD4E938",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8e95e146-fab4-528d-a56c-ba10f74137f8",
+      "release_year": null,
+      "title": "AFL: Game of the Year Edition",
       "variation": null
     },
     {
@@ -2386,6 +2529,33 @@
       "related_items_group": "1acaacb2-cd89-519f-a29e-65d8c7a61ed0",
       "release_year": null,
       "title": "Agent Hugo: Lemoon Twist",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0D8B4E20",
+        "platform": "Wii",
+        "redump_name": "Aging Disc RVL Ver. 2.0 Hard Coating (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-126J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:0D8B4E20",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "23954b3e-3133-5e30-9d5c-758d09885a22",
+      "release_year": null,
+      "title": "Aging Disc RVL Ver. 2.0 Hard Coating",
       "variation": null
     },
     {
@@ -5668,6 +5838,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "30056E18",
+        "platform": "Wii",
+        "redump_name": "Argos no Senshi - Muscle Impact (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RYGJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:30056E18",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2c71781a-84ab-54c8-a6b2-3700634ab631",
+      "release_year": null,
+      "title": "Argos no Senshi: Muscle Impact",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Army%20Men%20-%20Soldiers%20of%20Misfortune%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -6532,6 +6729,33 @@
       "related_items_group": "12872d54-9c05-5bde-ba78-2b3d5303c9c6",
       "release_year": null,
       "title": "ATV Quad Kings",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "ECF88D9C",
+        "platform": "Wii",
+        "redump_name": "Auto Erase Disc (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-007E-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:ECF88D9C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "1601c600-00af-55f0-a47a-a5fed88e0bc1",
+      "release_year": null,
+      "title": "Auto Erase Disc",
       "variation": null
     },
     {
@@ -8320,6 +8544,105 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "BEFE5687",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Barbie - Jet, Set & Style! (USA) (En,Fr,Es) (Rev 1)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-S3EE-USA-B1",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:BEFE5687",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "1516fdf3-7c41-5212-b51d-c48de9bf5140",
+      "release_year": null,
+      "title": "Barbie: Jet, Set & Style!",
+      "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "8E8BF103",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl"
+        ],
+        "platform": "Wii",
+        "redump_name": "Barbie - Jet, Set & Style! (Europe) (En,Fr,De,Es,It,Nl) (S3EP)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S3EP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8E8BF103",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "1516fdf3-7c41-5212-b51d-c48de9bf5140",
+      "release_year": null,
+      "title": "Barbie: Jet, Set & Style!",
+      "variation": "S3EP"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Australia"
+        ],
+        "crc32": "8553D91D",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Barbie - Jet, Set & Style! (Australia) (En,Fr,Es) (S3EX)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S3EX-EUZ-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8553D91D",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "1516fdf3-7c41-5212-b51d-c48de9bf5140",
+      "release_year": null,
+      "title": "Barbie: Jet, Set & Style!",
+      "variation": "S3EX"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Barnyard%20-%20Shuyaku%20wa%20Ore%2C%20Ushi%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -8471,6 +8794,37 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "5F65F3B5",
+        "languages": [
+          "Es",
+          "Nl"
+        ],
+        "platform": "Wii",
+        "redump_name": "Barrio Sesamo - Preparados Listos Coco! El Videojuego (Europe) (Es,Nl)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SESP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:5F65F3B5",
+      "images": [],
+      "language": "Es,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "fee31556-8b7d-5c2d-9e3f-78b5a84970ae",
+      "release_year": null,
+      "title": "Barrio Sesamo: Preparados Listos Coco! El Videojuego",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Baseball%20Blast%21%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -8546,6 +8900,33 @@
       "related_items_group": "1b71d05b-ea33-50be-ac92-6068801620d6",
       "release_year": null,
       "title": "Basketball Hall of Fame: Ultimate Hoops Challenge",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "94A73193",
+        "platform": "Wii",
+        "redump_name": "Bass Fishing Wii - Rokumaru Densetsu (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RXPJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:94A73193",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0b963ad4-c4cf-585e-86d2-3684cf60ad07",
+      "release_year": null,
+      "title": "Bass Fishing Wii: Rokumaru Densetsu",
       "variation": null
     },
     {
@@ -10254,6 +10635,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "45622D24",
+        "platform": "Wii",
+        "redump_name": "Benjamin Blumchen - Torooo im Zoo (Germany)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SUZD-GER-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:45622D24",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "70a869ff-e6da-5cf4-b2e8-f847bc5f749b",
+      "release_year": null,
+      "title": "Benjamin Blumchen: Torooo im Zoo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Bermuda%20Triangle%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -10482,6 +10890,60 @@
       "release_year": null,
       "title": "Bibi & Tina: Das grosse Reiterfest",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "04DF14BC",
+        "platform": "Wii",
+        "redump_name": "Bibi Blocksberg - Das grosse Hexenbesen-Rennen 2 (Germany)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SOBD-GER-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:04DF14BC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5d7da6a4-a96f-5c6a-8944-dc2b29924508",
+      "release_year": null,
+      "title": "Bibi Blocksberg: Das grosse Hexenbesen-Rennen 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "55A70505",
+        "platform": "Wii",
+        "redump_name": "Bibi Blocksberg - Das grosse Hexenbesen-Rennen! (Germany) (Rev 1)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SGWD-NOE-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:55A70505",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "a30615ff-f28a-5328-96cb-b3c1b99732b5",
+      "release_year": null,
+      "title": "Bibi Blocksberg: Das grosse Hexenbesen-Rennen!",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Bienvenue%20chez%20les%20Ch%27tis%20%28France%29.png",
@@ -12182,6 +12644,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "570B7434",
+        "platform": "Wii",
+        "redump_name": "Bleach Wii - Hakujin Kirameku Rondo (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RBLJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:570B7434",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b7021567-adf8-59d3-9a4c-07a2d4bbb34d",
+      "release_year": null,
+      "title": "Bleach Wii: Hakujin Kirameku Rondo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Bleach%20-%20Shattered%20Blade%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -12303,6 +12792,33 @@
       "related_items_group": "609b8cab-cbbd-5ff6-bab3-c683f45a478a",
       "release_year": null,
       "title": "Bleach: Versus Crusade",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CA945A34",
+        "platform": "Wii",
+        "redump_name": "Blob - Colorful na Kibou (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R6BJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:CA945A34",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "984f9514-eb1d-502b-bbac-ea7b215c9c11",
+      "release_year": null,
+      "title": "Blob: Colorful na Kibou",
       "variation": null
     },
     {
@@ -12487,6 +13003,33 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BEB40AC7",
+        "platform": "Wii",
+        "redump_name": "Boku to Sim no Machi (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RSIJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:BEB40AC7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9537541c-7214-5014-983e-a907abf98f3a",
+      "release_year": null,
+      "title": "Boku to Sim no Machi",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Boku%20to%20Sim%20no%20Machi%20Agent%20-%20Gokuaku%20Shachou%20kara%20Sekai%20o%20Sukue%20Daisakusen%21%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -12523,6 +13066,33 @@
       "related_items_group": "0e00bd0d-997b-5fb7-80f0-ab95dd3df4ad",
       "release_year": null,
       "title": "Boku to Sim no Machi Agent: Gokuaku Shachou kara Sekai o Sukue Daisakusen!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6FBCFED7",
+        "platform": "Wii",
+        "redump_name": "Boku to Sim no Machi Kingdom (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RSHJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6FBCFED7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "dad96cfa-f942-555d-a891-1a845b23bce3",
+      "release_year": null,
+      "title": "Boku to Sim no Machi Kingdom",
       "variation": null
     },
     {
@@ -15052,6 +15622,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "46C11C4C",
+        "platform": "Wii",
+        "redump_name": "Byeorui Kirby Wii (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-SUKK-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:46C11C4C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "aeab85c9-4b84-54aa-9f0e-0810a8d0b243",
+      "release_year": null,
+      "title": "Byeorui Kirby Wii",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Cabela%27s%20Adventure%20Camp%20%28USA%29%20%28En%2CFr%29.png",
       "custom_fields": {
         "countries": [
@@ -15806,6 +16403,33 @@
       "related_items_group": "6f527f7c-2d15-5f51-8d4f-e0d1f58276c1",
       "release_year": null,
       "title": "Cabela's North American Adventures",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B98B9102",
+        "platform": "Wii",
+        "redump_name": "Cabela's Outdoor Adventures (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-R9VE-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B98B9102",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c26a8047-f89f-5dea-b15b-eaacc0253b2b",
+      "release_year": null,
+      "title": "Cabela's Outdoor Adventures",
       "variation": null
     },
     {
@@ -19089,6 +19713,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5D2D3278",
+        "platform": "Wii",
+        "redump_name": "Champion Jockey - Gallop Racer & GI Jockey (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SGKJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:5D2D3278",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "382aa9e1-e7e6-540c-8880-e7bd3e7ec610",
+      "release_year": null,
+      "title": "Champion Jockey: Gallop Racer & GI Jockey",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Championship%20Foosball%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -19546,6 +20197,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "ECCBA35E",
+        "platform": "Wii",
+        "redump_name": "Chibi-Robo! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R24J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:ECCBA35E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7688eefd-bc58-5e1e-a61c-420bcb79f2b4",
+      "release_year": null,
+      "title": "Chibi-Robo!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Chicken%20Blaster%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -19867,6 +20545,33 @@
       "related_items_group": "a61417bc-31e2-5a5b-b330-d3647fa86b6f",
       "release_year": null,
       "title": "Chin Sports",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "498BF8D5",
+        "platform": "Wii",
+        "redump_name": "Chocobo no Fushigi na Dungeon - Toki-wasure no Meikyuu (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R7FJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:498BF8D5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9bae430e-94cd-5faf-915d-d5978bbf3578",
+      "release_year": null,
+      "title": "Chocobo no Fushigi na Dungeon: Toki-wasure no Meikyuu",
       "variation": null
     },
     {
@@ -22703,6 +23408,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9AD0D0B2",
+        "platform": "Wii",
+        "redump_name": "Crayon Shin-chan - Saikyou Kazoku Kasukabe King Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RC4J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9AD0D0B2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f7021c4c-a530-5713-843b-0dad1f7ca104",
+      "release_year": null,
+      "title": "Crayon Shin-chan: Saikyou Kazoku Kasukabe King Wii",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Crazy%20Chicken%20Tales%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -25241,6 +25973,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "44CA7436",
+        "platform": "Wii",
+        "redump_name": "Darts Wii DX (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R82J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:44CA7436",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "101e40ce-8f7f-58bf-ad86-a489beab1a21",
+      "release_year": null,
+      "title": "Darts Wii DX",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Data%20East%20Arcade%20Classics%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -26209,6 +26968,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "D97C20BA",
+        "platform": "Wii",
+        "redump_name": "Deal or No Deal - Der Banker schlagt zuruck (Germany)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RLAD-NOE",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D97C20BA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c0709a6e-dfb7-592a-981d-0f6048daca48",
+      "release_year": null,
+      "title": "Deal or No Deal: Der Banker schlagt zuruck",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Deal%20or%20No%20Deal%20-%20Special%20Edition%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -26502,6 +27288,60 @@
       "release_year": null,
       "title": "Deca Sporta: Wii de Sports 10 Shumoku!",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A5643872",
+        "platform": "Wii",
+        "redump_name": "Deca Sporta - Wiiro Jeulgineun Sports 10 Jongmok! (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RDXK-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A5643872",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "4ff5f676-f5c1-5514-a6e5-4006b7b0b7d8",
+      "release_year": null,
+      "title": "Deca Sporta: Wiiro Jeulgineun Sports 10 Jongmok!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B2626DCA",
+        "platform": "Wii",
+        "redump_name": "Deca Sporta - Wiiro Jeulgineun Sports 10 Jongmok! (Korea) (Rev 1)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RDXK-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B2626DCA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "4ff5f676-f5c1-5514-a6e5-4006b7b0b7d8",
+      "release_year": null,
+      "title": "Deca Sporta: Wiiro Jeulgineun Sports 10 Jongmok!",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Deca%20Sports%20%28USA%29.png",
@@ -27154,6 +27994,60 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "72C59DC2",
+        "platform": "Wii",
+        "redump_name": "Densha de Go! Shinkansen EX - San'you Shinkansen Hen (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RG4J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:72C59DC2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fee0c8b2-9cdb-5af3-a387-a1b7af7ef05d",
+      "release_year": null,
+      "title": "Densha de Go! Shinkansen EX: San'you Shinkansen Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "B26A2D99",
+        "platform": "Wii",
+        "redump_name": "Des Chiffres & Des Lettres - Le Jeu Officiel (France)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-R54F-FRA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B26A2D99",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "67b63f0f-3b05-54f6-b28f-2a871dd10b6a",
+      "release_year": null,
+      "title": "Des Chiffres & Des Lettres: Le Jeu Officiel",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Despicable%20Me%20-%20The%20Game%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -27766,6 +28660,33 @@
       "release_year": null,
       "title": "Disaster: Day of Crisis",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "D968DDF8",
+        "platform": "Wii",
+        "redump_name": "DiscUpdate Disc (WiiMenu 3.0U) (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-413E-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D968DDF8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ed92f932-7576-5e87-8704-9ea584a529b2",
+      "release_year": null,
+      "title": "DiscUpdate Disc",
+      "variation": "WiiMenu 3.0U"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Disney%20Alice%20in%20Wonderland%20%28USA%29%20%28En%2CFr%2CEs%29.png",
@@ -31781,6 +32702,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "69490FCD",
+        "platform": "Wii",
+        "redump_name": "Disney Think - Haya Oshi Quiz (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RXDJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:69490FCD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "931180ce-2473-5e74-9b45-3b05b84b0075",
+      "release_year": null,
+      "title": "Disney Think: Haya Oshi Quiz",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Disney%20TRON%20-%20Evolution%20-%20Battle%20Grids%20%28USA%29%20%28En%2CFr%2CEs%29%20%28Championship%20Edition%29.png",
       "custom_fields": {
         "countries": [
@@ -32359,6 +33307,27 @@
       "release_year": null,
       "title": "Disney's Chicken Little: Ace in Action",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "crc32": "0A37262E",
+        "platform": "Wii",
+        "redump_name": "Disney-Pixar Arabalar 2 (Turkey)",
+        "serial": "RVL-SCYY-TUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:0A37262E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": null,
+      "related_items_group": "ccb1bd57-4958-5452-9bc0-bbe511d552fb",
+      "release_year": null,
+      "title": "Disney-Pixar Arabalar 2",
+      "variation": "Turkey"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Disney-Pixar%20Brave%20%28USA%29%20%28En%2CFr%2CEs%29.png",
@@ -35255,6 +36224,94 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "56DFD281",
+        "platform": "Wii",
+        "redump_name": "Disney-Pixar WALL-E - Der Letzte raumt die Erde auf (Germany)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RWAD-NOE",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:56DFD281",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "2d4a46d3-5f46-5e67-afa1-ae9fc32ebbdc",
+      "release_year": null,
+      "title": "Disney-Pixar WALL-E: Der Letzte raumt die Erde auf",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "D3564189",
+        "platform": "Wii",
+        "redump_name": "Disney-Pixar WALL-E - Der Letzte raumt die Erde auf (Germany) (Rev 1)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RWAD-NOE-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D3564189",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "2d4a46d3-5f46-5e67-afa1-ae9fc32ebbdc",
+      "release_year": null,
+      "title": "Disney-Pixar WALL-E: Der Letzte raumt die Erde auf",
+      "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "1B268D81",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Diva Ballerina (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RU9P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:1B268D81",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "cfd245a6-1eda-5349-aa8c-d99d459a0b91",
+      "release_year": null,
+      "title": "Diva Ballerina",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Diva%20Girls%20-%20Divas%20on%20Ice%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -37437,6 +38494,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4FF701B5",
+        "platform": "Wii",
+        "redump_name": "Dragon Quest 25-shuunen Kinen - Famicom & Super Famicom Dragon Quest I-II-III (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S25J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:4FF701B5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "965efefa-4049-502a-be92-c33a54908d9f",
+      "release_year": null,
+      "title": "Dragon Quest 25-shuunen Kinen: Famicom & Super Famicom Dragon Quest I-II-III",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Dragon%20Quest%20Swords%20-%20Kamen%20no%20Joou%20to%20Kagami%20no%20Tou%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -37574,6 +38658,144 @@
       "release_year": null,
       "title": "Dragon Quest Swords: The Masked Queen and the Tower of Mirrors",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3C171745",
+        "disc_count": 2,
+        "discs": [
+          {
+            "crc32": "3C171745",
+            "disc": 1,
+            "redump_name": "Dragon Quest X - All in One Package (Japan) (Disc 1)",
+            "serial": "RVL-S6TJ-0-JPN-B0"
+          },
+          {
+            "crc32": "33133E58",
+            "disc": 2,
+            "redump_name": "Dragon Quest X - All in One Package (Japan) (Disc 2)",
+            "serial": "RVL-S6TJ-1-JPN-B0"
+          }
+        ],
+        "platform": "Wii",
+        "redump_name": "Dragon Quest X - All in One Package (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S6TJ-0-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3C171745",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9e240d42-156a-5ded-9159-da42ba7e6834",
+      "release_year": null,
+      "title": "Dragon Quest X: All in One Package",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3E57847C",
+        "platform": "Wii",
+        "redump_name": "Dragon Quest X - Inishie no Ryuu no Denshou Online (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SDQJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3E57847C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5d7ddecb-28f2-584c-b598-487735ecaa59",
+      "release_year": null,
+      "title": "Dragon Quest X: Inishie no Ryuu no Denshou Online",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "16B68180",
+        "disc_count": 2,
+        "discs": [
+          {
+            "crc32": "16B68180",
+            "disc": 1,
+            "redump_name": "Dragon Quest X - Mezameshi Itsutsu no Shuzoku Online (Japan) (Disc 1) (Rev 3)",
+            "serial": "RVL-S4MJ-0-JPN-B1"
+          },
+          {
+            "crc32": "31D75BB7",
+            "disc": 2,
+            "redump_name": "Dragon Quest X - Mezameshi Itsutsu no Shuzoku Online (Japan) (Disc 2) (Rev 3)",
+            "serial": "RVL-S4MJ-1-JPN-B1"
+          }
+        ],
+        "platform": "Wii",
+        "redump_name": "Dragon Quest X - Mezameshi Itsutsu no Shuzoku Online (Japan) (Rev 3)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S4MJ-0-JPN-B1",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:16B68180",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fd9476f5-b514-53f2-adae-8f72d1eda386",
+      "release_year": null,
+      "title": "Dragon Quest X: Mezameshi Itsutsu no Shuzoku Online",
+      "variation": "Rev 3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "478460F4",
+        "platform": "Wii",
+        "redump_name": "Dragon Quest X - Nemureru Yuusha to Michibiki no Meiyuu Online (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S4SJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:478460F4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a7ab9c6-a72d-50d4-8773-83ef92b9f1b6",
+      "release_year": null,
+      "title": "Dragon Quest X: Nemureru Yuusha to Michibiki no Meiyuu Online",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Dragon%20Quest%20-%20Monster%20Battle%20Road%20Victory%20%28Japan%29.png",
@@ -37736,6 +38958,38 @@
       "related_items_group": "48e527be-f6b1-5466-998f-40e2f97fef59",
       "release_year": null,
       "title": "Drawsome! Artist & Drawsome! Sketch Quest",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "84B0619F",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Dream Dance & Cheer (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-R86E-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:84B0619F",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4d60dd7a-a8e5-5084-b4fa-ca7bf49c77ba",
+      "release_year": null,
+      "title": "Dream Dance & Cheer",
       "variation": null
     },
     {
@@ -40672,6 +41926,73 @@
       "related_items_group": "76a28aad-7c04-50d7-ae0c-4dd445ce28e0",
       "release_year": null,
       "title": "EA Playground",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "6EE8AAC5",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "EA Sports Active 2 - Personal Trainer (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SE2E-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6EE8AAC5",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "41042da9-078c-5b40-bf65-9cee5e059828",
+      "release_year": null,
+      "title": "EA Sports Active 2: Personal Trainer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9F480A19",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl"
+        ],
+        "platform": "Wii",
+        "redump_name": "EA Sports Active 2 - Personal Trainer (Europe) (En,Fr,De,Es,It,Nl)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SE2P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9F480A19",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "41042da9-078c-5b40-bf65-9cee5e059828",
+      "release_year": null,
+      "title": "EA Sports Active 2: Personal Trainer",
       "variation": null
     },
     {
@@ -48221,6 +49542,141 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "87152B46",
+        "platform": "Wii",
+        "redump_name": "FreeLoader for Nintendo Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "DS000103",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:wii:87152B46",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b5fa5ec6-6ca4-5f82-af2c-22fb177631bd",
+      "release_year": null,
+      "title": "FreeLoader for Nintendo Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "20261177",
+        "platform": "Wii",
+        "redump_name": "FreeLoader for Nintendo Wii (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "DS000101",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:wii:20261177",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b5fa5ec6-6ca4-5f82-af2c-22fb177631bd",
+      "release_year": null,
+      "title": "FreeLoader for Nintendo Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "1CC40417",
+        "platform": "Wii",
+        "redump_name": "FreeLoader for Nintendo Wii (USA) (Rev 1)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "DS000101",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:wii:1CC40417",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b5fa5ec6-6ca4-5f82-af2c-22fb177631bd",
+      "release_year": null,
+      "title": "FreeLoader for Nintendo Wii",
+      "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "BA67749C",
+        "platform": "Wii",
+        "redump_name": "FreeLoader for Nintendo Wii (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "DS000102",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:wii:BA67749C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b5fa5ec6-6ca4-5f82-af2c-22fb177631bd",
+      "release_year": null,
+      "title": "FreeLoader for Nintendo Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "A9052DF8",
+        "platform": "Wii",
+        "redump_name": "FreeLoader for Nintendo Wii (Europe) (Rev 1)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "DS000102",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:wii:A9052DF8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b5fa5ec6-6ca4-5f82-af2c-22fb177631bd",
+      "release_year": null,
+      "title": "FreeLoader for Nintendo Wii",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Fritz%20Chess%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -49177,6 +50633,33 @@
       "release_year": null,
       "title": "Games Island",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FCB6ED56",
+        "platform": "Wii",
+        "redump_name": "Gegege no Kitarou - Youkai Daiundoukai (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RGGJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:FCB6ED56",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6a9d1965-648a-5b0c-a247-f274cf66b30d",
+      "release_year": null,
+      "title": "Gegege no Kitarou: Youkai Daiundoukai",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Gem%20Smashers%20%28USA%29.png",
@@ -52527,6 +54010,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4C4D4DE4",
+        "platform": "Wii",
+        "redump_name": "Guilty Party - Mystery Fun for Everyone! (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SGUE-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:4C4D4DE4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a1539c8-8025-5217-b44e-acab88ea0bdd",
+      "release_year": null,
+      "title": "Guilty Party: Mystery Fun for Everyone!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Guinness%20World%20Records%20-%20The%20Videogame%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -55152,6 +56662,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A590DA24",
+        "platform": "Wii",
+        "redump_name": "Harry Potter-wa Honhyeol-Wangja (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RH6K-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A590DA24",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "55aa14e5-26cb-5828-b0f0-7c01e9c936c7",
+      "release_year": null,
+      "title": "Harry Potter-wa Honhyeol-Wangja",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Harukanaru%20Toki%20no%20Naka%20de%204%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -55837,6 +57374,41 @@
       "related_items_group": "bffbe108-e518-552a-aede-eb7191b55d19",
       "release_year": null,
       "title": "Hasbro Family Game Night Value Pack",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe",
+          "Australia"
+        ],
+        "crc32": "DEE37886",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "Nl"
+        ],
+        "platform": "Wii",
+        "redump_name": "Hasbro Family Game Night Vol 2 (Europe, Australia) (En,Fr,De,Es,Nl)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-R6XP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:DEE37886",
+      "images": [],
+      "language": "En,Fr,De,Es,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9e3a63b7-f523-5aae-9e79-24beabe03142",
+      "release_year": null,
+      "title": "Hasbro Family Game Night Vol 2",
       "variation": null
     },
     {
@@ -57958,6 +59530,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4379BAAE",
+        "platform": "Wii",
+        "redump_name": "Hula Wii - Hula de Hajimeru - Bi to Kenkou! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R2LJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:4379BAAE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d87824dd-2717-5ffb-b191-99a7e4173688",
+      "release_year": null,
+      "title": "Hula Wii: Hula de Hajimeru: Bi to Kenkou!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B938FB1F",
+        "platform": "Wii",
+        "redump_name": "Hula Wii - Tanoshiku Hula o Odorou!! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SH2J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B938FB1F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "60e19345-ebe9-5cf3-85dc-69f8cb3b42d2",
+      "release_year": null,
+      "title": "Hula Wii: Tanoshiku Hula o Odorou!!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Hunting%20Challenge%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
       "custom_fields": {
         "countries": [
@@ -59931,6 +61557,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B5701D17",
+        "platform": "Wii",
+        "redump_name": "Isometric & Karate Exercise - Wii de Kotsuban Fitness (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SISJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B5701D17",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "e7d3a0ee-e38a-567d-bdf8-985d70f6de07",
+      "release_year": null,
+      "title": "Isometric & Karate Exercise: Wii de Kotsuban Fitness",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "52632C4D",
+        "platform": "Wii",
+        "redump_name": "Issho ni Asobu! Dream Theme Park (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SFDJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:52632C4D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "59105820-5824-5492-837f-2a949b77ad64",
+      "release_year": null,
+      "title": "Issho ni Asobu! Dream Theme Park",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/It%27s%20My%20Birthday%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%29.png",
       "custom_fields": {
         "countries": [
@@ -60486,6 +62166,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D7078E5B",
+        "platform": "Wii",
+        "redump_name": "Jawa - Mammoth to Himitsu no Ishi (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RJWJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D7078E5B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c60da283-ca0d-5c75-80ef-8ad8c7ff4bef",
+      "release_year": null,
+      "title": "Jawa: Mammoth to Himitsu no Ishi",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Jaws%20-%20Ultimate%20Predator%20%28USA%29%20%28En%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -61022,6 +62729,114 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "67C880D3",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Major League 2 Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RPMJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:67C880D3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2da629c4-a191-5004-b92a-cb0fcc53f8e9",
+      "release_year": null,
+      "title": "Jikkyou Powerful Major League 2 Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E1C65302",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Major League 2009 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R4WJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:E1C65302",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "037b1279-8995-5116-93a5-bc354fa26f15",
+      "release_year": null,
+      "title": "Jikkyou Powerful Major League 2009",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A4F89BAD",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Major League 3 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R3FJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A4F89BAD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9bed230c-1291-505c-8ec6-d0468239beba",
+      "release_year": null,
+      "title": "Jikkyou Powerful Major League 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B3FF25FC",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Pro Yakyuu 15 (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RP5J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B3FF25FC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "376cdc4a-274e-5eac-a6d5-8ac7929040c8",
+      "release_year": null,
+      "title": "Jikkyou Powerful Pro Yakyuu 15",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Jikkyou%20Powerful%20Pro%20Yakyuu%20Next%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -61053,6 +62868,60 @@
       "related_items_group": "7d5b10db-3966-5da1-8d16-69cc269ec84b",
       "release_year": null,
       "title": "Jikkyou Powerful Pro Yakyuu Next",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "493A8F49",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Pro Yakyuu Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RJPJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:493A8F49",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2896d4a9-aa15-5ccd-b367-2cad7ad79e63",
+      "release_year": null,
+      "title": "Jikkyou Powerful Pro Yakyuu Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "37C083C3",
+        "platform": "Wii",
+        "redump_name": "Jikkyou Powerful Pro Yakyuu Wii - Ketteiban (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RPZJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:37C083C3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ffcfcab8-9337-522a-8342-cecd23d302c2",
+      "release_year": null,
+      "title": "Jikkyou Powerful Pro Yakyuu Wii: Ketteiban",
       "variation": null
     },
     {
@@ -61287,6 +63156,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E65F0A64",
+        "platform": "Wii",
+        "redump_name": "Jinsei Game Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RJGJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:E65F0A64",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f796461f-9386-50e6-ba5e-401fcbbc5d03",
+      "release_year": null,
+      "title": "Jinsei Game Wii",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Jinsei%20Game%20Wii%20EX%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -61386,6 +63282,33 @@
       "related_items_group": "7ff3e300-ef82-574b-bde8-bf07329808bc",
       "release_year": null,
       "title": "Jinsei Game: Happy Family: Gotouchi Neta Zouryou Shiage",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C255BBEC",
+        "platform": "Wii",
+        "redump_name": "Jissen Pachi-Slot Pachinko Hisshouhou! Sammy's Collection - Hokuto no Ken Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RH7J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C255BBEC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "635ddf84-4c69-5927-8ae2-a53c63bccf36",
+      "release_year": null,
+      "title": "Jissen Pachi-Slot Pachinko Hisshouhou! Sammy's Collection: Hokuto no Ken Wii",
       "variation": null
     },
     {
@@ -64528,6 +66451,87 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "728AD2FA",
+        "platform": "Wii",
+        "redump_name": "Karaoke Joysound Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-ROKJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:728AD2FA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "386b39eb-4e3b-50a5-8d5d-adec582c1f30",
+      "release_year": null,
+      "title": "Karaoke Joysound Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6C7C56C7",
+        "platform": "Wii",
+        "redump_name": "Karaoke Joysound Wii DX (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SOKJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6C7C56C7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d2cdc75c-d939-5514-bf14-0268608ec37c",
+      "release_year": null,
+      "title": "Karaoke Joysound Wii DX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F3C968E5",
+        "platform": "Wii",
+        "redump_name": "Karaoke Joysound Wii Super DX - Hitori de Minna de Utai Houdai! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S3SJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:F3C968E5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ab65c257-62c0-5ec8-8b3b-ccc5ce630886",
+      "release_year": null,
+      "title": "Karaoke Joysound Wii Super DX: Hitori de Minna de Utai Houdai!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Karaoke%20Joysound%20Wii%20-%20Duet%20Kyoku-hen%20%28Japan%29%20%28Rev%201%29.png",
       "custom_fields": {
         "countries": [
@@ -65118,6 +67122,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "39D982A2",
+        "platform": "Wii",
+        "redump_name": "Katekyoo Hitman Reborn! Dream Hyper Battle! Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RHRJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:39D982A2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "025db282-825c-59d6-939e-b48673c96a2d",
+      "release_year": null,
+      "title": "Katekyoo Hitman Reborn! Dream Hyper Battle! Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "54D70D71",
+        "platform": "Wii",
+        "redump_name": "Katekyoo Hitman Reborn! Kindan no Yami no Delta (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RE8J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:54D70D71",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d68a52a0-e5f4-5b18-9c40-31cf3d12cdb9",
+      "release_year": null,
+      "title": "Katekyoo Hitman Reborn! Kindan no Yami no Delta",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Kawasaki%20Jet%20Ski%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -65563,6 +67621,38 @@
       "related_items_group": "2d28aada-87d2-5404-852d-040c5252a6b0",
       "release_year": null,
       "title": "Kekkaishi: Kokubourou no Kage",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "18C6E401",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Kevin VanDam Big Bass Challenge (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SKVE-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:18C6E401",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d64d1877-b86f-5b0e-82ed-dc66819320be",
+      "release_year": null,
+      "title": "Kevin VanDam Big Bass Challenge",
       "variation": null
     },
     {
@@ -67095,6 +69185,33 @@
       "related_items_group": "ee203d44-a8af-5576-96f7-d0b92e9e02a1",
       "release_year": null,
       "title": "Kororinpa: Marble Mania",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1E6632C7",
+        "platform": "Wii",
+        "redump_name": "Kotoba no Puzzle - Mojipittan Wii Deluxe (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R5MJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:1E6632C7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "543247a5-bae6-529f-8a26-aa2febd18bcb",
+      "release_year": null,
+      "title": "Kotoba no Puzzle: Mojipittan Wii Deluxe",
       "variation": null
     },
     {
@@ -69452,6 +71569,75 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "6BCFF7F6",
+        "languages": [
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Tr"
+        ],
+        "platform": "Wii",
+        "redump_name": "Lernerfolg Grundschule Englisch (Germany) (Fr,De,Es,It,Tr)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SD6P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6BCFF7F6",
+      "images": [],
+      "language": "Fr,De,Es,It,Tr",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "fb9ef86f-7b91-5643-aaf1-5d5ec00a70ba",
+      "release_year": null,
+      "title": "Lernerfolg Grundschule Englisch",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "9221C89B",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Tr"
+        ],
+        "platform": "Wii",
+        "redump_name": "Lernerfolg Grundschule Mathematik (Germany) (En,Fr,De,Es,It,Tr)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SD7P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9221C89B",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Tr",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "be11db23-5dac-5fd8-9cb5-c0e8ad5ebc7f",
+      "release_year": null,
+      "title": "Lernerfolg Grundschule Mathematik",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Lernerfolg%20Grundschule%20Power%20Mathe%20-%20Der%20Kopfrechentrainer%20%28Germany%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CTr%29.png",
       "custom_fields": {
         "countries": [
@@ -69871,6 +72057,106 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8841CBB8",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2016 (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SLGE-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8841CBB8",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "7bd84bf6-6481-567b-9c7b-521525d2d30f",
+      "release_year": null,
+      "title": "Let's Sing 2016",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "99760106",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2016 (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SLGP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:99760106",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "7bd84bf6-6481-567b-9c7b-521525d2d30f",
+      "release_year": null,
+      "title": "Let's Sing 2016",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "3142E30E",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2016 - Hits Francais (France) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SLKP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3142E30E",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9c91fbbd-a8c8-5b76-840f-23bf5b6bf682",
+      "release_year": null,
+      "title": "Let's Sing 2016: Hits Francais",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Let%27s%20Sing%202017%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -69909,6 +72195,40 @@
       "related_items_group": "45b33298-4b41-5030-a530-c45b756a7bb4",
       "release_year": null,
       "title": "Let's Sing 2017",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "C2C3A982",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2017 - Hits Francais et Internationaux (France) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S33F-FRA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C2C3A982",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "47931960-ac10-5374-afed-80b7bded8154",
+      "release_year": null,
+      "title": "Let's Sing 2017: Hits Francais et Internationaux",
       "variation": null
     },
     {
@@ -69994,6 +72314,40 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "C70E7BF4",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2018 - Hits Francais et Internationaux (France) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S34F-FRA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C70E7BF4",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "790447d7-e60a-5db4-942e-de6435add1d6",
+      "release_year": null,
+      "title": "Let's Sing 2018: Hits Francais et Internationaux",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Let%27s%20Sing%202018%20-%20Mit%20Deutschen%20Hits%20%28Germany%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -70035,6 +72389,74 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "16480FB6",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2019 - Hits Francais et Internationaux (France) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SL5F-FRA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:16480FB6",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "2f7143e8-beec-57b9-8573-82a004b8535c",
+      "release_year": null,
+      "title": "Let's Sing 2019: Hits Francais et Internationaux",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "143554F6",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 2019 - Mit Deutschen Hits (Germany) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SL5D-GER-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:143554F6",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "218a37b4-ed84-50a2-917e-efefc6c1911e",
+      "release_year": null,
+      "title": "Let's Sing 2019: Mit Deutschen Hits",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Let%27s%20Sing%205%20-%20Version%20Espanola%20%28Spain%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -70073,6 +72495,176 @@
       "related_items_group": "785fdb67-6c8a-518a-985e-07d0dc82b940",
       "release_year": null,
       "title": "Let's Sing 5: Version Espanola",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "9BC07230",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 6 - Version Espanola (Spain) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S7JP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9BC07230",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "962e4504-8466-5165-a02a-d554988d60a7",
+      "release_year": null,
+      "title": "Let's Sing 6: Version Espanola",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "BD42F646",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 7 - Version Espanola (Spain) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SY7P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:BD42F646",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "af6fbe56-794a-50b3-9814-f582fbec59f4",
+      "release_year": null,
+      "title": "Let's Sing 7: Version Espanola",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "205B4B06",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 8 - Version Espanola (Spain) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SLJP-ESP-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:205B4B06",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9bb39d33-c68e-5434-8f83-2150ec872a4d",
+      "release_year": null,
+      "title": "Let's Sing 8: Version Espanola",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "A62FDE1E",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing 9 - Version Espanola (Spain) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S33S-ESP-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A62FDE1E",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ba87bb4a-5d46-5704-9984-5b35a004b0d1",
+      "release_year": null,
+      "title": "Let's Sing 9: Version Espanola",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Italy"
+        ],
+        "crc32": "5918AC5A",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Let's Sing @ Radio Italia (Italy) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S7LP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:5918AC5A",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "94a3a131-c479-547c-bc42-9ba3d6fb14a5",
+      "release_year": null,
+      "title": "Let's Sing @ Radio Italia",
       "variation": null
     },
     {
@@ -72525,6 +75117,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A5A18901",
+        "platform": "Wii",
+        "redump_name": "Mahjong Taikai Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RMJJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A5A18901",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3f364c51-fdf3-50aa-8ce1-c3ebfa7aa8ac",
+      "release_year": null,
+      "title": "Mahjong Taikai Wii",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mahjongg%20Party%20%28Germany%29.png",
       "custom_fields": {
         "countries": [
@@ -72561,6 +75180,60 @@
       "related_items_group": "982ac197-46df-5043-b6b8-7b30fd06ca19",
       "release_year": null,
       "title": "Mahjongg Party",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7CCC79BB",
+        "platform": "Wii",
+        "redump_name": "Major Dream - Major Wii - Nagero! Gyroball!! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RMEJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:7CCC79BB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cbae49ea-a6b7-512a-b12f-98dc9ca895db",
+      "release_year": null,
+      "title": "Major Dream: Major Wii: Nagero! Gyroball!!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DDB669D8",
+        "platform": "Wii",
+        "redump_name": "Major Dream - Major Wii - Perfect Closer (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RXEJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:DDB669D8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6c938716-a447-535e-8c4b-c67abb04bbc5",
+      "release_year": null,
+      "title": "Major Dream: Major Wii: Perfect Closer",
       "variation": null
     },
     {
@@ -73427,6 +76100,44 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe",
+          "Australia"
+        ],
+        "crc32": "77CD11CF",
+        "languages": [
+          "En",
+          "Ja",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl",
+          "Ko"
+        ],
+        "platform": "Wii",
+        "redump_name": "Mario & Sonic at the London 2012 Olympic Games (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Ko)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SIIP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:77CD11CF",
+      "images": [],
+      "language": "En,Ja,Fr,De,Es,It,Nl,Ko",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "580afa64-8d4d-52f5-b385-5a698dcecf8c",
+      "release_year": null,
+      "title": "Mario & Sonic at the London 2012 Olympic Games",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20_%20Sonic%20at%20the%20Olympic%20Games%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -73575,6 +76286,70 @@
       "release_year": null,
       "title": "Mario & Sonic at the Olympic Winter Games",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "B6C58791",
+        "languages": [
+          "En",
+          "Ja",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl",
+          "Ko"
+        ],
+        "platform": "Wii",
+        "redump_name": "Mario & Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-ROLP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B6C58791",
+      "images": [],
+      "language": "En,Ja,Fr,De,Es,It,Nl,Ko",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "7767bea1-8f76-50ff-8460-b3dcf6a26a19",
+      "release_year": null,
+      "title": "Mario & Sonic at the Olympic Winter Games",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "08503557",
+        "platform": "Wii",
+        "redump_name": "Mario & Sonic at Vancouver Olympic (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-ROLJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:08503557",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "065bdcd2-7a2a-5cac-b365-8270b936840c",
+      "release_year": null,
+      "title": "Mario & Sonic at Vancouver Olympic",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Kart%20Wii%20%28Japan%29.png",
@@ -74902,6 +77677,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E70FF4D8",
+        "platform": "Wii",
+        "redump_name": "Mariowa Sonic London Olympic (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-SIIK-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:E70FF4D8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "688631f5-889b-5790-99fe-1550bf134857",
+      "release_year": null,
+      "title": "Mariowa Sonic London Olympic",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "CD74E89D",
+        "platform": "Wii",
+        "redump_name": "Mariowa Sonic Vancouver Donggye-olympic (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-ROLK-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:CD74E89D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "f71d3697-6773-504d-abdc-d11d5fa2cd46",
+      "release_year": null,
+      "title": "Mariowa Sonic Vancouver Donggye-olympic",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Martian%20Panic%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -75604,6 +78433,40 @@
       "related_items_group": "9c5c5edc-f8c2-546d-aaba-15a96e9aedf1",
       "release_year": null,
       "title": "Marvel: Ultimate Alliance 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "D6AC82A7",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Mary King's Riding School 2 (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RRHP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D6AC82A7",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "a9e6c3e1-b022-5940-a8e4-ead4ab6e70da",
+      "release_year": null,
+      "title": "Mary King's Riding School 2",
       "variation": null
     },
     {
@@ -77843,6 +80706,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D325A5BC",
+        "platform": "Wii",
+        "redump_name": "Miburi & Teburi (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RXMJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D325A5BC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "21bcd66b-879f-57f5-a7dd-c3ad01b35b07",
+      "release_year": null,
+      "title": "Miburi & Teburi",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Michael%20Jackson%20-%20The%20Experience%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -78828,6 +81718,33 @@
       "variation": "Taikenban"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C174900C",
+        "platform": "Wii",
+        "redump_name": "Minna no Joushiki Ryoku TV (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RJTJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C174900C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ef7284cc-02a0-5afe-9909-23086bd1c42a",
+      "release_year": null,
+      "title": "Minna no Joushiki Ryoku TV",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Minna%20no%20Rhythm%20Tengoku%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -79095,6 +82012,87 @@
       "related_items_group": "eea25c4e-0ee7-559b-badc-d030c6157aa6",
       "release_year": null,
       "title": "Modu Hamkke Takoron",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E65CBAAE",
+        "platform": "Wii",
+        "redump_name": "Momjjang Diet Wii - Figurobics by Jung Da-yeon (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SMMJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:E65CBAAE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f566d676-9ec0-51f4-9a8e-10d0714d1782",
+      "release_year": null,
+      "title": "Momjjang Diet Wii: Figurobics by Jung Da-yeon",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9FC69D90",
+        "platform": "Wii",
+        "redump_name": "Momotarou Dentetsu 16 - Hokkaido Daiidou no Maki! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RMTJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9FC69D90",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3556d9c6-374d-5562-9701-b7717b066e2d",
+      "release_year": null,
+      "title": "Momotarou Dentetsu 16: Hokkaido Daiidou no Maki!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B2FD5E60",
+        "platform": "Wii",
+        "redump_name": "Momotarou Dentetsu 2010 - Sengoku Ishin no Hero Daishuugou! no Maki (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SMTJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B2FD5E60",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "80dddb2c-aa87-501d-bf4d-56b9456a4bd7",
+      "release_year": null,
+      "title": "Momotarou Dentetsu 2010: Sengoku Ishin no Hero Daishuugou! no Maki",
       "variation": null
     },
     {
@@ -80834,6 +83832,40 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "F1E8B4E1",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Monster Trucks (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SM4P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:F1E8B4E1",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "85cb7ae2-cffc-56e7-b303-e3a0ec6086d2",
+      "release_year": null,
+      "title": "Monster Trucks",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Monster%20Trucks%20Mayhem%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -81629,6 +84661,38 @@
       "release_year": null,
       "title": "Movie Studios Party",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "323CD17A",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Movie-Ch Install Disc Ver. A (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-091E-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:323CD17A",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "85dcc0b2-fd2d-5df9-9eeb-d4179ff8c31b",
+      "release_year": null,
+      "title": "Movie-Ch Install Disc Ver. A",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mr%20Bean%27s%20Wacky%20World%20%28USA%29.png",
@@ -83470,6 +86534,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "029CDAB5",
+        "platform": "Wii",
+        "redump_name": "Myeongtamjeong Conan - Chueogui Hwansang (Korea) (Rev 1)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RCOK-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:029CDAB5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "81436334-813c-5346-89d7-475612fb69d0",
+      "release_year": null,
+      "title": "Myeongtamjeong Conan: Chueogui Hwansang",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/MySims%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -84011,6 +87102,33 @@
       "related_items_group": "9827138f-2df6-5c14-84dc-f94523153d76",
       "release_year": null,
       "title": "MySims Racing",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "EEDBA00D",
+        "platform": "Wii",
+        "redump_name": "MySims Simdeurui Wangguk (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RSHK-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:EEDBA00D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "8df68150-28c8-54b3-b6c1-f2920fdbb4d1",
+      "release_year": null,
+      "title": "MySims Simdeurui Wangguk",
       "variation": null
     },
     {
@@ -84908,6 +88026,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6FB90F35",
+        "platform": "Wii",
+        "redump_name": "Naruto Shippuuden - Gekitou Ninja Taisen! EX (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RNXJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6FB90F35",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7440e1ec-671e-5bb9-92f6-ee88302f7fcf",
+      "release_year": null,
+      "title": "Naruto Shippuuden: Gekitou Ninja Taisen! EX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2492C891",
+        "platform": "Wii",
+        "redump_name": "Naruto Shippuuden - Gekitou Ninja Taisen! EX2 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RNYJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:2492C891",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2c1ff0e7-0ba0-56cf-99fb-c933b0551818",
+      "release_year": null,
+      "title": "Naruto Shippuuden: Gekitou Ninja Taisen! EX2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Naruto%20Shippuuden%20-%20Gekitou%20Ninja%20Taisen%21%20EX3%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -84983,6 +88155,33 @@
       "related_items_group": "e79e5030-93d7-5249-9ca5-866e9abeac87",
       "release_year": null,
       "title": "Naruto Shippuuden: Gekitou Ninja Taisen! Special",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8D93B3CB",
+        "platform": "Wii",
+        "redump_name": "Naruto Shippuuden - Ryuu Jin-ki (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SN4J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8D93B3CB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1f2db046-cc72-56b3-a213-69ccd8beae8f",
+      "release_year": null,
+      "title": "Naruto Shippuuden: Ryuu Jin-ki",
       "variation": null
     },
     {
@@ -87521,6 +90720,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "350F8A73",
+        "platform": "Wii",
+        "redump_name": "Negima! Neo-Pactio Fight!! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RNGJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:350F8A73",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d64bb123-a21d-52a8-aa12-eb0d0d5115f7",
+      "release_year": null,
+      "title": "Negima! Neo-Pactio Fight!!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Neighborhood%20Games%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -87789,6 +91015,60 @@
       "release_year": null,
       "title": "Nerf N-Strike: Double Blast Bundle",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "C69A7ACD",
+        "platform": "Wii",
+        "redump_name": "Netflix (USA) (Rev 2)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SNTE-USA-B2",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C69A7ACD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "81d0c734-3da7-512c-b548-fd845a8a25d0",
+      "release_year": null,
+      "title": "Netflix",
+      "variation": "Rev 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "3EE46ADD",
+        "platform": "Wii",
+        "redump_name": "Netflix (USA) (Rev 3)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SNTE-USA-B3",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3EE46ADD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "81d0c734-3da7-512c-b548-fd845a8a25d0",
+      "release_year": null,
+      "title": "Netflix",
+      "variation": "Rev 3"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/New%20Carnival%20Funfair%20Games%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
@@ -88246,6 +91526,33 @@
       "release_year": null,
       "title": "New Super Mario Bros. Wii",
       "variation": "Rev 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C6B041A5",
+        "platform": "Wii",
+        "redump_name": "New Unou Kids Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RUNJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C6B041A5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5745d7ca-f547-5dd6-9aa5-b13199e287b4",
+      "release_year": null,
+      "title": "New Unou Kids Wii",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/NewU%20Fitness%20First%20Mind%20Body%20-%20Yoga%20_%20Pilates%20Workout%20%28USA%29%20%28En%2CFr%2CEs%29.png",
@@ -88949,6 +92256,33 @@
       "related_items_group": "69100f24-6407-5143-a9d6-8b9065f95a40",
       "release_year": null,
       "title": "Nickelodeon Avatar: The Last Airbender",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "C27C2445",
+        "platform": "Wii",
+        "redump_name": "Nickelodeon Avatar - The Last Airbender - Into the Inferno (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-RV9E-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C27C2445",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ff78f042-2cca-5946-9b42-9e5072e9ffad",
+      "release_year": null,
+      "title": "Nickelodeon Avatar: The Last Airbender: Into the Inferno",
       "variation": null
     },
     {
@@ -93516,6 +96850,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DA0C55D1",
+        "platform": "Wii",
+        "redump_name": "Odoru Made in Wario (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RODJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:DA0C55D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0df25309-2b2f-55b2-9a78-43810d19b94c",
+      "release_year": null,
+      "title": "Odoru Made in Wario",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Off%20Road%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -93723,6 +97084,33 @@
       "related_items_group": "5fb1fe9d-0907-5b73-b2a7-7342962f661b",
       "release_year": null,
       "title": "Offshore Tycoon",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1FD80311",
+        "platform": "Wii",
+        "redump_name": "Oha Suta Produce! Gentei Collabo Game Disc!! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-DCHJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:1FD80311",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "dcb4cee8-a3f7-5f32-9214-87f3c2f534b5",
+      "release_year": null,
+      "title": "Oha Suta Produce! Gentei Collabo Game Disc!!",
       "variation": null
     },
     {
@@ -94792,6 +98180,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "671D14A7",
+        "platform": "Wii",
+        "redump_name": "Ougon no Kizuna (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RK7J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:671D14A7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3d805b03-305c-510c-965c-9635230e35fd",
+      "release_year": null,
+      "title": "Ougon no Kizuna",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Our%20House%20-%20Party%21%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -95257,6 +98672,33 @@
       "related_items_group": "d5d59a45-dcf7-5ff3-beef-2320eff08507",
       "release_year": null,
       "title": "Pacific Liberator",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "25001C65",
+        "platform": "Wii",
+        "redump_name": "Padrino, El - El Chantaje (Spain)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RGFS-ESP",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:25001C65",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5807e023-2625-5a88-a5c1-b776752c9dbd",
+      "release_year": null,
+      "title": "Padrino, El: El Chantaje",
       "variation": null
     },
     {
@@ -97243,6 +100685,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "42165A41",
+        "platform": "Wii",
+        "redump_name": "Petit Copter Wii - Adventure Flight (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RGCJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:42165A41",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fb7cc0fd-ee1d-5ce3-8d09-5afd095b0878",
+      "release_year": null,
+      "title": "Petit Copter Wii: Adventure Flight",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Petz%20Rescue%20-%20Wildlife%20Vet%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -98896,6 +102365,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Italy"
+        ],
+        "crc32": "20F5E703",
+        "platform": "Wii",
+        "redump_name": "Planet Basket 2009-2010 (Italy)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SB7I-ITA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:20F5E703",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "a078ba9d-cc5a-53a0-9f48-805c2383da4b",
+      "release_year": null,
+      "title": "Planet Basket 2009-2010",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Planet%20Rescue%20-%20Wildlife%20Vet%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%29.png",
       "custom_fields": {
         "countries": [
@@ -100388,6 +103884,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7B524FC8",
+        "platform": "Wii",
+        "redump_name": "Precure All Stars - Zenin Shuugou Let's Dance! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SX6J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:7B524FC8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ca6dad87-535d-5810-adeb-3513bf539c81",
+      "release_year": null,
+      "title": "Precure All Stars: Zenin Shuugou Let's Dance!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Press%20Your%20Luck%20-%202010%20Edition%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -100805,6 +104328,33 @@
       "related_items_group": "b14156e1-68b7-5ea1-8405-51f8f10571e1",
       "release_year": null,
       "title": "Princess Lillifee: The Big Fairy Party",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4B1CE85A",
+        "platform": "Wii",
+        "redump_name": "Pro Golfer Saru (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RP3J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:4B1CE85A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "e73d9087-c032-5e22-9c3d-cd316c6e53ee",
+      "release_year": null,
+      "title": "Pro Golfer Saru",
       "variation": null
     },
     {
@@ -101571,6 +105121,87 @@
       "release_year": null,
       "title": "Purr Pals",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "001C87E9",
+        "platform": "Wii",
+        "redump_name": "Puyo Puyo 7 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RY4J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:001C87E9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "81c49397-f4f1-5d07-9616-32f88e974069",
+      "release_year": null,
+      "title": "Puyo Puyo 7",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "19E10A7E",
+        "platform": "Wii",
+        "redump_name": "Puyo Puyo! Puyopuyo 15th Anniversary (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RPUJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:19E10A7E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a920396-249c-5c4d-848a-edf3995b5136",
+      "release_year": null,
+      "title": "Puyo Puyo! Puyopuyo 15th Anniversary",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3889DD02",
+        "platform": "Wii",
+        "redump_name": "Puyo Puyo! Puyopuyo 15th Anniversary (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RPUJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:3889DD02",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a920396-249c-5c4d-848a-edf3995b5136",
+      "release_year": null,
+      "title": "Puyo Puyo! Puyopuyo 15th Anniversary",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Puyo%20Puyo%21%21%20Puyopuyo%2020th%20Anniversary%20%28Japan%29.png",
@@ -106771,6 +110402,40 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "08567F0D",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Retro City Rampage DX (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SEUP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:08567F0D",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "83b7aa23-9f90-51a8-a98d-abdf7f0235bd",
+      "release_year": null,
+      "title": "Retro City Rampage DX",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Rhythm%20Heaven%20Fever%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -106812,6 +110477,66 @@
       "related_items_group": "c7b9d77f-2f93-57d4-843a-20816f2cd138",
       "release_year": null,
       "title": "Rhythm Heaven Fever",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "816874DC",
+        "platform": "Wii",
+        "redump_name": "Rhythm Sesang Wii (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-SOMK-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:816874DC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "a38b40c6-2d7d-5adc-93a5-9b18fc80ab2b",
+      "release_year": null,
+      "title": "Rhythm Sesang Wii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Scandinavia"
+        ],
+        "crc32": "9FF2E3B6",
+        "languages": [
+          "Sv",
+          "No",
+          "Da",
+          "Fi"
+        ],
+        "platform": "Wii",
+        "redump_name": "Ride (Scandinavia) (Sv,No,Da,Fi)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RRHX-SCN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9FF2E3B6",
+      "images": [],
+      "language": "Sv,No,Da,Fi",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "bc6060bb-3815-5925-897e-81ae6fdc38e0",
+      "release_year": null,
+      "title": "Ride",
       "variation": null
     },
     {
@@ -109662,6 +113387,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A1D824A7",
+        "platform": "Wii",
+        "redump_name": "Samurai Spirits - 6beonui Seungbu (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RSSK-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A1D824A7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "3d7ac310-5bef-55cc-8d6c-be48b0bbf673",
+      "release_year": null,
+      "title": "Samurai Spirits: 6beonui Seungbu",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Samurai%20Spirits%20-%20Rokuban%20Shoubu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -111620,6 +115372,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8AA47A01",
+        "platform": "Wii",
+        "redump_name": "Sengoku Basara 2 - Heroes - Double Pack (Japan) (Sengoku Basara 2)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RBSJ-1-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8AA47A01",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "48945679-bafd-5009-9668-c1f27c3ff06e",
+      "release_year": null,
+      "title": "Sengoku Basara 2: Heroes: Double Pack",
+      "variation": "Sengoku Basara 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "64BEC0C5",
+        "platform": "Wii",
+        "redump_name": "Sengoku Basara 2 - Heroes - Double Pack (Japan) (Sengoku Basara 2 - Heroes)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RBSJ-0-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:64BEC0C5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "48945679-bafd-5009-9668-c1f27c3ff06e",
+      "release_year": null,
+      "title": "Sengoku Basara 2: Heroes: Double Pack",
+      "variation": "Sengoku Basara 2 - Heroes"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sengoku%20Basara%203%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -111661,6 +115467,33 @@
       "related_items_group": "cd1275fe-925e-5911-b8dc-74e9b73c587b",
       "release_year": null,
       "title": "Sengoku Basara 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FC95A06F",
+        "platform": "Wii",
+        "redump_name": "Sengoku Basara 3 - Utage (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S3HJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:FC95A06F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "11bd0ae0-5463-5276-b3bf-481efa6e6f8e",
+      "release_year": null,
+      "title": "Sengoku Basara 3: Utage",
       "variation": null
     },
     {
@@ -111801,6 +115634,33 @@
       "release_year": null,
       "title": "Sengoku Musou 3",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2A35CF1A",
+        "platform": "Wii",
+        "redump_name": "Sengoku Musou 3 - Moushouden (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S5QJ-JPN-E0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:2A35CF1A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "027fe675-684c-5a8a-84c0-77f48455d1e3",
+      "release_year": null,
+      "title": "Sengoku Musou 3: Moushouden",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sengoku%20Musou%20-%20Katana%20%28Japan%29.png",
@@ -112023,6 +115883,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Australia"
+        ],
+        "crc32": "A475703F",
+        "platform": "Wii",
+        "redump_name": "Sesame Street - Ready, Set, Grover! The Videogame (Australia)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SESU-AUS-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A475703F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8e06eb4e-6573-5898-b1a6-1e0f3b2cd72a",
+      "release_year": null,
+      "title": "Sesame Street: Ready, Set, Grover! The Videogame",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sesame%20Street%20-%20Ready%2C%20Set%2C%20Grover%21%20with%20Elmo%20-%20The%20Videogame%20%28USA%29%20%28En%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -112059,6 +115946,168 @@
       "release_year": null,
       "title": "Sesame Street: Ready, Set, Grover! with Elmo: The Videogame",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "1DB853A8",
+        "platform": "Wii",
+        "redump_name": "Shakedown - Hawaii (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SEVP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:1DB853A8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "d4f6be96-f046-5ac9-ad97-0685b24c9706",
+      "release_year": null,
+      "title": "Shakedown: Hawaii",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "87989FF6",
+        "platform": "Wii",
+        "redump_name": "Shanghai (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RS8J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:87989FF6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4e9e5fa0-ee60-5dde-a1be-0bf90c9d75fe",
+      "release_year": null,
+      "title": "Shanghai",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DF58C132",
+        "platform": "Wii",
+        "redump_name": "Shape Boxing 2 - Wii de Enjoy Diet! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SHIJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:DF58C132",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1676fc5d-bc7c-5280-a288-2a94ed9295ee",
+      "release_year": null,
+      "title": "Shape Boxing 2: Wii de Enjoy Diet!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9EF71D7C",
+        "platform": "Wii",
+        "redump_name": "Shape Boxing 2 - Wii de Enjoy Diet! (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SHIJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9EF71D7C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1676fc5d-bc7c-5280-a288-2a94ed9295ee",
+      "release_year": null,
+      "title": "Shape Boxing 2: Wii de Enjoy Diet!",
+      "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "328CC0F2",
+        "platform": "Wii",
+        "redump_name": "Shape Boxing - Wii de Enjoy Diet! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-REKJ-JPN-1",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:328CC0F2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ba66de38-7b5f-5741-b89a-873599bc0a5a",
+      "release_year": null,
+      "title": "Shape Boxing: Wii de Enjoy Diet!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A1615920",
+        "platform": "Wii",
+        "redump_name": "Shape Boxing - Wii de Enjoy Diet! (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-REKJ-JPN-1",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:A1615920",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ba66de38-7b5f-5741-b89a-873599bc0a5a",
+      "release_year": null,
+      "title": "Shape Boxing: Wii de Enjoy Diet!",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sharuui%20Takoron%20%28Japan%29.png",
@@ -112575,6 +116624,33 @@
       "related_items_group": "9f579201-6ab4-518c-8c50-b67b33f2cd1b",
       "release_year": null,
       "title": "Sherlock Holmes: The Silver Earring",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9DA83647",
+        "platform": "Wii",
+        "redump_name": "Shikakui Atama o Maruku Suru. Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R4MJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9DA83647",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "20625852-71dd-5111-ab68-51fb4486aad0",
+      "release_year": null,
+      "title": "Shikakui Atama o Maruku Suru. Wii",
       "variation": null
     },
     {
@@ -113671,6 +117747,168 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C972C33D",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 1 - The Minna de Kart Race (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ2J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:C972C33D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "45f1061d-2373-59b7-bcc6-563bd993074e",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 1: The Minna de Kart Race",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "742651AE",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 2 - The Minna de Bass Tsuri Taikai (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ3J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:742651AE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "100ee7c6-cd46-5393-9ef0-4393d3034f35",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 2: The Minna de Bass Tsuri Taikai",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8516552B",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 3 - Asonde Oboeru - The Party Casino (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ4J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8516552B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "77046bec-800d-5d7d-a9b7-668019b91f4d",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 3: Asonde Oboeru: The Party Casino",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9014059F",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 4 - The Shooting Action (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ5J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9014059F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d062db4e-5fa6-5e32-b1c4-90673f7b25f0",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 4: The Shooting Action",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "71C08E98",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 5 - The Block Kuzushi (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ6J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:71C08E98",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4ab25e45-51b5-548f-bd9d-dec01d8c589c",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 5: The Block Kuzushi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D9E795CC",
+        "platform": "Wii",
+        "redump_name": "Simple Wii Series Vol. 6 - The Wai Wai Combat (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RZ7J-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:D9E795CC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "69f76768-a538-58a1-9c40-11ad8e412688",
+      "release_year": null,
+      "title": "Simple Wii Series Vol. 6: The Wai Wai Combat",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Simpson%2C%20Les%20-%20Le%20Jeu%20%28France%29.png",
       "custom_fields": {
         "countries": [
@@ -113800,6 +118038,33 @@
       "related_items_group": "69a4e3f5-b607-5d3e-8b46-0f96a06907c8",
       "release_year": null,
       "title": "Sin & Punishment: Star Successor",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4780998F",
+        "platform": "Wii",
+        "redump_name": "Sin and Punishment - Sora no Koukeisha (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R2VJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:4780998F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0f09a97e-2ece-552d-80b2-b4b3a46a3d2b",
+      "release_year": null,
+      "title": "Sin and Punishment: Sora no Koukeisha",
       "variation": null
     },
     {
@@ -118281,6 +122546,40 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "F505BEFE",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Spellbound Party (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SPBP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:F505BEFE",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "005ed504-9406-5d91-9af2-8dad84b42201",
+      "release_year": null,
+      "title": "Spellbound Party",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Spider-Man%203%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -119299,6 +123598,40 @@
       "related_items_group": "e538596b-7bdf-574a-a4b9-d2989dc1c52c",
       "release_year": null,
       "title": "SPRay",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Scandinavia"
+        ],
+        "crc32": "82314CA3",
+        "languages": [
+          "En",
+          "Sv",
+          "No",
+          "Da",
+          "Fi"
+        ],
+        "platform": "Wii",
+        "redump_name": "Springdale (Scandinavia) (En,Sv,No,Da,Fi)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SPKX-SCN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:82314CA3",
+      "images": [],
+      "language": "En,Sv,No,Da,Fi",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "aaa559f0-99ff-5b6f-ae9f-82ee3db55021",
+      "release_year": null,
+      "title": "Springdale",
       "variation": null
     },
     {
@@ -120728,6 +125061,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F25E0402",
+        "platform": "Wii",
+        "redump_name": "Sugoro Chronicle - Migite ni Ken o Hidarite ni Saikoro o (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RDUJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:F25E0402",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "493a9682-4e62-50a1-8a54-c7b047361beb",
+      "release_year": null,
+      "title": "Sugoro Chronicle: Migite ni Ken o Hidarite ni Saikoro o",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6A25948D",
+        "platform": "Wii",
+        "redump_name": "Sukeban Shachou Rena Wii - Neko Shachou, Tsukaeru Shain Daiboshuu. (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R4YJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6A25948D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0c95b5db-d10f-5121-8689-f9e3257dcccf",
+      "release_year": null,
+      "title": "Sukeban Shachou Rena Wii: Neko Shachou, Tsukaeru Shain Daiboshuu.",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Summer%20Athletics%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -121823,6 +126210,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6892C921",
+        "platform": "Wii",
+        "redump_name": "Super Mario Wii 2 - Galaxy Adventure Together (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-SB4K-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:6892C921",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "a5e81113-f5aa-5181-a68c-71b03182864f",
+      "release_year": null,
+      "title": "Super Mario Wii 2: Galaxy Adventure Together",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Mario%20Wii%20-%20Galaxy%20Adventure%20%28Korea%29.png",
       "custom_fields": {
         "countries": [
@@ -122044,6 +126458,41 @@
       "language": null,
       "publisher": null,
       "region": "NA",
+      "related_items_group": "42f0316b-9a7d-5c7c-a917-26f487aade7e",
+      "release_year": null,
+      "title": "Super Monkey Ball: Step & Roll",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe",
+          "Australia"
+        ],
+        "crc32": "9733B44E",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Super Monkey Ball - Step & Roll (Europe, Australia) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SMBP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9733B44E",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
       "related_items_group": "42f0316b-9a7d-5c7c-a917-26f487aade7e",
       "release_year": null,
       "title": "Super Monkey Ball: Step & Roll",
@@ -122531,6 +126980,33 @@
       "related_items_group": "0c22e7eb-c5e2-5c06-9dbd-314436c819c9",
       "release_year": null,
       "title": "Super Robot Taisen Neo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B5C436FB",
+        "platform": "Wii",
+        "redump_name": "Super Sentai Battle - Ranger Cross (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SRJJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B5C436FB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ff53fe47-5ead-57a4-8d4f-59ce518aad20",
+      "release_year": null,
+      "title": "Super Sentai Battle: Ranger Cross",
       "variation": null
     },
     {
@@ -123672,6 +128148,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "95482FD9",
+        "platform": "Wii",
+        "redump_name": "Taiko no Tatsujin Wii - Dodoon to 2-daime! (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-S2TJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:95482FD9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4d78989c-817a-5ff5-bd91-609e5ce57d2b",
+      "release_year": null,
+      "title": "Taiko no Tatsujin Wii: Dodoon to 2-daime!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8D983FB0",
+        "platform": "Wii",
+        "redump_name": "Taiko no Tatsujin Wii - Ketteiban (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-STJJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8D983FB0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "dfc63e8c-a475-5e7c-b4f6-1791e88bf432",
+      "release_year": null,
+      "title": "Taiko no Tatsujin Wii: Ketteiban",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Taiko%20no%20Tatsujin%20Wii%20-%20Minna%20de%20Party%203-daime%21%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -124789,6 +129319,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "651EC578",
+        "languages": [
+          "Fr",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Tele 7 Jeux - Mots Croises (Europe) (Fr,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RXVX-EUR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:651EC578",
+      "images": [],
+      "language": "Fr,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c5846ec7-dedc-5410-bda6-927abbe70d43",
+      "release_year": null,
+      "title": "Tele 7 Jeux: Mots Croises",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Tele%207%20Jeux%20-%20Mots%20Fleches%20%28France%29.png",
       "custom_fields": {
         "countries": [
@@ -124820,6 +129381,33 @@
       "related_items_group": "5bd71429-a948-5991-8937-68766f0e41aa",
       "release_year": null,
       "title": "Tele 7 Jeux: Mots Fleches",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AF535DCB",
+        "platform": "Wii",
+        "redump_name": "Tele Shibai Wii (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-R4VJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:AF535DCB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "74e49e1c-eb34-5fb6-a5a0-d8918d394f18",
+      "release_year": null,
+      "title": "Tele Shibai Wii",
       "variation": null
     },
     {
@@ -125066,6 +129654,33 @@
       "related_items_group": "bd4989f4-ccce-5813-9e71-6239bb529ab6",
       "release_year": null,
       "title": "Tenkuu no Kishi Rodea",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "80E03152",
+        "platform": "Wii",
+        "redump_name": "Teolsil Kirby Iyagi (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RK5K-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:80E03152",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d919490f-014e-5f93-b2cf-14011b1fb858",
+      "release_year": null,
+      "title": "Teolsil Kirby Iyagi",
       "variation": null
     },
     {
@@ -127974,6 +132589,38 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "42CD18F7",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Kore Gang, The - Outvasion from Inner Earth (USA) (En,Fr,Es)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-SP5E-USA-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:42CD18F7",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "97015bf3-9071-5643-add5-a81663bcf0c5",
+      "release_year": null,
+      "title": "The Kore Gang: Outvasion from Inner Earth",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Last%20Airbender%2C%20The%20%28USA%29%20%28En%2CFr%29.png",
       "custom_fields": {
         "countries": [
@@ -129630,6 +134277,40 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "F2ECB7EC",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Saddle Club, The (Europe) (En,Fr,De,Es,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SSLP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:F2ECB7EC",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "126a759d-4272-5d37-a312-fdfd76ef456d",
+      "release_year": null,
+      "title": "The Saddle Club",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Secret%20Saturdays%2C%20The%20-%20Beasts%20of%20the%205th%20Sun%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -130891,6 +135572,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "AE81DF34",
+        "platform": "Wii",
+        "redump_name": "Voice, The (Europe)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-S32P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:AE81DF34",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "72f25445-1c53-5603-bf5b-91f6c7a699bf",
+      "release_year": null,
+      "title": "The Voice",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Voice%20of%20Germany%2C%20The%20%28Germany%29%20%28En%2CDe%29.png",
       "custom_fields": {
         "countries": [
@@ -130963,6 +135671,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "8C28B946",
+        "languages": [
+          "En",
+          "De"
+        ],
+        "platform": "Wii",
+        "redump_name": "Voice of Germany, The - Volume 2 (Germany) (En,De)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SV5P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:8C28B946",
+      "images": [],
+      "language": "En,De",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f7312508-598e-566e-be46-89ce39eb8307",
+      "release_year": null,
+      "title": "The Voice of Germany: Volume 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Voice%2C%20The%20-%20I%20Want%20You%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -131028,6 +135767,60 @@
       "related_items_group": "326a195d-acab-597c-b9a4-c34e1ae45404",
       "release_year": null,
       "title": "The Voice: La Plus Belle Voix",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CC502473",
+        "platform": "Wii",
+        "redump_name": "World of Golden Eggs, The - Nori Nori Rhythm-kei (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RGEJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:CC502473",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "323356f8-0834-5a75-8683-db0b7a343224",
+      "release_year": null,
+      "title": "The World of Golden Eggs: Nori Nori Rhythm-kei",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B892A47F",
+        "platform": "Wii",
+        "redump_name": "World of Golden Eggs, The - Nori Nori Rhythm-kei - Nissan Note Original Version (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RGOJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:B892A47F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9ed1c2f3-021e-5224-94db-9dfcabbec7bb",
+      "release_year": null,
+      "title": "The World of Golden Eggs: Nori Nori Rhythm-kei: Nissan Note Original Version",
       "variation": null
     },
     {
@@ -131535,6 +136328,37 @@
       "related_items_group": "2ab0a598-c9d4-5525-839a-c70853329e3b",
       "release_year": null,
       "title": "Tierbabys: Mein kleiner Welpe",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "14B471B0",
+        "languages": [
+          "De",
+          "It"
+        ],
+        "platform": "Wii",
+        "redump_name": "Tierliebe - Gross Geschrieben (Europe) (De,It)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-RVTX-EUU",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:14B471B0",
+      "images": [],
+      "language": "De,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "742f8f6a-57bc-5472-af90-95e1e7e2eb89",
+      "release_year": null,
+      "title": "Tierliebe: Gross Geschrieben",
       "variation": null
     },
     {
@@ -134143,6 +138967,33 @@
       "release_year": null,
       "title": "Tournoi des Celebrites, Le",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "27CFD146",
+        "platform": "Wii",
+        "redump_name": "Toushinden (Japan) (Rev 1)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RO4J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:27CFD146",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "66d4b35c-b807-55d0-8ab4-240e8df1cd73",
+      "release_year": null,
+      "title": "Toushinden",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/TrackMania%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
@@ -137866,6 +142717,68 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "BC01EF3F",
+        "languages": [
+          "En",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Voz Vol. 2, La (Spain) (En,Es)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SX9P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:BC01EF3F",
+      "images": [],
+      "language": "En,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5a9cada9-28bb-5e3f-9895-7150b47fe03c",
+      "release_year": null,
+      "title": "Voz Vol. 2, La",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "9074D0EE",
+        "languages": [
+          "En",
+          "Es"
+        ],
+        "platform": "Wii",
+        "redump_name": "Voz Vol. 3, La (Spain) (En,Es)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SLNP-EUE-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:9074D0EE",
+      "images": [],
+      "language": "En,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5ed4a15a-77ac-50ae-9b99-6d62812223d0",
+      "release_year": null,
+      "title": "Voz Vol. 3, La",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Voz%2C%20La%20%28Spain%29.png",
       "custom_fields": {
         "countries": [
@@ -139457,6 +144370,68 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "95344209",
+        "languages": [
+          "En",
+          "De"
+        ],
+        "platform": "Wii",
+        "redump_name": "We Sing Deutsche Hits (Germany) (En,De)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SITP-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:95344209",
+      "images": [],
+      "language": "En,De",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "be82114b-d9ad-5a4d-9ad9-1d409f982038",
+      "release_year": null,
+      "title": "We Sing Deutsche Hits",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "518AEFCE",
+        "languages": [
+          "En",
+          "De"
+        ],
+        "platform": "Wii",
+        "redump_name": "We Sing Deutsche Hits 2 (Germany) (En,De)",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "RVL-SU8P-EUR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:518AEFCE",
+      "images": [],
+      "language": "En,De",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c6621f37-6a86-5840-911f-fb807221a270",
+      "release_year": null,
+      "title": "We Sing Deutsche Hits 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/We%20Sing%20Down%20Under%20%28Australia%29.png",
       "custom_fields": {
         "countries": [
@@ -140565,6 +145540,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "99CC2439",
+        "platform": "Wii",
+        "redump_name": "Wii Back Up Disc Ver. 1.31 (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "RVL-410E-USA",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:99CC2439",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a2ea3515-ecce-55f8-93fb-bcaa8227c2f1",
+      "release_year": null,
+      "title": "Wii Back Up Disc Ver. 1.31",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Chess%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -141243,6 +146245,58 @@
       "release_year": null,
       "title": "Wii Fit Plus",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "7208AE06",
+        "platform": "Wii",
+        "redump_name": "Wii Menu Install Disc (Ver. 1) (World)",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:7208AE06",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "4f9fda51-b8d5-5f8f-b6ed-660e859ad30f",
+      "release_year": null,
+      "title": "Wii Menu Install Disc",
+      "variation": "Ver. 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "96DBBB2F",
+        "platform": "Wii",
+        "redump_name": "Wii Menu Install Disc (Ver. 2) (World)",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:96DBBB2F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "4f9fda51-b8d5-5f8f-b6ed-660e859ad30f",
+      "release_year": null,
+      "title": "Wii Menu Install Disc",
+      "variation": "Ver. 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Music%20%28Japan%29.png",
@@ -141971,6 +147025,33 @@
       "release_year": null,
       "title": "Wii Remocon Plus: Variety",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "29880CDE",
+        "platform": "Wii",
+        "redump_name": "Wii Remocon Plusro Jeulgineun - Variety Game Box (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-SC8K-KOR-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:29880CDE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "511ab478-9ecb-5b61-b8a9-ed30e2b408c3",
+      "release_year": null,
+      "title": "Wii Remocon Plusro Jeulgineun: Variety Game Box",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Sports%20%28USA%29%20%28Rev%201%29.png",
@@ -142882,6 +147963,33 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "FF6338CC",
+        "platform": "Wii",
+        "redump_name": "Wiiro Dahamkke! Mallangmallang Dunoegyosil (Korea)",
+        "regions": [
+          "KR"
+        ],
+        "serial": "RVL-RYWK-KOR",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:FF6338CC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e3851203-b28b-5393-9544-496d2032fcd8",
+      "release_year": null,
+      "title": "Wiiro Dahamkke! Mallangmallang Dunoegyosil",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wild%20Earth%20-%20African%20Safari%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -143367,6 +148475,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "729DC48C",
+        "platform": "Wii",
+        "redump_name": "Winning Eleven Play Maker 2010 - Aoki Samurai no Chousen (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SJWJ-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:729DC48C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6925593f-86e3-56cc-9632-507d5a3a0f19",
+      "release_year": null,
+      "title": "Winning Eleven Play Maker 2010: Aoki Samurai no Chousen",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Winning%20Eleven%20Play%20Maker%202011%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -143466,6 +148601,33 @@
       "related_items_group": "57ef7c44-70c8-555b-a76f-6506f6156a03",
       "release_year": null,
       "title": "Winning Eleven Play Maker 2013",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "876776EE",
+        "platform": "Wii",
+        "redump_name": "Winning Post 7 Maximum 2008 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RUPJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:876776EE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f0f0bef8-3d19-5139-a626-265e43427b82",
+      "release_year": null,
+      "title": "Winning Post 7 Maximum 2008",
       "variation": null
     },
     {
@@ -147084,6 +152246,60 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "402169BF",
+        "platform": "Wii",
+        "redump_name": "Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Kounin - Kanken Wii - Kanji-ou Ketteisen (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RKNJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:402169BF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7badf251-dec0-5624-bfb0-b09d335db8e2",
+      "release_year": null,
+      "title": "Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Kounin: Kanken Wii: Kanji-ou Ketteisen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "01064656",
+        "platform": "Wii",
+        "redump_name": "Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Koushiki Soft - 250 Mannin no Kanken - Wii de Tokoton Kanji Nou (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-RKJJ-JPN",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:01064656",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "dee72595-145f-533a-bd03-6b2c1bee332b",
+      "release_year": null,
+      "title": "Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Koushiki Soft: 250 Mannin no Kanken: Wii de Tokoton Kanji Nou",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Zangeki%20no%20Reginleiv%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -147237,6 +152453,33 @@
       "related_items_group": "4394c599-33ce-52f8-9942-dba448b60226",
       "release_year": null,
       "title": "Zenkoku Dekotora Matsuri",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "199A932D",
+        "platform": "Wii",
+        "redump_name": "Zero - Shinku no Chou (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "RVL-SL2J-JPN-B0",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:wii:199A932D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "320de83e-929c-54b1-98c3-eacee4ecf66f",
+      "release_year": null,
+      "title": "Zero: Shinku no Chou",
       "variation": null
     },
     {

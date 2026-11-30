@@ -286,6 +286,143 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "7CC75078",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl"
+        ],
+        "no_intro_name": "2in1 - Life with Horses 3D + My Western Horse 3D (Europe) (En,Fr,De,Es,It,Nl)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:7CC75078",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b6e5f47b-716f-5d27-bef4-b292ca148a12",
+      "release_year": null,
+      "title": "2in1: Life with Horses 3D + My Western Horse 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "83579FD8",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl",
+          "Sv",
+          "No",
+          "Da"
+        ],
+        "no_intro_name": "2in1 - My Foal 3D + My Riding Stables 3D - Rivals in the Saddle (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:83579FD8",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl,Sv,No,Da",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "382ca209-9d8b-5f52-abea-279025ef8872",
+      "release_year": null,
+      "title": "2in1: My Foal 3D + My Riding Stables 3D: Rivals in the Saddle",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "D3E42BCA",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "It",
+          "Nl"
+        ],
+        "no_intro_name": "2in1 - My Riding Stables 3D - Jumping for the Team + My Western Horse 3D (Europe) (En,Fr,De,It,Nl)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:D3E42BCA",
+      "images": [],
+      "language": "En,Fr,De,It,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "5161d3fd-3882-52cb-b7d5-71334f5876eb",
+      "release_year": null,
+      "title": "2in1: My Riding Stables 3D: Jumping for the Team + My Western Horse 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "4C255693",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "2in1 - My Riding Stables 3D - Rivals in the Saddle + Jumping for the Team 3D (Europe) (En,Fr,De,Es,It)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:4C255693",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c418d485-c08e-5b76-9f62-1ff760aa4318",
+      "release_year": null,
+      "title": "2in1: My Riding Stables 3D: Rivals in the Saddle + Jumping for the Team 3D",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/2in1%20-%20My%20Vet%20Practice%203D%20-%20In%20the%20Country%20%2B%20My%20Baby%20Pet%20Hotel%203D%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
       "custom_fields": {
         "countries": [
@@ -559,6 +696,40 @@
       "related_items_group": "96cd7fb8-a566-5e4d-9099-5a6b407b9fb4",
       "release_year": null,
       "title": "3D MahJongg",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "56F378ED",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl"
+        ],
+        "no_intro_name": "3in1 Horses - My Riding Stables 3D - Jumping for the Team + Riding Star 3D + My Western Horse 3D (Europe) (En,Fr,De,Es,It,Nl)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:56F378ED",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3383b237-f04e-5546-8c09-3c3cc9ff23c8",
+      "release_year": null,
+      "title": "3in1 Horses: My Riding Stables 3D: Jumping for the Team + Riding Star 3D + My Western Horse 3D",
       "variation": null
     },
     {
@@ -2054,6 +2225,58 @@
       "related_items_group": "3d2a0d3f-9409-5cc8-838a-764638d33966",
       "release_year": null,
       "title": "American Mensa Academy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "91966BBA",
+        "no_intro_name": "Andro Dunos 2 (USA)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:91966BBA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f3f1de1d-9d37-5263-90f9-336783d28362",
+      "release_year": null,
+      "title": "Andro Dunos 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "1E2E47FA",
+        "no_intro_name": "Andro Dunos 2 (Europe)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:1E2E47FA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f3f1de1d-9d37-5263-90f9-336783d28362",
+      "release_year": null,
+      "title": "Andro Dunos 2",
       "variation": null
     },
     {
@@ -6528,6 +6751,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C9D450F4",
+        "no_intro_name": "Bokujou Monogatari - Futago no Mura + (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:C9D450F4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a813229b-e2c6-54c6-aa44-198851b0f35d",
+      "release_year": null,
+      "title": "Bokujou Monogatari: Futago no Mura +",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Bokujou%20Monogatari%20-%20Hajimari%20no%20Daichi%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -8603,6 +8852,39 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "FD7BD247",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "Cats & Dogs - Pets at Play (Europe) (En,Fr,De,Es,It) (Rev 1)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:FD7BD247",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "da4ad8bb-9217-5bd4-8cb1-a16459c19355",
+      "release_year": null,
+      "title": "Cats & Dogs: Pets at Play",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Cave%20Story%203D%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -9316,6 +9598,32 @@
       "related_items_group": "b1a3085b-5336-52a0-99a4-c3161d1f0081",
       "release_year": null,
       "title": "Choujin Ultra Baseball Action Card Battle",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "54E94FFC",
+        "no_intro_name": "Choukaiten Sushi Striker - The Way of Sushido (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:54E94FFC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "89a9d00e-f1b3-58c5-9b18-0e1bfce3830c",
+      "release_year": null,
+      "title": "Choukaiten Sushi Striker: The Way of Sushido",
       "variation": null
     },
     {
@@ -10394,6 +10702,58 @@
       "related_items_group": "6e158513-8548-5e4e-8ba7-cee8cab6622b",
       "release_year": null,
       "title": "Cooking Mama: Bon Appetit!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6C530037",
+        "no_intro_name": "Cooking Mama - Mamareul Dowajullae (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:6C530037",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "15c9232b-32e3-50c5-a073-72173ce44dba",
+      "release_year": null,
+      "title": "Cooking Mama: Mamareul Dowajullae",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "A386997F",
+        "no_intro_name": "Cooking Mama - Mamawa Naui Yori Sigan (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:A386997F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "edc43403-8c81-5e50-b32c-36d29dcc13a8",
+      "release_year": null,
+      "title": "Cooking Mama: Mamawa Naui Yori Sigan",
       "variation": null
     },
     {
@@ -12146,6 +12506,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2C47EC5D",
+        "no_intro_name": "Daisenryaku Daitoua Koboshi DX - Dainiji Sekai Taisen (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:2C47EC5D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "05c12b6b-95e3-59d5-b7d8-3f45d6fc48e7",
+      "release_year": null,
+      "title": "Daisenryaku Daitoua Koboshi DX: Dainiji Sekai Taisen",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Danball%20Senki%20Baku%20Boost%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -12527,6 +12913,32 @@
       "release_year": null,
       "title": "Dead or Alive: Dimensions",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "6DF87EEC",
+        "no_intro_name": "Dead or Alive - Dimensions - Pack 1 (Europe) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:6DF87EEC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "e4575ab9-c93b-5712-9f0b-caafda8536d7",
+      "release_year": null,
+      "title": "Dead or Alive: Dimensions: Pack 1",
+      "variation": "DLC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Deca%20Sporta%20-%203D%20Sports%20%28Japan%29.png",
@@ -14851,6 +15263,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "EAFFECF5",
+        "no_intro_name": "Disney Violetta - Rhythm & Music (USA)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:EAFFECF5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "33ff5b7a-6b08-525e-8a67-930805dd4c62",
+      "release_year": null,
+      "title": "Disney Violetta: Rhythm & Music",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Disney%20Violetta%20-%20Rhythm%20_%20Music%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.png",
       "custom_fields": {
         "countries": [
@@ -15597,6 +16035,32 @@
       "related_items_group": "c04bee6d-1769-57e5-ac0b-d562066d402b",
       "release_year": null,
       "title": "DoraEigo: Nobita to Yousei no Fushigi Collection",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4E2E01F4",
+        "no_intro_name": "Doraemon - Jinguui Suhak Daemoheom (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:4E2E01F4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "7d81756a-25d7-5e3a-a198-eab614cf6db1",
+      "release_year": null,
+      "title": "Doraemon: Jinguui Suhak Daemoheom",
       "variation": null
     },
     {
@@ -16493,6 +16957,32 @@
       "related_items_group": "dd40c2ae-dc10-56de-8e48-2bcb294b7f46",
       "release_year": null,
       "title": "Dragon Ball Heroes: Ultimate Mission X",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B13630D8",
+        "no_intro_name": "Dragon Ball Z - Chogunggeuk Mutujeon (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:B13630D8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "e6219c94-de27-5b5e-b74f-25be1a9b03a8",
+      "release_year": null,
+      "title": "Dragon Ball Z: Chogunggeuk Mutujeon",
       "variation": null
     },
     {
@@ -17831,6 +18321,32 @@
       "release_year": null,
       "title": "Elminage Ibun: Ame no Mihashira Kai",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "2D9F05CF",
+        "no_intro_name": "Elminage Imullok - Hwanseyomajeon - Ame no Mihashira (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:2D9F05CF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "4c346142-7e23-58e3-8827-fa860fd9e79c",
+      "release_year": null,
+      "title": "Elminage Imullok: Hwanseyomajeon: Ame no Mihashira",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/ESSE%20Rakuraku%20Kakeibo%20%28Japan%29.png",
@@ -21221,6 +21737,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "59FBCEDA",
+        "no_intro_name": "Fire Emblem Musou (Japan)",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n3ds:59FBCEDA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9a238db6-7d81-511e-a3d0-633b7fa12cea",
+      "release_year": null,
+      "title": "Fire Emblem Musou",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Fire%20Emblem%20Warriors%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -22331,6 +22873,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9CF7E9AB",
+        "no_intro_name": "Future Card Buddyfight - Tanjou! Ore-tachi no Saikyou Buddy! (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:9CF7E9AB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "e4570b9c-2320-53fa-b73f-4886fa1d971a",
+      "release_year": null,
+      "title": "Future Card Buddyfight: Tanjou! Ore-tachi no Saikyou Buddy!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Future%20Card%20Buddyfight%20-%20Yuujou%20no%20Bakunetsu%20Fight%21%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -22936,6 +23504,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "D4DCCA48",
+        "no_intro_name": "Gardening Mama - Mamawa Sup Sok Chingudeul (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:D4DCCA48",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "3220b5ee-5b86-543e-907b-5af7fd458d18",
+      "release_year": null,
+      "title": "Gardening Mama: Mamawa Sup Sok Chingudeul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Gardenscapes%20%28Europe%29%20%28En%2CFr%2CDe%2CNl%29.png",
       "custom_fields": {
         "countries": [
@@ -23476,6 +24070,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "55F8063C",
+        "no_intro_name": "Girls Style - Fashion Leader Seoneon! (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:55F8063C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "9f258836-f434-5647-b732-9ddb6a2d67b4",
+      "release_year": null,
+      "title": "Girls Style: Fashion Leader Seoneon!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Girls%27%20Fashion%20Shoot%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -23613,6 +24233,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "BC13693E",
+        "no_intro_name": "Go! Go! Kokopolo 3D - Space Recipe For Disaster (USA)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:BC13693E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "374d3377-4151-5767-9c13-aedc7e549a7f",
+      "release_year": null,
+      "title": "Go! Go! Kokopolo 3D: Space Recipe For Disaster",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "26F5FD94",
+        "no_intro_name": "Go! Go! Kokopolo - Harmonious Forest Revenge (USA)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:26F5FD94",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3e915685-2357-5d65-9bfe-58c75cfd83dd",
+      "release_year": null,
+      "title": "Go! Go! Kokopolo: Harmonious Forest Revenge",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Go%21%20Princess%20PreCure%20-%20Sugar%20Oukoku%20to%206-nin%20no%20Princess%21%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -23696,6 +24368,32 @@
       "related_items_group": "b66e1a75-6e52-5e8e-bbe7-00e2acc9aa7c",
       "release_year": null,
       "title": "Gon BakuBaku BakuBaku Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "5F34AE53",
+        "no_intro_name": "Gon WaguWagu Adventure (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:5F34AE53",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "b3b515c6-1a2a-56db-9657-91f11a0df261",
+      "release_year": null,
+      "title": "Gon WaguWagu Adventure",
       "variation": null
     },
     {
@@ -28185,6 +28883,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "70626466",
+        "no_intro_name": "Hwaseok Fighter (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:70626466",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "4070ab46-2f5d-59d0-a4b2-b733e23484e9",
+      "release_year": null,
+      "title": "Hwaseok Fighter",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hyakumasu%20Dora-Zan%20-%20Nobita%20no%20Time%20Battle%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -30293,6 +31017,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "BC81B95D",
+        "no_intro_name": "Jeongungmin Model - Audition Superstar 2 (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:BC81B95D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "af9acf62-d7c1-54c8-84bd-da8e9c70caec",
+      "release_year": null,
+      "title": "Jeongungmin Model: Audition Superstar 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Jet%20Dog%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
       "custom_fields": {
         "countries": [
@@ -31339,6 +32089,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "20313137",
+        "no_intro_name": "Jin Yeosin Jeonsaeng IV (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:20313137",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "a8228eeb-1aec-5712-bb26-99349b4059f6",
+      "release_year": null,
+      "title": "Jin Yeosin Jeonsaeng IV",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "57FC4408",
+        "no_intro_name": "Jjangguneun Monmallyeo - Pantaseutik! Ujubyeol Daemoheom!! (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:57FC4408",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "5798e6da-6392-59b1-9cf0-40b850459feb",
+      "release_year": null,
+      "title": "Jjangguneun Monmallyeo: Pantaseutik! Ujubyeol Daemoheom!!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/JS%20Girl%20-%20Doki%20Doki%20Model%20Challenge%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -31901,6 +32703,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9E0F3B14",
+        "no_intro_name": "Kawaii Pet to Kurasou! Wan Nyan & Idol Animal (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:9E0F3B14",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "94a33301-a895-5c4a-8605-6782b967fe01",
+      "release_year": null,
+      "title": "Kawaii Pet to Kurasou! Wan Nyan & Idol Animal",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Kawaii%20Pet%20to%20Kurasou%21%20Wan%20Nyan%20_%20Mini%20Mini%20Animal%20%28Japan%29%20%28Rev%201%29.png",
       "custom_fields": {
         "countries": [
@@ -31932,6 +32760,32 @@
       "release_year": null,
       "title": "Kawaii Pet to Kurasou! Wan Nyan & Mini Mini Animal",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "2B33A70A",
+        "no_intro_name": "Kawashima Ryuuta Baksa Gamsu - Chogangnyeok! 5-bunganui Jipjungnyeok Training (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:2B33A70A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "00f7e2a4-29a1-5177-b3f5-818bea8eee7c",
+      "release_year": null,
+      "title": "Kawashima Ryuuta Baksa Gamsu: Chogangnyeok! 5-bunganui Jipjungnyeok Training",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Keito%20no%20Kirby%20Plus%20%28Japan%29%20%28Rev%201%29.png",
@@ -34445,6 +35299,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E9D39414",
+        "no_intro_name": "Layton's Mystery Journey - Ilgop Daebuhoui Eummo (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:E9D39414",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "8f464ce3-87b9-53fa-b24f-5791aaaa7ecb",
+      "release_year": null,
+      "title": "Layton's Mystery Journey: Ilgop Daebuhoui Eummo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Layton%27s%20Mystery%20Journey%20-%20Katrielle%20and%20the%20Millionaires%27%20Conspiracy%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -36755,6 +37635,32 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B98BCEF4",
+        "no_intro_name": "LEGO Legends of Chima - Lavalui Yeohaeng (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:B98BCEF4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "03c19e39-3bd4-5cb8-8f74-f85d39573280",
+      "release_year": null,
+      "title": "LEGO Legends of Chima: Lavalui Yeohaeng",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/LEGO%20Marvel%20Avengers%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -39003,6 +39909,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "12097568",
+        "no_intro_name": "LEGO Star Wars - Kkaeeonan Force (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:12097568",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "b0db19e1-5bd8-501f-892a-bf56e0495f47",
+      "release_year": null,
+      "title": "LEGO Star Wars: Kkaeeonan Force",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/LEGO%20Star%20Wars%20-%20Le%20Reveil%20de%20la%20Force%20%28France%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa%29.png",
       "custom_fields": {
         "countries": [
@@ -41209,6 +42141,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "B5B34D57",
+        "no_intro_name": "MapleStory - Unmyeongui Sonyeo (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:B5B34D57",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "a5036117-1104-5397-9bf6-721d70e70611",
+      "release_year": null,
+      "title": "MapleStory: Unmyeongui Sonyeo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Mario%20_%20Luigi%20RPG%204%20-%20Dream%20Adventure%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -42041,6 +42999,32 @@
       "release_year": null,
       "title": "Mario & Sonic at London Olympics",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FF4E5160",
+        "no_intro_name": "Mario & Sonic at London Olympics (Japan) (Rev 2)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:FF4E5160",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "02baeaf6-1cd6-5a60-be67-8cca5a273875",
+      "release_year": null,
+      "title": "Mario & Sonic at London Olympics",
+      "variation": "Rev 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Mario%20_%20Sonic%20at%20Rio%20Olympics%20%28Japan%29%20%28Rev%201%29.png",
@@ -44140,6 +45124,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "13FB72BB",
+        "no_intro_name": "Mariowa Sonic - Rio Olympics (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:13FB72BB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "9aeac0fa-8bb3-55d2-be11-473eb4b0314a",
+      "release_year": null,
+      "title": "Mariowa Sonic: Rio Olympics",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Marvel%20Disk%20Wars%20-%20Avengers%20-%20Ultimate%20Heroes%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -45150,6 +46160,96 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3D5F71E7",
+        "no_intro_name": "Metal Gear Solid - Snake Eater 3D (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:3D5F71E7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1e05fe65-e905-5941-b56f-3485baec633c",
+      "release_year": null,
+      "title": "Metal Gear Solid: Snake Eater 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F6FD26D6",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "no_intro_name": "Metal Gear Solid - Snake Eater 3D (USA) (En,Fr,Es)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:F6FD26D6",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "1e05fe65-e905-5941-b56f-3485baec633c",
+      "release_year": null,
+      "title": "Metal Gear Solid: Snake Eater 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "65D8C182",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "Metal Gear Solid - Snake Eater 3D (Europe) (En,Fr,De,Es,It)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:65D8C182",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "1e05fe65-e905-5941-b56f-3485baec633c",
+      "release_year": null,
+      "title": "Metal Gear Solid: Snake Eater 3D",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Metal%20Max%204%20-%20Gekkou%20no%20Diva%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -45810,6 +46910,32 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "811CC48D",
+        "no_intro_name": "Minecraft - New Nintendo 3DS Edition (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh-Hant,Zh-Hans,Ko,Ru)",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n3ds:811CC48D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "754ff97b-8738-58bb-a862-894e6e8cf457",
+      "release_year": null,
+      "title": "Minecraft: New Nintendo 3DS Edition",
+      "variation": "En,Ja,Fr,De,Es,It,Nl,Pt,Zh-Hant,Zh-Hans,Ko,Ru"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Minna%20de%20Auto%20Racing%203D%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -46093,6 +47219,32 @@
       "related_items_group": "ec37ee6b-158a-5d8c-a920-ea9a225c55e8",
       "release_year": null,
       "title": "Moe Moe Daisensou: Gendaiban 3D",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "92D36D97",
+        "no_intro_name": "Mokjangiyagi - Story of Seasons (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:92D36D97",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "07ddf27b-87fd-5ad6-a2db-6591231165b5",
+      "release_year": null,
+      "title": "Mokjangiyagi: Story of Seasons",
       "variation": null
     },
     {
@@ -51701,6 +52853,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "6FB0E185",
+        "no_intro_name": "Nintendogs + Cats - French Bull & New Chingudeul (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:6FB0E185",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "04910380-c07e-58c4-89c1-541bfea2ea45",
+      "release_year": null,
+      "title": "Nintendogs + Cats: French Bull & New Chingudeul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Nintendogs%20%2B%20Cats%20-%20French%20Bulldog%20_%20New%20Friends%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -52181,6 +53359,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "255B9422",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "no_intro_name": "Nintendogs + Cats - Golden Retriever & New Friends (USA) (En,Fr,Es) (Rev 1)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:255B9422",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "55884e0a-f23a-5c1b-a024-b42296b087c2",
+      "release_year": null,
+      "title": "Nintendogs + Cats: Golden Retriever & New Friends",
+      "variation": "Rev 1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Nintendogs%20%2B%20Cats%20-%20Golden%20Retriever%20_%20New%20Friends%20%28USA%29%20%28En%2CFr%2CEs%29%20%28Rev%202%29.png",
       "custom_fields": {
         "countries": [
@@ -52388,6 +53597,32 @@
       "variation": "Rev 2"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "BF292DC2",
+        "no_intro_name": "Nintendogs + Cats - Poodle & New Chingudeul (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:BF292DC2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "5fb1d349-0f63-5c50-b53c-a51c26fdf614",
+      "release_year": null,
+      "title": "Nintendogs + Cats: Poodle & New Chingudeul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Nintendogs%20%2B%20Cats%20-%20Shiba%20_%20New%20Friends%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -52558,6 +53793,32 @@
       "release_year": null,
       "title": "Nintendogs + Cats: Shiba & New Friends",
       "variation": "Tw, Cn Region Lock"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C532C572",
+        "no_intro_name": "Nintendogs + Cats - Shiba Inu & New Chingudeul (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:C532C572",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "c002d2c1-edfc-523d-847c-f0807f321c04",
+      "release_year": null,
+      "title": "Nintendogs + Cats: Shiba Inu & New Chingudeul",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Nintendogs%20%2B%20Cats%20-%20Toy%20Poodle%20_%20New%20Friends%20%28Japan%29.png",
@@ -52735,6 +53996,37 @@
       "release_year": null,
       "title": "Nintendogs + Cats: Toy Poodle & New Friends",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "FCA322A1",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "no_intro_name": "Nintendogs + Cats - Toy Poodle & New Friends (USA) (En,Fr,Es) (Rev 1)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:FCA322A1",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "164bcdfc-c09c-5e6f-877d-cebf4deca824",
+      "release_year": null,
+      "title": "Nintendogs + Cats: Toy Poodle & New Friends",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Nintendogs%20%2B%20Cats%20-%20Toy%20Poodle%20_%20New%20Friends%20%28USA%29%20%28En%2CFr%2CEs%29%20%28Rev%202%29.png",
@@ -60246,6 +61538,32 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "EEB9913A",
+        "no_intro_name": "Poochywa! Yoshi Woolly World (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:EEB9913A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "051763e8-e540-54c9-84e3-9a48c2619463",
+      "release_year": null,
+      "title": "Poochywa! Yoshi Woolly World",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Popolocrois%20-%20Bokujou%20Monogatari%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -63445,6 +64763,65 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "464121DB",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition (Europe) (En,Fr,De,Es,It)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:464121DB",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "822b3f9d-634d-5ccd-8f82-ef1adb468f9e",
+      "release_year": null,
+      "title": "Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C9BDBC97",
+        "no_intro_name": "Puzzle & Dragons Z - Puzzle & Dragons Super Mario Bros Edition (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:C9BDBC97",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "822b3f9d-634d-5ccd-8f82-ef1adb468f9e",
+      "release_year": null,
+      "title": "Puzzle & Dragons Z: Puzzle & Dragons Super Mario Bros Edition",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Puzzle%20_%20Dragons%20-%20Super%20Mario%20Bros.%20Edition%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -65667,6 +67044,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "97FEA290",
+        "no_intro_name": "Rhythm Sesang - The Best+ (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:97FEA290",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "cef82681-9c67-5316-bbf4-cf9e125f3e7b",
+      "release_year": null,
+      "title": "Rhythm Sesang: The Best+",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Rhythm%20Tengoku%20-%20The%20Best%2B%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -66863,6 +68266,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "E82BE865",
+        "no_intro_name": "Runbow Pocket Deluxe Edition (USA)",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n3ds:E82BE865",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ec902747-dc30-56f8-9d1a-3a2d9ffe21a2",
+      "release_year": null,
+      "title": "Runbow Pocket Deluxe Edition",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Rune%20Factory%204%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -67369,6 +68798,38 @@
       "related_items_group": "c1e7f755-efa1-5139-8b74-60827a6aaee5",
       "release_year": null,
       "title": "Schlag den Raab: Das 2. Spiel",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "C52178D6",
+        "languages": [
+          "En",
+          "Fr",
+          "Es",
+          "Pt"
+        ],
+        "no_intro_name": "Scooby-Doo & Looney Tunes Cartoon Universe - Adventure (USA) (En,Fr,Es,Pt)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:C52178D6",
+      "images": [],
+      "language": "En,Fr,Es,Pt",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "af4b55f4-9337-58e9-a100-cc810c7f593f",
+      "release_year": null,
+      "title": "Scooby-Doo & Looney Tunes Cartoon Universe: Adventure",
       "variation": null
     },
     {
@@ -68772,6 +70233,32 @@
       "release_year": null,
       "title": "Sentouchu: Densetsu no Shinobi to Survival Battle!",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A33FADB2",
+        "no_intro_name": "Shakedown - Hawaii (USA) (Rev 1)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:A33FADB2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f2e34f32-b677-5359-bc4f-85c798803345",
+      "release_year": null,
+      "title": "Shakedown: Hawaii",
+      "variation": "Rev 1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Shanghai%203D%20Cube%20%28Japan%29.png",
@@ -70969,6 +72456,112 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "CD4AF0F5",
+        "no_intro_name": "Shovel Knight - Treasure Trove (USA) (v4.0A, v4160) (Update)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:CD4AF0F5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "45028208-b29b-5ee1-ac6a-bc944eace464",
+      "release_year": null,
+      "title": "Shovel Knight: Treasure Trove",
+      "variation": "v4.0A, v4160, Update"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0979C5D1",
+        "no_intro_name": "Shovel Knight - Treasure Trove (USA) (v4.1, v5200) (Update)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:0979C5D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "45028208-b29b-5ee1-ac6a-bc944eace464",
+      "release_year": null,
+      "title": "Shovel Knight: Treasure Trove",
+      "variation": "v4.1, v5200, Update"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe",
+          "Australia"
+        ],
+        "crc32": "A5150357",
+        "no_intro_name": "Shovel Knight - Treasure Trove (Europe, Australia) (v4.0A, v5200) (Update)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:A5150357",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "45028208-b29b-5ee1-ac6a-bc944eace464",
+      "release_year": null,
+      "title": "Shovel Knight: Treasure Trove",
+      "variation": "v4.0A, v5200, Update"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe",
+          "Australia"
+        ],
+        "crc32": "3E7E51BE",
+        "no_intro_name": "Shovel Knight - Treasure Trove (Europe, Australia) (v4.1, v6240) (Update)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:3E7E51BE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "45028208-b29b-5ee1-ac6a-bc944eace464",
+      "release_year": null,
+      "title": "Shovel Knight: Treasure Trove",
+      "variation": "v4.1, v6240, Update"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Simple%20Series%20for%20Nintendo%203DS%20Vol.%201%20-%20The%20Mahjong%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -71085,6 +72678,58 @@
       "related_items_group": "192f6702-a3aa-50ac-8552-572bde4147f9",
       "release_year": null,
       "title": "Simple Series for Nintendo 3DS Vol. 3: The Misshitsu Kara no Dasshutsu Archives 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "501FB9C9",
+        "no_intro_name": "Sin Segyesuui Migung 2 - Fafnir Gisa (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:501FB9C9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "98715d5b-c669-508a-8cd9-2e637ee70f7c",
+      "release_year": null,
+      "title": "Sin Segyesuui Migung 2: Fafnir Gisa",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C737A116",
+        "no_intro_name": "Sin Segyesuui Migung - Millenniumui Sonyeo (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:C737A116",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "66afc40e-8acd-5cce-9af8-f4517c4b01b5",
+      "release_year": null,
+      "title": "Sin Segyesuui Migung: Millenniumui Sonyeo",
       "variation": null
     },
     {
@@ -76410,6 +78055,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E2207795",
+        "no_intro_name": "Super Pokemon Daegyeokdol (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:E2207795",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "d0bafc18-7457-5efd-8df1-8caa4a455721",
+      "release_year": null,
+      "title": "Super Pokemon Daegyeokdol",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Super%20Pokemon%20Rumble%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -78102,6 +79773,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "DFA6D870",
+        "no_intro_name": "Taegoui Darin - Kungttak Kungttak Sigong Daemoheom (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:DFA6D870",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "f7bbc8b6-fda1-5d79-887f-1d0f28c70767",
+      "release_year": null,
+      "title": "Taegoui Darin: Kungttak Kungttak Sigong Daemoheom",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Taiko%20no%20Tatsujin%20-%20Chibi%20Dragon%20to%20Fushigi%20na%20Orb%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -78224,6 +79921,136 @@
       "release_year": null,
       "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7417EC06",
+        "no_intro_name": "Taiko no Tatsujin - Doko Don! Mystery Adventure - Pack 1 (Japan) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:7417EC06",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "86ee619b-b2c9-5914-b5b8-3843d7e3dda3",
+      "release_year": null,
+      "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure: Pack 1",
+      "variation": "DLC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0204A018",
+        "no_intro_name": "Taiko no Tatsujin - Doko Don! Mystery Adventure - Pack 2 (Japan) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:0204A018",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "938aee74-a5c1-548e-98f2-296bae99bfc6",
+      "release_year": null,
+      "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure: Pack 2",
+      "variation": "DLC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "43C46267",
+        "no_intro_name": "Taiko no Tatsujin - Doko Don! Mystery Adventure - Pack 3 (Japan) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:43C46267",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1ed4f96a-5812-59db-bffd-6d8d2a083230",
+      "release_year": null,
+      "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure: Pack 3",
+      "variation": "DLC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "790143BF",
+        "no_intro_name": "Taiko no Tatsujin - Doko Don! Mystery Adventure - Pack 4 (Japan) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:790143BF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "152e402c-c527-5897-93ec-5bb83bce8eb8",
+      "release_year": null,
+      "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure: Pack 4",
+      "variation": "DLC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "71C02419",
+        "no_intro_name": "Taiko no Tatsujin - Doko Don! Mystery Adventure - Pack 5 (Japan) (DLC)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:71C02419",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "862002b4-c311-5625-b1d3-d0b6e093e2e6",
+      "release_year": null,
+      "title": "Taiko no Tatsujin: Doko Don! Mystery Adventure: Pack 5",
+      "variation": "DLC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Taiko%20no%20Tatsujin%20-%20Don%20to%20Katsu%20no%20Jikuu%20Daibouken%20%28Japan%29.png",
@@ -78605,6 +80432,32 @@
       "related_items_group": "d6789324-3e94-5598-9ff4-853586298fd3",
       "release_year": null,
       "title": "Tamagotchi! Seeshun no Dream School",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "74C36A12",
+        "no_intro_name": "Tanoshiku - Omoshiroku - Kanken Shougakusei (Japan)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:74C36A12",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a910179d-75d7-52d1-b708-602d29c7b04d",
+      "release_year": null,
+      "title": "Tanoshiku: Omoshiroku: Kanken Shougakusei",
       "variation": null
     },
     {
@@ -79359,6 +81212,32 @@
       "related_items_group": "7a700e49-b97c-5a06-ae58-94743736bcfc",
       "release_year": null,
       "title": "Tenkai Knights: Brave Battle",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "065D968B",
+        "no_intro_name": "Teolsil Kirby Iyagi Plus (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:065D968B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "9a39fb39-90b3-5cc1-8957-91e49b97f350",
+      "release_year": null,
+      "title": "Teolsil Kirby Iyagi Plus",
       "variation": null
     },
     {
@@ -80853,6 +82732,32 @@
       "related_items_group": "d1e6c099-34de-52b4-8581-a17aeb441889",
       "release_year": null,
       "title": "The Hidden",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "5434BF7D",
+        "no_intro_name": "Legend of Korra, The - A New Era Begins (USA)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:5434BF7D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "2b37aadd-1e4d-54f8-9d80-29d5da562b77",
+      "release_year": null,
+      "title": "The Legend of Korra: A New Era Begins",
       "variation": null
     },
     {
@@ -82546,6 +84451,26 @@
       "release_year": null,
       "title": "The Trash Pack",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "crc32": "358AA45B",
+        "no_intro_name": "Whitakers Present, The - Milton & Friends 3D (United Kingdom)",
+        "platform": "Nintendo 3DS",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:358AA45B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": null,
+      "related_items_group": "20af043f-5945-50f0-ad3c-4842b1cd4edf",
+      "release_year": null,
+      "title": "The Whitakers Present: Milton & Friends 3D",
+      "variation": "United Kingdom"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Theatrhythm%20Dragon%20Quest%20%28Japan%29.png",
@@ -86900,6 +88825,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EBA1B78C",
+        "no_intro_name": "Xenoblade (Japan)",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n3ds:EBA1B78C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5293cf74-486d-5ff2-86cf-5cbe76574416",
+      "release_year": null,
+      "title": "Xenoblade",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Xenoblade%20Chronicles%203D%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -87103,6 +89054,32 @@
       "related_items_group": "55109be6-2331-5c22-b22b-d601ba564fd1",
       "release_year": null,
       "title": "Yakari: The Mystery of Four Seasons",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4ED02814",
+        "no_intro_name": "Yeolhyeolgyeongpa Kunio-Kun SP - Nantu Hyeopjugog (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:4ED02814",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "7c288765-d764-5620-bf1d-25db6378cbb0",
+      "release_year": null,
+      "title": "Yeolhyeolgyeongpa Kunio-Kun SP: Nantu Hyeopjugog",
       "variation": null
     },
     {
@@ -88229,6 +90206,136 @@
       "related_items_group": "463b6169-bd6f-50b6-ace0-2ad8894567b3",
       "release_year": null,
       "title": "Yogoe Watch 2: Bonga",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "CBAB43D2",
+        "no_intro_name": "Yogoe Watch 2 - Kkeutpanwang (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:CBAB43D2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "19838985-2548-5cf8-ac25-4e5a81fcc257",
+      "release_year": null,
+      "title": "Yogoe Watch 2: Kkeutpanwang",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "1EBDEC4E",
+        "no_intro_name": "Yogoe Watch 2 - Wonjo (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:1EBDEC4E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "6480c058-48fa-53b3-a0ee-712bc72aa22e",
+      "release_year": null,
+      "title": "Yogoe Watch 2: Wonjo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "281297DF",
+        "no_intro_name": "Yogoe Watch Busters - Baekgyeondae (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:281297DF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "0e37006a-6cb9-5b51-8cb2-7e2de16ab80f",
+      "release_year": null,
+      "title": "Yogoe Watch Busters: Baekgyeondae",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "797C8776",
+        "no_intro_name": "Yogoe Watch Busters - Jeongmyodan (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:797C8776",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "84604900-160e-57f5-883b-9003dc9b94aa",
+      "release_year": null,
+      "title": "Yogoe Watch Busters: Jeongmyodan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "56177597",
+        "no_intro_name": "Yoshi New Island (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:56177597",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "6e8bc67e-3a7b-5428-8cca-1b2eb93fdd2d",
+      "release_year": null,
+      "title": "Yoshi New Island",
       "variation": null
     },
     {
@@ -89785,6 +91892,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "7AF2B7D9",
+        "no_intro_name": "Zelda Mussang - Hyruleui Jeonseoldeul (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:7AF2B7D9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "86ab7f1d-d5bd-5cfc-a36b-366bc7dbeaea",
+      "release_year": null,
+      "title": "Zelda Mussang: Hyruleui Jeonseoldeul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Zelda%20no%20Densetsu%20-%20Kamigami%20no%20Triforce%202%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -90087,6 +92220,32 @@
       "release_year": null,
       "title": "Zelda no Densetsu: Triforce 3-Juushi",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "8DCA71C2",
+        "no_intro_name": "Zelda-ui Jeonseol - Triforce Samchongsa (Korea)",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:3ds:8DCA71C2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "6d832be8-75ca-527e-9cac-c430ece2ef0c",
+      "release_year": null,
+      "title": "Zelda-ui Jeonseol: Triforce Samchongsa",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Zero%20Escape%20-%20Toki%20no%20Dilemma%20%28Japan%29.png",

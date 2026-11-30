@@ -579,6 +579,123 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "15A0118F",
+        "no_intro_name": "40 Winks (USA) (Piko Interactive)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:15A0118F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ff75d777-46c7-5822-a8f3-af52826c700b",
+      "release_year": null,
+      "title": "40 Winks",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "31C19633",
+        "genre": "Platform",
+        "no_intro_name": "40 Winks (USA) (Piko Interactive)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 11,
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Eurocom Entertainment Software",
+      "external_id": "nointro:n64:31C19633",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "NA",
+      "related_items_group": "ff75d777-46c7-5822-a8f3-af52826c700b",
+      "release_year": 1999,
+      "title": "40 Winks",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "39AB592A",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "no_intro_name": "40 Winks (Europe) (En,Fr,Es) (Piko Interactive)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:39AB592A",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ff75d777-46c7-5822-a8f3-af52826c700b",
+      "release_year": null,
+      "title": "40 Winks",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "93C57D0B",
+        "languages": [
+          "En",
+          "Fr",
+          "Es"
+        ],
+        "no_intro_name": "40 Winks (Europe) (En,Fr,Es) (Piko Interactive)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:93C57D0B",
+      "images": [],
+      "language": "En,Fr,Es",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ff75d777-46c7-5822-a8f3-af52826c700b",
+      "release_year": null,
+      "title": "40 Winks",
+      "variation": "Piko Interactive"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/64%20de%20Hakken%21%21%20Tamagotchi%20-%20Minna%20de%20Tamagotchi%20World%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -1045,6 +1162,110 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "75AA6C84",
+        "no_intro_name": "77a (World) (Presence of Mind '98)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:75AA6C84",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "df163245-57a4-5562-b6ca-3d5b40ae7032",
+      "release_year": null,
+      "title": "77a",
+      "variation": "Presence of Mind '98"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "EF6D1CA6",
+        "no_intro_name": "77a (World) (Presence of Mind '98)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:EF6D1CA6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "df163245-57a4-5562-b6ca-3d5b40ae7032",
+      "release_year": null,
+      "title": "77a",
+      "variation": "Presence of Mind '98"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0C84AF76",
+        "no_intro_name": "77a Special Edition (World) (Summer64)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:0C84AF76",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6c820f1b-f424-5bac-805d-624275450a6a",
+      "release_year": null,
+      "title": "77a Special Edition",
+      "variation": "Summer64"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0F864070",
+        "no_intro_name": "77a Special Edition (World) (Summer64)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:0F864070",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6c820f1b-f424-5bac-805d-624275450a6a",
+      "release_year": null,
+      "title": "77a Special Edition",
+      "variation": "Summer64"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Bug%27s%20Life%2C%20A%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -1501,6 +1722,58 @@
       "release_year": null,
       "title": "A Bug's Life",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "C992DFB4",
+        "no_intro_name": "Action Replay Pro 64 (Europe) (v3.0)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:C992DFB4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "15dcb7d8-9ec8-59d1-9ebd-d9560a8ee25f",
+      "release_year": null,
+      "title": "Action Replay Pro 64",
+      "variation": "v3.0"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9FBABFDA",
+        "no_intro_name": "Action Replay Pro 64 (Europe) (v3.3)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:9FBABFDA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "15dcb7d8-9ec8-59d1-9ebd-d9560a8ee25f",
+      "release_year": null,
+      "title": "Action Replay Pro 64",
+      "variation": "v3.3"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/AeroFighters%20Assault%20%28USA%29.png",
@@ -4158,6 +4431,58 @@
       "related_items_group": "452d5ccb-9cb0-5d35-bd4f-908d4d648eab",
       "release_year": 1999,
       "title": "Asteroids Hyper 64",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "53976AC5",
+        "no_intro_name": "Ataxx 64 (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:53976AC5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "ae15c16f-685b-531c-b4ca-259c5df57c80",
+      "release_year": null,
+      "title": "Ataxx 64",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "F9FBA914",
+        "no_intro_name": "Ataxx 64 (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:F9FBA914",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "ae15c16f-685b-531c-b4ca-259c5df57c80",
+      "release_year": null,
+      "title": "Ataxx 64",
       "variation": null
     },
     {
@@ -15232,6 +15557,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "22FC2A40",
+        "no_intro_name": "Dexanoid (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:22FC2A40",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "fa308dc1-dfa7-59e6-a19d-7260d24348bc",
+      "release_year": null,
+      "title": "Dexanoid",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "244E6D59",
+        "no_intro_name": "Dexanoid (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:244E6D59",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "fa308dc1-dfa7-59e6-a19d-7260d24348bc",
+      "release_year": null,
+      "title": "Dexanoid",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Dezaemon%203D%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -18785,6 +19162,58 @@
       "release_year": null,
       "title": "ECW Hardcore Revolution",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2D5BC167",
+        "no_intro_name": "EEPROM & SRAM Erase Program (USA) (v1.2) (LodgeNet)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:2D5BC167",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "648f5da6-8e26-5fbc-bb98-a290ea5c98c6",
+      "release_year": null,
+      "title": "EEPROM & SRAM Erase Program",
+      "variation": "v1.2, LodgeNet"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "75929EA8",
+        "no_intro_name": "EEPROM & SRAM Erase Program (USA) (v1.2) (LodgeNet)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:75929EA8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "648f5da6-8e26-5fbc-bb98-a290ea5c98c6",
+      "release_year": null,
+      "title": "EEPROM & SRAM Erase Program",
+      "variation": "v1.2, LodgeNet"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Eikou%20no%20Saint%20Andrews%20%28Japan%29.png",
@@ -23915,6 +24344,84 @@
       "release_year": 1998,
       "title": "G.A.S.P!! Fighters' NEXTream",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "35B99BD9",
+        "no_intro_name": "GameBooster 64 (Europe) (v1.1)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:35B99BD9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "630a73d4-38fd-5cab-abef-44a41840ec6e",
+      "release_year": null,
+      "title": "GameBooster 64",
+      "variation": "v1.1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "EF9EDF87",
+        "no_intro_name": "GameShark Pro (USA) (v2.0)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:EF9EDF87",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b05476df-2008-53be-9e51-e88998d4eae3",
+      "release_year": null,
+      "title": "GameShark Pro",
+      "variation": "v2.0"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7CC07BBC",
+        "no_intro_name": "GameShark Pro (USA) (v3.3)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:7CC07BBC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b05476df-2008-53be-9e51-e88998d4eae3",
+      "release_year": null,
+      "title": "GameShark Pro",
+      "variation": "v3.3"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Ganbare%20Goemon%20-%20Dero%20Dero%20Douchuu%20Obake%20Tenkomori%20%28Japan%29.png",
@@ -38951,6 +39458,110 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "1AD7F15B",
+        "no_intro_name": "Maliou Kadingche (China) (v2) (Manual)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:1AD7F15B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "09df6b48-c801-5f6e-8ff5-d5d65472bd21",
+      "release_year": null,
+      "title": "Maliou Kadingche",
+      "variation": "v2, Manual"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "EA0813C7",
+        "no_intro_name": "Maliou Kadingche (China) (v4)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:EA0813C7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "09df6b48-c801-5f6e-8ff5-d5d65472bd21",
+      "release_year": null,
+      "title": "Maliou Kadingche",
+      "variation": "v4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "47E69F28",
+        "no_intro_name": "Maliou Kadingche (China) (v5)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:47E69F28",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "09df6b48-c801-5f6e-8ff5-d5d65472bd21",
+      "release_year": null,
+      "title": "Maliou Kadingche",
+      "variation": "v5"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "ABDBF9F4",
+        "no_intro_name": "Maliou Kadingche (China) (v6) (Manual)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:ABDBF9F4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "09df6b48-c801-5f6e-8ff5-d5d65472bd21",
+      "release_year": null,
+      "title": "Maliou Kadingche",
+      "variation": "v6, Manual"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Maliou%20Yisheng%20%28China%29%20%28v2%29%20%28Manual%29.png",
       "custom_fields": {
         "countries": [
@@ -39048,6 +39659,58 @@
       "release_year": null,
       "title": "Maliou Yisheng",
       "variation": "v4, Manual"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "02AACC20",
+        "no_intro_name": "Manic Miner 64 (World) (Summer64)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:02AACC20",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "34b836cd-a59f-5211-b5ac-208af6332f9c",
+      "release_year": null,
+      "title": "Manic Miner 64",
+      "variation": "Summer64"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "B3121B94",
+        "no_intro_name": "Manic Miner 64 (World) (Summer64)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:B3121B94",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "34b836cd-a59f-5211-b5ac-208af6332f9c",
+      "release_year": null,
+      "title": "Manic Miner 64",
+      "variation": "Summer64"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Golf%20%28USA%29.png",
@@ -46307,6 +46970,58 @@
       "release_year": 1998,
       "title": "Mystical Ninja Starring Goemon",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "4C3DA466",
+        "no_intro_name": "Nacho 64 (World) (Auto Demo)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:4C3DA466",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6e30472c-a556-5fff-9c55-0ed0633c063d",
+      "release_year": null,
+      "title": "Nacho 64",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "90D4CC30",
+        "no_intro_name": "Nacho 64 (World) (Auto Demo)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:90D4CC30",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6e30472c-a556-5fff-9c55-0ed0633c063d",
+      "release_year": null,
+      "title": "Nacho 64",
+      "variation": "Auto Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Nagano%20Winter%20Olympics%20%2798%20%28USA%29.png",
@@ -59077,6 +59792,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "4CE1D334",
+        "no_intro_name": "Puzzle Master 64 (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:4CE1D334",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d0df8450-19e6-5ead-be47-cea82aa8c25d",
+      "release_year": null,
+      "title": "Puzzle Master 64",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8CEF5822",
+        "no_intro_name": "Puzzle Master 64 (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:8CEF5822",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d0df8450-19e6-5ead-be47-cea82aa8c25d",
+      "release_year": null,
+      "title": "Puzzle Master 64",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Quake%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -68446,6 +69213,58 @@
       "related_items_group": "c8d3dfd0-a3b1-524c-a0e4-407710f802b4",
       "release_year": 1999,
       "title": "Space Invaders",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "02CFE8AB",
+        "no_intro_name": "Spacer (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:02CFE8AB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f2343044-43a5-545b-b9e4-842b45942ec4",
+      "release_year": null,
+      "title": "Spacer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "DC0D3F8A",
+        "no_intro_name": "Spacer (World)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:DC0D3F8A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f2343044-43a5-545b-b9e4-842b45942ec4",
+      "release_year": null,
+      "title": "Spacer",
       "variation": null
     },
     {
@@ -86953,6 +87772,162 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "47A12D39",
+        "no_intro_name": "Wide-Boy64 AGB (World) (v0.02c)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:47A12D39",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "305a0b39-8edf-507d-872f-e3f4b1dd5089",
+      "release_year": null,
+      "title": "Wide-Boy64 AGB",
+      "variation": "v0.02c"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "D962B426",
+        "no_intro_name": "Wide-Boy64 AGB (World) (v0.02c)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:D962B426",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "305a0b39-8edf-507d-872f-e3f4b1dd5089",
+      "release_year": null,
+      "title": "Wide-Boy64 AGB",
+      "variation": "v0.02c"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2F681410",
+        "no_intro_name": "Wide-Boy64 AGB (World) (v0.04c)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:2F681410",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "305a0b39-8edf-507d-872f-e3f4b1dd5089",
+      "release_year": null,
+      "title": "Wide-Boy64 AGB",
+      "variation": "v0.04c"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "342C5656",
+        "no_intro_name": "Wide-Boy64 AGB (World) (v0.04c)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:342C5656",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "305a0b39-8edf-507d-872f-e3f4b1dd5089",
+      "release_year": null,
+      "title": "Wide-Boy64 AGB",
+      "variation": "v0.04c"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "06AD40FD",
+        "no_intro_name": "Wide-Boy64 CGB (World) (v1.02)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:06AD40FD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5c5806b0-1a8a-5c8e-8319-97f0fd6dbf2a",
+      "release_year": null,
+      "title": "Wide-Boy64 CGB",
+      "variation": "v1.02"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "AB9F83DE",
+        "no_intro_name": "Wide-Boy64 CGB (World) (v1.02)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64:AB9F83DE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5c5806b0-1a8a-5c8e-8319-97f0fd6dbf2a",
+      "release_year": null,
+      "title": "Wide-Boy64 CGB",
+      "variation": "v1.02"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Wild%20Choppers%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -89756,6 +90731,32 @@
       "release_year": null,
       "title": "Xingji Huohu",
       "variation": "v5"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "656ACDF5",
+        "no_intro_name": "Xplorer 64 (Germany) (v1.067)",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:n64:656ACDF5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "cdb86503-d238-5356-920b-7173860dae22",
+      "release_year": null,
+      "title": "Xplorer 64",
+      "variation": "v1.067"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Yakouchuu%20II%20-%20Satsujin%20Kouro%20%28Japan%29.png",

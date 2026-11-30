@@ -562,6 +562,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B06178DF",
+        "genre": "Action",
+        "no_intro_name": "Ecco the Dolphin (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Novotrade",
+      "external_id": "nointro:32x:B06178DF",
+      "images": [],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "06513d53-c205-5ed1-97ce-e87d2aca30fc",
+      "release_year": null,
+      "title": "Ecco the Dolphin",
+      "variation": "Auto Demo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/FIFA%20Soccer%2096%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CSv%29.png",
       "custom_fields": {
         "countries": [
@@ -854,6 +881,32 @@
       "release_year": null,
       "title": "Kolibri",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A2DA35FD",
+        "no_intro_name": "Mars Check Program (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:32x:A2DA35FD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "2609fffa-d9d3-57c8-9db0-85a6eb00fa52",
+      "release_year": null,
+      "title": "Mars Check Program",
+      "variation": "Auto Demo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Gnu%20Sierra%20%28Unknown%29%20%28SDK%20Build%29.png",

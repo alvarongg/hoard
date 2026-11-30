@@ -168,6 +168,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "10FCAAC2",
+        "no_intro_name": "'93 Zuixin Yizhi Chaoji Jinka 4-in-1 (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:10FCAAC2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "ca244bfb-2540-5449-b3b4-23b7894e05c8",
+      "release_year": null,
+      "title": "'93 Zuixin Yizhi Chaoji Jinka 4-in-1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "F039B9A0",
+        "no_intro_name": "'93 Zuixin Yizhi Chaoji Jinka 4-in-1 (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F039B9A0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "ca244bfb-2540-5449-b3b4-23b7894e05c8",
+      "release_year": null,
+      "title": "'93 Zuixin Yizhi Chaoji Jinka 4-in-1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/10-Yard%20Fight%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -1234,6 +1286,64 @@
       "variation": "TXC"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "3709F452",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "1993 Super Fighter 22-in-1 (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3709F452",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "d7319bd5-8e14-5738-a0fd-574bf5f99a91",
+      "release_year": null,
+      "title": "1993 Super Fighter 22-in-1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "6813020A",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "1993 Super Fighter 22-in-1 (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6813020A",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "d7319bd5-8e14-5738-a0fd-574bf5f99a91",
+      "release_year": null,
+      "title": "1993 Super Fighter 22-in-1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/1996%20Yingyu%20CAI%203-in-1%20%28China%29.png",
       "custom_fields": {
         "countries": [
@@ -1397,6 +1507,58 @@
       "related_items_group": "af330ac7-871e-5f8a-8ed2-cca89cb43c03",
       "release_year": null,
       "title": "1999: Hore, Mitakotoka! Seikimatsu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "AE1A88A9",
+        "no_intro_name": "2-in-1 - Zhili Pintu + Dudu Wawa Da Maoxian (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:AE1A88A9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "f894f6ec-d77f-56ef-8c90-2ae2aa1c1926",
+      "release_year": null,
+      "title": "2-in-1: Zhili Pintu + Dudu Wawa Da Maoxian",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "EFF7AF32",
+        "no_intro_name": "2-in-1 - Zhili Pintu + Dudu Wawa Da Maoxian (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:EFF7AF32",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "f894f6ec-d77f-56ef-8c90-2ae2aa1c1926",
+      "release_year": null,
+      "title": "2-in-1: Zhili Pintu + Dudu Wawa Da Maoxian",
       "variation": null
     },
     {
@@ -1852,6 +2014,64 @@
       "release_year": 1984,
       "title": "4 Nin Uchi Mahjong",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "0A42F029",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "5-in-1 (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0A42F029",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "8ae56ed6-e8bc-5366-9b6b-8dde1eebbe4e",
+      "release_year": null,
+      "title": "5-in-1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "70DF0D3D",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "5-in-1 (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:70DF0D3D",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "8ae56ed6-e8bc-5366-9b6b-8dde1eebbe4e",
+      "release_year": null,
+      "title": "5-in-1",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/720%20Degrees%20%28USA%29.png",
@@ -3621,6 +3841,64 @@
       "related_items_group": "5dd85b83-5dc4-5714-b47b-56beb20cb985",
       "release_year": null,
       "title": "Action in New York",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "9EE3F692",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Adam & Eve (Spain) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9EE3F692",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "48eaeab9-519d-5fe2-9dc0-7d10281b84f7",
+      "release_year": null,
+      "title": "Adam & Eve",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "BF6418AA",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Adam & Eve (Spain) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BF6418AA",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "48eaeab9-519d-5fe2-9dc0-7d10281b84f7",
+      "release_year": null,
+      "title": "Adam & Eve",
       "variation": null
     },
     {
@@ -9665,6 +9943,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0C12ED5C",
+        "no_intro_name": "Arabian (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0C12ED5C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e4ad3090-b4ed-5388-9172-88fa5c9ac032",
+      "release_year": null,
+      "title": "Arabian",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "CBD49C10",
+        "no_intro_name": "Arabian (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CBD49C10",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e4ad3090-b4ed-5388-9172-88fa5c9ac032",
+      "release_year": null,
+      "title": "Arabian",
+      "variation": "Evercade"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Arabian%20Dream%20Scheherazade%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -11033,6 +11363,58 @@
       "related_items_group": "a7c6dcee-ccf5-539b-96ac-08bda12e4355",
       "release_year": 1987,
       "title": "Artelius",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "01F7EA1B",
+        "no_intro_name": "Asder - 20-in-1 (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:01F7EA1B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9058f472-2ac7-5f29-a398-391d8466e9ec",
+      "release_year": null,
+      "title": "Asder: 20-in-1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "1CAE8DEF",
+        "no_intro_name": "Asder - 20-in-1 (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:1CAE8DEF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9058f472-2ac7-5f29-a398-391d8466e9ec",
+      "release_year": null,
+      "title": "Asder: 20-in-1",
       "variation": null
     },
     {
@@ -23646,6 +24028,104 @@
       "variation": "v6.0"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "crc32": "5B2B72CB",
+        "no_intro_name": "Big Nose Freaks Out (Unknown)",
+        "platform": "NES / Famicom",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:5B2B72CB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": null,
+      "related_items_group": "7683e1b3-ce87-5680-8894-482b7ed8e91c",
+      "release_year": null,
+      "title": "Big Nose Freaks Out",
+      "variation": "Unknown"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "crc32": "B68A71CA",
+        "no_intro_name": "Big Nose Freaks Out (Unknown)",
+        "platform": "NES / Famicom",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B68A71CA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": null,
+      "related_items_group": "7683e1b3-ce87-5680-8894-482b7ed8e91c",
+      "release_year": null,
+      "title": "Big Nose Freaks Out",
+      "variation": "Unknown"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "217DBCC7",
+        "genre": "Platform",
+        "no_intro_name": "Big Nose Freaks Out (USA, Europe)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1992,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Codemasters",
+      "external_id": "nointro:nes:217DBCC7",
+      "images": [],
+      "language": null,
+      "publisher": "Camerica",
+      "region": "NA/PAL",
+      "related_items_group": "7683e1b3-ce87-5680-8894-482b7ed8e91c",
+      "release_year": 1992,
+      "title": "Big Nose Freaks Out",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "CCDCBFC6",
+        "no_intro_name": "Big Nose Freaks Out (USA, Europe)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CCDCBFC6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "7683e1b3-ce87-5680-8894-482b7ed8e91c",
+      "release_year": null,
+      "title": "Big Nose Freaks Out",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Big%20Nose%20the%20Caveman%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -25713,6 +26193,64 @@
       "release_year": null,
       "title": "Blaster Master",
       "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "30A0ED43",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Block Force (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:30A0ED43",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "44868f0a-3406-55a3-8ae6-9d9c6895f2c6",
+      "release_year": null,
+      "title": "Block Force",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "648E07FF",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Block Force (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:648E07FF",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "44868f0a-3406-55a3-8ae6-9d9c6895f2c6",
+      "release_year": null,
+      "title": "Block Force",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Blodia%20Land%20-%20Puzzle%20Quest%20%28Japan%29%20%28En%29.png",
@@ -29999,6 +30537,58 @@
       "related_items_group": "578842a6-48a6-545f-b5e0-c6f46cd890a5",
       "release_year": null,
       "title": "BurgerTime",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "48185561",
+        "no_intro_name": "Burnin Rubber (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:48185561",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0179db0d-71d1-5643-a15b-fecedb7b87f9",
+      "release_year": null,
+      "title": "Burnin Rubber",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "BFD0166D",
+        "no_intro_name": "Burnin Rubber (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BFD0166D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0179db0d-71d1-5643-a15b-fecedb7b87f9",
+      "release_year": null,
+      "title": "Burnin Rubber",
       "variation": "Evercade"
     },
     {
@@ -38417,6 +39007,214 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "9CFCAA61",
+        "no_intro_name": "Chu Han Zhengba - The War Between Chu & Han (China) (0100396)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9CFCAA61",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "def69f74-5739-58db-a58b-884b60a761d6",
+      "release_year": null,
+      "title": "Chu Han Zhengba: The War Between Chu & Han",
+      "variation": "0100396"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B9AF1DA3",
+        "no_intro_name": "Chu Han Zhengba - The War Between Chu & Han (China) (0100396)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B9AF1DA3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "def69f74-5739-58db-a58b-884b60a761d6",
+      "release_year": null,
+      "title": "Chu Han Zhengba: The War Between Chu & Han",
+      "variation": "0100396"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "852CE16B",
+        "no_intro_name": "Chu Han Zhengba - The War Between Chu & Han (China) (980005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:852CE16B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "def69f74-5739-58db-a58b-884b60a761d6",
+      "release_year": null,
+      "title": "Chu Han Zhengba: The War Between Chu & Han",
+      "variation": "980005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B0E22B9A",
+        "no_intro_name": "Chu Han Zhengba - The War Between Chu & Han (China) (980005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B0E22B9A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "def69f74-5739-58db-a58b-884b60a761d6",
+      "release_year": null,
+      "title": "Chu Han Zhengba: The War Between Chu & Han",
+      "variation": "980005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "507982E1",
+        "no_intro_name": "Chu Liu Xiang - Xiang Shuai Chuanqi Zhi Xue Hai Piaoling (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:507982E1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "47f1eb9f-c22a-5fb8-be35-95aa01e623af",
+      "release_year": null,
+      "title": "Chu Liu Xiang: Xiang Shuai Chuanqi Zhi Xue Hai Piaoling",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B4FB7E98",
+        "no_intro_name": "Chu Liu Xiang - Xiang Shuai Chuanqi Zhi Xue Hai Piaoling (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B4FB7E98",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "47f1eb9f-c22a-5fb8-be35-95aa01e623af",
+      "release_year": null,
+      "title": "Chu Liu Xiang: Xiang Shuai Chuanqi Zhi Xue Hai Piaoling",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "D5134786",
+        "no_intro_name": "Chu Liu Xiang - Xiang Shuai Chuanqi Zhi Xue Hai Piaoling (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D5134786",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "47f1eb9f-c22a-5fb8-be35-95aa01e623af",
+      "release_year": null,
+      "title": "Chu Liu Xiang: Xiang Shuai Chuanqi Zhi Xue Hai Piaoling",
+      "variation": "FS005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "E0DD8D77",
+        "no_intro_name": "Chu Liu Xiang - Xiang Shuai Chuanqi Zhi Xue Hai Piaoling (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E0DD8D77",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "47f1eb9f-c22a-5fb8-be35-95aa01e623af",
+      "release_year": null,
+      "title": "Chu Liu Xiang: Xiang Shuai Chuanqi Zhi Xue Hai Piaoling",
+      "variation": "FS005"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Chubby%20Cherub%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -39411,6 +40209,58 @@
       "release_year": null,
       "title": "City Connection",
       "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "7FF58EB8",
+        "no_intro_name": "CJ's Elephant Antics (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7FF58EB8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "feeceafe-9519-5ab4-83a8-af0d96154555",
+      "release_year": null,
+      "title": "CJ's Elephant Antics",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "A58876E0",
+        "no_intro_name": "CJ's Elephant Antics (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A58876E0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "feeceafe-9519-5ab4-83a8-af0d96154555",
+      "release_year": null,
+      "title": "CJ's Elephant Antics",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Clash%20at%20Demonhead%20%28USA%29.png",
@@ -40845,6 +41695,64 @@
       "related_items_group": "c9c325ab-de9c-5098-b9d1-acdd13e9d3e2",
       "release_year": 1992,
       "title": "Columbus: Ougon no Yoake",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "47F7790B",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Comando De Lobos (Spain) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:47F7790B",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c7170cfd-2861-5c2c-a4a9-27c132b96589",
+      "release_year": null,
+      "title": "Comando De Lobos",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Spain"
+        ],
+        "crc32": "D8072693",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Comando De Lobos (Spain) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D8072693",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c7170cfd-2861-5c2c-a4a9-27c132b96589",
+      "release_year": null,
+      "title": "Comando De Lobos",
       "variation": null
     },
     {
@@ -45862,6 +46770,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6A7DB673",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Dark (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6A7DB673",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f7b27cef-742e-5807-8338-8571485dd0d0",
+      "release_year": null,
+      "title": "Dark",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "74E40821",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Dark (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:74E40821",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f7b27cef-742e-5807-8338-8571485dd0d0",
+      "release_year": null,
+      "title": "Dark",
+      "variation": "Family BASIC"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Dark%20Lord%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -49264,6 +50230,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "503AB11F",
+        "no_intro_name": "Desert Storm - Nightmare Snaps Soul (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:503AB11F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "76455fe6-b9a5-5d61-bf3b-7a0344c7ff60",
+      "release_year": null,
+      "title": "Desert Storm: Nightmare Snaps Soul",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "AE05C80F",
+        "no_intro_name": "Desert Storm - Nightmare Snaps Soul (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:AE05C80F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "76455fe6-b9a5-5d61-bf3b-7a0344c7ff60",
+      "release_year": null,
+      "title": "Desert Storm: Nightmare Snaps Soul",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Destination%20Earthstar%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -51654,6 +52672,110 @@
       "release_year": 1990,
       "title": "Digital Devil Story: Megami Tensei II",
       "variation": "Rev 1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "5DC85420",
+        "no_intro_name": "Diguo Fengbao - Napoleon's War (China) (980100029)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:5DC85420",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2e702e2c-ec6b-5f45-852d-911732cfbd9d",
+      "release_year": null,
+      "title": "Diguo Fengbao: Napoleon's War",
+      "variation": "980100029"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "789BE3E2",
+        "no_intro_name": "Diguo Fengbao - Napoleon's War (China) (980100029)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:789BE3E2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2e702e2c-ec6b-5f45-852d-911732cfbd9d",
+      "release_year": null,
+      "title": "Diguo Fengbao: Napoleon's War",
+      "variation": "980100029"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "00D31FC2",
+        "no_intro_name": "Diguo Fengbao - Napoleon's War (China) (980340)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:00D31FC2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2e702e2c-ec6b-5f45-852d-911732cfbd9d",
+      "release_year": null,
+      "title": "Diguo Fengbao: Napoleon's War",
+      "variation": "980340"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "351DD533",
+        "no_intro_name": "Diguo Fengbao - Napoleon's War (China) (980340)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:351DD533",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2e702e2c-ec6b-5f45-852d-911732cfbd9d",
+      "release_year": null,
+      "title": "Diguo Fengbao: Napoleon's War",
+      "variation": "980340"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Dirty%20Harry%20%28USA%29.png",
@@ -62783,6 +63905,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "C04D330D",
+        "no_intro_name": "Duo Bao Xiao Yinghao - Guangming Yu An Heian Chuanshuo (China) (960270)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C04D330D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "1dfbddbc-98ae-52a4-90c5-87ee20bb51b8",
+      "release_year": null,
+      "title": "Duo Bao Xiao Yinghao: Guangming Yu An Heian Chuanshuo",
+      "variation": "960270"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "F583F9FC",
+        "no_intro_name": "Duo Bao Xiao Yinghao - Guangming Yu An Heian Chuanshuo (China) (960270)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F583F9FC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "1dfbddbc-98ae-52a4-90c5-87ee20bb51b8",
+      "release_year": null,
+      "title": "Duo Bao Xiao Yinghao: Guangming Yu An Heian Chuanshuo",
+      "variation": "960270"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Dusty%20Diamond%27s%20All-Star%20Softball%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -65981,6 +67155,58 @@
       "variation": "v5.0"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "433DF1CA",
+        "no_intro_name": "Exploding Fist (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:433DF1CA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "6d4cef68-4f12-5910-a445-7ccf61b28334",
+      "release_year": null,
+      "title": "Exploding Fist",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A55FD2B0",
+        "no_intro_name": "Exploding Fist (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A55FD2B0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "6d4cef68-4f12-5910-a445-7ccf61b28334",
+      "release_year": null,
+      "title": "Exploding Fist",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/F-1%20Sensation%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -67143,6 +68369,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "366ABA02",
+        "no_intro_name": "F-16 Renegade (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:366ABA02",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "85502422-eb8a-5d21-b168-979f7ceeee01",
+      "release_year": null,
+      "title": "F-16 Renegade",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "EC17425A",
+        "no_intro_name": "F-16 Renegade (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:EC17425A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "85502422-eb8a-5d21-b168-979f7ceeee01",
+      "release_year": null,
+      "title": "F-16 Renegade",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/F1%20Circus%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -68226,6 +69504,110 @@
       "release_year": 1989,
       "title": "Famicom Yakyuu Ban",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "646170EF",
+        "no_intro_name": "FamicomBox (Japan) (Menu Cart)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:646170EF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "182ff0a2-cf56-5ee1-8ba8-e57683bc8f97",
+      "release_year": null,
+      "title": "FamicomBox",
+      "variation": "Menu Cart"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "796192FE",
+        "no_intro_name": "FamicomBox (Japan) (Menu Cart)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:796192FE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "182ff0a2-cf56-5ee1-8ba8-e57683bc8f97",
+      "release_year": null,
+      "title": "FamicomBox",
+      "variation": "Menu Cart"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0158E1EB",
+        "no_intro_name": "FamicomStation (Japan) (Menu Cart)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0158E1EB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "70303e49-e036-5b38-b034-44435d34f953",
+      "release_year": null,
+      "title": "FamicomStation",
+      "variation": "Menu Cart"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "05F73CB8",
+        "no_intro_name": "FamicomStation (Japan) (Menu Cart)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:05F73CB8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "70303e49-e036-5b38-b034-44435d34f953",
+      "release_year": null,
+      "title": "FamicomStation",
+      "variation": "Menu Cart"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Family%20BASIC%20%28Japan%29.png",
@@ -69463,6 +70845,214 @@
       "release_year": null,
       "title": "Family Noraebang",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "7CF7DF99",
+        "no_intro_name": "Family Noraebang - 16 Songs Collection (Korea) (DS-H355)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7CF7DF99",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "7380a1e0-a75e-5a2e-a860-d9d7445e44a3",
+      "release_year": null,
+      "title": "Family Noraebang: 16 Songs Collection",
+      "variation": "DS-H355"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "AA487BCC",
+        "no_intro_name": "Family Noraebang - 16 Songs Collection (Korea) (DS-H355)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:AA487BCC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "7380a1e0-a75e-5a2e-a860-d9d7445e44a3",
+      "release_year": null,
+      "title": "Family Noraebang: 16 Songs Collection",
+      "variation": "DS-H355"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "071FA852",
+        "no_intro_name": "Family Noraebang - The Best 32 Songs (Korea) (DS-H352)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:071FA852",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "359a1ac5-4cac-5af7-8a69-54e29532e373",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 32 Songs",
+      "variation": "DS-H352"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "0D2CBA9F",
+        "no_intro_name": "Family Noraebang - The Best 32 Songs (Korea) (DS-H352)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0D2CBA9F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "359a1ac5-4cac-5af7-8a69-54e29532e373",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 32 Songs",
+      "variation": "DS-H352"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "C027B7A7",
+        "no_intro_name": "Family Noraebang - The Best 40 Songs (Korea) (DS-H353)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C027B7A7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1af44ccc-270b-5efb-9071-6a4984a23cc3",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 40 Songs",
+      "variation": "DS-H353"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "CA14A56A",
+        "no_intro_name": "Family Noraebang - The Best 40 Songs (Korea) (DS-H353)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CA14A56A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1af44ccc-270b-5efb-9071-6a4984a23cc3",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 40 Songs",
+      "variation": "DS-H353"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E2DDF223",
+        "no_intro_name": "Family Noraebang - The Best 40 Songs (Korea) (DS-H354)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E2DDF223",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1af44ccc-270b-5efb-9071-6a4984a23cc3",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 40 Songs",
+      "variation": "DS-H354"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "E8EEE0EE",
+        "no_intro_name": "Family Noraebang - The Best 40 Songs (Korea) (DS-H354)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E8EEE0EE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "1af44ccc-270b-5efb-9071-6a4984a23cc3",
+      "release_year": null,
+      "title": "Family Noraebang: The Best 40 Songs",
+      "variation": "DS-H354"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Family%20Pinball%20%28Japan%29.png",
@@ -72756,6 +74346,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "95D3F0DE",
+        "no_intro_name": "Fengkuang Jidan Zi - Flighty Chicken (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:95D3F0DE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "4f93c349-146f-54ab-8e5a-ba19e3454c36",
+      "release_year": null,
+      "title": "Fengkuang Jidan Zi: Flighty Chicken",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "A50124FF",
+        "no_intro_name": "Fengkuang Jidan Zi - Flighty Chicken (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A50124FF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "4f93c349-146f-54ab-8e5a-ba19e3454c36",
+      "release_year": null,
+      "title": "Fengkuang Jidan Zi: Flighty Chicken",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Fengshenbang%20%28China%29%20%28Jncota%29.png",
       "custom_fields": {
         "countries": [
@@ -72830,6 +74472,162 @@
       "release_year": null,
       "title": "Fengshenbang",
       "variation": "C&E"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "03FC2A7E",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (970100684) (43-406 PCB)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:03FC2A7E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "970100684, 43-406 PCB"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "99F20F40",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (970100684) (43-406 PCB)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:99F20F40",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "970100684, 43-406 PCB"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "ADE95C71",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (970100684) (FS005 PCB)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:ADE95C71",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "970100684, FS005 PCB"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "CC56BCFE",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (970100684) (FS005 PCB)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CC56BCFE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "970100684, FS005 PCB"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "9C37D5A8",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (980334)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9C37D5A8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "980334"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "FD883527",
+        "no_intro_name": "Fengyun - Traitor Legend (China) (980334)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FD883527",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "0ac7298e-28ca-51cc-80e8-179f4e8fc735",
+      "release_year": null,
+      "title": "Fengyun: Traitor Legend",
+      "variation": "980334"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Ferrari%20%28Japan%29%20%28En%29.png",
@@ -76144,6 +77942,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "731EF554",
+        "no_intro_name": "Firework Thrower Kantaro's 53 Stations of the Toukaido (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:731EF554",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b819993-83bd-58a6-ab1c-018cda6d5f59",
+      "release_year": null,
+      "title": "Firework Thrower Kantaro's 53 Stations of the Toukaido",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "7946FE78",
+        "no_intro_name": "Firework Thrower Kantaro's 53 Stations of the Toukaido (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7946FE78",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b819993-83bd-58a6-ab1c-018cda6d5f59",
+      "release_year": null,
+      "title": "Firework Thrower Kantaro's 53 Stations of the Toukaido",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Fisher-Price%20-%20Firehouse%20Rescue%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -76412,6 +78262,162 @@
       "release_year": 1990,
       "title": "Fisher-Price: Perfect Fit",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "43C29F67",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Easy Version) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:43C29F67",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Easy Version, Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5D5B2135",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Easy Version) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:5D5B2135",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Easy Version, Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "22C9B1D2",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:22C9B1D2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3C500F80",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3C500F80",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "602A3955",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Very Easy Version) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:602A3955",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Very Easy Version, Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7EB38707",
+        "no_intro_name": "Fisraduth - Castle of Tyramis (Japan) (Very Easy Version) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7EB38707",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "56244abe-c90a-5b5f-a446-a0047c5e3fea",
+      "release_year": null,
+      "title": "Fisraduth: Castle of Tyramis",
+      "variation": "Very Easy Version, Family BASIC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Fist%20of%20the%20North%20Star%20%28USA%29.png",
@@ -76688,6 +78694,64 @@
       "release_year": 1988,
       "title": "Fleet Commander",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CDFB69E4",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Flies (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CDFB69E4",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f1466f50-4c9b-590c-a2f4-c1eb328053c7",
+      "release_year": null,
+      "title": "Flies",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D362D7B6",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Flies (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D362D7B6",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f1466f50-4c9b-590c-a2f4-c1eb328053c7",
+      "release_year": null,
+      "title": "Flies",
+      "variation": "Family BASIC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Flight%20of%20the%20Intruder%20%28USA%29.png",
@@ -77615,6 +79679,58 @@
       "related_items_group": "49cfd418-a1a0-5eee-8a14-cc9a0ed23a49",
       "release_year": 1990,
       "title": "Formula One: Built to Win",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "1861CB88",
+        "no_intro_name": "Fortuna (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:1861CB88",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "679d76ab-2cd5-53d9-9562-f620eb638df5",
+      "release_year": null,
+      "title": "Fortuna",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "4A8372A6",
+        "no_intro_name": "Fortuna (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4A8372A6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "679d76ab-2cd5-53d9-9562-f620eb638df5",
+      "release_year": null,
+      "title": "Fortuna",
       "variation": null
     },
     {
@@ -84928,6 +87044,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7A4839B0",
+        "no_intro_name": "Goal Goal! (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7A4839B0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "22544042-60e9-5069-98ac-cc8d5d115cbc",
+      "release_year": null,
+      "title": "Goal Goal!",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8B3E0133",
+        "no_intro_name": "Goal Goal! (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:8B3E0133",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "22544042-60e9-5069-98ac-cc8d5d115cbc",
+      "release_year": null,
+      "title": "Goal Goal!",
+      "variation": "Family BASIC"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Goal%21%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -90455,6 +92623,58 @@
       "related_items_group": "1655c67d-0296-55c9-b7ac-200828632448",
       "release_year": null,
       "title": "Hammerin' Harry",
+      "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0DE8C4D4",
+        "no_intro_name": "Hammerin' Harry 2 - Dan the Red Strikes Back (USA) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0DE8C4D4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "319788d8-402f-59c1-9a01-4aecb1a48d77",
+      "release_year": null,
+      "title": "Hammerin' Harry 2: Dan the Red Strikes Back",
+      "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "6F47AFC7",
+        "no_intro_name": "Hammerin' Harry 2 - Dan the Red Strikes Back (USA) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6F47AFC7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "319788d8-402f-59c1-9a01-4aecb1a48d77",
+      "release_year": null,
+      "title": "Hammerin' Harry 2: Dan the Red Strikes Back",
       "variation": "Retro-Bit"
     },
     {
@@ -97030,6 +99250,64 @@
       "related_items_group": "2872da48-4a40-5a47-81d9-eb2f7c0c8811",
       "release_year": null,
       "title": "Hudson Hawk",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "1A018A26",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Huge Insect (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:1A018A26",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "26ef58a6-e029-5204-a7a0-14b0e3813a71",
+      "release_year": null,
+      "title": "Huge Insect",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B596D2EA",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Huge Insect (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B596D2EA",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "26ef58a6-e029-5204-a7a0-14b0e3813a71",
+      "release_year": null,
+      "title": "Huge Insect",
       "variation": null
     },
     {
@@ -104699,6 +106977,110 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "3EA0D8A6",
+        "no_intro_name": "Jaws - Enhanced Edition (World) (Steam)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3EA0D8A6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "128b4227-fded-575f-917a-56a1174b4584",
+      "release_year": null,
+      "title": "Jaws: Enhanced Edition",
+      "variation": "Steam"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "41A6A9DE",
+        "no_intro_name": "Jaws - Enhanced Edition (World) (Steam)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:41A6A9DE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "128b4227-fded-575f-917a-56a1174b4584",
+      "release_year": null,
+      "title": "Jaws: Enhanced Edition",
+      "variation": "Steam"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "6BFA9A28",
+        "no_intro_name": "Jaws - Retro Edition (World) (Steam)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6BFA9A28",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "63051490-bf78-57ff-891d-78676948fdb2",
+      "release_year": null,
+      "title": "Jaws: Retro Edition",
+      "variation": "Steam"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "EE1BA917",
+        "no_intro_name": "Jaws - Retro Edition (World) (Steam)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:EE1BA917",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "63051490-bf78-57ff-891d-78676948fdb2",
+      "release_year": null,
+      "title": "Jaws: Retro Edition",
+      "variation": "Steam"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Jekyll%20Hakase%20no%20Houma%20ga%20Toki%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -107617,6 +109999,58 @@
       "related_items_group": "776ceec4-e262-5417-9860-8d9ad844a167",
       "release_year": 1993,
       "title": "Joy Mech Fight",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "3D2B8176",
+        "no_intro_name": "Ju Bao Pen (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3D2B8176",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "d1589c51-2dd3-5c5d-b473-d1e35ad70896",
+      "release_year": null,
+      "title": "Ju Bao Pen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "4CFF326E",
+        "no_intro_name": "Ju Bao Pen (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4CFF326E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "d1589c51-2dd3-5c5d-b473-d1e35ad70896",
+      "release_year": null,
+      "title": "Ju Bao Pen",
       "variation": null
     },
     {
@@ -116751,6 +119185,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "07EB2C12",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Kuai Da Chuanshuo - Street Fighter IV (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:07EB2C12",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "8357292c-65bc-55b7-899c-662a4aacf4d9",
+      "release_year": null,
+      "title": "Kuai Da Chuanshuo: Street Fighter IV",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "FABAAE8D",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Kuai Da Chuanshuo - Street Fighter IV (Taiwan) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FABAAE8D",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "8357292c-65bc-55b7-899c-662a4aacf4d9",
+      "release_year": null,
+      "title": "Kuai Da Chuanshuo: Street Fighter IV",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Kujaku%20Ou%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -120334,6 +122826,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "1CA9C322",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Liesha Zhuluoji - Blood of Jurassic (China) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:1CA9C322",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "e0b9a70e-9cd8-584d-803b-98aa1fc28c82",
+      "release_year": null,
+      "title": "Liesha Zhuluoji: Blood of Jurassic",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B98FCD1F",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Liesha Zhuluoji - Blood of Jurassic (China) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B98FCD1F",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "e0b9a70e-9cd8-584d-803b-98aa1fc28c82",
+      "release_year": null,
+      "title": "Liesha Zhuluoji: Blood of Jurassic",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Life%20Force%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -120925,6 +123475,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "14785D9C",
+        "no_intro_name": "Linus Spacehead (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:14785D9C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6f200875-59fb-5bdb-a1ad-d8fe72c58528",
+      "release_year": null,
+      "title": "Linus Spacehead",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "9CA8EEC5",
+        "no_intro_name": "Linus Spacehead (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9CA8EEC5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6f200875-59fb-5bdb-a1ad-d8fe72c58528",
+      "release_year": null,
+      "title": "Linus Spacehead",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Linus%20Spacehead%27s%20Cosmic%20Crusade%20%28USA%29%20%28En%2CFr%2CDe%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -121098,6 +123700,58 @@
       "release_year": null,
       "title": "Linzexu Jinyan",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "08529D4A",
+        "no_intro_name": "Little Lancelot (USA) (Piko Interactive)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:08529D4A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "29cb51d9-3afd-5d35-a52b-fd8ece60b174",
+      "release_year": null,
+      "title": "Little Lancelot",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F4CB56CC",
+        "no_intro_name": "Little Lancelot (USA) (Piko Interactive)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F4CB56CC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "29cb51d9-3afd-5d35-a52b-fd8ece60b174",
+      "release_year": null,
+      "title": "Little Lancelot",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Little%20League%20Baseball%20-%20Championship%20Series%20%28USA%29.png",
@@ -124828,6 +127482,58 @@
       "release_year": 1991,
       "title": "Magic Darts",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "5EB9E116",
+        "no_intro_name": "Magic Giral (Meinu Quan) (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:5EB9E116",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "11c67d9b-cb28-55a4-8a3d-e2eadfdd79fa",
+      "release_year": null,
+      "title": "Magic Giral",
+      "variation": "Meinu Quan"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "A39A6D10",
+        "no_intro_name": "Magic Giral (Meinu Quan) (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A39A6D10",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "11c67d9b-cb28-55a4-8a3d-e2eadfdd79fa",
+      "release_year": null,
+      "title": "Magic Giral",
+      "variation": "Meinu Quan"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Magic%20Jewelry%20%28Taiwan%29%20%28En%29.png",
@@ -135208,6 +137914,116 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C53FB798",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Metal Arms (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C53FB798",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8eb1b579-043c-55e7-94cf-238f7efedb49",
+      "release_year": null,
+      "title": "Metal Arms",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DBA609CA",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Metal Arms (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:DBA609CA",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8eb1b579-043c-55e7-94cf-238f7efedb49",
+      "release_year": null,
+      "title": "Metal Arms",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4FDC206F",
+        "no_intro_name": "Metal Arms (Japan) (Family BASIC) (Ending Credits Program)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4FDC206F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8eb1b579-043c-55e7-94cf-238f7efedb49",
+      "release_year": null,
+      "title": "Metal Arms",
+      "variation": "Family BASIC, Ending Credits Program"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "51459E3D",
+        "no_intro_name": "Metal Arms (Japan) (Family BASIC) (Ending Credits Program)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:51459E3D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8eb1b579-043c-55e7-94cf-238f7efedb49",
+      "release_year": null,
+      "title": "Metal Arms",
+      "variation": "Family BASIC, Ending Credits Program"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Metal%20Fighter%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -136370,6 +139186,58 @@
       "release_year": 1991,
       "title": "MetalMech: Man & Machine",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "3B41EC7E",
+        "no_intro_name": "MetalMech - Man & Machine (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3B41EC7E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d6ad8090-8809-590f-83b6-d4935a5b01ad",
+      "release_year": null,
+      "title": "MetalMech: Man & Machine",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C7D827F8",
+        "no_intro_name": "MetalMech - Man & Machine (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C7D827F8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d6ad8090-8809-590f-83b6-d4935a5b01ad",
+      "release_year": null,
+      "title": "MetalMech: Man & Machine",
+      "variation": "Evercade"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Metro-Cross%20%28Japan%29.png",
@@ -143865,6 +146733,110 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "00FC6BE5",
+        "no_intro_name": "Moshen Fashi - Demogorgon Monk (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:00FC6BE5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "8d20b1c7-34e3-55a6-957a-57cfc835ec0b",
+      "release_year": null,
+      "title": "Moshen Fashi: Demogorgon Monk",
+      "variation": "FS005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "3532A114",
+        "no_intro_name": "Moshen Fashi - Demogorgon Monk (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3532A114",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "8d20b1c7-34e3-55a6-957a-57cfc835ec0b",
+      "release_year": null,
+      "title": "Moshen Fashi: Demogorgon Monk",
+      "variation": "FS005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "0417F918",
+        "no_intro_name": "Moshen Fashi - Demogorgon Monk (China) (TKROM)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0417F918",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "8d20b1c7-34e3-55a6-957a-57cfc835ec0b",
+      "release_year": null,
+      "title": "Moshen Fashi: Demogorgon Monk",
+      "variation": "TKROM"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "21444EDA",
+        "no_intro_name": "Moshen Fashi - Demogorgon Monk (China) (TKROM)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:21444EDA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "8d20b1c7-34e3-55a6-957a-57cfc835ec0b",
+      "release_year": null,
+      "title": "Moshen Fashi: Demogorgon Monk",
+      "variation": "TKROM"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mother%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -144488,6 +147460,110 @@
       "release_year": null,
       "title": "Mouryou Senki Madara",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "4852B8F7",
+        "no_intro_name": "Moyu Yingxiong Chuan - Hero on Devil Lands (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4852B8F7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "102eb619-02e7-565f-aca1-40b630563039",
+      "release_year": null,
+      "title": "Moyu Yingxiong Chuan: Hero on Devil Lands",
+      "variation": "FS005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "7D9C7206",
+        "no_intro_name": "Moyu Yingxiong Chuan - Hero on Devil Lands (China) (FS005)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7D9C7206",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "102eb619-02e7-565f-aca1-40b630563039",
+      "release_year": null,
+      "title": "Moyu Yingxiong Chuan: Hero on Devil Lands",
+      "variation": "FS005"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "D82AE4A7",
+        "no_intro_name": "Moyu Yingxiong Chuan - Hero on Devil Lands (China) (TKROM)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D82AE4A7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "102eb619-02e7-565f-aca1-40b630563039",
+      "release_year": null,
+      "title": "Moyu Yingxiong Chuan: Hero on Devil Lands",
+      "variation": "TKROM"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "FD795365",
+        "no_intro_name": "Moyu Yingxiong Chuan - Hero on Devil Lands (China) (TKROM)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FD795365",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "102eb619-02e7-565f-aca1-40b630563039",
+      "release_year": null,
+      "title": "Moyu Yingxiong Chuan: Hero on Devil Lands",
+      "variation": "TKROM"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mr.%20Gimmick%20%28Europe%29.png",
@@ -149580,6 +152656,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "86B8C3FF",
+        "no_intro_name": "Ninja JaJaMaru's Big Adventure (USA) (Retro-Bit Generations)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:86B8C3FF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a9be8adf-1779-5d51-b0ac-7e471f4d951c",
+      "release_year": null,
+      "title": "Ninja JaJaMaru's Big Adventure",
+      "variation": "Retro-Bit Generations"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "956D9F8D",
+        "no_intro_name": "Ninja JaJaMaru's Big Adventure (USA) (Retro-Bit Generations)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:956D9F8D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a9be8adf-1779-5d51-b0ac-7e471f4d951c",
+      "release_year": null,
+      "title": "Ninja JaJaMaru's Big Adventure",
+      "variation": "Retro-Bit Generations"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Ninja%20Jajamaru-kun%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -152826,6 +155954,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "CE4CA9A6",
+        "no_intro_name": "Obuchayushchiy Kartridzh (Russia) (Subor Keyboard)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:CE4CA9A6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "bb1d01ce-8339-5eb4-be90-ead96b226b56",
+      "release_year": null,
+      "title": "Obuchayushchiy Kartridzh",
+      "variation": "Subor Keyboard"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "D4807FFE",
+        "no_intro_name": "Obuchayushchiy Kartridzh (Russia) (Subor Keyboard)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D4807FFE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "bb1d01ce-8339-5eb4-be90-ead96b226b56",
+      "release_year": null,
+      "title": "Obuchayushchiy Kartridzh",
+      "variation": "Subor Keyboard"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Oeka%20Kids%20-%20Anpanman%20no%20Hiragana%20Daisuki%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -153968,6 +157148,64 @@
       "release_year": null,
       "title": "Orb-3D",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "E02A9D2F",
+        "languages": [
+          "Ar"
+        ],
+        "no_intro_name": "Os Cavaleiros do Zodiaco (Asia) (Ar) (Extract)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E02A9D2F",
+      "images": [],
+      "language": "Ar",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "852f0c2e-7998-55e4-9e18-4d7828ee65c1",
+      "release_year": null,
+      "title": "Os Cavaleiros do Zodiaco",
+      "variation": "Extract"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "E7B7859A",
+        "languages": [
+          "Ar"
+        ],
+        "no_intro_name": "Os Cavaleiros do Zodiaco (Asia) (Ar) (Extract)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E7B7859A",
+      "images": [],
+      "language": "Ar",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "852f0c2e-7998-55e4-9e18-4d7828ee65c1",
+      "release_year": null,
+      "title": "Os Cavaleiros do Zodiaco",
+      "variation": "Extract"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Osomatsu-kun%20-%20Back%20to%20the%20Me%20no%20Deppa%20no%20Maki%20%28Japan%29.png",
@@ -157474,6 +160712,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "3AF8B154",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Panda Baby (China) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3AF8B154",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "9ce87028-ed83-5dd5-b37f-e0c57553e238",
+      "release_year": null,
+      "title": "Panda Baby",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "64F19E5C",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Panda Baby (China) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:64F19E5C",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "9ce87028-ed83-5dd5-b37f-e0c57553e238",
+      "release_year": null,
+      "title": "Panda Baby",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Panic%20Restaurant%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -159058,6 +162354,64 @@
       "release_year": null,
       "title": "Pegasus Quattro Adventure",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C92523C7",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pen Pen (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C92523C7",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4c1b9658-a02a-52ad-9a6b-8e53dc2263dd",
+      "release_year": null,
+      "title": "Pen Pen",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D7BC9D95",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pen Pen (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D7BC9D95",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4c1b9658-a02a-52ad-9a6b-8e53dc2263dd",
+      "release_year": null,
+      "title": "Pen Pen",
+      "variation": "Family BASIC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Penguin-kun%20Wars%20%28Japan%29.png",
@@ -161749,6 +165103,58 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6BD2F1D0",
+        "no_intro_name": "Playbox BASIC (Japan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6BD2F1D0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fa6764bb-aaab-5ae2-a56c-558ad99eaefe",
+      "release_year": null,
+      "title": "Playbox BASIC",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "ACB8FE86",
+        "no_intro_name": "Playbox BASIC (Japan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:ACB8FE86",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fa6764bb-aaab-5ae2-a56c-558ad99eaefe",
+      "release_year": null,
+      "title": "Playbox BASIC",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Pocket%20Zaurus%20-%20Juu%20Ouken%20no%20Nazo%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -161835,6 +165241,117 @@
       "related_items_group": "d80cdc08-3cc6-5aee-9d82-f187e426c793",
       "release_year": 1987,
       "title": "Pocket Zaurus: Juu Ouken no Nazo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "17CD3D85",
+        "no_intro_name": "Poke Block (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:17CD3D85",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "a7cac4d6-a1a8-5db2-8d63-4082566e7f27",
+      "release_year": null,
+      "title": "Poke Block",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "188006EE",
+        "no_intro_name": "Poke Block (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:188006EE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "a7cac4d6-a1a8-5db2-8d63-4082566e7f27",
+      "release_year": null,
+      "title": "Poke Block",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2B06B2A2",
+        "genre": "Gambling",
+        "languages": [
+          "Ja"
+        ],
+        "no_intro_name": "Poker (Taiwan) (Ja)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Panesian",
+      "external_id": "nointro:nes:2B06B2A2",
+      "images": [],
+      "language": "Ja",
+      "publisher": "Hacker International",
+      "region": "TW",
+      "related_items_group": "30537403-ba3e-5f71-a78b-adf189de4876",
+      "release_year": null,
+      "title": "Poker",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B790864C",
+        "languages": [
+          "Ja"
+        ],
+        "no_intro_name": "Poker (Taiwan) (Ja)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B790864C",
+      "images": [],
+      "language": "Ja",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "30537403-ba3e-5f71-a78b-adf189de4876",
+      "release_year": null,
+      "title": "Poker",
       "variation": null
     },
     {
@@ -162483,6 +166000,110 @@
       "related_items_group": "2876e4cd-a318-504e-b43e-810dfb4d4f5d",
       "release_year": null,
       "title": "Pokey",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "B98D39C6",
+        "no_intro_name": "Pole Tchudes (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B98D39C6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "87d6c155-2c41-5624-a15d-1ea729447827",
+      "release_year": null,
+      "title": "Pole Tchudes",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "EB6F80E8",
+        "no_intro_name": "Pole Tchudes (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:EB6F80E8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "87d6c155-2c41-5624-a15d-1ea729447827",
+      "release_year": null,
+      "title": "Pole Tchudes",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "A811E101",
+        "no_intro_name": "Pole Tchudes 2 (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A811E101",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "8020e582-3087-521d-833e-177b62f4f810",
+      "release_year": null,
+      "title": "Pole Tchudes 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "FAF3582F",
+        "no_intro_name": "Pole Tchudes 2 (Russia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FAF3582F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "8020e582-3087-521d-833e-177b62f4f810",
+      "release_year": null,
+      "title": "Pole Tchudes 2",
       "variation": null
     },
     {
@@ -168029,6 +171650,162 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0E154DDD",
+        "no_intro_name": "Quattro Adventure (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0E154DDD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "8208aee8-2e02-5145-b684-6f1f32a3996f",
+      "release_year": null,
+      "title": "Quattro Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "6C040686",
+        "no_intro_name": "Quattro Adventure (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6C040686",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "8208aee8-2e02-5145-b684-6f1f32a3996f",
+      "release_year": null,
+      "title": "Quattro Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8F054C13",
+        "no_intro_name": "Quattro Arcade (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:8F054C13",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "e9f98f21-6254-5d48-af58-4d4b22d26d90",
+      "release_year": null,
+      "title": "Quattro Arcade",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "ED140748",
+        "no_intro_name": "Quattro Arcade (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:ED140748",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "e9f98f21-6254-5d48-af58-4d4b22d26d90",
+      "release_year": null,
+      "title": "Quattro Arcade",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "50213E36",
+        "no_intro_name": "Quattro Sports (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:50213E36",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "83d47e0b-d981-539d-ae36-dcb33372b1b7",
+      "release_year": null,
+      "title": "Quattro Sports",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "62EF6C79",
+        "no_intro_name": "Quattro Sports (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:62EF6C79",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "83d47e0b-d981-539d-ae36-dcb33372b1b7",
+      "release_year": null,
+      "title": "Quattro Sports",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Quinty%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -172865,6 +176642,118 @@
       "variation": "Red Art Games"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "2DA93111",
+        "no_intro_name": "River City Basketball - Let's Go Dunk Heroes! (USA, Europe) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:2DA93111",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "f56939fd-eb72-5873-9940-83979ead2481",
+      "release_year": null,
+      "title": "River City Basketball: Let's Go Dunk Heroes!",
+      "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "A71086E5",
+        "no_intro_name": "River City Basketball - Let's Go Dunk Heroes! (USA, Europe) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A71086E5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "f56939fd-eb72-5873-9940-83979ead2481",
+      "release_year": null,
+      "title": "River City Basketball: Let's Go Dunk Heroes!",
+      "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "29458C23",
+        "no_intro_name": "River City Fighting Legend (USA, Europe) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:29458C23",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "a15ba4a6-f54f-5a64-a5ed-a12d54d54cfb",
+      "release_year": null,
+      "title": "River City Fighting Legend",
+      "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "A3FC3BD7",
+        "no_intro_name": "River City Fighting Legend (USA, Europe) (Retro-Bit)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A3FC3BD7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "a15ba4a6-f54f-5a64-a5ed-a12d54d54cfb",
+      "release_year": null,
+      "title": "River City Fighting Legend",
+      "variation": "Retro-Bit"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/River%20City%20Ransom%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -176412,6 +180301,238 @@
       "release_year": 1993,
       "title": "Rockman 6: Shijou Saidai no Tatakai!!",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "18A2DDB1",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman III (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:18A2DDB1",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "05308a6c-3c1d-59f8-838c-4d1151877a57",
+      "release_year": null,
+      "title": "Rockman III",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "3D8B3DD8",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman III (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3D8B3DD8",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "05308a6c-3c1d-59f8-838c-4d1151877a57",
+      "release_year": null,
+      "title": "Rockman III",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "32997679",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman IV (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:32997679",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "cf5dd34f-fc1c-5095-acea-8b6b423ca5ed",
+      "release_year": null,
+      "title": "Rockman IV",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "50802E15",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman IV (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:50802E15",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "cf5dd34f-fc1c-5095-acea-8b6b423ca5ed",
+      "release_year": null,
+      "title": "Rockman IV",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "7BC878D8",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman V (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7BC878D8",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "411d444a-5108-5880-9ce3-a668bda642d9",
+      "release_year": null,
+      "title": "Rockman V",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F8850052",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman V (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F8850052",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "411d444a-5108-5880-9ce3-a668bda642d9",
+      "release_year": null,
+      "title": "Rockman V",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "A111BE6E",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman VI (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A111BE6E",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "580c44a0-4c9c-58ea-bbb0-acd87757ba81",
+      "release_year": null,
+      "title": "Rockman VI",
+      "variation": "Rockman 123"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "C308E602",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman VI (Taiwan) (En) (Rockman 123)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C308E602",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "580c44a0-4c9c-58ea-bbb0-acd87757ba81",
+      "release_year": null,
+      "title": "Rockman VI",
+      "variation": "Rockman 123"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Rodland%20%28Europe%29.png",
@@ -180841,6 +184962,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "05A2D92B",
+        "no_intro_name": "Sanguo Fengyun (China) (Jncota)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:05A2D92B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3c672320-5319-5333-8428-169471737612",
+      "release_year": null,
+      "title": "Sanguo Fengyun",
+      "variation": "Jncota"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B5D9A64E",
+        "no_intro_name": "Sanguo Fengyun (China) (Jncota)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B5D9A64E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3c672320-5319-5333-8428-169471737612",
+      "release_year": null,
+      "title": "Sanguo Fengyun",
+      "variation": "Jncota"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Sanguo%20Taoyuan%20Ji%20-%20The%20Story%20of%20Three%20Kingdoms%20%28China%29.png",
       "custom_fields": {
         "countries": [
@@ -181731,6 +185904,110 @@
       "release_year": null,
       "title": "Sanrio Cup: Pon Pon Volley",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "5ADAAECF",
+        "no_intro_name": "Sanshiliu Ji - The Thirty-Six Tricks (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:5ADAAECF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b46215fe-b59b-5e76-baaa-49d76528ccd6",
+      "release_year": null,
+      "title": "Sanshiliu Ji: The Thirty-Six Tricks",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "BE5852B6",
+        "no_intro_name": "Sanshiliu Ji - The Thirty-Six Tricks (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BE5852B6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b46215fe-b59b-5e76-baaa-49d76528ccd6",
+      "release_year": null,
+      "title": "Sanshiliu Ji: The Thirty-Six Tricks",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "63687A84",
+        "no_intro_name": "Sanshiliu Ji - The Thirty-Six Tricks (China) (970158)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:63687A84",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b46215fe-b59b-5e76-baaa-49d76528ccd6",
+      "release_year": null,
+      "title": "Sanshiliu Ji: The Thirty-Six Tricks",
+      "variation": "970158"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "87EA86FD",
+        "no_intro_name": "Sanshiliu Ji - The Thirty-Six Tricks (China) (970158)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:87EA86FD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b46215fe-b59b-5e76-baaa-49d76528ccd6",
+      "release_year": null,
+      "title": "Sanshiliu Ji: The Thirty-Six Tricks",
+      "variation": "970158"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Sansuu%201%20Nen%20-%20Keisan%20Game%20%28Japan%29.png",
@@ -186694,6 +190971,58 @@
       "related_items_group": "16d38e66-5fa1-5da1-a5d1-48e399509f41",
       "release_year": 1990,
       "title": "Shanghai II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "4504569E",
+        "no_intro_name": "Shanghai Tycoon (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4504569E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "bf77cbed-8d6d-5465-9673-b4b5fb979df5",
+      "release_year": null,
+      "title": "Shanghai Tycoon",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "DE41C747",
+        "no_intro_name": "Shanghai Tycoon (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:DE41C747",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "bf77cbed-8d6d-5465-9673-b4b5fb979df5",
+      "release_year": null,
+      "title": "Shanghai Tycoon",
       "variation": null
     },
     {
@@ -201370,6 +205699,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "624D53F3",
+        "no_intro_name": "Stunt Buggies (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:624D53F3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "89ad699c-74ff-53f4-a4e1-d0f900d1ade4",
+      "release_year": null,
+      "title": "Stunt Buggies",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "B830ABAB",
+        "no_intro_name": "Stunt Buggies (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B830ABAB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "89ad699c-74ff-53f4-a4e1-d0f900d1ade4",
+      "release_year": null,
+      "title": "Stunt Buggies",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Stunt%20Kids%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -202045,6 +206426,110 @@
       "release_year": 1990,
       "title": "Suikoden: Tenmei no Chikai",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "09740409",
+        "no_intro_name": "Suitang Yanyi (China) (970100587)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:09740409",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3e48e33e-7400-5a9a-9a36-0f248f2f59c8",
+      "release_year": null,
+      "title": "Suitang Yanyi",
+      "variation": "970100587"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "2C27B3CB",
+        "no_intro_name": "Suitang Yanyi (China) (970100587)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:2C27B3CB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3e48e33e-7400-5a9a-9a36-0f248f2f59c8",
+      "release_year": null,
+      "title": "Suitang Yanyi",
+      "variation": "970100587"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "0D2137CF",
+        "no_intro_name": "Suitang Yanyi (China) (980185)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0D2137CF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3e48e33e-7400-5a9a-9a36-0f248f2f59c8",
+      "release_year": null,
+      "title": "Suitang Yanyi",
+      "variation": "980185"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "38EFFD3E",
+        "no_intro_name": "Suitang Yanyi (China) (980185)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:38EFFD3E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "3e48e33e-7400-5a9a-9a36-0f248f2f59c8",
+      "release_year": null,
+      "title": "Suitang Yanyi",
+      "variation": "980185"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Sukeban%20Deka%20III%20%28Japan%29.png",
@@ -204663,6 +209148,116 @@
       "related_items_group": "05ff7e27-edb6-5875-81ce-dce50e546bb1",
       "release_year": null,
       "title": "Super Glove Ball",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2303B2EB",
+        "no_intro_name": "Super Gun (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:2303B2EB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "133a0c50-2c2c-5c05-ac7f-ccfc14217991",
+      "release_year": null,
+      "title": "Super Gun",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "3555DC26",
+        "no_intro_name": "Super Gun (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:3555DC26",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "133a0c50-2c2c-5c05-ac7f-ccfc14217991",
+      "release_year": null,
+      "title": "Super Gun",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "55B4E431",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Irmaos (Brazil) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:55B4E431",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "10defb65-fc7c-5b28-bfb5-a95ed02c50e2",
+      "release_year": null,
+      "title": "Super Irmaos",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "B8CB5186",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Irmaos (Brazil) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B8CB5186",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "10defb65-fc7c-5b28-bfb5-a95ed02c50e2",
+      "release_year": null,
+      "title": "Super Irmaos",
       "variation": null
     },
     {
@@ -208449,6 +213044,58 @@
       "release_year": null,
       "title": "Super Turrican",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "7ADB1C9F",
+        "no_intro_name": "Super TV Test Ver. 4.12 (Russia) (RT-04)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:7ADB1C9F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "26af57ff-b34c-5c2f-a0e8-a5e08e68c848",
+      "release_year": null,
+      "title": "Super TV Test Ver. 4.12",
+      "variation": "RT-04"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "9F48D524",
+        "no_intro_name": "Super TV Test Ver. 4.12 (Russia) (RT-04)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9F48D524",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "26af57ff-b34c-5c2f-a0e8-a5e08e68c848",
+      "release_year": null,
+      "title": "Super TV Test Ver. 4.12",
+      "variation": "RT-04"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Xevious%20-%20Gump%20no%20Nazo%20%28Japan%29.png",
@@ -218816,6 +223463,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "9C566685",
+        "no_intro_name": "Text Editor (Russia) (Subor Keyboard)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9C566685",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "f90da648-da76-5452-b5bc-f92e5e061651",
+      "release_year": null,
+      "title": "Text Editor",
+      "variation": "Subor Keyboard"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "B066111A",
+        "no_intro_name": "Text Editor (Russia) (Subor Keyboard)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B066111A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "f90da648-da76-5452-b5bc-f92e5e061651",
+      "release_year": null,
+      "title": "Text Editor",
+      "variation": "Subor Keyboard"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Addams%20Family%2C%20The%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -228084,6 +232783,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C679F431",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Spirit of Satan, The (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:C679F431",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "75abafb2-1673-5575-a6a3-211e600319f1",
+      "release_year": null,
+      "title": "The Spirit of Satan",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D8E04A63",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Spirit of Satan, The (Japan) (En) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D8E04A63",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "75abafb2-1673-5575-a6a3-211e600319f1",
+      "release_year": null,
+      "title": "The Spirit of Satan",
+      "variation": "Family BASIC"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Terminator%2C%20The%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -228264,6 +233021,110 @@
       "release_year": 1989,
       "title": "The Three Stooges",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "A204CEA3",
+        "no_intro_name": "Tower of Druaga, The (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A204CEA3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "2a0f7f31-9819-5035-b419-46a2ba294c06",
+      "release_year": null,
+      "title": "The Tower of Druaga",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "D86E1AE3",
+        "no_intro_name": "Tower of Druaga, The (World) (Evercade)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:D86E1AE3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "2a0f7f31-9819-5035-b419-46a2ba294c06",
+      "release_year": null,
+      "title": "The Tower of Druaga",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8AAD5CBC",
+        "no_intro_name": "Tragedy of Ryohyukan, The (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:8AAD5CBC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "27253341-211a-53bd-8d8a-234cb6743bc1",
+      "release_year": null,
+      "title": "The Tragedy of Ryohyukan",
+      "variation": "Family BASIC"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9434E2EE",
+        "no_intro_name": "Tragedy of Ryohyukan, The (Japan) (Family BASIC)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9434E2EE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "27253341-211a-53bd-8d8a-234cb6743bc1",
+      "release_year": null,
+      "title": "The Tragedy of Ryohyukan",
+      "variation": "Family BASIC"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Triathlon%2C%20The%20%28Japan%29%20%28En%29.png",
@@ -229782,6 +234643,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0214C000",
+        "no_intro_name": "Thunderbolt Fighting Plane (World) (QUByte Classics)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0214C000",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5d2a0dfe-99ab-5627-a9ce-5e74eb1c1686",
+      "release_year": null,
+      "title": "Thunderbolt Fighting Plane",
+      "variation": "QUByte Classics"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "76F2A709",
+        "no_intro_name": "Thunderbolt Fighting Plane (World) (QUByte Classics)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:nes:76F2A709",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5d2a0dfe-99ab-5627-a9ce-5e74eb1c1686",
+      "release_year": null,
+      "title": "Thunderbolt Fighting Plane",
+      "variation": "QUByte Classics"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Thundercade%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -229869,6 +234782,110 @@
       "related_items_group": "cf72aa06-4a5b-582a-a03d-322f8003461c",
       "release_year": 1989,
       "title": "Thundercade",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "1776DE42",
+        "no_intro_name": "Tiancai Xiaozi (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:1776DE42",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2ec1e224-4253-59c4-b1d8-9eaa1303ba26",
+      "release_year": null,
+      "title": "Tiancai Xiaozi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "497FF14A",
+        "no_intro_name": "Tiancai Xiaozi (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:497FF14A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2ec1e224-4253-59c4-b1d8-9eaa1303ba26",
+      "release_year": null,
+      "title": "Tiancai Xiaozi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "A4762B7A",
+        "no_intro_name": "Tianwang Xiangmo Zhuan (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A4762B7A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "04f3df68-1f07-568e-9b8b-77c477683e2a",
+      "release_year": null,
+      "title": "Tianwang Xiangmo Zhuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "FA7F0472",
+        "no_intro_name": "Tianwang Xiangmo Zhuan (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FA7F0472",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "04f3df68-1f07-568e-9b8b-77c477683e2a",
+      "release_year": null,
+      "title": "Tianwang Xiangmo Zhuan",
       "variation": null
     },
     {
@@ -235980,6 +240997,58 @@
       "related_items_group": "b93dc84b-99b7-59fc-81fd-2252f2d34a31",
       "release_year": null,
       "title": "Track & Field in Barcelona",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "59E50E49",
+        "no_intro_name": "Treasure Island Dizzy (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:59E50E49",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0a15d5f6-034d-5b43-8627-4d67b33e4e13",
+      "release_year": null,
+      "title": "Treasure Island Dizzy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "FCD160A9",
+        "no_intro_name": "Treasure Island Dizzy (World)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:FCD160A9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0a15d5f6-034d-5b43-8627-4d67b33e4e13",
+      "release_year": null,
+      "title": "Treasure Island Dizzy",
       "variation": null
     },
     {
@@ -242705,6 +247774,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "433976D0",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Wait and See! (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:433976D0",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "2626d1a8-9414-57b6-a289-f2cfa8e41722",
+      "release_year": null,
+      "title": "Wait and See!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "BC7364BB",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Wait and See! (Asia) (En)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BC7364BB",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "2626d1a8-9414-57b6-a289-f2cfa8e41722",
+      "release_year": null,
+      "title": "Wait and See!",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Waixing%20Zhanshi%20%28China%29.png",
       "custom_fields": {
         "countries": [
@@ -242778,6 +247905,58 @@
       "related_items_group": "36c57948-2baa-58cc-b82f-1231b1207139",
       "release_year": null,
       "title": "Waixing Zhanshi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "2E84F3BE",
+        "no_intro_name": "Waixing Zhanshi 2 (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:2E84F3BE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "936965fd-e453-51f6-b17c-4c99ec53f26a",
+      "release_year": null,
+      "title": "Waixing Zhanshi 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "DCAFEAA8",
+        "no_intro_name": "Waixing Zhanshi 2 (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:DCAFEAA8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "936965fd-e453-51f6-b17c-4c99ec53f26a",
+      "release_year": null,
+      "title": "Waixing Zhanshi 2",
       "variation": null
     },
     {
@@ -242868,6 +248047,110 @@
       "related_items_group": "0558865e-bf87-5f1f-8c93-2c5634b69149",
       "release_year": 1990,
       "title": "Wall Street Kid",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0184EC77",
+        "no_intro_name": "Wally Bear and the No! Gang (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:0184EC77",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3b3076d5-060d-5eef-9105-807562d5be31",
+      "release_year": null,
+      "title": "Wally Bear and the No! Gang",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "81ECDA0D",
+        "no_intro_name": "Wally Bear and the No! Gang (USA)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:81ECDA0D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3b3076d5-060d-5eef-9105-807562d5be31",
+      "release_year": null,
+      "title": "Wally Bear and the No! Gang",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "131BFB2A",
+        "no_intro_name": "Wangpai Haizhan (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:131BFB2A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2c24339b-4142-52e3-ab76-94f86cba66ad",
+      "release_year": null,
+      "title": "Wangpai Haizhan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "8A359BF3",
+        "no_intro_name": "Wangpai Haizhan (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:8A359BF3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "2c24339b-4142-52e3-ab76-94f86cba66ad",
+      "release_year": null,
+      "title": "Wangpai Haizhan",
       "variation": null
     },
     {
@@ -247504,6 +252787,74 @@
       "variation": "Extract"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "34968C96",
+        "languages": [
+          "En",
+          "Fr",
+          "Es",
+          "Nl",
+          "Pt",
+          "Pl"
+        ],
+        "no_intro_name": "Wonderland Dizzy (World) (En,Fr,Es,Nl,Pt,Pl)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:34968C96",
+      "images": [],
+      "language": "En,Fr,Es,Nl,Pt,Pl",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f1cbf12e-789d-5d82-9d22-9728bb41e567",
+      "release_year": null,
+      "title": "Wonderland Dizzy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "4F74E236",
+        "languages": [
+          "En",
+          "Fr",
+          "Es",
+          "Nl",
+          "Pt",
+          "Pl"
+        ],
+        "no_intro_name": "Wonderland Dizzy (World) (En,Fr,Es,Nl,Pt,Pl)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4F74E236",
+      "images": [],
+      "language": "En,Fr,Es,Nl,Pt,Pl",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f1cbf12e-789d-5d82-9d22-9728bb41e567",
+      "release_year": null,
+      "title": "Wonderland Dizzy",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Woody%20Poko%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -250558,6 +255909,58 @@
       "variation": "TKROM"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "2CF5DB05",
+        "no_intro_name": "Xiao Boshi Jiaoyu Ruanjian Xilie - Zhili Xiao Zhuangyuan (Asia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:2CF5DB05",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "66caf887-6d57-5cca-9262-0b3b474d60a2",
+      "release_year": null,
+      "title": "Xiao Boshi Jiaoyu Ruanjian Xilie: Zhili Xiao Zhuangyuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "F828E645",
+        "no_intro_name": "Xiao Boshi Jiaoyu Ruanjian Xilie - Zhili Xiao Zhuangyuan (Asia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F828E645",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "66caf887-6d57-5cca-9262-0b3b474d60a2",
+      "release_year": null,
+      "title": "Xiao Boshi Jiaoyu Ruanjian Xilie: Zhili Xiao Zhuangyuan",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Xiao%20Mali%20%28Taiwan%29%20%28En%29%20%28C_E%29.png",
       "custom_fields": {
         "countries": [
@@ -250804,6 +256207,214 @@
       "variation": "Nei-Hu"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "538ED9B8",
+        "no_intro_name": "Xiao Zhuangyuan (A1.0 Ban) (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:538ED9B8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "c7478205-cbb3-5ff4-8844-080b10aa575d",
+      "release_year": null,
+      "title": "Xiao Zhuangyuan",
+      "variation": "A1.0 Ban"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "B7C3DA0F",
+        "no_intro_name": "Xiao Zhuangyuan (A1.0 Ban) (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:B7C3DA0F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "c7478205-cbb3-5ff4-8844-080b10aa575d",
+      "release_year": null,
+      "title": "Xiao Zhuangyuan",
+      "variation": "A1.0 Ban"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "58CDCC17",
+        "no_intro_name": "Xiao Zhuangyuan Shuxue 7-in-1 (B1.0 Ban) (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:58CDCC17",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "040e717f-e9fc-5058-80dd-a303e3d42a21",
+      "release_year": null,
+      "title": "Xiao Zhuangyuan Shuxue 7-in-1",
+      "variation": "B1.0 Ban"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "BC80CFA0",
+        "no_intro_name": "Xiao Zhuangyuan Shuxue 7-in-1 (B1.0 Ban) (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BC80CFA0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "040e717f-e9fc-5058-80dd-a303e3d42a21",
+      "release_year": null,
+      "title": "Xiao Zhuangyuan Shuxue 7-in-1",
+      "variation": "B1.0 Ban"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "076DE238",
+        "no_intro_name": "Xiaobawang Zhongyingwan Diannao Xuexiji III - Yujiao Yule (Asia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:076DE238",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "b24f9b42-a883-5e05-b3b3-38da202a2f5d",
+      "release_year": null,
+      "title": "Xiaobawang Zhongyingwan Diannao Xuexiji III: Yujiao Yule",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Asia"
+        ],
+        "crc32": "18E6429F",
+        "no_intro_name": "Xiaobawang Zhongyingwan Diannao Xuexiji III - Yujiao Yule (Asia)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:18E6429F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "b24f9b42-a883-5e05-b3b3-38da202a2f5d",
+      "release_year": null,
+      "title": "Xiaobawang Zhongyingwan Diannao Xuexiji III: Yujiao Yule",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "AB065B83",
+        "no_intro_name": "Xiaoxuesheng Shuxue CAI (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:AB065B83",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "e5edb106-8bd8-5e9b-89bf-1eba404884f5",
+      "release_year": null,
+      "title": "Xiaoxuesheng Shuxue CAI",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "E434B759",
+        "no_intro_name": "Xiaoxuesheng Shuxue CAI (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E434B759",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "e5edb106-8bd8-5e9b-89bf-1eba404884f5",
+      "release_year": null,
+      "title": "Xiaoxuesheng Shuxue CAI",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Xing%20Zhan%20Qingyuan%20%28China%29.png",
       "custom_fields": {
         "countries": [
@@ -251030,6 +256641,58 @@
       "related_items_group": "e00bf7cf-2cf7-5a7f-822c-d0759e5e2122",
       "release_year": null,
       "title": "Xingji Zhengba",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "BA433EBB",
+        "no_intro_name": "Xitian Qujing II - Journey to the West (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:BA433EBB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b7330dac-28f7-53b6-856d-4a4d427a61e0",
+      "release_year": null,
+      "title": "Xitian Qujing II: Journey to the West",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "E44A11B3",
+        "no_intro_name": "Xitian Qujing II - Journey to the West (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:E44A11B3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "b7330dac-28f7-53b6-856d-4a4d427a61e0",
+      "release_year": null,
+      "title": "Xitian Qujing II: Journey to the West",
       "variation": null
     },
     {
@@ -251363,6 +257026,110 @@
       "release_year": null,
       "title": "Yami no Shigotonin Kage",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "4E55149D",
+        "no_intro_name": "Yang Jia Jiang - Yang's Troops (China) (970100588)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:4E55149D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "43ceadc4-efe2-50c5-be0c-5c5720a03c25",
+      "release_year": null,
+      "title": "Yang Jia Jiang: Yang's Troops",
+      "variation": "970100588"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "6B06A35F",
+        "no_intro_name": "Yang Jia Jiang - Yang's Troops (China) (970100588)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:6B06A35F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "43ceadc4-efe2-50c5-be0c-5c5720a03c25",
+      "release_year": null,
+      "title": "Yang Jia Jiang: Yang's Troops",
+      "variation": "970100588"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "91AD9920",
+        "no_intro_name": "Yang Jia Jiang - Yang's Troops (China) (980186)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:91AD9920",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "43ceadc4-efe2-50c5-be0c-5c5720a03c25",
+      "release_year": null,
+      "title": "Yang Jia Jiang: Yang's Troops",
+      "variation": "980186"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "A46353D1",
+        "no_intro_name": "Yang Jia Jiang - Yang's Troops (China) (980186)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:A46353D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "43ceadc4-efe2-50c5-be0c-5c5720a03c25",
+      "release_year": null,
+      "title": "Yang Jia Jiang: Yang's Troops",
+      "variation": "980186"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Yasuda%20Fire%20_%20Marine%20-%20Safety%20Rally%20%28Japan%29%20%28Not%20For%20Resale%29.png",
@@ -252755,6 +258522,58 @@
       "related_items_group": "59d319dc-d2c7-5025-9ed0-05f1bd578c50",
       "release_year": null,
       "title": "Youkai Douchuuki",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "AF257EE3",
+        "no_intro_name": "Youling Xingdong - Shock (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:AF257EE3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "46c5dc83-f2e7-53f6-b869-d4fce208e812",
+      "release_year": null,
+      "title": "Youling Xingdong: Shock",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "F12C51EB",
+        "no_intro_name": "Youling Xingdong - Shock (China)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:F12C51EB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "46c5dc83-f2e7-53f6-b869-d4fce208e812",
+      "release_year": null,
+      "title": "Youling Xingdong: Shock",
       "variation": null
     },
     {
@@ -254562,6 +260381,58 @@
       "related_items_group": "bb4cdac0-967a-5424-a32c-3ff96c14487a",
       "release_year": null,
       "title": "Zhen Jia Hou Wang",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "037006F7",
+        "no_intro_name": "Zhongguo Daheng - Maixiang Da Fuweng Zhi Lu (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:037006F7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "92a5221e-92dd-5f35-a75f-64eefcced966",
+      "release_year": null,
+      "title": "Zhongguo Daheng: Maixiang Da Fuweng Zhi Lu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "9B9D2DD2",
+        "no_intro_name": "Zhongguo Daheng - Maixiang Da Fuweng Zhi Lu (Taiwan)",
+        "platform": "NES / Famicom",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:nes:9B9D2DD2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "92a5221e-92dd-5f35-a75f-64eefcced966",
+      "release_year": null,
+      "title": "Zhongguo Daheng: Maixiang Da Fuweng Zhi Lu",
       "variation": null
     },
     {

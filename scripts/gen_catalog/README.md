@@ -43,8 +43,8 @@ sub-plataformas, marca, medio y plantilla de componentes.
   Imágenes de `libretro-thumbnails` (boxart > title > snap). `images[]` lista
   todos los tipos disponibles de la edición exacta (`box_front`, `title_screen`,
   `screenshot`); si no hay, los del mismo juego (`custom_fields.image_match =
-  same_game`). Se conservan sólo ítems con al menos una imagen
-  (`--keep-imageless` para lo contrario). Los listados de GitHub usan `gh auth token`
+  same_game`). Los ítems sin imagen se conservan (la app muestra un marcador y el
+  admin puede subir la foto); `--require-image` los descarta. Los listados de GitHub usan `gh auth token`
   o `GH_TOKEN`/`GITHUB_TOKEN` si existen (repos grandes como PS2 no entran en un
   árbol recursivo y se listan carpeta por carpeta).
 - **Redump multi-disco**: una entrada por edición; los `Disc N` van a
@@ -103,7 +103,7 @@ El script no se agenda solo: el job mensual lo registra quien lo orquesta.
 - libretro-database no publica metadatos (desarrollador, publisher, año, género) para
   los sistemas Redump: sólo `serial`. Quedan nulos, nunca inventados; el enriquecimiento
   con Wikipedia (opcional) no se hizo porque no es barato a esta escala.
-- Redump PS3/PSP/PS2 tienen muchos ítems sin imagen en libretro-thumbnails y se descartan.
+- Redump PS3/PSP/PS2 tienen muchos ítems sin imagen en libretro-thumbnails: se incluyen sin foto.
 - El importador del backend aún acepta sólo `schema_version "1.0"` y archivos ≤ 10 MB
   (`nes`, `nds`, `psx` y `ps2` los superan): hay que ampliarlo del lado de `backend/api`.
 

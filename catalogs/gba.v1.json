@@ -5135,6 +5135,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "107DE6B7",
+        "no_intro_name": "2004Mbit Competition (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:107DE6B7",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1baf93b-1ac1-56da-8651-e8828e864309",
+      "release_year": null,
+      "title": "2004Mbit Competition",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/2006%20FIFA%20World%20Cup%20-%20Germany%202006%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -6356,6 +6382,264 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "4304BD2D",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "It"
+        ],
+        "no_intro_name": "Action Replay (Europe) (En,Fr,De,It) (v3.3)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:4304BD2D",
+      "images": [],
+      "language": "En,Fr,De,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "7d409dd1-1074-5356-a551-b3c13adad82d",
+      "release_year": null,
+      "title": "Action Replay",
+      "variation": "v3.3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "18CE5322",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "It"
+        ],
+        "no_intro_name": "Action Replay GBX (Europe) (En,Fr,De,It)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:18CE5322",
+      "images": [],
+      "language": "En,Fr,De,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "45BB6F4E",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "It"
+        ],
+        "no_intro_name": "Action Replay GBX (Europe) (En,Fr,De,It)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:45BB6F4E",
+      "images": [],
+      "language": "En,Fr,De,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "5AD72359",
+        "no_intro_name": "Action Replay GBX (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5AD72359",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Italy"
+        ],
+        "crc32": "7DE61966",
+        "no_intro_name": "Action Replay GBX (Italy)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:7DE61966",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "D6260D4C",
+        "no_intro_name": "Action Replay GBX (Germany)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D6260D4C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "F1173773",
+        "no_intro_name": "Action Replay GBX (France)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F1173773",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "3DB7A213",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "It"
+        ],
+        "no_intro_name": "Action Replay GBX (Europe) (En,Fr,De,It) (v3.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:3DB7A213",
+      "images": [],
+      "language": "En,Fr,De,It",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "8c0a6ddb-778d-56c2-b21e-e0232354c62e",
+      "release_year": null,
+      "title": "Action Replay GBX",
+      "variation": "v3.1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "3FC75439",
+        "no_intro_name": "Action Replay MAX (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:3FC75439",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9c7f59b5-9572-5d1f-8337-46eb8cedea0a",
+      "release_year": null,
+      "title": "Action Replay MAX",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Activision%20Anthology%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -7051,6 +7335,66 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B47AC020",
+        "franchise": "Aero the Acro-Bat",
+        "genre": "Platform",
+        "no_intro_name": "Aero the Acro-Bat (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 5,
+        "release_year": 2002,
+        "serial": "AGB-AAOE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atomic Planet Entertainment",
+      "external_id": "nointro:gba:B47AC020",
+      "images": [],
+      "language": null,
+      "publisher": "Metro3D",
+      "region": "NA",
+      "related_items_group": "d22dd14c-5409-5c3a-8449-8df018748e24",
+      "release_year": 2002,
+      "title": "Aero the Acro-Bat",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "A7E98EBE",
+        "franchise": "Aero the Acro-Bat",
+        "genre": "Platform",
+        "no_intro_name": "Aero the Acro-Bat (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "AGB-AAOP-EUR",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atomic Planet Entertainment",
+      "external_id": "nointro:gba:A7E98EBE",
+      "images": [],
+      "language": null,
+      "publisher": "Metro3D",
+      "region": "PAL",
+      "related_items_group": "d22dd14c-5409-5c3a-8449-8df018748e24",
+      "release_year": null,
+      "title": "Aero the Acro-Bat",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Agassi%20Tennis%20Generation%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -7306,6 +7650,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "67D3361F",
+        "no_intro_name": "Agoria - Ode to Fate (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:67D3361F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e75d36bd-6cb5-5870-9cea-decf500f9934",
+      "release_year": null,
+      "title": "Agoria: Ode to Fate",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Aigle%20de%20Guerre%2C%20L%27%20%28France%29.png",
       "custom_fields": {
         "countries": [
@@ -7351,6 +7721,32 @@
       "release_year": 2002,
       "title": "Aigle de Guerre, L'",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "52DAC8C6",
+        "no_intro_name": "Airball (World) (v1.3)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:52DAC8C6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "181cacfa-f92d-5ef3-944a-3d598a77aa8e",
+      "release_year": null,
+      "title": "Airball",
+      "variation": "v1.3"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/AirForce%20Delta%20II%20%28Japan%29%20%28En%2CJa%2CFr%2CDe%29.png",
@@ -8966,6 +9362,66 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "1A1397DE",
+        "languages": [
+          "Fr"
+        ],
+        "no_intro_name": "Another World (World) (Fr) (v1.2)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:1A1397DE",
+      "images": [],
+      "language": "Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9fda7010-7a18-59f9-9108-b60bc4219cb3",
+      "release_year": null,
+      "title": "Another World",
+      "variation": "v1.2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "86C4F772",
+        "genre": "Action",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Another World (World) (En,Fr) (v2.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Magic Productions",
+      "external_id": "nointro:gba:86C4F772",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": "Foxysofts",
+      "region": "WORLD",
+      "related_items_group": "9fda7010-7a18-59f9-9108-b60bc4219cb3",
+      "release_year": null,
+      "title": "Another World",
+      "variation": "v2.1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Antz%20-%20Extreme%20Racing%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -10125,6 +10581,32 @@
       "related_items_group": "9326527b-9bef-50af-854b-1973f1bf2d8a",
       "release_year": null,
       "title": "Atomic Betty",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "FC610889",
+        "no_intro_name": "Atomix (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:FC610889",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "4c5289b5-79d6-52aa-83c8-12802a4cb30f",
+      "release_year": null,
+      "title": "Atomix",
       "variation": null
     },
     {
@@ -13618,6 +14100,32 @@
       "variation": "Rev 1"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "7F36D6F0",
+        "no_intro_name": "Battle Picross (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:7F36D6F0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "a2ad4862-3ae1-5ef1-923d-d39577304153",
+      "release_year": null,
+      "title": "Battle Picross",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Battle%20X%20Battle%20-%20Kyodai%20Gyo%20Densetsu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -13903,6 +14411,32 @@
       "related_items_group": "27caba4a-5bc9-55c1-bed2-9441162403da",
       "release_year": 2002,
       "title": "Beast Shooter: Mezase Beast King!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E514DE30",
+        "no_intro_name": "Bengt Swinger of Longarm (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:E514DE30",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f852372f-a720-5060-8433-cd98f0fcdeb3",
+      "release_year": null,
+      "title": "Bengt Swinger of Longarm",
       "variation": null
     },
     {
@@ -17246,6 +17780,32 @@
       "related_items_group": "a51d6e4c-531f-5a46-8099-592d723b4b49",
       "release_year": null,
       "title": "Boulder Dash EX",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "91344285",
+        "no_intro_name": "Bounty Hunter X (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:91344285",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "c15e474b-271a-5c87-abee-cec3cf217122",
+      "release_year": null,
+      "title": "Bounty Hunter X",
       "variation": null
     },
     {
@@ -20923,6 +21483,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "307F7D77",
+        "no_intro_name": "Castle Master (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:307F7D77",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "c445be49-f559-5b10-9580-9424bc6d746f",
+      "release_year": null,
+      "title": "Castle Master",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Castlevania%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -21655,6 +22241,32 @@
       "related_items_group": "8a73bb00-8fcc-5cf6-9ad1-3ba9155fb5e2",
       "release_year": null,
       "title": "Chaoji Maliou 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2C7AF7E8",
+        "no_intro_name": "Chaoji Maliou DX (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:2C7AF7E8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "f7851d6a-069f-5301-8132-1a0643b07752",
+      "release_year": null,
+      "title": "Chaoji Maliou DX",
       "variation": null
     },
     {
@@ -22499,6 +23111,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "586C4345",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Chip Advance (World) (En,Fr) (v2.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:586C4345",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "7ff34b0a-beae-5406-a870-f84c89a1699d",
+      "release_year": null,
+      "title": "Chip Advance",
+      "variation": "v2.1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Chobits%20for%20Game%20Boy%20Advance%20-%20Atashi%20Dake%20no%20Hito%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -22591,6 +23233,32 @@
       "related_items_group": "362c597f-f8b4-5814-919e-0c1785cc3619",
       "release_year": 2002,
       "title": "Chocobo Land: A Game of Dice",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "F33AAC43",
+        "no_intro_name": "Chopper 2 - The Return (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F33AAC43",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6a3bb99d-4526-57b2-b236-122d03e8d0f5",
+      "release_year": null,
+      "title": "Chopper 2: The Return",
       "variation": null
     },
     {
@@ -23096,6 +23764,66 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A1CBA145",
+        "franchise": "Cinnamoroll",
+        "no_intro_name": "Cinnamon - Fuwafuwa Daisakusen (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 2005,
+        "serial": "AGB-B43J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Rocket Company",
+      "external_id": "nointro:gba:A1CBA145",
+      "images": [],
+      "language": null,
+      "publisher": "Rocket Company",
+      "region": "JP",
+      "related_items_group": "c3f8fcfa-700a-5383-b538-89a87cc3d09b",
+      "release_year": 2005,
+      "title": "Cinnamon: Fuwafuwa Daisakusen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5A2CADA1",
+        "franchise": "Cinnamoroll",
+        "no_intro_name": "Cinnamon - Yume no Daibouken (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 2004,
+        "serial": "AGB-B2SJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5A2CADA1",
+      "images": [],
+      "language": null,
+      "publisher": "Imagineer",
+      "region": "JP",
+      "related_items_group": "8c6e432c-3967-5675-82e2-62aa4bbc6dbb",
+      "release_year": 2004,
+      "title": "Cinnamon: Yume no Daibouken",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Cinnamoroll%20-%20Koko%20ni%20Iru%20yo%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -23142,6 +23870,35 @@
       "release_year": 2003,
       "title": "Cinnamoroll: Koko ni Iru yo",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "234A42A5",
+        "languages": [
+          "Fr"
+        ],
+        "no_intro_name": "City Connection (World) (Fr) (v1.7)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:234A42A5",
+      "images": [],
+      "language": "Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "feb8df98-ca1b-54e1-a1df-789c9d663a2e",
+      "release_year": null,
+      "title": "City Connection",
+      "variation": "v1.7"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Classic%20NES%20Series%20-%20Bomberman%20%28USA%2C%20Europe%29.png",
@@ -23835,6 +24592,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F5B2F65E",
+        "no_intro_name": "CodeBreaker (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F5B2F65E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "601913f3-5d22-5f9e-86e1-449e3f69c376",
+      "release_year": null,
+      "title": "CodeBreaker",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Codename%20-%20Kids%20Next%20Door%20-%20Operation%20S.O.D.A.%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -23880,6 +24663,32 @@
       "related_items_group": "41c0362a-9dd2-553d-8d8c-aa15de064727",
       "release_year": 2004,
       "title": "Codename: Kids Next Door: Operation S.O.D.A.",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "BB3A4566",
+        "no_intro_name": "Coin Adventure (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:BB3A4566",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "5e18627f-df05-59f4-b9b8-c7bf2659f7cc",
+      "release_year": null,
+      "title": "Coin Adventure",
       "variation": null
     },
     {
@@ -24782,6 +25591,32 @@
       "related_items_group": "32013e43-31c2-5fea-a11f-a395e276d833",
       "release_year": 2008,
       "title": "Crash & Spyro Superpack: Spyro: Season of Ice + Crash Bandicoot: The Huge Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4B67247C",
+        "no_intro_name": "Crash Advance IV (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:4B67247C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b6ae1060-3b80-5e86-91dd-7170c3156456",
+      "release_year": null,
+      "title": "Crash Advance IV",
       "variation": null
     },
     {
@@ -26282,6 +27117,66 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0FFFB458",
+        "genre": "Action",
+        "no_intro_name": "Cross Town Heroes (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 7,
+        "release_year": 2002,
+        "serial": "AGB-ARQE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ImaginEngine",
+      "external_id": "nointro:gba:0FFFB458",
+      "images": [],
+      "language": null,
+      "publisher": "THQ",
+      "region": "NA",
+      "related_items_group": "6b5a4324-3f51-5697-9f66-d81b76014476",
+      "release_year": 2002,
+      "title": "Cross Town Heroes",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "C9EA02F5",
+        "genre": "Action",
+        "no_intro_name": "Cross Town Heroes (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 11,
+        "release_year": 2002,
+        "serial": "AGB-ARQP-EUR",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ImaginEngine",
+      "external_id": "nointro:gba:C9EA02F5",
+      "images": [],
+      "language": null,
+      "publisher": "THQ",
+      "region": "PAL",
+      "related_items_group": "6b5a4324-3f51-5697-9f66-d81b76014476",
+      "release_year": 2002,
+      "title": "Cross Town Heroes",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Crouching%20Tiger%2C%20Hidden%20Dragon%20%28USA%29%20%28En%2CFr%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -27046,6 +27941,32 @@
       "release_year": 2001,
       "title": "Dai-mahjong.",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "374DE320",
+        "no_intro_name": "Daigassou! Band-Brothers - Request Selection (Japan) (DS Expansion Cartridge)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:374DE320",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9ca45c7c-8b1d-590a-8218-ba7479c5fbd7",
+      "release_year": null,
+      "title": "Daigassou! Band-Brothers: Request Selection",
+      "variation": "DS Expansion Cartridge"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Daisenryaku%20for%20Game%20Boy%20Advance%20%28Japan%29.png",
@@ -28575,6 +29496,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "5EC91001",
+        "no_intro_name": "Deflektor (World) (v1.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5EC91001",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b948366-bf23-5af6-88ae-70b0fba3072b",
+      "release_year": null,
+      "title": "Deflektor",
+      "variation": "v1.1"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/DemiKids%20-%20Dark%20Version%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -29800,6 +30747,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "536669C1",
+        "no_intro_name": "Digimon Rury (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:536669C1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c6c0b3e8-8bc9-5742-9570-0f28ff4f256c",
+      "release_year": null,
+      "title": "Digimon Rury",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AD17D41E",
+        "no_intro_name": "Digimon Sapphire (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:AD17D41E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c04e1cff-2900-5cd6-98d3-466681b04d50",
+      "release_year": null,
+      "title": "Digimon Sapphire",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Digimon%20-%20Battle%20Spirit%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -30013,6 +31012,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "51EF4700",
+        "no_intro_name": "Digimon - Ruby and Sapphire (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:51EF4700",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "324257d3-0e06-536f-984a-27464d9391f9",
+      "release_year": null,
+      "title": "Digimon: Ruby and Sapphire",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Dinotopia%20-%20The%20Timestone%20Pirates%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.png",
       "custom_fields": {
         "countries": [
@@ -30065,6 +31090,32 @@
       "related_items_group": "c2e29c30-4b45-5371-b443-8986a340aa52",
       "release_year": null,
       "title": "Dinotopia: The Timestone Pirates",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "5DC17EEE",
+        "no_intro_name": "Disney Cart (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5DC17EEE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c4e182db-bfc2-5694-b4d9-0e5862ddc6bf",
+      "release_year": null,
+      "title": "Disney Cart",
       "variation": null
     },
     {
@@ -31433,6 +32484,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "6B3961FB",
+        "no_intro_name": "Dog Trainer (Europe) (DS Cheat Cartridge)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:6B3961FB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "964c13d6-e5b3-5b18-84eb-184ab3327e86",
+      "release_year": null,
+      "title": "Dog Trainer",
+      "variation": "DS Cheat Cartridge"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "B2100FED",
+        "no_intro_name": "Dog Trainer 2 (Europe) (DS Cheat Cartridge)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:B2100FED",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "81828516-681c-5cf7-be44-c9431adca4d8",
+      "release_year": null,
+      "title": "Dog Trainer 2",
+      "variation": "DS Cheat Cartridge"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Dogz%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -32475,6 +33578,32 @@
       "related_items_group": "4684d015-7a76-5aea-9d5b-2c9d2fe78663",
       "release_year": null,
       "title": "Donald Duck Advance",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "BEFF35AB",
+        "no_intro_name": "Donkey Kong 2 (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:BEFF35AB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "152a3bed-5db9-53bb-88a7-8028d179f638",
+      "release_year": null,
+      "title": "Donkey Kong 2",
       "variation": null
     },
     {
@@ -37973,6 +39102,32 @@
       "release_year": 2005,
       "title": "Elf: The Movie",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "5F9B4211",
+        "no_intro_name": "Elite - The New Kind (World) (v1.7.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5F9B4211",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9972e16b-c5cd-59f6-a9d5-4b21ac2e5e88",
+      "release_year": null,
+      "title": "Elite: The New Kind",
+      "variation": "v1.7.1"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Enchanted%20-%20Once%20Upon%20Andalasia%20%28USA%29%20%28En%2CFr%29.png",
@@ -47414,6 +48569,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9AD94C62",
+        "no_intro_name": "GameShark GBA (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:9AD94C62",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9ea1567a-58bb-5700-90f0-60a5129326e3",
+      "release_year": null,
+      "title": "GameShark GBA",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "D71DBCA6",
+        "no_intro_name": "GameShark GBA (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D71DBCA6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9ea1567a-58bb-5700-90f0-60a5129326e3",
+      "release_year": null,
+      "title": "GameShark GBA",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Ganbare%21%20Dodge%20Fighters%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -47503,6 +48710,32 @@
       "related_items_group": "f33e4bd0-9897-5214-80b0-aac4b674c9c7",
       "release_year": null,
       "title": "Gang del Bosco, La",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "05E327D1",
+        "no_intro_name": "Gap-Man (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:05E327D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "ce9eeec0-4c60-5fa2-ae29-907bc6074d30",
+      "release_year": null,
+      "title": "Gap-Man",
       "variation": null
     },
     {
@@ -47869,6 +49102,162 @@
       "related_items_group": "ac0ccdb7-bbef-5265-9b6e-e7cca7c2baa7",
       "release_year": 2002,
       "title": "Gauntlet: Dark Legacy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "63524B0F",
+        "no_intro_name": "GB-A TV Tuner PAL (China) (v1.3)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:63524B0F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "fb55c6b1-48f5-5457-a71e-eea12f8eeaf3",
+      "release_year": null,
+      "title": "GB-A TV Tuner PAL",
+      "variation": "v1.3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "0ABECB5B",
+        "no_intro_name": "GB-A TV Tuner PAL (China) (v2.0)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:0ABECB5B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "fb55c6b1-48f5-5457-a71e-eea12f8eeaf3",
+      "release_year": null,
+      "title": "GB-A TV Tuner PAL",
+      "variation": "v2.0"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "A1B64F16",
+        "no_intro_name": "GBA AV Adapter (China)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:A1B64F16",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "1919d9e9-7357-5939-89f8-ebb07e860ed3",
+      "release_year": null,
+      "title": "GBA AV Adapter",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F34B25F2",
+        "no_intro_name": "GBA Jukebox (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F34B25F2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "cdcc6fae-3f53-5a09-8086-97f0942062e0",
+      "release_year": null,
+      "title": "GBA Jukebox",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "3FC91D4F",
+        "no_intro_name": "GBA Movie Player - 2nd Version (World) (V2.00)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:3FC91D4F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "744daac3-a84c-51ea-8465-81f03d6e14ff",
+      "release_year": null,
+      "title": "GBA Movie Player: 2nd Version",
+      "variation": "V2.00"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "424F71E5",
+        "no_intro_name": "GBA Personal Organizer (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:424F71E5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "cb589205-2c7a-537f-8f42-1e6b258bb208",
+      "release_year": null,
+      "title": "GBA Personal Organizer",
       "variation": null
     },
     {
@@ -48782,6 +50171,32 @@
       "related_items_group": "524dc8ea-e599-5d4d-9845-dfdcb3e98514",
       "release_year": 2006,
       "title": "Global Star: Sudoku Fever",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Australia"
+        ],
+        "crc32": "6E2D7EFF",
+        "no_intro_name": "Glucoboy (Australia)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:6E2D7EFF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "165aa11c-1cd1-5ef3-acb4-a5b09f2334d7",
+      "release_year": null,
+      "title": "Glucoboy",
       "variation": null
     },
     {
@@ -50452,6 +51867,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "1608F6DB",
+        "no_intro_name": "Gu Huo Lang 4 (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:1608F6DB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "2d9bf390-4c3a-593e-a5d5-74808b1841df",
+      "release_year": null,
+      "title": "Gu Huo Lang 4",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Guilty%20Gear%20X%20-%20Advance%20Edition%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -50835,6 +52276,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "30D04AD9",
+        "genre": "Puzzle",
+        "no_intro_name": "Guru Logichamp (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 2001,
+        "serial": "AGB-AGCJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Compile",
+      "external_id": "nointro:gba:30D04AD9",
+      "images": [],
+      "language": null,
+      "publisher": "Compile",
+      "region": "JP",
+      "related_items_group": "0bf5075b-1e44-5d6d-9c0a-9c64ef31c205",
+      "release_year": 2001,
+      "title": "Guru Logichamp",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Gyakuten%20Saiban%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -51212,6 +52683,32 @@
       "related_items_group": "10846e25-1d5a-5190-8909-dafc559841d0",
       "release_year": 2002,
       "title": "Hajime no Ippo: The Fighting!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "892347D4",
+        "no_intro_name": "Hali Bote IV (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:892347D4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "bc848913-9269-5230-a75e-be70c6624594",
+      "release_year": null,
+      "title": "Hali Bote IV",
       "variation": null
     },
     {
@@ -52720,6 +54217,32 @@
       "related_items_group": "b3411c83-cf7b-50d4-a5bd-90f93b82c45f",
       "release_year": null,
       "title": "Harry Potter Collection",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8F482DF4",
+        "no_intro_name": "Harry Potter IV (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8F482DF4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "08924544-f15a-52f3-8e40-9838cb18682e",
+      "release_year": null,
+      "title": "Harry Potter IV",
       "variation": null
     },
     {
@@ -54267,6 +55790,32 @@
       "release_year": 2002,
       "title": "Hikaru no Go 2",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "5BFBC276",
+        "no_intro_name": "Hikaru no Go 3 - Senyou Joy Carry Cartridge (Japan) (Rewritable Cartridge)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5BFBC276",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1acec3d5-abfd-590f-88c4-991a89480a4a",
+      "release_year": null,
+      "title": "Hikaru no Go 3: Senyou Joy Carry Cartridge",
+      "variation": "Rewritable Cartridge"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Himawari%20Doubutsu%20Byouin%20-%20Pet%20no%20Oishasan%20Ikusei%20Game%20%28Japan%29.png",
@@ -58612,6 +60161,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "81462ABA",
+        "no_intro_name": "Jixie Ren Dazhan - Zhongjie Ban (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:81462ABA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "94aa9786-2052-540d-b54e-23b9a315d58b",
+      "release_year": null,
+      "title": "Jixie Ren Dazhan: Zhongjie Ban",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jonny%20Moseley%20Mad%20Trix%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -58661,6 +60236,32 @@
       "related_items_group": "8960e0b2-7763-51de-90d6-a52cc57309e9",
       "release_year": null,
       "title": "Jonny Moseley Mad Trix",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "CEB670B2",
+        "no_intro_name": "Juezhan Sanguo (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:CEB670B2",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "ae28fea4-4ef5-5deb-8886-aff0c50a8d17",
+      "release_year": null,
+      "title": "Juezhan Sanguo",
       "variation": null
     },
     {
@@ -60888,6 +62489,32 @@
       "release_year": 2001,
       "title": "Kidou Tenshi Angelic Layer: Misaki to Yume no Tenshi-tachi",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "5A64B473",
+        "no_intro_name": "Kien (World) (Incube8 Games)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:5A64B473",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "13852941-8748-597d-b25a-a31dd2fe540b",
+      "release_year": null,
+      "title": "Kien",
+      "variation": "Incube8 Games"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Kikaika%20Guntai%20-%20Mech%20Platoon%20%28Japan%29.png",
@@ -65648,6 +67275,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "D05C8414",
+        "no_intro_name": "Leiman IV - Guangming Zhi Lv (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D05C8414",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "f95f464a-9483-507d-94e6-69ab12b3d319",
+      "release_year": null,
+      "title": "Leiman IV: Guangming Zhi Lv",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Lemony%20Snicket%27s%20A%20Series%20of%20Unfortunate%20Events%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -66358,6 +68011,32 @@
       "release_year": null,
       "title": "Lilo & Stitch 2: Haemsterviel Havoc",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E6FADD1A",
+        "no_intro_name": "Lindsi Luna Blast (World) (v1.01)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:E6FADD1A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "fa4c319b-dfd2-5a7a-abc6-aa72adf09b09",
+      "release_year": null,
+      "title": "Lindsi Luna Blast",
+      "variation": "v1.01"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Little%20Buster%20Q%20%28Japan%29.png",
@@ -69583,6 +71262,32 @@
       "related_items_group": "a1a1f967-915c-5b51-9f09-8ab51ae408cd",
       "release_year": 2003,
       "title": "Mario & Luigi: Superstar Saga",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9255C170",
+        "no_intro_name": "Mario DX (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:9255C170",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b53e5985-88fd-57cb-8f67-acb171f8f803",
+      "release_year": null,
+      "title": "Mario DX",
       "variation": null
     },
     {
@@ -77245,6 +78950,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "8EE0ED6F",
+        "no_intro_name": "Mojie Qibing (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8EE0ED6F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "a13e94b2-0b4b-534c-899f-3f1ac871728a",
+      "release_year": null,
+      "title": "Mojie Qibing",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Momotarou%20Dentetsu%20G%20-%20Gold%20Deck%20o%20Tsukure%21%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -81824,6 +83555,58 @@
       "release_year": null,
       "title": "NBA Jam 2002",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "FB414CCC",
+        "no_intro_name": "Nebulus (World) (GBAX 2004)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:FB414CCC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "657b6f7c-f0cb-59d3-88d1-23c32057ebc9",
+      "release_year": null,
+      "title": "Nebulus",
+      "variation": "GBAX 2004"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "77E2D5F0",
+        "no_intro_name": "Nebulus (World) (v1.2)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:77E2D5F0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "657b6f7c-f0cb-59d3-88d1-23c32057ebc9",
+      "release_year": null,
+      "title": "Nebulus",
+      "variation": "v1.2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Need%20for%20Speed%20-%20Carbon%20-%20Own%20the%20City%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
@@ -88704,6 +90487,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E31566CF",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pocket Monsters Diamond - Pocket Monsters Pearl - Manaphy Present Campaign Senyou Cartridge (Japan) (En)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:E31566CF",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d04752e0-9ea1-5ea2-8962-4403a67aad32",
+      "release_year": null,
+      "title": "Pocket Monsters Diamond: Pocket Monsters Pearl: Manaphy Present Campaign Senyou Cartridge",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pocket%20Monsters%20-%20Emerald%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -93780,6 +95592,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9C249666",
+        "no_intro_name": "Pro Action Replay (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:9C249666",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1981f1e1-046a-54a2-9b29-7c46cf8351a6",
+      "release_year": null,
+      "title": "Pro Action Replay",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pro%20Beach%20Soccer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.png",
       "custom_fields": {
         "countries": [
@@ -94740,6 +96578,42 @@
       "related_items_group": "15c22b83-af34-5ca9-b871-5d1937962a5b",
       "release_year": null,
       "title": "Quiere Ser Millonario",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9027917F",
+        "genre": "Action",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It"
+        ],
+        "no_intro_name": "Qwak (Europe) (En,Fr,De,Es,It)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 12,
+        "release_year": 2006,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Jamie Woodhouse",
+      "external_id": "nointro:gba:9027917F",
+      "images": [],
+      "language": "En,Fr,De,Es,It",
+      "publisher": "Jamie Woodhouse",
+      "region": "PAL",
+      "related_items_group": "cd69df86-bd88-5aed-adaa-2473f9453c50",
+      "release_year": 2006,
+      "title": "Qwak",
       "variation": null
     },
     {
@@ -95704,6 +97578,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "D72C620F",
+        "no_intro_name": "Rayman IV (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D72C620F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "8d8eb103-0984-58bc-9efa-b9ee1f51f12f",
+      "release_year": null,
+      "title": "Rayman IV",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "8EE6B303",
+        "no_intro_name": "Rayman IV (Russia)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8EE6B303",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "8d8eb103-0984-58bc-9efa-b9ee1f51f12f",
+      "release_year": null,
+      "title": "Rayman IV",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Rayman%20-%2010th%20Anniversary%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
       "custom_fields": {
         "countries": [
@@ -96664,6 +98590,32 @@
       "related_items_group": "c2ecc6dd-d184-5260-a1b5-abb1e3e6d857",
       "release_year": 2005,
       "title": "Relaxuma na Mainichi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F4641711",
+        "no_intro_name": "Renzhe Shen Gui 2 (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F4641711",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "4ea5e4ab-8b0c-5353-ab5b-007c0c834e5b",
+      "release_year": null,
+      "title": "Renzhe Shen Gui 2",
       "variation": null
     },
     {
@@ -98021,6 +99973,32 @@
       "related_items_group": "cc7dc850-e72e-5789-8a35-36da71b78383",
       "release_year": 2003,
       "title": "Rocket Power: Zero Gravity Zone",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9DC4DC05",
+        "no_intro_name": "Rockman & Crystal (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:9DC4DC05",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3d51d644-a31c-5039-869b-8330f426254c",
+      "release_year": null,
+      "title": "Rockman & Crystal",
       "variation": null
     },
     {
@@ -102605,6 +104583,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "31265C5D",
+        "no_intro_name": "Shantae Advance - Risky Revolution (World) (Limited Run Games)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:31265C5D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "dd10042d-0568-5678-8aab-c0157d3c02c8",
+      "release_year": null,
+      "title": "Shantae Advance: Risky Revolution",
+      "variation": "Limited Run Games"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shark%20Tale%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -104505,6 +106509,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "16D294D1",
+        "no_intro_name": "Shiruike II - Yu Meiren (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:16D294D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "945e8a33-6c5d-539e-ac9f-69442837f9ab",
+      "release_year": null,
+      "title": "Shiruike II: Yu Meiren",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shrek%202%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -104703,6 +106733,32 @@
       "related_items_group": "dd21fa55-da93-53ce-8e3d-19592a88941b",
       "release_year": 2004,
       "title": "Shrek 2: Beg for Mercy",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "D0FFE138",
+        "no_intro_name": "Shrek Prezessin (Russia)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D0FFE138",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "3efaad45-c642-5310-8514-a19402da7802",
+      "release_year": null,
+      "title": "Shrek Prezessin",
       "variation": null
     },
     {
@@ -105343,6 +107399,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AC355418",
+        "no_intro_name": "Shuma Guaishou - Hongbaoshi Ban (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:AC355418",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "8b5385cd-b081-543d-aa68-5460961d78f9",
+      "release_year": null,
+      "title": "Shuma Guaishou: Hongbaoshi Ban",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sigma%20Star%20Saga%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -105387,6 +107469,32 @@
       "release_year": null,
       "title": "Sigma Star Saga",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "FF797AC9",
+        "no_intro_name": "Sigma Star Saga DX (World) (Limited Run Games)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:FF797AC9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "a476ebe2-6cc8-56cd-b2ef-c55d5c77a4a8",
+      "release_year": null,
+      "title": "Sigma Star Saga DX",
+      "variation": "Limited Run Games"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Silent%20Scope%20%28Japan%29.png",
@@ -107055,6 +109163,32 @@
       "related_items_group": "c7c87b6b-2a70-55be-8ab3-de249df33707",
       "release_year": null,
       "title": "Soccer Mania",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8E0A9112",
+        "no_intro_name": "Sonic 3 - Fighter Sonic (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8E0A9112",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d21883cf-929b-5c5c-9e2c-620ff924bb6f",
+      "release_year": null,
+      "title": "Sonic 3: Fighter Sonic",
       "variation": null
     },
     {
@@ -115277,6 +117411,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2796F04D",
+        "no_intro_name": "Super Panda (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:2796F04D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f7f22590-ea0d-56f2-a2a2-f10fc8f5f93f",
+      "release_year": null,
+      "title": "Super Panda",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Puzzle%20Bobble%20Advance%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -116427,6 +118587,32 @@
       "related_items_group": "81fb08a7-6787-54ce-bb8c-6ffcb998b9cd",
       "release_year": null,
       "title": "Surf's Up",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "6F019A88",
+        "no_intro_name": "Sushi the Cat (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:6F019A88",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "06145f64-b35f-5b1e-a825-173cce06ced6",
+      "release_year": null,
+      "title": "Sushi the Cat",
       "variation": null
     },
     {
@@ -118309,6 +120495,32 @@
       "related_items_group": "41243131-ad2f-5822-ba27-fb09f5ee6f46",
       "release_year": null,
       "title": "Teenage Mutant Ninja Turtles",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "8EE6D3D5",
+        "no_intro_name": "Teenage Mutant Ninja Turtles 2 (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8EE6D3D5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "5c8301b0-1c95-5ed0-8de2-4c9aa7a3f270",
+      "release_year": null,
+      "title": "Teenage Mutant Ninja Turtles 2",
       "variation": null
     },
     {
@@ -122544,6 +124756,32 @@
       "related_items_group": "8915002e-9895-53d1-826f-28e7943174bf",
       "release_year": null,
       "title": "The Little Mermaid: Magic in Two Kingdoms",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "09C7C895",
+        "no_intro_name": "Lord of the Rings IV, The - The Fellowship of the Ring (USA)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:09C7C895",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "6bcc54f5-d523-58b6-88e4-ca4e5808738d",
+      "release_year": null,
+      "title": "The Lord of the Rings IV: The Fellowship of the Ring",
       "variation": null
     },
     {
@@ -131210,6 +133448,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "4683DBB5",
+        "no_intro_name": "Ultraman - Confrontation Between Justice and Evil (Russia)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:4683DBB5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "ad6b3266-d0dc-5f43-9c9d-177d4bfe933b",
+      "release_year": null,
+      "title": "Ultraman: Confrontation Between Justice and Evil",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Unfabulous%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -131500,6 +133764,152 @@
       "related_items_group": "f2cace04-eb50-5278-a521-ac32510d7ab4",
       "release_year": 2007,
       "title": "Uno: Free Fall",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8152384D",
+        "no_intro_name": "Uranus (World)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8152384D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6d79ef91-a245-51ad-b1a5-5bea3971a447",
+      "release_year": null,
+      "title": "Uranus",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "F1C63552",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Uranus 2 - Sun Tear (World) (En,Fr)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:F1C63552",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0aecd5ae-16f1-5641-84d0-e69a1699c787",
+      "release_year": null,
+      "title": "Uranus 2: Sun Tear",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "ADBCBA92",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Uranus Zero EV (World) (En,Fr)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:ADBCBA92",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "8acac9ff-b2c4-57a7-b0a9-5ce7d10a122e",
+      "release_year": null,
+      "title": "Uranus Zero EV",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "1B463C9E",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Uranus Zero EV (World) (En,Fr) (v1.1)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:1B463C9E",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "8acac9ff-b2c4-57a7-b0a9-5ce7d10a122e",
+      "release_year": null,
+      "title": "Uranus Zero EV",
+      "variation": "v1.1"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "117183CC",
+        "languages": [
+          "En",
+          "Fr"
+        ],
+        "no_intro_name": "Uranus Zero - Sun Tear (World) (En,Fr)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:117183CC",
+      "images": [],
+      "language": "En,Fr",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "bac791c4-7bec-5880-beb5-157c4c3a90cb",
+      "release_year": null,
+      "title": "Uranus Zero: Sun Tear",
       "variation": null
     },
     {
@@ -134052,6 +136462,46 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "C2FC12E5",
+        "franchise": "Winnie the Pooh",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Nl",
+          "Sv",
+          "No",
+          "Da",
+          "Fi"
+        ],
+        "no_intro_name": "Winnie the Pooh's Rumbly Tumbly Adventure & Rayman 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "AGB-BWZP-EUR",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:C2FC12E5",
+      "images": [],
+      "language": "En,Fr,De,Es,It,Nl,Sv,No,Da,Fi",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ba27e578-e62b-5ee0-bec3-e890d75af94f",
+      "release_year": null,
+      "title": "Winnie the Pooh's Rumbly Tumbly Adventure & Rayman 3",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Winning%20Post%20for%20Game%20Boy%20Advance%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -135561,6 +138011,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "652A2EBE",
+        "no_intro_name": "X Zhan Jing (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:652A2EBE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "eae540f9-180d-5cb2-b9ab-12e466209480",
+      "release_year": null,
+      "title": "X Zhan Jing",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/X-Bladez%20-%20Inline%20Skater%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -135650,6 +138126,32 @@
       "related_items_group": "621cd2c3-dd62-5f7d-85e9-d6ff270c83fe",
       "release_year": null,
       "title": "X-Bladez: Inline Skater",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "E14C9B78",
+        "no_intro_name": "X-Man - Armour of Might (Russia)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:E14C9B78",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "ac6689f2-ee52-5dd2-9469-3b63d7689ae2",
+      "release_year": null,
+      "title": "X-Man: Armour of Might",
       "variation": null
     },
     {
@@ -135850,6 +138352,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D48D5587",
+        "no_intro_name": "X-Terminator Advance (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:D48D5587",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c89b8c99-e7d2-550a-949a-9dd77e147ad1",
+      "release_year": null,
+      "title": "X-Terminator Advance",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/X2%20-%20Wolverine%27s%20Revenge%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -135894,6 +138422,58 @@
       "related_items_group": "e256dcbc-1ad7-582f-ab2d-7dee4d7efe88",
       "release_year": null,
       "title": "X2: Wolverine's Revenge",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "4F3E7427",
+        "no_intro_name": "Xploder Advance (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:4F3E7427",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "6f2cf210-d748-5e9c-92b6-9a8283a72c7e",
+      "release_year": null,
+      "title": "Xploder Advance",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "AD71F6FF",
+        "no_intro_name": "Xploder Advance (Europe)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:AD71F6FF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "6f2cf210-d748-5e9c-92b6-9a8283a72c7e",
+      "release_year": null,
+      "title": "Xploder Advance",
       "variation": null
     },
     {
@@ -136826,6 +139406,32 @@
       "related_items_group": "f847dc05-a671-5052-91d7-5e8f6797aafb",
       "release_year": 2001,
       "title": "Yu-Gi-Oh! Duel Monsters 5 Expert 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8D93E52D",
+        "no_intro_name": "Yu-Gi-Oh! Duel Monsters 5 Expert 1 - Taikenban (Japan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8D93E52D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "35336c5f-0f41-513e-8b64-bbab70de72af",
+      "release_year": null,
+      "title": "Yu-Gi-Oh! Duel Monsters 5 Expert 1: Taikenban",
       "variation": null
     },
     {
@@ -139906,6 +142512,32 @@
       "related_items_group": "83cf8c6d-7253-5089-bf10-2999547980a0",
       "release_year": 2002,
       "title": "ZooCube",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "8F47FA54",
+        "no_intro_name": "Zook Man ZX4 (Taiwan)",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gba:8F47FA54",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "02196047-a7c2-5778-afb8-42b018d15ec3",
+      "release_year": null,
+      "title": "Zook Man ZX4",
       "variation": null
     },
     {

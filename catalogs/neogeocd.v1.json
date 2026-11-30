@@ -392,6 +392,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "France"
+        ],
+        "crc32": "77311095",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "platform": "Neo Geo CD",
+        "redump_name": "Bang^2 Busters (France) (En,Ja)",
+        "regions": [
+          "PAL"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:77311095",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f1d9d443-e22a-55e1-b6bd-7358da76bf34",
+      "release_year": null,
+      "title": "Bang^2 Busters",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_CD/master/Named_Boxarts/Baseball%20Stars%202%20%28Japan%29%20%28En%2CJa%29.png",
       "custom_fields": {
         "countries": [
@@ -581,6 +611,68 @@
       "related_items_group": "507b28a1-11d5-5f46-84a7-0d28594f8c2d",
       "release_year": null,
       "title": "Burning Fight",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "CA7ABD60",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "platform": "Neo Geo CD",
+        "redump_name": "Choujin Gakuen - Gowcaizer ~ Voltage Fighter - Gowcaizer (World) (En,Ja)",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "NGCD-094",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:CA7ABD60",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "923cf8f8-0e8a-59cf-9a36-fb020667fef9",
+      "release_year": null,
+      "title": "Choujin Gakuen: Gowcaizer ~ Voltage Fighter: Gowcaizer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B72555CF",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "platform": "Neo Geo CD",
+        "redump_name": "Choutetsu Brikin'ger ~ Ironclad - Tesshou Rusha (Japan) (En,Ja)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "NGCD-220",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:B72555CF",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0e1f3b51-549e-5c13-af22-6093e03dc1ac",
+      "release_year": null,
+      "title": "Choutetsu Brikin'ger ~ Ironclad: Tesshou Rusha",
       "variation": null
     },
     {
@@ -2984,6 +3076,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A68F22AB",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "platform": "Neo Geo CD",
+        "redump_name": "Real Bout Garou Densetsu 2 - The Newcomers ~ Real Bout Fatal Fury 2 - The Newcomers (Japan) (En,Ja)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "NGCD-2400",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:A68F22AB",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5dec4c8f-c931-590f-b250-a0779db8fff3",
+      "release_year": null,
+      "title": "Real Bout Garou Densetsu 2: The Newcomers ~ Real Bout Fatal Fury 2: The Newcomers",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_CD/master/Named_Boxarts/Real%20Bout%20Garou%20Densetsu%20Special%20~%20Real%20Bout%20Fatal%20Fury%20Special%20%28World%29%20%28En%2CJa%2CEs%2CPt%29.png",
       "custom_fields": {
         "countries": [
@@ -4179,6 +4302,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A28DFBE8",
+        "platform": "Neo Geo CD",
+        "redump_name": "King of Fighters '96 NeoGeo Collection, The (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "NGCD-229",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:A28DFBE8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8dc20af9-e8b6-549c-a01e-c2be3ef91c00",
+      "release_year": null,
+      "title": "The King of Fighters '96 NeoGeo Collection",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_CD/master/Named_Boxarts/King%20of%20Fighters%20%2797%2C%20The%20%28Japan%29%20%28En%2CJa%29.png",
       "custom_fields": {
         "countries": [
@@ -4972,6 +5122,33 @@
       "related_items_group": "f1defab1-354e-5623-aa49-dbfd82c9b589",
       "release_year": null,
       "title": "World Heroes Perfect",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "97DB440B",
+        "platform": "Neo Geo CD",
+        "redump_name": "Xeno Crisis (World)",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "NGCD-BB01",
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:neogeocd:97DB440B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "532757ee-3eb5-523c-a6e5-3c7d193124d5",
+      "release_year": null,
+      "title": "Xeno Crisis",
       "variation": null
     }
   ],

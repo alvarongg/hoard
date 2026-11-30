@@ -1306,6 +1306,39 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E7E5D6E8",
+        "franchise": "Fatal Fury",
+        "genre": "Fighting",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Fatal Fury - First Contact - Pocket Fighting Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:E7E5D6E8",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "637eb46e-c7d7-5790-a900-e52808978ccf",
+      "release_year": 1999,
+      "title": "Fatal Fury: First Contact: Pocket Fighting Series",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Ganbare%20Neo%20Poke-kun%20%28Kari%29%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -1993,6 +2026,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "95C38985",
+        "no_intro_name": "Neo 21 - Pocket Casino Series (World)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:95C38985",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "7a74bdad-51e2-52ac-8e71-ca907fe2a3f4",
+      "release_year": null,
+      "title": "Neo 21: Pocket Casino Series",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Baccarat%20-%20Pocket%20Casino%20Series%20%28Japan%2C%20Europe%29%20%28En%29%20%28v11%29.png",
       "custom_fields": {
         "countries": [
@@ -2202,6 +2261,72 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "225FD7F9",
+        "genre": "Gambling",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Dragon's Wild - Pocket Casino Series (World) (En,Ja) (v11)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00151",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corp.",
+      "external_id": "nointro:ngpc:225FD7F9",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "3581a8c1-3ad7-50cc-a7d2-8eb2716ad23b",
+      "release_year": 1999,
+      "title": "Neo Dragon's Wild: Pocket Casino Series",
+      "variation": "v11"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "5D028C99",
+        "genre": "Gambling",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Dragon's Wild - Pocket Casino Series (World) (En,Ja) (v13)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00151",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corp.",
+      "external_id": "nointro:ngpc:5D028C99",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "3581a8c1-3ad7-50cc-a7d2-8eb2716ad23b",
+      "release_year": 1999,
+      "title": "Neo Dragon's Wild: Pocket Casino Series",
+      "variation": "v13"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Mystery%20Bonus%20-%20Pocket%20Casino%20Series%20%28World%29%20%28En%2CJa%29.png",
       "custom_fields": {
         "countries": [
@@ -2310,6 +2435,38 @@
       "release_year": 1999,
       "title": "Neo Poke Pro Yakyuu",
       "variation": "v32"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E0E853DD",
+        "genre": "Sports",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Turf Masters - Pocket Sports Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:E0E853DD",
+      "images": [],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "4061ac92-e8d1-5a28-8514-5455dab55ed0",
+      "release_year": 1999,
+      "title": "Neo Turf Masters: Pocket Sports Series",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/NeoGeo%20Cup%20%2798%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",

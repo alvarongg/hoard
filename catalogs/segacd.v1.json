@@ -1164,6 +1164,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "CAB1176B",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "BattleTech - Gray Death Legion (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:CAB1176B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "7981c40b-7fe6-52ce-9705-652e272020b5",
+      "release_year": null,
+      "title": "BattleTech: Gray Death Legion",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/BC%20Racers%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -2263,6 +2289,32 @@
       "related_items_group": "9a28ebfc-9519-5c4d-8c56-36fe49e8965a",
       "release_year": null,
       "title": "Chuck Rock II: Son of Chuck",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "E6640C79",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Citizen X (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:E6640C79",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a27f3b76-a3ef-52f8-9b82-b446d108f0cf",
+      "release_year": null,
+      "title": "Citizen X",
       "variation": null
     },
     {
@@ -5800,6 +5852,87 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "020CA333",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Fresh Cleaner (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "M-20001",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:segacd:020CA333",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9c01e226-e842-51d8-be7c-29ef9c1173e2",
+      "release_year": null,
+      "title": "Fresh Cleaner",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1BABE750",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Game no Kanzume Vol. 1 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "G-6032",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:segacd:1BABE750",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "844e76e0-0142-5212-a7e0-84b82d58fd16",
+      "release_year": null,
+      "title": "Game no Kanzume Vol. 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B02C2F00",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Game no Kanzume Vol. 2 (Japan)",
+        "regions": [
+          "JP"
+        ],
+        "serial": "G-6033",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:segacd:B02C2F00",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ce63fc0c-e355-598b-a6ea-ddb2f592fe7a",
+      "release_year": null,
+      "title": "Game no Kanzume Vol. 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Garou%20Densetsu%20Special%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -8382,6 +8515,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "973E0724",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Marko (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:973E0724",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "201b8716-bed9-5651-86a8-2e00e0e1c65f",
+      "release_year": null,
+      "title": "Marko",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Marko%27s%20Magic%20Football%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -10184,6 +10343,58 @@
       "related_items_group": "372925ac-afbe-5ee2-bc9d-0499fdd86983",
       "release_year": null,
       "title": "Nostalgia 1907: In North Atlantic Sea",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9C9CEA01",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Note! Color Mechanica (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:9C9CEA01",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "0de226ca-b9ac-540f-be42-cdeb0d02d9bc",
+      "release_year": null,
+      "title": "Note! Color Mechanica",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "DB70F07D",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Note! Color Mechanica (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:DB70F07D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "0de226ca-b9ac-540f-be42-cdeb0d02d9bc",
+      "release_year": null,
+      "title": "Note! Color Mechanica",
       "variation": null
     },
     {
@@ -14775,6 +14986,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "227348AC",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Sonic MegaMix (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:227348AC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4020c027-8a58-5d1b-8f90-2ecb0c72e19c",
+      "release_year": null,
+      "title": "Sonic MegaMix",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Sonic%20The%20Hedgehog%20CD%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -15305,6 +15542,32 @@
       "related_items_group": "47b70e9d-be0e-571c-bcfd-737ac9bfee3b",
       "release_year": null,
       "title": "Stellar-Fire",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4035471F",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "Super Strike Trilogy (USA)",
+        "regions": [
+          "NA"
+        ],
+        "source": "Redump via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "redump:segacd:4035471F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "6b673dbb-7d39-5914-9f20-f6702f25a356",
+      "release_year": null,
+      "title": "Super Strike Trilogy",
       "variation": null
     },
     {
@@ -18079,6 +18342,33 @@
       "related_items_group": "4a2d4c43-cf04-514a-baf7-1e487931be8c",
       "release_year": null,
       "title": "Warau Salesman",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7DEF0D97",
+        "platform": "Mega-CD / Sega CD",
+        "redump_name": "What Is X'Eye Multi Entertainment System (USA)",
+        "regions": [
+          "NA"
+        ],
+        "serial": "SMJ-4110",
+        "source": "Redump via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "redump:segacd:7DEF0D97",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c7335b83-6895-5737-b485-7463bca712bc",
+      "release_year": null,
+      "title": "What Is X'Eye Multi Entertainment System",
       "variation": null
     },
     {

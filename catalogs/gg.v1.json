@@ -3477,6 +3477,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "8821A7C9",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Damojie Cun - Ghouls'n Ghosto (Taiwan) (En)",
+        "platform": "Game Gear",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gg:8821A7C9",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "63be8850-1835-586e-8da6-4cdc8aed12c8",
+      "release_year": null,
+      "title": "Damojie Cun: Ghouls'n Ghosto",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Titles/David%20Robinson%27s%20Supreme%20Court%20%28USA%29%20%28Auto%20Demo%29.png",
       "custom_fields": {
         "countries": [
@@ -8079,6 +8108,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "76C5BDFB",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Jang Pung II (Korea) (En)",
+        "platform": "Game Gear",
+        "regions": [
+          "KR"
+        ],
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Sieco",
+      "external_id": "nointro:gg:76C5BDFB",
+      "images": [],
+      "language": "En",
+      "publisher": "Innovation",
+      "region": "KR",
+      "related_items_group": "6c5b623b-0e65-5746-9173-7cd7b1b0938a",
+      "release_year": 1993,
+      "title": "Jang Pung II",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Jeopardy%21%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -8166,6 +8226,32 @@
       "related_items_group": "da6a9d92-f4c7-59f4-9e86-87ade1fabd7f",
       "release_year": null,
       "title": "Jeopardy!: Sports Edition",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "A59B4A09",
+        "no_intro_name": "Jiansheng Chuanshuo - Kenseiden Story (Taiwan)",
+        "platform": "Game Gear",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:gg:A59B4A09",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "ceef40a1-0bb6-5a4d-b995-f15a898c6ba3",
+      "release_year": null,
+      "title": "Jiansheng Chuanshuo: Kenseiden Story",
       "variation": null
     },
     {

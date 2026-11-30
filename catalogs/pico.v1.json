@@ -581,6 +581,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E330151A",
+        "no_intro_name": "Alice in Oshare-Land (Japan) (Copera)",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:E330151A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "be3f7ce5-dc02-596a-ad81-6b068f254f03",
+      "release_year": null,
+      "title": "Alice in Oshare-Land",
+      "variation": "Copera"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_PICO/master/Named_Snaps/Allowa%20Pongka%20%28Korea%29.png",
       "custom_fields": {
         "countries": [
@@ -4455,6 +4481,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DA7E56DC",
+        "no_intro_name": "Issho ni Pico - Itsudemo Issho Doraemon (Japan)",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:DA7E56DC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a39c8b5f-56ad-5211-87b0-38a18fd938ef",
+      "release_year": null,
+      "title": "Issho ni Pico: Itsudemo Issho Doraemon",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_PICO/master/Named_Snaps/Jahr%20in%20Winnie%20Puuhs%20Leben%2C%20Ein%20%28Germany%29.png",
       "custom_fields": {
         "countries": [
@@ -6669,6 +6721,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "9974D421",
+        "no_intro_name": "Mueoseul Tago Galkka (Korea)",
+        "platform": "Sega Pico",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:9974D421",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "bba2617c-ff72-5e5f-acd2-49ed28e5e3fb",
+      "release_year": null,
+      "title": "Mueoseul Tago Galkka",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_PICO/master/Named_Boxarts/Musical%20Zoo%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -6709,6 +6787,32 @@
       "related_items_group": "d9b9d395-7260-5ab0-87cf-0669028abe42",
       "release_year": null,
       "title": "Musical Zoo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Korea"
+        ],
+        "crc32": "4A6B652B",
+        "no_intro_name": "My Grandfather's Farm (Korea)",
+        "platform": "Sega Pico",
+        "regions": [
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:4A6B652B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "KR",
+      "related_items_group": "55f64d23-b198-5475-9cba-1783b69df07f",
+      "release_year": null,
+      "title": "My Grandfather's Farm",
       "variation": null
     },
     {
@@ -7378,6 +7482,32 @@
       "related_items_group": "68d746b2-f39e-5d50-b282-0d16017fd338",
       "release_year": null,
       "title": "Paketto 2: Yukai na Nakama to Game de Kazu Asobi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1D7B9C1F",
+        "no_intro_name": "PC Setsuzoku Kit Pico Town ni Dekakeyou! (Japan)",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:1D7B9C1F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "83ae48b8-2b63-5a93-bc82-95506f84f5c0",
+      "release_year": null,
+      "title": "PC Setsuzoku Kit Pico Town ni Dekakeyou!",
       "variation": null
     },
     {
@@ -8911,6 +9041,32 @@
       "release_year": null,
       "title": "Sanou Kaihatsu Series 4: Atama ga Yoku Naru: Suiri, Kousei",
       "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6340C18A",
+        "no_intro_name": "Sanou Kaihatsu Series 5 - Atama ga Yoku Naru - Meiro, Kioku (Japan)",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:6340C18A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "16913b80-0f3a-5b96-8f67-12de0d790c20",
+      "release_year": null,
+      "title": "Sanou Kaihatsu Series 5: Atama ga Yoku Naru: Meiro, Kioku",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_PICO/master/Named_Snaps/Sanou%20Kaihatsu%20Series%206%20-%20Atama%20ga%20Yoku%20Naru%20-%20Ouyou%20Mondai%20%28Japan%29.png",
@@ -11132,6 +11288,32 @@
       "related_items_group": "37e83278-3053-5241-94b6-db03abcc974e",
       "release_year": null,
       "title": "Tokyo DisneySea: Mickey to Asobou!",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3E53C515",
+        "no_intro_name": "Tomica Pico Rescue Parking - Kinkyuu Shutsudou! Hataraku Norimono (Japan)",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:pico:3E53C515",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c92a2e72-079f-520b-8b17-ce9e56153e36",
+      "release_year": null,
+      "title": "Tomica Pico Rescue Parking: Kinkyuu Shutsudou! Hataraku Norimono",
       "variation": null
     },
     {

@@ -453,6 +453,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "10458E09",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Bug's Life, A - Chong Chong Weiji (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "X BOY",
+      "external_id": "nointro:genesis:10458E09",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "bf01aa90-72d7-5f7a-b783-fa95e7673885",
+      "release_year": null,
+      "title": "A Bug's Life: Chong Chong Weiji",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Dinosaur%27s%20Tale%2C%20A%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -682,6 +712,32 @@
       "release_year": 1995,
       "title": "Aaahh!!! Real Monsters",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "A5D5369E",
+        "no_intro_name": "Academia do Saber (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:A5D5369E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "735fe08f-ce4c-5f23-8cd8-fa54ad5d0136",
+      "release_year": null,
+      "title": "Academia do Saber",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Action%2052%20%28USA%29.png",
@@ -1007,6 +1063,36 @@
       "release_year": 1991,
       "title": "Advanced Daisenryaku: Deutsch Dengeki Sakusen",
       "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "D4403913",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Adventurous Boy - Maoxian Xiaozi (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:genesis:D4403913",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "7d398718-d123-5e8d-816b-5b8087c54ef6",
+      "release_year": null,
+      "title": "Adventurous Boy: Maoxian Xiaozi",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Aero%20Blasters%20%28Japan%29%20%28En%29.png",
@@ -1439,6 +1525,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2C6CBD77",
+        "genre": "Educational",
+        "no_intro_name": "Ah Q Lianhuan Pao (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:2C6CBD77",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "f4f4accb-33ae-54f6-ad1e-28eb199a7d0a",
+      "release_year": null,
+      "title": "Ah Q Lianhuan Pao",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Air%20Buster%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -1581,6 +1694,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "6557AD66",
+        "no_intro_name": "Air Hockey (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:6557AD66",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "aa6c90c2-74ca-5546-a6a2-a591c2e2eb85",
+      "release_year": null,
+      "title": "Air Hockey",
+      "variation": "Mega Drive 4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "630C21F1",
+        "no_intro_name": "Air Hockey (Europe) (Sega Reactor)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:630C21F1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "aa6c90c2-74ca-5546-a6a2-a591c2e2eb85",
+      "release_year": null,
+      "title": "Air Hockey",
+      "variation": "Sega Reactor"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Air%20Management%20II%20-%20Koukuuou%20o%20Mezase%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -1674,6 +1839,35 @@
       "related_items_group": "fb2bd170-5445-5ea5-8ea4-845401dc90be",
       "release_year": 1992,
       "title": "Air Management: Oozora ni Kakeru",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "A4F2F011",
+        "genre": "Sports",
+        "no_intro_name": "Al Michaels Announces HardBall III (USA, Europe)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "MindSpan",
+      "external_id": "nointro:genesis:A4F2F011",
+      "images": [],
+      "language": null,
+      "publisher": "Accolade",
+      "region": "NA/PAL",
+      "related_items_group": "2ce3de56-c8a4-5308-b772-93230f7e51a4",
+      "release_year": null,
+      "title": "Al Michaels Announces HardBall III",
       "variation": null
     },
     {
@@ -1959,6 +2153,38 @@
       "release_year": null,
       "title": "Aladdin",
       "variation": "Disney Classic Games"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "BE5F9397",
+        "franchise": "Aladdin",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Aladdin II (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:BE5F9397",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "c851d4f3-7068-5795-953a-011c49e8a7b2",
+      "release_year": 1993,
+      "title": "Aladdin II",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Alex%20Kidd%20in%20the%20Enchanted%20Castle%20%28USA%29.png",
@@ -2806,6 +3032,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "46A4B658",
+        "no_intro_name": "Anaconda (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:46A4B658",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "8214c719-23d7-5d5e-bf3d-ae94e284d797",
+      "release_year": null,
+      "title": "Anaconda",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Andre%20Agassi%20Tennis%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -2998,6 +3250,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "EBA40875",
+        "no_intro_name": "Aniversario (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:EBA40875",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "06d457b9-d61b-5991-a8bb-bbddcc6564f4",
+      "release_year": null,
+      "title": "Aniversario",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Another%20World%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -3092,6 +3370,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "2E399179",
+        "no_intro_name": "Aquaduto (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2E399179",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "0085a48c-149a-5f62-b41d-1e3491ea715e",
+      "release_year": null,
+      "title": "Aquaduto",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Arcade%20Classics%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -3137,6 +3441,59 @@
       "release_year": null,
       "title": "Arcade Classics",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2362F1B9",
+        "no_intro_name": "Arcade Legends Sega Mega Drive (World) (Radica)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2362F1B9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "4ae516ca-c2b5-55e2-bb6f-a66f54a1ced3",
+      "release_year": null,
+      "title": "Arcade Legends Sega Mega Drive",
+      "variation": "Radica"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "12CAA444",
+        "genre": "Compilation",
+        "no_intro_name": "Arcade Legends Street Fighter II' - Special Champion Edition (World) (Radica)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:12CAA444",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9cf650c3-e921-5a50-897c-893d59a0315f",
+      "release_year": null,
+      "title": "Arcade Legends Street Fighter II': Special Champion Edition",
+      "variation": "Radica"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Arch%20Rivals%20-%20The%20Arcade%20Game%20%28USA%2C%20Europe%29.png",
@@ -3737,6 +4094,32 @@
       "release_year": 1994,
       "title": "Art of Fighting",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "64067C71",
+        "no_intro_name": "Asa Delta (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:64067C71",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "c3fe2033-e408-5fb4-ba42-49f11855154c",
+      "release_year": null,
+      "title": "Asa Delta",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Asterix%20and%20the%20Great%20Rescue%20%28USA%29.png",
@@ -4796,6 +5179,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "496EB1D1",
+        "genre": "Strategy",
+        "no_intro_name": "Baoxiao Sanguo (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:496EB1D1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "81f8944e-87f1-53f6-b59d-1265c0bacb5c",
+      "release_year": null,
+      "title": "Baoxiao Sanguo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DF107B54",
+        "genre": "Strategy",
+        "no_intro_name": "Baoxiao Sanguo (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:DF107B54",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "81f8944e-87f1-53f6-b59d-1265c0bacb5c",
+      "release_year": null,
+      "title": "Baoxiao Sanguo",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Barbie%20Super%20Model%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -5156,6 +5593,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "C6AD942D",
+        "no_intro_name": "Batalha Naval (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C6AD942D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "f9a8189d-8b75-5139-93a2-ef2c14ba4c7d",
+      "release_year": null,
+      "title": "Batalha Naval",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Batman%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -5440,6 +5903,38 @@
       "release_year": 1991,
       "title": "Batman: The Video Game",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B06674A8",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es"
+        ],
+        "no_intro_name": "Battle Frenzy (USA) (En,Fr,De,Es) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:B06674A8",
+      "images": [],
+      "language": "En,Fr,De,Es",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "129f4fb8-4884-5172-b362-4f4c2aebb2c6",
+      "release_year": null,
+      "title": "Battle Frenzy",
+      "variation": "Sega Channel"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Battle%20Golfer%20Yui%20%28Japan%29.png",
@@ -5949,6 +6444,32 @@
       "variation": "Evercade"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "650545A1",
+        "no_intro_name": "Beastball (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:650545A1",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6198d503-4679-5bd9-b0a5-2d21863a8895",
+      "release_year": null,
+      "title": "Beastball",
+      "variation": "Evercade"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Beauty%20and%20the%20Beast%20-%20Belle%27s%20Quest%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -6134,6 +6655,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "6332EDCC",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Beggar Prince (USA, Europe) (Rev 1) (Super Fighter Team)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Computer & Entertainment",
+      "external_id": "nointro:genesis:6332EDCC",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "NA/PAL",
+      "related_items_group": "121add80-c838-59b6-bb85-ac9751e28221",
+      "release_year": null,
+      "title": "Beggar Prince",
+      "variation": "Rev 1, Super Fighter Team"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "F3AF46CD",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Beggar Prince (USA, Europe) (Super Fighter Team)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Computer & Entertainment",
+      "external_id": "nointro:genesis:F3AF46CD",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "NA/PAL",
+      "related_items_group": "121add80-c838-59b6-bb85-ac9751e28221",
+      "release_year": null,
+      "title": "Beggar Prince",
+      "variation": "Super Fighter Team"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Best%20of%20the%20Best%20-%20Championship%20Karate%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -6270,6 +6849,32 @@
       "release_year": 1995,
       "title": "Bible Adventures",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "85B15A30",
+        "no_intro_name": "Bil Bolha (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:85B15A30",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "b49f7fd4-9250-5dd3-a401-37cbd3012537",
+      "release_year": null,
+      "title": "Bil Bolha",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Bill%20Walsh%20College%20Football%20%28USA%2C%20Europe%29.png",
@@ -6931,6 +7536,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "6389A658",
+        "genre": "Action",
+        "no_intro_name": "Bomber (USA) (Sega Gopher)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2005,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tec Toy",
+      "external_id": "nointro:genesis:6389A658",
+      "images": [],
+      "language": null,
+      "publisher": "Tec Toy",
+      "region": "NA",
+      "related_items_group": "84bc68c2-b109-5597-ac55-90e153a2f173",
+      "release_year": 2005,
+      "title": "Bomber",
+      "variation": "Sega Gopher"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "2A8C91CF",
+        "no_intro_name": "Bomber (Europe) (Sega Reactor)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2A8C91CF",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "84bc68c2-b109-5597-ac55-90e153a2f173",
+      "release_year": null,
+      "title": "Bomber",
+      "variation": "Sega Reactor"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Bonanza%20Bros.%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
       "custom_fields": {
         "countries": [
@@ -7270,6 +7929,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0AF12B94",
+        "no_intro_name": "Bottle Taps Race (USA)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:0AF12B94",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "790e0e04-44f3-555c-9e2e-b5a2f56b970e",
+      "release_year": null,
+      "title": "Bottle Taps Race",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "3AC22D51",
+        "no_intro_name": "Bottle Taps Race (Europe) (Sega Reactor)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:3AC22D51",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "790e0e04-44f3-555c-9e2e-b5a2f56b970e",
+      "release_year": null,
+      "title": "Bottle Taps Race",
+      "variation": "Sega Reactor"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Boxing%20Legends%20of%20the%20Ring%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -7407,6 +8118,34 @@
       "release_year": 1993,
       "title": "Bram Stoker's Dracula",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "F4554624",
+        "no_intro_name": "Brave Battle Saga - Legend of the Magic Warrior (USA, Europe) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:F4554624",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "3a7a578d-9274-531b-9391-85404ba2925b",
+      "release_year": null,
+      "title": "Brave Battle Saga: Legend of the Magic Warrior",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Brett%20Hull%20Hockey%2095%20%28USA%29.png",
@@ -8861,6 +9600,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "D6D7DE9F",
+        "no_intro_name": "Canhao (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:D6D7DE9F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "95417a9b-2adf-5bf4-91a2-57f2ca83c686",
+      "release_year": null,
+      "title": "Canhao",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Cannon%20Fodder%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -8948,6 +9713,33 @@
       "release_year": null,
       "title": "Cannon Fodder",
       "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F85DD66D",
+        "genre": "Strategy",
+        "no_intro_name": "Canon - The Legend of the New Gods (USA) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:F85DD66D",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "NA",
+      "related_items_group": "b84556f2-0c30-5c9d-85c8-5902bd9430c2",
+      "release_year": null,
+      "title": "Canon: The Legend of the New Gods",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Captain%20America%20and%20the%20Avengers%20%28USA%29.png",
@@ -9144,6 +9936,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E7B287FE",
+        "genre": "Puzzle",
+        "no_intro_name": "Cascade (World) (Super Fighter Team)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "release_month": 12,
+        "release_year": 2015,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Epyx",
+      "external_id": "nointro:genesis:E7B287FE",
+      "images": [],
+      "language": null,
+      "publisher": "Super Fighter Team",
+      "region": "WORLD",
+      "related_items_group": "be76335d-8bfb-5222-bd25-2a9b491b8283",
+      "release_year": 2015,
+      "title": "Cascade",
+      "variation": "Super Fighter Team"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Castle%20of%20Illusion%20Starring%20Mickey%20Mouse%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -9333,6 +10154,32 @@
       "release_year": 1994,
       "title": "Castlevania: The New Generation",
       "variation": "Mega Drive Mini, Genesis Mini"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "96CA83FA",
+        "no_intro_name": "Cavalos & Peoes (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:96CA83FA",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "eff2b918-c7be-54a0-a477-bfa714e2d594",
+      "release_year": null,
+      "title": "Cavalos & Peoes",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Centurion%20-%20Defender%20of%20Rome%20%28USA%2C%20Europe%29.png",
@@ -9754,6 +10601,89 @@
       "related_items_group": "34380db3-c1e8-5021-9b58-c371b8194206",
       "release_year": 1992,
       "title": "Championship Pro-Am",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2E2EA687",
+        "genre": "Board",
+        "no_intro_name": "Chaoji Dafuweng (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:2E2EA687",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "3466231f-8599-5c50-af6a-335af806b9eb",
+      "release_year": null,
+      "title": "Chaoji Dafuweng",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2B4B40E3",
+        "genre": "Board",
+        "no_intro_name": "Chaoji Mahjong Club (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2B4B40E3",
+      "images": [],
+      "language": null,
+      "publisher": "Creaton Softech",
+      "region": "TW",
+      "related_items_group": "55911bf6-fecc-5c64-a88c-bde77937003f",
+      "release_year": null,
+      "title": "Chaoji Mahjong Club",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "C37E6858",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Chaoji Poker (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C37E6858",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "b9a54310-c9d4-5550-a05d-5a5737ca2f27",
+      "release_year": null,
+      "title": "Chaoji Poker",
       "variation": null
     },
     {
@@ -12037,6 +12967,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "B0F5FED3",
+        "no_intro_name": "Corrida de Tampinhas (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:B0F5FED3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "fdb4a517-1536-59d7-a8d4-1f6e51d07cfe",
+      "release_year": null,
+      "title": "Corrida de Tampinhas",
+      "variation": "Mega Drive 4"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Cosmic%20Spacehead%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%29.png",
       "custom_fields": {
         "countries": [
@@ -13420,6 +14376,63 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0A885405",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Darius - Extra Version (Japan) (En) (Columbus Circle)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:0A885405",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "be9bb498-bc00-5c29-ae64-586c43f773f6",
+      "release_year": null,
+      "title": "Darius: Extra Version",
+      "variation": "Columbus Circle"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "7FDC6236",
+        "no_intro_name": "Darius - Extra Version (USA, Europe) (Strictly Limited Games)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7FDC6236",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "be9bb498-bc00-5c29-ae64-586c43f773f6",
+      "release_year": null,
+      "title": "Darius: Extra Version",
+      "variation": "Strictly Limited Games"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Dark%20Castle%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -13751,6 +14764,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "894686F0",
+        "genre": "Sports",
+        "no_intro_name": "Davis Cup World Tour (USA, Europe)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tengen",
+      "external_id": "nointro:genesis:894686F0",
+      "images": [],
+      "language": null,
+      "publisher": "Loriciels",
+      "region": "NA/PAL",
+      "related_items_group": "756a806c-3dfc-5aa9-9ed9-984ee8d9ffa3",
+      "release_year": null,
+      "title": "Davis Cup World Tour",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Daze%20Before%20Christmas%20%28Australia%29.png",
       "custom_fields": {
         "countries": [
@@ -14078,6 +15120,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Korea"
+        ],
+        "crc32": "1E740145",
+        "genre": "Shooter",
+        "languages": [
+          "Ja"
+        ],
+        "no_intro_name": "Desert Strike - Wangan Sakusen (Japan, Korea) (Ja)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Visual Concepts",
+      "external_id": "nointro:genesis:1E740145",
+      "images": [],
+      "language": "Ja",
+      "publisher": "Electronic Arts",
+      "region": "JP/KR",
+      "related_items_group": "3324d9f2-5ae5-5b0b-8196-023122018e1a",
+      "release_year": null,
+      "title": "Desert Strike: Wangan Sakusen",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "ED17976C",
+        "no_intro_name": "Devi to Pii (Japan) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:ED17976C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "121075c3-ae0c-5b50-b647-e1a015eed12e",
+      "release_year": null,
+      "title": "Devi to Pii",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Devil%20Crash%20MD%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -14308,6 +15408,61 @@
       "release_year": 1994,
       "title": "Dick Vitale's 'Awesome, Baby!' College Hoops",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "095B9A15",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Diguo Wangchao (Ya Se Chuanshuo) (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:095B9A15",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "TW",
+      "related_items_group": "66e5e939-8705-5c3b-9f2a-66b3fa8b38e0",
+      "release_year": null,
+      "title": "Diguo Wangchao",
+      "variation": "Ya Se Chuanshuo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6C097CB1",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Diguo Wangchao (Ya Se Chuanshuo) (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:6C097CB1",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "TW",
+      "related_items_group": "66e5e939-8705-5c3b-9f2a-66b3fa8b38e0",
+      "release_year": 1995,
+      "title": "Diguo Wangchao",
+      "variation": "Ya Se Chuanshuo"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Dino%20Dini%27s%20Soccer%20%28Europe%29%20%28En%2CFr%2CDe%29.png",
@@ -14637,6 +15792,34 @@
       "release_year": 1992,
       "title": "DJ Boy",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "AEA8B9B0",
+        "genre": "Action",
+        "no_intro_name": "Domine o Territorio (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "release_year": 2005,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tec Toy",
+      "external_id": "nointro:genesis:AEA8B9B0",
+      "images": [],
+      "language": null,
+      "publisher": "Tec Toy",
+      "region": "BR",
+      "related_items_group": "f79758dd-ae5d-58a9-a69d-b5ab707c9325",
+      "release_year": 2005,
+      "title": "Domine o Territorio",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Donald%20in%20Maui%20Mallard%20%28Brazil%29%20%28En%29.png",
@@ -15392,6 +16575,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "63847005",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Dragon Ball - Final Bout (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "DVS Electronic",
+      "external_id": "nointro:genesis:63847005",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "7c970c20-ae98-52ae-a0f2-79d4d133f792",
+      "release_year": null,
+      "title": "Dragon Ball: Final Bout",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Dragon%20Slayer%20-%20Eiyuu%20Densetsu%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -15817,6 +17030,34 @@
       "related_items_group": "f220e601-c946-5cfa-b209-6981fb20f2ea",
       "release_year": 1992,
       "title": "Dream Team USA",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "1D81A67C",
+        "no_intro_name": "Du Shen Zhi - Menghuan Poker (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:1D81A67C",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "8e370880-5777-53ff-b44d-83cebbbd5ee0",
+      "release_year": 1995,
+      "title": "Du Shen Zhi: Menghuan Poker",
       "variation": null
     },
     {
@@ -16560,6 +17801,38 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Taiwan"
+        ],
+        "crc32": "3519C422",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Earth Defense (USA, Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "AV Artisan",
+      "external_id": "nointro:genesis:3519C422",
+      "images": [],
+      "language": "En",
+      "publisher": "Realtec",
+      "region": "NA/TW",
+      "related_items_group": "b62000dd-b99a-54a4-a3b7-6800e7cd5625",
+      "release_year": null,
+      "title": "Earth Defense",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Earthworm%20Jim%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -16792,6 +18065,58 @@
       "release_year": 1995,
       "title": "Earthworm Jim 2",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7F9A6FD8",
+        "no_intro_name": "Earthworm Jim VideoHints 1 (USA) (Auto Demo) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7F9A6FD8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "2d8415e7-3020-59f6-8e91-b9eb19a16393",
+      "release_year": null,
+      "title": "Earthworm Jim VideoHints 1",
+      "variation": "Auto Demo, Sega Channel"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "0125FC8B",
+        "no_intro_name": "Earthworm Jim VideoHints 2 (USA) (Auto Demo) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:0125FC8B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "30511577-83a9-5c89-8680-e3851f8c9e05",
+      "release_year": null,
+      "title": "Earthworm Jim VideoHints 2",
+      "variation": "Auto Demo, Sega Channel"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ecco%20Jr.%20%28USA%2C%20Australia%29.png",
@@ -19302,6 +20627,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "56D2C71B",
+        "no_intro_name": "Fantasy Pinball (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:56D2C71B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "a3f6b998-0676-52da-87df-01ab6f697eb5",
+      "release_year": null,
+      "title": "Fantasy Pinball",
+      "variation": "Mega Drive 4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "DA31F3AC",
+        "no_intro_name": "Fantasy Zone (World) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:DA31F3AC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d542fd44-364a-59d7-929d-ed700b88e0fe",
+      "release_year": null,
+      "title": "Fantasy Zone",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Fastest%201%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -19694,6 +21071,85 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6A382B60",
+        "genre": "Strategy",
+        "no_intro_name": "Feng Shen Yingjie Chuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:6A382B60",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "TW",
+      "related_items_group": "791c72ec-01d3-513b-8e2e-1b2952763969",
+      "release_year": null,
+      "title": "Feng Shen Yingjie Chuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "China"
+        ],
+        "crc32": "8D40D64F",
+        "no_intro_name": "Fengkuang Taohuayuan (China)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "CN"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:8D40D64F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "CN",
+      "related_items_group": "df7ddda6-60f8-5336-aa87-18166ae46f4d",
+      "release_year": null,
+      "title": "Fengkuang Taohuayuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2F15BB22",
+        "no_intro_name": "Fengkuang Taohuayuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Creaton Softech",
+      "external_id": "nointro:genesis:2F15BB22",
+      "images": [],
+      "language": null,
+      "publisher": "Creaton Softech",
+      "region": "TW",
+      "related_items_group": "df7ddda6-60f8-5336-aa87-18166ae46f4d",
+      "release_year": null,
+      "title": "Fengkuang Taohuayuan",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ferias%20Frustradas%20do%20Pica%20Pau%20%28Brazil%29.png",
       "custom_fields": {
         "countries": [
@@ -19883,6 +21339,32 @@
       "release_year": 1995,
       "title": "Fever Pitch Soccer",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "627D9651",
+        "no_intro_name": "Fica 1 (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:627D9651",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "f7ef58a0-5ea7-546e-b336-e6d5bf095500",
+      "release_year": null,
+      "title": "Fica 1",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/FIFA%2098%20-%20Road%20to%20World%20Cup%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%2CSv%29.png",
@@ -20898,6 +22380,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "9D2510BD",
+        "no_intro_name": "Forca Alienigena (Brazil)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:9D2510BD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "0b590386-f828-573d-ba0c-3de74bb81814",
+      "release_year": null,
+      "title": "Forca Alienigena",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Foreman%20for%20Real%20%28World%29.png",
       "custom_fields": {
         "countries": [
@@ -21449,6 +22957,32 @@
       "release_year": 1991,
       "title": "Fushigi no Umi no Nadia",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DFECFDAC",
+        "no_intro_name": "Futari de Puyo Puyo Sun (Japan) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:DFECFDAC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "01f80923-f4a2-583a-b165-3e83640f3c4e",
+      "release_year": null,
+      "title": "Futari de Puyo Puyo Sun",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/G-LOC%20-%20Air%20Battle%20%28USA%29%20%28Sega%20Channel%29.png",
@@ -22087,6 +23621,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A9E35705",
+        "no_intro_name": "Garfield - The Lost Levels (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:A9E35705",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9eedaef3-edd4-5eea-9978-7eae7f2add32",
+      "release_year": null,
+      "title": "Garfield: The Lost Levels",
+      "variation": "Sega Channel"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Gargoyles%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -22551,6 +24111,33 @@
       "release_year": null,
       "title": "General Chaos Daikonsen",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AEB3C10C",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Generals of the Yang Family - Clan of Heroes (USA) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Taiwan Information",
+      "external_id": "nointro:genesis:AEB3C10C",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "NA",
+      "related_items_group": "1296417b-2bbb-5551-b229-fcc36bcfb0f1",
+      "release_year": null,
+      "title": "Generals of the Yang Family: Clan of Heroes",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Generations%20Lost%20%28USA%2C%20Europe%29.png",
@@ -24101,6 +25688,92 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "FE187C5D",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Guaishou Jingji Chang - Pokemon Stadium (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:FE187C5D",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "d108b43b-cd0a-5dad-8c8a-7762cdf14a8c",
+      "release_year": null,
+      "title": "Guaishou Jingji Chang: Pokemon Stadium",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "38F51F5A",
+        "no_intro_name": "Guerra dos Monstros (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:38F51F5A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "445b04fd-6d87-55f3-93dc-f713a7bdcaaa",
+      "release_year": null,
+      "title": "Guerra dos Monstros",
+      "variation": "Mega Drive 4"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "E5785D45",
+        "genre": "Lightgun Shooter",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Gunfight 3 in 1 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E5785D45",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "88024cf3-a58f-591c-bf5c-f12575239022",
+      "release_year": null,
+      "title": "Gunfight 3 in 1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Gunship%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -24842,6 +26515,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "31449113",
+        "no_intro_name": "Hei Tao 2 - Super Big 2 (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:31449113",
+      "images": [],
+      "language": null,
+      "publisher": "King Tec Information Co., Ltd.",
+      "region": "TW",
+      "related_items_group": "3afc9413-6347-5f58-8cf5-25f5f8804fcb",
+      "release_year": null,
+      "title": "Hei Tao 2: Super Big 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Hellfire%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -25118,6 +26817,36 @@
       "variation": "Retro-Bit"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "292623DB",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Hercules 2 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:292623DB",
+      "images": [],
+      "language": "En",
+      "publisher": "IGS",
+      "region": "TW",
+      "related_items_group": "29412f56-f551-5f73-b69d-a24820244b1d",
+      "release_year": null,
+      "title": "Hercules 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Herzog%20Zwei%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -25209,6 +26938,32 @@
       "release_year": null,
       "title": "Herzog Zwei",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "2F6F3168",
+        "no_intro_name": "Hexagonos (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2F6F3168",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "8b6ffc47-ba45-511e-ba96-2a326f5e2e77",
+      "release_year": null,
+      "title": "Hexagonos",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/High%20Seas%20Havoc%20%28USA%29%20%28En%2CJa%29.png",
@@ -25493,6 +27248,37 @@
       "variation": "Sega Channel"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "065D2019",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Hongzha Xiaozi - Bomboy (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:065D2019",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "199606bd-71ea-5220-8b08-b4756a73a4ac",
+      "release_year": 1993,
+      "title": "Hongzha Xiaozi: Bomboy",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Honoo%20no%20Toukyuuji%20-%20Dodge%20Danpei%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -25630,6 +27416,88 @@
       "related_items_group": "72b0aeb5-e718-5db3-8c46-092eda53bf9f",
       "release_year": 1993,
       "title": "Hook",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C2DBF2AE",
+        "no_intro_name": "Hoops Shut Up and Jam 2 (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C2DBF2AE",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f553e1e7-6bd7-5cec-8939-82100704a65b",
+      "release_year": null,
+      "title": "Hoops Shut Up and Jam 2",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "DF72BD79",
+        "no_intro_name": "Hoops Shut Up and Jam! (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:DF72BD79",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "dece429a-95c0-5b1a-8d28-677eee702f28",
+      "release_year": null,
+      "title": "Hoops Shut Up and Jam!",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DECDF740",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Huanle Taoqi Shu - Smart Mouse (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Ming Super Chip Electronic",
+      "external_id": "nointro:genesis:DECDF740",
+      "images": [],
+      "language": "En",
+      "publisher": "Ming Super Chip Electronic",
+      "region": "TW",
+      "related_items_group": "a4f099ef-1994-57a4-9528-174a7c7bd0eb",
+      "release_year": null,
+      "title": "Huanle Taoqi Shu: Smart Mouse",
       "variation": null
     },
     {
@@ -26576,6 +28444,32 @@
       "release_year": 1996,
       "title": "International Superstar Soccer Deluxe",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7302F98D",
+        "no_intro_name": "Iron Hammer (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7302F98D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a2fcd30c-6e7c-5aa2-92e0-5f4d10069c93",
+      "release_year": null,
+      "title": "Iron Hammer",
+      "variation": "Sega Channel"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ishido%20-%20The%20Way%20of%20Stones%20%28USA%29.png",
@@ -27799,6 +29693,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "F9CD7079",
+        "genre": "Action",
+        "no_intro_name": "Jim Power - The Lost Dimension in 3D (World)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Loriciel",
+      "external_id": "nointro:genesis:F9CD7079",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "WORLD",
+      "related_items_group": "cb258220-86f0-58bd-90a7-bdb9af257d38",
+      "release_year": null,
+      "title": "Jim Power: The Lost Dimension in 3D",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Jimmy%20White%27s%20Whirlwind%20Snooker%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -27843,6 +29764,60 @@
       "related_items_group": "a0966baf-cd50-5149-adf4-a531c70f80a4",
       "release_year": 1994,
       "title": "Jimmy White's Whirlwind Snooker",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "72DD884F",
+        "genre": "Action",
+        "no_intro_name": "Jin Guanjun Xiongdi Xiang - Shijie Zhibang Zhengba Zhan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:72DD884F",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "5ab169a9-af8c-5ab5-852b-43b62864db5a",
+      "release_year": null,
+      "title": "Jin Guanjun Xiongdi Xiang: Shijie Zhibang Zhengba Zhan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "E9829B22",
+        "genre": "Board",
+        "no_intro_name": "Jiuji Mahjong II (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E9829B22",
+      "images": [],
+      "language": null,
+      "publisher": "Sun Green",
+      "region": "TW",
+      "related_items_group": "92ac5f09-8e07-5706-9a71-46ff5e8d9c6a",
+      "release_year": null,
+      "title": "Jiuji Mahjong II",
       "variation": null
     },
     {
@@ -28815,6 +30790,32 @@
       "release_year": 1993,
       "title": "Jungle Strike: Uketsugareta Kyouki",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "D8C97667",
+        "no_intro_name": "Junte 4 (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:D8C97667",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "d2b3f4a6-457a-5813-89c3-ad059f3a3402",
+      "release_year": null,
+      "title": "Junte 4",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Jurassic%20Park%20%28Japan%29%20%28En%29.png",
@@ -30082,6 +32083,32 @@
       "variation": "Tengen"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B8D4E0BD",
+        "no_intro_name": "Klondike (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:B8D4E0BD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "673ee281-b8b7-58cf-9134-4df19ed51b2b",
+      "release_year": null,
+      "title": "Klondike",
+      "variation": "Sega Channel"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Koutetsu%20Teikoku%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -30694,6 +32721,61 @@
       "variation": "Sega Channel"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "10FEDB8F",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Landstalker - Die Schaetze von Koenig Nolo (Germany)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "670-3465-03",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Climax Entertainment",
+      "external_id": "nointro:genesis:10FEDB8F",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "PAL",
+      "related_items_group": "9367e7a9-edbe-55c0-a8ca-57aff349d7ba",
+      "release_year": null,
+      "title": "Landstalker: Die Schaetze von Koenig Nolo",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Germany"
+        ],
+        "crc32": "FC64BB8C",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Landstalker - Die Schaetze von Koenig Nolo (Germany) (Mega Drive Mini, Genesis Mini)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Climax Entertainment",
+      "external_id": "nointro:genesis:FC64BB8C",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "PAL",
+      "related_items_group": "9367e7a9-edbe-55c0-a8ca-57aff349d7ba",
+      "release_year": null,
+      "title": "Landstalker: Die Schaetze von Koenig Nolo",
+      "variation": "Mega Drive Mini, Genesis Mini"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Landstalker%20-%20Koutei%20no%20Zaihou%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -31256,6 +33338,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "72F11771",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Legend of Wukong (USA, Europe) (Super Fighter Team)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:genesis:72F11771",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "NA/PAL",
+      "related_items_group": "bb8e3c5b-4063-5bd6-b451-bbb4dc258d43",
+      "release_year": null,
+      "title": "Legend of Wukong",
+      "variation": "Super Fighter Team"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Legende%20de%20Thor%2C%20La%20%28France%29.png",
       "custom_fields": {
         "countries": [
@@ -31345,6 +33456,37 @@
       "release_year": 1995,
       "title": "Legende de Thor, La",
       "variation": "Mega Drive Mini, Genesis Mini"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "D5FCC49F",
+        "genre": "Shoot'em Up",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Leidian Chuanshuo II (Thunderbolt II) (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1995,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:D5FCC49F",
+      "images": [],
+      "language": "En",
+      "publisher": "Ming Super Chip Electronic",
+      "region": "TW",
+      "related_items_group": "6a55923b-092c-5025-a09a-f4866aab8958",
+      "release_year": 1995,
+      "title": "Leidian Chuanshuo II",
+      "variation": "Thunderbolt II"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Lemmings%20%28Japan%2C%20Korea%29%20%28En%29.png",
@@ -32629,6 +34771,64 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "64E7F1CD",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Mad Stalker - Full Metal Forth (Japan) (En) (Columbus Circle)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Family Soft",
+      "external_id": "nointro:genesis:64E7F1CD",
+      "images": [],
+      "language": "En",
+      "publisher": "Columbus Circle",
+      "region": "JP",
+      "related_items_group": "570b11ed-cfee-5f4a-9c67-6046059aa321",
+      "release_year": null,
+      "title": "Mad Stalker: Full Metal Forth",
+      "variation": "Columbus Circle"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "18DA06C5",
+        "no_intro_name": "Mad Stalker - Full Metal Forth (USA, Europe) (Strictly Limited Games)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:18DA06C5",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "570b11ed-cfee-5f4a-9c67-6046059aa321",
+      "release_year": null,
+      "title": "Mad Stalker: Full Metal Forth",
+      "variation": "Strictly Limited Games"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Madden%20NFL%20%2794%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -32912,6 +35112,93 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "3EC61DC1",
+        "genre": "Puzzle",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Magic Bubble (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:3EC61DC1",
+      "images": [],
+      "language": "En",
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "3e03538b-c456-5058-8bcf-1ff1a292eb04",
+      "release_year": null,
+      "title": "Magic Bubble",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "8362D852",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Magic Girl (USA, Europe) (Super Fighter Team)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_month": 12,
+        "release_year": 2015,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:8362D852",
+      "images": [],
+      "language": null,
+      "publisher": "Super Fighter Team",
+      "region": "NA/PAL",
+      "related_items_group": "7be04af7-d86e-5aa3-9f87-b846a7e44175",
+      "release_year": 2015,
+      "title": "Magic Girl",
+      "variation": "Super Fighter Team"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "82C88EC9",
+        "no_intro_name": "Magic Girl (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:82C88EC9",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "7be04af7-d86e-5aa3-9f87-b846a7e44175",
+      "release_year": null,
+      "title": "Magic Girl",
+      "variation": "Evercade"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Magical%20Hat%20no%20Buttobi%20Turbo%21%20Daibouken%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -33050,6 +35337,60 @@
       "related_items_group": "986959cb-fe37-5aa7-bb89-ea08c4e07793",
       "release_year": 1989,
       "title": "Mahjong Cop Ryuu: Shiro Ookami no Yabou",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "12E35994",
+        "genre": "Board",
+        "no_intro_name": "Mahjong Emo Ta - Devilish Mahjong Tower (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:12E35994",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "ca17dff7-8d08-5c30-ae4e-410616d81fb2",
+      "release_year": null,
+      "title": "Mahjong Emo Ta: Devilish Mahjong Tower",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DDD02BA4",
+        "genre": "Board",
+        "no_intro_name": "Mahjong Qingren (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:DDD02BA4",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "0f62acb7-344f-5d23-9840-80063ee27869",
+      "release_year": null,
+      "title": "Mahjong Qingren",
       "variation": null
     },
     {
@@ -35042,6 +37383,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "CDE15A2A",
+        "franchise": "Turrican",
+        "genre": "Platform",
+        "no_intro_name": "Mega Turrican - Director's Cut (USA, Europe)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Factor 5",
+      "external_id": "nointro:genesis:CDE15A2A",
+      "images": [],
+      "language": null,
+      "publisher": "Data East",
+      "region": "NA/PAL",
+      "related_items_group": "2dbc9b6b-47a8-5b8e-98b1-36adfde8d50b",
+      "release_year": null,
+      "title": "Mega Turrican: Director's Cut",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Mega-lo-Mania%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -35363,6 +37734,33 @@
       "related_items_group": "3fe5d739-a65b-5d46-944b-c483315028bb",
       "release_year": null,
       "title": "Menacer: 6-Game Cartridge",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "42DC03E4",
+        "genre": "Gambling",
+        "no_intro_name": "Menghuan Shuiguo Pan - 777 Casino (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:42DC03E4",
+      "images": [],
+      "language": null,
+      "publisher": "City Man Technology",
+      "region": "TW",
+      "related_items_group": "4fc77ee4-d40e-5bfc-a4d4-867cfd09b101",
+      "release_year": null,
+      "title": "Menghuan Shuiguo Pan: 777 Casino",
       "variation": null
     },
     {
@@ -36953,6 +39351,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "11E367A1",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "MK5 - Mortal Kombat Mythologies - Sub-Zero (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:11E367A1",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "9d6aa055-2448-5064-acad-45da8eafdc82",
+      "release_year": null,
+      "title": "MK5: Mortal Kombat Mythologies: Sub-Zero",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/MLBPA%20Baseball%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -37329,6 +39757,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "F75A9AB3",
+        "no_intro_name": "Mosaico (Brazil) (Super Mega Drive 3)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:F75A9AB3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "e022a537-134e-5728-82d9-2a9e6852c163",
+      "release_year": null,
+      "title": "Mosaico",
+      "variation": "Super Mega Drive 3"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "025482A8",
+        "no_intro_name": "Mountain Sports (USA) (Auto Demo)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:025482A8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "60baf938-2d81-5012-9650-a6fafc19d321",
+      "release_year": null,
+      "title": "Mountain Sports",
+      "variation": "Auto Demo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Mr.%20Nutz%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -37557,6 +40037,33 @@
       "related_items_group": "9ea91937-b493-554e-878e-65bda7179af3",
       "release_year": 1992,
       "title": "Muhammad Ali Heavyweight Boxing",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "796882B8",
+        "genre": "Platform",
+        "no_intro_name": "Mulan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Sega",
+      "external_id": "nointro:genesis:796882B8",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "TW",
+      "related_items_group": "60cbfe11-a2b1-59bd-b4ef-10c9edb925d6",
+      "release_year": null,
+      "title": "Mulan",
       "variation": null
     },
     {
@@ -42012,6 +44519,32 @@
       "variation": "Sega Channel"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "69412AE8",
+        "no_intro_name": "Outworld 2375 A.D. (USA) (HeartBeat Catalyst)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:69412AE8",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "89e0527d-116e-50fb-898b-77e3ed207098",
+      "release_year": null,
+      "title": "Outworld 2375 A.D.",
+      "variation": "HeartBeat Catalyst"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ozaki%20Naomichi%20no%20Super%20Masters%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -42056,6 +44589,63 @@
       "related_items_group": "18f471fe-84fd-5e5f-a2cf-33521e6e8724",
       "release_year": 1989,
       "title": "Ozaki Naomichi no Super Masters",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FE9B4C7F",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "P-47 II MD (Japan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:FE9B4C7F",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fcccd9e7-16a5-5383-8f66-fabd3160a000",
+      "release_year": null,
+      "title": "P-47 II MD",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "2FE6BF42",
+        "no_intro_name": "P-47 II MD (USA, Europe)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2FE6BF42",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "fcccd9e7-16a5-5383-8f66-fabd3160a000",
+      "release_year": null,
+      "title": "P-47 II MD",
       "variation": null
     },
     {
@@ -42616,6 +45206,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "43386DFD",
+        "no_intro_name": "Paperboy & RoadBlasters (USA) (Auto Demo)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:43386DFD",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f779e1fa-f89c-560f-94e0-cd5b5927db94",
+      "release_year": null,
+      "title": "Paperboy & RoadBlasters",
+      "variation": "Auto Demo"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Paperboy%202%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -42892,6 +45508,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "D2943456",
+        "no_intro_name": "Pedreiro Polar (Brazil) (Super Mega Drive 3)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:D2943456",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "14c99ee3-e46d-54d4-bb7a-55d5f1cf7e14",
+      "release_year": null,
+      "title": "Pedreiro Polar",
+      "variation": "Super Mega Drive 3"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Pele%20II%20-%20World%20Tournament%20Soccer%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -42982,6 +45624,32 @@
       "release_year": null,
       "title": "Pele!",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Brazil"
+        ],
+        "crc32": "E531826B",
+        "no_intro_name": "Pense Bem (Brazil) (Mega Drive 4)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "BR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E531826B",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "17711e26-4412-5cc4-aceb-71ef01a30a83",
+      "release_year": null,
+      "title": "Pense Bem",
+      "variation": "Mega Drive 4"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Pepenga%20Pengo%20%28Japan%29%20%28En%29.png",
@@ -45063,6 +47731,96 @@
       "variation": "Evercade"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "30F7031F",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pikachu II - Pocket Monster II (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "DVS Electronic Co",
+      "external_id": "nointro:genesis:30F7031F",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "25992d12-c60b-5ad8-bf31-db2395870497",
+      "release_year": null,
+      "title": "Pikachu II: Pocket Monster II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F68F6367",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pikachu - Pocket Monster (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "DVS Electronic Co",
+      "external_id": "nointro:genesis:F68F6367",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "c37c4df1-6422-5246-a5fe-2b8901c07203",
+      "release_year": null,
+      "title": "Pikachu: Pocket Monster",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "FB176667",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Pikachu - Pocket Monster (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "DVS Electronic Co",
+      "external_id": "nointro:genesis:FB176667",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "c37c4df1-6422-5246-a5fe-2b8901c07203",
+      "release_year": null,
+      "title": "Pikachu: Pocket Monster",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Pink%20Goes%20to%20Hollywood%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -45517,6 +48275,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AE28D9EB",
+        "genre": "Gambling",
+        "no_intro_name": "Poker Club 6 in 1 (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Sachen",
+      "external_id": "nointro:genesis:AE28D9EB",
+      "images": [],
+      "language": null,
+      "publisher": "Sachen",
+      "region": "TW",
+      "related_items_group": "db891649-1b61-5ec2-913a-00647643f22a",
+      "release_year": null,
+      "title": "Poker Club 6 in 1",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Populous%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -45814,6 +48599,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8280D1B3",
+        "no_intro_name": "Power Football (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:8280D1B3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "457d3f0d-a8f1-5362-84a2-1e94165770a2",
+      "release_year": null,
+      "title": "Power Football",
+      "variation": "Evercade"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Power%20Monger%20%28Japan%2C%20Korea%29%20%28Ja%29.png",
       "custom_fields": {
         "countries": [
@@ -45906,6 +48717,36 @@
       "related_items_group": "99004fbe-71b4-5483-a54c-76f9cca0417c",
       "release_year": null,
       "title": "Power Monger",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "1046D696",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Power Rangers - The Fighting Edition (Russia) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:1046D696",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "763104c6-17d5-523c-b224-1d8efc3847e9",
+      "release_year": null,
+      "title": "Power Rangers: The Fighting Edition",
       "variation": null
     },
     {
@@ -50257,6 +53098,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "3EE639F0",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Rockman X3 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:3EE639F0",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "0b1e345e-c74e-53c8-8db9-fd779821bf84",
+      "release_year": null,
+      "title": "Rockman X3",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Rockman%20-%20Mega%20World%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -51254,6 +54125,36 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B11BD611",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Samurai Shodown vs Soul Edge (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "X BOY",
+      "external_id": "nointro:genesis:B11BD611",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "2fdaa728-58ef-5cd0-a94f-f054207cbb25",
+      "release_year": null,
+      "title": "Samurai Shodown vs Soul Edge",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Samurai%20Spirits%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -51488,6 +54389,87 @@
       "release_year": 1991,
       "title": "Sangokushi Retsuden: Ransei no Eiyuutachi",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "3A71E961",
+        "genre": "Action",
+        "no_intro_name": "Sanguo Yanyi - Huoshao Chibi (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:3A71E961",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "0bbd89e3-f24e-520d-9f95-4150fde99d98",
+      "release_year": null,
+      "title": "Sanguo Yanyi: Huoshao Chibi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "CD7E53D0",
+        "franchise": "Romance of the Three Kingdoms",
+        "genre": "Strategy",
+        "no_intro_name": "Sanguozhi V (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SKOB",
+      "external_id": "nointro:genesis:CD7E53D0",
+      "images": [],
+      "language": null,
+      "publisher": "SKOB",
+      "region": "TW",
+      "related_items_group": "78e7aa37-59bc-5ae0-bd0e-bd7ebe8fca53",
+      "release_year": null,
+      "title": "Sanguozhi V",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "84081204",
+        "no_intro_name": "Sanrin San-chan - Spatter (World) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:84081204",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "348fcf41-ef48-5b1b-a2d4-a5510e5d6bf1",
+      "release_year": null,
+      "title": "Sanrin San-chan: Spatter",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sansan%20%28Japan%29.png",
@@ -52852,6 +55834,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B4F4249F",
+        "genre": "Board",
+        "no_intro_name": "Shiliu Zhang Mahjong II (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:B4F4249F",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "df6e149f-f084-53ab-82ae-10f877bac52f",
+      "release_year": null,
+      "title": "Shiliu Zhang Mahjong II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "36407C82",
+        "genre": "Board",
+        "no_intro_name": "Shiliu Zhang Mahjong - Xiangyan Meiren Pian (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:36407C82",
+      "images": [],
+      "language": null,
+      "publisher": "Sun Green",
+      "region": "TW",
+      "related_items_group": "147de3a1-ba9f-54b8-9161-c7d97f20a004",
+      "release_year": null,
+      "title": "Shiliu Zhang Mahjong: Xiangyan Meiren Pian",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Shin%20Changsegi%20-%20Ragnacenty%20%28Korea%29.png",
       "custom_fields": {
         "countries": [
@@ -53646,6 +56682,58 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "68B372F6",
+        "no_intro_name": "Shisan Zhang Mahjong - 98 Mei Shaonu (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:68B372F6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "20c29ab7-e8eb-58f9-9521-5994e7dce9c2",
+      "release_year": null,
+      "title": "Shisan Zhang Mahjong: 98 Mei Shaonu",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "9B691779",
+        "no_intro_name": "Shisan Zhang Mahjong - Zhongguo Meinu Pian (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:9B691779",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "2c05eef5-47e5-586b-a46c-046cca250ae8",
+      "release_year": null,
+      "title": "Shisan Zhang Mahjong: Zhongguo Meinu Pian",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Shiten%20Myouou%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -53873,6 +56961,59 @@
       "related_items_group": "f91d6919-fe67-5e4b-ad25-6e4773e4809c",
       "release_year": 2002,
       "title": "Show do Milhao: Volume 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "3E9E010C",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Shuihu Fengyun Zhuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:3E9E010C",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "TW",
+      "related_items_group": "16d6c145-a342-561f-8c08-1b5ee48b3ffe",
+      "release_year": null,
+      "title": "Shuihu Fengyun Zhuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "61E458C3",
+        "no_intro_name": "Shuihu Zhuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:61E458C3",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "TW",
+      "related_items_group": "79dcc6ee-a3f5-5bd7-af5c-231e43baeb2a",
+      "release_year": null,
+      "title": "Shuihu Zhuan",
       "variation": null
     },
     {
@@ -54342,6 +57483,33 @@
       "release_year": 1992,
       "title": "Slime World",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "FB01C832",
+        "genre": "Puzzle",
+        "no_intro_name": "Smart Mouse (USA) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Ming Super Chip Electronic",
+      "external_id": "nointro:genesis:FB01C832",
+      "images": [],
+      "language": null,
+      "publisher": "Ming Super Chip Electronic",
+      "region": "NA",
+      "related_items_group": "1e22b139-5b39-5f93-854b-f0662d300605",
+      "release_year": null,
+      "title": "Smart Mouse",
+      "variation": "Piko Interactive"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Snake%20Rattle%20n%20Roll%20%28Europe%29.png",
@@ -54893,6 +58061,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "87F40B6A",
+        "no_intro_name": "Sonic & Knuckles (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:87F40B6A",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "5ab3212e-3d99-5ba8-b5a7-f7cf1f49796f",
+      "release_year": null,
+      "title": "Sonic & Knuckles",
+      "variation": "Sega Channel"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20_%20Knuckles%20%28World%29.png",
       "custom_fields": {
         "countries": [
@@ -54934,6 +58128,189 @@
       "release_year": null,
       "title": "Sonic & Knuckles",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "92F0929E",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "no_intro_name": "Sonic & Knuckles + Sonic 3 (Europe) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega Technical Institute",
+      "external_id": "nointro:genesis:92F0929E",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "PAL",
+      "related_items_group": "8bc533b0-312f-5e38-8e61-0295beb812aa",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic 3",
+      "variation": "Lock-On"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe",
+          "Korea"
+        ],
+        "crc32": "B6C67EAC",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sonic & Knuckles + Sonic The Hedgehog (Japan, Europe, Korea) (En) (Rev A) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "PAL",
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega Technical Institute",
+      "external_id": "nointro:genesis:B6C67EAC",
+      "images": [],
+      "language": "En",
+      "publisher": "Sega",
+      "region": "JP/PAL/KR",
+      "related_items_group": "23df0596-3a35-5985-a65f-e9acdaed3ce9",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic The Hedgehog",
+      "variation": "Rev A, Lock-On"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "E01F6ED5",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "no_intro_name": "Sonic & Knuckles + Sonic The Hedgehog (USA, Europe) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "serial": "1563",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega Technical Institute",
+      "external_id": "nointro:genesis:E01F6ED5",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "NA/PAL",
+      "related_items_group": "23df0596-3a35-5985-a65f-e9acdaed3ce9",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic The Hedgehog",
+      "variation": "Lock-On"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2AC1E7C6",
+        "no_intro_name": "Sonic & Knuckles + Sonic The Hedgehog 2 (World) (Rev A) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "1563",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2AC1E7C6",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "52e04fe0-7cda-5e1e-836c-a35142466d2f",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic The Hedgehog 2",
+      "variation": "Rev A, Lock-On"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Korea"
+        ],
+        "crc32": "0C06AA82",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Sonic & Knuckles + Sonic The Hedgehog 3 (Japan, Korea) (En) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "KR"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega Technical Institute",
+      "external_id": "nointro:genesis:0C06AA82",
+      "images": [],
+      "language": "En",
+      "publisher": "Sega",
+      "region": "JP/KR",
+      "related_items_group": "7819b19f-c7e1-52b4-a65e-398bf0820328",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic The Hedgehog 3",
+      "variation": "Lock-On"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "63522553",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "no_intro_name": "Sonic & Knuckles + Sonic The Hedgehog 3 (USA) (Lock-On)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "serial": "1563",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega Technical Institute",
+      "external_id": "nointro:genesis:63522553",
+      "images": [],
+      "language": null,
+      "publisher": "Sega",
+      "region": "NA",
+      "related_items_group": "7819b19f-c7e1-52b4-a65e-398bf0820328",
+      "release_year": null,
+      "title": "Sonic & Knuckles + Sonic The Hedgehog 3",
+      "variation": "Lock-On"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%203%20%28Europe%29.png",
@@ -56036,6 +59413,36 @@
       "related_items_group": "38ab8bff-64b9-5c22-8847-db0629887720",
       "release_year": 1990,
       "title": "Sorcerian",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F26F88D1",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Soul Blade (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:F26F88D1",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "41323fc7-f7a0-5fec-88f3-2f770ceade99",
+      "release_year": null,
+      "title": "Soul Blade",
       "variation": null
     },
     {
@@ -57618,6 +61025,60 @@
       "release_year": 1990,
       "title": "Star Cruiser",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E4D0D259",
+        "no_intro_name": "Star Mobile (Japan) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E4D0D259",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "286fdcc1-86ae-58e8-b7c8-18b5bcbe449f",
+      "release_year": null,
+      "title": "Star Mobile",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "39466559",
+        "no_intro_name": "Star Mobile (USA, Europe) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:39466559",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "286fdcc1-86ae-58e8-b7c8-18b5bcbe449f",
+      "release_year": null,
+      "title": "Star Mobile",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Star%20Odyssey%20%28USA%29%20%28Super%20Fighter%20Team%29.png",
@@ -59840,6 +63301,37 @@
       "variation": "Rev A"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "8E7D9177",
+        "franchise": "Donkey Kong",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Donkey Kong 99 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:8E7D9177",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "bec4abe3-12a7-58bc-ae94-7dab3ea535fb",
+      "release_year": null,
+      "title": "Super Donkey Kong 99",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Super%20Fantasy%20Zone%20%28Japan%29%20%28En%2CJa%29.png",
       "custom_fields": {
         "countries": [
@@ -60418,6 +63910,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "413DFEE2",
+        "franchise": "Donkey Kong",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super King Kong 99 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:413DFEE2",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "1a38aa0a-182f-579f-bd07-5958dc3f7678",
+      "release_year": null,
+      "title": "Super King Kong 99",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Super%20League%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -60506,6 +64029,146 @@
       "related_items_group": "02bac858-8b85-5429-994d-695e5f5ba8df",
       "release_year": null,
       "title": "Super League",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C2840B00",
+        "no_intro_name": "Super Locomotive (World) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C2840B00",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "bbfcd984-cd48-597e-befb-04f45d14e03c",
+      "release_year": null,
+      "title": "Super Locomotive",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "E24AC6B2",
+        "no_intro_name": "Super Magican - Ling Huan Daoshi (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:E24AC6B2",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "4039741d-bfde-56ea-b0e1-878875a68b5f",
+      "release_year": null,
+      "title": "Super Magican: Ling Huan Daoshi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "9CFA2BD8",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Mario Bros. (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:9CFA2BD8",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "f537ac5d-9152-5a1e-b360-53fc34085c7b",
+      "release_year": null,
+      "title": "Super Mario Bros.",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "CF540BA6",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Mario World (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:CF540BA6",
+      "images": [],
+      "language": "En",
+      "publisher": "Jazz Dark",
+      "region": "TW",
+      "related_items_group": "64002696-a6c8-535c-b4bb-f461d6c10719",
+      "release_year": null,
+      "title": "Super Mario World",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "E7AC4161",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Mario World 64 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E7AC4161",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "9815ac8b-b868-5f2d-ad42-3a1e1e692ceb",
+      "release_year": null,
+      "title": "Super Mario World 64",
       "variation": null
     },
     {
@@ -61166,6 +64829,35 @@
       "release_year": null,
       "title": "Super Street Fighter II: The New Challengers",
       "variation": "Mega Drive Mini 2, Genesis Mini 2"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "5E519EA1",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Super Tank War (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:5E519EA1",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "98bef58c-aecf-5535-8f40-a111f5ac63ae",
+      "release_year": null,
+      "title": "Super Tank War",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Super%20Thunder%20Blade%20%28Japan%29%20%28En%29%20%28Launch%20Cart%29.png",
@@ -62099,6 +65791,33 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "D37A37C6",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Taikong Zhanshi - Mofa Zhanshi (Barver Battle Saga) (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Chuanpu",
+      "external_id": "nointro:genesis:D37A37C6",
+      "images": [],
+      "language": null,
+      "publisher": "Chuanpu",
+      "region": "TW",
+      "related_items_group": "9ae94c63-f599-567a-b06a-550b4a445497",
+      "release_year": null,
+      "title": "Taikong Zhanshi: Mofa Zhanshi",
+      "variation": "Barver Battle Saga"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Taikou%20Risshiden%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -62144,6 +65863,32 @@
       "related_items_group": "5c4e7e8f-cd17-5e81-beea-c7e19fc4d23d",
       "release_year": 1993,
       "title": "Taikou Risshiden",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "BAF20F81",
+        "no_intro_name": "Taiwan Daheng (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "C&E",
+      "external_id": "nointro:genesis:BAF20F81",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "b6cd0191-933f-52f2-af47-b7c4f7d86589",
+      "release_year": null,
+      "title": "Taiwan Daheng",
       "variation": null
     },
     {
@@ -63408,6 +67153,34 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "7FB1356E",
+        "franchise": "Teenage Mutant Ninja Turtles",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Teenage Mutant Ninja Turtles - The Legend Returns (Russia)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7FB1356E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "69d5bf2f-e53d-59ba-8450-2b7bfb31d302",
+      "release_year": null,
+      "title": "Teenage Mutant Ninja Turtles: The Legend Returns",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -63551,6 +67324,95 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "7FCAE658",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tekken 3 Special (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7FCAE658",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "c3660668-b1bd-5f66-b456-19edd8b011c4",
+      "release_year": null,
+      "title": "Tekken 3 Special",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "010F6369",
+        "franchise": "Tekken",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tekken Special (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:010F6369",
+      "images": [],
+      "language": "En",
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "cf0be9a5-acab-5f6f-8645-342bcbc5ee88",
+      "release_year": null,
+      "title": "Tekken Special",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AAEB7636",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tekken Special (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:AAEB7636",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "cf0be9a5-acab-5f6f-8645-342bcbc5ee88",
+      "release_year": null,
+      "title": "Tekken Special",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Tel-Tel%20Mahjong%20%28Japan%29.png",
       "custom_fields": {
         "countries": [
@@ -63642,6 +67504,33 @@
       "related_items_group": "ffe9b4ea-75a6-59f6-b4dc-8632052cce06",
       "release_year": 1990,
       "title": "Tel-Tel Stadium",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "E833BC6E",
+        "no_intro_name": "Tenchi o Kurau III - Sangoku Gaiden (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1996,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:E833BC6E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "05d45ae6-d0fc-5ebb-a7c5-f4b332bd112a",
+      "release_year": 1996,
+      "title": "Tenchi o Kurau III: Sangoku Gaiden",
       "variation": null
     },
     {
@@ -64288,6 +68177,32 @@
       "release_year": 1994,
       "title": "The Chaos Engine",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "109994D0",
+        "no_intro_name": "Chessmaster, The (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:109994D0",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "919b2cad-fbd2-57ac-81c3-0523c09ff231",
+      "release_year": null,
+      "title": "The Chessmaster",
+      "variation": "Sega Channel"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Death%20and%20Return%20of%20Superman%2C%20The%20%28USA%29.png",
@@ -65353,6 +69268,97 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AB82AFBE",
+        "franchise": "The King of Fighters",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "King of Fighters '99, The (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:AB82AFBE",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "4c8a02e8-dc58-5edd-9e35-8e4f9297e20a",
+      "release_year": null,
+      "title": "The King of Fighters '99",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "34CBAC5D",
+        "franchise": "The King of Fighters",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "King of Fighters 2000, The (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:34CBAC5D",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "6692dace-3ea7-5f3f-b57c-01afd2371a1d",
+      "release_year": null,
+      "title": "The King of Fighters 2000",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "C79E1074",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "King of Fighters 98', The (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C79E1074",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "798dac4f-4821-5db7-859d-7bc7f844daa7",
+      "release_year": null,
+      "title": "The King of Fighters 98'",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Lawnmower%20Man%2C%20The%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -65530,6 +69536,93 @@
       "release_year": 1994,
       "title": "The Lion King",
       "variation": "Disney Classic Games"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Russia"
+        ],
+        "crc32": "15065DEB",
+        "no_intro_name": "Lion King 3, The (Russia)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "RU"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:15065DEB",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "RU",
+      "related_items_group": "feaf57df-5310-5041-b7b5-49666d4bb5fb",
+      "release_year": null,
+      "title": "The Lion King 3",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "AFF46765",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Lion King II, The - Simba's Mighty Adventure (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:AFF46765",
+      "images": [],
+      "language": "En",
+      "publisher": "X BOY",
+      "region": "TW",
+      "related_items_group": "58176a89-7c97-5bda-a3c7-ad04be4d1f9f",
+      "release_year": null,
+      "title": "The Lion King II: Simba's Mighty Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "C004219D",
+        "franchise": "Disney",
+        "genre": "Platform",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Lion King III, The (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:C004219D",
+      "images": [],
+      "language": "En",
+      "publisher": "X BOY",
+      "region": "TW",
+      "related_items_group": "84c6a9b7-6227-5752-8eb4-9b36669ddb76",
+      "release_year": null,
+      "title": "The Lion King III",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Lost%20Vikings%2C%20The%20%28USA%29.png",
@@ -67939,6 +72032,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "ACE388B3",
+        "no_intro_name": "Thunderbolt II (World) (QUByte Classics)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:ACE388B3",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "0119ed02-c950-5d35-bf3f-696f2adfe751",
+      "release_year": null,
+      "title": "Thunderbolt II",
+      "variation": "QUByte Classics"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Time%20Dominator%201st%20%28Japan%2C%20Korea%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -68315,6 +72434,36 @@
       "related_items_group": "991caaf4-ab3c-5b87-a7f2-e6a22a6a58e2",
       "release_year": null,
       "title": "Tiny Toon Adventures",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F22F569D",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tiny Toon Adventures 3 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Gamtec",
+      "external_id": "nointro:genesis:F22F569D",
+      "images": [],
+      "language": "En",
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "5bd4933f-796b-52b1-b44d-ab4f5a6e9c97",
+      "release_year": null,
+      "title": "Tiny Toon Adventures 3",
       "variation": null
     },
     {
@@ -69173,6 +73322,35 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "0C543CAD",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tom Clown (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "AV Artisan",
+      "external_id": "nointro:genesis:0C543CAD",
+      "images": [],
+      "language": "En",
+      "publisher": "Realtec",
+      "region": "TW",
+      "related_items_group": "f9f8f858-c138-5b26-82c1-e0cf04eac9b4",
+      "release_year": null,
+      "title": "Tom Clown",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Tom%20Mason%27s%20Dinosaurs%20for%20Hire%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -69355,6 +73533,63 @@
       "related_items_group": "3997883d-ce2b-57a4-a149-7d03c33d58e0",
       "release_year": 1993,
       "title": "Tony La Russa Baseball",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "F75519DC",
+        "genre": "Action",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Top Fighter 2000 MK VIII (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "X BOY",
+      "external_id": "nointro:genesis:F75519DC",
+      "images": [],
+      "language": "En",
+      "publisher": "X BOY",
+      "region": "TW",
+      "related_items_group": "afdfc710-e043-5fe2-9882-2d92bb3ec603",
+      "release_year": null,
+      "title": "Top Fighter 2000 MK VIII",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "174DEFE6",
+        "genre": "Action",
+        "no_intro_name": "Top Fighter 2005 - Gedou Wang (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "X BOY",
+      "external_id": "nointro:genesis:174DEFE6",
+      "images": [],
+      "language": null,
+      "publisher": "X BOY",
+      "region": "TW",
+      "related_items_group": "3c2ed32c-77e9-5aa4-881f-e290aee829ff",
+      "release_year": null,
+      "title": "Top Fighter 2005: Gedou Wang",
       "variation": null
     },
     {
@@ -70398,6 +74633,87 @@
       "release_year": null,
       "title": "Truxton",
       "variation": "Retro-Bit"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "EA57B668",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Tunshi Tiandi III (Taiwan) (Simplified)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SKOB",
+      "external_id": "nointro:genesis:EA57B668",
+      "images": [],
+      "language": null,
+      "publisher": "SKOB",
+      "region": "TW",
+      "related_items_group": "e1215a5c-f5fd-59a2-a7de-6f518eb48b10",
+      "release_year": null,
+      "title": "Tunshi Tiandi III",
+      "variation": "Simplified"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "B23C4166",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Tunshi Tiandi III (Taiwan) (Traditional)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "SKOB",
+      "external_id": "nointro:genesis:B23C4166",
+      "images": [],
+      "language": null,
+      "publisher": "SKOB",
+      "region": "TW",
+      "related_items_group": "e1215a5c-f5fd-59a2-a7de-6f518eb48b10",
+      "release_year": null,
+      "title": "Tunshi Tiandi III",
+      "variation": "Traditional"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6F98247D",
+        "no_intro_name": "Tunshi Tiandi III - Sanguo Waizhuan - Chinese Fighter (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1996,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:6F98247D",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "eb57a5a8-67f2-5509-a505-ddd5b722b47f",
+      "release_year": 1996,
+      "title": "Tunshi Tiandi III: Sanguo Waizhuan: Chinese Fighter",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Turbo%20OutRun%20%28Japan%2C%20Europe%29%20%28En%29.png",
@@ -72718,6 +77034,37 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2CDB499D",
+        "franchise": "Virtua Fighter",
+        "genre": "Fighting",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Virtua Fighter 2 VS Tekken 2 (Taiwan) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2CDB499D",
+      "images": [],
+      "language": "En",
+      "publisher": null,
+      "region": "TW",
+      "related_items_group": "1f29d648-e8fe-5e4a-b187-a5e72256cc55",
+      "release_year": null,
+      "title": "Virtua Fighter 2 VS Tekken 2",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Virtua%20Racing%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -73091,6 +77438,34 @@
       "release_year": null,
       "title": "VR Troopers",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "8E0AFEEC",
+        "no_intro_name": "VS Puyo Puyo Sun (USA, Europe) (Mega Drive Mini 2, Genesis Mini 2)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:8E0AFEEC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "9cf60646-f87c-56b7-81c9-51a0d96442b2",
+      "release_year": null,
+      "title": "VS Puyo Puyo Sun",
+      "variation": "Mega Drive Mini 2, Genesis Mini 2"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Wacky%20Worlds%20Creativity%20Studio%20%28USA%29.png",
@@ -73555,6 +77930,87 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7F93B916",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Water Margin - A Tale of Clouds and Wind (USA) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 8,
+        "release_year": 2015,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Never Ending Soft Team",
+      "external_id": "nointro:genesis:7F93B916",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "NA",
+      "related_items_group": "6b9aa954-1f47-54f0-b324-a48aea8f67aa",
+      "release_year": 2015,
+      "title": "Water Margin: A Tale of Clouds and Wind",
+      "variation": "Piko Interactive"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C9829C16",
+        "no_intro_name": "Water Margin - A Tale of Clouds and Wind (World) (QUByte Classics)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:C9829C16",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "6b9aa954-1f47-54f0-b324-a48aea8f67aa",
+      "release_year": null,
+      "title": "Water Margin: A Tale of Clouds and Wind",
+      "variation": "QUByte Classics"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "ECEC5647",
+        "no_intro_name": "Waterworld (USA) (Sega Channel)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:ECEC5647",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f3169331-af4a-5b99-8186-3cb14c0b24d3",
+      "release_year": null,
+      "title": "Waterworld",
+      "variation": "Sega Channel"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Wayne%20Gretzky%20and%20the%20NHLPA%20All-Stars%20%28USA%2C%20Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -73691,6 +78147,34 @@
       "related_items_group": "578d82a9-7381-52aa-820c-6236552ebcff",
       "release_year": 1995,
       "title": "WeaponLord",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "1BDD02B8",
+        "genre": "Platform",
+        "no_intro_name": "Whac-a-Critter (USA)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "AV Artisan",
+      "external_id": "nointro:genesis:1BDD02B8",
+      "images": [],
+      "language": null,
+      "publisher": "Realtec",
+      "region": "NA",
+      "related_items_group": "9dda8848-790c-5953-a840-7649a8efebdd",
+      "release_year": 1993,
+      "title": "Whac-a-Critter",
       "variation": null
     },
     {
@@ -74574,6 +79058,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "E77806A8",
+        "no_intro_name": "Wisdom Tree Collection (USA) (Piko Interactive)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Wisdom Tree",
+      "external_id": "nointro:genesis:E77806A8",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "NA",
+      "related_items_group": "f472fd8d-d341-5e82-964c-4d84d5345d35",
+      "release_year": null,
+      "title": "Wisdom Tree Collection",
+      "variation": "Piko Interactive"
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Wiz%20%27N%27%20Liz%20%28USA%29.png",
       "custom_fields": {
         "countries": [
@@ -74950,6 +79460,102 @@
       "release_year": null,
       "title": "Wonder Boy V: Monster World III",
       "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "6363EF45",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "World Championship Soccer (Japan, USA) (En)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega",
+      "external_id": "nointro:genesis:6363EF45",
+      "images": [],
+      "language": "En",
+      "publisher": "Sega",
+      "region": "JP/NA",
+      "related_items_group": "3a993833-4c88-5d13-85f9-20fc4a08ad29",
+      "release_year": null,
+      "title": "World Championship Soccer",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "BF84EDE6",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "World Championship Soccer (Japan, USA) (En) (Rev A)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega",
+      "external_id": "nointro:genesis:BF84EDE6",
+      "images": [],
+      "language": "En",
+      "publisher": "Sega",
+      "region": "JP/NA",
+      "related_items_group": "3a993833-4c88-5d13-85f9-20fc4a08ad29",
+      "release_year": null,
+      "title": "World Championship Soccer",
+      "variation": "Rev A"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "BF272BCB",
+        "genre": "Sports",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "World Championship Soccer (Japan, USA) (En) (Rev B)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sega",
+      "external_id": "nointro:genesis:BF272BCB",
+      "images": [],
+      "language": "En",
+      "publisher": "Sega",
+      "region": "JP/NA",
+      "related_items_group": "3a993833-4c88-5d13-85f9-20fc4a08ad29",
+      "release_year": null,
+      "title": "World Championship Soccer",
+      "variation": "Rev B"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/World%20Championship%20Soccer%20II%20%28USA%29.png",
@@ -76025,6 +80631,60 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "0BD70E54",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Wukong Waizhuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:genesis:0BD70E54",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "10391ada-7724-5b84-887f-f8e1b9131c07",
+      "release_year": null,
+      "title": "Wukong Waizhuan",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "880A916E",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Wukong Waizhuan (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:genesis:880A916E",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "10391ada-7724-5b84-887f-f8e1b9131c07",
+      "release_year": null,
+      "title": "Wukong Waizhuan",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/WWF%20Raw%20%28World%29.png",
       "custom_fields": {
         "countries": [
@@ -76441,6 +81101,32 @@
       "variation": null
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AF301895",
+        "no_intro_name": "XBAND (USA)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:AF301895",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "23f1e42e-9dc6-5343-96b8-ad0bd3aae84e",
+      "release_year": null,
+      "title": "XBAND",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/XDR%20-%20X-Dazedly-Ray%20%28Japan%29%20%28En%29.png",
       "custom_fields": {
         "countries": [
@@ -76580,6 +81266,141 @@
       "release_year": null,
       "title": "Xenon 2: Megablast",
       "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "8E49A92E",
+        "genre": "Shoot'em Up",
+        "no_intro_name": "Xiao Monu - Magic Girl (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:genesis:8E49A92E",
+      "images": [],
+      "language": null,
+      "publisher": "Gamtec",
+      "region": "TW",
+      "related_items_group": "80f6b1a0-d7a2-5edb-9e24-3f3eaddc4cab",
+      "release_year": null,
+      "title": "Xiao Monu: Magic Girl",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DA5A4BFE",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Xin Qigai Wangzi (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Computer & Entertainment",
+      "external_id": "nointro:genesis:DA5A4BFE",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "bfe0d679-ae4c-5dc4-89ed-bef69a3ac398",
+      "release_year": null,
+      "title": "Xin Qigai Wangzi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DD2F38B5",
+        "genre": "Role-playing (RPG)",
+        "no_intro_name": "Xin Qigai Wangzi (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Computer & Entertainment",
+      "external_id": "nointro:genesis:DD2F38B5",
+      "images": [],
+      "language": null,
+      "publisher": "C&E",
+      "region": "TW",
+      "related_items_group": "bfe0d679-ae4c-5dc4-89ed-bef69a3ac398",
+      "release_year": null,
+      "title": "Xin Qigai Wangzi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1471B765",
+        "no_intro_name": "Xybots II (Japan) (Auto Demo)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:1471B765",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "bbf57962-b6a9-553a-9f8c-71a83eedec49",
+      "release_year": null,
+      "title": "Xybots II",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "6604A79E",
+        "genre": "Beat'em Up",
+        "no_intro_name": "Yimen Yinglie - Yangjia Jiang (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "release_year": 1990,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Taiwan Information",
+      "external_id": "nointro:genesis:6604A79E",
+      "images": [],
+      "language": null,
+      "publisher": "Piko Interactive",
+      "region": "TW",
+      "related_items_group": "41c520c3-4aff-5bef-87b8-f2673dee7e4f",
+      "release_year": 1990,
+      "title": "Yimen Yinglie: Yangjia Jiang",
+      "variation": null
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Yogi%20Bear%20-%20Cartoon%20Capers%20%28Europe%29.png",
@@ -77444,6 +82265,141 @@
       "variation": "Retro-Bit"
     },
     {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "9D3DDE48",
+        "genre": "Strategy",
+        "no_intro_name": "Zhanqi - Chinese Battle Chess (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:9D3DDE48",
+      "images": [],
+      "language": null,
+      "publisher": "Creaton Softech",
+      "region": "TW",
+      "related_items_group": "3433aee2-359c-53ac-829c-6586adb063b7",
+      "release_year": null,
+      "title": "Zhanqi: Chinese Battle Chess",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "2942F180",
+        "genre": "Fighting",
+        "no_intro_name": "Zhen Shihun - Samurai Spirits II (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:2942F180",
+      "images": [],
+      "language": null,
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "ce156eff-7dfc-5670-aaab-93a9fe9dac68",
+      "release_year": null,
+      "title": "Zhen Shihun: Samurai Spirits II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "DDE8C55D",
+        "genre": "Fighting",
+        "no_intro_name": "Zhen Shihun - Samurai Spirits II (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:DDE8C55D",
+      "images": [],
+      "language": null,
+      "publisher": "Homebrew",
+      "region": "TW",
+      "related_items_group": "ce156eff-7dfc-5670-aaab-93a9fe9dac68",
+      "release_year": null,
+      "title": "Zhen Shihun: Samurai Spirits II",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "475215A0",
+        "genre": "Board",
+        "no_intro_name": "Zhongguo Xiangqi (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Dragons Team",
+      "external_id": "nointro:genesis:475215A0",
+      "images": [],
+      "language": null,
+      "publisher": "Realtec",
+      "region": "TW",
+      "related_items_group": "0fdd7ac8-f4fc-59d1-97d1-9bda78777806",
+      "release_year": null,
+      "title": "Zhongguo Xiangqi",
+      "variation": null
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "Taiwan"
+        ],
+        "crc32": "76C62A8B",
+        "genre": "Puzzle",
+        "no_intro_name": "Zhua Gui Dashi - Ghost Hunter (Taiwan)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "TW"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": true
+      },
+      "developer": "Senchi Technology",
+      "external_id": "nointro:genesis:76C62A8B",
+      "images": [],
+      "language": null,
+      "publisher": "Senchi Technology",
+      "region": "TW",
+      "related_items_group": "3a852b1c-9b04-58ef-831f-216bfa759cdd",
+      "release_year": null,
+      "title": "Zhua Gui Dashi: Ghost Hunter",
+      "variation": null
+    },
+    {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Zombies%20%28Europe%29.png",
       "custom_fields": {
         "countries": [
@@ -77577,6 +82533,58 @@
       "release_year": null,
       "title": "Zombies Ate My Neighbors",
       "variation": "Limited Run Games"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0F34950E",
+        "no_intro_name": "Zool (World) (Evercade)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:0F34950E",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b24366b7-d176-59ca-af08-fd0ccaeb90c7",
+      "release_year": null,
+      "title": "Zool",
+      "variation": "Evercade"
+    },
+    {
+      "cover_image_url": null,
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "7D6736AC",
+        "no_intro_name": "Zool Redimensioned (World) (Steam)",
+        "platform": "Mega Drive / Genesis",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:genesis:7D6736AC",
+      "images": [],
+      "language": null,
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b8424d85-3bf1-527a-aaa0-b1a5faea62ab",
+      "release_year": null,
+      "title": "Zool Redimensioned",
+      "variation": "Steam"
     },
     {
       "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Zool%20-%20Ninja%20of%20the%20%27Nth%27%20Dimension%20%28USA%29.png",
