@@ -259,6 +259,8 @@ class CatalogService:
         images = list(item.images or [])
         for raw in files:
             stored = await svc.store_upload(raw)
+            if any(i.get("url") == stored["url"] for i in images):
+                continue  # identical file already attached
             images.append(
                 {"url": stored["url"], "type": image_type, "source": "manual", "manual": True}
             )
