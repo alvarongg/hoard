@@ -122,6 +122,8 @@ class WishlistService:
                 "is_acquired": item.is_acquired,
                 "acquired_date": item.acquired_date,
                 "acquired_collection_item_id": item.acquired_collection_item_id,
+                "catalog_title": getattr(item.catalog_item, "title", None),
+                "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,
                 "price_aggregates": aggregates,
