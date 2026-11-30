@@ -11,6 +11,7 @@ Unraid**; la app nunca consulta la fuente en runtime.
 python -m scripts.gen_catalog.build --system nes
 python -m scripts.gen_catalog.build --system genesis
 python -m scripts.gen_catalog.build --system gameboy   # Game Boy + Game Boy Color (No-Intro)
+python -m scripts.gen_catalog.build --system gba       # Game Boy Advance (No-Intro)
 
 # Reconstruir sólo desde la caché en disco (sin red)
 python -m scripts.gen_catalog.build --system nes --no-network
