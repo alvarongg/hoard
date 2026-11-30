@@ -17,8 +17,9 @@ test.describe("Theme E2E", () => {
 
 test.describe("Theme toggle E2E", () => {
   test("switches between light and dark", async ({ page }) => {
-    await page.goto("/");
-    const dark = page.getByRole("radio", { name: /dark/i });
+    // The theme selector lives in Settings > General.
+    await page.goto("/settings/general");
+    const dark = page.getByRole("radio", { name: /dark|oscuro/i });
     await dark.click();
     await expect(page.locator("html")).toHaveClass(/dark/);
   });
