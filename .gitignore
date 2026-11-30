@@ -55,3 +55,6 @@ scripts/gen_catalog/.cache/
 
 # Hypothesis cache
 .hypothesis/
+
+# Built extension package served from the app
+frontend/public/downloads/
