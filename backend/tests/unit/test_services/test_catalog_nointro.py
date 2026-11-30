@@ -139,3 +139,10 @@ def test_build_items_one_per_release_with_metadata_and_images(tmp_path: Path) ->
     assert by_name["Sachen 4 in 1 (Taiwan)"]["cover_image_url"] is None
     assert any("Proto" in r for r in report)
     assert len({i["external_id"] for i in items}) == len(items)
+
+
+def test_classify_tags_box_and_game_languages_and_more_countries() -> None:
+    info = nointro.classify_tags(["Europe, Russia", "En,Fr,De+En,Es"])
+    assert info["regions"] == ["PAL", "RU"]
+    assert info["languages"] == ["En", "Fr", "De", "Es"]
+    assert info["variation"] == []
