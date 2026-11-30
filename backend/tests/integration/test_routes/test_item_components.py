@@ -23,7 +23,6 @@ from api.models.base import Base
 from api.models.standard_component import StandardComponent
 from main import app
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------
@@ -82,7 +81,7 @@ async def db_session() -> AsyncGenerator[AsyncSession, None]:
 
 async def _seed_category_chain(client: AsyncClient) -> tuple[str, str]:
     """Create main category, sub-category, catalog, and catalog item.
-    
+
     Returns (catalog_item_id, sub_category_id).
     """
     # Create main category
@@ -143,7 +142,7 @@ async def _seed_collection_item(
 
 async def _setup_full_item_chain(client: AsyncClient) -> tuple[str, str]:
     """Setup complete chain: category -> catalog item -> collection -> collection item.
-    
+
     Returns (collection_item_id, sub_category_id).
     """
     catalog_item_id, sub_category_id = await _seed_category_chain(client)

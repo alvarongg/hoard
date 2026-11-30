@@ -52,7 +52,7 @@ class Catalog(UUIDMixin, TimestampMixin, Base):
         cascade="all, delete-orphan",
         passive_deletes=True,
     )
-    collections: Mapped[list["Collection"]] = relationship(
+    collections: Mapped[list[Collection]] = relationship(
         secondary="collection_catalogs",
         back_populates="catalogs",
     )
@@ -120,7 +120,7 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
 
     # Relationships
     catalog: Mapped[Catalog] = relationship(back_populates="items")
-    price_history: Mapped[list["CatalogPriceHistory"]] = relationship(
+    price_history: Mapped[list[CatalogPriceHistory]] = relationship(
         back_populates="catalog_item",
         cascade="all, delete-orphan",
         passive_deletes=True,

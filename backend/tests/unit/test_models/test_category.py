@@ -3,12 +3,11 @@
 import uuid
 
 import pytest
-from sqlalchemy import ForeignKey, Integer, String, Text, inspect
+from sqlalchemy import Integer, String, Text, inspect
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
 from api.models.base import Base
 from api.models.category import MainCategory, SubCategory
-
 
 # ---------------------------------------------------------------------------
 # Helpers

@@ -26,7 +26,6 @@ from api.models.collection import Collection, CollectionItem
 from api.schemas.image import ALLOWED_IMAGE_TYPES
 from api.services.image_service import ImageService
 
-
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------

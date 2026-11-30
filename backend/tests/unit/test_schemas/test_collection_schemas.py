@@ -18,7 +18,6 @@ from api.schemas.collection_item import (
     CollectionItemUpdate,
 )
 
-
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
@@ -213,7 +212,7 @@ class TestCollectionResponse:
     def test_response_from_attributes_dict(self) -> None:
         now = _now()
         uid = _uuid()
-        sub_id = _uuid()
+        _uuid()
         data = {
             "id": uid,
             "name": "Vinyl Records",

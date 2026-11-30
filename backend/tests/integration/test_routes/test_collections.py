@@ -12,14 +12,13 @@ from collections.abc import AsyncGenerator
 
 import pytest
 from httpx import ASGITransport, AsyncClient
-from sqlalchemy import event, select, text
+from sqlalchemy import event, select
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
 from api.dependencies import get_db
 from api.models.base import Base
 from api.models.collection import CollectionItem
 from main import app
-
 
 # ---------------------------------------------------------------------------
 # Fixtures

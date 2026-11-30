@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from collections.abc import AsyncGenerator
-from decimal import Decimal
 from uuid import uuid4
 
 import pytest
@@ -22,7 +21,6 @@ from api.models.standard_component import StandardComponent
 from api.schemas.item_component import ItemComponentCreate, ItemComponentUpdate
 from api.services.item_component_service import ItemComponentService
 from core.exceptions import NotFoundError
-
 
 # ---------------------------------------------------------------------------
 # Database setup

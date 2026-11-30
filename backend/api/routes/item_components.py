@@ -48,7 +48,7 @@ async def get_component_template(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(e),
-        )
+        ) from e
 
 
 @collection_items_router.get(
@@ -67,7 +67,7 @@ async def list_item_components(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(e),
-        )
+        ) from e
 
 
 @collection_items_router.post(
@@ -96,7 +96,7 @@ async def upsert_item_component(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(e),
-        )
+        ) from e
 
 
 @item_components_router.put(
@@ -120,7 +120,7 @@ async def update_item_component(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(e),
-        )
+        ) from e
 
 
 @item_components_router.delete(
@@ -142,4 +142,4 @@ async def delete_item_component(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(e),
-        )
+        ) from e

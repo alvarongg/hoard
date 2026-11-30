@@ -12,15 +12,16 @@ Models covered:
 from __future__ import annotations
 
 import uuid
-from datetime import date, datetime
+from datetime import date
 from decimal import Decimal
 
 import pytest
-from sqlalchemy import Boolean, Date, DateTime, Integer, Numeric, String, Text, inspect, select
+from sqlalchemy import Boolean, Date, DateTime, Integer, Numeric, String, inspect, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.types import JSON
 
+from api.models.accessory import AccessoryStock, ItemAccessory
 from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
@@ -28,9 +29,7 @@ from api.models.category_field_schema import CategoryFieldSchema
 from api.models.collection import Collection, CollectionItem
 from api.models.price_history import CatalogPriceHistory
 from api.models.supplier import Supplier
-from api.models.accessory import AccessoryStock, ItemAccessory
 from api.models.transaction import ItemTransaction
-
 
 # ---------------------------------------------------------------------------
 # Test fixtures
@@ -349,7 +348,7 @@ class TestCategoryFieldSchemaPersistence:
 
         # Verify the schema was deleted (works in PostgreSQL, may not in SQLite)
         # This tests the relationship cascade configuration
-        result = await session.execute(
+        await session.execute(
             select(CategoryFieldSchema).where(CategoryFieldSchema.id == schema_id)
         )
         # In SQLite, the delete may not cascade without explicit pragma
@@ -549,7 +548,6 @@ class TestCatalogPriceHistoryPersistence:
         )
         session.add(price_entry)
         await session.commit()
-        entry_id = price_entry.id
 
         # Verify the FK has ondelete="CASCADE" configured
         mapper = inspect(CatalogPriceHistory)
@@ -707,7 +705,7 @@ class TestItemTransactionPersistence:
 
         In SQLite, GENERATED columns are supported from version 3.31.
         The total_amount should be computed as:
-        COALESCE(amount,0) + COALESCE(shipping_cost,0) + 
+        COALESCE(amount,0) + COALESCE(shipping_cost,0) +
         COALESCE(tax_amount,0) + COALESCE(other_fees,0)
         """
         ci = await _create_collection_item(session)
@@ -795,7 +793,6 @@ class TestItemTransactionPersistence:
         )
         session.add(transaction)
         await session.commit()
-        transaction_id = transaction.id
 
         # Verify the FK has ondelete="CASCADE" configured
         mapper = inspect(ItemTransaction)
@@ -972,7 +969,6 @@ class TestItemAccessoryPersistence:
         )
         session.add(assignment)
         await session.commit()
-        assignment_id = assignment.id
 
         # Verify the FK has ondelete="CASCADE" configured
         mapper = inspect(ItemAccessory)

@@ -14,7 +14,6 @@ from api.models.base import Base
 from api.services.backup_service import BackupService
 from main import app
 
-
 _test_engine = create_async_engine("sqlite+aiosqlite:///:memory:", echo=False)
 _TestSessionFactory = async_sessionmaker(
     _test_engine, class_=AsyncSession, expire_on_commit=False

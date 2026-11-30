@@ -3,13 +3,11 @@
 from __future__ import annotations
 
 from decimal import Decimal
-from typing import Any
 
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import CatalogItem
-from api.models.category import SubCategory
 from api.models.collection import Collection, CollectionItem
 from api.schemas.collection import CollectionStats
 from core.dialect import supports_views

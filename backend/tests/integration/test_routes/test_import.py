@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 from collections.abc import AsyncGenerator
-from uuid import uuid4
 
 import pytest
 from httpx import ASGITransport, AsyncClient
@@ -15,7 +14,6 @@ from api.dependencies import get_db
 from api.models.base import Base
 from api.models.collection import Collection
 from main import app
-
 
 _test_engine = create_async_engine("sqlite+aiosqlite:///:memory:", echo=False)
 _TestSessionFactory = async_sessionmaker(

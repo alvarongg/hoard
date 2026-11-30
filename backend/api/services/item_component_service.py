@@ -4,11 +4,9 @@ from __future__ import annotations
 
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
 
 from api.models.accessory import ItemComponent
 from api.models.catalog import CatalogItem
-from api.models.category import SubCategory
 from api.models.collection import CollectionItem
 from api.models.standard_component import StandardComponent
 from api.schemas.item_component import (

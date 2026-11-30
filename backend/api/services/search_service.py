@@ -9,13 +9,12 @@ from typing import Any
 
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import Session
 
 from api.models.catalog import CatalogItem
 from api.schemas.search import (
+    CatalogSearchParams,
     CatalogSearchResult,
     CatalogSearchResultItem,
-    CatalogSearchParams,
     SearchMode,
 )
 from core.config import Settings
@@ -79,7 +78,9 @@ class SearchService:
         stmt = select(CatalogItem).where(
             CatalogItem.search_vector.op("@@")(func.to_tsquery("english", tsquery_term)),
         ).order_by(
-            func.ts_rank(CatalogItem.search_vector, func.to_tsquery("english", tsquery_term)).desc(),
+            func.ts_rank(
+                CatalogItem.search_vector, func.to_tsquery("english", tsquery_term)
+            ).desc(),
         )
 
         # Apply filters

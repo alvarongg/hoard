@@ -9,7 +9,6 @@ Validates: Requirements 5.5, 5.6, 5.8
 from __future__ import annotations
 
 from collections.abc import AsyncGenerator
-from decimal import Decimal
 from uuid import uuid4
 
 import pytest
@@ -87,7 +86,7 @@ async def _create_catalog_item_with_subcategory(
     """Create a catalog item with its sub-category and return both."""
     # Use unique identifiers to avoid constraint violations
     unique_id = str(uuid4())[:8]
-    
+
     main_category = MainCategory(
         id=str(uuid4()),
         name=f"Main Category {unique_id}",
@@ -134,7 +133,7 @@ async def _create_collection_item(
 ) -> CollectionItem:
     """Create a collection item and return it."""
     unique_id = str(uuid4())[:8]
-    
+
     collection = Collection(
         id=str(uuid4()),
         name=f"Collection {unique_id}",

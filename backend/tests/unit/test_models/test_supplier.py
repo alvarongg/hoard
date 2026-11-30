@@ -10,7 +10,6 @@ from sqlalchemy.types import JSON
 from api.models.base import Base
 from api.models.supplier import Supplier
 
-
 # ---------------------------------------------------------------------------
 # Column tests
 # ---------------------------------------------------------------------------

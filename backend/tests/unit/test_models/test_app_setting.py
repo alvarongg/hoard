@@ -20,7 +20,6 @@ from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_asyn
 from api.models.app_setting import AppSetting
 from api.models.base import Base
 
-
 # ---------------------------------------------------------------------------
 # Model column tests (sync inspection, no DB required)
 # ---------------------------------------------------------------------------
@@ -125,7 +124,6 @@ class TestAppSettingPersistence:
         app_setting_session.add(setting)
         await app_setting_session.commit()
         await app_setting_session.refresh(setting)
-        original_updated_at = setting.updated_at
 
         # Small delay to ensure updated_at changes
         await asyncio.sleep(0.01)

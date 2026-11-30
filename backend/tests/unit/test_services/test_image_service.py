@@ -8,7 +8,6 @@ Requirements: REQ-009, REQ-015
 
 from __future__ import annotations
 
-import io
 from pathlib import Path
 from unittest.mock import AsyncMock
 
@@ -19,10 +18,8 @@ from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
 from api.models.collection import Collection, CollectionItem
-from api.models.image import ItemImage
 from api.services.image_service import ImageService
 from core.exceptions import FileValidationError, NotFoundError
-
 
 # ---------------------------------------------------------------------------
 # Fixtures

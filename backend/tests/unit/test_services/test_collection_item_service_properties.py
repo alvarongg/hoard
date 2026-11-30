@@ -24,7 +24,6 @@ from api.schemas.collection_item import CollectionItemCreate
 from api.services.collection_item_service import CollectionItemService
 from core.exceptions import ValidationError
 
-
 # ---------------------------------------------------------------------------
 # Strategies
 # ---------------------------------------------------------------------------

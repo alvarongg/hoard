@@ -9,7 +9,6 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from api.schemas._types import StrUUID
 
-
 # ---------------------------------------------------------------------------
 # Allowed values
 # ---------------------------------------------------------------------------
@@ -68,7 +67,7 @@ class ItemComponentBase(BaseModel):
     )
 
     @model_validator(mode="after")
-    def _name_or_standard_required(self) -> "ItemComponentBase":
+    def _name_or_standard_required(self) -> ItemComponentBase:
         """Validate that either standard_component_id or component_name is provided.
 
         component_name is required when standard_component_id is None.

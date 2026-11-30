@@ -3,18 +3,15 @@
 import uuid
 
 import pytest
-from sqlalchemy import Boolean, Integer, Numeric, String, Text, inspect, select
+from sqlalchemy import Boolean, Integer, Numeric, String, Text, inspect
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.types import JSON
 
+from api.models.accessory import AccessoryStock, ItemComponent
 from api.models.base import Base
 from api.models.catalog import Catalog, CatalogItem
 from api.models.category import MainCategory, SubCategory
 from api.models.collection import Collection, CollectionItem
-from api.models.standard_component import StandardComponent
-from api.models.supplier import Supplier
-from api.models.accessory import AccessoryStock, ItemComponent
-
 
 # ---------------------------------------------------------------------------
 # AccessoryStock column tests

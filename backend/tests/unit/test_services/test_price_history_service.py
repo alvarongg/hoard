@@ -22,7 +22,6 @@ from api.schemas.price_history import PriceHistoryCreate
 from api.services.price_history_service import PriceHistoryService
 from core.exceptions import DuplicateError, NotFoundError
 
-
 # ---------------------------------------------------------------------------
 # Database setup
 # ---------------------------------------------------------------------------

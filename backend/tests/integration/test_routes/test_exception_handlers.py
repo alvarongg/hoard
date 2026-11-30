@@ -17,7 +17,6 @@ from core.exceptions import (
 )
 from main import app
 
-
 # ---------------------------------------------------------------------------
 # Register temporary test routes that raise domain exceptions
 # ---------------------------------------------------------------------------

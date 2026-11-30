@@ -4,7 +4,6 @@ Requirements: 6.4, 6.5, 6.8
 """
 
 from enum import Enum
-from typing import Optional
 
 from pydantic import BaseModel, Field
 
@@ -20,23 +19,23 @@ class SearchMode(str, Enum):
 class CatalogSearchParams(BaseModel):
     """Parameters for catalog item search."""
 
-    q: Optional[str] = Field(None, description="Search query string")
-    main_category_id: Optional[str] = Field(None, description="Filter by main category UUID")
-    sub_category_id: Optional[str] = Field(None, description="Filter by sub-category UUID")
-    language: Optional[str] = Field(None, description="Filter by language")
-    region: Optional[str] = Field(None, description="Filter by region")
-    manufacturer: Optional[str] = Field(None, description="Filter by manufacturer")
-    publisher: Optional[str] = Field(None, description="Filter by publisher")
-    developer: Optional[str] = Field(None, description="Filter by developer")
-    brand: Optional[str] = Field(None, description="Filter by brand")
-    rarity: Optional[str] = Field(None, description="Filter by rarity")
-    year_min: Optional[int] = Field(
+    q: str | None = Field(None, description="Search query string")
+    main_category_id: str | None = Field(None, description="Filter by main category UUID")
+    sub_category_id: str | None = Field(None, description="Filter by sub-category UUID")
+    language: str | None = Field(None, description="Filter by language")
+    region: str | None = Field(None, description="Filter by region")
+    manufacturer: str | None = Field(None, description="Filter by manufacturer")
+    publisher: str | None = Field(None, description="Filter by publisher")
+    developer: str | None = Field(None, description="Filter by developer")
+    brand: str | None = Field(None, description="Filter by brand")
+    rarity: str | None = Field(None, description="Filter by rarity")
+    year_min: int | None = Field(
         None,
         ge=1800,
         le=2200,
         description="Minimum release year (inclusive)",
     )
-    year_max: Optional[int] = Field(
+    year_max: int | None = Field(
         None,
         ge=1800,
         le=2200,
@@ -51,7 +50,7 @@ class CatalogSearchResultItem(BaseModel):
 
     id: str
     title: str
-    subtitle: Optional[str] = None
+    subtitle: str | None = None
     catalog_id: str
 
 

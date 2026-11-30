@@ -119,7 +119,7 @@ class CollectionService:
         Raises:
             NotFoundError: If the collection does not exist.
         """
-        collection = await self.get_by_id(collection_id)
+        await self.get_by_id(collection_id)
 
         # Query items grouped by category (via Catalog -> SubCategory)
         from api.models.catalog import Catalog, CatalogItem

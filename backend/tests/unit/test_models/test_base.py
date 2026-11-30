@@ -1,14 +1,13 @@
 """Tests for SQLAlchemy base model and mixins."""
 
 import uuid
-from datetime import datetime
 
 import pytest
-from sqlalchemy import DateTime, String, inspect
+from sqlalchemy import DateTime, inspect
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
-from api.models.base import Base, DBUUID, TimestampMixin, UUIDMixin, _generate_uuid_str
+from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin, _generate_uuid_str
 
 
 class TestBase:

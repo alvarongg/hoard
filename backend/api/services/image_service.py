@@ -6,6 +6,9 @@ import uuid
 from pathlib import Path
 
 import aiofiles
+
+# UploadFile is used as a data container type only (no FastAPI coupling)
+from fastapi import UploadFile
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -13,9 +16,6 @@ from api.models.collection import CollectionItem
 from api.models.image import ItemImage
 from api.schemas.image import ALLOWED_IMAGE_TYPES, MAX_IMAGE_SIZE
 from core.exceptions import FileValidationError, NotFoundError
-
-# UploadFile is used as a data container type only (no FastAPI coupling)
-from fastapi import UploadFile
 
 
 class ImageService:

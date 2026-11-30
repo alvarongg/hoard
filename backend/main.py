@@ -6,37 +6,45 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
-from api.routes.catalogs import catalog_items_router
 from api.routes.accessories import router as accessories_router
-from api.routes.catalogs import router as catalogs_router
-from api.routes.export import router as export_router
-from api.routes.import_data import router as import_router
-from api.routes.catalog_library import router as catalog_library_router
-from api.routes.catalog_library import import_router as catalog_import_router
 from api.routes.backups import router as backups_router
+from api.routes.catalog_library import import_router as catalog_import_router
+from api.routes.catalog_library import router as catalog_library_router
+from api.routes.catalogs import catalog_items_router
+from api.routes.catalogs import router as catalogs_router
 from api.routes.categories import router as categories_router
 from api.routes.categories import subcategories_router
 from api.routes.collections import items_router as collection_items_router
 from api.routes.collections import router as collections_router
+from api.routes.collector_workflow import (
+    catalog_items_router as cw_catalog_items_router,
+)
+from api.routes.collector_workflow import (
+    collections_router as cw_collections_router,
+)
+from api.routes.collector_workflow import (
+    maintenance_router as cw_maintenance_router,
+)
+from api.routes.collector_workflow import (
+    pending_router as cw_pending_router,
+)
+from api.routes.collector_workflow import (
+    suppliers_router as cw_suppliers_router,
+)
+from api.routes.export import router as export_router
 from api.routes.images import images_router, item_images_router
+from api.routes.import_data import router as import_router
 from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
 from api.routes.price_history import router as price_history_router
 from api.routes.search import router as search_router
-from api.routes.stats import router as stats_router
 from api.routes.sightings import router as sightings_router
+from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
 from api.routes.wishlist import router as wishlist_router
-from api.routes.collector_workflow import (
-    catalog_items_router as cw_catalog_items_router,
-    collections_router as cw_collections_router,
-    maintenance_router as cw_maintenance_router,
-    pending_router as cw_pending_router,
-    suppliers_router as cw_suppliers_router,
-)
 from core.config import get_settings
 from core.exception_handlers import (
     duplicate_handler,

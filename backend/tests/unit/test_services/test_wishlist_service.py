@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import AsyncGenerator
-from datetime import date, datetime
+from datetime import datetime
 from decimal import Decimal
 from uuid import uuid4
 
@@ -17,9 +17,8 @@ from sqlalchemy.ext.asyncio import (
 
 from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem
-from api.models.wishlist import WishlistItem, WishlistSighting
+from api.models.wishlist import WishlistItem
 from api.schemas.wishlist import (
-    PriceAggregates,
     SightingCreate,
     SightingUpdate,
     WishlistAcquire,
@@ -27,8 +26,7 @@ from api.schemas.wishlist import (
     WishlistItemUpdate,
 )
 from api.services.wishlist_service import WishlistService
-from core.exceptions import DuplicateError, NotFoundError, ValidationError
-
+from core.exceptions import DuplicateError, NotFoundError
 
 # ---------------------------------------------------------------------------
 # Database setup

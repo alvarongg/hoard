@@ -34,7 +34,7 @@ from api.services.ownership_service import OwnershipService
 from api.services.pending_service import PendingService
 from api.services.quick_add_service import QuickAddService
 from api.services.wishlist_service import WishlistService
-from core.exceptions import NotFoundError, ValidationError
+from core.exceptions import ValidationError
 
 pytestmark = pytest.mark.asyncio
 

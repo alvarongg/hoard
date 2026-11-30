@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -78,7 +78,7 @@ class PendingService:
         pending.missing_fields = remaining
         if not remaining:
             pending.status = STATUS_RESOLVED
-            pending.resolved_at = datetime.now(timezone.utc).replace(tzinfo=None)
+            pending.resolved_at = datetime.now(UTC).replace(tzinfo=None)
         await self._db.commit()
         await self._db.refresh(pending)
         return pending

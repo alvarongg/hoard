@@ -9,7 +9,6 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from api.schemas._types import StrUUID
 
-
 # ---------------------------------------------------------------------------
 # Price history schemas
 # ---------------------------------------------------------------------------

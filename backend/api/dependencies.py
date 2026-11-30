@@ -5,7 +5,8 @@ from collections.abc import AsyncGenerator
 from fastapi import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from api.services.catalog_service import CatalogService
+from api.services.accessory_service import AccessoryService
+from api.services.backup_service import BackupService
 from api.services.catalog_import_service import CatalogImportService
 from api.services.catalog_library_service import (
     CatalogLibraryService,
@@ -13,11 +14,10 @@ from api.services.catalog_library_service import (
     LocalCatalogSource,
     RemoteCatalogSource,
 )
-from api.services.accessory_service import AccessoryService
-from api.services.backup_service import BackupService
+from api.services.catalog_service import CatalogService
 from api.services.category_service import CategoryService
-from api.services.collection_item_service import CollectionItemService
 from api.services.collection_catalog_service import CollectionCatalogService
+from api.services.collection_item_service import CollectionItemService
 from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
 from api.services.csv_import_service import CsvImportService

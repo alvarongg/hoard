@@ -5,7 +5,6 @@ Validates: Requirements 11.5, 12.9, 7.7, 5.5, 19.10 (dialect-aware behavior)
 
 from unittest.mock import MagicMock
 
-import pytest
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from core.dialect import (

@@ -5,11 +5,20 @@ from __future__ import annotations
 from datetime import date, datetime
 from decimal import Decimal
 
-from sqlalchemy import Boolean, Date, DateTime, ForeignKey, Numeric, String, Text, func
+from sqlalchemy import (
+    Boolean,
+    Date,
+    DateTime,
+    ForeignKey,
+    Numeric,
+    String,
+    Text,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from sqlalchemy import UniqueConstraint
 
-from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
+from api.models.base import DBUUID, Base, UUIDMixin
 
 
 class CatalogPriceHistory(UUIDMixin, Base):
@@ -51,7 +60,10 @@ class CatalogPriceHistory(UUIDMixin, Base):
     )
 
     # Relationships
-    catalog_item: Mapped["CatalogItem"] = relationship(back_populates="price_history")
+    catalog_item: Mapped[CatalogItem] = relationship(back_populates="price_history")
 
     def __repr__(self) -> str:
-        return f"<CatalogPriceHistory(id={self.id!r}, price={self.price!r}, price_date={self.price_date!r})>"
+        return (
+            f"<CatalogPriceHistory(id={self.id!r}, price={self.price!r}, "
+            f"price_date={self.price_date!r})>"
+        )
