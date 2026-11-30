@@ -88,6 +88,10 @@ export async function fetchApi<T>(
   });
 
   if (!response.ok) {
+    if (response.status === 401 && !endpoint.startsWith("/auth/")) {
+      // Session expired or missing: let the app send the user to the login.
+      window.dispatchEvent(new Event("hoard:unauthorized"));
+    }
     let detail = response.statusText;
     try {
       const body: unknown = await response.json();
