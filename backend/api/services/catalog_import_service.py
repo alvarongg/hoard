@@ -50,6 +50,8 @@ _ITEM_DIRECT_FIELDS = (
     "manufacturer",
     "brand",
     "related_items_group",
+    "variation",
+    "variation_details",
     "rarity",
     "production_run",
     "is_prototype",

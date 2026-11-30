@@ -1,6 +1,17 @@
 {
   "catalogs": [
     {
+      "checksum": "sha256:ec1c84eecf3d4a64f0c73194553fb6529d35c9ad1b87193564d49bbfcbac82f2",
+      "description": "Todas las ediciones de Game Boy y Game Boy Color (No-Intro)",
+      "id": "gameboy",
+      "item_count": 3064,
+      "name": "Nintendo Game Boy / Game Boy Color",
+      "path": "gameboy.v1.json",
+      "system": "gameboy",
+      "updated_at": "2026-11-30T20:27:43Z",
+      "version": "1.0.0"
+    },
+    {
       "checksum": "sha256:996490d27b89027ad4e4d1b98b82a6a1840088344371f7882df8b72f884cc3a8",
       "description": "Juegos de Sega Genesis/Mega Drive (Wikidata)",
       "id": "genesis",
@@ -23,6 +34,6 @@
       "version": "1.1.0"
     }
   ],
-  "generated_at": "2026-11-30T18:18:26Z",
+  "generated_at": "2026-11-30T20:27:43Z",
   "schema_version": "1.0"
 }
