@@ -984,5 +984,107 @@
       "fx_driven_down": "Down only because of the dollar",
       "mixed": "Mixed move"
     }
+  },
+  "catalogUx": {
+    "kinds": {
+      "videogame": "Video games",
+      "console": "Consoles",
+      "accessory": "Accessories",
+      "music_vinyl": "Music (vinyl)",
+      "music_cd": "Music (CD)",
+      "book": "Books"
+    },
+    "imageTypes": {
+      "box_front": "Box (front)",
+      "box_back": "Box (back)",
+      "cartridge": "Cartridge",
+      "disc": "Disc",
+      "manual": "Manual",
+      "title_screen": "Title screen",
+      "screenshot": "Screenshot",
+      "console": "Console",
+      "photo": "Photo",
+      "other": "Other"
+    },
+    "breadcrumb": "Breadcrumb",
+    "backToResults": "Back to results",
+    "searchAll": "Search all catalogs…",
+    "searchInCatalog": "Search this catalog…",
+    "results": "Results",
+    "resultsCount": "{{count}} results",
+    "catalogList": "Available catalogs ({{count}})",
+    "edited": "Edited",
+    "filters": {
+      "title": "Filters",
+      "clear": "Clear filters",
+      "showMore": "Show {{count}} more",
+      "showLess": "Show less",
+      "year": "Year",
+      "yearFrom": "Year from",
+      "yearTo": "Year to",
+      "noYears": "No year data",
+      "kind": "Type",
+      "brand": "Brand",
+      "region": "Region",
+      "country": "Country of publication",
+      "platform": "Platform",
+      "variation": "Variation",
+      "publisher": "Publisher",
+      "developer": "Developer",
+      "genre": "Genre",
+      "language": "Language",
+      "label": "Label",
+      "format": "Format",
+      "unlicensed": "Unlicensed only"
+    },
+    "sort": {
+      "label": "Sort by",
+      "title": "Title",
+      "yearDesc": "Year (newest)",
+      "yearAsc": "Year (oldest)",
+      "recent": "Recently added"
+    },
+    "pagination": {
+      "label": "Results pagination",
+      "prev": "Previous",
+      "next": "Next",
+      "status": "Page {{current}} of {{total}}"
+    },
+    "variants": {
+      "title": "Other editions"
+    },
+    "photos": {
+      "title": "Photos",
+      "manage": "Manage photos",
+      "upload": "Upload photos (file or camera)",
+      "uploadHint": "Pick several images or take the photo with the device camera.",
+      "uploadType": "Type of new photos",
+      "type": "Type",
+      "makePrimary": "Make primary",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Remove",
+      "empty": "This item has no photos",
+      "primary": "Primary",
+      "manual": "Manual",
+      "official": "Official",
+      "saved": "Changes saved",
+      "error": "The photo could not be saved"
+    },
+    "mirror": {
+      "title": "Offline images",
+      "description": "Downloads catalog images to the server so the app works without internet.",
+      "progress": "Offline images: {{done}}/{{total}}",
+      "disk": "Using {{used}}; {{free}} free",
+      "counts": "Pending: {{pending}} · Failed: {{failed}}",
+      "running": "downloading",
+      "start": "Start download",
+      "resume": "Resume download",
+      "retryFailed": "Retry failed",
+      "stop": "Stop",
+      "failures": "Failed ({{count}})",
+      "loadError": "Could not read the status",
+      "startError": "Could not start the download"
+    }
   }
 }

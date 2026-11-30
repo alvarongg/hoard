@@ -135,3 +135,13 @@ async def test_v1_files_still_import(db: AsyncSession) -> None:
     del payload["catalog"]["kind"]
     result = await CatalogImportService(db).execute(json.dumps(payload).encode())
     assert result.created_count == 4
+
+
+async def test_manual_uploads_keep_10mb_limit_official_allows_64(db: AsyncSession) -> None:
+    from core.exceptions import ValidationError
+
+    big = envelope() + b" " * (11 * 1024 * 1024)
+    with pytest.raises(ValidationError, match="10 MB"):
+        await CatalogImportService(db).preview(big)
+    plan = await CatalogImportService(db).preview(big, max_size=64 * 1024 * 1024)
+    assert plan.to_create == 4

@@ -66,6 +66,32 @@ const mockCatalogItem = {
   updated_at: "2024-01-01T00:00:00Z",
 };
 
+const mockCard = (over: Record<string, unknown> = {}) => ({
+  id: "cat-item-1",
+  title: "The Legend of Zelda: Ocarina of Time",
+  subtitle: null,
+  catalog_id: "catalog-1",
+  catalog_name: "N64 Games Catalog",
+  kind: "videogame",
+  brand: "Nintendo",
+  platform: "Nintendo 64",
+  region: "NA",
+  country: null,
+  language: "En",
+  variation: null,
+  release_year: 1998,
+  cover_url: "https://img.example.test/zelda.png",
+  cover_local_url: "/uploads/catalog/ab/abcd.webp",
+  image_count: 2,
+  related_items_group: "grp-1",
+  ...over,
+});
+
+const mockSearchCards = [
+  mockCard(),
+  mockCard({ id: "cat-item-2", title: "Super Mario 64", region: "PAL", release_year: 1996, cover_local_url: null }),
+];
+
 const mockMainCategory = {
   id: "main-1",
   name: "Video Games",
@@ -237,6 +263,74 @@ export const handlers = [
 
   http.get(`${API_URL}/catalogs/:id/items`, () => {
     return HttpResponse.json([mockCatalogItem]);
+  }),
+
+  http.get(`${API_URL}/catalog-search/items`, ({ request }) => {
+    const url = new URL(request.url);
+    const q = (url.searchParams.get("q") ?? "").toLowerCase();
+    const items = mockSearchCards.filter((c) => c.title.toLowerCase().includes(q));
+    return HttpResponse.json({
+      items,
+      total: items.length,
+      skip: 0,
+      limit: 48,
+      facets: {
+        kind: [{ value: "videogame", count: 2 }, { value: "book", count: 1 }],
+        brand: [{ value: "Nintendo", count: 2 }],
+        region: [{ value: "NA", count: 1 }, { value: "PAL", count: 1 }],
+        country: [{ value: "US", count: 1 }],
+        platform: [{ value: "Nintendo 64", count: 2 }],
+        variation: [{ value: "Rev A", count: 1 }],
+        genre: [{ value: "Platformer", count: 2 }],
+        unlicensed: { unlicensed: 0 },
+      },
+      year_range: { min: 1996, max: 1998 },
+    });
+  }),
+
+  http.get(`${API_URL}/catalog-items/:id/variants`, () => {
+    return HttpResponse.json([
+      { ...mockCard(), is_current: true },
+      { ...mockCard({ id: "cat-item-9", title: "Zelda (PAL)", region: "PAL", cover_local_url: null }), is_current: false },
+    ]);
+  }),
+
+  http.get(`${API_URL}/catalog-items/:id`, ({ params }) => {
+    if (params.id === "search") return undefined; // handled below
+    return HttpResponse.json({
+      ...mockCatalogItem,
+      release_year: 1998,
+      cover_local_url: "/uploads/catalog/ab/abcd.webp",
+      images: [
+        { url: "https://img.example.test/a.png", type: "box_front", manual: false, local_url: "/uploads/catalog/aa/a.webp" },
+        { url: "/uploads/catalog/bb/b.webp", type: "photo", manual: true, local_url: "/uploads/catalog/bb/b.webp" },
+      ],
+    });
+  }),
+
+  http.put(`${API_URL}/catalog-items/:id/images`, async ({ request }) => {
+    const body = (await request.json()) as { images: Record<string, unknown>[] };
+    return HttpResponse.json({ ...mockCatalogItem, images: body.images });
+  }),
+
+  http.post(`${API_URL}/catalog-items/:id/photos`, () => {
+    return HttpResponse.json({ ...mockCatalogItem }, { status: 201 });
+  }),
+
+  http.get(`${API_URL}/catalog-images/status`, () => {
+    return HttpResponse.json({
+      total: 120, done: 100, pending: 15, failed: 5, mirrored_bytes: 5_000_000,
+      total_bytes: 1_000_000_000_000, free_bytes: 500_000_000_000, used_bytes: 1,
+      job: { running: false, phase: "idle", processed: 0, succeeded: 0, failed: 0, error: null },
+    });
+  }),
+
+  http.get(`${API_URL}/catalog-images/failures`, () => {
+    return HttpResponse.json([{ url: "https://x.test/404.png", error: "HTTP 404", attempts: 1 }]);
+  }),
+
+  http.post(`${API_URL}/catalog-images/start`, () => {
+    return HttpResponse.json({ job: { running: true } });
   }),
 
   http.get(`${API_URL}/catalog-items/search`, () => {

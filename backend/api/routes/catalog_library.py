@@ -67,7 +67,7 @@ async def load_official(
 async def _read_upload(file: UploadFile) -> bytes:
     content = await file.read()
     if len(content) > MAX_FILE_SIZE:
-        raise HTTPException(status_code=413, detail="File exceeds 50 MB limit")
+        raise HTTPException(status_code=413, detail="File exceeds 10 MB limit")
     return content
 
 

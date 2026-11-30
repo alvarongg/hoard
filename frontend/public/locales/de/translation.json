@@ -984,5 +984,107 @@
       "fx_driven_down": "Nur wegen des Dollars gesunken",
       "mixed": "Gemischte Bewegung"
     }
+  },
+  "catalogUx": {
+    "kinds": {
+      "videogame": "Videospiele",
+      "console": "Konsolen",
+      "accessory": "Zubehör",
+      "music_vinyl": "Musik (Vinyl)",
+      "music_cd": "Musik (CD)",
+      "book": "Bücher"
+    },
+    "imageTypes": {
+      "box_front": "Box (vorne)",
+      "box_back": "Box (hinten)",
+      "cartridge": "Modul",
+      "disc": "Disc",
+      "manual": "Anleitung",
+      "title_screen": "Titelbild",
+      "screenshot": "Screenshot",
+      "console": "Konsole",
+      "photo": "Foto",
+      "other": "Sonstiges"
+    },
+    "breadcrumb": "Brotkrümelnavigation",
+    "backToResults": "Zurück zu den Ergebnissen",
+    "searchAll": "In allen Katalogen suchen…",
+    "searchInCatalog": "In diesem Katalog suchen…",
+    "results": "Ergebnisse",
+    "resultsCount": "{{count}} Ergebnisse",
+    "catalogList": "Verfügbare Kataloge ({{count}})",
+    "edited": "Bearbeitet",
+    "filters": {
+      "title": "Filter",
+      "clear": "Filter zurücksetzen",
+      "showMore": "{{count}} weitere anzeigen",
+      "showLess": "Weniger anzeigen",
+      "year": "Jahr",
+      "yearFrom": "Jahr von",
+      "yearTo": "Jahr bis",
+      "noYears": "Keine Jahresdaten",
+      "kind": "Typ",
+      "brand": "Marke",
+      "region": "Region",
+      "country": "Erscheinungsland",
+      "platform": "Plattform",
+      "variation": "Variante",
+      "publisher": "Verlag",
+      "developer": "Entwickler",
+      "genre": "Genre",
+      "language": "Sprache",
+      "label": "Label",
+      "format": "Format",
+      "unlicensed": "Nur unlizenziert"
+    },
+    "sort": {
+      "label": "Sortieren nach",
+      "title": "Titel",
+      "yearDesc": "Jahr (neueste)",
+      "yearAsc": "Jahr (älteste)",
+      "recent": "Zuletzt hinzugefügt"
+    },
+    "pagination": {
+      "label": "Seitennavigation der Ergebnisse",
+      "prev": "Zurück",
+      "next": "Weiter",
+      "status": "Seite {{current}} von {{total}}"
+    },
+    "variants": {
+      "title": "Weitere Ausgaben"
+    },
+    "photos": {
+      "title": "Fotos",
+      "manage": "Fotos verwalten",
+      "upload": "Fotos hochladen (Datei oder Kamera)",
+      "uploadHint": "Mehrere Bilder wählen oder mit der Gerätekamera aufnehmen.",
+      "uploadType": "Typ der neuen Fotos",
+      "type": "Typ",
+      "makePrimary": "Als Hauptfoto",
+      "moveUp": "Nach oben",
+      "moveDown": "Nach unten",
+      "remove": "Entfernen",
+      "empty": "Dieser Eintrag hat keine Fotos",
+      "primary": "Haupt",
+      "manual": "Manuell",
+      "official": "Offiziell",
+      "saved": "Änderungen gespeichert",
+      "error": "Das Foto konnte nicht gespeichert werden"
+    },
+    "mirror": {
+      "title": "Offline-Bilder",
+      "description": "Lädt Katalogbilder auf den Server, damit die App ohne Internet funktioniert.",
+      "progress": "Offline-Bilder: {{done}}/{{total}}",
+      "disk": "{{used}} belegt; {{free}} frei",
+      "counts": "Ausstehend: {{pending}} · Fehlgeschlagen: {{failed}}",
+      "running": "lädt herunter",
+      "start": "Download starten",
+      "resume": "Download fortsetzen",
+      "retryFailed": "Fehlgeschlagene wiederholen",
+      "stop": "Stoppen",
+      "failures": "Fehlgeschlagen ({{count}})",
+      "loadError": "Status konnte nicht gelesen werden",
+      "startError": "Download konnte nicht gestartet werden"
+    }
   }
 }

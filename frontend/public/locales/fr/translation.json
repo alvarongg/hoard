@@ -984,5 +984,107 @@
       "fx_driven_down": "Baisse due au dollar uniquement",
       "mixed": "Mouvement mixte"
     }
+  },
+  "catalogUx": {
+    "kinds": {
+      "videogame": "Jeux vidéo",
+      "console": "Consoles",
+      "accessory": "Accessoires",
+      "music_vinyl": "Musique (vinyle)",
+      "music_cd": "Musique (CD)",
+      "book": "Livres"
+    },
+    "imageTypes": {
+      "box_front": "Boîte (face)",
+      "box_back": "Boîte (dos)",
+      "cartridge": "Cartouche",
+      "disc": "Disque",
+      "manual": "Manuel",
+      "title_screen": "Écran titre",
+      "screenshot": "Capture",
+      "console": "Console",
+      "photo": "Photo",
+      "other": "Autre"
+    },
+    "breadcrumb": "Fil d'Ariane",
+    "backToResults": "Retour aux résultats",
+    "searchAll": "Rechercher dans tous les catalogues…",
+    "searchInCatalog": "Rechercher dans ce catalogue…",
+    "results": "Résultats",
+    "resultsCount": "{{count}} résultats",
+    "catalogList": "Catalogues disponibles ({{count}})",
+    "edited": "Modifié",
+    "filters": {
+      "title": "Filtres",
+      "clear": "Effacer les filtres",
+      "showMore": "Voir {{count}} de plus",
+      "showLess": "Voir moins",
+      "year": "Année",
+      "yearFrom": "Année de",
+      "yearTo": "Année à",
+      "noYears": "Pas de données d'année",
+      "kind": "Type",
+      "brand": "Marque",
+      "region": "Région",
+      "country": "Pays de publication",
+      "platform": "Plateforme",
+      "variation": "Variante",
+      "publisher": "Éditeur",
+      "developer": "Développeur",
+      "genre": "Genre",
+      "language": "Langue",
+      "label": "Label",
+      "format": "Format",
+      "unlicensed": "Sans licence uniquement"
+    },
+    "sort": {
+      "label": "Trier par",
+      "title": "Titre",
+      "yearDesc": "Année (récent)",
+      "yearAsc": "Année (ancien)",
+      "recent": "Ajoutés récemment"
+    },
+    "pagination": {
+      "label": "Pagination des résultats",
+      "prev": "Précédent",
+      "next": "Suivant",
+      "status": "Page {{current}} sur {{total}}"
+    },
+    "variants": {
+      "title": "Autres éditions"
+    },
+    "photos": {
+      "title": "Photos",
+      "manage": "Gérer les photos",
+      "upload": "Envoyer des photos (fichier ou appareil photo)",
+      "uploadHint": "Choisissez plusieurs images ou prenez la photo avec l'appareil.",
+      "uploadType": "Type des nouvelles photos",
+      "type": "Type",
+      "makePrimary": "Définir comme principale",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Retirer",
+      "empty": "Cet article n'a pas de photo",
+      "primary": "Principale",
+      "manual": "Manuelle",
+      "official": "Officielle",
+      "saved": "Modifications enregistrées",
+      "error": "Impossible d'enregistrer la photo"
+    },
+    "mirror": {
+      "title": "Images hors ligne",
+      "description": "Télécharge les images des catalogues sur le serveur pour utiliser l'app sans internet.",
+      "progress": "Images hors ligne : {{done}}/{{total}}",
+      "disk": "{{used}} utilisés ; {{free}} libres",
+      "counts": "En attente : {{pending}} · Échecs : {{failed}}",
+      "running": "téléchargement",
+      "start": "Lancer le téléchargement",
+      "resume": "Reprendre le téléchargement",
+      "retryFailed": "Réessayer les échecs",
+      "stop": "Arrêter",
+      "failures": "Échecs ({{count}})",
+      "loadError": "Impossible de lire l'état",
+      "startError": "Impossible de lancer le téléchargement"
+    }
   }
 }

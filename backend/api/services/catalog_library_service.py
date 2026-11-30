@@ -26,12 +26,15 @@ from typing import Protocol
 
 from api.schemas.csv_import import BatchImportResult
 from api.schemas.import_data import ImportPreview
-from api.services.catalog_import_service import CatalogImportService
+from api.services.catalog_import_service import (
+    OFFICIAL_MAX_FILE_SIZE,
+    CatalogImportService,
+)
 from core.exceptions import NotFoundError, ToolUnavailableError, ValidationError
 
 MANIFEST_NAME = "manifest.json"
 _HTTP_TIMEOUT = 30
-_MAX_DOWNLOAD = 50 * 1024 * 1024  # 50 MB per file
+_MAX_DOWNLOAD = 64 * 1024 * 1024  # 64 MB per file
 
 
 class CatalogSource(Protocol):
@@ -122,7 +125,7 @@ class RemoteCatalogSource:
                 f"Could not reach catalog library: {exc.reason}"
             ) from exc
         if len(data) > _MAX_DOWNLOAD:
-            raise ValidationError(f"'{rel}' exceeds the 50 MB limit")
+            raise ValidationError(f"'{rel}' exceeds the 64 MB limit")
         return data
 
     def read_manifest(self) -> dict:
@@ -195,8 +198,10 @@ class CatalogLibraryService:
 
     async def preview(self, catalog_id: str) -> ImportPreview:
         content = self._load_bytes(self._find_entry(catalog_id))
-        return await self._import.preview(content)
+        return await self._import.preview(content, max_size=OFFICIAL_MAX_FILE_SIZE)
 
     async def load(self, catalog_id: str) -> BatchImportResult:
         content = self._load_bytes(self._find_entry(catalog_id))
-        return await self._import.execute(content, is_official=True)
+        return await self._import.execute(
+            content, is_official=True, max_size=OFFICIAL_MAX_FILE_SIZE
+        )

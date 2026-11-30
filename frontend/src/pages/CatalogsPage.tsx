@@ -1,93 +1,92 @@
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useCatalogs } from "../hooks/useCatalogs";
+import { useCatalogItemSearch } from "../hooks/useCatalogSearch";
+import { useUrlSearchState } from "../components/catalog/useUrlSearchState";
+import { SearchBar } from "../components/catalog/SearchBar";
+import { CatalogFilters } from "../components/catalog/CatalogFilters";
+import { CatalogResultGrid } from "../components/catalog/CatalogResultGrid";
+import { Pagination } from "../components/catalog/Pagination";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
-import { Card } from "../components/ui/Card";
-import { Input } from "../components/ui/Input";
+import { PAGE_SIZE } from "../lib/catalogSearchState";
+import { useScrollRestore } from "../lib/scrollRestore";
 
+/** Global catalog search (all catalogs) with facet filters and a photo grid. */
 export function CatalogsPage() {
   const { t } = useTranslation();
-  const { data, isLoading, error, refetch } = useCatalogs();
-  const [searchTerm, setSearchTerm] = useState("");
+  const location = useLocation();
+  const [state, setState] = useUrlSearchState();
+  const search = useCatalogItemSearch(state);
+  const catalogs = useCatalogs();
+  const ready = search.isSuccess && !search.isPlaceholderData;
+  useScrollRestore(`${location.pathname}${location.search}`, ready);
 
-  if (isLoading) {
-    return (
-      <main>
-        <h1 className="text-2xl font-bold text-gray-900">
-          {t("catalogs.title")}
-        </h1>
-        <LoadingSpinner />
-      </main>
-    );
-  }
-
-  if (error) {
-    return (
-      <main>
-        <h1 className="text-2xl font-bold text-gray-900">
-          {t("catalogs.title")}
-        </h1>
-        <ErrorMessage
-          message={t("errors.loadFailed")}
-          onRetry={() => refetch()}
-        />
-      </main>
-    );
-  }
-
-  const filtered = data?.filter((catalog) =>
-    catalog.name.toLowerCase().includes(searchTerm.toLowerCase()),
-  ) ?? [];
+  const kinds = state.multi.kind;
+  const visibleCatalogs = (catalogs.data ?? []).filter(
+    (c) => kinds.length === 0 || (c.kind != null && kinds.includes(c.kind)),
+  );
 
   return (
     <main>
-      <h1 className="text-2xl font-bold text-gray-900">
-        {t("catalogs.title")}
-      </h1>
+      <h1 className="text-2xl font-bold text-content">{t("catalogs.title")}</h1>
 
       <div className="mt-4">
-        <Input
-          label={t("common.search")}
-          placeholder={t("catalogs.search")}
-          value={searchTerm}
-          onChange={(e) => setSearchTerm(e.target.value)}
-          aria-label={t("catalogs.search")}
-        />
+        <SearchBar state={state} placeholder={t("catalogUx.searchAll")} onChange={setState} />
       </div>
 
-      <div className="mt-6">
-        {filtered.length === 0 ? (
-          <EmptyState
-            title={searchTerm ? t("common.noResults") : t("catalogs.empty")}
-          />
-        ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {filtered.map((catalog) => (
-              <Link
-                key={catalog.id}
-                to={`/catalogs/${catalog.id}`}
-                aria-label={catalog.name}
-              >
-                <Card>
-                  <h2 className="mb-2 text-lg font-semibold text-gray-900">
-                    {catalog.name}
-                  </h2>
-                  {catalog.description && (
-                    <p className="text-sm text-gray-600">
-                      {catalog.description}
-                    </p>
-                  )}
-                  <p className="mt-2 text-sm text-gray-500">
-                    {t("collections.itemCount", { count: catalog.totalItems })}
-                  </p>
-                </Card>
-              </Link>
+      {visibleCatalogs.length > 0 && (
+        <details className="mt-4 rounded-lg border border-border p-3" open={visibleCatalogs.length <= 12}>
+          <summary className="cursor-pointer text-sm font-semibold">
+            {t("catalogUx.catalogList", { count: visibleCatalogs.length })}
+          </summary>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {visibleCatalogs.map((catalog) => (
+              <li key={catalog.id}>
+                <Link
+                  to={`/catalogs/${catalog.id}`}
+                  aria-label={catalog.name}
+                  className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm hover:border-accent"
+                >
+                  <span>{catalog.name}</span>
+                  <span className="text-content-muted">{catalog.totalItems}</span>
+                </Link>
+              </li>
             ))}
-          </div>
-        )}
+          </ul>
+        </details>
+      )}
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
+        <aside aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
+          <CatalogFilters state={state} data={search.data} mode="global" onChange={setState} />
+        </aside>
+
+        <section aria-label={t("catalogUx.results")} aria-busy={search.isFetching}>
+          {search.isLoading && <LoadingSpinner />}
+          {search.error && (
+            <ErrorMessage message={t("errors.loadFailed")} onRetry={() => search.refetch()} />
+          )}
+          {search.data && (
+            <>
+              <p role="status" className="mb-3 text-sm text-content-muted">
+                {t("catalogUx.resultsCount", { count: search.data.total })}
+              </p>
+              {search.data.items.length === 0 ? (
+                <EmptyState title={t("common.noResults")} />
+              ) : (
+                <CatalogResultGrid items={search.data.items} />
+              )}
+              <Pagination
+                page={state.page}
+                total={search.data.total}
+                pageSize={PAGE_SIZE}
+                onPage={(page) => setState({ ...state, page })}
+              />
+            </>
+          )}
+        </section>
       </div>
     </main>
   );

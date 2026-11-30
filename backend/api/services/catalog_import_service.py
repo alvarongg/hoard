@@ -32,7 +32,9 @@ from api.schemas.import_data import (
 from core.exceptions import ValidationError
 from core.reference_data import slugify
 
-MAX_FILE_SIZE = 50 * 1024 * 1024  # 50 MB
+MAX_FILE_SIZE = 10 * 1024 * 1024  # 10 MB: manual uploads
+#: Official library files are verified against the manifest checksum.
+OFFICIAL_MAX_FILE_SIZE = 64 * 1024 * 1024  # 64 MB
 SUPPORTED_VERSIONS = frozenset({"1.0", "2.0"})
 
 # Columns that a payload item may set directly on CatalogItem.
@@ -140,15 +142,21 @@ class CatalogImportService:
     # Public API
     # ------------------------------------------------------------------
 
-    async def preview(self, file_content: bytes) -> ImportPreview:
-        envelope = self._parse_envelope(file_content)
+    async def preview(
+        self, file_content: bytes, *, max_size: int = MAX_FILE_SIZE
+    ) -> ImportPreview:
+        envelope = self._parse_envelope(file_content, max_size)
         plan, _ = await self._plan(envelope, is_official=False)
         return plan
 
     async def execute(
-        self, file_content: bytes, *, is_official: bool = False
+        self,
+        file_content: bytes,
+        *,
+        is_official: bool = False,
+        max_size: int = MAX_FILE_SIZE,
     ) -> BatchImportResult:
-        envelope = self._parse_envelope(file_content)
+        envelope = self._parse_envelope(file_content, max_size)
         plan, actions = await self._plan(envelope, is_official=is_official)
 
         created = updated = skipped = 0
@@ -194,9 +202,11 @@ class CatalogImportService:
     # Parsing
     # ------------------------------------------------------------------
 
-    def _parse_envelope(self, file_content: bytes) -> CatalogEnvelope:
-        if len(file_content) > MAX_FILE_SIZE:
-            raise ValidationError("Import file exceeds the 50 MB limit")
+    def _parse_envelope(
+        self, file_content: bytes, max_size: int = MAX_FILE_SIZE
+    ) -> CatalogEnvelope:
+        if len(file_content) > max_size:
+            raise ValidationError(f"Import file exceeds the {max_size // (1024 * 1024)} MB limit")
         try:
             data = json.loads(file_content.decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:

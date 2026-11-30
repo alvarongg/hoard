@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, it, expect, vi } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -27,13 +27,13 @@ vi.mock("react-i18next", () => ({
   }),
 }));
 
-function renderWithRoute(catalogId: string) {
+function renderWithRoute(catalogId: string, search = "") {
   const queryClient = new QueryClient({
     defaultOptions: { queries: { retry: false } },
   });
   return render(
     <QueryClientProvider client={queryClient}>
-      <MemoryRouter initialEntries={[`/catalogs/${catalogId}`]}>
+      <MemoryRouter initialEntries={[`/catalogs/${catalogId}${search}`]}>
         <Routes>
           <Route
             path="/catalogs/:id"
@@ -72,12 +72,28 @@ describe("CatalogDetailPage", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders back link to catalogs", async () => {
+  it("renders a breadcrumb back to the catalogs", async () => {
     renderWithRoute("catalog-1");
     await screen.findByRole("heading", { name: "N64 Games Catalog" });
-    expect(
-      screen.getByRole("button", { name: "Catalogs" }),
-    ).toBeInTheDocument();
+    const nav = screen.getByRole("navigation", { name: "catalogUx.breadcrumb" });
+    expect(within(nav).getByRole("link", { name: "Catalogs" })).toHaveAttribute("href", "/catalogs");
+    expect(within(nav).getByText("N64 Games Catalog")).toHaveAttribute("aria-current", "page");
+  });
+
+  it("uses the in-catalog filters (platform, variation, genre, year)", async () => {
+    renderWithRoute("catalog-1");
+    await screen.findByText("The Legend of Zelda: Ocarina of Time");
+    for (const f of ["platform", "region", "variation", "genre"]) {
+      expect(screen.getByTestId(`facet-${f}`)).toBeInTheDocument();
+    }
+    expect(screen.getByLabelText(/catalogUx.filters.unlicensed/)).toBeInTheDocument();
+    expect(screen.queryByTestId("facet-kind")).not.toBeInTheDocument();
+  });
+
+  it("reads the page from the URL (pagination state lives in the query string)", async () => {
+    renderWithRoute("catalog-1", "?page=2");
+    await screen.findByRole("heading", { name: "N64 Games Catalog" });
+    expect(await screen.findByText("catalogUx.resultsCount")).toBeInTheDocument();
   });
 
   it("has no accessibility violations", async () => {
