@@ -1,4 +1,0 @@
-# file: /Users/alvaronicolasgarciaguillen/Documents/GitHub/hoard/backend/api/routes/sightings.py
-# hypothesis_version: 6.151.9
-
-[204, '/sightings', '/{sighting_id}', 'sightings']
