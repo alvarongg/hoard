@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>HOARD Price Watch — Opciones</title>
+    <style>
+      body { max-width: 720px; margin: 24px auto; padding: 0 16px; font: 14px/1.5 system-ui, sans-serif; background: #14110f; color: #f5ecd7; }
+      h1, h2 { color: #d4a017; }
+      label { display: block; margin-top: 10px; }
+      input[type=text], input[type=password] { width: 100%; box-sizing: border-box; padding: 6px; font: inherit; }
+      button { cursor: pointer; border: 1px solid #d4a017; background: #2a2420; color: #f5ecd7; border-radius: 4px; padding: 6px 10px; font: inherit; margin-top: 10px; }
+      button:focus-visible, input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+      table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+      th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #2a2420; }
+      .err { color: #ff8a80; }
+    </style>
+  </head>
+  <body>
+    <h1>HOARD Price Watch</h1>
+    <h2>Vinculación</h2>
+    <label for="backend">URL del backend</label>
+    <input id="backend" type="text" autocomplete="off" />
+    <label for="token">Token (scope extension)</label>
+    <input id="token" type="password" autocomplete="off" placeholder="hoard_…" />
+    <button id="save" type="button">Guardar</button>
+    <button id="test" type="button">Probar conexión</button>
+    <div id="result" role="status" aria-live="polite"></div>
+    <label><input id="paused" type="checkbox" /> Pausar todas las revisiones</label>
+    <h2>Últimas lecturas</h2>
+    <table>
+      <caption class="sr-only" hidden>Últimas 50 lecturas</caption>
+      <thead><tr><th scope="col">Hora</th><th scope="col">Dominio</th><th scope="col">Estado</th><th scope="col">Precio / error</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table>
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

@@ -33,6 +33,7 @@ export interface CollectionItem {
   customFields: Record<string, unknown> | null;
   catalogTitle: string | null;
   catalogName: string | null;
+  catalogCoverImageUrl?: string | null;
   createdAt: string;
   updatedAt: string;
 }

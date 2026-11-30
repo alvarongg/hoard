@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ItemCover } from "../components/ui/ItemCover";
 import { useTranslation } from "react-i18next";
 import { useParams, useNavigate } from "react-router-dom";
 import { useCatalog } from "../hooks/useCatalog";
@@ -87,6 +88,13 @@ export function CatalogDetailPage() {
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {catalogItems.data?.map((item) => (
                     <Card key={item.id} title={item.title}>
+                      <div className="mb-2 flex justify-center">
+                        <ItemCover
+                          src={item.coverImageUrl}
+                          title={item.title}
+                          size="lg"
+                        />
+                      </div>
                       {item.description && (
                         <p className="text-sm text-gray-600">
                           {item.description}

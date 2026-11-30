@@ -35,6 +35,7 @@ export interface CatalogSearchResultItem {
   title: string;
   subtitle: string | null;
   catalogId: string;
+  coverImageUrl?: string | null;
 }
 
 /**

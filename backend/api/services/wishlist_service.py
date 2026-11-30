@@ -6,6 +6,7 @@ from datetime import date, datetime
 
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import selectinload
 
 from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem
@@ -50,7 +51,7 @@ class WishlistService:
         limit: int = 100,
     ) -> list[WishlistItem]:
         """Return wishlist items filtered by optional criteria, with pagination."""
-        query = select(WishlistItem)
+        query = select(WishlistItem).options(selectinload(WishlistItem.catalog_item))
 
         if collection_id is not None:
             query = query.where(WishlistItem.collection_id == collection_id)
@@ -78,7 +79,13 @@ class WishlistService:
         Raises:
             NotFoundError: If the wishlist item does not exist.
         """
-        item = await self._db.get(WishlistItem, wishlist_item_id)
+        item = (
+            await self._db.execute(
+                select(WishlistItem)
+                .options(selectinload(WishlistItem.catalog_item))
+                .where(WishlistItem.id == wishlist_item_id)
+            )
+        ).scalar_one_or_none()
         if item is None:
             raise NotFoundError(f"Wishlist item '{wishlist_item_id}' not found")
         return item
@@ -115,6 +122,8 @@ class WishlistService:
                 "is_acquired": item.is_acquired,
                 "acquired_date": item.acquired_date,
                 "acquired_collection_item_id": item.acquired_collection_item_id,
+                "catalog_title": getattr(item.catalog_item, "title", None),
+                "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,
                 "price_aggregates": aggregates,

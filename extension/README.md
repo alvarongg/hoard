@@ -1,0 +1,111 @@
+# HOARD Price Watch (extensión de Chrome, MV3)
+
+Vigila precio y stock de los ítems de la wishlist de HOARD. Abre las URLs que asociaste en
+una pestaña inactiva de **tu** navegador (con tus cookies y sesiones), lee tres textos
+(nombre, precio, stock) y los envía al backend, que los interpreta. La extensión no
+interpreta precios.
+
+- Chrome 116 o superior.
+- **ID de la extensión (estable):** `bdbfgefdhpomoooamadlglbchcknmiab`
+  (fijado con `manifest.key.b64`; la clave privada está fuera del repo en
+  `/home/kirocrew/workspaces/_hoard-keys/extension.pem`).
+
+## Instalar (descomprimida)
+
+```bash
+cd extension
+npm install
+npm run build        # genera dist/
+npm run zip          # opcional: hoard-pricewatch-extension.zip (requiere `zip`)
+```
+
+1. Abrí `chrome://extensions`, activá **Modo desarrollador**.
+2. **Cargar descomprimida** y elegí la carpeta `extension/dist`.
+3. Para actualizar: reconstruí y pulsá "Recargar" en la misma carpeta. El ID no cambia y
+   se conserva el token.
+
+Variables de build: `APP_ORIGIN` y `BACKEND_URL` (default `http://192.168.0.9:8085`; la
+app y la API comparten origen y la API vive bajo `/api`). Siempre se permite también
+`http://localhost:5173` (desarrollo).
+
+## Vincular con el backend
+
+- **Un click desde la app:** la app llama a
+  `chrome.runtime.sendMessage("bdbfgefdhpomoooamadlglbchcknmiab", {type:"link", token, backend})`
+  (y `{type:"ping"}` para saber si está instalada y vinculada). Se valida `sender.origin`
+  contra `externally_connectable` (`APP_ORIGIN` y `http://localhost:5173`).
+- **Manual:** Opciones → URL del backend + token `hoard_...` (scope `extension`) →
+  "Probar conexión" (`GET /api/extension/ping`).
+
+El token vive solo en `chrome.storage.local` y lo usa únicamente el service worker. La
+página y el content script nunca lo ven.
+
+## Uso
+
+1. Entrá a la página del artículo y abrí el popup → **Vigilar esta página**.
+2. Buscá y elegí el ítem de la wishlist. El popup se cierra y la página entra en **modo
+   selección** (panel en Shadow DOM):
+   1. marcá el **nombre**, 2. marcá el **precio**, 3. marcá el **stock** (o "Omitir").
+   Hover resalta, click captura, se muestra el texto leído; podés **Confirmar** o
+   **Repetir**. `Esc` cancela. Si la página tiene JSON-LD `Product`, `itemprop`, meta
+   `product:price:amount` u `og:title`, se ofrece una sugerencia.
+3. Al terminar, el ícono muestra un badge `1`. Abrí el popup, elegí frecuencia y moneda
+   y pulsá **Guardar y permitir sitio**: pide el permiso del origen (gesto del usuario) y
+   hace `POST /api/extension/watches`.
+
+### Revisión periódica
+
+- Alarma cada 15 min, al iniciar el navegador y botón **Revisar ahora**. El backend decide
+  qué watches están vencidos (`due: true`).
+- De a una URL, con pausa aleatoria de 5 a 15 s entre sitios, una sola pestaña inactiva,
+  máximo 20 URLs por ciclo y una URL por dominio cada 60 s.
+- Por URL espera `status=complete` y hasta 15 s a que aparezca el precio (SPA). Cierra la
+  pestaña siempre.
+- Error → `{ok:false, error}` (≤500 caracteres). Tras 3 fallos seguidos, el watch no se
+  reintenta hasta el siguiente ciclo + 30 min. Si detecta login/captcha ("requiere
+  iniciar sesión") aplica ese bloqueo de inmediato.
+- Pausa global (popup u Opciones) y log de las últimas 50 lecturas en Opciones.
+
+## Privacidad y permisos
+
+- Permisos: `storage`, `alarms`, `scripting`, `tabs`, `activeTab`. Host del backend en
+  `host_permissions`; el resto (`https://*/*`, `http://*/*`) es opcional y se pide por
+  sitio al guardar.
+- Modo solo lectura: nunca hace clic ni envía formularios en las webs. Durante la
+  selección se bloquean los eventos de la página.
+- Solo se envían al backend los textos de nombre, precio y stock, no el HTML ni cookies.
+- Se abren pestañas reales con tu sesión: las webs ven tu navegador. Usá frecuencias
+  razonables.
+
+## Supuestos
+
+- La confirmación final (frecuencia, moneda y permiso del sitio) se hace en el popup, no
+  en el panel de la página: `chrome.permissions.request` exige un gesto del usuario en
+  una página de la extensión y no está disponible en content scripts.
+- El content script se inyecta a pedido con `activeTab`, no en todas las webs.
+- Textos de UI solo en español (sin i18n es/en).
+- La extensión no trae iconos propios (Chrome usa uno por defecto).
+- "Revisar ahora" respeta `due` del backend: no fuerza watches que aún no vencieron.
+
+## Límites conocidos
+
+- Un service worker MV3 puede suspenderse; el ciclo continúa mientras haya actividad de
+  APIs de Chrome y se retoma en la siguiente alarma.
+- Con "Esperar precio" fijo de 15 s, sitios muy lentos pueden dar falso "selector no
+  encontrado".
+- Los selectores se rompen si la web cambia su HTML; hay respaldo por xpath y por texto
+  parecido, pero puede requerir re-marcar.
+- Contenido dentro de iframes o Shadow DOM cerrado de la web no es seleccionable.
+- El permiso del sitio hay que concederlo antes de la primera revisión; sin él el watch
+  informa "sin permiso para <origen>".
+- Chrome no actualiza solo una extensión descomprimida.
+
+## Desarrollo
+
+```bash
+npm run build && npm run lint && npm test
+```
+
+Estructura: `src/background` (service worker, cliente, planificador, runner),
+`src/content` (modo selección), `src/shared` (selectores, extractor, sugerencias),
+`src/popup`, `src/options`, `test/` (vitest + jsdom).

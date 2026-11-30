@@ -1,86 +1,60 @@
+import { Navigate, useNavigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { NavLink } from "react-router-dom";
-import { ThemeToggle } from "../components/ui/ThemeToggle";
-import { LanguageSelector } from "../components/layout/LanguageSelector";
-import { OfficialCatalogList } from "../components/catalog/OfficialCatalogList";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "../components/ui/shadcn/tabs";
+import { useAuth } from "../hooks/useAuth";
+import { GeneralTab } from "./settings/tabs/GeneralTab";
+import { AccountTab } from "./settings/tabs/AccountTab";
+import { UsersTab } from "./settings/tabs/UsersTab";
+import { CatalogsTab } from "./settings/tabs/CatalogsTab";
+import { DataTab } from "./settings/tabs/DataTab";
+import { ExtensionTab } from "./settings/tabs/ExtensionTab";
+import { FxTab } from "./settings/tabs/FxTab";
 
-function Section({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section className="rounded-lg border border-border p-4">
-      <h2 className="text-lg font-semibold text-content">{title}</h2>
-      <div className="mt-3">{children}</div>
-    </section>
-  );
-}
+const TABS = ["general", "account", "users", "catalogs", "data", "extension", "fx"] as const;
+type TabId = (typeof TABS)[number];
 
+/**
+ * Administration module: every configuration function lives here
+ * (appearance, language, currency, users, catalogs, data, extension, exchange rates).
+ */
 export function SettingsPage() {
   const { t } = useTranslation();
+  const { tab } = useParams<{ tab?: string }>();
+  const navigate = useNavigate();
+  const { user } = useAuth();
+  const isAdmin = user?.role === "admin" || user === null; // user null: isolated render
+
+  const visible = TABS.filter((id) => id !== "users" || isAdmin);
+  if (!tab) return <Navigate to="/settings/general" replace />;
+  const current: TabId = (visible as readonly string[]).includes(tab)
+    ? (tab as TabId)
+    : "general";
 
   return (
     <main>
       <h1 className="text-2xl font-bold text-content">{t("settings.title")}</h1>
       <p className="mt-1 text-content-muted">{t("settings.subtitle")}</p>
 
-      <div className="mt-6 grid gap-6">
-        <Section title={t("settings.general")}>
-          <div className="flex flex-col gap-4">
-            <div>
-              <p className="mb-1 text-sm font-medium text-content">
-                {t("theme.label")}
-              </p>
-              <ThemeToggle />
-            </div>
-            <div>
-              <p className="mb-1 text-sm font-medium text-content">
-                {t("settings.language")}
-              </p>
-              <LanguageSelector />
-            </div>
-          </div>
-        </Section>
-
-        <Section title={t("settings.catalogs")}>
-          <h3 className="text-sm font-semibold text-content">
-            {t("catalogLibrary.title")}
-          </h3>
-          <p className="mb-3 text-sm text-content-muted">
-            {t("catalogLibrary.description")}
-          </p>
-          <OfficialCatalogList />
-
-          <div className="mt-4 flex flex-wrap gap-3 text-sm">
-            <NavLink to="/catalogs/manage" className="text-accent underline">
-              {t("settings.createCatalog")}
-            </NavLink>
-            <NavLink to="/settings/catalog-import" className="text-accent underline">
-              {t("settings.importCatalog")}
-            </NavLink>
-          </div>
-          <p className="mt-3 text-xs text-content-muted">
-            {t("catalogLibrary.generateNote")}
-          </p>
-        </Section>
-
-        <Section title={t("settings.data")}>
-          <div className="flex flex-wrap gap-3 text-sm">
-            <NavLink to="/import" className="text-accent underline">
-              {t("navigation.import")}
-            </NavLink>
-            <NavLink to="/export" className="text-accent underline">
-              {t("navigation.export")}
-            </NavLink>
-            <NavLink to="/settings/backups" className="text-accent underline">
-              {t("navigation.backups")}
-            </NavLink>
-          </div>
-        </Section>
-      </div>
+      <Tabs
+        value={current}
+        onValueChange={(v) => navigate(`/settings/${v}`)}
+        className="mt-6"
+      >
+        <TabsList aria-label={t("settings.title")}>
+          {visible.map((id) => (
+            <TabsTrigger key={id} value={id}>
+              {t(`settings.tabs.${id}`)}
+            </TabsTrigger>
+          ))}
+        </TabsList>
+        <TabsContent value="general">{current === "general" && <GeneralTab />}</TabsContent>
+        <TabsContent value="account">{current === "account" && <AccountTab />}</TabsContent>
+        <TabsContent value="users">{current === "users" && <UsersTab />}</TabsContent>
+        <TabsContent value="catalogs">{current === "catalogs" && <CatalogsTab />}</TabsContent>
+        <TabsContent value="data">{current === "data" && <DataTab />}</TabsContent>
+        <TabsContent value="extension">{current === "extension" && <ExtensionTab />}</TabsContent>
+        <TabsContent value="fx">{current === "fx" && <FxTab />}</TabsContent>
+      </Tabs>
     </main>
   );
 }

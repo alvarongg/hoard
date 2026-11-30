@@ -438,3 +438,21 @@ class TestSightingRoutes:
         response = await client.delete(f"/api/sightings/{sighting_id}")
 
         assert response.status_code == 204
+
+
+async def test_wishlist_response_includes_catalog_title_and_cover(
+    client: AsyncClient,
+    db_session: AsyncSession,
+    sample_wishlist_item: WishlistItem,
+    sample_catalog_item: CatalogItem,
+) -> None:
+    """The list and detail endpoints expose the item title and cover URL."""
+    sample_catalog_item.cover_image_url = "https://example.com/cover.png"
+    await db_session.commit()
+
+    listed = (await client.get("/api/wishlist")).json()
+    assert listed[0]["catalog_title"] == "Test Catalog Item"
+    assert listed[0]["catalog_cover_image_url"] == "https://example.com/cover.png"
+
+    detail = (await client.get(f"/api/wishlist/{sample_wishlist_item.id}")).json()
+    assert detail["catalog_title"] == "Test Catalog Item"

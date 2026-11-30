@@ -6,6 +6,7 @@
 
 import { useTranslation } from "react-i18next";
 import type { CatalogSearchResultItem } from "../../types/search";
+import { ItemCover } from "../ui/ItemCover";
 
 interface SearchResultListProps {
   /** Search result items */
@@ -88,7 +89,8 @@ export function SearchResultList({
             onClick={() => onSelect?.(item)}
             className="w-full cursor-pointer border-none bg-transparent px-4 py-3 text-left hover:bg-gray-50 focus:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500 dark:hover:bg-gray-800 dark:focus:bg-gray-800"
           >
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
+              <ItemCover src={item.coverImageUrl} title={item.title} size="sm" />
               <div className="min-w-0 flex-1">
                 <p className="truncate font-medium text-gray-900 dark:text-white">
                   {item.title}

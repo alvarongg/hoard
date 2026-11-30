@@ -5,6 +5,7 @@
  * value, ROI, and item counts.
  */
 
+import { Money } from "../ui/Money";
 import { useTranslation } from "react-i18next";
 import type { CollectionStats } from "../../types/collection";
 
@@ -15,13 +16,8 @@ interface CollectionStatsPanelProps {
 export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
   const { t } = useTranslation();
 
-  const formatCurrency = (value: number | null): string => {
-    if (value === null) return "—";
-    return new Intl.NumberFormat("en-US", {
-      style: "currency",
-      currency: "USD",
-    }).format(value);
-  };
+  const formatCurrency = (value: number | null) =>
+    value === null ? "—" : <Money amount={value} currency="USD" />;
 
   const formatPercentage = (value: number | null): string => {
     if (value === null) return t("collections.stats.roiUnavailable");

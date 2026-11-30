@@ -1,5 +1,4 @@
 import { render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
@@ -77,29 +76,11 @@ describe("AppLayout", () => {
     expect(screen.getByText("Catalogs")).toBeInTheDocument();
   });
 
-  it("renders language selector buttons", () => {
+  it("keeps theme and language out of the header (they live in Settings)", () => {
     renderWithRouter();
 
-    expect(screen.getByText("ES")).toBeInTheDocument();
-    expect(screen.getByText("EN")).toBeInTheDocument();
-  });
-
-  it("calls changeLanguage when language button is clicked", async () => {
-    const user = userEvent.setup();
-    renderWithRouter();
-
-    const esButton = screen.getByText("ES");
-    await user.click(esButton);
-
-    // The mock changeLanguage should have been called
-    expect(esButton).toBeInTheDocument();
-  });
-
-  it("renders theme toggle component", () => {
-    renderWithRouter();
-
-    const themeToggle = screen.getByRole("radiogroup", { name: "Theme" });
-    expect(themeToggle).toBeInTheDocument();
+    expect(screen.queryByRole("radiogroup", { name: "Theme" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("group", { name: "Language selector" })).not.toBeInTheDocument();
   });
 
   it("has accessible navigation landmark", () => {
@@ -107,13 +88,6 @@ describe("AppLayout", () => {
 
     const nav = screen.getByRole("navigation", { name: "Main navigation" });
     expect(nav).toBeInTheDocument();
-  });
-
-  it("has accessible language selector group", () => {
-    renderWithRouter();
-
-    const group = screen.getByRole("group", { name: "Language selector" });
-    expect(group).toBeInTheDocument();
   });
 
   it("has no accessibility violations", async () => {

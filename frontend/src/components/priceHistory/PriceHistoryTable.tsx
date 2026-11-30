@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Money } from "../ui/Money";
 import { Table, type TableColumn } from "../ui/Table";
 import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
@@ -41,7 +42,9 @@ export function PriceHistoryTable({ entries, onDelete }: PriceHistoryTableProps)
     {
       key: "price",
       header: t("priceHistory.price"),
-      accessor: (row) => `${row.price} ${row.currency}`,
+      accessor: (row) => (
+        <Money amount={row.price} currency={row.currency} date={row.priceDate} />
+      ),
     },
     {
       key: "source",

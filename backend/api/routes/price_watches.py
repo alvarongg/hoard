@@ -1,0 +1,117 @@
+"""Price watches: web UI endpoints and the browser-extension API."""
+
+from __future__ import annotations
+
+from fastapi import APIRouter, Depends, Query, status
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from api.auth import get_current_user
+from api.models.user import User
+from api.schemas.price_watch import (
+    ObservationIn,
+    ObservationResponse,
+    WatchCreate,
+    WatchResponse,
+    WatchUpdate,
+    WishlistCandidate,
+)
+from api.services.fx_service import FxService
+from api.services.price_watch_service import PriceWatchService
+from core.database import get_async_session
+
+router = APIRouter(prefix="/price-watches", tags=["price-watches"])
+ext_router = APIRouter(prefix="/extension", tags=["extension"])
+
+
+def get_service(session: AsyncSession = Depends(get_async_session)) -> PriceWatchService:
+    return PriceWatchService(session)
+
+
+# ----------------------------- web UI -----------------------------
+
+
+@router.get("", response_model=list[WatchResponse])
+async def list_watches(
+    wishlist_item_id: str | None = None, svc: PriceWatchService = Depends(get_service)
+) -> list[dict]:
+    return [await svc.serialize(w) for w in await svc.list(wishlist_item_id)]
+
+
+@router.put("/{watch_id}", response_model=WatchResponse)
+async def update_watch(
+    watch_id: str, body: WatchUpdate, svc: PriceWatchService = Depends(get_service)
+) -> dict:
+    return await svc.serialize(await svc.update(watch_id, body))
+
+
+@router.delete("/{watch_id}", status_code=status.HTTP_204_NO_CONTENT)
+async def delete_watch(watch_id: str, svc: PriceWatchService = Depends(get_service)) -> None:
+    await svc.delete(watch_id)
+
+
+@router.post("/{watch_id}/check", response_model=WatchResponse)
+async def request_check(watch_id: str, svc: PriceWatchService = Depends(get_service)) -> dict:
+    """Ask the extension to read this URL on its next cycle."""
+    return await svc.serialize(await svc.request_check(watch_id))
+
+
+@router.get("/{watch_id}/observations", response_model=list[ObservationResponse])
+async def observations(
+    watch_id: str, days: int = Query(365, ge=1, le=3650),
+    svc: PriceWatchService = Depends(get_service),
+):
+    await svc.get(watch_id)
+    return await svc.observations(watch_id, days)
+
+
+@router.get("/{watch_id}/analysis")
+async def analysis(
+    watch_id: str, days: int = Query(365, ge=1, le=3650),
+    svc: PriceWatchService = Depends(get_service),
+) -> dict:
+    await svc.get(watch_id)
+    return await svc.analysis(watch_id, days)
+
+
+# --------------------------- extension API ---------------------------
+
+
+@ext_router.get("/ping")
+async def ping(
+    user: User = Depends(get_current_user),
+    session: AsyncSession = Depends(get_async_session),
+) -> dict:
+    fx = FxService(session)
+    return {"ok": True, "user": user.username, "fx": await fx.get_settings()}
+
+
+@ext_router.get("/wishlist", response_model=list[WishlistCandidate])
+async def wishlist_candidates(
+    q: str | None = None, svc: PriceWatchService = Depends(get_service)
+) -> list[dict]:
+    return await svc.candidates(q)
+
+
+@ext_router.get("/watches", response_model=list[WatchResponse])
+async def extension_watches(svc: PriceWatchService = Depends(get_service)) -> list[dict]:
+    return [await svc.serialize(w) for w in await svc.list(only_enabled=True)]
+
+
+@ext_router.post("/watches", response_model=WatchResponse, status_code=status.HTTP_201_CREATED)
+async def extension_create_watch(
+    body: WatchCreate,
+    user: User = Depends(get_current_user),
+    svc: PriceWatchService = Depends(get_service),
+) -> dict:
+    return await svc.serialize(await svc.create(body, user.id))
+
+
+@ext_router.post(
+    "/watches/{watch_id}/observations",
+    response_model=ObservationResponse,
+    status_code=status.HTTP_201_CREATED,
+)
+async def extension_observation(
+    watch_id: str, body: ObservationIn, svc: PriceWatchService = Depends(get_service)
+):
+    return await svc.record(watch_id, body)

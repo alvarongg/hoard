@@ -1,5 +1,7 @@
 import { useTranslation } from "react-i18next";
 import type { CollectionItem, ItemCondition } from "../../types/item";
+import { ItemCover } from "../ui/ItemCover";
+import { Money } from "../ui/Money";
 
 interface ItemCardProps {
   item: CollectionItem;
@@ -33,14 +35,13 @@ export function ItemCard({
       aria-labelledby={headingId}
       className="rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
     >
-      {primaryImageUrl && (
-        <img
-          src={primaryImageUrl}
-          alt=""
-          className="mb-3 h-40 w-full rounded-md object-cover"
-          loading="lazy"
+      <div className="mb-3 flex justify-center">
+        <ItemCover
+          src={primaryImageUrl ?? item.catalogCoverImageUrl}
+          title={catalogTitle ?? item.catalogTitle ?? ""}
+          size="lg"
         />
-      )}
+      </div>
       <h3 id={headingId} className="text-base font-semibold text-gray-900">
         {catalogTitle ?? item.catalogTitle ?? item.catalogItemId}
       </h3>
@@ -54,7 +55,12 @@ export function ItemCard({
       </p>
       {item.purchasePrice !== null && (
         <p className="mt-1 text-sm text-gray-600">
-          {t("items.price")}: {item.purchaseCurrency} {item.purchasePrice}
+          {t("items.price")}:{" "}
+          <Money
+            amount={item.purchasePrice}
+            currency={item.purchaseCurrency}
+            date={item.purchaseDate ?? undefined}
+          />
         </p>
       )}
       {onEdit && (

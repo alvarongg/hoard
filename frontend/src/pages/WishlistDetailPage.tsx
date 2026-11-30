@@ -7,6 +7,8 @@ import { useSightings } from "../hooks/useSightings";
 import { AddToCollectionForm } from "../components/collector/AddToCollectionForm";
 import type { AddToCollectionResult } from "../components/collector/AddToCollectionForm";
 import { PriceAggregatesPanel } from "../components/wishlist/PriceAggregatesPanel";
+import { PriceWatchPanel } from "../components/priceWatch/PriceWatchPanel";
+import { ItemCover } from "../components/ui/ItemCover";
 import { SightingList } from "../components/wishlist/SightingList";
 import { SightingForm } from "../components/wishlist/SightingForm";
 import { AcquireDialog } from "../components/wishlist/AcquireDialog";
@@ -131,11 +133,16 @@ export function WishlistDetailPage() {
       </div>
 
       <div className="rounded-lg border border-gray-200 bg-white p-6">
-        <div className="flex items-start justify-between">
-          <div>
+        <div className="flex items-start justify-between gap-4">
+          <ItemCover
+            src={item.catalogCoverImageUrl}
+            title={item.catalogTitle ?? ""}
+            size="lg"
+          />
+          <div className="flex-1">
             <div className="flex items-center gap-2">
               <h1 className="text-2xl font-bold text-gray-900">
-                {t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
+                {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
               </h1>
               {item.isAcquired && (
                 <Badge label={t("wishlist.acquired")} tone="success" />
@@ -210,6 +217,8 @@ export function WishlistDetailPage() {
       </div>
 
       <PriceAggregatesPanel aggregates={item.priceAggregates} currency={item.currency} />
+
+      <PriceWatchPanel wishlistItemId={item.id} />
 
       <section>
         <div className="flex items-center justify-between mb-4">

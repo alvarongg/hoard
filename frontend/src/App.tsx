@@ -3,8 +3,13 @@ import { QueryClient } from "@tanstack/react-query";
 import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";
 import { createIdbPersister } from "./offline/queryPersister";
 import { setInvalidator } from "./offline/sync";
-import { applyOptimisticUpdate, normalizeKey, type QueuedDetail } from "./offline/optimistic";
-import { OPERATION_QUEUED_EVENT } from "./offline/offlineMutation";
+import {
+  applyOptimisticUpdate,
+  findUpdatedAt,
+  normalizeKey,
+  type QueuedDetail,
+} from "./offline/optimistic";
+import { OPERATION_QUEUED_EVENT, setUpdatedAtResolver } from "./offline/offlineMutation";
 import {
   createBrowserRouter,
   RouterProvider,
@@ -30,6 +35,11 @@ import { ImportPage } from "./pages/ImportPage";
 import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
+import { LoginPage } from "./pages/LoginPage";
+import { RequireAuth } from "./components/auth/RequireAuth";
+import { AuthProvider } from "./hooks/useAuth";
+import { FxProvider } from "./hooks/useFx";
+import { HeroUIProvider } from "@heroui/react";
 
 const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -49,6 +59,10 @@ const queryClient = new QueryClient({
 });
 
 export const appRoutes: RouteObject[] = [
+  { path: "/login", element: <LoginPage /> },
+  {
+    element: <RequireAuth />,
+    children: [
   {
     path: "/",
     element: <AppLayout />,
@@ -75,6 +89,9 @@ export const appRoutes: RouteObject[] = [
       { path: "settings", element: <SettingsPage /> },
       { path: "settings/catalog-import", element: <CatalogImportPage /> },
       { path: "settings/backups", element: <BackupsPage /> },
+      { path: "settings/:tab", element: <SettingsPage /> },
+    ],
+  },
     ],
   },
 ];
@@ -84,6 +101,19 @@ const router = createBrowserRouter(appRoutes);
 const persister = createIdbPersister();
 
 const normalize = normalizeKey;
+
+// Edits queued offline remember the version they were based on (conflict detection).
+setUpdatedAtResolver((entityType, entityId) =>
+  findUpdatedAt(queryClient, entityType, entityId),
+);
+
+// On sign-out / expired session drop every cached page: it belongs to the previous user.
+function clearUserData() {
+  queryClient.clear();
+  void persister.removeClient();
+}
+window.addEventListener("hoard:unauthorized", clearUserData);
+window.addEventListener("hoard:signed-out", clearUserData);
 
 // Reflect offline mutations in the cache right away.
 window.addEventListener(OPERATION_QUEUED_EVENT, (event) => {
@@ -108,9 +138,15 @@ export function App() {
       client={queryClient}
       persistOptions={{ persister, maxAge: CACHE_MAX_AGE_MS }}
     >
-      <Suspense fallback={<div role="status">Loading...</div>}>
-        <RouterProvider router={router} />
-      </Suspense>
+      <HeroUIProvider>
+        <AuthProvider>
+          <FxProvider>
+            <Suspense fallback={<div role="status">Loading...</div>}>
+              <RouterProvider router={router} />
+            </Suspense>
+          </FxProvider>
+        </AuthProvider>
+      </HeroUIProvider>
     </PersistQueryClientProvider>
   );
 }

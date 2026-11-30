@@ -37,3 +37,16 @@ describe("applyOptimisticUpdate", () => {
     expect(qc.getQueryData<unknown[]>(["collections"])).toHaveLength(1);
   });
 });
+
+describe("findUpdatedAt", () => {
+  it("reads updatedAt of a cached list row or detail", async () => {
+    const { findUpdatedAt } = await import("./optimistic");
+    const qc = new QueryClient();
+    qc.setQueryData(["collections"], [{ id: "1", updatedAt: "2026-01-01T00:00:00" }]);
+    qc.setQueryData(["collections", "2"], { id: "2", updatedAt: "2026-02-02T00:00:00" });
+    expect(findUpdatedAt(qc, "collections", "1")).toBe("2026-01-01T00:00:00");
+    expect(findUpdatedAt(qc, "collections", "2")).toBe("2026-02-02T00:00:00");
+    expect(findUpdatedAt(qc, "collections", "9")).toBeNull();
+    expect(findUpdatedAt(qc, "suppliers", "1")).toBeNull();
+  });
+});

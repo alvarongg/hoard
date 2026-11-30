@@ -5,8 +5,9 @@ from __future__ import annotations
 from datetime import date, datetime
 from decimal import Decimal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from api.schemas._loaded import loaded_attr
 from api.schemas._types import StrUUID
 from api.schemas.collection_item import CollectionItemCreate
 
@@ -209,10 +210,31 @@ class WishlistItemResponse(WishlistItemBase):
     acquired_collection_item_id: StrUUID | None = Field(
         None, description="UUID of the resulting collection item"
     )
+    catalog_title: str | None = Field(None, description="Title of the catalog item")
+    catalog_cover_image_url: str | None = Field(
+        None, description="Cover image URL of the catalog item"
+    )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
     model_config = ConfigDict(from_attributes=True)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _resolve_catalog(cls, data):
+        """Fill catalog_title / cover from the relationship when it is loaded."""
+        if isinstance(data, dict):
+            return data
+        catalog_item = loaded_attr(data, "catalog_item")
+        derived = ("catalog_title", "catalog_cover_image_url")
+        fields = {
+            c: getattr(data, c)
+            for c in cls.model_fields
+            if c not in derived and hasattr(data, c)
+        }
+        fields["catalog_title"] = getattr(catalog_item, "title", None)
+        fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
+        return fields
 
 
 # ---------------------------------------------------------------------------

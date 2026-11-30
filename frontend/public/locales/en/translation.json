@@ -733,14 +733,30 @@
     }
   },
   "settings": {
-    "title": "System settings",
-    "subtitle": "Language, theme, and catalog and data management.",
+    "title": "Settings",
+    "subtitle": "Appearance, language, currency, users, catalogs, data and extension.",
     "general": "General",
     "language": "Language",
     "catalogs": "Catalogs",
     "data": "Data",
     "createCatalog": "Create catalog",
-    "importCatalog": "Import catalog"
+    "importCatalog": "Import catalog",
+    "appearance": "Appearance and language",
+    "appearanceHint": "Saved in this browser.",
+    "structure": "Catalog structure",
+    "structureHint": "Category → sub-category → catalog.",
+    "importHint": "Import collections and catalogs from CSV or JSON.",
+    "exportHint": "Export your data.",
+    "backupsHint": "Backups and restore.",
+    "tabs": {
+      "general": "General",
+      "account": "My account",
+      "users": "Users",
+      "catalogs": "Catalogs",
+      "data": "Data",
+      "extension": "Extension",
+      "fx": "Exchange rate"
+    }
   },
   "catalogLibrary": {
     "title": "Official catalogs",
@@ -846,5 +862,127 @@
     "variation": "Variant",
     "variationPlaceholder": "e.g. with game / keyboard / top-loader",
     "variationDetails": "Variant details"
+  },
+  "auth": {
+    "subtitle": "Sign in to your collection",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "invalidCredentials": "Invalid username or password",
+    "tooManyAttempts": "Too many attempts. Try again later."
+  },
+  "account": {
+    "profile": "My account",
+    "changePassword": "Change password",
+    "mustChange": "You must change your password before continuing.",
+    "currentPassword": "Current password",
+    "newPassword": "New password (min. 8)",
+    "save": "Save",
+    "passwordChanged": "Password updated"
+  },
+  "users": {
+    "title": "Users",
+    "create": "Create user",
+    "createHint": "The user must change the password on first sign-in.",
+    "displayName": "Display name",
+    "temporaryPassword": "Temporary password",
+    "role": "Role",
+    "roles": {
+      "admin": "Administrator",
+      "user": "User"
+    },
+    "active": "Active",
+    "lastLogin": "Last sign-in",
+    "empty": "No users",
+    "mustChange": "Must change password",
+    "resetPassword": "Reset password",
+    "resetPrompt": "New temporary password for {{user}} (min. 8)",
+    "confirmDelete": "Delete user {{user}}?"
+  },
+  "fx": {
+    "displayTitle": "Currency to display",
+    "displayHint": "Prices are converted with the rate of the day they were recorded.",
+    "display": {
+      "usd": "US dollars",
+      "ars": "Argentine pesos",
+      "both": "Both"
+    },
+    "rateType": "Dollar type",
+    "side": "Rate used",
+    "buy": "Buy",
+    "sell": "Sell",
+    "date": "Date",
+    "types": {
+      "oficial": "Official",
+      "blue": "Blue",
+      "bolsa": "MEP (Bolsa)",
+      "contadoconliqui": "CCL",
+      "mayorista": "Wholesale",
+      "tarjeta": "Card",
+      "cripto": "Crypto"
+    },
+    "title": "Dollar exchange rate",
+    "description": "To tell whether a price really goes up or only the dollar moves. Source: dolarapi.com and argentinadatos.com.",
+    "refresh": "Refresh rates",
+    "refreshing": "Refreshing…",
+    "refreshError": "Could not reach the rate provider.",
+    "chartTitle": "{{type}} dollar, last year (ARS)",
+    "noData": "No data yet. Refresh the rates."
+  },
+  "extension": {
+    "title": "Browser extension",
+    "description": "Link shop pages to your wishlist and track price and stock automatically using your browser and logins.",
+    "linked": "Linked",
+    "installedNotLinked": "Installed, not linked",
+    "notDetected": "Not detected in this browser",
+    "download": "Download the extension",
+    "installHint": "and load it in chrome://extensions (developer mode → Load unpacked).",
+    "stepToken": "Create a key and link it with one click (or paste it in the extension options).",
+    "stepUse": "On a shop page, open the extension → “Watch this page”, pick the item and mark name, price and stock.",
+    "tokens": "Extension keys",
+    "tokensHint": "Each key can only use the extension API. Revoke it if you lose the device.",
+    "tokenName": "Name",
+    "createToken": "Create key",
+    "copyNow": "Copy it now: it is not shown again.",
+    "copy": "Copy",
+    "linkOneClick": "Link the extension",
+    "linkedOk": "Extension linked",
+    "linkFailed": "Could not link. Is it installed and is this origin allowed?",
+    "lastUsed": "used {{when}}",
+    "neverUsed": "never used",
+    "revoke": "Revoke"
+  },
+  "priceWatch": {
+    "title": "Price watch",
+    "description": "Pages the extension checks periodically for this item.",
+    "empty": "No watched pages yet.",
+    "setupExtension": "Set up the extension",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "readError": "Read error",
+    "paused": "Paused",
+    "lastChecked": "Last read: {{when}}",
+    "neverChecked": "No readings yet",
+    "dueNext": "will be checked next cycle",
+    "showHistory": "Show history",
+    "hideHistory": "Hide history",
+    "checkNow": "Check now",
+    "pause": "Pause",
+    "resume": "Resume",
+    "nominal": "Change in its own currency:",
+    "needMoreReadings": "At least 2 readings with an exchange rate are needed to compare.",
+    "noReadings": "No readings with an exchange rate yet.",
+    "chartTitle": "Price in dollars (left) and pesos (right)",
+    "verdict": {
+      "insufficient_data": "Not enough data",
+      "unknown": "No comparison",
+      "flat": "Unchanged",
+      "real_up": "Really went up",
+      "real_down": "Really went down",
+      "fx_driven_up": "Up only because of the dollar",
+      "fx_driven_down": "Down only because of the dollar",
+      "mixed": "Mixed move"
+    }
   }
 }

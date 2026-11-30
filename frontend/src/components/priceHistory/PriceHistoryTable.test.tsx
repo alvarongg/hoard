@@ -71,7 +71,7 @@ describe("PriceHistoryTable", () => {
   it("renders rows", () => {
     render(<PriceHistoryTable entries={entries} />);
     expect(screen.getByText("2026-03-01")).toBeInTheDocument();
-    expect(screen.getByText("50.00 USD")).toBeInTheDocument();
+    expect(screen.getByText("$50.00")).toBeInTheDocument();
   });
 
   it("shows empty state with no entries", () => {

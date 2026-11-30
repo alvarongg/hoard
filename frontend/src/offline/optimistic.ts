@@ -62,3 +62,24 @@ export function applyOptimisticUpdate(
     },
   );
 }
+
+/**
+ * ``updatedAt`` of an entity as last seen in the query cache. Captured when an
+ * edit is queued offline so the sync can detect that someone else changed it.
+ */
+export function findUpdatedAt(
+  client: QueryClient,
+  entityType: string,
+  entityId: string,
+): string | null {
+  for (const [key, data] of client.getQueriesData<unknown>({
+    predicate: (q) => matches(q.queryKey, entityType),
+  })) {
+    void key;
+    const rows = Array.isArray(data) ? (data as Row[]) : data ? [data as Row] : [];
+    const hit = rows.find((r) => r && String(r.id) === entityId);
+    const value = hit?.updatedAt;
+    if (typeof value === "string") return value;
+  }
+  return null;
+}

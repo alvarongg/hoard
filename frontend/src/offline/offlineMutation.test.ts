@@ -48,3 +48,24 @@ describe("enqueueIfOffline", () => {
     expect(last?.entityUpdatedAt).toBe("2024-01-01T00:00:00Z");
   });
 });
+
+describe("updatedAt capture from the cache", () => {
+  afterEach(async () => {
+    const { setUpdatedAtResolver } = await import("./offlineMutation");
+    setUpdatedAtResolver(null);
+    setOnline(true);
+  });
+
+  it("stores the cached updatedAt for PUT/DELETE so conflicts can be detected", async () => {
+    const { setUpdatedAtResolver } = await import("./offlineMutation");
+    setUpdatedAtResolver((type, id) => (type === "suppliers" && id === "s1" ? "2026-03-03T00:00:00" : null));
+    setOnline(false);
+    await enqueueIfOffline("/suppliers/s1", { method: "PUT", body: JSON.stringify({ name: "x" }) });
+    await enqueueIfOffline("/suppliers", { method: "POST", body: JSON.stringify({ name: "y" }) });
+    const pending = await listByStatus("pending");
+    const put = pending.find((p) => p.entityId === "s1");
+    const post = pending.find((p) => p.method === "POST" && p.entityType === "suppliers");
+    expect(put?.entityUpdatedAt).toBe("2026-03-03T00:00:00");
+    expect(post?.entityUpdatedAt).toBeNull();
+  });
+});

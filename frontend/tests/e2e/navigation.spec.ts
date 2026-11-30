@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { languageGroup, switchLanguage } from './helpers';
 
 /**
  * E2E tests for keyboard navigation across the entire app.
@@ -43,7 +44,7 @@ test.describe('Keyboard Navigation', () => {
     await expect(page.getByRole('heading', { name: /welcome/i })).toBeVisible();
 
     // Switch to EN first for consistent text matching
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     // Find and activate the Collections nav link via keyboard
     const collectionsLink = page.getByRole('link', { name: 'Collections' }).first();
@@ -58,7 +59,7 @@ test.describe('Keyboard Navigation', () => {
     await page.goto('/');
     await expect(page.getByRole('heading', { name: /welcome/i })).toBeVisible();
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     const catalogsLink = page.getByRole('link', { name: 'Catalogs' }).first();
     await catalogsLink.focus();
@@ -71,7 +72,7 @@ test.describe('Keyboard Navigation', () => {
   test('can open create collection modal with keyboard', async ({ page }) => {
     await page.goto('/collections');
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     const createButton = page.getByRole('button', { name: /create collection/i });
     await createButton.focus();
@@ -84,7 +85,7 @@ test.describe('Keyboard Navigation', () => {
   test('can close modal with Escape key', async ({ page }) => {
     await page.goto('/collections');
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     // Open create modal
     await page.getByRole('button', { name: /create collection/i }).click();
@@ -102,7 +103,7 @@ test.describe('Keyboard Navigation', () => {
       page.getByRole('heading', { name: /collections/i, level: 1 }),
     ).toBeVisible();
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     // Open modal
     await page.getByRole('button', { name: /create collection/i }).click();
@@ -127,11 +128,9 @@ test.describe('Keyboard Navigation', () => {
   });
 
   test('language selector buttons are keyboard accessible', async ({ page }) => {
-    await page.goto('/');
-    await expect(page.getByRole('heading', { name: /welcome/i })).toBeVisible();
-
-    const esButton = page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'ES' });
-    const enButton = page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' });
+    await page.goto('/settings/general');
+    const esButton = languageGroup(page).getByRole('button', { name: 'ES' });
+    const enButton = languageGroup(page).getByRole('button', { name: 'EN' });
 
     // Focus and activate ES button
     await esButton.focus();
@@ -150,7 +149,7 @@ test.describe('Keyboard Navigation', () => {
     await page.goto('/');
     await expect(page.getByRole('heading', { name: /welcome/i })).toBeVisible();
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     // Tab through the first several focusable elements, reading the active
     // element in-page (a single evaluate per step avoids the locator churn /
@@ -172,7 +171,7 @@ test.describe('Keyboard Navigation', () => {
   test('collection cards have focusable edit and delete buttons', async ({ page }) => {
     await page.goto('/collections');
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     const articles = page.locator('article');
     const count = await articles.count();
@@ -197,7 +196,7 @@ test.describe('Keyboard Navigation', () => {
   test('catalogs search input is keyboard accessible', async ({ page }) => {
     await page.goto('/catalogs');
 
-    await page.getByRole('group', { name: /language|idioma/i }).getByRole('button', { name: 'EN' }).click();
+    await switchLanguage(page, 'EN');
 
     const searchInput = page.getByRole('textbox', { name: /search items/i });
     await searchInput.focus();

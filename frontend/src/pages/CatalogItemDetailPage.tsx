@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ItemCover } from "../components/ui/ItemCover";
 import { useTranslation } from "react-i18next";
 import { useParams } from "react-router-dom";
 
@@ -71,7 +72,9 @@ export function CatalogItemDetailPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <div>
+      <div className="flex flex-wrap items-start gap-4">
+        <ItemCover src={item.coverImageUrl} title={item.title} size="lg" />
+        <div>
         <h1 className="text-2xl font-bold">{item.title}</h1>
         {item.subtitle && <p className="text-gray-600">{item.subtitle}</p>}
         <div className="mt-1 flex flex-wrap gap-2 text-sm">
@@ -80,6 +83,7 @@ export function CatalogItemDetailPage() {
             <Badge label={item.manufacturer} tone="neutral" />
           )}
           {item.publisher && <Badge label={item.publisher} tone="neutral" />}
+        </div>
         </div>
       </div>
 
