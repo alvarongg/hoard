@@ -63,6 +63,8 @@ Cada ítem mapea a los campos existentes de `CatalogItem`. Campos relevantes:
 | `developer` / `publisher` | Desarrollador / editor. |
 | `release_date` | Fecha de lanzamiento (ISO `YYYY-MM-DD`) o nula. **Nunca inventada.** |
 | `related_items_group` | Agrupa variantes regionales del mismo juego. |
+| `variation` | Edición o revisión (por ejemplo `Rev 1`, `SGB Enhanced`). |
+| `variation_details` | Detalle libre de la variación. |
 | `is_prototype` | Flag de prototipo. |
 | `custom_fields` | Ver abajo. |
 

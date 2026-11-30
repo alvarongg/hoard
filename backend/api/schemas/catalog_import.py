@@ -52,6 +52,8 @@ class CatalogItemPayload(BaseModel):
     brand: str | None = None
     release_date: str | None = None
     related_items_group: str | None = None
+    variation: str | None = None
+    variation_details: str | None = None
     rarity: str | None = None
     production_run: int | None = None
     is_prototype: bool = False
