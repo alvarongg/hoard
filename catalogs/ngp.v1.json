@@ -1,0 +1,4795 @@
+{
+  "catalog": {
+    "brand": "SNK",
+    "components": [
+      {
+        "default": true,
+        "key": "cartridge",
+        "name_en": "Cartridge",
+        "name_es": "Cartucho",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "tray",
+        "name_en": "Tray / inner protector",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "protective_sleeve",
+        "name_en": "Protective sleeve / bag",
+        "name_es": "Funda / bolsa",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Todas las ediciones físicas de Neo Geo Pocket",
+    "id": "ngp",
+    "kind": "videogame",
+    "media": "cartridge",
+    "name": "SNK Neo Geo Pocket / Color",
+    "platform": "Neo Geo Pocket",
+    "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
+    "source_type": "no-intro",
+    "source_url": "https://github.com/libretro/libretro-database",
+    "system": "ngp",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Neo Geo Pocket"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bakumatsu%20Rouman%20Tokubetsu%20Hen%20-%20Gekka%20no%20Kenshi%20-%20Tsuki%20ni%20Saku%20Hana%2C%20Chiri%20Yuku%20Hana%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "BE913CFA",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Bakumatsu Rouman Tokubetsu Hen - Gekka no Kenshi - Tsuki ni Saku Hana, Chiri Yuku Hana (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Saurus",
+      "external_id": "nointro:ngpc:BE913CFA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bakumatsu%20Rouman%20Tokubetsu%20Hen%20-%20Gekka%20no%20Kenshi%20-%20Tsuki%20ni%20Saku%20Hana%2C%20Chiri%20Yuku%20Hana%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Bakumatsu%20Rouman%20Tokubetsu%20Hen%20-%20Gekka%20no%20Kenshi%20-%20Tsuki%20ni%20Saku%20Hana%2C%20Chiri%20Yuku%20Hana%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Bakumatsu%20Rouman%20Tokubetsu%20Hen%20-%20Gekka%20no%20Kenshi%20-%20Tsuki%20ni%20Saku%20Hana%2C%20Chiri%20Yuku%20Hana%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "4b2a7e8d-6477-5d82-8c1c-b1ca3a4cd349",
+      "release_year": 2000,
+      "title": "Bakumatsu Rouman Tokubetsu Hen: Gekka no Kenshi: Tsuki ni Saku Hana, Chiri Yuku Hana",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Baseball%20Stars%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "D1434DF5",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:D1434DF5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Baseball%20Stars%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Baseball%20Stars%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Baseball%20Stars%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "8425789f-ca89-5908-acba-4119584cc916",
+      "release_year": null,
+      "title": "Baseball Stars Color: Pocket Sports Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Baseball%20Stars%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "CAA3A827",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Baseball Stars - Pocket Sports Series (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngp:CAA3A827",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Baseball%20Stars%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Baseball%20Stars%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Baseball%20Stars%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "JP/PAL",
+      "related_items_group": "aa29bab7-6b9e-5e23-b996-f7c7d63bd128",
+      "release_year": null,
+      "title": "Baseball Stars: Pocket Sports Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Big%20Bang%20Pro%20Wrestling%20%28Japan%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F1716FDF",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Big Bang Pro Wrestling (Japan) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "S-Neo",
+      "external_id": "nointro:ngpc:F1716FDF",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Big%20Bang%20Pro%20Wrestling%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Big%20Bang%20Pro%20Wrestling%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Big%20Bang%20Pro%20Wrestling%20%28Japan%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "297f929c-208a-51da-a039-af75a843c1fb",
+      "release_year": 2000,
+      "title": "Big Bang Pro Wrestling",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bikkuriman%202000%20-%20Viva%21%20Pocket%20Festival%21%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7A2D7635",
+        "genre": "Adventure",
+        "image_match": "exact",
+        "no_intro_name": "Bikkuriman 2000 - Viva! Pocket Festival! (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2000,
+        "serial": "NEOP00830",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:ngpc:7A2D7635",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bikkuriman%202000%20-%20Viva%21%20Pocket%20Festival%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Bikkuriman%202000%20-%20Viva%21%20Pocket%20Festival%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Bikkuriman%202000%20-%20Viva%21%20Pocket%20Festival%21%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "JP",
+      "related_items_group": "bfab7642-b835-56b3-bd81-cbfef69a904d",
+      "release_year": 2000,
+      "title": "Bikkuriman 2000: Viva! Pocket Festival!",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Biomotor%20Unitron%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FCBBE494",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Biomotor Unitron (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:FCBBE494",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Biomotor%20Unitron%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Biomotor%20Unitron%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Biomotor%20Unitron%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "fb41bf17-f131-5472-aa2f-3b17363e1cad",
+      "release_year": 1999,
+      "title": "Biomotor Unitron",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Biomotor%20Unitron%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "3807DF4F",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Biomotor Unitron (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:3807DF4F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Biomotor%20Unitron%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Biomotor%20Unitron%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Biomotor%20Unitron%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "fb41bf17-f131-5472-aa2f-3b17363e1cad",
+      "release_year": null,
+      "title": "Biomotor Unitron",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bust-A-Move%20Pocket%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "B073D601",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "Bust-A-Move Pocket (USA)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Taito",
+      "external_id": "nointro:ngpc:B073D601",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Bust-A-Move%20Pocket%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Bust-A-Move%20Pocket%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Bust-A-Move%20Pocket%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA",
+      "related_items_group": "32e12802-dee4-52e4-a0fc-5568e3da4c2f",
+      "release_year": null,
+      "title": "Bust-A-Move Pocket",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Cool%20Boarders%20Pocket%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "2ED72635",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Cool Boarders Pocket (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "UEP Systems",
+      "external_id": "nointro:ngpc:2ED72635",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Cool%20Boarders%20Pocket%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Cool%20Boarders%20Pocket%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Cool%20Boarders%20Pocket%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "d62b75ad-592b-5396-8426-cb44d90555d1",
+      "release_year": null,
+      "title": "Cool Boarders Pocket",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Cool%20Cool%20Jam%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0FD6F378",
+        "genre": "Music / Dancing",
+        "image_match": "exact",
+        "no_intro_name": "Cool Cool Jam (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:0FD6F378",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Cool%20Cool%20Jam%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Cool%20Cool%20Jam%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Cool%20Cool%20Jam%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "10878d71-90a9-513b-99ec-2064042e0984",
+      "release_year": 2000,
+      "title": "Cool Cool Jam",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Crush%20Roller%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "F20FF9F2",
+        "genre": "Action",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Crush Roller (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00381",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngpc:F20FF9F2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Crush%20Roller%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Crush%20Roller%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Crush%20Roller%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "65a0ad5c-e059-5502-ad8a-dcbd83390646",
+      "release_year": 1999,
+      "title": "Crush Roller",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dark%20Arms%20-%20Beast%20Buster%201999%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "77CAA548",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Dark Arms - Beast Buster 1999 (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Noise Factory",
+      "external_id": "nointro:ngpc:77CAA548",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dark%20Arms%20-%20Beast%20Buster%201999%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dark%20Arms%20-%20Beast%20Buster%201999%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dark%20Arms%20-%20Beast%20Buster%201999%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "f8d24de8-f3c9-55e3-9cf8-9fc978e4e425",
+      "release_year": 1999,
+      "title": "Dark Arms: Beast Buster 1999",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Delta%20Warp%20%28Japan%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1273B10E",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Delta Warp (Japan) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Iosys",
+      "external_id": "nointro:ngpc:1273B10E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Delta%20Warp%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Delta%20Warp%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Delta%20Warp%20%28Japan%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "964ee60e-3a4e-5408-8672-5f09a6913c65",
+      "release_year": 2000,
+      "title": "Delta Warp",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Densetsu%20no%20Ogre%20Battle%20Gaiden%20-%20Zenobia%20no%20Ouji%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "EEEEFD6A",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "Densetsu no Ogre Battle Gaiden - Zenobia no Ouji (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 2000,
+        "serial": "NEOP00850",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Quest",
+      "external_id": "nointro:ngpc:EEEEFD6A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Densetsu%20no%20Ogre%20Battle%20Gaiden%20-%20Zenobia%20no%20Ouji%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Densetsu%20no%20Ogre%20Battle%20Gaiden%20-%20Zenobia%20no%20Ouji%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Densetsu%20no%20Ogre%20Battle%20Gaiden%20-%20Zenobia%20no%20Ouji%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Quest",
+      "region": "JP",
+      "related_items_group": "c396c4c8-5aa8-5b04-b9d1-50bd7aa31af9",
+      "release_year": 2000,
+      "title": "Densetsu no Ogre Battle Gaiden: Zenobia no Ouji",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Densha%20de%20Go%21%202%20on%20NeoGeo%20Pocket%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A0334549",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Densha de Go! 2 on NeoGeo Pocket (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Taito",
+      "external_id": "nointro:ngpc:A0334549",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Densha%20de%20Go%21%202%20on%20NeoGeo%20Pocket%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c9a57380-09f7-55f1-a603-69068860e2dc",
+      "release_year": 1999,
+      "title": "Densha de Go! 2 on NeoGeo Pocket",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Becky%27s%20Version%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "83DB5772",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Dive Alert - Becky's Version (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:83DB5772",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Becky%27s%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dive%20Alert%20-%20Becky%27s%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dive%20Alert%20-%20Becky%27s%20Version%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "9ed5dffd-44e5-5d34-b4de-fb498b029c92",
+      "release_year": null,
+      "title": "Dive Alert: Becky's Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Burn%20Hen%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C213941D",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Dive Alert - Burn Hen (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1999,
+        "serial": "NEOP00360",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:C213941D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Burn%20Hen%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dive%20Alert%20-%20Burn%20Hen%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dive%20Alert%20-%20Burn%20Hen%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "02e41be6-af02-5d3d-9079-47a1edfdb1b2",
+      "release_year": 1999,
+      "title": "Dive Alert: Burn Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Matt%27s%20Version%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "EF75081B",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Dive Alert - Matt's Version (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:EF75081B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Matt%27s%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dive%20Alert%20-%20Matt%27s%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dive%20Alert%20-%20Matt%27s%20Version%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "2faff6ca-eeaa-5503-9ffb-077474a47081",
+      "release_year": null,
+      "title": "Dive Alert: Matt's Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Rebecca%20Hen%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3C4AF4F5",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Dive Alert - Rebecca Hen (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1999,
+        "serial": "NEOP00370",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:3C4AF4F5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dive%20Alert%20-%20Rebecca%20Hen%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dive%20Alert%20-%20Rebecca%20Hen%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dive%20Alert%20-%20Rebecca%20Hen%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "03a2bd6a-401e-5228-b630-eec21aa4f512",
+      "release_year": 1999,
+      "title": "Dive Alert: Rebecca Hen",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dokodemo%20Mahjong%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "78C21B5E",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Dokodemo Mahjong (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 4,
+        "release_year": 1999,
+        "serial": "NEOP00330",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngpc:78C21B5E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dokodemo%20Mahjong%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dokodemo%20Mahjong%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dokodemo%20Mahjong%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "ADK",
+      "region": "JP",
+      "related_items_group": "603bcd5f-cb6b-5406-bf63-d55da9511caa",
+      "release_year": 1999,
+      "title": "Dokodemo Mahjong",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dynamite%20Slugger%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "7F1779CD",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Dynamite Slugger (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngpc:7F1779CD",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Dynamite%20Slugger%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Dynamite%20Slugger%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Dynamite%20Slugger%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "2e240923-0d10-5c9f-bc08-c9caee461413",
+      "release_year": null,
+      "title": "Dynamite Slugger",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Evolution%20-%20Eternal%20Dungeons%20%28Europe%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "A60582F8",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Evolution - Eternal Dungeons (Europe) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:A60582F8",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Evolution%20-%20Eternal%20Dungeons%20%28Europe%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "45e89b29-c292-5d89-8436-f4f3f3481e1c",
+      "release_year": null,
+      "title": "Evolution: Eternal Dungeons",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Evolution%20-%20Eternal%20Dungeons%20%28Europe%29%20%28vA1%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "BE47E531",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Evolution - Eternal Dungeons (Europe) (vA1)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "NEOP0099",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:BE47E531",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Evolution%20-%20Eternal%20Dungeons%20%28Europe%29%20%28vA1%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "45e89b29-c292-5d89-8436-f4f3f3481e1c",
+      "release_year": null,
+      "title": "Evolution: Eternal Dungeons",
+      "variation": "vA1"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B8A12409",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Fantastic Night Dreams - Cotton (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2000,
+        "serial": "NEOP00800",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:B8A12409",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "33879c03-c94b-5b6b-9422-76784742aa28",
+      "release_year": 2000,
+      "title": "Fantastic Night Dreams: Cotton",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "1BF412F5",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Fantastic Night Dreams - Cotton (Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 6,
+        "release_year": 2000,
+        "serial": "NEOP0105",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:1BF412F5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Fantastic%20Night%20Dreams%20-%20Cotton%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "PAL",
+      "related_items_group": "33879c03-c94b-5b6b-9422-76784742aa28",
+      "release_year": 2000,
+      "title": "Fantastic Night Dreams: Cotton",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Faselei%21%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8F585838",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "Faselei! (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1999,
+        "serial": "NEOP00510",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:8F585838",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Faselei%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Faselei%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Faselei%21%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "4ad80f63-41dd-51ba-ace4-cc096f20fcc6",
+      "release_year": 1999,
+      "title": "Faselei!",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Faselei%21%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "E705E30E",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "Faselei! (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2000,
+        "serial": "NEOP0090",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sacnoth",
+      "external_id": "nointro:ngpc:E705E30E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Faselei%21%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "4ad80f63-41dd-51ba-ace4-cc096f20fcc6",
+      "release_year": 2000,
+      "title": "Faselei!",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Ganbare%20Neo%20Poke-kun%20%28Kari%29%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6DF986A3",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Ganbare Neo Poke-kun (Kari) (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 2000,
+        "serial": "NEOP00970",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:6DF986A3",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Ganbare%20Neo%20Poke-kun%20%28Kari%29%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Ganbare%20Neo%20Poke-kun%20%28Kari%29%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Ganbare%20Neo%20Poke-kun%20%28Kari%29%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "ff412b5b-f245-59d0-8b1f-2f8843999c13",
+      "release_year": 2000,
+      "title": "Ganbare Neo Poke-kun",
+      "variation": "Kari"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Infinity%20Cure%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "32DC2AA2",
+        "genre": "Adventure",
+        "image_match": "exact",
+        "no_intro_name": "Infinity Cure (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 2000,
+        "serial": "NEOP01090",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Kindle Imagine Develop",
+      "external_id": "nointro:ngpc:32DC2AA2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Infinity%20Cure%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Infinity%20Cure%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Infinity%20Cure%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Kindle Imagine Develop",
+      "region": "JP",
+      "related_items_group": "5ea8d287-f39f-5205-b2a9-76825c595662",
+      "release_year": 2000,
+      "title": "Infinity Cure",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Kikou%20Seiki%20Unitron%20-%20Sono%20Tsuide.%20Hikari%20Umareru%20Chi%20Yori.%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F029F1C0",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Kikou Seiki Unitron - Sono Tsuide. Hikari Umareru Chi Yori. (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:F029F1C0",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Kikou%20Seiki%20Unitron%20-%20Sono%20Tsuide.%20Hikari%20Umareru%20Chi%20Yori.%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Kikou%20Seiki%20Unitron%20-%20Sono%20Tsuide.%20Hikari%20Umareru%20Chi%20Yori.%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Kikou%20Seiki%20Unitron%20-%20Sono%20Tsuide.%20Hikari%20Umareru%20Chi%20Yori.%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "063971f9-a721-59ea-9a79-096c06161f8f",
+      "release_year": 2000,
+      "title": "Kikou Seiki Unitron: Sono Tsuide. Hikari Umareru Chi Yori.",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/King%20of%20Fighters%20R-1%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "DCEB7E11",
+        "franchise": "The King of Fighters",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "King of Fighters R-1 - Pocket Fighting Series (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngp:DCEB7E11",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/King%20of%20Fighters%20R-1%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/King%20of%20Fighters%20R-1%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/King%20of%20Fighters%20R-1%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "94514750-10bc-557f-b1f0-c9f7c52684a6",
+      "release_year": null,
+      "title": "King of Fighters R-1: Pocket Fighting Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/King%20of%20Fighters%20R-2%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "9BC63F27",
+        "franchise": "The King of Fighters",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "King of Fighters R-2 - Pocket Fighting Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:9BC63F27",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/King%20of%20Fighters%20R-2%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/King%20of%20Fighters%20R-2%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/King%20of%20Fighters%20R-2%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "23dfdb91-9628-5ab9-8252-75ec553c88a2",
+      "release_year": 1999,
+      "title": "King of Fighters R-2: Pocket Fighting Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Koi%20Koi%20Mahjong%20%28Japan%29%20%28v08%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "75FE164C",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Koi Koi Mahjong (Japan) (v08)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Visco",
+      "external_id": "nointro:ngpc:75FE164C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Koi%20Koi%20Mahjong%20%28Japan%29%20%28v08%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Visco",
+      "region": "JP",
+      "related_items_group": "ea8a8d06-aa43-5d94-a801-ae475f427457",
+      "release_year": 2000,
+      "title": "Koi Koi Mahjong",
+      "variation": "v08"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Koi%20Koi%20Mahjong%20%28Japan%29%20%28v0B%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B51C3EBA",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Koi Koi Mahjong (Japan) (v0B)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2000,
+        "serial": "NEOP00910",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Visco",
+      "external_id": "nointro:ngpc:B51C3EBA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Koi%20Koi%20Mahjong%20%28Japan%29%20%28v0B%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Visco",
+      "region": "JP",
+      "related_items_group": "ea8a8d06-aa43-5d94-a801-ae475f427457",
+      "release_year": 2000,
+      "title": "Koi Koi Mahjong",
+      "variation": "v0B"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Magical%20Drop%20Pocket%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "694CE2DC",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Magical Drop Pocket (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 6,
+        "release_year": 1999,
+        "serial": "NEOP00480",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SAS Sakata",
+      "external_id": "nointro:ngpc:694CE2DC",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Magical%20Drop%20Pocket%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Magical%20Drop%20Pocket%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Magical%20Drop%20Pocket%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "ba2a3689-1750-5717-8dcb-5c6ec59baa82",
+      "release_year": 1999,
+      "title": "Magical Drop Pocket",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Magical%20Drop%20Pocket%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "7712F82D",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Magical Drop Pocket (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SAS Sakata",
+      "external_id": "nointro:ngpc:7712F82D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Magical%20Drop%20Pocket%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Magical%20Drop%20Pocket%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Magical%20Drop%20Pocket%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "ba2a3689-1750-5717-8dcb-5c6ec59baa82",
+      "release_year": null,
+      "title": "Magical Drop Pocket",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Melon-chan%20no%20Seichou%20Nikki%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C4E58FD2",
+        "image_match": "exact",
+        "no_intro_name": "Melon-chan no Seichou Nikki (Japan)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngp:C4E58FD2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Melon-chan%20no%20Seichou%20Nikki%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Melon-chan%20no%20Seichou%20Nikki%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Melon-chan%20no%20Seichou%20Nikki%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "18254f08-9d44-5e02-bc0f-9a8358550e3b",
+      "release_year": null,
+      "title": "Melon-chan no Seichou Nikki",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Memories%20Off%20-%20Pure%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7F919DDE",
+        "genre": "Adventure",
+        "image_match": "exact",
+        "no_intro_name": "Memories Off - Pure (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Kindle Imagine Develop",
+      "external_id": "nointro:ngpc:7F919DDE",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Memories%20Off%20-%20Pure%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Memories%20Off%20-%20Pure%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Memories%20Off%20-%20Pure%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Kindle Imagine Develop",
+      "region": "JP",
+      "related_items_group": "f2fc3297-11cb-5b1d-896e-8bdf87cf40ad",
+      "release_year": 2000,
+      "title": "Memories Off: Pure",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Metal%20Slug%20-%201st%20Mission%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "D29EC1BA",
+        "franchise": "Metal Slug",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Metal Slug - 1st Mission (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Ukiyotei",
+      "external_id": "nointro:ngpc:D29EC1BA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Metal%20Slug%20-%201st%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Metal%20Slug%20-%201st%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Metal%20Slug%20-%201st%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "97a23333-28bf-5ae4-9bf3-a1d683f0e065",
+      "release_year": 1999,
+      "title": "Metal Slug: 1st Mission",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Metal%20Slug%20-%202nd%20Mission%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "18E692A5",
+        "franchise": "Metal Slug",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Metal Slug - 2nd Mission (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Ukiyotei",
+      "external_id": "nointro:ngpc:18E692A5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Metal%20Slug%20-%202nd%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Metal%20Slug%20-%202nd%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Metal%20Slug%20-%202nd%20Mission%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "fa424fc7-72db-53c4-99c0-9c1cc9405a9e",
+      "release_year": 2000,
+      "title": "Metal Slug: 2nd Mission",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Mezase%21%20Kanji%20Ou%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A52E1C82",
+        "genre": "Educational",
+        "image_match": "exact",
+        "no_intro_name": "Mezase! Kanji Ou (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 1,
+        "release_year": 2000,
+        "serial": "NEOP00630",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:A52E1C82",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Mezase%21%20Kanji%20Ou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Mezase%21%20Kanji%20Ou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Mezase%21%20Kanji%20Ou%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "dfeac0f0-c64b-5724-95b9-e8920dd13686",
+      "release_year": 2000,
+      "title": "Mezase! Kanji Ou",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Mizuki%20Shigeru%20no%20Youkai%20Shashinkan%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "DDE08335",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Mizuki Shigeru no Youkai Shashinkan (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1999,
+        "serial": "NEOP00620",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Ukiyotei",
+      "external_id": "nointro:ngpc:DDE08335",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Mizuki%20Shigeru%20no%20Youkai%20Shashinkan%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Mizuki%20Shigeru%20no%20Youkai%20Shashinkan%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Mizuki%20Shigeru%20no%20Youkai%20Shashinkan%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "f9abbcea-e2ce-5d24-ad32-f969f206ffa5",
+      "release_year": 1999,
+      "title": "Mizuki Shigeru no Youkai Shashinkan",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Baccarat%20-%20Pocket%20Casino%20Series%20%28Japan%2C%20Europe%29%20%28En%29%20%28v11%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "C8BE28C0",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Neo Baccarat - Pocket Casino Series (Japan, Europe) (En) (v11)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:C8BE28C0",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Baccarat%20-%20Pocket%20Casino%20Series%20%28Japan%2C%20Europe%29%20%28En%29%20%28v11%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": null,
+      "region": "JP/PAL",
+      "related_items_group": "1ef7527f-05c1-5b28-a27a-eaa91a16c026",
+      "release_year": null,
+      "title": "Neo Baccarat: Pocket Casino Series",
+      "variation": "v11"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Baccarat%20-%20Pocket%20Casino%20Series%20%28Japan%2C%20Europe%29%20%28En%29%20%28v16%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "22AAB454",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Neo Baccarat - Pocket Casino Series (Japan, Europe) (En) (v16)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corp.",
+      "external_id": "nointro:ngpc:22AAB454",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Baccarat%20-%20Pocket%20Casino%20Series%20%28Japan%2C%20Europe%29%20%28En%29%20%28v16%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Dyna Corp.",
+      "region": "JP/PAL",
+      "related_items_group": "1ef7527f-05c1-5b28-a27a-eaa91a16c026",
+      "release_year": 2000,
+      "title": "Neo Baccarat: Pocket Casino Series",
+      "variation": "v16"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Cherry%20Master%20Color%20-%20Pocket%20Casino%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "2F6EB991",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Cherry Master Color - Pocket Casino Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corp.",
+      "external_id": "nointro:ngpc:2F6EB991",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Cherry%20Master%20Color%20-%20Pocket%20Casino%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "b339fb1f-1529-513d-b540-19d436623499",
+      "release_year": 1999,
+      "title": "Neo Cherry Master Color: Pocket Casino Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Neo%20Cherry%20Master%20-%20Real%20Casino%20Series%20%28Japan%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D5B4696C",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Cherry Master - Real Casino Series (Japan) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngp:D5B4696C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Neo%20Cherry%20Master%20-%20Real%20Casino%20Series%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Neo%20Cherry%20Master%20-%20Real%20Casino%20Series%20%28Japan%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Neo%20Cherry%20Master%20-%20Real%20Casino%20Series%20%28Japan%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "83429c29-c8bb-5b29-b9b6-a6c5de28e418",
+      "release_year": null,
+      "title": "Neo Cherry Master: Real Casino Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Neo%20Derby%20Champ%20Daiyosou%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4760564A",
+        "genre": "Sports with Animals",
+        "image_match": "exact",
+        "no_intro_name": "Neo Derby Champ Daiyosou (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corporation",
+      "external_id": "nointro:ngpc:4760564A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Neo%20Derby%20Champ%20Daiyosou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Derby%20Champ%20Daiyosou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Neo%20Derby%20Champ%20Daiyosou%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Dyna Corporation",
+      "region": "JP",
+      "related_items_group": "45c15391-e50e-5e24-beb9-f5a909ce24b1",
+      "release_year": 1999,
+      "title": "Neo Derby Champ Daiyosou",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Mystery%20Bonus%20-%20Pocket%20Casino%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E79DC5B3",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Neo Mystery Bonus - Pocket Casino Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00161",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corp.",
+      "external_id": "nointro:ngpc:E79DC5B3",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Mystery%20Bonus%20-%20Pocket%20Casino%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "2367908c-f0ce-588e-bc10-34df33e1efc4",
+      "release_year": 1999,
+      "title": "Neo Mystery Bonus: Pocket Casino Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Poke%20Pro%20Yakyuu%20%28Japan%29%20%28v1F%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3CA883A5",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Neo Poke Pro Yakyuu (Japan) (v1F)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:3CA883A5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Poke%20Pro%20Yakyuu%20%28Japan%29%20%28v1F%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "544fe378-bbfd-5c9c-b180-eff48f777163",
+      "release_year": 1999,
+      "title": "Neo Poke Pro Yakyuu",
+      "variation": "v1F"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Poke%20Pro%20Yakyuu%20%28Japan%29%20%28v32%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C624388F",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Neo Poke Pro Yakyuu (Japan) (v32)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:C624388F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Neo%20Poke%20Pro%20Yakyuu%20%28Japan%29%20%28v32%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "544fe378-bbfd-5c9c-b180-eff48f777163",
+      "release_year": 1999,
+      "title": "Neo Poke Pro Yakyuu",
+      "variation": "v32"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/NeoGeo%20Cup%20%2798%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "33ADD5BD",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "NeoGeo Cup '98 (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngp:33ADD5BD",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/NeoGeo%20Cup%20%2798%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/NeoGeo%20Cup%20%2798%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/NeoGeo%20Cup%20%2798%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "afa8eed5-2f81-514d-8200-8824a2f58bab",
+      "release_year": null,
+      "title": "NeoGeo Cup '98",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/NeoGeo%20Cup%20%2798%20Plus%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "C0DA4FE9",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "NeoGeo Cup '98 Plus Color - Pocket Sports Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00391",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:C0DA4FE9",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/NeoGeo%20Cup%20%2798%20Plus%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/NeoGeo%20Cup%20%2798%20Plus%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/NeoGeo%20Cup%20%2798%20Plus%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "0575dfab-14a8-5ad2-9122-25f80a08bd25",
+      "release_year": 1999,
+      "title": "NeoGeo Cup '98 Plus Color: Pocket Sports Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Nige-ron-pa%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A9063D9E",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Nige-ron-pa (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dennou Eizou",
+      "external_id": "nointro:ngpc:A9063D9E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Nige-ron-pa%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Dennou Eizou",
+      "region": "JP",
+      "related_items_group": "d920985a-c986-58c2-ab44-c94a890a5fa6",
+      "release_year": 2000,
+      "title": "Nige-ron-pa",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Oekaki%20Puzzle%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A9118E82",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Oekaki Puzzle (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:A9118E82",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Oekaki%20Puzzle%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Oekaki%20Puzzle%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Oekaki%20Puzzle%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "7b924ae0-af83-5b36-9016-e520156baa5a",
+      "release_year": 2000,
+      "title": "Oekaki Puzzle",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pac-Man%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "21E8CC15",
+        "franchise": "Pac-Man",
+        "genre": "Action",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Pac-Man (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00551",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Namco",
+      "external_id": "nointro:ngpc:21E8CC15",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pac-Man%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pac-Man%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pac-Man%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "f00c9f9b-6ba0-58d1-b370-487fefd81b63",
+      "release_year": 1999,
+      "title": "Pac-Man",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2314440A",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:2314440A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "aa355412-54b6-5962-9817-52eb05a9b938",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Azteca",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v04%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9FF16520",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v04)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:9FF16520",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v04%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "aa355412-54b6-5962-9817-52eb05a9b938",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Azteca",
+      "variation": "v04"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v06%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C9B55E6B",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v06)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:C9B55E6B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Azteca%20%28Japan%29%20%28v06%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "aa355412-54b6-5962-9817-52eb05a9b938",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Azteca",
+      "variation": "v06"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Dekahel%202%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "346F3C46",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Dekahel 2 (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 1,
+        "release_year": 2001,
+        "serial": "NEOP01080",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:346F3C46",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Dekahel%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Dekahel%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Dekahel%202%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "8e3d4778-6da4-5888-a092-0a225eba7fce",
+      "release_year": 2001,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Dekahel 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Delsol%202%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1EA69DB1",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Delsol 2 (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 2000,
+        "serial": "NEOP01070",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:1EA69DB1",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Delsol%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Delsol%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Delsol%202%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "8961972a-67e6-5674-ac87-0d1a4dfe2cf4",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Delsol 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20e-CUP%20%28Japan%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B5311753",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - e-CUP (Japan) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:B5311753",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20e-CUP%20%28Japan%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "3032d839-337d-543d-b782-851b4393f1ab",
+      "release_year": 2001,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: e-CUP",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20e-CUP%20%28Japan%29%20%28v04%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0A7C32DF",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - e-CUP (Japan) (v04)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2001,
+        "serial": "NEOP00740",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:0A7C32DF",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20e-CUP%20%28Japan%29%20%28v04%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "3032d839-337d-543d-b782-851b4393f1ab",
+      "release_year": 2001,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: e-CUP",
+      "variation": "v04"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4014FF42",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Hanabi (Japan) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:4014FF42",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "c90ec213-8653-5d65-9545-992ca09eab3b",
+      "release_year": 1999,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Hanabi",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v04%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "2A4F45AB",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Hanabi (Japan) (v04)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:2A4F45AB",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v04%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "c90ec213-8653-5d65-9545-992ca09eab3b",
+      "release_year": 1999,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Hanabi",
+      "variation": "v04"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v05%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A0C26F9B",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Hanabi (Japan) (v05)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1999,
+        "serial": "NEOP00520",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:A0C26F9B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Hanabi%20%28Japan%29%20%28v05%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "c90ec213-8653-5d65-9545-992ca09eab3b",
+      "release_year": 1999,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Hanabi",
+      "variation": "v05"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ohanabi%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8A88C50F",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Ohanabi (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 2000,
+        "serial": "NEOP00520",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:8A88C50F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ohanabi%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "e227d9be-fb6e-5a95-b3b2-6c3bd47f897c",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Ohanabi",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ward%20of%20Lights%20%28Japan%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D46CBC54",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Ward of Lights (Japan) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2000,
+        "serial": "NEOP00840",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:D46CBC54",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ward%20of%20Lights%20%28Japan%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "f79a592f-6e02-54c1-a785-22639316bc25",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Ward of Lights",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ward%20of%20Lights%20%28Japan%29%20%28v04%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "A54EC305",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku Pocket - Ward of Lights (Japan) (v04)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:A54EC305",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-Slot%20Aruze%20Oukoku%20Pocket%20-%20Ward%20of%20Lights%20%28Japan%29%20%28v04%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "f79a592f-6e02-54c1-a785-22639316bc25",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku Pocket: Ward of Lights",
+      "variation": "v04"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-slot%20Aruze%20Oukoku%20-%20Porcano%202%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "96DDFBE3",
+        "genre": "Gambling",
+        "image_match": "same_game",
+        "no_intro_name": "Pachi-Slot Aruze Oukoku - Porcano 2 (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 2000,
+        "serial": "NEOP01020",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Aruze Corp",
+      "external_id": "nointro:ngpc:96DDFBE3",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachi-slot%20Aruze%20Oukoku%20-%20Porcano%202%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Aruze Corp",
+      "region": "JP",
+      "related_items_group": "9a558a49-d714-53d5-ab4b-7b11ed79b53a",
+      "release_year": 2000,
+      "title": "Pachi-Slot Aruze Oukoku: Porcano 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachinko%20Hisshou%20Guide%20-%20Pocket%20Parlor%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "543DC257",
+        "genre": "Gambling",
+        "image_match": "exact",
+        "no_intro_name": "Pachinko Hisshou Guide - Pocket Parlor (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Vistec",
+      "external_id": "nointro:ngpc:543DC257",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pachinko%20Hisshou%20Guide%20-%20Pocket%20Parlor%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pachinko%20Hisshou%20Guide%20-%20Pocket%20Parlor%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pachinko%20Hisshou%20Guide%20-%20Pocket%20Parlor%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Sankyo",
+      "region": "JP",
+      "related_items_group": "6f406654-9c7b-5a9b-adcc-c672d9239471",
+      "release_year": 1999,
+      "title": "Pachinko Hisshou Guide: Pocket Parlor",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Party%20Mail%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "4DA8A1C0",
+        "image_match": "exact",
+        "no_intro_name": "Party Mail (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1999,
+        "serial": "NEOP00320",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngpc:4DA8A1C0",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Party%20Mail%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Party%20Mail%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Party%20Mail%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "c3af576a-bbcb-580e-8fbf-9f7ceecaff13",
+      "release_year": 1999,
+      "title": "Party Mail",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Picture%20Puzzle%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "6F2D35E6",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Picture Puzzle (Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:6F2D35E6",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Picture%20Puzzle%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "PAL",
+      "related_items_group": "d410d8aa-6122-545f-a228-f2be354a6a67",
+      "release_year": null,
+      "title": "Picture Puzzle",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Love%20-%20if%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C2EE1EE5",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Pocket Love - if (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1999,
+        "serial": "NEOP00440",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Kindle Imagine Develop",
+      "external_id": "nointro:ngpc:C2EE1EE5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Love%20-%20if%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Love%20-%20if%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pocket%20Love%20-%20if%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Kindle Imagine Develop",
+      "region": "JP",
+      "related_items_group": "d392e4cd-f9d2-5c3a-81e3-751cf9a7aec0",
+      "release_year": 1999,
+      "title": "Pocket Love: if",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Reversi%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D115FEDF",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Pocket Reversi (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:D115FEDF",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Reversi%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Reversi%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pocket%20Reversi%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "658a4c4a-d3ea-5ca4-958a-67766c67e51b",
+      "release_year": 2000,
+      "title": "Pocket Reversi",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Reversi%20%28Europe%29%20%28v03%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9589F2F2",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Pocket Reversi (Europe) (v03)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:9589F2F2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Reversi%20%28Europe%29%20%28v03%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "PAL",
+      "related_items_group": "658a4c4a-d3ea-5ca4-958a-67766c67e51b",
+      "release_year": null,
+      "title": "Pocket Reversi",
+      "variation": "v03"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Reversi%20%28Europe%29%20%28vA1%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "22C07C25",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Pocket Reversi (Europe) (vA1)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Success",
+      "external_id": "nointro:ngpc:22C07C25",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Reversi%20%28Europe%29%20%28vA1%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "PAL",
+      "related_items_group": "658a4c4a-d3ea-5ca4-958a-67766c67e51b",
+      "release_year": null,
+      "title": "Pocket Reversi",
+      "variation": "vA1"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Tennis%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "E0B9AA22",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Pocket Tennis Color - Pocket Sports Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:E0B9AA22",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Pocket%20Tennis%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Pocket%20Tennis%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Pocket%20Tennis%20Color%20-%20Pocket%20Sports%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "3abe2e24-ed12-52b4-8062-f3ed17489f58",
+      "release_year": 1999,
+      "title": "Pocket Tennis Color: Pocket Sports Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Pocket%20Tennis%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "4B1EED05",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Pocket Tennis - Pocket Sports Series (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngp:4B1EED05",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Pocket%20Tennis%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Pocket%20Tennis%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Pocket%20Tennis%20-%20Pocket%20Sports%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "5b64bd57-2ef7-5c25-80f9-fd23e4b0d9f9",
+      "release_year": null,
+      "title": "Pocket Tennis: Pocket Sports Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puyo%20Pop%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3090B2FD",
+        "franchise": "Puyo Puyo",
+        "genre": "Puzzle",
+        "image_match": "same_game",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Puyo Pop (Japan) (En,Ja) (v05)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00411",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Compile",
+      "external_id": "nointro:ngpc:3090B2FD",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puyo%20Pop%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puyo%20Pop%20%28World%29%20%28En%2CJa%29%20%28v05%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Puyo%20Pop%20%28World%29%20%28En%2CJa%29%20%28v1.05%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "fc07e30f-bd30-542f-bda3-3e11ba6e2bc6",
+      "release_year": 1999,
+      "title": "Puyo Pop",
+      "variation": "v05"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puyo%20Pop%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "5EA9559E",
+        "franchise": "Puyo Puyo",
+        "genre": "Puzzle",
+        "image_match": "same_game",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Puyo Pop (USA) (En,Ja) (v06)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Compile",
+      "external_id": "nointro:ngpc:5EA9559E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puyo%20Pop%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puyo%20Pop%20%28World%29%20%28En%2CJa%29%20%28v05%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Puyo%20Pop%20%28World%29%20%28En%2CJa%29%20%28v1.05%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "NA",
+      "related_items_group": "fc07e30f-bd30-542f-bda3-3e11ba6e2bc6",
+      "release_year": 1999,
+      "title": "Puyo Pop",
+      "variation": "v06"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Bobble%20Mini%20%28Japan%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D6544F6C",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Puzzle Bobble Mini (Japan) (En)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Taito",
+      "external_id": "nointro:ngpc:D6544F6C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Bobble%20Mini%20%28Japan%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "c1a45b41-8d26-5d7f-a56f-fbfee93ff716",
+      "release_year": null,
+      "title": "Puzzle Bobble Mini",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Bobble%20Mini%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "D31312DC",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "Puzzle Bobble Mini (Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Taito",
+      "external_id": "nointro:ngpc:D31312DC",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Bobble%20Mini%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "PAL",
+      "related_items_group": "c1a45b41-8d26-5d7f-a56f-fbfee93ff716",
+      "release_year": null,
+      "title": "Puzzle Bobble Mini",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Link%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "8D0610AC",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Puzzle Link (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "serial": "NEOP0054",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:8D0610AC",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Link%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "44a98e25-e313-5f2a-9720-699d5feab76f",
+      "release_year": null,
+      "title": "Puzzle Link",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puzzle%20Link%202%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "BA9CA21C",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Puzzle Link 2 (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:BA9CA21C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Puzzle%20Link%202%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Puzzle%20Link%202%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Puzzle%20Link%202%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "98072cbc-c058-53a4-a711-92f0ead719eb",
+      "release_year": null,
+      "title": "Puzzle Link 2",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CE09F534",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Renketsu Puzzle Tsunagete Pon! (Japan)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1998,
+        "serial": "NEOP00120",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngp:CE09F534",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "1adf6c5a-8f9b-5cb8-b790-ba650ccd1300",
+      "release_year": 1998,
+      "title": "Renketsu Puzzle Tsunagete Pon!",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20Color%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C3F3E83C",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Renketsu Puzzle Tsunagete Pon! Color (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 1999,
+        "serial": "NEOP00290",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:C3F3E83C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20Color%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20Color%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Renketsu%20Puzzle%20Tsunagete%20Pon%21%20Color%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "556c7e4b-dcf5-50d0-a185-a635f87c8108",
+      "release_year": 1999,
+      "title": "Renketsu Puzzle Tsunagete Pon! Color",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Rockman%20-%20Battle%20_%20Fighters%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3C010642",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "Rockman - Battle & Fighters (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Capcom",
+      "external_id": "nointro:ngpc:3C010642",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Rockman%20-%20Battle%20_%20Fighters%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Rockman%20-%20Battle%20_%20Fighters%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Rockman%20-%20Battle%20_%20Fighters%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "70ff3d88-2544-54f4-9a5b-d0ae85b170a9",
+      "release_year": 2000,
+      "title": "Rockman: Battle & Fighters",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Samurai%20Shodown%21%202%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "58A62FB2",
+        "franchise": "Samurai Shodown",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Samurai Shodown! 2 - Pocket Fighting Series (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:58A62FB2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Samurai%20Shodown%21%202%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Samurai%20Shodown%21%202%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Samurai%20Shodown%21%202%20-%20Pocket%20Fighting%20Series%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "8aaa0822-8990-57a1-bcf3-064e9a9f0fc4",
+      "release_year": 1999,
+      "title": "Samurai Shodown! 2: Pocket Fighting Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Samurai%20Shodown%21%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "Europe"
+        ],
+        "crc32": "32E4696A",
+        "franchise": "Samurai Shodown",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Saurus",
+      "external_id": "nointro:ngp:32E4696A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Samurai%20Shodown%21%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Samurai%20Shodown%21%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Samurai%20Shodown%21%20-%20Pocket%20Fighting%20Series%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "JP/PAL",
+      "related_items_group": "95ad6ad0-f076-5972-9486-dd0eee5531e2",
+      "release_year": null,
+      "title": "Samurai Shodown!: Pocket Fighting Series",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shanghai%20Mini%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "90732D53",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Shanghai Mini (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "serial": "NEOP00401",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:90732D53",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shanghai%20Mini%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Shanghai%20Mini%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Shanghai%20Mini%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "699d6e72-423d-57dc-a3ab-0f94cfbc0877",
+      "release_year": 1999,
+      "title": "Shanghai Mini",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shinki%20Sekai%20Evolution%20-%20Hateshinai%20Dungeon%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E006F42F",
+        "genre": "Role-playing (RPG)",
+        "image_match": "exact",
+        "no_intro_name": "Shinki Sekai Evolution - Hateshinai Dungeon (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 2,
+        "release_year": 2000,
+        "serial": "NEOP00820",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:ngpc:E006F42F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shinki%20Sekai%20Evolution%20-%20Hateshinai%20Dungeon%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Shinki%20Sekai%20Evolution%20-%20Hateshinai%20Dungeon%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Shinki%20Sekai%20Evolution%20-%20Hateshinai%20Dungeon%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "JP",
+      "related_items_group": "2070e642-735e-560b-97d9-b91409b24684",
+      "release_year": 2000,
+      "title": "Shinki Sekai Evolution: Hateshinai Dungeon",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Shougi%20no%20Tatsujin%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F34D0C9B",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Shougi no Tatsujin (Japan)",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 1998,
+        "serial": "NEOP00050",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngp:F34D0C9B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Boxarts/Shougi%20no%20Tatsujin%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Titles/Shougi%20no%20Tatsujin%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket/master/Named_Snaps/Shougi%20no%20Tatsujin%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "9d37275d-e70d-5d09-a0da-c16875666e5e",
+      "release_year": 1998,
+      "title": "Shougi no Tatsujin",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shougi%20no%20Tatsujin%20Color%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "1F2872ED",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Shougi no Tatsujin Color (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 1999,
+        "serial": "NEOP00270",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "ADK",
+      "external_id": "nointro:ngpc:1F2872ED",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Shougi%20no%20Tatsujin%20Color%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Shougi%20no%20Tatsujin%20Color%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Shougi%20no%20Tatsujin%20Color%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "ADK",
+      "region": "JP",
+      "related_items_group": "3a552f65-4c1a-53fc-bec8-9428c8c9d04a",
+      "release_year": 1999,
+      "title": "Shougi no Tatsujin Color",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20Gals%27%20Fighters%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "D73B5B9F",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "SNK Gals' Fighters (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:D73B5B9F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20Gals%27%20Fighters%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20Gals%27%20Fighters%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20Gals%27%20Fighters%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "45b90412-b296-5d35-a4bd-8d61a58055c5",
+      "release_year": 2000,
+      "title": "SNK Gals' Fighters",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20Gals%27%20Fighters%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "B02C2BE7",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "SNK Gals' Fighters (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:B02C2BE7",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20Gals%27%20Fighters%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20Gals%27%20Fighters%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20Gals%27%20Fighters%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "45b90412-b296-5d35-a4bd-8d61a58055c5",
+      "release_year": 2000,
+      "title": "SNK Gals' Fighters",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%202%20-%20Expand%20Edition%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CCBCFDA7",
+        "franchise": "SNK Vs. Capcom",
+        "genre": "Card",
+        "image_match": "exact",
+        "no_intro_name": "SNK vs. Capcom - Card Fighters 2 - Expand Edition (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 2001,
+        "serial": "NEOP01160",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:CCBCFDA7",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%202%20-%20Expand%20Edition%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20Card%20Fighters%202%20-%20Expand%20Edition%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20Card%20Fighters%202%20-%20Expand%20Edition%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "3bf4bb65-4a9b-5cdf-a56d-2d4589291deb",
+      "release_year": 2001,
+      "title": "SNK vs. Capcom: Card Fighters 2: Expand Edition",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20Capcom%20Version%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "80CE137B",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:80CE137B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20Capcom%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20Capcom%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20Capcom%20Version%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Capcom",
+      "region": "NA/PAL",
+      "related_items_group": "a00f607a-e9f2-5597-8e10-0cf156e3fcf8",
+      "release_year": 1999,
+      "title": "SNK vs. Capcom: Card Fighters' Clash: Capcom Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20SNK%20Version%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "94B63A97",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:94B63A97",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20SNK%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20SNK%20Version%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20Card%20Fighters%27%20Clash%20-%20SNK%20Version%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Capcom",
+      "region": "NA/PAL",
+      "related_items_group": "a8bcecf8-abe5-598c-8048-145a1f4ef3c7",
+      "release_year": 1999,
+      "title": "SNK vs. Capcom: Card Fighters' Clash: SNK Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20Capcom%20Supporter%20Version%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9217159B",
+        "franchise": "SNK Vs. Capcom",
+        "genre": "Card",
+        "image_match": "exact",
+        "no_intro_name": "SNK vs. Capcom - Gekitotsu Card Fighters - Capcom Supporter Version (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 2001,
+        "serial": "NEOP00570",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:9217159B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20Capcom%20Supporter%20Version%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20Capcom%20Supporter%20Version%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20Capcom%20Supporter%20Version%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "42135ce4-7217-518c-bcc6-e3453535bff1",
+      "release_year": 2001,
+      "title": "SNK vs. Capcom: Gekitotsu Card Fighters: Capcom Supporter Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20SNK%20Supporter%20Version%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7065295C",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "SNK vs. Capcom - Gekitotsu Card Fighters - SNK Supporter Version (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1999,
+        "serial": "NEOP00560",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:7065295C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20SNK%20Supporter%20Version%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20SNK%20Supporter%20Version%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20Gekitotsu%20Card%20Fighters%20-%20SNK%20Supporter%20Version%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Capcom",
+      "region": "JP",
+      "related_items_group": "5611c5c2-14bd-5c50-9750-0e7192b6874a",
+      "release_year": 1999,
+      "title": "SNK vs. Capcom: Gekitotsu Card Fighters: SNK Supporter Version",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20The%20Match%20of%20the%20Millennium%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "682A7A7B",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "SNK vs. Capcom - The Match of the Millennium (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Capcom",
+      "external_id": "nointro:ngpc:682A7A7B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/SNK%20vs.%20Capcom%20-%20The%20Match%20of%20the%20Millennium%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/SNK%20vs.%20Capcom%20-%20The%20Match%20of%20the%20Millennium%20%28World%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/SNK%20vs.%20Capcom%20-%20The%20Match%20of%20the%20Millennium%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "Capcom",
+      "region": "WORLD",
+      "related_items_group": "0d1ca571-6003-5994-8b4c-65e47219dcd9",
+      "release_year": 1999,
+      "title": "SNK vs. Capcom: The Match of the Millennium",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Sonic%20The%20Hedgehog%20-%20Pocket%20Adventure%20%28World%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8BD22145",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Sonic The Hedgehog - Pocket Adventure (World) (En,Ja)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1999,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:8BD22145",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Sonic%20The%20Hedgehog%20-%20Pocket%20Adventure%20%28World%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SNK",
+      "region": "WORLD",
+      "related_items_group": "def61bb0-ea41-5299-87fb-44adcc58f703",
+      "release_year": 1999,
+      "title": "Sonic The Hedgehog: Pocket Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Soreike%21%21%20Hanafuda%20Doujou%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "05FA3EB0",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Soreike!! Hanafuda Doujou (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1999,
+        "serial": "NEOP00780",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Dyna Corporation",
+      "external_id": "nointro:ngpc:05FA3EB0",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Soreike%21%21%20Hanafuda%20Doujou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Soreike%21%21%20Hanafuda%20Doujou%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Soreike%21%21%20Hanafuda%20Doujou%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Dyna",
+      "region": "JP",
+      "related_items_group": "b4a2235f-2854-506d-8302-7e7cfcdcd144",
+      "release_year": 1999,
+      "title": "Soreike!! Hanafuda Doujou",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Super%20Real%20Mahjong%20-%20Premium%20Collection%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "C6E620C3",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "Super Real Mahjong - Premium Collection (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 3,
+        "release_year": 2001,
+        "serial": "NEOP01110",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SETA Corporation",
+      "external_id": "nointro:ngpc:C6E620C3",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Super%20Real%20Mahjong%20-%20Premium%20Collection%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Super%20Real%20Mahjong%20-%20Premium%20Collection%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Super%20Real%20Mahjong%20-%20Premium%20Collection%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SETA Corporation",
+      "region": "JP",
+      "related_items_group": "c2023b65-3acd-5de3-8f57-4a6f86158dae",
+      "release_year": 2001,
+      "title": "Super Real Mahjong: Premium Collection",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/King%20of%20Fighters%2C%20The%20-%20Battle%20de%20Paradise%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "77E37BAC",
+        "franchise": "The King of Fighters",
+        "genre": "Board",
+        "image_match": "exact",
+        "no_intro_name": "King of Fighters, The - Battle de Paradise (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 2000,
+        "serial": "NEOP00920",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SNK",
+      "external_id": "nointro:ngpc:77E37BAC",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/King%20of%20Fighters%2C%20The%20-%20Battle%20de%20Paradise%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/King%20of%20Fighters%2C%20The%20-%20Battle%20de%20Paradise%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/King%20of%20Fighters%2C%20The%20-%20Battle%20de%20Paradise%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "cb0216e6-fa11-55cb-8f48-84fbc52ef969",
+      "release_year": 2000,
+      "title": "The King of Fighters: Battle de Paradise",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Last%20Blade%2C%20The%20-%20Beyond%20the%20Destiny%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "4238A840",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Last Blade, The - Beyond the Destiny (USA, Europe)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2000,
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Saurus",
+      "external_id": "nointro:ngpc:4238A840",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Last%20Blade%2C%20The%20-%20Beyond%20the%20Destiny%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Last%20Blade%2C%20The%20-%20Beyond%20the%20Destiny%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Last%20Blade%2C%20The%20-%20Beyond%20the%20Destiny%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "NA/PAL",
+      "related_items_group": "afa20c2c-3a31-5c7c-aa24-98e7a69dbb8d",
+      "release_year": 2000,
+      "title": "The Last Blade: Beyond the Destiny",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Tsunagete%20Pon%21%202%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "129091BB",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Tsunagete Pon! 2 (Japan)",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 11,
+        "release_year": 1999,
+        "serial": "NEOP00490",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Yumekobo",
+      "external_id": "nointro:ngpc:129091BB",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Boxarts/Tsunagete%20Pon%21%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Tsunagete%20Pon%21%202%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Snaps/Tsunagete%20Pon%21%202%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SNK",
+      "region": "JP",
+      "related_items_group": "c01f774c-bb72-5a2e-b4af-332e80a0b5e9",
+      "release_year": 1999,
+      "title": "Tsunagete Pon! 2",
+      "variation": null
+    }
+  ],
+  "schema_version": "2.0"
+}

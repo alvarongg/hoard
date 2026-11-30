@@ -1,0 +1,2650 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "cartridge",
+        "name_en": "Cartridge",
+        "name_es": "Cartucho",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "tray",
+        "name_en": "Tray / inner protector",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "protective_sleeve",
+        "name_en": "Protective sleeve / bag",
+        "name_es": "Funda / bolsa",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Todas las ediciones físicas de 32X",
+    "id": "32x",
+    "kind": "videogame",
+    "media": "cartridge",
+    "name": "Sega 32X",
+    "platform": "32X",
+    "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
+    "source_type": "no-intro",
+    "source_url": "https://github.com/libretro/libretro-database",
+    "system": "32x",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "32X"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/After%20Burner%20Complete%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "204044C4",
+        "franchise": "After Burner",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "After Burner Complete (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Rutubo Games",
+      "external_id": "nointro:32x:204044C4",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/After%20Burner%20Complete%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/After%20Burner%20Complete%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/After%20Burner%20Complete%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "34816fb6-0b25-54c8-a357-e93cd173fa8f",
+      "release_year": null,
+      "title": "After Burner Complete",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/After%20Burner%20Complete%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "029106F5",
+        "franchise": "After Burner",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "After Burner Complete (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "serial": "84507-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Rutubo Games",
+      "external_id": "nointro:32x:029106F5",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/After%20Burner%20Complete%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/After%20Burner%20Complete%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/After%20Burner%20Complete%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "34816fb6-0b25-54c8-a357-e93cd173fa8f",
+      "release_year": 1995,
+      "title": "After Burner Complete",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/BC%20Racers%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "936C3D27",
+        "franchise": "Chuck Rock",
+        "genre": "Racing",
+        "image_match": "exact",
+        "no_intro_name": "BC Racers (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 6,
+        "release_year": 1995,
+        "serial": "T-7901B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Core Design",
+      "external_id": "nointro:32x:936C3D27",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/BC%20Racers%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/BC%20Racers%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/BC%20Racers%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Front Street Publishing",
+      "region": "NA",
+      "related_items_group": "fec82317-0a75-525c-8598-d3c9d0e1a712",
+      "release_year": 1995,
+      "title": "BC Racers",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Blackthorne%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "D1A60A47",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Blackthorne (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 10,
+        "release_year": 1995,
+        "serial": "84519",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Interplay",
+      "external_id": "nointro:32x:D1A60A47",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Blackthorne%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Blackthorne%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Blackthorne%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "9813deb7-99b1-54cd-9150-088522f29cba",
+      "release_year": 1995,
+      "title": "Blackthorne",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Brutal%20-%20Above%20the%20Claw%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7A72C939",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "Brutal - Above the Claw (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "T-8301B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "GameTek",
+      "external_id": "nointro:32x:7A72C939",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Brutal%20-%20Above%20the%20Claw%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Brutal%20-%20Above%20the%20Claw%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Brutal%20-%20Above%20the%20Claw%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "GameTek",
+      "region": "NA",
+      "related_items_group": "41ab1845-ddd2-548a-84dc-68a42c7f949f",
+      "release_year": 1995,
+      "title": "Brutal: Above the Claw",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Cosmic%20Carnage%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "7C7BE6A2",
+        "genre": "Action",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Cosmic Carnage (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Givro",
+      "external_id": "nointro:32x:7C7BE6A2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Cosmic%20Carnage%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Cosmic%20Carnage%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Cosmic%20Carnage%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "bd3a8dbb-6f86-59ed-adaf-a76efd430e0f",
+      "release_year": null,
+      "title": "Cosmic Carnage",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Cosmic%20Carnage%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "9F3FDBC2",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Cosmic Carnage (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 2,
+        "release_year": 1995,
+        "serial": "84700-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Givro",
+      "external_id": "nointro:32x:9F3FDBC2",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Cosmic%20Carnage%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Cosmic%20Carnage%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Cosmic%20Carnage%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "bd3a8dbb-6f86-59ed-adaf-a76efd430e0f",
+      "release_year": 1995,
+      "title": "Cosmic Carnage",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Darxide%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "22D7C906",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es"
+        ],
+        "no_intro_name": "Darxide (Europe) (En,Fr,De,Es)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1996,
+        "serial": "84580-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Frontier Developments",
+      "external_id": "nointro:32x:22D7C906",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Darxide%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Darxide%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Darxide%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.png"
+        }
+      ],
+      "language": "En,Fr,De,Es",
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "1c821276-b73f-5be4-87e4-69cec690f98b",
+      "release_year": 1996,
+      "title": "Darxide",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Doom%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "208332FD",
+        "franchise": "Doom",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Doom (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "id Software",
+      "external_id": "nointro:32x:208332FD",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Doom%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Doom%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Doom%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "77dd8fb9-f136-5d4f-ba90-542f71a66863",
+      "release_year": null,
+      "title": "Doom",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Doom%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "53734E3A",
+        "franchise": "Doom",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Doom (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 12,
+        "release_year": 1994,
+        "serial": "84506-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "id Software",
+      "external_id": "nointro:32x:53734E3A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Doom%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Doom%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Doom%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "77dd8fb9-f136-5d4f-ba90-542f71a66863",
+      "release_year": 1994,
+      "title": "Doom",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/FIFA%20Soccer%2096%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CSv%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "FB14A7C8",
+        "franchise": "FIFA",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Fr",
+          "De",
+          "Es",
+          "It",
+          "Sv"
+        ],
+        "no_intro_name": "FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "T-5002B-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Extended Play Productions",
+      "external_id": "nointro:32x:FB14A7C8",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/FIFA%20Soccer%2096%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CSv%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/FIFA%20Soccer%2096%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CSv%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/FIFA%20Soccer%2096%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CSv%29.png"
+        }
+      ],
+      "language": "En,Fr,De,Es,It,Sv",
+      "publisher": "Electronic Arts",
+      "region": "PAL",
+      "related_items_group": "b9df9134-518d-590a-a2ae-1096844e2514",
+      "release_year": null,
+      "title": "FIFA Soccer 96",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "D3D0A2FE",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Flashpoint Productions",
+      "external_id": "nointro:32x:D3D0A2FE",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "27c2bc2a-b16a-5b22-8f75-d1d8bd665f8a",
+      "release_year": null,
+      "title": "Golf Magazine Presents: 36 Great Holes Starring Fred Couples",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "6EF99202",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 3,
+        "release_year": 1995,
+        "serial": "84602-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Flashpoint Productions",
+      "external_id": "nointro:32x:6EF99202",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Golf%20Magazine%20Presents%20-%2036%20Great%20Holes%20Starring%20Fred%20Couples%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "27c2bc2a-b16a-5b22-8f75-d1d8bd665f8a",
+      "release_year": 1995,
+      "title": "Golf Magazine Presents: 36 Great Holes Starring Fred Couples",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles%27%20Chaotix%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "D0B0B842",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Knuckles' Chaotix (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sonic Team",
+      "external_id": "nointro:32x:D0B0B842",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles%27%20Chaotix%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Knuckles%27%20Chaotix%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Knuckles%27%20Chaotix%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "84dc7877-ea57-598b-a711-0dfca5074b75",
+      "release_year": null,
+      "title": "Knuckles' Chaotix",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles%27%20Chaotix%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "41D63572",
+        "franchise": "Sonic",
+        "genre": "Platform",
+        "image_match": "exact",
+        "no_intro_name": "Knuckles' Chaotix (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 5,
+        "release_year": 1995,
+        "serial": "84503-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sonic Team",
+      "external_id": "nointro:32x:41D63572",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles%27%20Chaotix%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Knuckles%27%20Chaotix%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Knuckles%27%20Chaotix%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "84dc7877-ea57-598b-a711-0dfca5074b75",
+      "release_year": 1995,
+      "title": "Knuckles' Chaotix",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Kolibri%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "20CA53EF",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Kolibri (USA, Europe)",
+        "platform": "32X",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Novotrade",
+      "external_id": "nointro:32x:20CA53EF",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Kolibri%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Kolibri%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Kolibri%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA/PAL",
+      "related_items_group": "409b0eba-dd15-5e10-9061-263392bda2bd",
+      "release_year": null,
+      "title": "Kolibri",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Gnu%20Sierra%20%28Unknown%29%20%28SDK%20Build%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "5F0DF42C",
+        "image_match": "same_game",
+        "no_intro_name": "Mars Sample Program - Gnu Sierra (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:32x:5F0DF42C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Gnu%20Sierra%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mars%20Sample%20Program%20-%20Gnu%20Sierra%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mars%20Sample%20Program%20-%20Gnu%20Sierra%20%28Unknown%29%20%28SDK%20Build%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "45492119-98d6-592e-89bb-ae3ad6024e63",
+      "release_year": null,
+      "title": "Mars Sample Program: Gnu Sierra",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Pharaoh%20%28Unknown%29%20%28SDK%20Build%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "969C80D4",
+        "image_match": "same_game",
+        "no_intro_name": "Mars Sample Program - Pharaoh (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:32x:969C80D4",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Pharaoh%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mars%20Sample%20Program%20-%20Pharaoh%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mars%20Sample%20Program%20-%20Pharaoh%20%28Unknown%29%20%28SDK%20Build%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "2be2a5b5-54cd-5f09-b6d4-352f135ad37c",
+      "release_year": null,
+      "title": "Mars Sample Program: Pharaoh",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Runlength%20Mode%20Test%20%28Unknown%29%20%28SDK%20Build%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "D630E343",
+        "image_match": "same_game",
+        "no_intro_name": "Mars Sample Program - Runlength Mode Test (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:32x:D630E343",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Runlength%20Mode%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mars%20Sample%20Program%20-%20Runlength%20Mode%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mars%20Sample%20Program%20-%20Runlength%20Mode%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "a95254ae-45d6-50d4-b762-826b15ab66c2",
+      "release_year": null,
+      "title": "Mars Sample Program: Runlength Mode Test",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Texture%20Test%20%28Unknown%29%20%28SDK%20Build%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "9B2AD63F",
+        "image_match": "same_game",
+        "no_intro_name": "Mars Sample Program - Texture Test (USA) (Auto Demo)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:32x:9B2AD63F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mars%20Sample%20Program%20-%20Texture%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mars%20Sample%20Program%20-%20Texture%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mars%20Sample%20Program%20-%20Texture%20Test%20%28Unknown%29%20%28SDK%20Build%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "67ad2fee-e3ef-58f2-9a1f-8d34b78d97a3",
+      "release_year": null,
+      "title": "Mars Sample Program: Texture Test",
+      "variation": "Auto Demo"
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Metal%20Head%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "EF5553FF",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Metal Head (Japan, USA) (En,Ja)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:EF5553FF",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Metal%20Head%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Metal%20Head%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Metal%20Head%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "7379a042-270d-5661-8735-482014d2ce0c",
+      "release_year": null,
+      "title": "Metal Head",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Metal%20Head%20%28Europe%29%20%28En%2CJa%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "BF9B8376",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "languages": [
+          "En",
+          "Ja"
+        ],
+        "no_intro_name": "Metal Head (Europe) (En,Ja)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 4,
+        "release_year": 1995,
+        "serial": "84511-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:BF9B8376",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Metal%20Head%20%28Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Metal%20Head%20%28Europe%29%20%28En%2CJa%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Metal%20Head%20%28Europe%29%20%28En%2CJa%29.png"
+        }
+      ],
+      "language": "En,Ja",
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "7379a042-270d-5661-8735-482014d2ce0c",
+      "release_year": 1995,
+      "title": "Metal Head",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mortal%20Kombat%20II%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "773C0A85",
+        "franchise": "Mortal Kombat",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Mortal Kombat II (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Probe Software",
+      "external_id": "nointro:32x:773C0A85",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mortal%20Kombat%20II%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mortal%20Kombat%20II%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mortal%20Kombat%20II%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Acclaim",
+      "region": "JP/NA",
+      "related_items_group": "1e5c003b-0611-56a7-a215-6d35b33bfc08",
+      "release_year": null,
+      "title": "Mortal Kombat II",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mortal%20Kombat%20II%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "211085CE",
+        "franchise": "Mortal Kombat",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "Mortal Kombat II (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "serial": "T-8101B-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Probe Software",
+      "external_id": "nointro:32x:211085CE",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Mortal%20Kombat%20II%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Mortal%20Kombat%20II%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Mortal%20Kombat%20II%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Acclaim",
+      "region": "PAL",
+      "related_items_group": "1e5c003b-0611-56a7-a215-6d35b33bfc08",
+      "release_year": null,
+      "title": "Mortal Kombat II",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motherbase%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "0D6523A3",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Motherbase (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "CSK Research Institute Corp.",
+      "external_id": "nointro:32x:0D6523A3",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motherbase%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Motherbase%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Motherbase%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "915fae3f-89a7-551d-958d-77f4d1c4d5b6",
+      "release_year": null,
+      "title": "Motherbase",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motocross%20Championship%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A21C5761",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Motocross Championship (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "84600",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Artech Studios",
+      "external_id": "nointro:32x:A21C5761",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motocross%20Championship%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Motocross%20Championship%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Motocross%20Championship%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "46109252-77b7-5f02-ab87-5268f72b479d",
+      "release_year": 1995,
+      "title": "Motocross Championship",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motocross%20Championship%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "AE3364E9",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Motocross Championship (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 3,
+        "release_year": 1995,
+        "serial": "84600-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Artech Studios",
+      "external_id": "nointro:32x:AE3364E9",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Motocross%20Championship%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Motocross%20Championship%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Motocross%20Championship%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "46109252-77b7-5f02-ab87-5268f72b479d",
+      "release_year": 1995,
+      "title": "Motocross Championship",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/NBA%20Jam%20-%20Tournament%20Edition%20%28World%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "6B7994AA",
+        "franchise": "NBA Jam",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "NBA Jam - Tournament Edition (World)",
+        "platform": "32X",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "T-8104B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Iguana Entertainment",
+      "external_id": "nointro:32x:6B7994AA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/NBA%20Jam%20-%20Tournament%20Edition%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/NBA%20Jam%20-%20Tournament%20Edition%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/NBA%20Jam%20-%20Tournament%20Edition%20%28World%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Acclaim",
+      "region": "WORLD",
+      "related_items_group": "4f72463d-5d54-5dd0-8223-3d570ccddeef",
+      "release_year": null,
+      "title": "NBA Jam: Tournament Edition",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/NFL%20Quarterback%20Club%20%28World%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "0BC7018D",
+        "franchise": "NFL Quarterback Club",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "NFL Quarterback Club (World)",
+        "platform": "32X",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "T-8102B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Iguana Entertainment",
+      "external_id": "nointro:32x:0BC7018D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/NFL%20Quarterback%20Club%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/NFL%20Quarterback%20Club%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/NFL%20Quarterback%20Club%20%28World%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Acclaim",
+      "region": "WORLD",
+      "related_items_group": "f9b8b522-7cb2-5aa0-a0f2-0ab0477ff962",
+      "release_year": null,
+      "title": "NFL Quarterback Club",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Pitfall%20-%20The%20Mayan%20Adventure%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "F9126F15",
+        "franchise": "Pitfall",
+        "genre": "Platform",
+        "image_match": "exact",
+        "no_intro_name": "Pitfall - The Mayan Adventure (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 9,
+        "release_year": 1995,
+        "serial": "T-13001B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Activision",
+      "external_id": "nointro:32x:F9126F15",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Pitfall%20-%20The%20Mayan%20Adventure%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Pitfall%20-%20The%20Mayan%20Adventure%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Pitfall%20-%20The%20Mayan%20Adventure%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Activision",
+      "region": "NA",
+      "related_items_group": "9decf9d3-4af5-5415-9acc-fedaa6a72b41",
+      "release_year": 1995,
+      "title": "Pitfall: The Mayan Adventure",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Primal%20Rage%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "E78A4D28",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Primal Rage (USA, Europe)",
+        "platform": "32X",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Time Warner Interactive",
+      "external_id": "nointro:32x:E78A4D28",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Primal%20Rage%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Primal%20Rage%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Primal%20Rage%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA/PAL",
+      "related_items_group": "68490a3b-eb85-5b44-b073-947f41fa9837",
+      "release_year": null,
+      "title": "Primal Rage",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/RBI%20Baseball%20%2795%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "FF795FDC",
+        "franchise": "R.B.I. Baseball",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "RBI Baseball '95 (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "T-4803F",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atari",
+      "external_id": "nointro:32x:FF795FDC",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/RBI%20Baseball%20%2795%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/RBI%20Baseball%20%2795%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/RBI%20Baseball%20%2795%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Time Warner Interactive",
+      "region": "NA",
+      "related_items_group": "3c59f2c9-ce7e-5f7e-8844-1bba59d713bf",
+      "release_year": 1995,
+      "title": "RBI Baseball '95",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Sangokushi%20IV%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "E4DE7625",
+        "franchise": "Romance of the Three Kingdoms",
+        "genre": "Action",
+        "image_match": "exact",
+        "no_intro_name": "Sangokushi IV (Japan)",
+        "platform": "32X",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1995,
+        "serial": "T-7601A",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Koei",
+      "external_id": "nointro:32x:E4DE7625",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Sangokushi%20IV%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Sangokushi%20IV%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Sangokushi%20IV%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Koei",
+      "region": "JP",
+      "related_items_group": "70277f24-0e7c-50aa-958e-16744c67c1ae",
+      "release_year": 1995,
+      "title": "Sangokushi IV",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Space%20Harrier%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "86E7F989",
+        "franchise": "Space Harrier",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Space Harrier (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:86E7F989",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Space%20Harrier%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Space%20Harrier%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Space%20Harrier%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "457f98d4-8c36-59d6-b1bd-6428c578c28f",
+      "release_year": null,
+      "title": "Space Harrier",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Space%20Harrier%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "5CAC3587",
+        "franchise": "Space Harrier",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Space Harrier (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "serial": "84505-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:5CAC3587",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Space%20Harrier%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Space%20Harrier%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Space%20Harrier%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "457f98d4-8c36-59d6-b1bd-6428c578c28f",
+      "release_year": 1995,
+      "title": "Space Harrier",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Trek%20-%20Starfleet%20Academy%20-%20Starship%20Bridge%20Simulator%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "DD9708B9",
+        "franchise": "Star Trek",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Star Trek - Starfleet Academy - Starship Bridge Simulator (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "84521",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "High Voltage",
+      "external_id": "nointro:32x:DD9708B9",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Trek%20-%20Starfleet%20Academy%20-%20Starship%20Bridge%20Simulator%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Star%20Trek%20-%20Starfleet%20Academy%20-%20Starship%20Bridge%20Simulator%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Star%20Trek%20-%20Starfleet%20Academy%20-%20Starship%20Bridge%20Simulator%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "e94b4b56-fd58-502c-9beb-c0d5f7d8f296",
+      "release_year": 1995,
+      "title": "Star Trek: Starfleet Academy: Starship Bridge Simulator",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "F4E9B846",
+        "franchise": "Star Wars",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Star Wars Arcade (Japan)",
+        "platform": "32X",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1994,
+        "serial": "GM-4002",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "LucasArts",
+      "external_id": "nointro:32x:F4E9B846",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Star%20Wars%20Arcade%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Star%20Wars%20Arcade%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "JP",
+      "related_items_group": "e61b6b4a-af0d-5474-9c92-bc69e42202d8",
+      "release_year": 1994,
+      "title": "Star Wars Arcade",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2F16B44A",
+        "franchise": "Star Wars",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Star Wars Arcade (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 11,
+        "release_year": 1994,
+        "serial": "84508",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "LucasArts",
+      "external_id": "nointro:32x:2F16B44A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Star%20Wars%20Arcade%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Star%20Wars%20Arcade%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "e61b6b4a-af0d-5474-9c92-bc69e42202d8",
+      "release_year": 1994,
+      "title": "Star Wars Arcade",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "82E82660",
+        "franchise": "Star Wars",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Star Wars Arcade (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 11,
+        "release_year": 1994,
+        "serial": "84508-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "LucasArts",
+      "external_id": "nointro:32x:82E82660",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Star%20Wars%20Arcade%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Star%20Wars%20Arcade%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Star%20Wars%20Arcade%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "e61b6b4a-af0d-5474-9c92-bc69e42202d8",
+      "release_year": 1994,
+      "title": "Star Wars Arcade",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Stellar%20Assault%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FCE4C8C7",
+        "genre": "Shoot'em Up",
+        "image_match": "same_game",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Stellar Assault (Japan) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 4,
+        "release_year": 1995,
+        "serial": "GM-4010",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:FCE4C8C7",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Stellar%20Assault%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Stellar%20Assault%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Stellar%20Assault%20%28Japan%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP",
+      "related_items_group": "54f988d2-ff02-5735-a543-1aef66b633b0",
+      "release_year": 1995,
+      "title": "Stellar Assault",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Stellar%20Assault%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "60C49E4D",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Stellar Assault (USA, Europe)",
+        "platform": "32X",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:60C49E4D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Stellar%20Assault%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Stellar%20Assault%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Stellar%20Assault%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA/PAL",
+      "related_items_group": "54f988d2-ff02-5735-a543-1aef66b633b0",
+      "release_year": null,
+      "title": "Stellar Assault",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/T-MEK%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "66D2C48F",
+        "genre": "Shooter",
+        "image_match": "exact",
+        "no_intro_name": "T-MEK (USA, Europe)",
+        "platform": "32X",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Time Warner Interactive",
+      "external_id": "nointro:32x:66D2C48F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/T-MEK%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/T-MEK%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/T-MEK%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA/PAL",
+      "related_items_group": "24b0e072-40d9-564c-b299-c979abbe9683",
+      "release_year": null,
+      "title": "T-MEK",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Tempo%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "14E5C575",
+        "genre": "Action",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Tempo (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:14E5C575",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Tempo%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Tempo%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Tempo%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "7b1471c8-a282-5f1d-809d-9d527531dced",
+      "release_year": null,
+      "title": "Tempo",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "29DCE257",
+        "franchise": "Spider-Man",
+        "genre": "Platform",
+        "image_match": "exact",
+        "no_intro_name": "Amazing Spider-Man, The - Web of Fire (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1996,
+        "serial": "84517",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "BlueSky Software",
+      "external_id": "nointro:32x:29DCE257",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Amazing%20Spider-Man%2C%20The%20-%20Web%20of%20Fire%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "a39f5b44-865d-5255-84e9-e048d68fb91c",
+      "release_year": 1996,
+      "title": "The Amazing Spider-Man: Web of Fire",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Toughman%20Contest%20%28USA%2C%20Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA",
+          "Europe"
+        ],
+        "crc32": "14EAC7A6",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Toughman Contest (USA, Europe)",
+        "platform": "32X",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Visual Concepts",
+      "external_id": "nointro:32x:14EAC7A6",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Toughman%20Contest%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Toughman%20Contest%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Toughman%20Contest%20%28USA%2C%20Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Electronic Arts",
+      "region": "NA/PAL",
+      "related_items_group": "3cfc0308-5933-5fa7-a7e2-0238db87af54",
+      "release_year": null,
+      "title": "Toughman Contest",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Fighter%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "B5DE9626",
+        "franchise": "Virtua Fighter",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Virtua Fighter (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:B5DE9626",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Fighter%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Virtua%20Fighter%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Virtua%20Fighter%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "85a078a1-9ff7-5709-8ffa-b47d0d93b217",
+      "release_year": null,
+      "title": "Virtua Fighter",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Fighter%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "25AEA73C",
+        "franchise": "Virtua Fighter",
+        "genre": "Fighting",
+        "image_match": "exact",
+        "no_intro_name": "Virtua Fighter (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 11,
+        "release_year": 1995,
+        "serial": "MK84701-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:25AEA73C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Fighter%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Virtua%20Fighter%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Virtua%20Fighter%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "85a078a1-9ff7-5709-8ffa-b47d0d93b217",
+      "release_year": 1995,
+      "title": "Virtua Fighter",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "0908E888",
+        "genre": "Racing",
+        "image_match": "same_game",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Virtua Racing Deluxe (Japan) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1994,
+        "serial": "GM-5001",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:0908E888",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Virtua%20Racing%20Deluxe%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Virtua%20Racing%20Deluxe%20%28Japan%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP",
+      "related_items_group": "d74271a5-0d2d-5f30-b067-cca566f78de1",
+      "release_year": 1994,
+      "title": "Virtua Racing Deluxe",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "7896B62E",
+        "genre": "Racing",
+        "image_match": "exact",
+        "no_intro_name": "Virtua Racing Deluxe (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 11,
+        "release_year": 1994,
+        "serial": "84601",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:7896B62E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Virtua%20Racing%20Deluxe%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Virtua%20Racing%20Deluxe%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "d74271a5-0d2d-5f30-b067-cca566f78de1",
+      "release_year": 1994,
+      "title": "Virtua Racing Deluxe",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28Europe%29.png",
+      "custom_fields": {
+        "countries": [
+          "Europe"
+        ],
+        "crc32": "27F14B5F",
+        "genre": "Racing",
+        "image_match": "exact",
+        "no_intro_name": "Virtua Racing Deluxe (Europe)",
+        "platform": "32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_month": 12,
+        "release_year": 1994,
+        "serial": "84601-50",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "SEGA",
+      "external_id": "nointro:32x:27F14B5F",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Virtua%20Racing%20Deluxe%20%28Europe%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Virtua%20Racing%20Deluxe%20%28Europe%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "PAL",
+      "related_items_group": "d74271a5-0d2d-5f30-b067-cca566f78de1",
+      "release_year": 1994,
+      "title": "Virtua Racing Deluxe",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/World%20Series%20Baseball%20Starring%20Deion%20Sanders%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "6DE1BC75",
+        "franchise": "World Series Baseball",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "World Series Baseball Starring Deion Sanders (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "84605",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Blue Sky Software",
+      "external_id": "nointro:32x:6DE1BC75",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/World%20Series%20Baseball%20Starring%20Deion%20Sanders%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/World%20Series%20Baseball%20Starring%20Deion%20Sanders%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/World%20Series%20Baseball%20Starring%20Deion%20Sanders%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "SEGA",
+      "region": "NA",
+      "related_items_group": "16e56aa8-7609-500f-b789-0ba5a1a1e030",
+      "release_year": 1995,
+      "title": "World Series Baseball Starring Deion Sanders",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/WWF%20Raw%20%28World%29.png",
+      "custom_fields": {
+        "countries": [
+          "World"
+        ],
+        "crc32": "8EB7CD2C",
+        "franchise": "WWF",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "WWF Raw (World)",
+        "platform": "32X",
+        "regions": [
+          "WORLD"
+        ],
+        "serial": "T-8103B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sculptured Software",
+      "external_id": "nointro:32x:8EB7CD2C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/WWF%20Raw%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/WWF%20Raw%20%28World%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/WWF%20Raw%20%28World%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Acclaim",
+      "region": "WORLD",
+      "related_items_group": "458890ab-ae35-5e93-b1ca-effabee96ce6",
+      "release_year": null,
+      "title": "WWF Raw",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/WWF%20WrestleMania%20-%20The%20Arcade%20Game%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "61833503",
+        "franchise": "WWF",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "WWF WrestleMania - The Arcade Game (USA)",
+        "platform": "32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "T-8110B",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Sculptured Software",
+      "external_id": "nointro:32x:61833503",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/WWF%20WrestleMania%20-%20The%20Arcade%20Game%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/WWF%20WrestleMania%20-%20The%20Arcade%20Game%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/WWF%20WrestleMania%20-%20The%20Arcade%20Game%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Acclaim",
+      "region": "NA",
+      "related_items_group": "ab99e535-4396-58b5-b5a4-20eb32520f0b",
+      "release_year": 1995,
+      "title": "WWF WrestleMania: The Arcade Game",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Zaxxon%27s%20Motherbase%202000%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "447D44BE",
+        "genre": "Action",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Zaxxon's Motherbase 2000 (Japan, USA) (En)",
+        "platform": "32X",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "CSK Research Institute Corp.",
+      "external_id": "nointro:32x:447D44BE",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Zaxxon%27s%20Motherbase%202000%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Titles/Zaxxon%27s%20Motherbase%202000%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Snaps/Zaxxon%27s%20Motherbase%202000%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "SEGA",
+      "region": "JP/NA",
+      "related_items_group": "9d5364fc-97b0-554d-a6dc-ac86554abd45",
+      "release_year": null,
+      "title": "Zaxxon's Motherbase 2000",
+      "variation": null
+    }
+  ],
+  "schema_version": "2.0"
+}
