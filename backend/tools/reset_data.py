@@ -65,7 +65,9 @@ async def run(apply: bool) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawTextHelpFormatter
+    )
     parser.add_argument("--yes", action="store_true", help="actually delete")
     asyncio.run(run(parser.parse_args().yes))
 
