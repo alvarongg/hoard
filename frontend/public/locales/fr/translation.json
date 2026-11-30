@@ -733,14 +733,30 @@
     }
   },
   "settings": {
-    "title": "Paramètres du système",
-    "subtitle": "Langue, thème et gestion des catalogues et des données.",
+    "title": "Paramètres",
+    "subtitle": "Apparence, langue, devise, utilisateurs, catalogues, données et extension.",
     "general": "Général",
     "language": "Langue",
     "catalogs": "Catalogues",
     "data": "Données",
     "createCatalog": "Créer un catalogue",
-    "importCatalog": "Importer un catalogue"
+    "importCatalog": "Importer un catalogue",
+    "appearance": "Apparence et langue",
+    "appearanceHint": "Enregistré dans ce navigateur.",
+    "structure": "Structure des catalogues",
+    "structureHint": "Catégorie → sous-catégorie → catalogue.",
+    "importHint": "Importer des collections et catalogues depuis CSV ou JSON.",
+    "exportHint": "Exporter vos données.",
+    "backupsHint": "Sauvegardes et restauration.",
+    "tabs": {
+      "general": "Général",
+      "account": "Mon compte",
+      "users": "Utilisateurs",
+      "catalogs": "Catalogues",
+      "data": "Données",
+      "extension": "Extension",
+      "fx": "Taux de change"
+    }
   },
   "catalogLibrary": {
     "title": "Catalogues officiels",
@@ -846,5 +862,127 @@
     "variation": "Variante",
     "variationPlaceholder": "p.ex. avec jeu / clavier / top-loader",
     "variationDetails": "Détails de la variante"
+  },
+  "auth": {
+    "subtitle": "Accédez à votre collection",
+    "username": "Utilisateur",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "invalidCredentials": "Identifiants invalides",
+    "tooManyAttempts": "Trop de tentatives. Réessayez plus tard."
+  },
+  "account": {
+    "profile": "Mon compte",
+    "changePassword": "Changer le mot de passe",
+    "mustChange": "Vous devez changer votre mot de passe avant de continuer.",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe (min. 8)",
+    "save": "Enregistrer",
+    "passwordChanged": "Mot de passe mis à jour"
+  },
+  "users": {
+    "title": "Utilisateurs",
+    "create": "Créer un utilisateur",
+    "createHint": "L'utilisateur devra changer son mot de passe à la première connexion.",
+    "displayName": "Nom affiché",
+    "temporaryPassword": "Mot de passe temporaire",
+    "role": "Rôle",
+    "roles": {
+      "admin": "Administrateur",
+      "user": "Utilisateur"
+    },
+    "active": "Actif",
+    "lastLogin": "Dernière connexion",
+    "empty": "Aucun utilisateur",
+    "mustChange": "Doit changer le mot de passe",
+    "resetPassword": "Réinitialiser",
+    "resetPrompt": "Nouveau mot de passe temporaire pour {{user}} (min. 8)",
+    "confirmDelete": "Supprimer l'utilisateur {{user}} ?"
+  },
+  "fx": {
+    "displayTitle": "Devise affichée",
+    "displayHint": "Les prix sont convertis au taux du jour de leur enregistrement.",
+    "display": {
+      "usd": "Dollars",
+      "ars": "Pesos argentins",
+      "both": "Les deux"
+    },
+    "rateType": "Type de dollar",
+    "side": "Taux utilisé",
+    "buy": "Achat",
+    "sell": "Vente",
+    "date": "Date",
+    "types": {
+      "oficial": "Officiel",
+      "blue": "Blue",
+      "bolsa": "MEP (Bolsa)",
+      "contadoconliqui": "CCL",
+      "mayorista": "Grossiste",
+      "tarjeta": "Carte",
+      "cripto": "Crypto"
+    },
+    "title": "Taux du dollar",
+    "description": "Pour savoir si un prix monte vraiment ou si seul le dollar bouge. Source : dolarapi.com et argentinadatos.com.",
+    "refresh": "Actualiser les taux",
+    "refreshing": "Actualisation…",
+    "refreshError": "Impossible de joindre le fournisseur de taux.",
+    "chartTitle": "Dollar {{type}}, dernière année (ARS)",
+    "noData": "Pas encore de données. Actualisez les taux."
+  },
+  "extension": {
+    "title": "Extension de navigateur",
+    "description": "Associez des pages de boutiques à votre wishlist et suivez prix et stock automatiquement avec votre navigateur.",
+    "linked": "Liée",
+    "installedNotLinked": "Installée, non liée",
+    "notDetected": "Non détectée dans ce navigateur",
+    "download": "Télécharger l'extension",
+    "installHint": "puis chargez-la dans chrome://extensions (mode développeur → Charger l'extension non empaquetée).",
+    "stepToken": "Créez une clé et liez-la en un clic (ou collez-la dans les options de l'extension).",
+    "stepUse": "Sur une boutique, ouvrez l'extension → « Surveiller cette page », choisissez l'article et marquez nom, prix et stock.",
+    "tokens": "Clés de l'extension",
+    "tokensHint": "Chaque clé ne peut utiliser que l'API de l'extension. Révoquez-la en cas de perte.",
+    "tokenName": "Nom",
+    "createToken": "Créer une clé",
+    "copyNow": "Copiez-la maintenant : elle ne sera plus affichée.",
+    "copy": "Copier",
+    "linkOneClick": "Lier l'extension",
+    "linkedOk": "Extension liée",
+    "linkFailed": "Échec de la liaison. Est-elle installée et cette origine autorisée ?",
+    "lastUsed": "utilisée {{when}}",
+    "neverUsed": "jamais utilisée",
+    "revoke": "Révoquer"
+  },
+  "priceWatch": {
+    "title": "Suivi des prix",
+    "description": "Pages que l'extension vérifie périodiquement pour cet article.",
+    "empty": "Aucune page suivie pour l'instant.",
+    "setupExtension": "Configurer l'extension",
+    "inStock": "En stock",
+    "outOfStock": "Rupture de stock",
+    "readError": "Erreur de lecture",
+    "paused": "En pause",
+    "lastChecked": "Dernière lecture : {{when}}",
+    "neverChecked": "Aucune lecture",
+    "dueNext": "sera vérifiée au prochain cycle",
+    "showHistory": "Voir l'historique",
+    "hideHistory": "Masquer l'historique",
+    "checkNow": "Vérifier maintenant",
+    "pause": "Mettre en pause",
+    "resume": "Reprendre",
+    "nominal": "Variation dans sa devise :",
+    "needMoreReadings": "Il faut au moins 2 relevés avec taux de change pour comparer.",
+    "noReadings": "Pas encore de relevés avec taux.",
+    "chartTitle": "Prix en dollars (gauche) et pesos (droite)",
+    "verdict": {
+      "insufficient_data": "Pas assez de données",
+      "unknown": "Pas de comparaison",
+      "flat": "Inchangé",
+      "real_up": "Hausse réelle",
+      "real_down": "Baisse réelle",
+      "fx_driven_up": "Hausse due au dollar uniquement",
+      "fx_driven_down": "Baisse due au dollar uniquement",
+      "mixed": "Mouvement mixte"
+    }
   }
 }

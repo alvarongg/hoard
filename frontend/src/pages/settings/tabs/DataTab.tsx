@@ -1,0 +1,30 @@
+import { NavLink } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
+
+const LINKS = [
+  { to: "/import", key: "navigation.import", hint: "settings.importHint" },
+  { to: "/export", key: "navigation.export", hint: "settings.exportHint" },
+  { to: "/settings/backups", key: "navigation.backups", hint: "settings.backupsHint" },
+] as const;
+
+export function DataTab() {
+  const { t } = useTranslation();
+  return (
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {LINKS.map((l) => (
+        <Card key={l.to}>
+          <CardHeader>
+            <CardTitle>
+              <NavLink to={l.to} className="text-accent underline">
+                {t(l.key)}
+              </NavLink>
+            </CardTitle>
+            <CardDescription>{t(l.hint)}</CardDescription>
+          </CardHeader>
+          <CardContent />
+        </Card>
+      ))}
+    </div>
+  );
+}

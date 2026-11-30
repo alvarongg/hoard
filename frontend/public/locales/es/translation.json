@@ -733,14 +733,30 @@
     }
   },
   "settings": {
-    "title": "Configuración del sistema",
-    "subtitle": "Idioma, tema y gestión de catálogos y datos.",
+    "title": "Configuración",
+    "subtitle": "Apariencia, idioma, moneda, usuarios, catálogos, datos y extensión.",
     "general": "General",
     "language": "Idioma",
     "catalogs": "Catálogos",
     "data": "Datos",
     "createCatalog": "Crear catálogo",
-    "importCatalog": "Importar catálogo"
+    "importCatalog": "Importar catálogo",
+    "appearance": "Apariencia e idioma",
+    "appearanceHint": "Se guarda en este navegador.",
+    "structure": "Estructura de catálogos",
+    "structureHint": "Categoría → subcategoría → catálogo.",
+    "importHint": "Importar colecciones y catálogos desde CSV o JSON.",
+    "exportHint": "Exportar tus datos.",
+    "backupsHint": "Copias de seguridad y restauración.",
+    "tabs": {
+      "general": "General",
+      "account": "Mi cuenta",
+      "users": "Usuarios",
+      "catalogs": "Catálogos",
+      "data": "Datos",
+      "extension": "Extensión",
+      "fx": "Cotización"
+    }
   },
   "catalogLibrary": {
     "title": "Catálogos oficiales",
@@ -846,5 +862,127 @@
     "variation": "Variante",
     "variationPlaceholder": "p.ej. con juego / teclado / top-loader",
     "variationDetails": "Detalle de la variante"
+  },
+  "auth": {
+    "subtitle": "Acceso a tu colección",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "signIn": "Ingresar",
+    "signOut": "Salir",
+    "invalidCredentials": "Usuario o contraseña incorrectos",
+    "tooManyAttempts": "Demasiados intentos. Probá de nuevo más tarde."
+  },
+  "account": {
+    "profile": "Mi cuenta",
+    "changePassword": "Cambiar contraseña",
+    "mustChange": "Tenés que cambiar la contraseña antes de seguir.",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Contraseña nueva (mínimo 8)",
+    "save": "Guardar",
+    "passwordChanged": "Contraseña actualizada"
+  },
+  "users": {
+    "title": "Usuarios",
+    "create": "Crear usuario",
+    "createHint": "El usuario deberá cambiar la contraseña en su primer ingreso.",
+    "displayName": "Nombre visible",
+    "temporaryPassword": "Contraseña temporal",
+    "role": "Rol",
+    "roles": {
+      "admin": "Administrador",
+      "user": "Usuario"
+    },
+    "active": "Activo",
+    "lastLogin": "Último ingreso",
+    "empty": "Sin usuarios",
+    "mustChange": "Debe cambiar clave",
+    "resetPassword": "Restablecer clave",
+    "resetPrompt": "Nueva contraseña temporal para {{user}} (mínimo 8)",
+    "confirmDelete": "¿Eliminar al usuario {{user}}?"
+  },
+  "fx": {
+    "displayTitle": "Moneda a mostrar",
+    "displayHint": "Los precios se convierten con la cotización del día en que se registraron.",
+    "display": {
+      "usd": "Dólares",
+      "ars": "Pesos argentinos",
+      "both": "Ambos"
+    },
+    "rateType": "Tipo de dólar",
+    "side": "Cotización usada",
+    "buy": "Compra",
+    "sell": "Venta",
+    "date": "Fecha",
+    "types": {
+      "oficial": "Oficial",
+      "blue": "Blue",
+      "bolsa": "MEP (Bolsa)",
+      "contadoconliqui": "Contado con liqui",
+      "mayorista": "Mayorista",
+      "tarjeta": "Tarjeta",
+      "cripto": "Cripto"
+    },
+    "title": "Cotización del dólar",
+    "description": "Para saber si un precio sube de verdad o solo se mueve el dólar. Fuente: dolarapi.com y argentinadatos.com.",
+    "refresh": "Actualizar cotizaciones",
+    "refreshing": "Actualizando…",
+    "refreshError": "No se pudo consultar el proveedor de cotizaciones.",
+    "chartTitle": "Dólar {{type}}, último año (ARS)",
+    "noData": "Sin datos todavía. Actualizá las cotizaciones."
+  },
+  "extension": {
+    "title": "Extensión de navegador",
+    "description": "Asociá páginas de tiendas a tu wishlist y controlá precio y stock automáticamente con tu navegador y tus accesos.",
+    "linked": "Vinculada",
+    "installedNotLinked": "Instalada, sin vincular",
+    "notDetected": "No detectada en este navegador",
+    "download": "Descargar la extensión",
+    "installHint": "y cargala en chrome://extensions (modo desarrollador → Cargar descomprimida).",
+    "stepToken": "Creá una clave y vinculala con un click (o pegala en las opciones de la extensión).",
+    "stepUse": "En una tienda, abrí la extensión → «Vigilar esta página», elegí el ítem y marcá nombre, precio y stock.",
+    "tokens": "Claves de la extensión",
+    "tokensHint": "Cada clave solo puede usar la API de la extensión. Revocala si perdés el equipo.",
+    "tokenName": "Nombre",
+    "createToken": "Crear clave",
+    "copyNow": "Copiala ahora: no se vuelve a mostrar.",
+    "copy": "Copiar",
+    "linkOneClick": "Vincular la extensión",
+    "linkedOk": "Extensión vinculada",
+    "linkFailed": "No se pudo vincular. ¿Está instalada y es este origen el permitido?",
+    "lastUsed": "usada {{when}}",
+    "neverUsed": "sin usar",
+    "revoke": "Revocar"
+  },
+  "priceWatch": {
+    "title": "Vigilancia de precio",
+    "description": "Páginas que la extensión revisa periódicamente para este ítem.",
+    "empty": "Todavía no hay páginas vigiladas.",
+    "setupExtension": "Configurar la extensión",
+    "inStock": "En stock",
+    "outOfStock": "Sin stock",
+    "readError": "Error de lectura",
+    "paused": "En pausa",
+    "lastChecked": "Última lectura: {{when}}",
+    "neverChecked": "Sin lecturas todavía",
+    "dueNext": "se revisará en el próximo ciclo",
+    "showHistory": "Ver historial",
+    "hideHistory": "Ocultar historial",
+    "checkNow": "Revisar ahora",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "nominal": "Variación en su moneda:",
+    "needMoreReadings": "Hacen falta al menos 2 lecturas con cotización para comparar.",
+    "noReadings": "Sin lecturas con cotización todavía.",
+    "chartTitle": "Precio en dólares (izquierda) y pesos (derecha)",
+    "verdict": {
+      "insufficient_data": "Pocos datos",
+      "unknown": "Sin comparación",
+      "flat": "Sin cambios",
+      "real_up": "Subió de verdad",
+      "real_down": "Bajó de verdad",
+      "fx_driven_up": "Subió solo por el dólar",
+      "fx_driven_down": "Bajó solo por el dólar",
+      "mixed": "Movimiento mixto"
+    }
   }
 }

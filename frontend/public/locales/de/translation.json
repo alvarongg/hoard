@@ -733,14 +733,30 @@
     }
   },
   "settings": {
-    "title": "Systemeinstellungen",
-    "subtitle": "Sprache, Thema sowie Katalog- und Datenverwaltung.",
+    "title": "Einstellungen",
+    "subtitle": "Darstellung, Sprache, Währung, Benutzer, Kataloge, Daten und Erweiterung.",
     "general": "Allgemein",
     "language": "Sprache",
     "catalogs": "Kataloge",
     "data": "Daten",
     "createCatalog": "Katalog erstellen",
-    "importCatalog": "Katalog importieren"
+    "importCatalog": "Katalog importieren",
+    "appearance": "Darstellung und Sprache",
+    "appearanceHint": "In diesem Browser gespeichert.",
+    "structure": "Katalogstruktur",
+    "structureHint": "Kategorie → Unterkategorie → Katalog.",
+    "importHint": "Sammlungen und Kataloge aus CSV oder JSON importieren.",
+    "exportHint": "Deine Daten exportieren.",
+    "backupsHint": "Backups und Wiederherstellung.",
+    "tabs": {
+      "general": "Allgemein",
+      "account": "Mein Konto",
+      "users": "Benutzer",
+      "catalogs": "Kataloge",
+      "data": "Daten",
+      "extension": "Erweiterung",
+      "fx": "Wechselkurs"
+    }
   },
   "catalogLibrary": {
     "title": "Offizielle Kataloge",
@@ -846,5 +862,127 @@
     "variation": "Variante",
     "variationPlaceholder": "z.B. mit Spiel / Tastatur / Top-Loader",
     "variationDetails": "Variantendetails"
+  },
+  "auth": {
+    "subtitle": "Zugang zu deiner Sammlung",
+    "username": "Benutzername",
+    "password": "Passwort",
+    "signIn": "Anmelden",
+    "signOut": "Abmelden",
+    "invalidCredentials": "Benutzername oder Passwort falsch",
+    "tooManyAttempts": "Zu viele Versuche. Bitte später erneut versuchen."
+  },
+  "account": {
+    "profile": "Mein Konto",
+    "changePassword": "Passwort ändern",
+    "mustChange": "Du musst dein Passwort ändern, bevor du fortfährst.",
+    "currentPassword": "Aktuelles Passwort",
+    "newPassword": "Neues Passwort (mind. 8)",
+    "save": "Speichern",
+    "passwordChanged": "Passwort aktualisiert"
+  },
+  "users": {
+    "title": "Benutzer",
+    "create": "Benutzer anlegen",
+    "createHint": "Der Benutzer muss das Passwort bei der ersten Anmeldung ändern.",
+    "displayName": "Anzeigename",
+    "temporaryPassword": "Temporäres Passwort",
+    "role": "Rolle",
+    "roles": {
+      "admin": "Administrator",
+      "user": "Benutzer"
+    },
+    "active": "Aktiv",
+    "lastLogin": "Letzte Anmeldung",
+    "empty": "Keine Benutzer",
+    "mustChange": "Muss Passwort ändern",
+    "resetPassword": "Passwort zurücksetzen",
+    "resetPrompt": "Neues temporäres Passwort für {{user}} (mind. 8)",
+    "confirmDelete": "Benutzer {{user}} löschen?"
+  },
+  "fx": {
+    "displayTitle": "Angezeigte Währung",
+    "displayHint": "Preise werden mit dem Kurs des Erfassungstages umgerechnet.",
+    "display": {
+      "usd": "US-Dollar",
+      "ars": "Argentinische Pesos",
+      "both": "Beides"
+    },
+    "rateType": "Dollar-Art",
+    "side": "Verwendeter Kurs",
+    "buy": "Ankauf",
+    "sell": "Verkauf",
+    "date": "Datum",
+    "types": {
+      "oficial": "Offiziell",
+      "blue": "Blue",
+      "bolsa": "MEP (Bolsa)",
+      "contadoconliqui": "CCL",
+      "mayorista": "Großhandel",
+      "tarjeta": "Karte",
+      "cripto": "Krypto"
+    },
+    "title": "Dollarkurs",
+    "description": "Um zu erkennen, ob ein Preis wirklich steigt oder nur der Dollar sich bewegt. Quelle: dolarapi.com und argentinadatos.com.",
+    "refresh": "Kurse aktualisieren",
+    "refreshing": "Aktualisiere…",
+    "refreshError": "Der Kursanbieter ist nicht erreichbar.",
+    "chartTitle": "Dollar {{type}}, letztes Jahr (ARS)",
+    "noData": "Noch keine Daten. Aktualisiere die Kurse."
+  },
+  "extension": {
+    "title": "Browser-Erweiterung",
+    "description": "Verknüpfe Shop-Seiten mit deiner Wunschliste und überwache Preis und Bestand automatisch mit deinem Browser.",
+    "linked": "Verknüpft",
+    "installedNotLinked": "Installiert, nicht verknüpft",
+    "notDetected": "In diesem Browser nicht erkannt",
+    "download": "Erweiterung herunterladen",
+    "installHint": "und lade sie in chrome://extensions (Entwicklermodus → Entpackte Erweiterung laden).",
+    "stepToken": "Erstelle einen Schlüssel und verknüpfe ihn mit einem Klick (oder füge ihn in den Optionen ein).",
+    "stepUse": "Auf einer Shop-Seite die Erweiterung öffnen → „Diese Seite beobachten“, Artikel wählen und Name, Preis und Bestand markieren.",
+    "tokens": "Erweiterungsschlüssel",
+    "tokensHint": "Jeder Schlüssel darf nur die Erweiterungs-API nutzen. Bei Verlust des Geräts widerrufen.",
+    "tokenName": "Name",
+    "createToken": "Schlüssel erstellen",
+    "copyNow": "Jetzt kopieren: sie wird nicht erneut angezeigt.",
+    "copy": "Kopieren",
+    "linkOneClick": "Erweiterung verknüpfen",
+    "linkedOk": "Erweiterung verknüpft",
+    "linkFailed": "Verknüpfung fehlgeschlagen. Ist sie installiert und dieser Ursprung erlaubt?",
+    "lastUsed": "verwendet {{when}}",
+    "neverUsed": "nie verwendet",
+    "revoke": "Widerrufen"
+  },
+  "priceWatch": {
+    "title": "Preisüberwachung",
+    "description": "Seiten, die die Erweiterung regelmäßig für diesen Artikel prüft.",
+    "empty": "Noch keine überwachten Seiten.",
+    "setupExtension": "Erweiterung einrichten",
+    "inStock": "Auf Lager",
+    "outOfStock": "Nicht auf Lager",
+    "readError": "Lesefehler",
+    "paused": "Pausiert",
+    "lastChecked": "Letzte Messung: {{when}}",
+    "neverChecked": "Noch keine Messungen",
+    "dueNext": "wird im nächsten Zyklus geprüft",
+    "showHistory": "Verlauf anzeigen",
+    "hideHistory": "Verlauf ausblenden",
+    "checkNow": "Jetzt prüfen",
+    "pause": "Pausieren",
+    "resume": "Fortsetzen",
+    "nominal": "Änderung in eigener Währung:",
+    "needMoreReadings": "Für den Vergleich sind mindestens 2 Messungen mit Wechselkurs nötig.",
+    "noReadings": "Noch keine Messungen mit Wechselkurs.",
+    "chartTitle": "Preis in Dollar (links) und Pesos (rechts)",
+    "verdict": {
+      "insufficient_data": "Zu wenig Daten",
+      "unknown": "Kein Vergleich",
+      "flat": "Unverändert",
+      "real_up": "Wirklich gestiegen",
+      "real_down": "Wirklich gesunken",
+      "fx_driven_up": "Nur wegen des Dollars gestiegen",
+      "fx_driven_down": "Nur wegen des Dollars gesunken",
+      "mixed": "Gemischte Bewegung"
+    }
   }
 }

@@ -4,6 +4,14 @@ import type { NewQueuedOperation } from "./types";
 
 export const OPERATION_QUEUED_EVENT = "hoard:operation-queued";
 
+type UpdatedAtResolver = (entityType: string, entityId: string) => string | null;
+let resolveUpdatedAt: UpdatedAtResolver | null = null;
+
+/** Register how to read an entity's last known ``updatedAt`` (the query cache). */
+export function setUpdatedAtResolver(fn: UpdatedAtResolver | null): void {
+  resolveUpdatedAt = fn;
+}
+
 type QueueableMethod = NewQueuedOperation["method"];
 
 /** Endpoints that must never be queued (they need the server right now). */
@@ -48,10 +56,12 @@ export async function enqueueIfOffline(
     .split("/")
     .filter(Boolean);
   const body = parseBody(options.body);
-  const updatedAt =
+  const fromBody =
     body && typeof body === "object" && "updated_at" in body
       ? String((body as { updated_at: unknown }).updated_at)
       : null;
+  const updatedAt =
+    fromBody ?? (method !== "POST" && entityId ? (resolveUpdatedAt?.(entityType, entityId) ?? null) : null);
 
   await enqueue({
     entityType,

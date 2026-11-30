@@ -733,14 +733,30 @@
     }
   },
   "settings": {
-    "title": "Configurações do sistema",
-    "subtitle": "Idioma, tema e gestão de catálogos e dados.",
+    "title": "Configuração",
+    "subtitle": "Aparência, idioma, moeda, usuários, catálogos, dados e extensão.",
     "general": "Geral",
     "language": "Idioma",
     "catalogs": "Catálogos",
     "data": "Dados",
     "createCatalog": "Criar catálogo",
-    "importCatalog": "Importar catálogo"
+    "importCatalog": "Importar catálogo",
+    "appearance": "Aparência e idioma",
+    "appearanceHint": "Salvo neste navegador.",
+    "structure": "Estrutura de catálogos",
+    "structureHint": "Categoria → subcategoria → catálogo.",
+    "importHint": "Importar coleções e catálogos de CSV ou JSON.",
+    "exportHint": "Exportar seus dados.",
+    "backupsHint": "Backups e restauração.",
+    "tabs": {
+      "general": "Geral",
+      "account": "Minha conta",
+      "users": "Usuários",
+      "catalogs": "Catálogos",
+      "data": "Dados",
+      "extension": "Extensão",
+      "fx": "Cotação"
+    }
   },
   "catalogLibrary": {
     "title": "Catálogos oficiais",
@@ -846,5 +862,127 @@
     "variation": "Variante",
     "variationPlaceholder": "ex.: com jogo / teclado / top-loader",
     "variationDetails": "Detalhes da variante"
+  },
+  "auth": {
+    "subtitle": "Acesse sua coleção",
+    "username": "Usuário",
+    "password": "Senha",
+    "signIn": "Entrar",
+    "signOut": "Sair",
+    "invalidCredentials": "Usuário ou senha incorretos",
+    "tooManyAttempts": "Muitas tentativas. Tente novamente mais tarde."
+  },
+  "account": {
+    "profile": "Minha conta",
+    "changePassword": "Alterar senha",
+    "mustChange": "Você precisa alterar a senha antes de continuar.",
+    "currentPassword": "Senha atual",
+    "newPassword": "Nova senha (mínimo 8)",
+    "save": "Salvar",
+    "passwordChanged": "Senha atualizada"
+  },
+  "users": {
+    "title": "Usuários",
+    "create": "Criar usuário",
+    "createHint": "O usuário deverá alterar a senha no primeiro acesso.",
+    "displayName": "Nome de exibição",
+    "temporaryPassword": "Senha temporária",
+    "role": "Papel",
+    "roles": {
+      "admin": "Administrador",
+      "user": "Usuário"
+    },
+    "active": "Ativo",
+    "lastLogin": "Último acesso",
+    "empty": "Sem usuários",
+    "mustChange": "Deve alterar a senha",
+    "resetPassword": "Redefinir senha",
+    "resetPrompt": "Nova senha temporária para {{user}} (mínimo 8)",
+    "confirmDelete": "Excluir o usuário {{user}}?"
+  },
+  "fx": {
+    "displayTitle": "Moeda a exibir",
+    "displayHint": "Os preços são convertidos com a cotação do dia em que foram registrados.",
+    "display": {
+      "usd": "Dólares",
+      "ars": "Pesos argentinos",
+      "both": "Ambos"
+    },
+    "rateType": "Tipo de dólar",
+    "side": "Cotação usada",
+    "buy": "Compra",
+    "sell": "Venda",
+    "date": "Data",
+    "types": {
+      "oficial": "Oficial",
+      "blue": "Blue",
+      "bolsa": "MEP (Bolsa)",
+      "contadoconliqui": "Contado com liqui",
+      "mayorista": "Atacado",
+      "tarjeta": "Cartão",
+      "cripto": "Cripto"
+    },
+    "title": "Cotação do dólar",
+    "description": "Para saber se um preço realmente sobe ou só o dólar se move. Fonte: dolarapi.com e argentinadatos.com.",
+    "refresh": "Atualizar cotações",
+    "refreshing": "Atualizando…",
+    "refreshError": "Não foi possível consultar o provedor de cotações.",
+    "chartTitle": "Dólar {{type}}, último ano (ARS)",
+    "noData": "Sem dados ainda. Atualize as cotações."
+  },
+  "extension": {
+    "title": "Extensão do navegador",
+    "description": "Associe páginas de lojas à sua wishlist e acompanhe preço e estoque automaticamente com seu navegador e acessos.",
+    "linked": "Vinculada",
+    "installedNotLinked": "Instalada, sem vínculo",
+    "notDetected": "Não detectada neste navegador",
+    "download": "Baixar a extensão",
+    "installHint": "e carregue em chrome://extensions (modo desenvolvedor → Carregar sem compactação).",
+    "stepToken": "Crie uma chave e vincule com um clique (ou cole nas opções da extensão).",
+    "stepUse": "Em uma loja, abra a extensão → «Vigiar esta página», escolha o item e marque nome, preço e estoque.",
+    "tokens": "Chaves da extensão",
+    "tokensHint": "Cada chave só pode usar a API da extensão. Revogue se perder o dispositivo.",
+    "tokenName": "Nome",
+    "createToken": "Criar chave",
+    "copyNow": "Copie agora: não será exibida novamente.",
+    "copy": "Copiar",
+    "linkOneClick": "Vincular a extensão",
+    "linkedOk": "Extensão vinculada",
+    "linkFailed": "Não foi possível vincular. Está instalada e esta origem é permitida?",
+    "lastUsed": "usada {{when}}",
+    "neverUsed": "nunca usada",
+    "revoke": "Revogar"
+  },
+  "priceWatch": {
+    "title": "Vigilância de preço",
+    "description": "Páginas que a extensão verifica periodicamente para este item.",
+    "empty": "Ainda não há páginas vigiadas.",
+    "setupExtension": "Configurar a extensão",
+    "inStock": "Em estoque",
+    "outOfStock": "Sem estoque",
+    "readError": "Erro de leitura",
+    "paused": "Pausado",
+    "lastChecked": "Última leitura: {{when}}",
+    "neverChecked": "Sem leituras ainda",
+    "dueNext": "será verificada no próximo ciclo",
+    "showHistory": "Ver histórico",
+    "hideHistory": "Ocultar histórico",
+    "checkNow": "Verificar agora",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "nominal": "Variação na própria moeda:",
+    "needMoreReadings": "São necessárias pelo menos 2 leituras com cotação para comparar.",
+    "noReadings": "Sem leituras com cotação ainda.",
+    "chartTitle": "Preço em dólares (esquerda) e pesos (direita)",
+    "verdict": {
+      "insufficient_data": "Poucos dados",
+      "unknown": "Sem comparação",
+      "flat": "Sem mudanças",
+      "real_up": "Subiu de verdade",
+      "real_down": "Caiu de verdade",
+      "fx_driven_up": "Subiu só pelo dólar",
+      "fx_driven_down": "Caiu só pelo dólar",
+      "mixed": "Movimento misto"
+    }
   }
 }

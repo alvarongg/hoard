@@ -1,14 +1,17 @@
 import { Outlet, NavLink } from "react-router-dom";
-import { LanguageSelector } from "./LanguageSelector";
+import { useTranslation } from "react-i18next";
 import { Navigation } from "./Navigation";
 import { SkipLink } from "../ui/SkipLink";
 import { OfflineBanner } from "../offline/OfflineBanner";
 import { SyncStatusPanel } from "../offline/SyncStatusPanel";
 import { OperationQueuedAnnouncer } from "../offline/OperationQueuedAnnouncer";
-import { ThemeToggle } from "../ui/ThemeToggle";
 import { AnnouncementProvider } from "../../hooks/useAnnouncement";
+import { useAuth } from "../../hooks/useAuth";
 
 export function AppLayout() {
+  const { t } = useTranslation();
+  const { user, logout } = useAuth();
+
   return (
     <AnnouncementProvider>
       <div className="min-h-screen bg-surface">
@@ -25,8 +28,20 @@ export function AppLayout() {
             </div>
             <div className="flex items-center gap-4">
               <SyncStatusPanel />
-              <ThemeToggle />
-              <LanguageSelector />
+              {user && (
+                <div className="flex items-center gap-2 text-sm">
+                  <NavLink to="/settings/account" className="text-content-muted hover:text-content">
+                    {user.displayName ?? user.username}
+                  </NavLink>
+                  <button
+                    type="button"
+                    onClick={() => void logout()}
+                    className="rounded border border-border px-2 py-1 text-content hover:bg-surface-muted"
+                  >
+                    {t("auth.signOut")}
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         </header>
