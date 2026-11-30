@@ -11,6 +11,7 @@ from api.models.collection import (
     CollectionCatalog,
     CollectionItem,
 )
+from api.models.fx import FxRate
 from api.models.image import ItemImage
 from api.models.maintenance import MaintenanceSchedule
 from api.models.pending import PendingCompletion
@@ -18,10 +19,12 @@ from api.models.price_history import CatalogPriceHistory
 from api.models.standard_component import StandardComponent
 from api.models.supplier import Supplier
 from api.models.transaction import ItemTransaction
+from api.models.user import ApiToken, User
 from api.models.wishlist import WishlistItem, WishlistSighting
 
 __all__ = [
     "AccessoryStock",
+    "ApiToken",
     "AppSetting",
     "Base",
     "Catalog",
@@ -31,6 +34,7 @@ __all__ = [
     "Collection",
     "CollectionCatalog",
     "CollectionItem",
+    "FxRate",
     "ItemAccessory",
     "ItemComponent",
     "ItemImage",
@@ -38,6 +42,7 @@ __all__ = [
     "MainCategory",
     "MaintenanceSchedule",
     "PendingCompletion",
+    "User",
     "StandardComponent",
     "SubCategory",
     "Supplier",

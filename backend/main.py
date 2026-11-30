@@ -1,12 +1,18 @@
 """H.O.A.R.D. API — FastAPI application entry point."""
 
+import asyncio
+import logging
+from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
+from api.auth import get_current_user
 from api.routes.accessories import router as accessories_router
+from api.routes.auth import public_router as auth_public_router
+from api.routes.auth import router as auth_router
 from api.routes.backups import router as backups_router
 from api.routes.catalog_library import import_router as catalog_import_router
 from api.routes.catalog_library import router as catalog_library_router
@@ -32,6 +38,7 @@ from api.routes.collector_workflow import (
     suppliers_router as cw_suppliers_router,
 )
 from api.routes.export import router as export_router
+from api.routes.fx import router as fx_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
 from api.routes.item_components import (
@@ -44,6 +51,7 @@ from api.routes.sightings import router as sightings_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
+from api.routes.users import router as users_router
 from api.routes.wishlist import router as wishlist_router
 from core.config import get_settings
 from core.exception_handlers import (
@@ -63,10 +71,47 @@ from core.exceptions import (
 
 settings = get_settings()
 
+
+async def _fx_loop() -> None:
+    """Keep exchange rates fresh: backfill once, then refresh every 6 hours."""
+    from api.services.fx_service import FxService
+    from core.database import async_session_factory
+
+    while True:
+        try:
+            async with async_session_factory() as session:
+                svc = FxService(session)
+                if await svc.needs_backfill():
+                    await svc.backfill()
+                await svc.refresh_latest()
+        except asyncio.CancelledError:
+            raise
+        except Exception:  # provider down: retry on the next cycle
+            logging.getLogger(__name__).warning("FX refresh failed", exc_info=True)
+        await asyncio.sleep(6 * 3600)
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    """Create missing tables and the first admin before serving requests."""
+    from core.bootstrap import ensure_admin, ensure_schema
+    from core.database import async_session_factory, engine
+
+    await ensure_schema(engine)
+    async with async_session_factory() as session:
+        await ensure_admin(session)
+    task = asyncio.create_task(_fx_loop())
+    try:
+        yield
+    finally:
+        task.cancel()
+
+
 app = FastAPI(
     title="H.O.A.R.D. API",
     version="0.1.0",
     description="Hobby Organization, Archive & Registry Database",
+    lifespan=lifespan,
 )
 
 app.add_middleware(
@@ -86,34 +131,40 @@ app.add_exception_handler(ToolUnavailableError, service_unavailable_handler)
 
 
 # Register routers
-app.include_router(categories_router, prefix="/api")
-app.include_router(subcategories_router, prefix="/api")
-app.include_router(catalogs_router, prefix="/api")
-app.include_router(catalog_items_router, prefix="/api")
-app.include_router(collections_router, prefix="/api")
-app.include_router(collection_items_router, prefix="/api")
-app.include_router(item_images_router, prefix="/api")
-app.include_router(images_router, prefix="/api")
-app.include_router(suppliers_router, prefix="/api")
-app.include_router(wishlist_router, prefix="/api")
-app.include_router(sightings_router, prefix="/api")
-app.include_router(item_components_collection_router, prefix="/api")
-app.include_router(item_components_router, prefix="/api")
-app.include_router(search_router, prefix="/api")
-app.include_router(price_history_router, prefix="/api")
-app.include_router(transactions_router, prefix="/api")
-app.include_router(stats_router, prefix="/api")
-app.include_router(accessories_router, prefix="/api")
-app.include_router(export_router, prefix="/api")
-app.include_router(import_router, prefix="/api")
-app.include_router(catalog_library_router, prefix="/api")
-app.include_router(catalog_import_router, prefix="/api")
-app.include_router(backups_router, prefix="/api")
-app.include_router(cw_collections_router, prefix="/api")
-app.include_router(cw_catalog_items_router, prefix="/api")
-app.include_router(cw_suppliers_router, prefix="/api")
-app.include_router(cw_maintenance_router, prefix="/api")
-app.include_router(cw_pending_router, prefix="/api")
+# Public: login/logout only. Everything else requires a session or API token.
+app.include_router(auth_public_router, prefix="/api")
+_AUTH = [Depends(get_current_user)]
+app.include_router(auth_router, prefix="/api", dependencies=_AUTH)
+app.include_router(users_router, prefix="/api", dependencies=_AUTH)
+app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
+app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
+app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalogs_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalog_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(collections_router, prefix="/api", dependencies=_AUTH)
+app.include_router(collection_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_images_router, prefix="/api", dependencies=_AUTH)
+app.include_router(images_router, prefix="/api", dependencies=_AUTH)
+app.include_router(suppliers_router, prefix="/api", dependencies=_AUTH)
+app.include_router(wishlist_router, prefix="/api", dependencies=_AUTH)
+app.include_router(sightings_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_components_collection_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_components_router, prefix="/api", dependencies=_AUTH)
+app.include_router(search_router, prefix="/api", dependencies=_AUTH)
+app.include_router(price_history_router, prefix="/api", dependencies=_AUTH)
+app.include_router(transactions_router, prefix="/api", dependencies=_AUTH)
+app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
+app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
+app.include_router(export_router, prefix="/api", dependencies=_AUTH)
+app.include_router(import_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalog_library_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalog_import_router, prefix="/api", dependencies=_AUTH)
+app.include_router(backups_router, prefix="/api", dependencies=_AUTH)
+app.include_router(cw_collections_router, prefix="/api", dependencies=_AUTH)
+app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
+app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
+app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")
