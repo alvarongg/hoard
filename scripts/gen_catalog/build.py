@@ -16,6 +16,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from scripts.gen_catalog import covers
 from scripts.gen_catalog.mapper import map_rows, sparql_query
 from scripts.gen_catalog.wikidata import run_query
 
@@ -30,7 +31,7 @@ SYSTEMS = {
         "description": "Juegos de NES/Famicom (Wikidata)",
         "sub_category": "NES",
         "file": "nes.v1.json",
-        "version": "1.0.0",
+        "version": "1.1.0",
     },
     "genesis": {
         "platform_qid": "Q10677",
@@ -38,7 +39,7 @@ SYSTEMS = {
         "description": "Juegos de Sega Genesis/Mega Drive (Wikidata)",
         "sub_category": "Genesis",
         "file": "genesis.v1.json",
-        "version": "1.0.0",
+        "version": "1.1.0",
     },
 }
 
@@ -48,7 +49,13 @@ def _dump(obj: object) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
-def build_system(system: str, *, use_network: bool = True) -> dict:
+def build_system(
+    system: str,
+    *,
+    use_network: bool = True,
+    with_covers: bool = True,
+    require_image: bool = True,
+) -> dict:
     cfg = SYSTEMS[system]
     report: list[str] = []
     result = run_query(
@@ -57,6 +64,19 @@ def build_system(system: str, *, use_network: bool = True) -> dict:
         use_network=use_network,
     )
     items = map_rows(result, report=report)
+    matched = 0
+    if with_covers:
+        names = covers.fetch_names(covers.REPOS[system], CACHE_DIR, use_network=use_network)
+        matched = covers.apply_covers(items, system, names)
+        have = {covers.normalize_title(i["title"]) for i in items}
+        extra = covers.extra_items(system, names, have)
+        items = sorted(
+            items + extra, key=lambda i: (i["title"].lower(), i.get("region") or "")
+        )
+        if require_image:
+            dropped = [i["title"] for i in items if not i.get("cover_image_url")]
+            items = [i for i in items if i.get("cover_image_url")]
+            report.extend(f"dropped (no image found): {t}" for t in dropped)
 
     envelope = {
         "schema_version": "1.0",
@@ -88,7 +108,7 @@ def build_system(system: str, *, use_network: bool = True) -> dict:
         report_file.write_text("\n".join(report), encoding="utf-8")
 
     _update_manifest(system, cfg, len(items), content)
-    return {"system": system, "items": len(items), "gaps": len(report)}
+    return {"system": system, "items": len(items), "gaps": len(report), "covers": matched}
 
 
 def _update_manifest(
@@ -128,11 +148,18 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Generate a catalog JSON.")
     parser.add_argument("--system", required=True, choices=sorted(SYSTEMS))
     parser.add_argument("--no-network", action="store_true")
+    parser.add_argument(
+        "--keep-imageless", action="store_true", help="keep items with no image"
+    )
+    parser.add_argument("--no-covers", action="store_true", help="skip box-art URLs")
     args = parser.parse_args()
-    summary = build_system(args.system, use_network=not args.no_network)
+    summary = build_system(
+        args.system, use_network=not args.no_network, with_covers=not args.no_covers,
+        require_image=not args.keep_imageless,
+    )
     print(
         f"[{summary['system']}] wrote {summary['items']} items, "
-        f"{summary['gaps']} gaps logged."
+        f"{summary['gaps']} gaps logged, {summary['covers']} covers."
     )
 
 
