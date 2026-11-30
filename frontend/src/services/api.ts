@@ -1,3 +1,5 @@
+import { enqueueIfOffline } from "../offline/offlineMutation";
+
 export const API_BASE_URL = import.meta.env.VITE_API_URL || "/api";
 
 export class ApiError extends Error {
@@ -60,6 +62,16 @@ export async function fetchApi<T>(
   endpoint: string,
   options: RequestInit = {},
 ): Promise<T> {
+  const queued = await enqueueIfOffline(endpoint, options);
+  if (queued) {
+    // Offline: the mutation is stored in the queue and sent on reconnect.
+    // The caller gets the submitted data back (undefined for DELETE).
+    const method = (options.method ?? "GET").toUpperCase();
+    return (
+      method === "DELETE" ? undefined : toCamelCase(queued.optimistic)
+    ) as T;
+  }
+
   const url = `${API_BASE_URL}${endpoint}`;
 
   const headers: HeadersInit = {

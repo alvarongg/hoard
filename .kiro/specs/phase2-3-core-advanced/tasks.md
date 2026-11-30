@@ -661,7 +661,7 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Archivos: `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
     - _Requirements: 19.1_
 
-- [~] 28. Checkpoint - Price history y transacciones completos
+- [x] 28. Checkpoint - Price history y transacciones completos
   - Ensure all tests pass, ask the user if questions arise.
 
 - [x] 29. Bloque 2 - Estadísticas backend (R7)
@@ -744,7 +744,7 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Archivos: `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
     - _Requirements: 19.1_
 
-- [~] 32. Checkpoint - Estadísticas y gráficos completos
+- [x] 32. Checkpoint - Estadísticas y gráficos completos
   - Ensure all tests pass, ask the user if questions arise.
 
 - [x] 33. Bloque 2 - Accesorios y stock backend (R12)
@@ -894,7 +894,7 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Archivos: `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
     - _Requirements: 19.1_
 
-- [~] 38. Checkpoint - Accesorios, export e import completos
+- [x] 38. Checkpoint - Accesorios, export e import completos
   - Ensure all tests pass, ask the user if questions arise.
 
 - [x] 39. Bloque 2 - Backups backend (R15)
@@ -966,7 +966,7 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Archivos: `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
     - _Requirements: 19.1_
 
-- [~] 41. Checkpoint - Backups y scheduler completos
+- [x] 41. Checkpoint - Backups y scheduler completos
   - Ensure all tests pass, ask the user if questions arise.
 
 - [x] 42. Bloque 2 - PWA: manifest y service worker (R17)
@@ -982,53 +982,53 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Valida la forma del objeto de configuración: manifest presente con los campos requeridos y una estrategia declarada por patrón de URL. No testea Workbox en sí
     - _Requirements: 17.1, 17.2_
 
-- [ ] 43. Bloque 2 - Cola de sincronización offline (R17)
-  - [~] 43.1 Crear `frontend/src/offline/types.ts` y `frontend/src/offline/queue.ts`
+- [x] 43. Bloque 2 - Cola de sincronización offline (R17)
+  - [x] 43.1 Crear `frontend/src/offline/types.ts` y `frontend/src/offline/queue.ts`
     - `QueuedStatus`, `QueuedOperation` (`id` autoincremental que define el orden FIFO, `entityUpdatedAt` para detectar conflicto, `attempts`, `error`), `NewQueuedOperation`
     - `enqueue`, `listByStatus`, `markApplied`, `markConflict`, `markFailed`, `counts` sobre IndexedDB con `idb`
     - _Requirements: 17.6, 17.9, 17.10_
-  - [~] 43.2 Crear `frontend/src/offline/sync.ts`
+  - [x] 43.2 Crear `frontend/src/offline/sync.ts`
     - `drainQueue()` procesa las `pending` estrictamente por `id` ascendente, protegido por un flag de sincronización en curso para que dos disparos no dupliquen envíos
     - Antes de `PUT`/`DELETE` hace un `GET` de la entidad: si el `updatedAt` del servidor es posterior, marca `conflict` y no envía
     - 4xx distinto de 409 marca `failed` con el detalle y no reintenta; los errores de red incrementan `attempts` (máximo 5) y detienen el drenaje dejando el resto `pending`
     - Al aplicar o marcar conflicto invalida las query keys del `entityType` afectado
     - _Requirements: 17.7, 17.8, 17.9_
-  - [~] 43.3 Crear el persister de React Query sobre IndexedDB
+  - [x] 43.3 Crear el persister de React Query sobre IndexedDB
     - `frontend/src/offline/queryPersister.ts` con un persister propio sobre `idb`; conectar `persistQueryClient` en `frontend/src/main.tsx`
     - _Requirements: 17.3, 17.4_
-  - [~] 43.4 Crear `frontend/src/hooks/useOnlineStatus.ts` y `frontend/src/hooks/useSyncQueue.ts`
+  - [x] 43.4 Crear `frontend/src/hooks/useOnlineStatus.ts` y `frontend/src/hooks/useSyncQueue.ts`
     - `useOnlineStatus()` sobre los eventos `online`/`offline`; `useSyncQueue()` expone `counts`, `conflicts`, `failed`, `isSyncing`, `retry(id)`, `resolveConflict(id, keep)`
     - Disparar `drainQueue` al recuperar la conexión
     - _Requirements: 17.5, 17.7, 17.8, 17.9, 17.10_
-  - [~] 43.5 Integrar el encolado en las mutaciones sin conexión
+  - [x] 43.5 Integrar el encolado en las mutaciones sin conexión
     - Envolver `fetchApi` (o su capa de mutación) en `frontend/src/services/` para que, sin conexión, las mutaciones se encolen, se aplique la actualización optimista en la cache de React Query y se confirme al usuario que quedó pendiente
     - _Requirements: 17.6_
-  - [~] 43.6 Crear los componentes en `frontend/src/components/offline/`
+  - [x] 43.6 Crear los componentes en `frontend/src/components/offline/`
     - `OfflineBanner.tsx` con `role="status"` y `aria-live="polite"`; `SyncStatusPanel.tsx` con pendientes, aplicadas, en conflicto y fallidas; `ConflictResolver.tsx` que muestra el diff y deja elegir entre descartar el cambio local o reaplicarlo
     - Renderizar `OfflineBanner` y el acceso a `SyncStatusPanel` en `frontend/src/components/layout/AppLayout.tsx`
     - _Requirements: 17.5, 17.8, 17.9, 17.10_
-  - [~] 43.7 Escribir tests de la cola y la sincronización
+  - [x] 43.7 Escribir tests de la cola y la sincronización
     - `frontend/src/offline/queue.test.ts` con `fake-indexeddb`: `enqueue`, `listByStatus`, transiciones de estado, conteos
     - `frontend/src/offline/sync.test.ts` con MSW: cola vacía; todas aplicadas; error de red a mitad deja el resto `pending`; 422 marca `failed` sin reintento; `updatedAt` más nuevo en el servidor marca `conflict` sin enviar; dos `drainQueue` simultáneos no duplican envíos
     - `frontend/src/hooks/useOnlineStatus.test.ts` disparando los eventos de `window`; `useSyncQueue.test.ts` con MSW
     - _Requirements: 17.6, 17.7, 17.8, 17.9, 17.10_
-  - [~] 43.8 Escribir tests de los componentes offline
+  - [x] 43.8 Escribir tests de los componentes offline
     - `OfflineBanner.test.tsx`, `SyncStatusPanel.test.tsx`, `ConflictResolver.test.tsx`: anuncio del modo sin conexión, conteos, resolución de conflicto, teclado, ARIA y test axe-core obligatorio
     - _Requirements: 17.5, 17.8, 17.10, 19.2, 19.3_
-  - [~] 43.9 Escribir property test del orden FIFO de la cola
+  - [x] 43.9 Escribir property test del orden FIFO de la cola
     - **Property 9: La cola offline preserva el orden FIFO de las operaciones aplicadas**
     - **Validates: Requirements 17.6, 17.7**
     - Usar `fast-check` (mínimo 100 iteraciones) con secuencias arbitrarias de operaciones encoladas; verificar el orden de envío y que solo se vacían las aceptadas
     - Archivo: `frontend/src/offline/queue.property.test.ts`
-  - [~] 43.10 Escribir el E2E de offline y agregar claves i18n en los 5 idiomas
+  - [x] 43.10 Escribir el E2E de offline y agregar claves i18n en los 5 idiomas
     - `frontend/tests/e2e/offline.spec.ts` con `context.setOffline(true)`: páginas cacheadas navegables, banner visible, creación encolada y, al volver la conexión, operación aplicada y cola vacía
     - Sección `offline.*` (`banner`, `pendingOperation`, `sync.*`, `conflict.*`, `failed.*`, `retry`, `discard`) en `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
     - _Requirements: 17.3, 17.5, 17.6, 17.7, 19.1_
 
-- [~] 44. Checkpoint - PWA y modo sin conexión completos
+- [x] 44. Checkpoint - PWA y modo sin conexión completos
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 45. Bloque 2 - Accesibilidad avanzada y auditoría (R18)
+- [x] 45. Bloque 2 - Accesibilidad avanzada y auditoría (R18)
   - [x] 45.1 Reforzar `frontend/src/components/ui/Modal.tsx`
     - `FocusScope` de react-aria con `contain` y `restoreFocus`, cierre con Escape y retorno del foco al elemento que abrió el diálogo
     - Actualizar `frontend/src/components/ui/Modal.test.tsx` con focus trap, Escape y retorno del foco
@@ -1051,7 +1051,7 @@ Cada dominio backend sigue el patrón del proyecto: schemas Pydantic → service
     - Agregar el enlace en `README.md`
     - _Requirements: 18.8_
 
-- [ ] 46. Bloque 2 - Cierre de estándares transversales (R19)
+- [x] 46. Bloque 2 - Cierre de estándares transversales (R19)
   - [x] 46.1 Verificar y cerrar la paridad i18n de los 5 idiomas
     - Ejecutar `npm run lint:i18n` y completar cualquier clave faltante o sobrante acumulada en las Tasks 24 a 45
     - Archivos: `frontend/public/locales/{es,en,pt,fr,de}/translation.json`
