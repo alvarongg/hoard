@@ -26,12 +26,6 @@ async function waitForAppReady(page: Page): Promise<void> {
   ).toBeVisible({ timeout: NAV_TIMEOUT });
 }
 
-/** Navigate through the top nav landmark by accessible link name. */
-async function navTo(page: Page, linkName: string): Promise<void> {
-  const nav = page.getByRole("navigation");
-  await nav.getByRole("link", { name: linkName, exact: true }).first().click();
-}
-
 /**
  * Create a Multi Category collection with a unique name and return that name.
  * Multi Category is chosen so the form validates with only a name
