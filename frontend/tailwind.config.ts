@@ -1,8 +1,13 @@
 import type { Config } from "tailwindcss";
 import forms from "@tailwindcss/forms";
+import { heroui } from "@heroui/react";
 
 const config: Config = {
-  content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  content: [
+    "./index.html",
+    "./src/**/*.{ts,tsx}",
+    "./node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}",
+  ],
   darkMode: "class",
   theme: {
     extend: {
@@ -30,7 +35,8 @@ const config: Config = {
       },
     },
   },
-  plugins: [forms],
+  // heroui() ships its own Tailwind typings; the runtime API is the same plugin shape.
+  plugins: [forms, heroui() as unknown as NonNullable<Config["plugins"]>[number]],
 };
 
 export default config;
