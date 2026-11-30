@@ -508,6 +508,7 @@ class ImageMirrorRunner:
         for attempt in range(1, settings.IMAGE_MIRROR_MAX_ATTEMPTS + 1):
             try:
                 data = await self._download(client, url, host_check)
+                data = await self._follow_git_symlink(client, url, data, host_check)
                 webp, width, height = await asyncio.to_thread(process_image, data)
                 await asyncio.to_thread(_write_atomic, target, webp)
                 return True, None, (len(webp), width, height)
@@ -520,6 +521,21 @@ class ImageMirrorRunner:
                 if attempt < settings.IMAGE_MIRROR_MAX_ATTEMPTS:
                     await asyncio.sleep(min(2 ** (attempt - 1), 8) * 0.5)
         return False, last_error, (None, None, None)
+
+    @staticmethod
+    async def _follow_git_symlink(client, url: str, data: bytes, host_check) -> bytes:
+        """raw.githubusercontent serves a git *symlink* as a tiny text file holding
+        the relative target path (common in libretro-thumbnails); follow it once."""
+        if len(data) > 512 or b"\n" in data.strip():
+            return data
+        try:
+            target = data.decode("utf-8").strip()
+        except UnicodeDecodeError:
+            return data
+        if not target.lower().endswith((".png", ".jpg", ".jpeg", ".webp", ".gif")):
+            return data
+        resolved = urllib.parse.urljoin(url, urllib.parse.quote(target, safe="/()[]!',&+@-_.~"))
+        return await ImageMirrorRunner._download(client, resolved, host_check)
 
     @staticmethod
     async def _download(client: httpx.AsyncClient, url: str, host_check) -> bytes:

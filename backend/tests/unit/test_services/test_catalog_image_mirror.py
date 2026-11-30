@@ -216,6 +216,22 @@ async def test_private_hosts_are_blocked(factory, tmp_path: Path) -> None:
     assert cis._host_is_public("nonexistent.invalid") is False
 
 
+async def test_git_symlink_text_files_are_followed(factory, tmp_path: Path) -> None:
+    url = "https://img.example.test/dir/Named_Boxarts/Alias%20%28USA%29.png"
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": url}])
+    seen: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request.url.path)
+        if request.url.path.endswith("Alias%20%28USA%29.png") or "Alias" in request.url.path:
+            return httpx.Response(200, content=b"Real Name (USA).png")
+        return httpx.Response(200, content=png_bytes())
+
+    runner = await _run(factory, tmp_path, handler)
+    assert runner.state["succeeded"] == 1
+    assert any("Real Name (USA).png" in p for p in seen)
+
+
 async def test_non_http_urls_are_not_queued(factory, tmp_path: Path) -> None:
     await _load(factory, items=[{"external_id": "x", "title": "X",
                                  "cover_image_url": "ftp://a/b.png"}])
