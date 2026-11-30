@@ -1,0 +1,988 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Mega Drive / Genesis (+ Mega-CD, 32X): modelos, regiones, colores y ediciones especiales",
+    "id": "hw-genesis",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Mega Drive / Genesis (+ Mega-CD, 32X) (hardware)",
+    "platform": "Sega Mega Drive / Genesis (+ Mega-CD, 32X)",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-genesis",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Genesis"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Genesis_Black_%2815%29.jpg/960px-Genesis_Black_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "model_number": "MK-1601",
+        "platform": "Genesis",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesis-mk1601-na-black-model1",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Genesis Black (15).jpg (CC BY-SA 4.0, Damian B Oh)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Genesis_Black_%2815%29.jpg/960px-Genesis_Black_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Genesis Black (3).jpg (CC BY-SA 4.0, Damian B Oh)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Genesis_Black_%283%29.jpg/960px-Genesis_Black_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "01c676d1-29da-5dd6-9bae-f4e400900c4c",
+      "release_date": "1989-08-14",
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Genesis MK-1601 Black Model 1 (NA)",
+      "variation": "Black Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Genesis_Black_%2815%29.jpg/960px-Genesis_Black_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "model_number": "MK-1631",
+        "platform": "Genesis",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesis-mk1631-na-black-model2",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Genesis Black (15).jpg (CC BY-SA 4.0, Damian B Oh)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Genesis_Black_%2815%29.jpg/960px-Genesis_Black_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Genesis Black (3).jpg (CC BY-SA 4.0, Damian B Oh)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Genesis_Black_%283%29.jpg/960px-Genesis_Black_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "01c676d1-29da-5dd6-9bae-f4e400900c4c",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Genesis MK-1631 Black Model 2 (NA)",
+      "variation": "Black Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 3 (Majesco)",
+        "manufacturer": "Majesco",
+        "platform": "Genesis 3",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesis3-na-black-model3majesco",
+      "images": [],
+      "language": null,
+      "manufacturer": "Majesco",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c36d7b7c-40ef-5bb4-95a3-4f7961d8177d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Genesis 3 Black Model 3 (Majesco) (NA)",
+      "variation": "Black Model 3 (Majesco)",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sega_Genesis_Mini_02.jpg/960px-Sega_Genesis_Mini_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Genesis Mini",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesismini-napal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Genesis Mini 02.jpg (CC0, Wilfredor)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sega_Genesis_Mini_02.jpg/960px-Sega_Genesis_Mini_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Genesis Mini 01.jpg (CC0, Wilfredor)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sega_Genesis_Mini_01.jpg/960px-Sega_Genesis_Mini_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "8b5fc623-9144-5755-8e3e-9b0a8092d56d",
+      "release_date": "2019-09-19",
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Genesis Mini (NA/PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Genesis Mini 2",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2022,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesismini2-napal",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "ee7ba14a-cc47-575e-a5a5-554a45e02536",
+      "release_date": "2022-10-27",
+      "release_year": 2022,
+      "subtitle": null,
+      "title": "Genesis Mini 2 (NA/PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sega-Genesis-Nomad-Console-01.jpg/960px-Sega-Genesis-Nomad-Console-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "model_number": "MK-6200",
+        "platform": "Genesis Nomad",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:genesisnomad-mk6200-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega-Genesis-Nomad-Console-01.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sega-Genesis-Nomad-Console-01.jpg/960px-Sega-Genesis-Nomad-Console-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega-Genesis-Nomad-Console-02.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sega-Genesis-Nomad-Console-02.jpg/960px-Sega-Genesis-Nomad-Console-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "5276fa20-9381-5aaa-acff-ba4fafa5db3e",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Genesis Nomad MK-6200 (NA)",
+      "variation": null,
+      "variation_details": "Portable Genesis"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "model_number": "HAA-2510",
+        "platform": "Mega Drive",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1988,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive-haa2510-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cc1a24f4-398b-5c57-916c-45a83debddfc",
+      "release_date": "1988-10-29",
+      "release_year": 1988,
+      "subtitle": null,
+      "title": "Mega Drive HAA-2510 Black (JP)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "model_number": "MK-1601",
+        "platform": "Mega Drive",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive-mk1601-pal-black-model1",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "cc1a24f4-398b-5c57-916c-45a83debddfc",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Mega Drive MK-1601 Black Model 1 (PAL)",
+      "variation": "Black Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive 2",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive2-jp-black-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b0353287-cd04-5176-8544-3127cb6cb34d",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Mega Drive 2 Black Model 2 (JP)",
+      "variation": "Black Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "model_number": "MK-1631",
+        "platform": "Mega Drive 2",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive2-mk1631-pal-black-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b0353287-cd04-5176-8544-3127cb6cb34d",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Mega Drive 2 MK-1631 Black Model 2 (PAL)",
+      "variation": "Black Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mega_Drive_32X_%288568455128%29.jpg/960px-Mega_Drive_32X_%288568455128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Mega Drive 32X",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive32x-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Mega Drive 32X (8568455128).jpg (CC BY 2.0, Chapuisat from España)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mega_Drive_32X_%288568455128%29.jpg/960px-Mega_Drive_32X_%288568455128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "e1d60019-1dc7-50a2-8f1d-7f10e53e2bb0",
+      "release_date": "1994-12-03",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Mega Drive 32X (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mega_Drive_32X_%288568455128%29.jpg/960px-Mega_Drive_32X_%288568455128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Mega Drive 32X",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrive32x-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Mega Drive 32X (8568455128).jpg (CC BY 2.0, Chapuisat from España)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mega_Drive_32X_%288568455128%29.jpg/960px-Mega_Drive_32X_%288568455128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "e1d60019-1dc7-50a2-8f1d-7f10e53e2bb0",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Mega Drive 32X (PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sega_Mega_Drive_Mini.jpg/960px-Sega_Mega_Drive_Mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Mega Drive Mini",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrivemini-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Mega Drive Mini.jpg (CC BY-SA 4.0, Verdel)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sega_Mega_Drive_Mini.jpg/960px-Sega_Mega_Drive_Mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "806e2044-8ca2-5465-8178-71a8c38bbe1d",
+      "release_date": "2019-09-19",
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Mega Drive Mini (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sega_Mega_Drive_Mini_2_Open.jpg/960px-Sega_Mega_Drive_Mini_2_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Mega Drive Mini 2",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2022,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megadrivemini2-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Mega Drive Mini 2 Open.jpg (CC BY-SA 4.0, Sakumata)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sega_Mega_Drive_Mini_2_Open.jpg/960px-Sega_Mega_Drive_Mini_2_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "a340c1ef-64c4-563e-b961-7819475f14f1",
+      "release_date": "2022-10-27",
+      "release_year": 2022,
+      "subtitle": null,
+      "title": "Mega Drive Mini 2 (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sega_Mega_Jet_%288459104642%29.jpg/960px-Sega_Mega_Jet_%288459104642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Mega Jet",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megajet-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Mega Jet (8459104642).jpg (CC BY-SA 2.0, Fidel Ramos from Osaka, Japan)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sega_Mega_Jet_%288459104642%29.jpg/960px-Sega_Mega_Jet_%288459104642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Megajet - SeaJets - Santorini - Greece - 07.jpg (CC BY-SA 3.0, Norbert Nagel)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Megajet_-_SeaJets_-_Santorini_-_Greece_-_07.jpg/960px-Megajet_-_SeaJets_-_Santorini_-_Greece_-_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f06385ae-197e-5053-9a23-8ebda1f0e76c",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Mega Jet (JP)",
+      "variation": null,
+      "variation_details": "Portable Mega Drive (JAL in-flight use, later retail)"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mega_Drive_II_%28PAL%29_%2B_Mega-CD_II_%28PAL%29_%2B_32X_%28PAL%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "model_number": "HAA-2910",
+        "platform": "Mega-CD",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megacd-haa2910-jp-model1",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Mega Drive II (PAL) + Mega-CD II (PAL) + 32X (PAL).png (CC BY-SA 3.0, Mega_Drive_II_(PAL)_+_Mega-CD_II_(PAL)_+_32X_(PAL).jpg: 32X\nderivative work: AlphathonTM (talk))",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mega_Drive_II_%28PAL%29_%2B_Mega-CD_II_%28PAL%29_%2B_32X_%28PAL%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:Festival du Jeu Vidéo - 2010-09-11 - Sega Mega Drive II - Mega-CD II.jpg (CC BY-SA 3.0, Jesmar)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Festival_du_Jeu_Vid%C3%A9o_-_2010-09-11_-_Sega_Mega_Drive_II_-_Mega-CD_II.jpg/960px-Festival_du_Jeu_Vid%C3%A9o_-_2010-09-11_-_Sega_Mega_Drive_II_-_Mega-CD_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7015ee8b-2166-5777-aeab-6a7c6adbbc2a",
+      "release_date": "1991-12-12",
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Mega-CD HAA-2910 Model 1 (JP)",
+      "variation": "Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mega_Drive_II_%28PAL%29_%2B_Mega-CD_II_%28PAL%29_%2B_32X_%28PAL%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "platform": "Mega-CD",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megacd-pal-model1",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Mega Drive II (PAL) + Mega-CD II (PAL) + 32X (PAL).png (CC BY-SA 3.0, Mega_Drive_II_(PAL)_+_Mega-CD_II_(PAL)_+_32X_(PAL).jpg: 32X\nderivative work: AlphathonTM (talk))",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mega_Drive_II_%28PAL%29_%2B_Mega-CD_II_%28PAL%29_%2B_32X_%28PAL%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:Festival du Jeu Vidéo - 2010-09-11 - Sega Mega Drive II - Mega-CD II.jpg (CC BY-SA 3.0, Jesmar)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Festival_du_Jeu_Vid%C3%A9o_-_2010-09-11_-_Sega_Mega_Drive_II_-_Mega-CD_II.jpg/960px-Festival_du_Jeu_Vid%C3%A9o_-_2010-09-11_-_Sega_Mega_Drive_II_-_Mega-CD_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "7015ee8b-2166-5777-aeab-6a7c6adbbc2a",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Mega-CD Model 1 (PAL)",
+      "variation": "Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sega_mega_cd_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "platform": "Mega-CD 2",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:megacd2-pal-model2",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega mega cd 2.jpg (CC BY-SA 4.0, Bouzouky Greco)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sega_mega_cd_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Mega Drive 2 with Mega CD 2 20190714a.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sega_Mega_Drive_2_with_Mega_CD_2_20190714a.jpg/960px-Sega_Mega_Drive_2_with_Mega_CD_2_20190714a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c7d53f94-9ba1-5fc0-96f7-c3aedc159122",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Mega-CD 2 Model 2 (PAL)",
+      "variation": "Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sega_Multi_Mega.jpg/960px-Sega_Multi_Mega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Multi-Mega",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:multimega-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Multi Mega.jpg (CC BY-SA 3.0, © Bill Bertram (Pixel8) 2008)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sega_Multi_Mega.jpg/960px-Sega_Multi_Mega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "e564db37-6982-5c55-b520-f95141a3c731",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Multi-Mega (PAL)",
+      "variation": null,
+      "variation_details": "PAL equivalent of Sega CDX"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sega_32x.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "model_number": "MK-84000",
+        "platform": "Sega 32X",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:sega32x-mk84000-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega 32x.jpeg (CC BY-SA 3.0, User Eike on en.wikipedia)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sega_32x.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega 32x No BG.png (CC BY-SA 3.0, Thee Computer Guy)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sega_32x_No_BG.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "515b8b2b-77e0-5d7a-b594-2a02086a22e6",
+      "release_date": "1994-11-21",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Sega 32X MK-84000 (NA)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sega-CD-Base-Mk2-Bare-Front.jpg/960px-Sega-CD-Base-Mk2-Bare-Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "platform": "Sega CD",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:segacd-na-model1",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega-CD-Base-Mk2-Bare-Front.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sega-CD-Base-Mk2-Bare-Front.jpg/960px-Sega-CD-Base-Mk2-Bare-Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega-CD-Model1-Set.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sega-CD-Model1-Set.jpg/960px-Sega-CD-Model1-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ae153f75-d10b-5872-b471-1596bf14f25b",
+      "release_date": "1992-10-15",
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Sega CD Model 1 (NA)",
+      "variation": "Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "platform": "Sega CD 2",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:segacd2-na-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "49c0d46d-cd47-5530-bfe3-4fedcee737be",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Sega CD 2 Model 2 (NA)",
+      "variation": "Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sega-CDX-BR.jpg/960px-Sega-CDX-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Sega CDX",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:segacdx-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega-CDX-BR.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sega-CDX-BR.jpg/960px-Sega-CDX-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega-CDX-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Sega-CDX-FL.jpg/960px-Sega-CDX-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "95934f8b-3dc9-5228-a90a-87f27a1ef26a",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Sega CDX (NA)",
+      "variation": null,
+      "variation_details": "Portable Genesis + Sega CD (Multi-Mega in PAL/JP)"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "JVC",
+        "platform": "Wondermega",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:wondermega-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "JVC",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "eb0ee7d9-bce1-5618-8328-9aaed8909a90",
+      "release_date": null,
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Wondermega (JP)",
+      "variation": null,
+      "variation_details": "Mega Drive + Mega-CD combo"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JVC_X%27Eye_Console.jpg/960px-JVC_X%27Eye_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "JVC",
+        "platform": "X'Eye",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      "developer": null,
+      "external_id": "hw:genesis:xeye-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:JVC X'Eye Console.jpg (CC BY 4.0, Pokemonprime)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JVC_X%27Eye_Console.jpg/960px-JVC_X%27Eye_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "JVC",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "0757e7e4-8c90-5b27-8823-93b480b8500d",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "X'Eye (NA)",
+      "variation": null,
+      "variation_details": "Mega Drive + Sega CD combo"
+    }
+  ],
+  "schema_version": "1.0"
+}

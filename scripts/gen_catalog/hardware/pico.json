@@ -1,0 +1,7 @@
+{"ref": "https://en.wikipedia.org/wiki/Sega_Pico", "manufacturer": "Sega",
+ "rows": [
+  {"model": "Sega Pico", "c": "HPC-6000", "r": "JP", "y": 1993, "d": "1993-06-26"},
+  {"model": "Sega Pico", "r": "NA", "y": 1994, "d": "1994-08-01"},
+  {"model": "Sega Pico", "r": "PAL", "y": 1994},
+  {"model": "Advanced Pico Beena", "r": "JP", "y": 2005, "mf": "Sega Toys"}
+ ]}

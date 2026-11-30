@@ -1,0 +1,19 @@
+{"ref": "https://en.wikipedia.org/wiki/Nintendo_DS", "manufacturer": "Nintendo",
+ "rows": [
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Titanium", "r": "NA", "y": 2004, "d": "2004-11-21"},
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Titanium", "r": "JP", "y": 2004, "d": "2004-12-02"},
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Titanium", "r": "PAL", "y": 2005, "d": "2005-03-11"},
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Electric Blue", "r": "NA/PAL", "y": 2005},
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Graphite Black", "r": "NA/PAL", "y": 2005},
+  {"model": "Nintendo DS", "c": "NTR-001", "col": "Candy Pink", "r": "NA/PAL", "y": 2005},
+  {"model": "Nintendo DS Lite", "c": "USG-001", "col": "Polar White", "r": "WORLD", "y": 2006},
+  {"model": "Nintendo DS Lite", "c": "USG-001", "col": "Onyx Black", "r": "WORLD", "y": 2006},
+  {"model": "Nintendo DS Lite", "c": "USG-001", "col": "Coral Pink", "r": "WORLD", "y": 2006},
+  {"model": "Nintendo DS Lite", "c": "USG-001", "col": "Metallic Red", "r": "WORLD", "y": 2006},
+  {"model": "Nintendo DSi", "c": "TWL-001", "col": "Matte Black", "r": "WORLD", "y": 2008},
+  {"model": "Nintendo DSi", "c": "TWL-001", "col": "Matte White", "r": "WORLD", "y": 2008},
+  {"model": "Nintendo DSi", "c": "TWL-001", "col": "Metallic Blue", "r": "WORLD", "y": 2008},
+  {"model": "Nintendo DSi XL", "c": "UTL-001", "col": "Bronze", "r": "WORLD", "y": 2009},
+  {"model": "Nintendo DSi XL", "c": "UTL-001", "col": "Burgundy", "r": "WORLD", "y": 2009},
+  {"model": "Nintendo DSi XL", "c": "UTL-001", "col": "Wine Red", "r": "WORLD", "y": 2009}
+ ]}

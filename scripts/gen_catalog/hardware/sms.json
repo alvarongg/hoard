@@ -1,0 +1,10 @@
+{"ref": "https://en.wikipedia.org/wiki/Master_System", "manufacturer": "Sega",
+ "rows": [
+  {"model": "Sega Mark III", "r": "JP", "y": 1985, "d": "1985-10-20", "col": "White/Black"},
+  {"model": "Master System", "r": "JP", "y": 1987, "note": "Mark III variant with built-in FM sound"},
+  {"model": "Master System", "c": "MK-2000", "r": "NA", "y": 1986, "col": "Black/Red"},
+  {"model": "Master System", "r": "PAL", "y": 1987, "col": "Black/Red"},
+  {"model": "Master System II", "r": "PAL", "y": 1990, "col": "Black", "note": "No card slot, cost-reduced"},
+  {"model": "Master System III Compact", "r": "BR", "y": 1994, "mf": "Tec Toy"},
+  {"model": "Master System III", "r": "BR", "y": 1994, "mf": "Tec Toy", "note": "Tec Toy Brazilian version"}
+ ]}

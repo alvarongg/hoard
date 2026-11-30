@@ -1,0 +1,23 @@
+{"ref": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models", "manufacturer": "Nintendo",
+ "rows": [
+  {"model": "Family Computer", "c": "HVC-001", "r": "JP", "col": "Red/White", "y": 1983, "d": "1983-07-15"},
+  {"model": "Family Computer AV", "c": "HVC-101", "r": "JP", "col": "Gray/White", "y": 1993, "d": "1993-12-01", "note": "Top-loading AV Famicom"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1985, "ed": "Control Deck"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1985, "b": "Deluxe Set (R.O.B.)"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1988, "b": "Action Set"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1989, "b": "Power Set"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1989, "b": "Sports Set"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "NA", "col": "Gray", "y": 1990, "b": "Challenge Set"},
+  {"model": "Nintendo Entertainment System", "c": "NES-001", "r": "PAL", "col": "Gray", "y": 1986},
+  {"model": "Nintendo Entertainment System", "c": "NES-101", "r": "NA", "col": "Gray", "y": 1993, "ed": "Top-loader"},
+  {"model": "Nintendo Entertainment System", "c": "NES-101", "r": "PAL", "col": "Gray", "y": 1993, "ed": "Top-loader"},
+  {"model": "Sharp Twin Famicom", "c": "AN-500R", "r": "JP", "col": "Red", "y": 1986, "mf": "Sharp", "note": "Famicom + Disk System in one unit"},
+  {"model": "Sharp Twin Famicom", "c": "AN-500B", "r": "JP", "col": "Black", "y": 1986, "mf": "Sharp", "note": "Famicom + Disk System in one unit"},
+  {"model": "Sharp Famicom Titler", "c": "AN-510", "r": "JP", "col": "Black", "y": 1989, "mf": "Sharp", "note": "Video-production Famicom"},
+  {"model": "Sharp Famicom TV", "c": "C1", "r": "JP", "y": 1983, "mf": "Sharp", "note": "My Computer TV C1 with built-in Famicom"},
+  {"model": "Sharp Nintendo Television", "c": "C1", "r": "NA", "y": 1989, "mf": "Sharp", "note": "TV with built-in NES"},
+  {"model": "Family Computer Disk System", "c": "HVC-022", "r": "JP", "y": 1986, "d": "1986-02-21", "note": "Disk Drive (Famicom Disk System); also covers hw-fds"},
+  {"model": "Nintendo Classic Mini: Nintendo Entertainment System", "c": "CLV-001", "r": "NA/PAL", "y": 2016, "d": "2016-11-11", "ed": "NES Classic Edition"},
+  {"model": "Nintendo Classic Mini: Family Computer", "c": "CLV-101", "r": "JP", "y": 2016, "d": "2016-11-10"},
+  {"model": "Nintendo Classic Mini: Family Computer", "c": "CLV-101", "r": "JP", "y": 2016, "ed": "Weekly Shonen Jump 50th Anniversary"}
+ ]}

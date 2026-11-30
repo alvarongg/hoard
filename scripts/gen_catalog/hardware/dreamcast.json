@@ -1,0 +1,12 @@
+{"ref": "https://en.wikipedia.org/wiki/Dreamcast", "manufacturer": "Sega",
+ "rows": [
+  {"model": "Dreamcast", "c": "HKT-3000", "r": "JP", "y": 1998, "d": "1998-11-27", "col": "White"},
+  {"model": "Dreamcast", "c": "MK-51000", "r": "NA", "y": 1999, "d": "1999-09-09", "col": "White"},
+  {"model": "Dreamcast", "c": "HKT-3020", "r": "PAL", "y": 1999, "d": "1999-10-14", "col": "White"},
+  {"model": "Dreamcast", "c": "HKT-3030", "r": "BR", "y": 2000, "col": "White", "mf": "Tec Toy", "note": "Tec Toy Brazil"},
+  {"model": "Dreamcast", "c": "HKT-3010", "r": "NA", "y": 2000, "col": "Black", "ed": "Sega Sports Black"},
+  {"model": "Dreamcast", "r": "JP", "y": 1999, "col": "Pink", "ed": "Hello Kitty Limited Edition"},
+  {"model": "Dreamcast", "r": "JP", "y": 2000, "col": "Clear", "ed": "Skeleton"},
+  {"model": "Dreamcast Divers 2000 CX-1", "r": "JP", "y": 1999, "note": "Dreamcast built into a TV set"},
+  {"model": "Dreamcast R7", "r": "JP", "y": 2000, "note": "Network console for pachinko parlours"}
+ ]}

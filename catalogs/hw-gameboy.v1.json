@@ -1,0 +1,884 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Game Boy / Game Boy Color: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-gameboy",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Game Boy / Game Boy Color (hardware)",
+    "platform": "Nintendo Game Boy / Game Boy Color",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-gameboy",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Game Boy"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1995_Game_Boy_black_%28blank_screen%29.jpg/960px-1995_Game_Boy_black_%28blank_screen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-black-playitloud",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:1995 Game Boy black (blank screen).jpg (CC BY-SA 4.0, Morn)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1995_Game_Boy_black_%28blank_screen%29.jpg/960px-1995_Game_Boy_black_%28blank_screen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:1995 Game Boy black.jpg (CC BY-SA 3.0, Morn the Gorn)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1995_Game_Boy_black.jpg/960px-1995_Game_Boy_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Black Play It Loud! (NA/PAL)",
+      "variation": "Black Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-blue-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Blue Play It Loud! (NA/PAL)",
+      "variation": "Blue Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clear-Gameboy-GameGenie-Back.png/960px-Clear-Gameboy-GameGenie-Back.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Clear",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-clear-playitloud",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Back.png (CC0, Nicolasfoster)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clear-Gameboy-GameGenie-Back.png/960px-Clear-Gameboy-GameGenie-Back.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Front.png (CC0, Nicolasfoster)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Clear-Gameboy-GameGenie-Front.png/960px-Clear-Gameboy-GameGenie-Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Clear Play It Loud! (NA/PAL)",
+      "variation": "Clear Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": "1989-04-21",
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": "1989-07-31",
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": "1990-09-28",
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Green",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-green-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Green Play It Loud! (NA/PAL)",
+      "variation": "Green Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wuling_Hongguang_Mini_EV_Game_Boy_at_a_red_light.jpg/960px-Wuling_Hongguang_Mini_EV_Game_Boy_at_a_red_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Red",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-red-playitloud",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Wuling Hongguang Mini EV Game Boy at a red light.jpg (CC BY-SA 4.0, GZrex)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wuling_Hongguang_Mini_EV_Game_Boy_at_a_red_light.jpg/960px-Wuling_Hongguang_Mini_EV_Game_Boy_at_a_red_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Clear-Gameboy-PocketMonsters-Red-Front.png (CC0, Nicolasfoster)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Clear-Gameboy-PocketMonsters-Red-Front.png/960px-Clear-Gameboy-PocketMonsters-Red-Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Red Play It Loud! (NA/PAL)",
+      "variation": "Red Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-white-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 White Play It Loud! (NA/PAL)",
+      "variation": "White Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-yellow-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Yellow Play It Loud! (NA/PAL)",
+      "variation": "Yellow Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Atomic Purple",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-atomicpurple",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Atomic Purple (NA/PAL)",
+      "variation": "Atomic Purple",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Berry",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-berry",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Berry (NA/PAL)",
+      "variation": "Berry",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Dandelion",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-dandelion",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Dandelion (NA/PAL)",
+      "variation": "Dandelion",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gold/Silver",
+        "edition": "Pokémon Gold/Silver Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-jp-goldsilver-pokemongoldsilveredition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Gold/Silver Pokémon Gold/Silver Edition (JP)",
+      "variation": "Gold/Silver Pokémon Gold/Silver Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Kiwi",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-kiwi",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Kiwi (NA/PAL)",
+      "variation": "Kiwi",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Teal",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-teal",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Teal (NA/PAL)",
+      "variation": "Teal",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow/Blue",
+        "edition": "Pokémon Special Edition (Pikachu)",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-yellowblue-pokemonspecialeditionpikachu",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Yellow/Blue Pokémon Special Edition (Pikachu) (NA/PAL)",
+      "variation": "Yellow/Blue Pokémon Special Edition (Pikachu)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gold",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-101",
+        "platform": "Game Boy Light",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboylight-mgb101-jp-gold",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Light MGB-101 Gold (JP)",
+      "variation": "Gold",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-101",
+        "platform": "Game Boy Light",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboylight-mgb101-jp-silver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Light MGB-101 Silver (JP)",
+      "variation": "Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Game-Boy-Pocket-Black.jpg/960px-Game-Boy-Pocket-Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Pocket-Black.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Game-Boy-Pocket-Black.jpg/960px-Game-Boy-Pocket-Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Black (WORLD)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Green",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-green",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Green (WORLD)",
+      "variation": "Green",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Red (WORLD)",
+      "variation": "Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-silver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Silver (WORLD)",
+      "variation": "Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-yellow",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Yellow (WORLD)",
+      "variation": "Yellow",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

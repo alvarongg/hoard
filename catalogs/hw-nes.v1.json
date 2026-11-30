@@ -1,0 +1,740 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Entertainment System / Famicom: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-nes",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Entertainment System / Famicom (hardware)",
+    "platform": "Nintendo Entertainment System / Famicom",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-nes",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "NES"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red/White",
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-001",
+        "platform": "Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputer-hvc001-jp-redwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8848bf94-faad-5df8-b079-b5d382fda518",
+      "release_date": "1983-07-15",
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "Family Computer HVC-001 Red/White (JP)",
+      "variation": "Red/White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray/White",
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-101",
+        "platform": "Family Computer AV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputerav-hvc101-jp-graywhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "293c55d3-ed13-566c-93b5-428ea37bc620",
+      "release_date": "1993-12-01",
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Family Computer AV HVC-101 Gray/White (JP)",
+      "variation": "Gray/White",
+      "variation_details": "Top-loading AV Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg/960px-Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-022",
+        "platform": "Family Computer Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputerdisksystem-hvc022-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Family Computer Disk System for sale used in Kanagawa 2022 Aug 14 06PM.jpeg (CC BY 4.0, Nesnad)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg/960px-Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5a375d4f-9d32-542c-aa8e-fdadb7570786",
+      "release_date": "1986-02-21",
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Family Computer Disk System HVC-022 (JP)",
+      "variation": null,
+      "variation_details": "Disk Drive (Famicom Disk System); also covers hw-fds"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-101",
+        "platform": "Nintendo Classic Mini: Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
+      "release_date": "2016-11-10",
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Family Computer CLV-101 (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Weekly Shonen Jump 50th Anniversary",
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-101",
+        "platform": "Nintendo Classic Mini: Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp-weeklyshonenjump50thanniversary",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
+      "release_date": null,
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Family Computer CLV-101 Weekly Shonen Jump 50th Anniversary (JP)",
+      "variation": "Weekly Shonen Jump 50th Anniversary",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "NES Classic Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-001",
+        "platform": "Nintendo Classic Mini: Nintendo Entertainment System",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicmininintendoentertainmentsystem-clv001-napal-nesclassicedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "c7ed8b01-1b65-504a-b324-b4dec17cc7f1",
+      "release_date": "2016-11-11",
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Nintendo Entertainment System CLV-001 NES Classic Edition (NA/PAL)",
+      "variation": "NES Classic Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Control Deck",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-controldeck",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray Control Deck (NA)",
+      "variation": "Gray Control Deck",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Action Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1988,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-actionset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1988,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Action Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Challenge Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-challengeset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Challenge Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Deluxe Set (R.O.B.)",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-deluxesetrob",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Deluxe Set (R.O.B.)] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Power Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-powerset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Power Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Sports Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-sportsset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Sports Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Top-loader",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-101",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "wikipedia_article": "Nintendo Entertainment System",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes101-na-gray-toploader",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-101 Gray Top-loader (NA)",
+      "variation": "Gray Top-loader",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Top-loader",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-101",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "wikipedia_article": "Nintendo Entertainment System",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes101-pal-gray-toploader",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-101 Gray Top-loader (PAL)",
+      "variation": "Gray Top-loader",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sharp",
+        "model_number": "C1",
+        "platform": "Sharp Famicom TV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpfamicomtv-c1-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7b41621d-8f14-5e34-b110-6ad245c209cd",
+      "release_date": null,
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "Sharp Famicom TV C1 (JP)",
+      "variation": null,
+      "variation_details": "My Computer TV C1 with built-in Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sharp",
+        "model_number": "AN-510",
+        "platform": "Sharp Famicom Titler",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpfamicomtitler-an510-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "354427dc-cda8-5c11-ab23-a27c81f87eb3",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Sharp Famicom Titler AN-510 Black (JP)",
+      "variation": "Black",
+      "variation_details": "Video-production Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sharp",
+        "model_number": "C1",
+        "platform": "Sharp Nintendo Television",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpnintendotelevision-c1-na",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d7730ff9-c20e-52f0-9fdc-772d42323dfb",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Sharp Nintendo Television C1 (NA)",
+      "variation": null,
+      "variation_details": "TV with built-in NES"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sharp",
+        "model_number": "AN-500B",
+        "platform": "Sharp Twin Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharptwinfamicom-an500b-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Sharp Twin Famicom AN-500B Black (JP)",
+      "variation": "Black",
+      "variation_details": "Famicom + Disk System in one unit"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Sharp",
+        "model_number": "AN-500R",
+        "platform": "Sharp Twin Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharptwinfamicom-an500r-jp-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Sharp Twin Famicom AN-500R Red (JP)",
+      "variation": "Red",
+      "variation_details": "Famicom + Disk System in one unit"
+    }
+  ],
+  "schema_version": "1.0"
+}

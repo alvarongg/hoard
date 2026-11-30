@@ -1,0 +1,974 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Switch: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-switch",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Switch (hardware)",
+    "platform": "Nintendo Switch",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-switch",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo Switch"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Gray Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-jp-gray-grayjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (JP)",
+      "variation": "Gray Gray Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Gray Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-na-gray-grayjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (NA)",
+      "variation": "Gray Gray Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Gray Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-pal-gray-grayjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (PAL)",
+      "variation": "Gray Gray Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Mario Kart 8 Deluxe Bundle",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-napal-gray-mariokart8deluxebundle",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Gray [Mario Kart 8 Deluxe Bundle] (NA/PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Blue/Neon Red",
+        "edition": "Neon Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-jp-neonblueneonred-neonjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (JP)",
+      "variation": "Neon Blue/Neon Red Neon Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Blue/Neon Red",
+        "edition": "Neon Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-na-neonblueneonred-neonjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (NA)",
+      "variation": "Neon Blue/Neon Red Neon Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Blue/Neon Red",
+        "edition": "Neon Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-pal-neonblueneonred-neonjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (PAL)",
+      "variation": "Neon Blue/Neon Red Neon Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Pikachu & Eevee",
+        "edition": "Pokémon: Let's Go, Pikachu! / Eevee! Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL",
+          "JP"
+        ],
+        "release_year": 2018,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-napaljp-neonpikachueevee-pokemonletsgopikachueeveeedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL/JP",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2018,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Neon Pikachu & Eevee Pokémon: Let's Go, Pikachu! / Eevee! Edition (NA/PAL/JP)",
+      "variation": "Neon Pikachu & Eevee Pokémon: Let's Go, Pikachu! / Eevee! Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Pink/Neon Green",
+        "edition": "Splatoon 2 Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL",
+          "JP"
+        ],
+        "release_year": 2018,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "wikipedia_article": "Nintendo Switch",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac001-napaljp-neonpinkneongreen-splatoon2edition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL/JP",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2018,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001 Neon Pink/Neon Green Splatoon 2 Edition (NA/PAL/JP)",
+      "variation": "Neon Pink/Neon Green Splatoon 2 Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue/Pastel",
+        "edition": "Animal Crossing: New Horizons Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001(-01)",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL",
+          "JP"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac00101-napaljp-bluepastel-animalcrossingnewhorizonsedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL/JP",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001(-01) Blue/Pastel Animal Crossing: New Horizons Edition (NA/PAL/JP)",
+      "variation": "Blue/Pastel Animal Crossing: New Horizons Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Improved battery model",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001(-01)",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac00101-napal-gray-improvedbatterymodel",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001(-01) Gray Improved battery model (NA/PAL)",
+      "variation": "Gray Improved battery model",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Blue/Neon Red",
+        "edition": "Improved battery model",
+        "manufacturer": "Nintendo",
+        "model_number": "HAC-001(-01)",
+        "platform": "Nintendo Switch",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitch-hac00101-napal-neonblueneonred-improvedbatterymodel",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch HAC-001(-01) Neon Blue/Neon Red Improved battery model (NA/PAL)",
+      "variation": "Neon Blue/Neon Red Improved battery model",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nintendo_switch_lite_blue.jpg/960px-Nintendo_switch_lite_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2021,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-blue",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo switch lite blue.jpg (CC BY-SA 4.0, GerdeeX)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nintendo_switch_lite_blue.jpg/960px-Nintendo_switch_lite_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2021,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Blue (WORLD)",
+      "variation": "Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Coral",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-coral",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Coral (WORLD)",
+      "variation": "Coral",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Gray (WORLD)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Dialga & Palkia Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2022,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-dialgapalkiaedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2022,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Gray Dialga & Palkia Edition (WORLD)",
+      "variation": "Gray Dialga & Palkia Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Isabelle's Aloha Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-isabellesalohaedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Gray Isabelle's Aloha Edition (WORLD)",
+      "variation": "Gray Isabelle's Aloha Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Zacian and Zamazenta Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-zacianandzamazentaedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Gray Zacian and Zamazenta Edition (WORLD)",
+      "variation": "Gray Zacian and Zamazenta Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg/960px-Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Turquoise",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-turquoise",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch Lite (turquoise) - 3.jpg (CC BY-SA 4.0, KKPCW)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg/960px-Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch Lite (turquoise) - 2.jpg (CC BY-SA 4.0, KKPCW)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg/960px-Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Turquoise (WORLD)",
+      "variation": "Turquoise",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "manufacturer": "Nintendo",
+        "model_number": "HDH-001",
+        "platform": "Nintendo Switch Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2019,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitchlite-hdh001-world-yellow",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
+      "release_date": null,
+      "release_year": 2019,
+      "subtitle": null,
+      "title": "Nintendo Switch Lite HDH-001 Yellow (WORLD)",
+      "variation": "Yellow",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "Mario Red Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2024,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-mariorededition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2024,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 Mario Red Edition (WORLD)",
+      "variation": "Mario Red Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Neon Blue/Neon Red",
+        "edition": "Neon Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2021,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-neonblueneonred-neonjoycon",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2021,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 Neon Blue/Neon Red Neon Joy-Con (WORLD)",
+      "variation": "Neon Blue/Neon Red Neon Joy-Con",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "Pokémon Scarlet & Violet Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2022,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-pokemonscarletvioletedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2022,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 Pokémon Scarlet & Violet Edition (WORLD)",
+      "variation": "Pokémon Scarlet & Violet Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "Splatoon 3 Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2022,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-splatoon3edition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2022,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 Splatoon 3 Edition (WORLD)",
+      "variation": "Splatoon 3 Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "The Legend of Zelda: Tears of the Kingdom Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2023,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-thelegendofzeldatearsofthekingdomedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2023,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 The Legend of Zelda: Tears of the Kingdom Edition (WORLD)",
+      "variation": "The Legend of Zelda: Tears of the Kingdom Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nintendo_Switch_OLED_model_%28white%29.jpg/960px-Nintendo_Switch_OLED_model_%28white%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "White",
+        "edition": "White Joy-Con",
+        "manufacturer": "Nintendo",
+        "model_number": "HEG-001",
+        "platform": "Nintendo Switch OLED Model",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2021,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      "developer": null,
+      "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-white-whitejoycon",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch OLED model (white).jpg (CC BY-SA 4.0, Evan0512)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nintendo_Switch_OLED_model_%28white%29.jpg/960px-Nintendo_Switch_OLED_model_%28white%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
+      "release_date": null,
+      "release_year": 2021,
+      "subtitle": null,
+      "title": "Nintendo Switch OLED Model HEG-001 White White Joy-Con (WORLD)",
+      "variation": "White White Joy-Con",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,19 @@
+{"ref": "https://en.wikipedia.org/wiki/PlayStation_models", "manufacturer": "Sony",
+ "rows": [
+  {"model": "PlayStation", "c": "SCPH-1000", "r": "JP", "y": 1994, "d": "1994-12-03", "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-1001", "r": "NA", "y": 1995, "d": "1995-09-09", "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-1002", "r": "PAL", "y": 1995, "d": "1995-09-29", "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-5500", "r": "JP", "y": 1997, "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-5501", "r": "NA", "y": 1997, "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-5502", "r": "PAL", "y": 1997, "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-7501", "r": "NA", "y": 1998, "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-9001", "r": "NA", "y": 1999, "col": "Gray"},
+  {"model": "PlayStation", "c": "SCPH-5903", "r": "ASIA", "y": 1997, "col": "White", "ed": "Video CD"},
+  {"model": "PSone", "c": "SCPH-100", "r": "JP", "y": 2000, "d": "2000-07-07", "col": "White"},
+  {"model": "PSone", "c": "SCPH-101", "r": "NA", "y": 2000, "col": "White"},
+  {"model": "PSone", "c": "SCPH-102", "r": "PAL", "y": 2000, "col": "White"},
+  {"model": "PSone Combo", "c": "SCPH-131", "r": "NA", "y": 2001, "col": "White", "b": "LCD screen combo"},
+  {"model": "Net Yaroze", "c": "DTL-H3000", "r": "JP", "y": 1996, "col": "Black", "note": "Hobbyist dev kit, mail order"},
+  {"model": "Net Yaroze", "c": "DTL-H3001", "r": "NA", "y": 1997, "col": "Black"},
+  {"model": "Net Yaroze", "c": "DTL-H3002", "r": "PAL", "y": 1997, "col": "Black"}
+ ]}

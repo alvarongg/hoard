@@ -1,0 +1,749 @@
+{
+  "catalog": {
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sony PSP: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-psp",
+    "kind": "console",
+    "media": null,
+    "name": "Sony PSP (hardware)",
+    "platform": "Sony PSP",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-psp",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PSP"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl White",
+        "manufacturer": "Sony",
+        "model_number": "PSP-N1000",
+        "platform": "PSP Go",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:pspgo-pspn1000-world-pearlwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65202380-290f-5495-bb6a-b26ed6f67c30",
+      "release_date": null,
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "PSP Go PSP-N1000 Pearl White (WORLD)",
+      "variation": "Pearl White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/PSP_Go_-_Piano_Black.JPG/960px-PSP_Go_-_Piano_Black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-N1000",
+        "platform": "PSP Go",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:pspgo-pspn1000-world-pianoblack",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PSP Go - Piano Black.JPG (CC BY 3.0, Ybes03)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/PSP_Go_-_Piano_Black.JPG/960px-PSP_Go_-_Piano_Black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PSPGo - Piano Black.png (CC BY-SA 3.0, PSP_GO_0104.jpg: ADwarf\nderivative work: Alphathon™ (talk))",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/PSPGo_-_Piano_Black.png/960px-PSPGo_-_Piano_Black.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65202380-290f-5495-bb6a-b26ed6f67c30",
+      "release_date": "2009-10-01",
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "PSP Go PSP-N1000 Piano Black (WORLD)",
+      "variation": "Piano Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-E1000",
+        "platform": "PSP Street",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+      },
+      "developer": null,
+      "external_id": "hw:psp:pspstreet-pspe1000-pal-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "192a6387-ee50-56de-99ca-9858468f4b3d",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "PSP Street PSP-E1000 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Ceramic White",
+        "manufacturer": "Sony",
+        "model_number": "PSP-1000",
+        "platform": "PlayStation Portable",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportable-psp1000-jp-ceramicwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "PlayStation Portable PSP-1000 Ceramic White (JP)",
+      "variation": "Ceramic White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-1000",
+        "platform": "PlayStation Portable",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportable-psp1000-jp-pianoblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
+      "release_date": "2004-12-12",
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "PlayStation Portable PSP-1000 Piano Black (JP)",
+      "variation": "Piano Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-1001",
+        "platform": "PlayStation Portable",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportable-psp1001-na-pianoblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
+      "release_date": "2005-03-24",
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "PlayStation Portable PSP-1001 Piano Black (NA)",
+      "variation": "Piano Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-1004",
+        "platform": "PlayStation Portable",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportable-psp1004-pal-pianoblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
+      "release_date": "2005-09-01",
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "PlayStation Portable PSP-1004 Piano Black (PAL)",
+      "variation": "Piano Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blossom Pink",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-blossompink",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Blossom Pink (WORLD)",
+      "variation": "Blossom Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Lilac Purple",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-lilacpurple",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Lilac Purple (WORLD)",
+      "variation": "Lilac Purple",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Mystic Silver",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-mysticsilver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Mystic Silver (WORLD)",
+      "variation": "Mystic Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl White",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-pearlwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Pearl White (WORLD)",
+      "variation": "Pearl White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-pianoblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Piano Black (WORLD)",
+      "variation": "Piano Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Radiant Red",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-radiantred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Radiant Red (WORLD)",
+      "variation": "Radiant Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Spirited Green",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-spiritedgreen",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Spirited Green (WORLD)",
+      "variation": "Spirited Green",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Turquoise Green",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-turquoisegreen",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Turquoise Green (WORLD)",
+      "variation": "Turquoise Green",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Vibrant Blue",
+        "manufacturer": "Sony",
+        "model_number": "PSP-3000",
+        "platform": "PlayStation Portable Brite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportablebrite-psp3000-world-vibrantblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "PlayStation Portable Brite PSP-3000 Vibrant Blue (WORLD)",
+      "variation": "Vibrant Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition",
+        "manufacturer": "Sony",
+        "model_number": "PSP-2000",
+        "platform": "PlayStation Portable Slim & Lite",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportableslimlite-psp2000-na-black-starwarsbattlefrontrenegadesquadrondarthvaderlimitededition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation Portable Slim & Lite PSP-2000 Black Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition (NA)",
+      "variation": "Black Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Ceramic White",
+        "manufacturer": "Sony",
+        "model_number": "PSP-2000",
+        "platform": "PlayStation Portable Slim & Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportableslimlite-psp2000-world-ceramicwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation Portable Slim & Lite PSP-2000 Ceramic White (WORLD)",
+      "variation": "Ceramic White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Ice Silver",
+        "manufacturer": "Sony",
+        "model_number": "PSP-2000",
+        "platform": "PlayStation Portable Slim & Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportableslimlite-psp2000-world-icesilver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation Portable Slim & Lite PSP-2000 Ice Silver (WORLD)",
+      "variation": "Ice Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "manufacturer": "Sony",
+        "model_number": "PSP-2000",
+        "platform": "PlayStation Portable Slim & Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "wikipedia_article": "PlayStation Portable",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psp:playstationportableslimlite-psp2000-world-pianoblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation Portable Slim & Lite PSP-2000 Piano Black (WORLD)",
+      "variation": "Piano Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

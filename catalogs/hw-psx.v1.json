@@ -1,0 +1,1385 @@
+{
+  "catalog": {
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sony PlayStation: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-psx",
+    "kind": "console",
+    "media": null,
+    "name": "Sony PlayStation (hardware)",
+    "platform": "Sony PlayStation",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-psx",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PlayStation"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "DTL-H3000",
+        "platform": "Net Yaroze",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:netyaroze-dtlh3000-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "91b00076-df18-59b6-9ef4-4a72365e59cc",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Net Yaroze DTL-H3000 Black (JP)",
+      "variation": "Black",
+      "variation_details": "Hobbyist dev kit, mail order"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "DTL-H3001",
+        "platform": "Net Yaroze",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:netyaroze-dtlh3001-na-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "91b00076-df18-59b6-9ef4-4a72365e59cc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Net Yaroze DTL-H3001 Black (NA)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "DTL-H3002",
+        "platform": "Net Yaroze",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:netyaroze-dtlh3002-pal-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "91b00076-df18-59b6-9ef4-4a72365e59cc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Net Yaroze DTL-H3002 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-100",
+        "platform": "PSone",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:psone-scph100-jp-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f12b3518-ca70-5a5e-859e-822320e2d5ff",
+      "release_date": "2000-07-07",
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "PSone SCPH-100 White (JP)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-101",
+        "platform": "PSone",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:psone-scph101-na-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f12b3518-ca70-5a5e-859e-822320e2d5ff",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "PSone SCPH-101 White (NA)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-102",
+        "platform": "PSone",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:psone-scph102-pal-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f12b3518-ca70-5a5e-859e-822320e2d5ff",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "PSone SCPH-102 White (PAL)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "LCD screen combo",
+        "color": "White",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-131",
+        "platform": "PSone Combo",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:psonecombo-scph131-na-white-lcdscreencombo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ccbab3a9-b7fa-56d4-af86-5c29e3a2a126",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "PSone Combo SCPH-131 White [LCD screen combo] (NA)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-1000",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph1000-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": "1994-12-03",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "PlayStation SCPH-1000 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-1001",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph1001-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": "1995-09-09",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "PlayStation SCPH-1001 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-1002",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph1002-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": "1995-09-29",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "PlayStation SCPH-1002 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-3000",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph3000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-3000 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-3000 | 1.1 (1995-01-22) | Unknown | Rev. B"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-3001",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Revisions of standard PlayStation hardware"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph3001-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-3001 (NA)",
+      "variation": null,
+      "variation_details": "The hardware was equivalent to the revised Japanese SCPH-3000 model; had their numbering been consistent, they would have been SCPH-3001 and SCPH-3002."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-3002",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Revisions of standard PlayStation hardware"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph3002-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-3002 (PAL)",
+      "variation": null,
+      "variation_details": "The hardware was equivalent to the revised Japanese SCPH-3000 model; had their numbering been consistent, they would have been SCPH-3001 and SCPH-3002."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-3500",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph3500-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-3500 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-3500 | 2.1 (1995-07-17) | PU-8"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5000",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5000 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-5000 | 2.2 (1995-12-04) | Rev. C"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5001",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Revisions of standard PlayStation hardware"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5001-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5001 (NA)",
+      "variation": null,
+      "variation_details": "Also, shielding and PSU wiring were simplified, and from the SCPH-5001 on the RCA jacks and RFU power connectors were removed from the rear panel and the printed text on the back was changed to reliefs of the same."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5003",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5003-asia",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5003 (ASIA)",
+      "variation": null,
+      "variation_details": "SCPH-5003 | 2.2 (1995-12-04)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5500",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5500-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5500 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5501",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5501-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5501 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5502",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5502-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5502 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5503",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5503-asia",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5503 (ASIA)",
+      "variation": null,
+      "variation_details": "SCPH-5503 | 3.0 (1996-11-18)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5552",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5552-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5552 (PAL)",
+      "variation": null,
+      "variation_details": "SCPH-5552 | 3.0 (1997-01-06) | Unknown"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Video CD",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-5903",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph5903-asia-white-videocd",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "PlayStation SCPH-5903 White Video CD (ASIA)",
+      "variation": "White Video CD",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7000",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7000 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-7000 | 4.0 (1997-08-18) | April 1998 - August 1998 | Original (grey) | Rev. C | PU-20, PU-18 (April 1998) | rowspan=\"4\" | rowspan=\"4\" colspan=\"2\" | Minor FMV skipping issues. Same internal and external build as the 550x series. DualShock now standard. Introduction of Sound Scope. Most models in"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7001",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7001-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7001 (NA)",
+      "variation": null,
+      "variation_details": "SCPH-7001 | 4.1 (1997-12-16)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7002",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7002-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7002 (PAL)",
+      "variation": null,
+      "variation_details": "SCPH-7002 | 4.1 (1997-12-16)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7003",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7003-asia",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7003 (ASIA)",
+      "variation": null,
+      "variation_details": "SCPH-7003 | 3.0 (1996-11-18)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7500",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7500-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7500 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-7500 | 4.1 (1997-12-16) | August 1998 - May 1999 | Original (grey) | Rev. C | PU-22, PU-18 (early August 1998) | rowspan=\"4\" | rowspan=\"4\" colspan=\"2\" | Major manufacturing cost reductions took place from this model onwards. The CD drive now used a metal beam type instead of plastic, fixing FMV"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7501",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7501-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7501 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7502",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7502-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7502 (PAL)",
+      "variation": null,
+      "variation_details": "SCPH-7502 | 4.1 (1997-12-16)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-7503",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph7503-asia",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-7503 (ASIA)",
+      "variation": null,
+      "variation_details": "SCPH-7503 | 4.1 (1997-12-16)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-9000",
+        "platform": "PlayStation",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph9000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "PlayStation SCPH-9000 (JP)",
+      "variation": null,
+      "variation_details": "SCPH-9000 | 4.0 (1997-08-18) | May 1999 - September 2000 | Original (grey) | Rev. C | PU-23, PU-22 (May 1999) | rowspan=\"4\" colspan=\"2\" | rowspan=\"4\" | Parallel port removed. Motherboard PCB reduced in size. Some earlier 900x units use the PU-22 motherboard (as found on models made on or before May "
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Sony",
+        "model_number": "SCPH-9001",
+        "platform": "PlayStation",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph9001-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "PlayStation SCPH-9001 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Playstation_Comparison_%28SCPH-1002_and_SCPH-9002%29.jpg/960px-Playstation_Comparison_%28SCPH-1002_and_SCPH-9002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-9002",
+        "platform": "PlayStation",
+        "regions": [
+          "PAL"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph9002-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Playstation Comparison (SCPH-1002 and SCPH-9002).jpg (Public domain, Niklas Sobieski Larsson)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Playstation_Comparison_%28SCPH-1002_and_SCPH-9002%29.jpg/960px-Playstation_Comparison_%28SCPH-1002_and_SCPH-9002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-9002 (PAL)",
+      "variation": null,
+      "variation_details": "SCPH-9002 | 4.1 (1997-12-16)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "SCPH-9003",
+        "platform": "PlayStation",
+        "regions": [
+          "ASIA"
+        ],
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "wikipedia_article": "PlayStation models",
+        "wikipedia_section": "Comparison of models"
+      },
+      "developer": null,
+      "external_id": "hw:psx:playstation-scph9003-asia",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Camera Mk2 on TV.jpg (CC0, GeorgeM2011)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PlayStation_Camera_Mk2_on_TV.jpg/960px-PlayStation_Camera_Mk2_on_TV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Dualshock 4 Triangle Button.png (CC0, Robke22 Kirby)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PlayStation_Dualshock_4_Triangle_Button.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "ASIA",
+      "related_items_group": "ebd82718-9eca-54e3-8cdb-d2812021a1fc",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "PlayStation SCPH-9003 (ASIA)",
+      "variation": null,
+      "variation_details": "SCPH-9003 | 4.1 (1997-12-16)"
+    }
+  ],
+  "schema_version": "1.0"
+}

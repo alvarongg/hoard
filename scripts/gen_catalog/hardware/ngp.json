@@ -1,0 +1,11 @@
+{"ref": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color", "manufacturer": "SNK",
+ "rows": [
+  {"model": "Neo Geo Pocket", "r": "JP", "y": 1998, "d": "1998-10-28", "ed": "Monochrome"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Anthracite"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Blue"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Clear"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Ocean Blue"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Platinum Silver"},
+  {"model": "Neo Geo Pocket Color", "r": "NA", "y": 1999, "col": "Stone Blue"},
+  {"model": "Neo Geo Pocket Color", "r": "JP", "y": 1999, "d": "1999-03-16"}
+ ]}

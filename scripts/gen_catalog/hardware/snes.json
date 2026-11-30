@@ -1,0 +1,19 @@
+{"ref": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System", "manufacturer": "Nintendo",
+ "rows": [
+  {"model": "Super Famicom", "c": "SHVC-001", "r": "JP", "col": "Gray", "y": 1990, "d": "1990-11-21"},
+  {"model": "Super Famicom Jr.", "c": "SHVC-101", "r": "JP", "col": "Gray", "y": 1998, "note": "Compact redesign"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNS-001", "r": "NA", "col": "Gray", "y": 1991, "d": "1991-08-23", "b": "Control Set"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNS-001", "r": "NA", "col": "Gray", "y": 1991, "b": "Super Set (Super Mario World)"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNS-001", "r": "NA", "col": "Gray", "y": 1993, "b": "Super Mario All-Stars Set"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNS-001", "r": "NA", "col": "Gray", "y": 1994, "b": "Donkey Kong Country Set"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNS-001", "r": "NA", "col": "Gray", "y": 1995, "b": "Killer Instinct Bundle"},
+  {"model": "Super Nintendo Entertainment System", "c": "SNSP-001", "r": "PAL", "col": "Gray", "y": 1992},
+  {"model": "Super Nintendo Entertainment System Mini", "c": "SNS-101", "r": "NA", "col": "Gray", "y": 1997, "ed": "Model 2 (SNS-101)"},
+  {"model": "Super Nintendo Entertainment System Mini", "c": "SNSP-101", "r": "PAL", "col": "Gray", "y": 1997, "ed": "Model 2 (SNSP-101)"},
+  {"model": "Sharp Super Famicom Naizou TV", "c": "SF1", "r": "JP", "y": 1990, "mf": "Sharp", "note": "Sharp TV with built-in Super Famicom"},
+  {"model": "Satellaview", "r": "JP", "y": 1995, "note": "Satellite modem for Super Famicom (St.GIGA); also covers hw-satellaview"},
+  {"model": "Sufami Turbo", "r": "JP", "y": 1996, "mf": "Bandai", "note": "Cartridge adapter; also covers hw-sufami"},
+  {"model": "Super NES Classic Edition", "c": "CLV-202", "r": "NA/PAL", "y": 2017, "d": "2017-09-29"},
+  {"model": "Nintendo Classic Mini: Super Famicom", "c": "CLV-301", "r": "JP", "y": 2017, "d": "2017-10-05"},
+  {"model": "Nintendo Classic Mini: Super Famicom", "c": "CLV-301", "r": "JP", "y": 2017, "ed": "Weekly Shonen Jump 50th Anniversary"}
+ ]}

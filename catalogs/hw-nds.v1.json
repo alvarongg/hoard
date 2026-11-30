@@ -1,0 +1,603 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo DS: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-nds",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo DS (hardware)",
+    "platform": "Nintendo DS",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-nds",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo DS"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Candy Pink",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-napal-candypink",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Candy Pink (NA/PAL)",
+      "variation": "Candy Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Electric Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-napal-electricblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Electric Blue (NA/PAL)",
+      "variation": "Electric Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Graphite Black",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-napal-graphiteblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Graphite Black (NA/PAL)",
+      "variation": "Graphite Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Titanium",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-jp-titanium",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": "2004-12-02",
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Titanium (JP)",
+      "variation": "Titanium",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Titanium",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-na-titanium",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": "2004-11-21",
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Titanium (NA)",
+      "variation": "Titanium",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Titanium",
+        "manufacturer": "Nintendo",
+        "model_number": "NTR-001",
+        "platform": "Nintendo DS",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendods-ntr001-pal-titanium",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
+      "release_date": "2005-03-11",
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Nintendo DS NTR-001 Titanium (PAL)",
+      "variation": "Titanium",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Coral Pink",
+        "manufacturer": "Nintendo",
+        "model_number": "USG-001",
+        "platform": "Nintendo DS Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodslite-usg001-world-coralpink",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
+      "release_date": null,
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "Nintendo DS Lite USG-001 Coral Pink (WORLD)",
+      "variation": "Coral Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Metallic Red",
+        "manufacturer": "Nintendo",
+        "model_number": "USG-001",
+        "platform": "Nintendo DS Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodslite-usg001-world-metallicred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
+      "release_date": null,
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "Nintendo DS Lite USG-001 Metallic Red (WORLD)",
+      "variation": "Metallic Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Onyx Black",
+        "manufacturer": "Nintendo",
+        "model_number": "USG-001",
+        "platform": "Nintendo DS Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodslite-usg001-world-onyxblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
+      "release_date": null,
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "Nintendo DS Lite USG-001 Onyx Black (WORLD)",
+      "variation": "Onyx Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nintendo_DS_Lite_Polar_White_%284737664037%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "color": "Polar White",
+        "manufacturer": "Nintendo",
+        "model_number": "USG-001",
+        "platform": "Nintendo DS Lite",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodslite-usg001-world-polarwhite",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo DS Lite Polar White (4737664037).png (CC BY 2.0, Irfan Johanda)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nintendo_DS_Lite_Polar_White_%284737664037%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
+      "release_date": null,
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "Nintendo DS Lite USG-001 Polar White (WORLD)",
+      "variation": "Polar White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Matte Black",
+        "manufacturer": "Nintendo",
+        "model_number": "TWL-001",
+        "platform": "Nintendo DSi",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsi-twl001-world-matteblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "Nintendo DSi TWL-001 Matte Black (WORLD)",
+      "variation": "Matte Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Matte White",
+        "manufacturer": "Nintendo",
+        "model_number": "TWL-001",
+        "platform": "Nintendo DSi",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsi-twl001-world-mattewhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "Nintendo DSi TWL-001 Matte White (WORLD)",
+      "variation": "Matte White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Metallic Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "TWL-001",
+        "platform": "Nintendo DSi",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2008,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsi-twl001-world-metallicblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
+      "release_date": null,
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "Nintendo DSi TWL-001 Metallic Blue (WORLD)",
+      "variation": "Metallic Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg/960px-Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Bronze",
+        "manufacturer": "Nintendo",
+        "model_number": "UTL-001",
+        "platform": "Nintendo DSi XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsixl-utl001-world-bronze",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo DSi XL (black-bronze, European PAL model) - front view (open).jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg/960px-Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo DSi XL (black-bronze, European PAL model) - rear view (closed).jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg/960px-Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
+      "release_date": null,
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "Nintendo DSi XL UTL-001 Bronze (WORLD)",
+      "variation": "Bronze",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Burgundy",
+        "manufacturer": "Nintendo",
+        "model_number": "UTL-001",
+        "platform": "Nintendo DSi XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsixl-utl001-world-burgundy",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
+      "release_date": null,
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "Nintendo DSi XL UTL-001 Burgundy (WORLD)",
+      "variation": "Burgundy",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Wine Red",
+        "manufacturer": "Nintendo",
+        "model_number": "UTL-001",
+        "platform": "Nintendo DSi XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      "developer": null,
+      "external_id": "hw:nds:nintendodsixl-utl001-world-winered",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
+      "release_date": null,
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "Nintendo DSi XL UTL-001 Wine Red (WORLD)",
+      "variation": "Wine Red",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

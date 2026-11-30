@@ -1,0 +1,1418 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Game Boy Advance: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-gba",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Game Boy Advance (hardware)",
+    "platform": "Nintendo Game Boy Advance",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-gba",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Game Boy Advance"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Arctic",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-arctic",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Arctic (JP)",
+      "variation": "Arctic",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Arctic",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-arctic",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Arctic (NA)",
+      "variation": "Arctic",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Arctic",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-arctic",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Arctic (PAL)",
+      "variation": "Arctic",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nintendo-Game-Boy-Advance-Black-FL.jpg/960px-Nintendo-Game-Boy-Advance-Black-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Black (JP)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nintendo-Game-Boy-Advance-Black-FL.jpg/960px-Nintendo-Game-Boy-Advance-Black-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Black (NA)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nintendo-Game-Boy-Advance-Black-FL.png/960px-Nintendo-Game-Boy-Advance-Black-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo-Game-Boy-Advance-Black-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nintendo-Game-Boy-Advance-Black-FL.jpg/960px-Nintendo-Game-Boy-Advance-Black-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Fuchsia",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-fuchsia",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Fuchsia (JP)",
+      "variation": "Fuchsia",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Fuchsia",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-fuchsia",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Fuchsia (NA)",
+      "variation": "Fuchsia",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Fuchsia",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-fuchsia",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Fuchsia (PAL)",
+      "variation": "Fuchsia",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Glacier",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-glacier",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Glacier (JP)",
+      "variation": "Glacier",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Glacier",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-glacier",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Glacier (NA)",
+      "variation": "Glacier",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Glacier",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-glacier",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Glacier (PAL)",
+      "variation": "Glacier",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Indigo (JP)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Indigo (NA)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Indigo (PAL)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Orange",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-jp-orange",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Orange (JP)",
+      "variation": "Orange",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Orange",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-na-orange",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Orange (NA)",
+      "variation": "Orange",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Orange",
+        "manufacturer": "Nintendo",
+        "model_number": "AGB-001",
+        "platform": "Game Boy Advance",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvance-agb001-pal-orange",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "3a399110-259d-50d1-b606-ad89fe53d6bf",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance AGB-001 Orange (PAL)",
+      "variation": "Orange",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Cobalt Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-cobaltblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Cobalt Blue (WORLD)",
+      "variation": "Cobalt Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Flame",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-flame",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Flame (WORLD)",
+      "variation": "Flame",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Graphite",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-graphite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Graphite (WORLD)",
+      "variation": "Graphite",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "NES Classic Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-na-nesclassicedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Game Boy Advance SP.png (CC0, TylerMascola)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Advance-SP-Mk1-Blue.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Game-Boy-Advance-SP-Mk1-Blue.jpg/960px-Game-Boy-Advance-SP-Mk1-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 NES Classic Edition (NA)",
+      "variation": "NES Classic Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Game_Boy_Advance_SP_-_onyx_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "color": "Onyx Black",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-onyxblack",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game Boy Advance SP - onyx black.jpg (CC BY-SA 3.0, Pippi)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Game_Boy_Advance_SP_-_onyx_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Onyx Black (WORLD)",
+      "variation": "Onyx Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl Pink",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-pearlpink",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Pearl Pink (WORLD)",
+      "variation": "Pearl Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Platinum Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-world-platinumsilver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Platinum Silver (WORLD)",
+      "variation": "Platinum Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "The Legend of Zelda Limited Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-na-thelegendofzeldalimitededition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Game Boy Advance SP.png (CC0, TylerMascola)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Advance-SP-Mk1-Blue.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Game-Boy-Advance-SP-Mk1-Blue.jpg/960px-Game-Boy-Advance-SP-Mk1-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 The Legend of Zelda Limited Edition (NA)",
+      "variation": "The Legend of Zelda Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Tribal Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-001",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags001-na-tribaledition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Game Boy Advance SP.png (CC0, TylerMascola)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nintendo_Game_Boy_Advance_SP.png/960px-Nintendo_Game_Boy_Advance_SP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Advance-SP-Mk1-Blue.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Game-Boy-Advance-SP-Mk1-Blue.jpg/960px-Game-Boy-Advance-SP-Mk1-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-001 Tribal Edition (NA)",
+      "variation": "Tribal Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Cobalt Blue",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-cobaltblue-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Cobalt Blue Backlit (AGS-101) (WORLD)",
+      "variation": "Cobalt Blue Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Flame",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-flame-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Flame Backlit (AGS-101) (WORLD)",
+      "variation": "Flame Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Graphite",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-graphite-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Graphite Backlit (AGS-101) (WORLD)",
+      "variation": "Graphite Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Game_Boy_Advance_SP_-_onyx_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "color": "Onyx Black",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-onyxblack-backlitags101",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game Boy Advance SP - onyx black.jpg (CC BY-SA 3.0, Pippi)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Game_Boy_Advance_SP_-_onyx_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Onyx Black Backlit (AGS-101) (WORLD)",
+      "variation": "Onyx Black Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl Blue",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-pearlblue-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Pearl Blue Backlit (AGS-101) (WORLD)",
+      "variation": "Pearl Blue Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl Pink",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-pearlpink-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Pearl Pink Backlit (AGS-101) (WORLD)",
+      "variation": "Pearl Pink Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Platinum Silver",
+        "edition": "Backlit (AGS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "AGS-101",
+        "platform": "Game Boy Advance SP",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "wikipedia_article": "Game Boy Advance",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboyadvancesp-ags101-world-platinumsilver-backlitags101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Advance SP AGS-101 Platinum Silver Backlit (AGS-101) (WORLD)",
+      "variation": "Platinum Silver Backlit (AGS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Game-Boy-Micro.jpg/960px-Game-Boy-Micro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "20th Anniversary Edition (Famicom)",
+        "manufacturer": "Nintendo",
+        "model_number": "OXY-001",
+        "platform": "Game Boy Micro",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboymicro-oxy001-na-20thanniversaryeditionfamicom",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Micro.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Game-Boy-Micro.jpg/960px-Game-Boy-Micro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Hot pink GameBoy Micro (6961637426).jpg (CC BY-SA 2.0, Bryan Ochalla from Seattle, WA, USA)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hot_pink_GameBoy_Micro_%286961637426%29.jpg/960px-Hot_pink_GameBoy_Micro_%286961637426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro OXY-001 20th Anniversary Edition (Famicom) (NA)",
+      "variation": "20th Anniversary Edition (Famicom)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Game_boy_micro_all_black.JPG/960px-Game_boy_micro_all_black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "OXY-001",
+        "platform": "Game Boy Micro",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboymicro-oxy001-world-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game boy micro all black.JPG (CC BY-SA 3.0, Seizethegray at English Wikipedia)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Game_boy_micro_all_black.JPG/960px-Game_boy_micro_all_black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro OXY-001 Black (WORLD)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "OXY-001",
+        "platform": "Game Boy Micro",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboymicro-oxy001-world-blue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro OXY-001 Blue (WORLD)",
+      "variation": "Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hot_pink_GameBoy_Micro_%286961637426%29.jpg/960px-Hot_pink_GameBoy_Micro_%286961637426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Pink",
+        "manufacturer": "Nintendo",
+        "model_number": "OXY-001",
+        "platform": "Game Boy Micro",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboymicro-oxy001-world-pink",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Hot pink GameBoy Micro (6961637426).jpg (CC BY-SA 2.0, Bryan Ochalla from Seattle, WA, USA)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hot_pink_GameBoy_Micro_%286961637426%29.jpg/960px-Hot_pink_GameBoy_Micro_%286961637426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:More of my hot pink GameBoy Micro (6961637352).jpg (CC BY-SA 2.0, Bryan Ochalla from Seattle, WA, USA)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/More_of_my_hot_pink_GameBoy_Micro_%286961637352%29.jpg/960px-More_of_my_hot_pink_GameBoy_Micro_%286961637352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro OXY-001 Pink (WORLD)",
+      "variation": "Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "OXY-001",
+        "platform": "Game Boy Micro",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      "developer": null,
+      "external_id": "hw:gba:gameboymicro-oxy001-world-silver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro OXY-001 Silver (WORLD)",
+      "variation": "Silver",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

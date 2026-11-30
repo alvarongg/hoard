@@ -1,0 +1,23 @@
+{"ref": "https://en.wikipedia.org/wiki/PlayStation_2_models", "manufacturer": "Sony",
+ "rows": [
+  {"model": "PlayStation 2", "c": "SCPH-10000", "r": "JP", "y": 2000, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-15000", "r": "JP", "y": 2000, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-18000", "r": "JP", "y": 2001, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-30001", "r": "NA", "y": 2000, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-30004", "r": "PAL", "y": 2000, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-39001", "r": "NA", "y": 2002, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-39004", "r": "PAL", "y": 2002, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-50001", "r": "NA", "y": 2003, "col": "Black"},
+  {"model": "PlayStation 2", "c": "SCPH-50004", "r": "PAL", "y": 2003, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-70000", "r": "JP", "y": 2004, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-70001", "r": "NA", "y": 2004, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-70004", "r": "PAL", "y": 2004, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-90001", "r": "NA", "y": 2008, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-90002", "r": "PAL", "y": 2008, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-90006", "r": "ASIA", "y": 2008, "col": "Black"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-70000", "r": "JP", "y": 2004, "col": "Ceramic White"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-70000", "r": "JP", "y": 2004, "col": "Satin Silver"},
+  {"model": "PlayStation 2 Slim", "c": "SCPH-90001", "r": "NA", "y": 2008, "col": "Silver"},
+  {"model": "PSX", "c": "DESR-5000", "r": "JP", "y": 2003, "d": "2003-12-13", "mf": "Sony", "note": "PS2 + DVD recorder (160 GB)"},
+  {"model": "PSX", "c": "DESR-7000", "r": "JP", "y": 2003, "note": "PS2 + DVD recorder (250 GB)"}
+ ]}

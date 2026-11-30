@@ -1,0 +1,23 @@
+{"ref": "https://en.wikipedia.org/wiki/PlayStation_Portable", "manufacturer": "Sony",
+ "rows": [
+  {"model": "PlayStation Portable", "c": "PSP-1000", "r": "JP", "y": 2004, "d": "2004-12-12", "col": "Piano Black"},
+  {"model": "PlayStation Portable", "c": "PSP-1001", "r": "NA", "y": 2005, "d": "2005-03-24", "col": "Piano Black"},
+  {"model": "PlayStation Portable", "c": "PSP-1004", "r": "PAL", "y": 2005, "d": "2005-09-01", "col": "Piano Black"},
+  {"model": "PlayStation Portable", "c": "PSP-1000", "r": "JP", "y": 2005, "col": "Ceramic White"},
+  {"model": "PlayStation Portable Slim & Lite", "c": "PSP-2000", "r": "WORLD", "y": 2007, "col": "Piano Black"},
+  {"model": "PlayStation Portable Slim & Lite", "c": "PSP-2000", "r": "WORLD", "y": 2007, "col": "Ceramic White"},
+  {"model": "PlayStation Portable Slim & Lite", "c": "PSP-2000", "r": "WORLD", "y": 2007, "col": "Ice Silver"},
+  {"model": "PlayStation Portable Slim & Lite", "c": "PSP-2000", "r": "NA", "y": 2007, "col": "Black", "ed": "Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Piano Black"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Pearl White"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Mystic Silver"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Radiant Red"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Vibrant Blue"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Spirited Green"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Blossom Pink"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Turquoise Green"},
+  {"model": "PlayStation Portable Brite", "c": "PSP-3000", "r": "WORLD", "y": 2008, "col": "Lilac Purple"},
+  {"model": "PSP Go", "c": "PSP-N1000", "r": "WORLD", "y": 2009, "d": "2009-10-01", "col": "Piano Black"},
+  {"model": "PSP Go", "c": "PSP-N1000", "r": "WORLD", "y": 2009, "col": "Pearl White"},
+  {"model": "PSP Street", "c": "PSP-E1000", "r": "PAL", "y": 2011, "col": "Black"}
+ ]}

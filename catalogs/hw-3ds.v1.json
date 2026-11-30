@@ -1,0 +1,937 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo 3DS: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-3ds",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo 3DS (hardware)",
+    "platform": "Nintendo 3DS",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-3ds",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo 3DS"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black/Turquoise",
+        "manufacturer": "Nintendo",
+        "model_number": "JAN-001",
+        "platform": "New Nintendo 2DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-blackturquoise",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "New Nintendo 2DS XL JAN-001 Black/Turquoise (WORLD)",
+      "variation": "Black/Turquoise",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pink/White",
+        "manufacturer": "Nintendo",
+        "model_number": "JAN-001",
+        "platform": "New Nintendo 2DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-pinkwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "New Nintendo 2DS XL JAN-001 Pink/White (WORLD)",
+      "variation": "Pink/White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White/Orange",
+        "manufacturer": "Nintendo",
+        "model_number": "JAN-001",
+        "platform": "New Nintendo 2DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-whiteorange",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "New Nintendo 2DS XL JAN-001 White/Orange (WORLD)",
+      "variation": "White/Orange",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/New_Nintendo_3DS_black.jpeg/960px-New_Nintendo_3DS_black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "KTR-001",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3ds-ktr001-world-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS black.jpeg (CC BY-SA 4.0, Dexter0101)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/New_Nintendo_3DS_black.jpeg/960px-New_Nintendo_3DS_black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "829de35d-006a-5951-a95e-fd712941d240",
+      "release_date": null,
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "New Nintendo 3DS KTR-001 Black (WORLD)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Nintendo",
+        "model_number": "KTR-001",
+        "platform": "New Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3ds-ktr001-world-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "829de35d-006a-5951-a95e-fd712941d240",
+      "release_date": null,
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "New Nintendo 3DS KTR-001 White (WORLD)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "RED-001",
+        "platform": "New Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3dsxl-red001-world-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
+      "release_date": null,
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "New Nintendo 3DS XL RED-001 Black (WORLD)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Metallic Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "RED-001",
+        "platform": "New Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3dsxl-red001-world-metallicblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
+      "release_date": null,
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "New Nintendo 3DS XL RED-001 Metallic Blue (WORLD)",
+      "variation": "Metallic Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "edition": "Samus Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "RED-001",
+        "platform": "New Nintendo 3DS XL",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2015,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3dsxl-red001-na-samusedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS XL - bottom.jpg (CC BY 2.0, Antoine Turmel)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/New_Nintendo_3DS_XL_-_bottom.jpg/960px-New_Nintendo_3DS_XL_-_bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
+      "release_date": null,
+      "release_year": 2015,
+      "subtitle": null,
+      "title": "New Nintendo 3DS XL RED-001 Samus Edition (NA)",
+      "variation": "Samus Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "edition": "The Legend of Majora's Mask Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "RED-001",
+        "platform": "New Nintendo 3DS XL",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2015,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:newnintendo3dsxl-red001-na-thelegendofmajorasmaskedition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:New Nintendo 3DS XL - bottom.jpg (CC BY 2.0, Antoine Turmel)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/New_Nintendo_3DS_XL_-_bottom.jpg/960px-New_Nintendo_3DS_XL_-_bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
+      "release_date": null,
+      "release_year": 2015,
+      "subtitle": null,
+      "title": "New Nintendo 3DS XL RED-001 The Legend of Majora's Mask Edition (NA)",
+      "variation": "The Legend of Majora's Mask Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black/Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "FTR-001",
+        "platform": "Nintendo 2DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Nintendo 2DS FTR-001 Black/Blue (NA/PAL)",
+      "variation": "Black/Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black/Red",
+        "manufacturer": "Nintendo",
+        "model_number": "FTR-001",
+        "platform": "Nintendo 2DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Nintendo 2DS FTR-001 Black/Red (NA/PAL)",
+      "variation": "Black/Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Transparent Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "FTR-001",
+        "platform": "Nintendo 2DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Nintendo 2DS FTR-001 Transparent Blue (NA/PAL)",
+      "variation": "Transparent Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Transparent Red",
+        "manufacturer": "Nintendo",
+        "model_number": "FTR-001",
+        "platform": "Nintendo 2DS",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Nintendo 2DS FTR-001 Transparent Red (NA/PAL)",
+      "variation": "Transparent Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nintendo_3DS_Aqua_Blue_open.png/960px-Nintendo_3DS_Aqua_Blue_open.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Aqua Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-aquablue",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo 3DS Aqua Blue open.png (CC BY-SA 3.0, Green Yoshi)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nintendo_3DS_Aqua_Blue_open.png/960px-Nintendo_3DS_Aqua_Blue_open.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Aqua Blue (WORLD)",
+      "variation": "Aqua Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Cobalt Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-cobaltblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Cobalt Blue (WORLD)",
+      "variation": "Cobalt Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg/960px-Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Cosmo Black",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-cosmoblack",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo 3DS Cosmo Black bottom 20110605.jpg (CC BY-SA 2.0, Cheng-en Cheng)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg/960px-Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo 3DS Cosmo Black top 20110605.jpg (CC BY-SA 2.0, Cheng-en Cheng)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nintendo_3DS_Cosmo_Black_top_20110605.jpg/960px-Nintendo_3DS_Cosmo_Black_top_20110605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Cosmo Black (WORLD)",
+      "variation": "Cosmo Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Flame Red",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-flamered",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Flame Red (WORLD)",
+      "variation": "Flame Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Misty Pink",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-mistypink",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Misty Pink (WORLD)",
+      "variation": "Misty Pink",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl White",
+        "manufacturer": "Nintendo",
+        "model_number": "CTR-001",
+        "platform": "Nintendo 3DS",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3ds-ctr001-world-pearlwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "Nintendo 3DS CTR-001 Pearl White (WORLD)",
+      "variation": "Pearl White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue/Black",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-world-blueblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 Blue/Black (WORLD)",
+      "variation": "Blue/Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "New Super Mario Bros. 2 Limited Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-na-newsupermariobros2limitededition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-XL-angled.png/960px-Nintendo-3DS-XL-angled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 New Super Mario Bros. 2 Limited Edition (NA)",
+      "variation": "New Super Mario Bros. 2 Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pink/White",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-world-pinkwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 Pink/White (WORLD)",
+      "variation": "Pink/White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red/Black",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-world-redblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 Red/Black (WORLD)",
+      "variation": "Red/Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nintendo_3DS_XL_Silver_%2B_Black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "color": "Silver/Black",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-world-silverblack",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo 3DS XL Silver + Black.jpeg (CC BY-SA 3.0, Arkhandar)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nintendo_3DS_XL_Silver_%2B_Black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 Silver/Black (WORLD)",
+      "variation": "Silver/Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "The Legend of Zelda: A Link Between Worlds Limited Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "SPR-001",
+        "platform": "Nintendo 3DS XL",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      "developer": null,
+      "external_id": "hw:3ds:nintendo3dsxl-spr001-napal-thelegendofzeldaalinkbetweenworldslimitededition",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-XL-angled.png/960px-Nintendo-3DS-XL-angled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Nintendo 3DS XL SPR-001 The Legend of Zelda: A Link Between Worlds Limited Edition (NA/PAL)",
+      "variation": "The Legend of Zelda: A Link Between Worlds Limited Edition",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

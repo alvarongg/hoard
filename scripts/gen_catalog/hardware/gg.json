@@ -1,0 +1,14 @@
+{"ref": "https://en.wikipedia.org/wiki/Game_Gear", "manufacturer": "Sega",
+ "rows": [
+  {"model": "Game Gear", "c": "HGG-3210", "r": "JP", "y": 1990, "d": "1990-10-06", "col": "Black"},
+  {"model": "Game Gear", "c": "HGG-3210", "r": "NA", "y": 1991, "col": "Black"},
+  {"model": "Game Gear", "c": "HGG-3210", "r": "PAL", "y": 1991, "col": "Black"},
+  {"model": "Game Gear", "c": "HGG-3210", "r": "WORLD", "y": 1992, "col": "Blue"},
+  {"model": "Game Gear", "c": "HGG-3210", "r": "WORLD", "y": 1992, "col": "Red"},
+  {"model": "Game Gear", "c": "HGG-3210", "r": "WORLD", "y": 1992, "col": "Yellow"},
+  {"model": "Game Gear", "r": "NA", "y": 1996, "col": "Black", "ed": "Majesco Game Gear", "mf": "Majesco"},
+  {"model": "Game Gear Micro", "r": "JP", "y": 2020, "d": "2020-10-06", "col": "Black", "note": "Dedicated console, 4 colours"},
+  {"model": "Game Gear Micro", "r": "JP", "y": 2020, "d": "2020-10-06", "col": "Blue", "note": "Dedicated console, 4 colours"},
+  {"model": "Game Gear Micro", "r": "JP", "y": 2020, "d": "2020-10-06", "col": "Red", "note": "Dedicated console, 4 colours"},
+  {"model": "Game Gear Micro", "r": "JP", "y": 2020, "d": "2020-10-06", "col": "Yellow", "note": "Dedicated console, 4 colours"}
+ ]}

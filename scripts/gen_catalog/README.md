@@ -62,3 +62,42 @@ omiten salvo `--keep-imageless`, y quedan en `.cache/<sistema>.report.txt`.
 
 Para agregar otra consola No-Intro, sumá una entrada a `NOINTRO_SYSTEMS` en `build.py`
 con el nombre del DAT y del repo de thumbnails.
+
+## Catálogos de hardware (`hw-*`)
+
+Un catálogo por plataforma con todas las consolas/portátiles y sus variantes
+(modelo, región, color, edición especial, bundle). `kind: console`, id `hw-<plataforma>`,
+misma `target_sub_category` que los juegos de la plataforma. Los modelos de una
+misma familia comparten `related_items_group` (UUID5 de `hw:<plataforma>:<modelo>`).
+
+```bash
+python3 -m scripts.gen_catalog.hardware --system all          # los 28 catálogos
+python3 -m scripts.gen_catalog.hardware --system hw-gameboy   # uno solo
+python3 -m scripts.gen_catalog.hardware --system all --no-images
+```
+
+Solo depende de `build.py` por `_dump` y `_update_manifest`. Las respuestas de la API se cachean en
+`scripts/gen_catalog/.cache/wiki/` (ignorado por git); sin red se regenera desde la caché.
+
+Fuentes, por prioridad de ítem:
+
+1. **Curado** `scripts/gen_catalog/hardware/<id>.json` (`source: curated`). Filas
+   `{"model", "c" (n.º de modelo o null), "r" (región), "col", "ed", "b" (bundle), "y" (año),
+   "d" (fecha completa), "mf", "note", "ref"}`; `ref` por archivo (o por fila). Solo productos
+   de retail reales; sin n.º de modelo seguro se deja `c` ausente. Los catálogos agrupan además los
+   complementos que no tienen id propio (`hw-nes` incluye Disk System, `hw-n64` el 64DD, `hw-genesis`
+   Mega-CD/32X, `hw-snes` Satellaview/Sufami Turbo, `hw-neogeo` Neo Geo CD).
+2. **Wikipedia** (`en.wikipedia.org`, API `action=parse&prop=wikitext`, UA propio, ≤1 req/s, `maxlag=5`,
+   backoff): tablas de modelos, viñetas en secciones de modelos/colores/ediciones y menciones de códigos
+   de modelo de los artículos de `PLATFORMS[<id>]["articles"]`. Un ítem de Wikipedia solo se crea para
+   un código no cubierto por el curado; si el curado ya lo tiene, se marca `wikipedia_verified`.
+3. **Imágenes**: solo Wikimedia Commons (licencias libres; licencia y autor en `images[].source`).
+   Una imagen se asocia si el título del archivo contiene el n.º de modelo (o el nombre del modelo y el
+   color) y no es logo/mando/captura/etc. (`title_matches`). Los ítems pueden quedar sin imagen.
+4. **consolevariations.com**: no se hace scraping. Borrador de solicitud en
+   `hoard-specs/consolevariations-request.md`. `merge_items` + `item_key` (`model_number`+`region`+`color`)
+   permiten fusionar luego un export autorizado; filas con otro `source` suman variantes nuevas.
+
+`schema_version` se emite como `"1.0"` hasta que `CatalogImportService.SUPPORTED_VERSIONS` acepte `"2.0"`
+(`hardware.SCHEMA_VERSION`). Los campos v2 (`release_year`, `images`, `kind`, `components`) ya van incluidos
+y el importador actual los ignora.

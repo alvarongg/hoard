@@ -1,0 +1,118 @@
+{
+"ref": "https://en.wikipedia.org/wiki/Nintendo_64",
+"manufacturer": "Nintendo",
+"rows": [
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "JP",
+"col": "Gray",
+"y": 1996,
+"d": "1996-06-23"
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Gray",
+"y": 1996,
+"d": "1996-09-29"
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "PAL",
+"col": "Gray",
+"y": 1997,
+"d": "1997-03-01"
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "BR",
+"col": "Gray",
+"y": 1999,
+"note": "Gradiente distribution"
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Jungle Green",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Fire Orange",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Ice Blue",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Grape Purple",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Watermelon Red",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Smoke Black",
+"ed": "Funtastic Series",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "NA",
+"col": "Blue/Yellow",
+"ed": "Pikachu Edition",
+"y": 2000
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "JP",
+"col": "Clear Blue",
+"ed": "Clear Blue",
+"y": 1999
+},
+{
+"model": "Nintendo 64",
+"c": "NUS-001",
+"r": "JP",
+"col": "Orange",
+"ed": "Daiei Hawks",
+"y": 1999
+},
+{
+"model": "64DD",
+"c": "NUD-001",
+"r": "JP",
+"y": 1999,
+"d": "1999-12-11",
+"note": "Disk Drive peripheral (Randnet); also covers hw-n64dd"
+}
+]
+}

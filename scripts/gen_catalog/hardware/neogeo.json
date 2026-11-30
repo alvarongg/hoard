@@ -1,0 +1,13 @@
+{"ref": "https://en.wikipedia.org/wiki/Neo_Geo", "manufacturer": "SNK",
+ "rows": [
+  {"model": "Neo Geo AES", "r": "JP", "y": 1990, "d": "1990-04-26", "ed": "Rental"},
+  {"model": "Neo Geo AES", "r": "JP", "y": 1991, "ed": "Retail"},
+  {"model": "Neo Geo AES", "r": "NA", "y": 1991, "d": "1991-08-22"},
+  {"model": "Neo Geo AES", "r": "PAL", "y": 1991},
+  {"model": "Neo Geo CD", "r": "JP", "y": 1994, "d": "1994-09-09", "ed": "Front-loading"},
+  {"model": "Neo Geo CD", "r": "NA", "y": 1996, "ed": "Front-loading"},
+  {"model": "Neo Geo CD", "r": "JP", "y": 1995, "ed": "Top-loading (CD-T)"},
+  {"model": "Neo Geo CDZ", "r": "JP", "y": 1996, "d": "1996-12-20"},
+  {"model": "Neo Geo Mini", "r": "JP", "y": 2018, "d": "2018-07-24"},
+  {"model": "Neo Geo Mini", "r": "WORLD", "y": 2018, "ed": "International"}
+ ]}

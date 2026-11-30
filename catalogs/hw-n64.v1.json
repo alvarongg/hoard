@@ -1,0 +1,554 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo 64 / 64DD: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-n64",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo 64 / 64DD (hardware)",
+    "platform": "Nintendo 64 / 64DD",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-n64",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo 64"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/64DD-Attached.png/960px-64DD-Attached.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "NUD-001",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:64dd-nud001-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:64DD-Attached.png (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/64DD-Attached.png/960px-64DD-Attached.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:64DD-Bare.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/64DD-Bare.jpg/960px-64DD-Bare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "bf6e21ea-da1e-59e3-88c0-8f7f44b05ac9",
+      "release_date": "1999-12-11",
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "64DD NUD-001 (JP)",
+      "variation": null,
+      "variation_details": "Disk Drive peripheral (Randnet); also covers hw-n64dd"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue/Yellow",
+        "edition": "Pikachu Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-blueyellow-pikachuedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Blue/Yellow Pikachu Edition (NA)",
+      "variation": "Blue/Yellow Pikachu Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nintendo_64_Clear_Blue_et_sa_manette.JPG/960px-Nintendo_64_Clear_Blue_et_sa_manette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Clear Blue",
+        "edition": "Clear Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-jp-clearblue-clearblue",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo 64 Clear Blue et sa manette.JPG (CC BY-SA 3.0, Aurélien POUZAT)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nintendo_64_Clear_Blue_et_sa_manette.JPG/960px-Nintendo_64_Clear_Blue_et_sa_manette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Clear Blue Clear Blue (JP)",
+      "variation": "Clear Blue Clear Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Fire Orange",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-fireorange-funtasticseries",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Fire Orange Funtastic Series (NA)",
+      "variation": "Fire Orange Funtastic Series",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Grape Purple",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-grapepurple-funtasticseries",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Grape Purple Funtastic Series (NA)",
+      "variation": "Grape Purple Funtastic Series",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "BR"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-br-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Gray (BR)",
+      "variation": "Gray",
+      "variation_details": "Gradiente distribution"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": "1996-06-23",
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": "1996-09-29",
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": "1997-03-01",
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Ice Blue",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-iceblue-funtasticseries",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Ice Blue Funtastic Series (NA)",
+      "variation": "Ice Blue Funtastic Series",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jungle_green_Nintendo_64_%2810448842084%29.jpg/960px-Jungle_green_Nintendo_64_%2810448842084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Jungle Green",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-junglegreen-funtasticseries",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Jungle green Nintendo 64 (10448842084).jpg (CC BY 2.0, Valentin Kozin from Saint-Petersburg, Russia)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jungle_green_Nintendo_64_%2810448842084%29.jpg/960px-Jungle_green_Nintendo_64_%2810448842084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Jungle Green Funtastic Series (NA)",
+      "variation": "Jungle Green Funtastic Series",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Orange",
+        "edition": "Daiei Hawks",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-jp-orange-daieihawks",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Orange Daiei Hawks (JP)",
+      "variation": "Orange Daiei Hawks",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Smoke Black",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-smokeblack-funtasticseries",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Smoke Black Funtastic Series (NA)",
+      "variation": "Smoke Black Funtastic Series",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Watermelon Red",
+        "edition": "Funtastic Series",
+        "manufacturer": "Nintendo",
+        "model_number": "NUS-001",
+        "platform": "Nintendo 64",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      "developer": null,
+      "external_id": "hw:n64:nintendo64-nus001-na-watermelonred-funtasticseries",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Nintendo 64 NUS-001 Watermelon Red Funtastic Series (NA)",
+      "variation": "Watermelon Red Funtastic Series",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "1.0"
+}

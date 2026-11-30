@@ -1,0 +1,382 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Dreamcast: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-dreamcast",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Dreamcast (hardware)",
+    "platform": "Sega Dreamcast",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-dreamcast",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Dreamcast"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Clear",
+        "edition": "Skeleton",
+        "manufacturer": "Sega",
+        "platform": "Dreamcast",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-jp-clear-skeleton",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Dreamcast Clear Skeleton (JP)",
+      "variation": "Clear Skeleton",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sega",
+        "model_number": "HKT-3000",
+        "platform": "Dreamcast",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-hkt3000-jp-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": "1998-11-27",
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Dreamcast HKT-3000 White (JP)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sega-Dreamcast-Sports-Black-Console.jpg/960px-Sega-Dreamcast-Sports-Black-Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Sega Sports Black",
+        "manufacturer": "Sega",
+        "model_number": "HKT-3010",
+        "platform": "Dreamcast",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-hkt3010-na-black-segasportsblack",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega-Dreamcast-Sports-Black-Console.jpg (CC0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sega-Dreamcast-Sports-Black-Console.jpg/960px-Sega-Dreamcast-Sports-Black-Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Dreamcast HKT-3010 Black Sega Sports Black (NA)",
+      "variation": "Black Sega Sports Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sega",
+        "model_number": "HKT-3020",
+        "platform": "Dreamcast",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-hkt3020-pal-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": "1999-10-14",
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Dreamcast HKT-3020 White (PAL)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Tec Toy",
+        "model_number": "HKT-3030",
+        "platform": "Dreamcast",
+        "regions": [
+          "BR"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-hkt3030-br-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Tec Toy",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Dreamcast HKT-3030 White (BR)",
+      "variation": "White",
+      "variation_details": "Tec Toy Brazil"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sega",
+        "model_number": "MK-51000",
+        "platform": "Dreamcast",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-mk51000-na-white",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": "1999-09-09",
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Dreamcast MK-51000 White (NA)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pink",
+        "edition": "Hello Kitty Limited Edition",
+        "manufacturer": "Sega",
+        "platform": "Dreamcast",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcast-jp-pink-hellokittylimitededition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Dreamcast Pink Hello Kitty Limited Edition (JP)",
+      "variation": "Pink Hello Kitty Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dreamcast_DIVERS_2000_CX-1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Dreamcast Divers 2000 CX-1",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcastdivers2000cx1-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Dreamcast DIVERS 2000 CX-1 01.jpg (CC BY-SA 2.0, Chris Ainsworth from Las Vegas, USA)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dreamcast_DIVERS_2000_CX-1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c24d7bcb-8405-575a-b5bf-bfab2669e419",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Dreamcast Divers 2000 CX-1 (JP)",
+      "variation": null,
+      "variation_details": "Dreamcast built into a TV set"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Dreamcast R7",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      "developer": null,
+      "external_id": "hw:dreamcast:dreamcastr7-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0617dfd4-0dd8-507d-8cdc-8b3468984b36",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Dreamcast R7 (JP)",
+      "variation": null,
+      "variation_details": "Network console for pachinko parlours"
+    }
+  ],
+  "schema_version": "1.0"
+}
