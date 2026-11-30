@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Money } from "../ui/Money";
 import type { PriceAggregates } from "../../types/wishlist";
 
 interface PriceAggregatesPanelProps {
@@ -14,13 +15,12 @@ interface PriceAggregatesPanelProps {
 export function PriceAggregatesPanel({ aggregates, currency = "USD" }: PriceAggregatesPanelProps) {
   const { t } = useTranslation();
 
-  const formatPrice = (price: number | null) => {
-    if (price === null) return t("wishlist.aggregates.noData");
-    return new Intl.NumberFormat(undefined, {
-      style: "currency",
-      currency,
-    }).format(price);
-  };
+  const formatPrice = (price: number | null) =>
+    price === null ? (
+      t("wishlist.aggregates.noData")
+    ) : (
+      <Money amount={price} currency={currency} />
+    );
 
   return (
     <section aria-labelledby="price-aggregates-heading" className="rounded-lg border border-gray-200 bg-white p-4">
