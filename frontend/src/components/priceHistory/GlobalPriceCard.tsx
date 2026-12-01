@@ -46,7 +46,16 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
       const key = HISTORY_KEY[h.condition];
       if (!key) continue;
       const pts = groups.get(key) ?? [];
-      pts.push({ x: new Date(h.date), y: h.price });
+      pts.push({
+        x: new Date(h.date),
+        y: h.price,
+        details: [
+          `${t("priceWatch.tooltip.currency")}: USD`,
+          `${t("priceWatch.tooltip.condition")}: ${t(`globalPrice.conditions.${key}`)}`,
+          `${t("priceWatch.tooltip.source")}: PriceCharting`,
+          ...(h.previousUrl ? [t("priceWatch.tooltip.previousPage")] : []),
+        ],
+      });
       groups.set(key, pts);
     }
     return [...groups.entries()].map(([key, points]) => ({

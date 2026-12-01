@@ -1,6 +1,8 @@
 // Popup: estado, alta de watches y confirmación del alta pendiente.
 import { describeApiError } from "@/background/client";
-import type { ApiResult, PendingWatch, PingResponse, Watch, WishlistOption } from "@/types";
+import { describeWatch, originOf } from "@/shared/watchStatus";
+import type { Diagnosis } from "@/background/sw";
+import type { ApiResult, PendingWatch, PingResponse, ReadLogEntry, Watch, WishlistOption } from "@/types";
 
 const SEARCH_DEBOUNCE_MS = 250;
 const INTERVAL_OPTIONS: [number, string][] = [[60, "Cada hora"], [180, "Cada 3 h"], [360, "Cada 6 h"], [720, "Cada 12 h"], [1440, "Cada día"]];
@@ -112,12 +114,74 @@ async function renderPending(): Promise<void> {
   box.append(h, iv, cur, save, drop);
 }
 
-function describeLast(w: Watch): string {
-  if (w.last_status === "error" || (w.last_error && w.last_status !== "ok")) return `Error: ${w.last_error ?? "desconocido"}`;
-  if (!w.last_checked_at) return "Sin revisar todavía";
-  const price = w.last_price ? `${w.last_price} ${w.last_currency ?? ""}`.trim() : "sin precio";
-  const stock = w.last_in_stock === null ? "" : w.last_in_stock ? " · en stock" : " · sin stock";
-  return `${price}${stock} · ${new Date(w.last_checked_at).toLocaleString("es-AR")}`;
+function fmtAgo(iso: string): string {
+  const mins = Math.round((Date.now() - Date.parse(iso)) / 60_000);
+  if (mins < 1) return "hace instantes";
+  return mins < 60 ? `hace ${mins} min` : `hace ${Math.round(mins / 60)} h`;
+}
+
+async function renderDiagnosis(): Promise<Diagnosis> {
+  const d = await send<Diagnosis>({ type: "diagnose" });
+  const box = $("diag");
+  const parts: string[] = [];
+  if (!d.linked) parts.push("No vinculada: no puede escanear.");
+  else if (d.apiError) parts.push(`No se puede leer la lista de watches: ${d.apiErrorText ?? "error"}`);
+  else {
+    const last = d.last;
+    parts.push(
+      last
+        ? `Último ciclo ${fmtAgo(last.at)}: ${last.skipped ? `no se revisó (${last.skipped}${last.error ? ` · ${last.error}` : ""})` : `${last.processed} revisadas, ${last.ok} ok, ${last.failed} con error${last.blocked ? `, ${last.blocked} en espera` : ""}`}`
+        : "Todavía no corrió ningún ciclo.",
+    );
+    parts.push(d.paused ? "En pausa: no escanea." : d.nextRunAt ? `Próximo ciclo: ${new Date(d.nextRunAt).toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" })}` : "Alarma no programada (se reprograma al reabrir).");
+    if (d.running) parts.push("Escaneando ahora…");
+  }
+  box.textContent = parts.join(" · ");
+  renderPermissionBar(d.missingOrigins);
+  return d;
+}
+
+function renderPermissionBar(missing: string[]): void {
+  const box = $("perm");
+  box.replaceChildren();
+  box.hidden = missing.length === 0;
+  if (!missing.length) return;
+  const text = document.createElement("div");
+  text.textContent = `Sin permiso para ${missing.length} sitio(s): ${missing.map((o) => new URL(o.replace("/*", "/")).hostname).join(", ")}. No se pueden escanear hasta permitirlos.`;
+  const allow = document.createElement("button");
+  allow.type = "button";
+  allow.className = "primary";
+  allow.textContent = "Permitir todos";
+  allow.addEventListener("click", async () => {
+    if (!(await chrome.permissions.request({ origins: missing }))) return say("Sin permiso no se puede escanear.", true);
+    await rescanOrigins(missing);
+    await renderAll();
+  });
+  box.append(text, allow);
+}
+
+/** Tras conceder un sitio, reescanear sus watches ya (no esperar al próximo vencimiento). */
+async function rescanOrigins(origins: string[]): Promise<void> {
+  const res = await send<ApiResult<Watch[]>>({ type: "watches" });
+  if (!res.ok) return;
+  for (const w of res.data.filter((x) => x.enabled && origins.includes(originOf(x.url)))) {
+    say(`Revisando ${w.domain}…`);
+    await send({ type: "checkOne", id: w.id });
+  }
+  say("Listo.");
+}
+
+async function renderActivity(): Promise<void> {
+  const ol = $("activityLog");
+  ol.replaceChildren();
+  const log = await send<ReadLogEntry[]>({ type: "log" });
+  for (const e of log.slice(0, 8)) {
+    const li = document.createElement("li");
+    li.textContent = `${fmtAgo(e.at)} · ${e.domain} · ${e.ok ? `OK ${e.price}` : `Error: ${e.error}`}`;
+    if (!e.ok) li.className = "err";
+    ol.append(li);
+  }
+  if (!log.length) ol.textContent = "Sin actividad todavía.";
 }
 
 async function renderWatches(): Promise<void> {
@@ -126,38 +190,57 @@ async function renderWatches(): Promise<void> {
   box.replaceChildren();
   if (!res.ok) return;
   for (const w of res.data.filter((x) => x.enabled)) {
+    const origin = originOf(w.url);
+    const hasPermission = await chrome.permissions.contains({ origins: [origin] });
+    const view = describeWatch(w, Date.now(), hasPermission);
     const row = document.createElement("div");
     row.className = "watch";
     const title = document.createElement("b");
     title.textContent = w.item_title;
+    const badge = document.createElement("span");
+    badge.className = `badge ${view.state}`;
+    badge.textContent = view.label;
+    title.append(badge);
     const info = document.createElement("div");
-    info.textContent = `${w.domain} — ${describeLast(w)}`;
-    if (w.last_error) info.className = "err";
+    const price = w.last_price ? `${w.last_price} ${w.last_currency ?? ""}`.trim() : "sin precio";
+    info.textContent = `${w.domain} — ${price} · ${view.lastText} · ${view.nextText}`;
     row.append(title, info);
-    const origin = `${new URL(w.url).origin}/*`;
-    if (!(await chrome.permissions.contains({ origins: [origin] }))) {
+    if (view.reason) {
+      const why = document.createElement("div");
+      why.className = "err";
+      why.textContent = view.reason;
+      row.append(why);
+    }
+    if (!hasPermission) {
       const allow = document.createElement("button");
       allow.type = "button";
       allow.textContent = "Permitir sitio";
       allow.addEventListener("click", async () => {
-        if (await chrome.permissions.request({ origins: [origin] })) await renderWatches();
-        else say("Sin permiso para ese sitio no se puede revisar.", true);
+        if (await chrome.permissions.request({ origins: [origin] })) {
+          await rescanOrigins([origin]);
+          await renderAll();
+        } else say("Sin permiso para ese sitio no se puede revisar.", true);
       });
       row.append(allow);
     }
     const now = document.createElement("button");
     now.type = "button";
-    now.textContent = "Revisar ahora";
+    now.textContent = "Escanear ahora";
     now.addEventListener("click", async () => {
       now.disabled = true;
       say(`Revisando ${w.domain}…`);
       const r = await send<{ ok: boolean; error?: string; price?: string }>({ type: "checkOne", id: w.id });
       say(r.ok ? `${w.domain}: ${r.price ?? "ok"}` : `${w.domain}: ${r.error ?? "error"}`, !r.ok);
-      await renderWatches();
+      await renderAll();
     });
     row.append(now);
     box.append(row);
   }
+  if (!box.children.length) box.textContent = "No hay páginas vigiladas todavía.";
+}
+
+async function renderAll(): Promise<void> {
+  await Promise.all([renderDiagnosis(), renderWatches(), renderActivity(), refreshStatus()]);
 }
 
 $("watch").addEventListener("click", () => void openPicker());
@@ -166,7 +249,7 @@ $("check").addEventListener("click", async () => {
   say("Revisando…");
   const r = await send<{ processed?: number; ok?: number; failed?: number; skipped?: string }>({ type: "checkNow" });
   say(r.skipped ? `No se revisó (${r.skipped}).` : `Revisadas ${r.processed}: ${r.ok} ok, ${r.failed} con error.`);
-  await renderWatches();
+  await renderAll();
 });
 $("pause").addEventListener("click", async () => {
   const paused = $("pause").getAttribute("aria-pressed") !== "true";
@@ -174,6 +257,5 @@ $("pause").addEventListener("click", async () => {
   await refreshStatus();
 });
 
-void refreshStatus();
 void renderPending();
-void renderWatches();
+void renderAll();

@@ -25,7 +25,7 @@ from api.models.maintenance import MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
 from api.models.price_history import CatalogPriceHistory
-from api.models.price_watch import PriceObservation, PriceWatch
+from api.models.price_watch import PriceDailyEntry, PriceObservation, PriceWatch
 from api.models.standard_component import StandardComponent
 from api.models.supplier import Supplier
 from api.models.transaction import ItemTransaction
@@ -66,6 +66,7 @@ __all__ = [
     "PendingCompletion",
     "PriceObservation",
     "PriceWatch",
+    "PriceDailyEntry",
     "User",
     "StandardComponent",
     "SubCategory",

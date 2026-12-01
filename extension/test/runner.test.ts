@@ -108,3 +108,35 @@ describe("runCycle", () => {
     expect(await runCycle(deps)).toMatchObject({ skipped: "api_error" });
   });
 });
+
+describe("visibilidad del ciclo", () => {
+  it("si falla la lista de watches registra el motivo en el log y lo devuelve", async () => {
+    const { deps, logs } = setup([], async () => reading(), {
+      client: { watches: async () => ({ ok: false, error: "unauthorized", status: 401, detail: "bad" }), observation: async () => ({ ok: true, data: {} }) },
+    });
+    const summary = await runCycle(deps);
+    expect(summary.skipped).toBe("api_error");
+    expect(summary.error).toContain("unauthorized (401)");
+    expect(logs[0]).toMatchObject({ domain: "(ciclo)", ok: false });
+  });
+
+  it("sin permiso del sitio informa el error al backend pero no bloquea el watch", async () => {
+    const w = makeWatch("w1");
+    const { deps, posted, state } = setup([w], async () => {
+      throw new Error("sin permiso para https://a.com/*");
+    });
+    const summary = await runCycle(deps);
+    expect(summary.failed).toBe(1);
+    expect(posted[0]?.body.error).toContain("sin permiso para");
+    expect(state.failures[w.id]).toBeUndefined();
+  });
+
+  it("cuenta los watches bloqueados por fallos repetidos", async () => {
+    const w = makeWatch("w1");
+    const { deps, state } = setup([w], async () => reading());
+    state.failures = { w1: { count: 3, until: 9_999_999_999 } };
+    const summary = await runCycle(deps);
+    expect(summary.blocked).toBe(1);
+    expect(summary.processed).toBe(0);
+  });
+});

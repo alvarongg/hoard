@@ -1,5 +1,7 @@
 import { fetchApi } from "./api";
 import type {
+  ExtensionStatus,
+  PriceDailyEntry,
   PriceObservation,
   PriceWatch,
   PriceWatchAnalysis,
@@ -31,6 +33,12 @@ export const priceWatchApi = {
 
   observations: (id: string, days = 365): Promise<PriceObservation[]> =>
     fetchApi<PriceObservation[]>(`/price-watches/${id}/observations?days=${days}`),
+
+  daily: (id: string, days = 365): Promise<PriceDailyEntry[]> =>
+    fetchApi<PriceDailyEntry[]>(`/price-watches/${id}/daily?days=${days}`),
+
+  extensionStatus: (): Promise<ExtensionStatus> =>
+    fetchApi<ExtensionStatus>("/price-watches/extension-status"),
 
   analysis: (id: string, days = 365): Promise<PriceWatchAnalysis> =>
     fetchApi<PriceWatchAnalysis>(`/price-watches/${id}/analysis?days=${days}`),

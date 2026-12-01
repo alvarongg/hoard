@@ -632,7 +632,9 @@
       "investmentVsValue": "Comparación entre lo invertido y el valor actual",
       "categoryDistribution": "Valor actual acumulado por categoría",
       "acquisitionTimeline": "Cantidad de ítems adquiridos por período"
-    }
+    },
+    "prevPoint": "Punto anterior",
+    "nextPoint": "Punto siguiente"
   },
   "accessories": {
     "title": "Accesorios",
@@ -989,7 +991,7 @@
     "dueNext": "se revisará en el próximo ciclo",
     "showHistory": "Ver historial",
     "hideHistory": "Ocultar historial",
-    "checkNow": "Revisar ahora",
+    "checkNow": "Escanear ahora",
     "pause": "Pausar",
     "resume": "Reanudar",
     "nominal": "Variación en su moneda:",
@@ -1005,6 +1007,45 @@
       "fx_driven_up": "Subió solo por el dólar",
       "fx_driven_down": "Bajó solo por el dólar",
       "mixed": "Movimiento mixto"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "Vencido",
+      "pending": "Pendiente de primer escaneo",
+      "error": "Error",
+      "paused": "Pausado"
+    },
+    "nextCheck": "Próximo escaneo: {{when}}",
+    "errorReason": "El último escaneo falló: {{reason}}",
+    "unknownError": "motivo desconocido",
+    "extensionSeen": "Última vez que se vio la extensión: {{when}} (hace {{minutes}} min).",
+    "extensionStale": "La extensión no contacta al servidor hace {{minutes}} min (última vez: {{when}}). Abrí Chrome y revisá el popup de la extensión (permisos, vínculo, pausa).",
+    "extensionNever": "La extensión nunca contactó a este servidor. Instalala y vinculala en Configuración > Extensión.",
+    "checkRequested": "Escaneo solicitado. La extensión lo toma en menos de {{minutes}} minutos.",
+    "activity": {
+      "title": "Actividad reciente",
+      "read": "Lectura guardada",
+      "failed": "Falló: {{reason}}"
+    },
+    "tooltip": {
+      "original": "Precio original",
+      "condition": "Condición",
+      "source": "Fuente",
+      "currency": "Moneda",
+      "previousPage": "Lectura de una página anterior"
+    },
+    "daily": {
+      "title": "Precio diario",
+      "day": "Día",
+      "price": "Precio",
+      "status": "Estado",
+      "statuses": {
+        "first": "Primera lectura",
+        "changed": "Cambió",
+        "unchanged": "Sin cambio",
+        "no_reading": "Sin lectura",
+        "error": "Error"
+      }
     }
   },
   "catalogUx": {

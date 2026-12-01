@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
-import { usePriceWatchDetail, usePriceWatches } from "../../hooks/usePriceWatches";
+import { useExtensionStatus, usePriceWatchDetail, usePriceWatches } from "../../hooks/usePriceWatches";
 import { Money } from "../ui/Money";
 import { MarketplaceLink } from "../ui/MarketplaceTag";
 import { Badge } from "../ui/shadcn/badge";
@@ -9,17 +9,64 @@ import { Button } from "../ui/shadcn/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ui/shadcn/card";
 import { pctChange } from "../../lib/money";
 import { PriceWatchChart } from "./PriceWatchChart";
+import { PriceWatchDaily } from "./PriceWatchDaily";
 import { VerdictBadge } from "./VerdictBadge";
-import type { PriceWatch } from "../../types/priceWatch";
+import type { PriceObservation, PriceWatch } from "../../types/priceWatch";
 
 function pct(value: number | null | undefined): string {
   if (value == null) return "—";
   return `${value >= 0 ? "+" : ""}${value.toFixed(1)}%`;
 }
 
+const STATE_VARIANT = {
+  ok: "success",
+  due: "secondary",
+  pending: "outline",
+  error: "destructive",
+  paused: "secondary",
+} as const;
+const STALE_EXTENSION_MINUTES = 15;
+
+function ExtensionHeartbeat() {
+  const { t } = useTranslation();
+  const { data } = useExtensionStatus();
+  if (!data) return null;
+  const seen = data.lastSeenAt ? new Date(data.lastSeenAt + "Z") : null;
+  const minutes = data.ageMinutes;
+  const stale = minutes === null || minutes > STALE_EXTENSION_MINUTES;
+  return (
+    <p className={`mt-2 text-xs ${stale ? "text-danger" : "text-content-muted"}`} role="status">
+      {seen
+        ? t(stale ? "priceWatch.extensionStale" : "priceWatch.extensionSeen", { when: seen.toLocaleString(), minutes })
+        : t("priceWatch.extensionNever")}
+    </p>
+  );
+}
+
+const ACTIVITY_ROWS = 8;
+
+function ActivityLog({ observations }: { observations: PriceObservation[] }) {
+  const { t } = useTranslation();
+  if (observations.length === 0) return null;
+  const rows = [...observations].reverse().slice(0, ACTIVITY_ROWS);
+  return (
+    <div>
+      <h4 className="text-sm font-semibold">{t("priceWatch.activity.title")}</h4>
+      <ul className="text-xs text-content-muted">
+        {rows.map((o) => (
+          <li key={o.id} className={o.ok ? undefined : "text-danger"}>
+            {new Date(o.observedAt + "Z").toLocaleString()} ·{" "}
+            {o.ok ? t("priceWatch.activity.read") : t("priceWatch.activity.failed", { reason: o.error ?? "" })}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function WatchDetail({ watch }: { watch: PriceWatch }) {
   const { t } = useTranslation();
-  const { observations, analysis } = usePriceWatchDetail(watch.id);
+  const { observations, analysis, daily } = usePriceWatchDetail(watch.id);
   const a = analysis.data;
   const lastObs = [...(observations.data ?? [])].reverse().find((o) => o.ok);
   const first = (observations.data ?? []).find((o) => o.ok);
@@ -44,7 +91,9 @@ function WatchDetail({ watch }: { watch: PriceWatch }) {
       ) : (
         <p className="text-sm text-content-muted">{t("priceWatch.needMoreReadings")}</p>
       )}
-      <PriceWatchChart observations={observations.data ?? []} />
+      <PriceWatchChart observations={observations.data ?? []} source={watch.domain} />
+      <PriceWatchDaily entries={daily.data ?? []} />
+      <ActivityLog observations={observations.data ?? []} />
     </div>
   );
 }
@@ -53,6 +102,7 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
   const { t } = useTranslation();
   const { list, toggle, check, remove } = usePriceWatches(wishlistItemId);
   const [openId, setOpenId] = useState<string | null>(null);
+  const extension = useExtensionStatus();
   const watches = list.data ?? [];
 
   return (
@@ -62,6 +112,7 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
         <CardDescription>{t("priceWatch.description")}</CardDescription>
       </CardHeader>
       <CardContent>
+        {watches.length > 0 && <ExtensionHeartbeat />}
         {watches.length === 0 ? (
           <p className="text-sm text-content-muted">
             {t("priceWatch.empty")}{" "}
@@ -87,20 +138,23 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                     )}
                     {w.lastInStock === true && <Badge variant="success">{t("priceWatch.inStock")}</Badge>}
                     {w.lastInStock === false && <Badge variant="destructive">{t("priceWatch.outOfStock")}</Badge>}
-                    {w.lastStatus === "error" && (
-                      <Badge variant="warning" title={w.lastError ?? undefined}>
-                        {t("priceWatch.readError")}
-                      </Badge>
-                    )}
-                    {!w.enabled && <Badge variant="secondary">{t("priceWatch.paused")}</Badge>}
+                    <Badge variant={STATE_VARIANT[w.scanState]}>{t(`priceWatch.state.${w.scanState}`)}</Badge>
                   </div>
                 </div>
                 <p className="mt-1 text-xs text-content-muted">
                   {w.lastCheckedAt
                     ? t("priceWatch.lastChecked", { when: new Date(w.lastCheckedAt).toLocaleString() })
                     : t("priceWatch.neverChecked")}
+                  {w.enabled && w.nextCheckAt && !w.due
+                    ? ` · ${t("priceWatch.nextCheck", { when: new Date(w.nextCheckAt).toLocaleString() })}`
+                    : ""}
                   {w.due && w.enabled ? ` · ${t("priceWatch.dueNext")}` : ""}
                 </p>
+                {w.lastStatus === "error" && (
+                  <p className="mt-1 text-xs text-danger" role="alert">
+                    {t("priceWatch.errorReason", { reason: w.lastError ?? t("priceWatch.unknownError") })}
+                  </p>
+                )}
                 <div className="mt-2 flex flex-wrap gap-2">
                   <Button
                     size="sm"
@@ -124,6 +178,11 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                     {t("common.delete")}
                   </Button>
                 </div>
+                {check.isSuccess && check.variables === w.id && (
+                  <p className="mt-1 text-xs text-content-muted" role="status">
+                    {t("priceWatch.checkRequested", { minutes: extension.data?.cycleMinutes ?? 5 })}
+                  </p>
+                )}
                 {openId === w.id && <WatchDetail watch={w} />}
               </li>
             ))}

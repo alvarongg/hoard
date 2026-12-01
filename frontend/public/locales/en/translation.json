@@ -632,7 +632,9 @@
       "investmentVsValue": "Comparison of invested vs. current value",
       "categoryDistribution": "Accumulated current value per category",
       "acquisitionTimeline": "Number of items acquired per period"
-    }
+    },
+    "prevPoint": "Previous point",
+    "nextPoint": "Next point"
   },
   "accessories": {
     "title": "Accessories",
@@ -989,7 +991,7 @@
     "dueNext": "will be checked next cycle",
     "showHistory": "Show history",
     "hideHistory": "Hide history",
-    "checkNow": "Check now",
+    "checkNow": "Scan now",
     "pause": "Pause",
     "resume": "Resume",
     "nominal": "Change in its own currency:",
@@ -1005,6 +1007,45 @@
       "fx_driven_up": "Up only because of the dollar",
       "fx_driven_down": "Down only because of the dollar",
       "mixed": "Mixed move"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "Due",
+      "pending": "Pending first scan",
+      "error": "Error",
+      "paused": "Paused"
+    },
+    "nextCheck": "Next scan: {{when}}",
+    "errorReason": "Last scan failed: {{reason}}",
+    "unknownError": "unknown reason",
+    "extensionSeen": "Extension last seen: {{when}} ({{minutes}} min ago).",
+    "extensionStale": "The extension has not contacted the server for {{minutes}} min (last: {{when}}). Open Chrome and check the extension popup (permissions, link, pause).",
+    "extensionNever": "The extension has never contacted this server. Install it and link it in Settings > Extension.",
+    "checkRequested": "Scan requested. The extension picks it up within {{minutes}} minutes.",
+    "activity": {
+      "title": "Recent activity",
+      "read": "Reading saved",
+      "failed": "Failed: {{reason}}"
+    },
+    "tooltip": {
+      "original": "Original price",
+      "condition": "Condition",
+      "source": "Source",
+      "currency": "Currency",
+      "previousPage": "Reading from a previous page"
+    },
+    "daily": {
+      "title": "Daily price",
+      "day": "Day",
+      "price": "Price",
+      "status": "Status",
+      "statuses": {
+        "first": "First reading",
+        "changed": "Changed",
+        "unchanged": "Unchanged",
+        "no_reading": "No reading",
+        "error": "Error"
+      }
     }
   },
   "catalogUx": {

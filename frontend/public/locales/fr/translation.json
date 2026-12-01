@@ -632,7 +632,9 @@
       "investmentVsValue": "Comparaison entre investi et valeur actuelle",
       "categoryDistribution": "Valeur actuelle cumulée par catégorie",
       "acquisitionTimeline": "Nombre d'articles acquis par période"
-    }
+    },
+    "prevPoint": "Point précédent",
+    "nextPoint": "Point suivant"
   },
   "accessories": {
     "title": "Accessoires",
@@ -989,7 +991,7 @@
     "dueNext": "sera vérifiée au prochain cycle",
     "showHistory": "Voir l'historique",
     "hideHistory": "Masquer l'historique",
-    "checkNow": "Vérifier maintenant",
+    "checkNow": "Analyser maintenant",
     "pause": "Mettre en pause",
     "resume": "Reprendre",
     "nominal": "Variation dans sa devise :",
@@ -1005,6 +1007,45 @@
       "fx_driven_up": "Hausse due au dollar uniquement",
       "fx_driven_down": "Baisse due au dollar uniquement",
       "mixed": "Mouvement mixte"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "À faire",
+      "pending": "Première analyse en attente",
+      "error": "Erreur",
+      "paused": "En pause"
+    },
+    "nextCheck": "Prochaine analyse : {{when}}",
+    "errorReason": "La dernière analyse a échoué : {{reason}}",
+    "unknownError": "raison inconnue",
+    "extensionSeen": "Extension vue pour la dernière fois : {{when}} (il y a {{minutes}} min).",
+    "extensionStale": "L'extension n'a pas contacté le serveur depuis {{minutes}} min (dernier contact : {{when}}). Ouvrez Chrome et vérifiez la fenêtre de l'extension (autorisations, liaison, pause).",
+    "extensionNever": "L'extension n'a jamais contacté ce serveur. Installez-la et liez-la dans Paramètres > Extension.",
+    "checkRequested": "Analyse demandée. L'extension la prend en charge en moins de {{minutes}} minutes.",
+    "activity": {
+      "title": "Activité récente",
+      "read": "Relevé enregistré",
+      "failed": "Échec : {{reason}}"
+    },
+    "tooltip": {
+      "original": "Prix d'origine",
+      "condition": "État",
+      "source": "Source",
+      "currency": "Devise",
+      "previousPage": "Relevé d'une page précédente"
+    },
+    "daily": {
+      "title": "Prix quotidien",
+      "day": "Jour",
+      "price": "Prix",
+      "status": "Statut",
+      "statuses": {
+        "first": "Premier relevé",
+        "changed": "Modifié",
+        "unchanged": "Inchangé",
+        "no_reading": "Pas de relevé",
+        "error": "Erreur"
+      }
     }
   },
   "catalogUx": {
