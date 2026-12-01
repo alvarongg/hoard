@@ -8,7 +8,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from api.schemas._types import StrUUID
+from api.schemas._types import Barcode, StrUUID
 
 # ---------------------------------------------------------------------------
 # CollectionItem schemas
@@ -126,6 +126,7 @@ class CollectionItemBase(BaseModel):
         None,
         description="Extra per-item fields (jsonb)",
     )
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemCreate(CollectionItemBase):
@@ -216,6 +217,7 @@ class CollectionItemUpdate(BaseModel):
     custom_fields: dict | None = Field(
         None, description="Extra per-item fields (jsonb)"
     )
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemResponse(BaseModel):
@@ -256,6 +258,7 @@ class CollectionItemResponse(BaseModel):
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")
     custom_fields: dict | None = Field(None, description="Extra fields")
+    barcode: str | None = Field(None, description="Scanned EAN-13 code of this copy")
     catalog_title: str | None = Field(
         None, description="Resolved title of the linked catalog item"
     )

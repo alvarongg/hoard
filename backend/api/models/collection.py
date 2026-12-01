@@ -91,6 +91,7 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
 
     # Override / notes
     title_override: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    barcode: Mapped[str | None] = mapped_column(String(32), nullable=True, index=True)
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     # Condition

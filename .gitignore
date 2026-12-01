@@ -58,3 +58,6 @@ scripts/gen_catalog/.cache/
 
 # Built extension package served from the app
 frontend/public/downloads/
+
+# Local OCR assets copied from node_modules (language data is added by the admin)
+public/ocr/

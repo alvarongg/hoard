@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, Field
 
+from api.schemas._types import Barcode
 from api.schemas.collection_item import CollectionItemCreate
 
 
@@ -35,6 +36,14 @@ class CatalogItemQuickAdd(BaseModel):
         ..., description="Catalog (already associated) to create the item in"
     )
     title: str = Field(..., min_length=1, max_length=500)
+    catalog_item_id: str | None = Field(
+        None,
+        description="Existing catalog item to add (e.g. proposed by /lookup); "
+        "when set no new catalog item is created",
+    )
+    barcode: Barcode = Field(
+        None, description="Scanned code stored on the new catalog item and the copy"
+    )
     collection_item: CollectionItemCreate = Field(
         ...,
         description="Collection-item data; its catalog_item_id is ignored "

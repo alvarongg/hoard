@@ -29,6 +29,7 @@ from api.schemas.import_data import (
 from api.schemas.import_data import (
     ImportError as ImportErrorEntry,
 )
+from core.barcode import normalize_barcode
 from core.exceptions import ValidationError
 from core.reference_data import slugify
 
@@ -98,6 +99,20 @@ def _images_to_json(images) -> list[dict] | None:
     if not images:
         return None
     return [i.model_dump(exclude_none=True) for i in images]
+
+
+def _barcode_fields(payload: CatalogItemPayload) -> dict:
+    """Barcode columns carried by the payload; omitted when it has none."""
+    codes = (payload.barcode, payload.ean, payload.upc, payload.isbn)
+    canonical = next((c for c in map(normalize_barcode, codes) if c), None)
+    if canonical is None:
+        return {}
+    return {
+        "barcode": canonical,
+        "ean": payload.ean,
+        "upc": payload.upc,
+        "isbn": payload.isbn,
+    }
 
 
 def merge_preserving_edits(existing: CatalogItem, fields: dict) -> dict:
@@ -473,6 +488,7 @@ class CatalogImportService:
         if payload.language_codes:
             custom.setdefault("language_codes", payload.language_codes)
         fields["custom_fields"] = custom
+        fields.update(_barcode_fields(payload))
         return fields
 
     def _item_needs_update(

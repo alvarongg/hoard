@@ -6,7 +6,7 @@ from datetime import date, datetime
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-from api.schemas._types import StrUUID
+from api.schemas._types import Barcode, StrUUID
 
 
 class ExternalLink(BaseModel):
@@ -191,6 +191,9 @@ class CatalogItemBase(BaseModel):
     components: list[dict] | None = Field(
         None, description="Per-item override of the catalog component template"
     )
+    barcode: Barcode = Field(
+        None, description="EAN-13/UPC/ISBN code (stored as canonical EAN-13)"
+    )
 
     @field_validator("title")
     @classmethod
@@ -296,6 +299,7 @@ class CatalogItemUpdate(BaseModel):
     release_year: int | None = Field(None, ge=1000, le=2200)
     country: str | None = Field(None, max_length=100)
     components: list[dict] | None = None
+    barcode: Barcode = None
     external_links: list[ExternalLink] | None = Field(
         None, max_length=10, description="Admin-edited external links (kept on re-import)"
     )

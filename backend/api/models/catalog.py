@@ -87,6 +87,8 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
     ean: Mapped[str | None] = mapped_column(String(50), nullable=True)
     isbn: Mapped[str | None] = mapped_column(String(20), nullable=True)
     asin: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    #: Canonical scanned code (EAN-13), see core.barcode; indexed for /lookup.
+    barcode: Mapped[str | None] = mapped_column(String(32), nullable=True, index=True)
     language: Mapped[str | None] = mapped_column(String(50), nullable=True)
     language_codes: Mapped[list | None] = mapped_column(JSON, nullable=True)
     region: Mapped[str | None] = mapped_column(String(50), nullable=True)
