@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { SPRING } from "../../lib/motion";
 
 const linkClass = ({ isActive }: { isActive: boolean }): string =>
-  `relative inline-block pb-1 text-sm transition-colors ${isActive ? "font-semibold text-blue-600" : "text-gray-600 hover:text-gray-900"}`;
+  `relative inline-block pb-1 text-sm transition-[color,transform] active:scale-95 ${isActive ? "font-semibold text-blue-600" : "text-gray-600 hover:text-gray-900"}`;
 
 /** Label + sliding underline shared across links via layoutId. */
 function NavLabel({ isActive, children }: { isActive: boolean; children: React.ReactNode }) {

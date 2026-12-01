@@ -13,3 +13,4 @@ export {
   StaggerList,
   SuccessCheck,
 } from "./primitives";
+export { MenuItem, MenuList, PopoverPanel, TooltipSurface } from "./overlays";
