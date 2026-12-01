@@ -54,7 +54,8 @@
     "backups": "Sauvegardes",
     "settings": "Paramètres",
     "pending": "En attente",
-    "myItems": "Mes objets"
+    "myItems": "Mes objets",
+    "trash": "Corbeille"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -766,7 +767,9 @@
       "catalogs": "Catalogues",
       "data": "Données",
       "extension": "Extension",
-      "fx": "Taux de change"
+      "fx": "Taux de change",
+      "customFields": "Champs personnalisés",
+      "audit": "Journal des modifications"
     }
   },
   "catalogLibrary": {
@@ -1516,7 +1519,11 @@
     "addToLabel": "Collection cible pour {{title}}",
     "addConfirm": "Ajouter {{title}} à la collection choisie",
     "add": "Ajouter",
-    "inCollection": "Rechercher et filtrer dans cette collection"
+    "inCollection": "Rechercher et filtrer dans cette collection",
+    "price": "Prix d'achat",
+    "withPrice": "Avec prix",
+    "withoutPrice": "Sans prix",
+    "tags": "Étiquettes"
   },
   "wipe": {
     "title": "Supprimer toute la collection",
@@ -1542,5 +1549,92 @@
     "backupReady": "Sauvegarde téléchargée : {{file}}. Conservez-la avant de continuer.",
     "backupAgain": "Télécharger à nouveau",
     "backupFirst": "Le bouton de suppression s'active une fois la sauvegarde téléchargée."
+  },
+  "tags": {
+    "title": "Étiquettes",
+    "add": "Ajouter une étiquette",
+    "placeholder": "Nouvelle étiquette puis Entrée",
+    "remove": "Retirer l'étiquette {{tag}}"
+  },
+  "smartLists": {
+    "title": "Listes intelligentes",
+    "empty": "Enregistrez un filtre pour le réutiliser.",
+    "name": "Nom de la liste",
+    "save": "Enregistrer",
+    "delete": "Supprimer la liste {{name}}"
+  },
+  "customFields": {
+    "title": "Champs personnalisés",
+    "hint": "Définissez les données supplémentaires de chaque sous-catégorie. Elles apparaissent dans le formulaire et sur la fiche de chaque objet.",
+    "mainCategory": "Catégorie",
+    "subCategory": "Sous-catégorie",
+    "empty": "Cette sous-catégorie n'a pas de champs personnalisés.",
+    "add": "Ajouter un champ",
+    "key": "Clé (a-z, 0-9, _)",
+    "keyInvalid": "Minuscules, chiffres et _, en commençant par une lettre.",
+    "label": "Libellé",
+    "type": "Type",
+    "options": "Options (séparées par des virgules)",
+    "required": "Obligatoire",
+    "create": "Créer le champ",
+    "choose": "Choisir…",
+    "editLabel": "Modifier le champ {{name}}",
+    "deleteLabel": "Supprimer le champ {{name}}",
+    "deleteYes": "Oui, supprimer",
+    "types": {
+      "text": "Texte",
+      "number": "Nombre",
+      "date": "Date",
+      "boolean": "Oui / Non",
+      "select": "Liste d'options"
+    }
+  },
+  "history": {
+    "title": "Historique des modifications",
+    "adminTitle": "Journal des modifications",
+    "adminHint": "Qui a modifié quoi et quand, sur tous les objets.",
+    "empty": "Aucune modification enregistrée.",
+    "system": "Système",
+    "emptyValue": "(vide)",
+    "filterType": "Type d'objet",
+    "filterUser": "Utilisateur",
+    "actions": {
+      "created": "Créé",
+      "deleted": "Mis à la corbeille",
+      "restored": "Restauré",
+      "purged": "Supprimé définitivement",
+      "updated": "Modifié"
+    }
+  },
+  "trash": {
+    "title": "Corbeille",
+    "description": "Les objets supprimés peuvent être restaurés tant que la corbeille n'est pas vidée.",
+    "empty": "Vider la corbeille",
+    "emptyConfirm": "Tout sera supprimé définitivement.",
+    "emptyYes": "Oui, vider",
+    "filterType": "Type",
+    "allTypes": "Tous",
+    "emptyTitle": "La corbeille est vide",
+    "emptyDescription": "Ce que vous supprimez apparaîtra ici.",
+    "item": "Objet",
+    "type": "Type",
+    "deletedAt": "Supprimé",
+    "actions": "Actions",
+    "restore": "Restaurer",
+    "restoreLabel": "Restaurer {{name}}",
+    "purge": "Supprimer définitivement",
+    "purgeLabel": "Supprimer {{name}} définitivement",
+    "types": {
+      "collection_item": "Objet de collection",
+      "catalog_item": "Objet de catalogue",
+      "wishlist_item": "Objet de la liste de souhaits"
+    },
+    "retention": {
+      "title": "Conservation de la corbeille",
+      "days": "Jours de conservation",
+      "hint": "Passé ce délai, les objets sont supprimés automatiquement. 0 = vidage manuel uniquement.",
+      "invalid": "Saisissez un nombre entre 0 et 3650.",
+      "saved": "Enregistré."
+    }
   }
 }

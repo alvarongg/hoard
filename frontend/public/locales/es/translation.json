@@ -54,7 +54,8 @@
     "backups": "Copias",
     "settings": "Configuración",
     "pending": "Pendientes",
-    "myItems": "Mis ítems"
+    "myItems": "Mis ítems",
+    "trash": "Papelera"
   },
   "home": {
     "welcome": "Bienvenido a H.O.A.R.D.",
@@ -766,7 +767,9 @@
       "catalogs": "Catálogos",
       "data": "Datos",
       "extension": "Extensión",
-      "fx": "Cotización"
+      "fx": "Cotización",
+      "customFields": "Campos personalizados",
+      "audit": "Registro de cambios"
     }
   },
   "catalogLibrary": {
@@ -1516,7 +1519,11 @@
     "addToLabel": "Colección de destino para {{title}}",
     "addConfirm": "Agregar {{title}} a la colección elegida",
     "add": "Agregar",
-    "inCollection": "Buscar y filtrar en esta colección"
+    "inCollection": "Buscar y filtrar en esta colección",
+    "price": "Precio de compra",
+    "withPrice": "Con precio",
+    "withoutPrice": "Sin precio",
+    "tags": "Etiquetas"
   },
   "wipe": {
     "title": "Borrar toda la colección",
@@ -1542,5 +1549,92 @@
     "backupReady": "Backup descargado: {{file}}. Guardalo antes de continuar.",
     "backupAgain": "Descargar de nuevo",
     "backupFirst": "El botón para borrar se habilita cuando descargues el backup."
+  },
+  "tags": {
+    "title": "Etiquetas",
+    "add": "Agregar etiqueta",
+    "placeholder": "Nueva etiqueta y Enter",
+    "remove": "Quitar etiqueta {{tag}}"
+  },
+  "smartLists": {
+    "title": "Listas inteligentes",
+    "empty": "Guardá un filtro para reutilizarlo.",
+    "name": "Nombre de la lista",
+    "save": "Guardar",
+    "delete": "Eliminar la lista {{name}}"
+  },
+  "customFields": {
+    "title": "Campos personalizados",
+    "hint": "Definí qué datos extra tiene cada subcategoría. Aparecen en el formulario y en la ficha de cada ítem.",
+    "mainCategory": "Categoría",
+    "subCategory": "Subcategoría",
+    "empty": "Esta subcategoría no tiene campos personalizados.",
+    "add": "Agregar campo",
+    "key": "Clave (a-z, 0-9, _)",
+    "keyInvalid": "Usá minúsculas, números y _, empezando con letra.",
+    "label": "Nombre visible",
+    "type": "Tipo",
+    "options": "Opciones (separadas por coma)",
+    "required": "Obligatorio",
+    "create": "Crear campo",
+    "choose": "Elegir…",
+    "editLabel": "Editar el campo {{name}}",
+    "deleteLabel": "Eliminar el campo {{name}}",
+    "deleteYes": "Sí, eliminar",
+    "types": {
+      "text": "Texto",
+      "number": "Número",
+      "date": "Fecha",
+      "boolean": "Sí / No",
+      "select": "Lista de opciones"
+    }
+  },
+  "history": {
+    "title": "Historial de cambios",
+    "adminTitle": "Registro de cambios",
+    "adminHint": "Quién cambió qué y cuándo, en todos los ítems.",
+    "empty": "Sin cambios registrados.",
+    "system": "Sistema",
+    "emptyValue": "(vacío)",
+    "filterType": "Tipo de ítem",
+    "filterUser": "Usuario",
+    "actions": {
+      "created": "Creado",
+      "deleted": "Enviado a la papelera",
+      "restored": "Restaurado",
+      "purged": "Eliminado definitivamente",
+      "updated": "Modificado"
+    }
+  },
+  "trash": {
+    "title": "Papelera",
+    "description": "Los ítems eliminados se pueden restaurar hasta que se vacíe la papelera.",
+    "empty": "Vaciar papelera",
+    "emptyConfirm": "Se eliminará todo para siempre.",
+    "emptyYes": "Sí, vaciar",
+    "filterType": "Tipo",
+    "allTypes": "Todos",
+    "emptyTitle": "La papelera está vacía",
+    "emptyDescription": "Lo que elimines aparecerá acá.",
+    "item": "Ítem",
+    "type": "Tipo",
+    "deletedAt": "Eliminado",
+    "actions": "Acciones",
+    "restore": "Restaurar",
+    "restoreLabel": "Restaurar {{name}}",
+    "purge": "Eliminar para siempre",
+    "purgeLabel": "Eliminar {{name}} para siempre",
+    "types": {
+      "collection_item": "Ítem de colección",
+      "catalog_item": "Ítem de catálogo",
+      "wishlist_item": "Ítem de wishlist"
+    },
+    "retention": {
+      "title": "Conservación de la papelera",
+      "days": "Días de conservación",
+      "hint": "Pasado ese plazo los ítems se eliminan solos. 0 = solo se vacía a mano.",
+      "invalid": "Ingresá un número entre 0 y 3650.",
+      "saved": "Guardado."
+    }
   }
 }

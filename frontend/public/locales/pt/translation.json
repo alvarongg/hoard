@@ -54,7 +54,8 @@
     "backups": "Backups",
     "settings": "Configurações",
     "pending": "Pendentes",
-    "myItems": "Meus itens"
+    "myItems": "Meus itens",
+    "trash": "Lixeira"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",
@@ -766,7 +767,9 @@
       "catalogs": "Catálogos",
       "data": "Dados",
       "extension": "Extensão",
-      "fx": "Cotação"
+      "fx": "Cotação",
+      "customFields": "Campos personalizados",
+      "audit": "Registro de alterações"
     }
   },
   "catalogLibrary": {
@@ -1516,7 +1519,11 @@
     "addToLabel": "Coleção de destino para {{title}}",
     "addConfirm": "Adicionar {{title}} à coleção escolhida",
     "add": "Adicionar",
-    "inCollection": "Buscar e filtrar nesta coleção"
+    "inCollection": "Buscar e filtrar nesta coleção",
+    "price": "Preço de compra",
+    "withPrice": "Com preço",
+    "withoutPrice": "Sem preço",
+    "tags": "Etiquetas"
   },
   "wipe": {
     "title": "Apagar toda a coleção",
@@ -1542,5 +1549,92 @@
     "backupReady": "Backup baixado: {{file}}. Guarde-o antes de continuar.",
     "backupAgain": "Baixar novamente",
     "backupFirst": "O botão para apagar é habilitado quando você baixar o backup."
+  },
+  "tags": {
+    "title": "Etiquetas",
+    "add": "Adicionar etiqueta",
+    "placeholder": "Nova etiqueta e Enter",
+    "remove": "Remover etiqueta {{tag}}"
+  },
+  "smartLists": {
+    "title": "Listas inteligentes",
+    "empty": "Salve um filtro para reutilizá-lo.",
+    "name": "Nome da lista",
+    "save": "Salvar",
+    "delete": "Excluir a lista {{name}}"
+  },
+  "customFields": {
+    "title": "Campos personalizados",
+    "hint": "Defina quais dados extras cada subcategoria tem. Aparecem no formulário e na ficha de cada item.",
+    "mainCategory": "Categoria",
+    "subCategory": "Subcategoria",
+    "empty": "Esta subcategoria não tem campos personalizados.",
+    "add": "Adicionar campo",
+    "key": "Chave (a-z, 0-9, _)",
+    "keyInvalid": "Use minúsculas, números e _, começando com letra.",
+    "label": "Nome visível",
+    "type": "Tipo",
+    "options": "Opções (separadas por vírgula)",
+    "required": "Obrigatório",
+    "create": "Criar campo",
+    "choose": "Escolher…",
+    "editLabel": "Editar o campo {{name}}",
+    "deleteLabel": "Excluir o campo {{name}}",
+    "deleteYes": "Sim, excluir",
+    "types": {
+      "text": "Texto",
+      "number": "Número",
+      "date": "Data",
+      "boolean": "Sim / Não",
+      "select": "Lista de opções"
+    }
+  },
+  "history": {
+    "title": "Histórico de alterações",
+    "adminTitle": "Registro de alterações",
+    "adminHint": "Quem alterou o quê e quando, em todos os itens.",
+    "empty": "Nenhuma alteração registrada.",
+    "system": "Sistema",
+    "emptyValue": "(vazio)",
+    "filterType": "Tipo de item",
+    "filterUser": "Usuário",
+    "actions": {
+      "created": "Criado",
+      "deleted": "Enviado para a lixeira",
+      "restored": "Restaurado",
+      "purged": "Excluído definitivamente",
+      "updated": "Modificado"
+    }
+  },
+  "trash": {
+    "title": "Lixeira",
+    "description": "Os itens excluídos podem ser restaurados até esvaziar a lixeira.",
+    "empty": "Esvaziar lixeira",
+    "emptyConfirm": "Tudo será excluído para sempre.",
+    "emptyYes": "Sim, esvaziar",
+    "filterType": "Tipo",
+    "allTypes": "Todos",
+    "emptyTitle": "A lixeira está vazia",
+    "emptyDescription": "O que você excluir aparecerá aqui.",
+    "item": "Item",
+    "type": "Tipo",
+    "deletedAt": "Excluído",
+    "actions": "Ações",
+    "restore": "Restaurar",
+    "restoreLabel": "Restaurar {{name}}",
+    "purge": "Excluir para sempre",
+    "purgeLabel": "Excluir {{name}} para sempre",
+    "types": {
+      "collection_item": "Item de coleção",
+      "catalog_item": "Item de catálogo",
+      "wishlist_item": "Item da lista de desejos"
+    },
+    "retention": {
+      "title": "Retenção da lixeira",
+      "days": "Dias de retenção",
+      "hint": "Passado esse prazo os itens são excluídos automaticamente. 0 = só se esvazia manualmente.",
+      "invalid": "Informe um número entre 0 e 3650.",
+      "saved": "Salvo."
+    }
   }
 }

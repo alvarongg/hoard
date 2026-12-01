@@ -196,3 +196,40 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
 descargado en Configuración › Datos › Copias.
+
+## Etiquetas y listas inteligentes
+
+- **Etiquetas**: en la ficha de cada ítem (sección *Etiquetas*) escribí una etiqueta y
+  presioná Enter. Se ignoran duplicados (sin distinguir mayúsculas) y hay un máximo de 20
+  por ítem. Se sugieren las que ya usaste.
+- **Filtrar**: en *Mis ítems* aparecen las etiquetas con su cantidad; marcar varias
+  muestra los ítems que las tienen todas. También hay filtros *Foto* y *Precio de compra*.
+- **Listas inteligentes**: con filtros activos, escribí un nombre y *Guardar*. Quedan en la
+  barra lateral de *Mis ítems* y se aplican con un clic. Cada usuario ve solo las suyas.
+  Ejemplo: «Sin foto ni precio» = Foto *Sin fotos* + Precio *Sin precio*.
+
+## Papelera
+
+Eliminar un ítem de colección, de catálogo o de la wishlist lo envía a la **Papelera**
+(menú principal). Desde ahí cualquier usuario puede **restaurarlo**. Un ítem de catálogo
+no se puede eliminar mientras una colección tenga una copia, y para restaurar un ítem de
+colección o wishlist su ítem de catálogo no debe estar en la papelera.
+
+El admin puede eliminar para siempre, vaciar la papelera y elegir cuántos días se
+conservan los ítems (por defecto 30; `0` = solo se vacía a mano). La depuración por plazo
+se ejecuta con `POST /api/trash/purge-expired`.
+
+## Historial de cambios
+
+La ficha de cada ítem de colección tiene una sección **Historial de cambios**: quién,
+cuándo, qué campo y valor anterior → nuevo, además de creación, envío a la papelera,
+restauración y borrado definitivo. El admin ve el registro global en
+*Configuración › Registro de cambios*, filtrable por tipo de ítem y usuario.
+
+## Campos personalizados por categoría (Configuración › Campos personalizados, admin)
+
+Elegí categoría y subcategoría y definí campos de tipo texto, número, fecha, sí/no o lista
+de opciones (opcionalmente obligatorios). Aparecen en el formulario de alta y en la ficha
+de los ítems de esa subcategoría, y el servidor valida tipo, opciones y obligatoriedad.
+La clave y el tipo no se pueden cambiar una vez creado el campo. Eliminar un campo no
+borra los valores ya guardados en los ítems.

@@ -54,7 +54,8 @@
     "backups": "Backups",
     "settings": "Settings",
     "pending": "Pending",
-    "myItems": "My items"
+    "myItems": "My items",
+    "trash": "Trash"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -766,7 +767,9 @@
       "catalogs": "Catalogs",
       "data": "Data",
       "extension": "Extension",
-      "fx": "Exchange rate"
+      "fx": "Exchange rate",
+      "customFields": "Custom fields",
+      "audit": "Change log"
     }
   },
   "catalogLibrary": {
@@ -1516,7 +1519,11 @@
     "addToLabel": "Target collection for {{title}}",
     "addConfirm": "Add {{title}} to the chosen collection",
     "add": "Add",
-    "inCollection": "Search and filter in this collection"
+    "inCollection": "Search and filter in this collection",
+    "price": "Purchase price",
+    "withPrice": "With price",
+    "withoutPrice": "Without price",
+    "tags": "Tags"
   },
   "wipe": {
     "title": "Delete the whole collection",
@@ -1542,5 +1549,92 @@
     "backupReady": "Backup downloaded: {{file}}. Keep it before continuing.",
     "backupAgain": "Download again",
     "backupFirst": "The delete button is enabled once you download the backup."
+  },
+  "tags": {
+    "title": "Tags",
+    "add": "Add tag",
+    "placeholder": "New tag and Enter",
+    "remove": "Remove tag {{tag}}"
+  },
+  "smartLists": {
+    "title": "Smart lists",
+    "empty": "Save a filter to reuse it.",
+    "name": "List name",
+    "save": "Save",
+    "delete": "Delete list {{name}}"
+  },
+  "customFields": {
+    "title": "Custom fields",
+    "hint": "Define which extra data each sub-category has. They show up in the form and on each item's page.",
+    "mainCategory": "Category",
+    "subCategory": "Sub-category",
+    "empty": "This sub-category has no custom fields.",
+    "add": "Add field",
+    "key": "Key (a-z, 0-9, _)",
+    "keyInvalid": "Use lowercase letters, digits and _, starting with a letter.",
+    "label": "Label",
+    "type": "Type",
+    "options": "Options (comma separated)",
+    "required": "Required",
+    "create": "Create field",
+    "choose": "Choose…",
+    "editLabel": "Edit field {{name}}",
+    "deleteLabel": "Delete field {{name}}",
+    "deleteYes": "Yes, delete",
+    "types": {
+      "text": "Text",
+      "number": "Number",
+      "date": "Date",
+      "boolean": "Yes / No",
+      "select": "Option list"
+    }
+  },
+  "history": {
+    "title": "Change history",
+    "adminTitle": "Change log",
+    "adminHint": "Who changed what and when, across all items.",
+    "empty": "No changes recorded.",
+    "system": "System",
+    "emptyValue": "(empty)",
+    "filterType": "Item type",
+    "filterUser": "User",
+    "actions": {
+      "created": "Created",
+      "deleted": "Moved to trash",
+      "restored": "Restored",
+      "purged": "Deleted for good",
+      "updated": "Updated"
+    }
+  },
+  "trash": {
+    "title": "Trash",
+    "description": "Deleted items can be restored until the trash is emptied.",
+    "empty": "Empty trash",
+    "emptyConfirm": "Everything will be deleted for good.",
+    "emptyYes": "Yes, empty it",
+    "filterType": "Type",
+    "allTypes": "All",
+    "emptyTitle": "The trash is empty",
+    "emptyDescription": "Whatever you delete will show up here.",
+    "item": "Item",
+    "type": "Type",
+    "deletedAt": "Deleted",
+    "actions": "Actions",
+    "restore": "Restore",
+    "restoreLabel": "Restore {{name}}",
+    "purge": "Delete forever",
+    "purgeLabel": "Delete {{name}} forever",
+    "types": {
+      "collection_item": "Collection item",
+      "catalog_item": "Catalog item",
+      "wishlist_item": "Wishlist item"
+    },
+    "retention": {
+      "title": "Trash retention",
+      "days": "Days to keep",
+      "hint": "After that period items are deleted automatically. 0 = only emptied by hand.",
+      "invalid": "Enter a number between 0 and 3650.",
+      "saved": "Saved."
+    }
   }
 }
