@@ -9,8 +9,21 @@ import { CatalogsTab } from "./settings/tabs/CatalogsTab";
 import { DataTab } from "./settings/tabs/DataTab";
 import { ExtensionTab } from "./settings/tabs/ExtensionTab";
 import { FxTab } from "./settings/tabs/FxTab";
+import { FieldSchemasTab } from "./settings/tabs/FieldSchemasTab";
+import { AuditTab } from "./settings/tabs/AuditTab";
 
-const TABS = ["general", "account", "users", "catalogs", "data", "extension", "fx"] as const;
+const TABS = [
+  "general",
+  "account",
+  "users",
+  "catalogs",
+  "data",
+  "extension",
+  "fx",
+  "customFields",
+  "audit",
+] as const;
+const ADMIN_TABS: readonly string[] = ["users", "customFields", "audit"];
 type TabId = (typeof TABS)[number];
 
 /**
@@ -24,7 +37,7 @@ export function SettingsPage() {
   const { user } = useAuth();
   const isAdmin = user?.role === "admin" || user === null; // user null: isolated render
 
-  const visible = TABS.filter((id) => id !== "users" || isAdmin);
+  const visible = TABS.filter((id) => isAdmin || !ADMIN_TABS.includes(id));
   if (!tab) return <Navigate to="/settings/general" replace />;
   const current: TabId = (visible as readonly string[]).includes(tab)
     ? (tab as TabId)
@@ -54,6 +67,10 @@ export function SettingsPage() {
         <TabsContent value="data">{current === "data" && <DataTab />}</TabsContent>
         <TabsContent value="extension">{current === "extension" && <ExtensionTab />}</TabsContent>
         <TabsContent value="fx">{current === "fx" && <FxTab />}</TabsContent>
+        <TabsContent value="customFields">
+          {current === "customFields" && <FieldSchemasTab />}
+        </TabsContent>
+        <TabsContent value="audit">{current === "audit" && <AuditTab />}</TabsContent>
       </Tabs>
     </main>
   );
