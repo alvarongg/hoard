@@ -26,6 +26,7 @@ import {
   type TriState,
 } from "../../lib/collectionSearchState";
 import { pct, usd } from "../dashboard/format";
+import { Highlighted } from "../catalog/Highlighted";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
 
@@ -343,7 +344,7 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
       <div className="min-w-0 flex-1 space-y-1">
         <h3 className="truncate font-semibold">
           <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
-            {hit.title}
+            <Highlighted text={hit.title} ranges={hit.highlight?.title} />
           </Link>
         </h3>
         <p className="truncate text-xs text-content-muted">

@@ -211,6 +211,7 @@ export interface SearchHit {
   year: number | null;
   condition: string;
   partsCode: string | null;
+  highlight?: { title: number[][] };
   authenticity: string;
   toComplete: boolean;
   toImprove: boolean;
@@ -252,4 +253,5 @@ export interface SearchResult {
   pages: number;
   sort: string;
   facets: Record<FacetName, FacetValue[]>;
+  fuzzy?: boolean;
 }

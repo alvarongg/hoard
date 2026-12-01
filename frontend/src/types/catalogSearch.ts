@@ -30,6 +30,8 @@ export interface CatalogSearchCard {
   imageCount: number;
   relatedItemsGroup: string | null;
   isCurrent?: boolean;
+  /** [start, end) ranges of the title that matched the query. */
+  highlight?: { title: number[][]; subtitle: number[][] };
 }
 
 export interface CatalogSearchResponse {
@@ -39,6 +41,9 @@ export interface CatalogSearchResponse {
   limit: number;
   facets?: Record<string, FacetValue[] | { unlicensed: number }>;
   yearRange?: { min: number | null; max: number | null };
+  /** True when the plain query found nothing and typo tolerance was applied. */
+  fuzzy?: boolean;
+  didYouMean?: string | null;
 }
 
 export interface CatalogImage {

@@ -1048,14 +1048,22 @@
       "language": "Language",
       "label": "Label",
       "format": "Format",
-      "unlicensed": "Unlicensed only"
+      "unlicensed": "Unlicensed only",
+      "photo": "Photo",
+      "photoAny": "Any",
+      "photoWith": "With photo",
+      "photoWithout": "Without photo",
+      "price": "Latest price (USD)",
+      "priceMin": "From",
+      "priceMax": "To"
     },
     "sort": {
       "label": "Sort by",
       "title": "Title",
       "yearDesc": "Year (newest)",
       "yearAsc": "Year (oldest)",
-      "recent": "Recently added"
+      "recent": "Recently added",
+      "relevance": "Relevance"
     },
     "pagination": {
       "label": "Results pagination",
@@ -1120,7 +1128,8 @@
         "http_error": "HTTP error",
         "not_found": "no image at the source"
       }
-    }
+    },
+    "didYouMean": "No exact matches. Showing results similar to: {{title}}"
   },
   "parts": {
     "title": "Parts",
@@ -1542,5 +1551,57 @@
     "backupReady": "Backup downloaded: {{file}}. Keep it before continuing.",
     "backupAgain": "Download again",
     "backupFirst": "The delete button is enabled once you download the backup."
+  },
+  "gaps": {
+    "title": "Gaps",
+    "views": "Collection views",
+    "catalogs": "Catalogs of the collection",
+    "noCatalogs": "This collection has no linked catalogs yet",
+    "completeness": "Completeness of {{name}}",
+    "ownedOfTotal": "{{owned}} of {{total}}",
+    "missingCount": "{{count}} missing",
+    "costToComplete": "~{{cost}} to complete",
+    "wishlisted": "{{count}} in wishlist",
+    "totals": "{{percent}}% complete, {{missing}} missing, about {{cost}} to complete",
+    "missingTitle": "Missing items",
+    "missingSummary": "{{count}} missing, about {{cost}}",
+    "nothingMissing": "Nothing missing here",
+    "noPrice": "No price",
+    "inWishlist": "In wishlist (priority {{priority}})",
+    "addToWishlist": "Add to wishlist",
+    "addToWishlistLabel": "Add {{title}} to wishlist",
+    "sort": {
+      "title": "Title",
+      "price_asc": "Price (low to high)",
+      "price_desc": "Price (high to low)",
+      "year": "Year",
+      "priority": "Wishlist priority"
+    }
+  },
+  "shelf": {
+    "title": "Virtual shelf",
+    "controls": "Shelf controls",
+    "region": "Shelf",
+    "groupBy": "Group by",
+    "view": "View",
+    "covers": "Covers",
+    "spines": "Spines",
+    "zoom": "Zoom",
+    "count": "{{count}} items",
+    "empty": "No items on this shelf",
+    "unassigned": "Unassigned",
+    "group": {
+      "none": "No grouping",
+      "location": "Location",
+      "platform": "Platform",
+      "kind": "Type",
+      "condition": "Condition"
+    },
+    "sort": {
+      "title": "Title",
+      "year": "Year",
+      "acquired": "Acquired",
+      "recent": "Recently added"
+    }
   }
 }
