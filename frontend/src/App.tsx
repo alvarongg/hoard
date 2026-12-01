@@ -20,6 +20,8 @@ import { HomePage } from "./pages/HomePage";
 import { CollectionsPage } from "./pages/CollectionsPage";
 import { CollectionItemPage } from "./pages/CollectionItemPage";
 import { CollectionDetailPage } from "./pages/CollectionDetailPage";
+import { CollectionGapsPage } from "./pages/CollectionGapsPage";
+import { CollectionShelfPage } from "./pages/CollectionShelfPage";
 import { CatalogsPage } from "./pages/CatalogsPage";
 import { CatalogDetailPage } from "./pages/CatalogDetailPage";
 import { CatalogItemDetailPage } from "./pages/CatalogItemDetailPage";
@@ -35,14 +37,25 @@ import { StatsPage } from "./pages/StatsPage";
 import { AccessoriesPage } from "./pages/AccessoriesPage";
 import { ExportPage } from "./pages/ExportPage";
 import { ImportPage } from "./pages/ImportPage";
+import { PriceImportPage } from "./pages/PriceImportPage";
 import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
+import { TrashPage } from "./pages/TrashPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
+import { LocationsPage } from "./pages/LocationsPage";
+import { LabelsPage } from "./pages/LabelsPage";
+import { LandingPage } from "./pages/LandingPage";
+import { AuditsPage } from "./pages/AuditsPage";
+import { AuditPage } from "./pages/AuditPage";
 import { LoginPage } from "./pages/LoginPage";
+import { LoansPage } from "./pages/LoansPage";
+import { MaintenancePage } from "./pages/MaintenancePage";
+import { ScanPage } from "./pages/ScanPage";
 import { RequireAuth } from "./components/auth/RequireAuth";
 import { AuthProvider } from "./hooks/useAuth";
 import { FxProvider } from "./hooks/useFx";
 import { HeroUIProvider } from "@heroui/react";
+import { MotionProvider } from "./components/motion";
 
 const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -73,6 +86,8 @@ export const appRoutes: RouteObject[] = [
       { index: true, element: <HomePage /> },
       { path: "collections", element: <CollectionsPage /> },
       { path: "collections/:id", element: <CollectionDetailPage /> },
+      { path: "collections/:id/gaps", element: <CollectionGapsPage /> },
+      { path: "collections/:id/shelf", element: <CollectionShelfPage /> },
       {
         path: "collections/:collectionId/items/:itemId",
         element: <CollectionItemPage />,
@@ -92,13 +107,25 @@ export const appRoutes: RouteObject[] = [
       { path: "dashboard/:widget", element: <DashboardWidgetPage /> },
       { path: "stats", element: <StatsPage /> },
       { path: "pending", element: <PendingPage /> },
+      { path: "loans", element: <LoansPage /> },
+      { path: "maintenance", element: <MaintenancePage /> },
       { path: "accessories", element: <AccessoriesPage /> },
       { path: "export", element: <ExportPage /> },
       { path: "import", element: <ImportPage /> },
+      { path: "trash", element: <TrashPage /> },
+      { path: "price-import", element: <PriceImportPage /> },
       { path: "settings", element: <SettingsPage /> },
       { path: "settings/catalog-import", element: <CatalogImportPage /> },
       { path: "settings/backups", element: <BackupsPage /> },
       { path: "settings/:tab", element: <SettingsPage /> },
+      { path: "locations", element: <LocationsPage /> },
+      { path: "locations/:locationId", element: <LocationsPage /> },
+      { path: "labels", element: <LabelsPage /> },
+      { path: "audits", element: <AuditsPage /> },
+      { path: "audits/:auditId", element: <AuditPage /> },
+      { path: "l/:id", element: <LandingPage kind="location" /> },
+      { path: "i/:id", element: <LandingPage kind="item" /> },
+      { path: "scan", element: <ScanPage /> },
     ],
   },
     ],
@@ -147,6 +174,7 @@ export function App() {
       client={queryClient}
       persistOptions={{ persister, maxAge: CACHE_MAX_AGE_MS }}
     >
+      <MotionProvider>
       <HeroUIProvider>
         <AuthProvider>
           <FxProvider>
@@ -156,6 +184,7 @@ export function App() {
           </FxProvider>
         </AuthProvider>
       </HeroUIProvider>
+      </MotionProvider>
     </PersistQueryClientProvider>
   );
 }

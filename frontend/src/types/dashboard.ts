@@ -119,10 +119,15 @@ export type MoversByPeriod = Record<string, MoversPeriod>;
 
 export interface DashboardAlert {
   key: string;
-  kind: "under_target" | "back_in_stock" | "new_low" | "watch_failing";
+  kind: "under_target" | "back_in_stock" | "new_low" | "watch_failing" | "warranty_expiring";
   title: string;
-  wishlistItemId: string;
-  shop: string;
+  wishlistItemId?: string;
+  shop?: string;
+  /** warranty_expiring: owned copy, its collection, expiry date and days left. */
+  itemId?: string;
+  collectionId?: string;
+  expiresOn?: string;
+  daysLeft?: number;
   price?: number | null;
   currency?: string | null;
   target?: number;
@@ -207,10 +212,13 @@ export interface SearchHit {
   kind: string | null;
   platform: string | null;
   region: string | null;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
   country: string | null;
   year: number | null;
   condition: string;
   partsCode: string | null;
+  highlight?: { title: number[][] };
   authenticity: string;
   toComplete: boolean;
   toImprove: boolean;
@@ -252,4 +260,5 @@ export interface SearchResult {
   pages: number;
   sort: string;
   facets: Record<FacetName, FacetValue[]>;
+  fuzzy?: boolean;
 }

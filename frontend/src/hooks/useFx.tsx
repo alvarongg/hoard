@@ -26,7 +26,13 @@ export interface FxContextValue {
   convert: (amount: number, currency: string, date?: string) => Converted;
 }
 
-const DEFAULT_SETTINGS: FxSettings = { rateType: "blue", side: "sell", display: "both" };
+const DEFAULT_SETTINGS: FxSettings = {
+  rateType: "blue",
+  side: "sell",
+  display: "both",
+  baseCurrency: "USD",
+  onlineProvider: "off",
+};
 
 const FxContext = createContext<FxContextValue>({
   ready: false,

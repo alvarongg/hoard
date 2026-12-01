@@ -112,6 +112,10 @@ class CatalogItemPayload(BaseModel):
     cover_image_url: str | None = None
     release_year: int | None = None
     country: str | None = None
+    barcode: str | None = None
+    ean: str | None = None
+    upc: str | None = None
+    isbn: str | None = None
     images: list[ImagePayload] | None = None
     components: list[ComponentPayload] | None = None
     sources: list[SourcePayload] | None = None

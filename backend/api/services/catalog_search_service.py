@@ -11,16 +11,25 @@ import re
 import time
 from dataclasses import dataclass, field
 
-from sqlalchemy import String, and_, cast, func, or_, select
+from sqlalchemy import String, and_, case, cast, func, literal, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
+from api.models.price_history import CatalogPriceHistory
 from api.services.catalog_image_service import CatalogImageService, is_local_url
+from api.services.search_fuzzy import (
+    VOCABULARY_SAMPLE,
+    enable_trigram_threshold,
+    has_trgm,
+    word_pool,
+)
+from core.dialect import Dialect, current_dialect
 from core.exceptions import NotFoundError
+from core.text_search import correct_tokens, escape_like, highlight_ranges, tokenize
 
 MAX_FACET_VALUES = 200
 CACHE_TTL_SECONDS = 60.0
-SORTS = ("title", "year_desc", "year_asc", "recent")
+SORTS = ("relevance", "title", "year_desc", "year_asc", "recent")
 
 # Effective (joined) expressions.
 _PLATFORM = func.coalesce(CatalogItem.custom_fields["platform"].as_string(), Catalog.platform)
@@ -51,6 +60,22 @@ FACETS: dict[str, tuple[object, str | None]] = {
 }
 DEFAULT_FACETS = ("kind", "brand", "region", "country")
 
+_HAS_PHOTO = or_(
+    func.coalesce(CatalogItem.cover_image_url, "") != "",
+    func.coalesce(cast(CatalogItem.images, String), "null").not_in(["null", "[]"]),
+)
+_LATEST_PRICE = (
+    select(CatalogPriceHistory.price)
+    .where(
+        CatalogPriceHistory.catalog_item_id == CatalogItem.id,
+        CatalogPriceHistory.currency == "USD",
+    )
+    .order_by(CatalogPriceHistory.price_date.desc())
+    .limit(1)
+    .correlate(CatalogItem)
+    .scalar_subquery()
+)
+
 
 @dataclass
 class SearchParams:
@@ -61,6 +86,13 @@ class SearchParams:
     year_min: int | None = None
     year_max: int | None = None
     unlicensed: bool | None = None
+    has_photo: bool | None = None
+    price_min: float | None = None
+    price_max: float | None = None
+    #: Set by the service: token -> spelling variants once the search turned fuzzy.
+    expanded: dict[str, list[str]] = field(default_factory=dict)
+    #: Set by the service on PostgreSQL with pg_trgm when the search turned fuzzy.
+    trigram: bool = False
     filters: dict[str, list[str]] = field(default_factory=dict)
     sort: str = "title"
     skip: int = 0
@@ -70,7 +102,7 @@ class SearchParams:
     def cache_key(self) -> tuple:
         return (
             self.q, self.catalog_id, self.catalog_ids, self.year_min, self.year_max,
-            self.unlicensed,
+            self.unlicensed, self.has_photo, self.price_min, self.price_max,
             tuple(sorted((k, tuple(sorted(v))) for k, v in self.filters.items() if v)),
             tuple(sorted(self.facets)),
         )
@@ -84,8 +116,7 @@ def invalidate_cache() -> None:
     _cache.clear()
 
 
-def _like_escape(token: str) -> str:
-    return token.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+_like_escape = escape_like
 
 
 def _token_match(expr, values: list[str], sep: str):
@@ -107,6 +138,25 @@ def _condition(name: str, values: list[str]):
     return expr.in_(values)  # type: ignore[attr-defined]
 
 
+def _text_conditions(p: SearchParams) -> list:
+    """One condition per query token over the accent-folded ``search_text``."""
+    out = []
+    for token in tokenize(p.q):
+        options = [
+            CatalogItem.search_text.like(f"%{escape_like(v)}%", escape="\\")
+            for v in p.expanded.get(token, [token])
+        ]
+        if p.trigram:
+            options.append(literal(token).op("<%")(CatalogItem.search_text))
+        out.append(or_(*options))
+    return out
+
+
+def _fts_query(tokens: list[str]) -> str:
+    """Prefix ``to_tsquery`` text; tokens are folded alphanumerics, so it is safe."""
+    return " & ".join(f"{t}:*" for t in tokens)
+
+
 def build_conditions(p: SearchParams, exclude: set[str] | None = None) -> list:
     """SQL conditions for ``p`` leaving out the filters named in ``exclude``."""
     exclude = exclude or set()
@@ -115,8 +165,8 @@ def build_conditions(p: SearchParams, exclude: set[str] | None = None) -> list:
         conds.append(CatalogItem.catalog_id == p.catalog_id)
     if p.catalog_ids:
         conds.append(CatalogItem.catalog_id.in_(p.catalog_ids))
-    for token in p.q.split()[:6]:
-        conds.append(CatalogItem.title.ilike(f"%{_like_escape(token)}%", escape="\\"))
+    if "q" not in exclude:
+        conds.extend(_text_conditions(p))
     for name, values in p.filters.items():
         if values and name in FACETS and name not in exclude:
             conds.append(_condition(name, values))
@@ -125,6 +175,12 @@ def build_conditions(p: SearchParams, exclude: set[str] | None = None) -> list:
             conds.append(CatalogItem.release_year >= p.year_min)
         if p.year_max is not None:
             conds.append(CatalogItem.release_year <= p.year_max)
+    if p.has_photo is not None:
+        conds.append(_HAS_PHOTO if p.has_photo else ~_HAS_PHOTO)
+    if p.price_min is not None:
+        conds.append(_LATEST_PRICE >= p.price_min)
+    if p.price_max is not None:
+        conds.append(_LATEST_PRICE <= p.price_max)
     if p.unlicensed is not None and "unlicensed" not in exclude:
         flag = _UNLICENSED.in_(["true", "1"])
         conds.append(flag if p.unlicensed else or_(_UNLICENSED.is_(None), ~flag))
@@ -135,6 +191,32 @@ def _base(*cols):
     return select(*cols).select_from(CatalogItem).join(
         Catalog, Catalog.id == CatalogItem.catalog_id
     )
+
+
+def _relevance(p: SearchParams, dialect: Dialect) -> list:
+    tokens = tokenize(p.q)
+    if not tokens:
+        return [CatalogItem.title, CatalogItem.id]
+    phrase = escape_like(" ".join(tokens))
+    text_col = CatalogItem.search_text
+    bucket = case(
+        (text_col.like(f"{phrase}%", escape="\\"), 0),
+        (text_col.like(f"% {phrase}%", escape="\\"), 1),
+        (text_col.like(f"%{phrase}%", escape="\\"), 2),
+        else_=3,
+    )
+    order: list = [bucket]
+    if dialect is Dialect.POSTGRESQL:
+        if p.trigram:
+            order.append(func.word_similarity(" ".join(tokens), text_col).desc())
+        order.append(
+            func.ts_rank_cd(
+                func.to_tsvector("simple", func.coalesce(text_col, "")),
+                func.to_tsquery("simple", _fts_query(tokens)),
+            ).desc()
+        )
+    order.append(func.length(CatalogItem.title))
+    return [*order, CatalogItem.title, CatalogItem.id]
 
 
 def _order(sort: str) -> list:
@@ -171,7 +253,57 @@ class CatalogSearchService:
 
     # ------------------------------------------------------------------
 
+    async def _make_fuzzy(self, p: SearchParams, tokens: list[str]) -> bool:
+        """Widen ``p`` to tolerate typos; True when something changed."""
+        if await has_trgm(self._db):
+            await enable_trigram_threshold(self._db)
+            p.trigram = True
+            return True
+        rows = (
+            await self._db.execute(
+                _base(CatalogItem.search_text)
+                .where(*build_conditions(p, {"q"}))
+                .limit(VOCABULARY_SAMPLE)
+            )
+        ).scalars().all()
+        expanded = correct_tokens(tokens, word_pool(list(rows)))
+        p.expanded = {t: v for t, v in expanded.items() if v != [t]}
+        return bool(p.expanded)
+
+    async def _prepare_text_query(self, p: SearchParams) -> bool:
+        """Fall back to fuzzy matching when the plain query finds nothing."""
+        tokens = tokenize(p.q)
+        p.expanded, p.trigram = {}, False
+        if not tokens or await self._count(build_conditions(p)):
+            return False
+        return await self._make_fuzzy(p, tokens)
+
+    def _highlights(self, p: SearchParams, items: list[dict]) -> None:
+        tokens = tokenize(p.q)
+        words = {w for t in tokens for w in p.expanded.get(t, [t])}
+        for item in items:
+            item["highlight"] = {
+                "title": highlight_ranges(item["title"], words),
+                "subtitle": highlight_ranges(item["subtitle"], words),
+            }
+
+    async def suggest(self, q: str, limit: int = 8) -> list[dict]:
+        """Autocomplete: titles starting with, then containing, the typed text."""
+        p = SearchParams(q=q)
+        tokens = tokenize(q)
+        if not tokens:
+            return []
+        stmt = (
+            _base(CatalogItem.id, CatalogItem.title, Catalog.name.label("catalog_name"))
+            .where(*build_conditions(p))
+            .order_by(*_relevance(p, current_dialect(self._db)))
+            .limit(limit)
+        )
+        rows = (await self._db.execute(stmt)).all()
+        return [{"id": r.id, "title": r.title, "catalog_name": r.catalog_name} for r in rows]
+
     async def search(self, p: SearchParams, *, with_facets: bool = True) -> dict:
+        fuzzy = await self._prepare_text_query(p)
         cols = (
             CatalogItem.id, CatalogItem.title, CatalogItem.subtitle,
             CatalogItem.catalog_id, Catalog.name.label("catalog_name"),
@@ -182,20 +314,25 @@ class CatalogSearchService:
             CatalogItem.related_items_group,
         )
         conds = build_conditions(p)
-        stmt = (
-            _base(*cols).where(*conds).order_by(*_order(p.sort))
-            .offset(p.skip).limit(p.limit)
+        order = (
+            _relevance(p, current_dialect(self._db)) if p.sort == "relevance" else _order(p.sort)
         )
+        stmt = _base(*cols).where(*conds).order_by(*order).offset(p.skip).limit(p.limit)
         rows = (await self._db.execute(stmt)).all()
         items = [self._card(r) for r in rows]
         await self._attach_local(items)
+        self._highlights(p, items)
 
         extras: dict = {}
         if with_facets:
             extras = await self._totals_and_facets(p)
         else:
             extras = {"total": await self._count(conds)}
-        return {"items": items, **extras, "skip": p.skip, "limit": p.limit}
+        return {
+            "items": items, **extras, "skip": p.skip, "limit": p.limit,
+            "fuzzy": fuzzy,
+            "did_you_mean": items[0]["title"] if fuzzy and items else None,
+        }
 
     async def _count(self, conds: list) -> int:
         return (

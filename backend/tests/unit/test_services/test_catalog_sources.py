@@ -7,7 +7,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
 
-from scripts.gen_catalog import fuzzy, hwsources, nointro, pricecharting, sources, wikiimages  # noqa: E402
+from scripts.gen_catalog import (  # noqa: E402
+    fuzzy,
+    hwsources,
+    nointro,
+    pricecharting,
+    sources,
+    wikiimages,
+)
 
 # ----------------------------- PriceCharting -----------------------------
 

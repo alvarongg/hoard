@@ -14,10 +14,17 @@ from sqlalchemy import (
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from api.models.base import DBUUID, Base, StringArray, TimestampMixin, UUIDMixin
+from api.models.base import (
+    DBUUID,
+    Base,
+    SoftDeleteMixin,
+    StringArray,
+    TimestampMixin,
+    UUIDMixin,
+)
 
 
-class WishlistItem(UUIDMixin, TimestampMixin, Base):
+class WishlistItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     """An item the user wants to acquire for a collection."""
 
     __tablename__ = "wishlist_items"

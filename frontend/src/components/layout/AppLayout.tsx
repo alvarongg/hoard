@@ -1,17 +1,20 @@
-import { Outlet, NavLink } from "react-router-dom";
+import { Outlet, NavLink, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Navigation } from "./Navigation";
 import { HeaderSearch } from "./HeaderSearch";
 import { SkipLink } from "../ui/SkipLink";
 import { OfflineBanner } from "../offline/OfflineBanner";
+import { NotificationBell } from "../notifications/NotificationBell";
 import { SyncStatusPanel } from "../offline/SyncStatusPanel";
 import { OperationQueuedAnnouncer } from "../offline/OperationQueuedAnnouncer";
 import { AnnouncementProvider } from "../../hooks/useAnnouncement";
+import { PageTransition } from "../motion";
 import { useAuth } from "../../hooks/useAuth";
 
 export function AppLayout() {
   const { t } = useTranslation();
   const { user, logout } = useAuth();
+  const { pathname } = useLocation();
 
   return (
     <AnnouncementProvider>
@@ -29,6 +32,7 @@ export function AppLayout() {
             </div>
             <div className="flex items-center gap-4">
               <HeaderSearch />
+              <NotificationBell />
               <SyncStatusPanel />
               {user && (
                 <div className="flex items-center gap-2 text-sm">
@@ -48,7 +52,9 @@ export function AppLayout() {
           </div>
         </header>
         <main id="main-content" className="mx-auto max-w-[120rem] px-4 py-6 sm:px-6 lg:px-8" tabIndex={-1}>
-          <Outlet />
+          <PageTransition routeKey={pathname}>
+            <Outlet />
+          </PageTransition>
         </main>
       </div>
     </AnnouncementProvider>

@@ -83,6 +83,7 @@ export interface CollectionItem {
   id: string;
   collectionId: string;
   catalogItemId: string;
+  barcode?: string | null;
   condition: ItemCondition;
   isComplete: boolean;
   notes: string | null;
@@ -107,8 +108,14 @@ export interface CollectionItem {
   supplierName?: string | null;
   authenticityNotes: string | null;
   countryOfOrigin: string | null;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
   conditionNotes: string | null;
   customFields: Record<string, unknown> | null;
+  tags?: string[] | null;
+  subCategoryId?: string | null;
   catalogTitle: string | null;
   catalogName: string | null;
   catalogCoverImageUrl?: string | null;
@@ -119,6 +126,8 @@ export interface CollectionItem {
 export interface CollectionItemCreate {
   catalogItemId: string;
   condition: ItemCondition;
+  /** Scanned EAN/UPC/ISBN of this copy (canonicalized by the API). */
+  barcode?: string | null;
   isComplete?: boolean;
   notes?: string;
   purchasePrice?: number;
@@ -141,6 +150,11 @@ export interface CollectionItemCreate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
+  tags?: string[];
 }
 
 export interface CollectionItemUpdate {
@@ -157,7 +171,7 @@ export interface CollectionItemUpdate {
   notes?: string;
   purchasePrice?: number;
   purchaseCurrency?: string;
-  purchaseDate?: string;
+  purchaseDate?: string | null;
   acquisitionType?: AcquisitionType;
   storageLocation?: string;
   supplierId?: string | null;
@@ -166,6 +180,11 @@ export interface CollectionItemUpdate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
+  tags?: string[];
 }
 
 export interface CatalogItem {

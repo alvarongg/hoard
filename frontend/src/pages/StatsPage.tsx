@@ -3,6 +3,8 @@ import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { MetricCard } from "../components/stats/MetricCard";
+import { RoiSection } from "../components/stats/RoiSection";
+import { InsuranceReportPanel } from "../components/stats/InsuranceReportPanel";
 import { CollectionStatsTable } from "../components/stats/CollectionStatsTable";
 import { CategoryStatsTable } from "../components/stats/CategoryStatsTable";
 import {
@@ -122,6 +124,8 @@ export function StatsPage() {
           </div>
         </section>
       )}
+      <RoiSection />
+      <InsuranceReportPanel />
     </main>
   );
 }

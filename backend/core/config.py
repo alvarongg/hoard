@@ -10,6 +10,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     """Application settings loaded from environment variables."""
 
+    # Air-gapped switch: when true, every feature that needs the internet
+    # (rate providers, remote catalog library, image mirror, price lookups) is blocked.
+    OFFLINE_MODE: bool = False
     DATABASE_URL: str = "postgresql+asyncpg://hoard:changeme@db:5432/hoard"
     SECRET_KEY: str = "change-this"
     CORS_ORIGINS: str = "http://localhost,http://localhost:3000"
@@ -40,6 +43,11 @@ class Settings(BaseSettings):
     IMAGE_MIRROR_EST_BYTES: int = 80_000
     # Allow private/loopback source hosts (tests / lab only; SSRF guard otherwise).
     IMAGE_MIRROR_ALLOW_PRIVATE: bool = False
+    # Document attachments (invoice, manual, grading certificate) per item.
+    ATTACHMENT_MAX_MB: int = 20
+    # Base URL encoded in QR labels (e.g. http://192.168.0.9:8085). When empty the
+    # URL of the incoming request is used. Labels always point to /l/<id> or /i/<id>.
+    PUBLIC_BASE_URL: str = ""
     SEARCH_SIMILARITY_THRESHOLD: float = 0.3
     # First-run admin. If ADMIN_PASSWORD is empty a random one is generated and
     # written to BACKUP_DIR/initial_admin_password.txt (mode 0600).

@@ -31,6 +31,7 @@ from api.services.catalog_import_service import (
     CatalogImportService,
 )
 from core.exceptions import NotFoundError, ToolUnavailableError, ValidationError
+from core.offline import ensure_online
 
 MANIFEST_NAME = "manifest.json"
 _HTTP_TIMEOUT = 30
@@ -105,6 +106,7 @@ class RemoteCatalogSource:
         return url
 
     def _fetch(self, rel: str) -> bytes:
+        ensure_online("catalog-library-url")
         url = self._build_url(rel)
         req = urllib.request.Request(
             url, headers={"User-Agent": "HoardCatalogLibrary/1.0"}

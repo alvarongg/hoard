@@ -70,6 +70,11 @@ export function CatalogsPage() {
           )}
           {search.data && (
             <>
+              {search.data.fuzzy && search.data.didYouMean && (
+                <p role="status" className="mb-2 text-sm text-content">
+                  {t("catalogUx.didYouMean", { title: search.data.didYouMean })}
+                </p>
+              )}
               <p role="status" className="mb-3 text-sm text-content-muted">
                 {t("catalogUx.resultsCount", { count: search.data.total })}
               </p>

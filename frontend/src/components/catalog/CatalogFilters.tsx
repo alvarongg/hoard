@@ -11,6 +11,7 @@ import {
 } from "../../lib/catalogSearchState";
 import type { CatalogSearchResponse, FacetValue } from "../../types/catalogSearch";
 import { YearRange } from "./YearRange";
+import { PhotoAndPriceFilters } from "./PhotoAndPriceFilters";
 
 const VISIBLE = 8;
 
@@ -124,6 +125,9 @@ export function CatalogFilters({ state, data, mode, onChange }: CatalogFiltersPr
                 yearMin: null,
                 yearMax: null,
                 unlicensed: false,
+                hasPhoto: null,
+                priceMin: null,
+                priceMax: null,
               })
             }
           >
@@ -154,6 +158,8 @@ export function CatalogFilters({ state, data, mode, onChange }: CatalogFiltersPr
           onChange={(min, max) => onChange(withFilterChange(state, { yearMin: min, yearMax: max }))}
         />
       </fieldset>
+
+      <PhotoAndPriceFilters state={state} onChange={onChange} />
 
       {mode === "catalog" && (
         <div className="flex items-center gap-2 text-sm">

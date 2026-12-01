@@ -1,0 +1,86 @@
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { monthGrid } from "../../lib/dates";
+import type { MaintenanceEntry } from "../../types/maintenance";
+
+interface MaintenanceCalendarProps {
+  year: number;
+  month: number; // 0-based
+  entries: MaintenanceEntry[];
+}
+
+const DAY_MS = 86400000;
+const REFERENCE_MONDAY = new Date(2024, 0, 1);
+
+function entryTone(entry: MaintenanceEntry): string {
+  if (entry.isDone) return "bg-green-100 text-green-900 line-through";
+  return entry.isOverdue ? "bg-red-100 text-red-900" : "bg-blue-100 text-blue-900";
+}
+
+function entryLink(entry: MaintenanceEntry): string {
+  return entry.collectionId
+    ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
+    : "/maintenance";
+}
+
+/** Month grid: each day lists the maintenance due that day (overdue in red). */
+export function MaintenanceCalendar({ year, month, entries }: MaintenanceCalendarProps) {
+  const { t, i18n } = useTranslation();
+  const cells = monthGrid(year, month);
+  const byDate = new Map<string, MaintenanceEntry[]>();
+  for (const entry of entries) {
+    byDate.set(entry.dueDate, [...(byDate.get(entry.dueDate) ?? []), entry]);
+  }
+  const weekdays = Array.from({ length: 7 }, (_, i) =>
+    new Date(REFERENCE_MONDAY.getTime() + i * DAY_MS).toLocaleDateString(i18n.language, {
+      weekday: "short",
+    }),
+  );
+  const title = new Date(year, month, 1).toLocaleDateString(i18n.language, {
+    month: "long",
+    year: "numeric",
+  });
+
+  return (
+    <table className="w-full table-fixed border-collapse text-sm">
+      <caption className="mb-2 text-left text-lg font-semibold capitalize">{title}</caption>
+      <thead>
+        <tr>
+          {weekdays.map((day) => (
+            <th key={day} scope="col" className="border border-gray-200 p-1 text-center">
+              {day}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {Array.from({ length: cells.length / 7 }, (_, week) => (
+          <tr key={week}>
+            {cells.slice(week * 7, week * 7 + 7).map((cell) => (
+              <td
+                key={cell.date}
+                className={`h-24 border border-gray-200 p-1 align-top ${cell.inMonth ? "" : "bg-gray-50 text-gray-500"}`}
+              >
+                <span className="block text-xs">{Number(cell.date.slice(8))}</span>
+                <ul className="flex flex-col gap-0.5">
+                  {(byDate.get(cell.date) ?? []).map((entry) => (
+                    <li key={entry.id}>
+                      <Link
+                        to={entryLink(entry)}
+                        className={`block truncate rounded px-1 text-xs ${entryTone(entry)}`}
+                        title={`${entry.itemTitle} · ${entry.maintenanceType}`}
+                      >
+                        {entry.isOverdue && !entry.isDone ? `${t("maintenance.overdue")}: ` : ""}
+                        {entry.itemTitle} · {entry.maintenanceType}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}

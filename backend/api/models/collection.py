@@ -23,7 +23,14 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
 
-from api.models.base import DBUUID, Base, StringArray, TimestampMixin, UUIDMixin
+from api.models.base import (
+    DBUUID,
+    Base,
+    SoftDeleteMixin,
+    StringArray,
+    TimestampMixin,
+    UUIDMixin,
+)
 
 if TYPE_CHECKING:
     from api.models.accessory import ItemAccessory, ItemComponent
@@ -73,7 +80,7 @@ class Collection(UUIDMixin, TimestampMixin, Base):
         return f"<Collection(id={self.id!r}, name={self.name!r})>"
 
 
-class CollectionItem(UUIDMixin, TimestampMixin, Base):
+class CollectionItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     """Collection item model — a real item the user owns in a collection."""
 
     __tablename__ = "collection_items"
@@ -91,6 +98,7 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
 
     # Override / notes
     title_override: Mapped[str | None] = mapped_column(String(500), nullable=True)
+    barcode: Mapped[str | None] = mapped_column(String(32), nullable=True, index=True)
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     # Condition
@@ -120,6 +128,13 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
     )
     storage_position: Mapped[str | None] = mapped_column(
         String(100), nullable=True,
+    )
+
+    # Structured location (tree); ``storage_location`` stays as free text.
+    location_id: Mapped[str | None] = mapped_column(
+        DBUUID(),
+        ForeignKey("locations.id", ondelete="SET NULL"),
+        nullable=True,
     )
 
     # Origin (ISO 3166-1 alpha-2 country where the item was made/sold)
@@ -191,6 +206,15 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
     improve_parts: Mapped[list | None] = mapped_column(JSON, nullable=True)
     #: Denormalised parts summary ``{"code", "held": [...], "missing": [...]}``.
     parts_summary: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+
+    # First-class identification fields (serial / lot / region of this copy).
+    serial_number: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    lot_number: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    #: Region of this copy (PAL, NTSC-U, NTSC-J...); falls back to the catalog's.
+    region: Mapped[str | None] = mapped_column(String(50), nullable=True)
+
+    # Warranty (``purchase_date`` is the start; this is the expiry).
+    warranty_expires_on: Mapped[str | None] = mapped_column(Date, nullable=True)
 
     # Custom / tags / sale
     custom_fields: Mapped[dict] = mapped_column(JSON, nullable=False, default=dict)

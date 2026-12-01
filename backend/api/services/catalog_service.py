@@ -16,10 +16,12 @@ from api.schemas.catalog import (
     CatalogItemUpdate,
     CatalogUpdate,
 )
+from api.services.audit_service import AuditService, snapshot
 from api.services.catalog_image_service import CatalogImageService, is_local_url
 from api.services.catalog_import_service import EDITED_FIELDS_KEY
 from api.services.catalog_search_service import invalidate_cache
 from api.services.component_templates import ROLES, template_for
+from api.services.trash_service import TrashService
 from core.config import get_settings
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
@@ -144,7 +146,7 @@ class CatalogService:
             NotFoundError: If the item does not exist.
         """
         item = await self._db.get(CatalogItem, item_id)
-        if item is None:
+        if item is None or item.deleted_at is not None:
             raise NotFoundError(f"Catalog item '{item_id}' not found")
         return item
 
@@ -184,6 +186,7 @@ class CatalogService:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_item(item_id)
+        before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
         old_cf = dict(item.custom_fields or {})
         edited = set(old_cf.get(EDITED_FIELDS_KEY) or [])
@@ -210,19 +213,23 @@ class CatalogService:
         if new_cf is not None or edited:
             item.custom_fields = final_cf
 
+        AuditService(self._db).record_changes(
+            "catalog_item", item.id, before, snapshot(item), item.title
+        )
         await self._db.commit()
         await self._db.refresh(item)
         invalidate_cache()
         return item
 
     async def delete_item(self, item_id: str) -> None:
-        """Delete a catalog item.
+        """Move a catalog item to the trash.
 
         Raises:
             NotFoundError: If the item does not exist.
+            ValidationError: If a collection still holds a copy of it.
         """
         item = await self.get_item(item_id)
-        await self._db.delete(item)
+        await TrashService(self._db).move_to_trash("catalog_item", item)
         await self._db.commit()
         invalidate_cache()
 

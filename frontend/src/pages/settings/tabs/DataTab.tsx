@@ -6,6 +6,7 @@ import { WipeCollectionCard } from "../WipeCollectionCard";
 
 const LINKS = [
   { to: "/import", key: "navigation.import", hint: "settings.importHint" },
+  { to: "/price-import", key: "priceImport.title", hint: "priceImport.subtitle" },
   { to: "/export", key: "navigation.export", hint: "settings.exportHint" },
   { to: "/settings/backups", key: "navigation.backups", hint: "settings.backupsHint" },
 ] as const;

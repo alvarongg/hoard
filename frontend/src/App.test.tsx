@@ -4,6 +4,10 @@ import { createMemoryRouter, RouterProvider } from "react-router-dom";
 import { appRoutes } from "./App";
 import { ThemeProvider } from "./theme/ThemeProvider";
 
+vi.mock("./hooks/useNotifications", () => ({
+  useNotifications: () => ({ data: { items: [], count: 0, criticalCount: 0 } }),
+}));
+
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string) => key,

@@ -54,7 +54,12 @@
     "backups": "Backups",
     "settings": "Settings",
     "pending": "Pending",
-    "myItems": "My items"
+    "myItems": "My items",
+    "loans": "Loans",
+    "maintenance": "Maintenance",
+    "trash": "Trash",
+    "locations": "Locations",
+    "scan": "Scan"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -766,8 +771,12 @@
       "catalogs": "Catalogs",
       "data": "Data",
       "extension": "Extension",
-      "fx": "Exchange rate"
-    }
+      "fx": "Exchange rate",
+      "customFields": "Custom fields",
+      "audit": "Change log"
+    },
+    "reduceMotion": "Reduce animations",
+    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting."
   },
   "catalogLibrary": {
     "title": "Official catalogs",
@@ -1048,14 +1057,22 @@
       "language": "Language",
       "label": "Label",
       "format": "Format",
-      "unlicensed": "Unlicensed only"
+      "unlicensed": "Unlicensed only",
+      "photo": "Photo",
+      "photoAny": "Any",
+      "photoWith": "With photo",
+      "photoWithout": "Without photo",
+      "price": "Latest price (USD)",
+      "priceMin": "From",
+      "priceMax": "To"
     },
     "sort": {
       "label": "Sort by",
       "title": "Title",
       "yearDesc": "Year (newest)",
       "yearAsc": "Year (oldest)",
-      "recent": "Recently added"
+      "recent": "Recently added",
+      "relevance": "Relevance"
     },
     "pagination": {
       "label": "Results pagination",
@@ -1120,7 +1137,8 @@
         "http_error": "HTTP error",
         "not_found": "no image at the source"
       }
-    }
+    },
+    "didYouMean": "No exact matches. Showing results similar to: {{title}}"
   },
   "parts": {
     "title": "Parts",
@@ -1254,6 +1272,74 @@
     "deleteCopy": "Delete the copy",
     "deleteConfirm": "The copy is deleted from every collection. Sure?",
     "deleteYes": "Yes, delete"
+  },
+  "itemExtras": {
+    "identity": {
+      "serial": "Serial number",
+      "lot": "Lot / batch",
+      "region": "Region",
+      "purchaseDate": "Purchase date",
+      "warrantyExpires": "Warranty expires",
+      "warranty": {
+        "active": "Warranty active · {{count}} d left",
+        "expiringSoon": "Warranty ends soon · {{count}} d left",
+        "expired": "Warranty expired {{count}} d ago"
+      }
+    },
+    "attachments": {
+      "title": "Documents",
+      "hint": "Invoice, manual or grading certificate (PDF or image). Stored on this server and only visible when signed in.",
+      "kind": "Document type",
+      "kinds": {
+        "invoice": "Invoice",
+        "manual": "Manual",
+        "certificate": "Grading certificate",
+        "other": "Other"
+      },
+      "titleField": "Title (optional)",
+      "upload": "Attach a document",
+      "badType": "Only PDF, JPEG, PNG or WebP files are accepted",
+      "error": "The document could not be saved",
+      "empty": "No documents attached",
+      "preview": "Preview",
+      "previewOf": "Preview {{name}}",
+      "previewAlt": "Preview of {{name}}",
+      "download": "Download",
+      "downloadOf": "Download {{name}}",
+      "delete": "Delete",
+      "deleteOf": "Delete {{name}}",
+      "deleteYes": "Yes, delete"
+    },
+    "relations": {
+      "title": "Related items",
+      "hint": "Link this copy to other copies you own: manual, box, DLC, console or accessory.",
+      "empty": "No related items",
+      "add": "Link an item",
+      "type": "The linked item is a…",
+      "search": "Search your items",
+      "noResults": "No items found",
+      "link": "Link",
+      "linkOf": "Link {{name}}",
+      "unlink": "Unlink",
+      "unlinkOf": "Unlink {{name}}",
+      "error": "The item could not be linked",
+      "outgoing": {
+        "manual": "Manual",
+        "box": "Box",
+        "dlc": "DLC",
+        "console": "Console",
+        "accessory": "Accessory",
+        "related": "Related"
+      },
+      "incoming": {
+        "manual": "Manual of",
+        "box": "Box of",
+        "dlc": "DLC of",
+        "console": "Console of",
+        "accessory": "Accessory of",
+        "related": "Related"
+      }
+    }
   },
   "sources": {
     "kinds": {
@@ -1422,8 +1508,10 @@
         "under_target": "Under target",
         "back_in_stock": "Back in stock",
         "new_low": "New low",
-        "watch_failing": "Watch failing"
-      }
+        "watch_failing": "Watch failing",
+        "warranty_expiring": "Warranty expiring"
+      },
+      "warranty": "{{title}}: warranty ends on {{date}} ({{count}} d left)"
     },
     "activity": {
       "title": "Recent activity",
@@ -1516,7 +1604,11 @@
     "addToLabel": "Target collection for {{title}}",
     "addConfirm": "Add {{title}} to the chosen collection",
     "add": "Add",
-    "inCollection": "Search and filter in this collection"
+    "inCollection": "Search and filter in this collection",
+    "price": "Purchase price",
+    "withPrice": "With price",
+    "withoutPrice": "Without price",
+    "tags": "Tags"
   },
   "wipe": {
     "title": "Delete the whole collection",
@@ -1542,5 +1634,481 @@
     "backupReady": "Backup downloaded: {{file}}. Keep it before continuing.",
     "backupAgain": "Download again",
     "backupFirst": "The delete button is enabled once you download the backup."
+  },
+  "notifications": {
+    "title": "Reminders",
+    "bell": "Reminders: {{count}}",
+    "empty": "Nothing needs your attention.",
+    "kind": {
+      "loan_overdue": "{{title}} is {{days}} days overdue (lent to {{detail}})",
+      "loan_due_soon": "{{title}} is due back in {{days}} days (lent to {{detail}})",
+      "maintenance_overdue": "{{title}}: {{detail}} is {{days}} days overdue",
+      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days"
+    }
+  },
+  "loans": {
+    "title": "Loans",
+    "pageTitle": "Lent items",
+    "filter": "Filter loans",
+    "filters": {
+      "active": "Lent now",
+      "overdue": "Overdue",
+      "returned": "Returned"
+    },
+    "empty": "No loans here.",
+    "item": "Item",
+    "borrower": "Lent to",
+    "contact": "Contact",
+    "expectedReturn": "Expected return",
+    "loanedAt": "Lent on",
+    "status": "Status",
+    "onLoan": "On loan",
+    "returnedOn": "Returned {{date}}",
+    "overdueDays": "{{count}} days overdue",
+    "lend": "Lend",
+    "lendError": "Could not lend this item. It may already be on loan.",
+    "lentTo": "Lent to {{name}}",
+    "expectedOn": "back by {{date}}",
+    "markReturned": "Mark returned",
+    "markReturnedFor": "Mark {{title}} as returned",
+    "history": "Loan history",
+    "historyEmpty": "This item has never been lent.",
+    "stillOut": "still out"
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "pageTitle": "Maintenance planner",
+    "view": "View",
+    "filter": "Filter maintenance",
+    "views": {
+      "list": "List",
+      "calendar": "Calendar"
+    },
+    "states": {
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "done": "Done"
+    },
+    "empty": "No maintenance here.",
+    "type": "Type (e.g. battery)",
+    "dueDate": "Due date",
+    "intervalDays": "Repeat every (days)",
+    "schedule": "Schedule",
+    "nonePending": "No pending maintenance.",
+    "everyDays": "every {{count}} days",
+    "overdue": "Overdue",
+    "done": "Done",
+    "markDone": "Mark done",
+    "markDoneFor": "Mark maintenance of {{title}} as done",
+    "history": "Maintenance history"
+  },
+  "tags": {
+    "title": "Tags",
+    "add": "Add tag",
+    "placeholder": "New tag and Enter",
+    "remove": "Remove tag {{tag}}"
+  },
+  "smartLists": {
+    "title": "Smart lists",
+    "empty": "Save a filter to reuse it.",
+    "name": "List name",
+    "save": "Save",
+    "delete": "Delete list {{name}}"
+  },
+  "customFields": {
+    "title": "Custom fields",
+    "hint": "Define which extra data each sub-category has. They show up in the form and on each item's page.",
+    "mainCategory": "Category",
+    "subCategory": "Sub-category",
+    "empty": "This sub-category has no custom fields.",
+    "add": "Add field",
+    "key": "Key (a-z, 0-9, _)",
+    "keyInvalid": "Use lowercase letters, digits and _, starting with a letter.",
+    "label": "Label",
+    "type": "Type",
+    "options": "Options (comma separated)",
+    "required": "Required",
+    "create": "Create field",
+    "choose": "Choose…",
+    "editLabel": "Edit field {{name}}",
+    "deleteLabel": "Delete field {{name}}",
+    "deleteYes": "Yes, delete",
+    "types": {
+      "text": "Text",
+      "number": "Number",
+      "date": "Date",
+      "boolean": "Yes / No",
+      "select": "Option list"
+    }
+  },
+  "history": {
+    "title": "Change history",
+    "adminTitle": "Change log",
+    "adminHint": "Who changed what and when, across all items.",
+    "empty": "No changes recorded.",
+    "system": "System",
+    "emptyValue": "(empty)",
+    "filterType": "Item type",
+    "filterUser": "User",
+    "actions": {
+      "created": "Created",
+      "deleted": "Moved to trash",
+      "restored": "Restored",
+      "purged": "Deleted for good",
+      "updated": "Updated"
+    }
+  },
+  "trash": {
+    "title": "Trash",
+    "description": "Deleted items can be restored until the trash is emptied.",
+    "empty": "Empty trash",
+    "emptyConfirm": "Everything will be deleted for good.",
+    "emptyYes": "Yes, empty it",
+    "filterType": "Type",
+    "allTypes": "All",
+    "emptyTitle": "The trash is empty",
+    "emptyDescription": "Whatever you delete will show up here.",
+    "item": "Item",
+    "type": "Type",
+    "deletedAt": "Deleted",
+    "actions": "Actions",
+    "restore": "Restore",
+    "restoreLabel": "Restore {{name}}",
+    "purge": "Delete forever",
+    "purgeLabel": "Delete {{name}} forever",
+    "types": {
+      "collection_item": "Collection item",
+      "catalog_item": "Catalog item",
+      "wishlist_item": "Wishlist item"
+    },
+    "retention": {
+      "title": "Trash retention",
+      "days": "Days to keep",
+      "hint": "After that period items are deleted automatically. 0 = only emptied by hand.",
+      "invalid": "Enter a number between 0 and 3650.",
+      "saved": "Saved."
+    }
+  },
+  "locations": {
+    "title": "Locations",
+    "treeLabel": "Location tree",
+    "itemsCount_one": "{{count}} item",
+    "itemsCount_other": "{{count}} items",
+    "name": "Name",
+    "kind": "Type (house, room, box...)",
+    "kinds": {
+      "house": "house",
+      "room": "room",
+      "furniture": "furniture",
+      "shelf": "shelf",
+      "box": "box"
+    },
+    "itemsTable": "Items in this location",
+    "selectAll": "Select all items",
+    "select": "Select {{title}}",
+    "item": "Item",
+    "condition": "Condition",
+    "where": "Location",
+    "batchActions": "Actions on selected items",
+    "selectedCount_one": "{{count}} selected",
+    "selectedCount_other": "{{count}} selected",
+    "moveTo": "Move to",
+    "noLocation": "No location",
+    "moveSelected": "Move selected",
+    "breadcrumbs": "Breadcrumbs",
+    "root": "All locations",
+    "addChild": "Add sub-location",
+    "create": "Create",
+    "deleteConfirm": "Delete \"{{name}}\"? Its items and sub-locations move up to the parent.",
+    "whatIsHere": "What is here",
+    "includeDescendants_one": "Include sub-locations ({{count}} item in total)",
+    "includeDescendants_other": "Include sub-locations ({{count}} items in total)",
+    "emptyHere": "Nothing here yet",
+    "emptyHereHint": "Assign items from the \"Unassigned\" list.",
+    "unassigned": "Unassigned items",
+    "unassignedHint": "Items that have no location yet. Select them and move them into a location.",
+    "filterItems": "Filter by title",
+    "noUnassigned": "Every item has a location",
+    "addRoot": "New location",
+    "emptyTree": "No locations yet. Create your first one (for example, your house).",
+    "pickOne": "Pick a location",
+    "pickOneHint": "Select one from the tree to see what is in it."
+  },
+  "labels": {
+    "title": "QR labels",
+    "sheet": "Printable label sheet",
+    "qrFor": "QR code for {{title}}",
+    "kind": {
+      "location": "Location",
+      "item": "Item"
+    },
+    "printSelected": "Print labels for selected",
+    "printLocation": "Print location label",
+    "nothing": "No labels selected",
+    "nothingHint": "Choose a location or items from the Locations page.",
+    "size": "Label size",
+    "sizes": {
+      "small": "Small (38 mm)",
+      "medium": "Medium (63 mm)",
+      "large": "Large (95 mm)"
+    },
+    "print": "Print",
+    "hint": "Print on A4 paper at 100% scale. The QR codes are generated on this server and need no internet.",
+    "download": "Download {{format}} of {{title}}",
+    "opening": "Opening...",
+    "notFound": "This label points to something that no longer exists."
+  },
+  "audit": {
+    "start": "Start audit",
+    "listTitle": "Audits",
+    "none": "No audits yet",
+    "noneHint": "Start one from a location.",
+    "title": "Audit: {{path}}",
+    "backToLocation": "Back to the location",
+    "summary": "Expected {{expected}}, found {{found}}, missing {{missing}}, surplus {{surplus}}.",
+    "summaryShort": "{{found}} found, {{missing}} missing, {{surplus}} surplus",
+    "status": {
+      "pending": "To check",
+      "found": "Found",
+      "missing": "Missing",
+      "surplus": "Surplus (listed elsewhere)"
+    },
+    "sessionStatus": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "cameFrom": "was in: {{path}}",
+    "markFound": "Found",
+    "markMissing": "Missing",
+    "undo": "Undo",
+    "markFoundLabel": "Mark {{title}} as found",
+    "markMissingLabel": "Mark {{title}} as missing",
+    "undoLabel": "Undo the mark on {{title}}",
+    "codeLabel": "Scanned code or item link",
+    "codePlaceholder": "Paste or type a label code and press Enter",
+    "addCode": "Add",
+    "scanFailed": "That code is not a valid item label or the item does not exist.",
+    "close": "Close audit",
+    "unassignMissing": "Also clear the location of missing items",
+    "apply": "Apply corrections",
+    "applied": "Corrections applied: {{moved}} surplus moved here, {{unassigned}} missing unassigned.",
+    "alreadyApplied": "The corrections of this audit were already applied.",
+    "scanWithCamera": "Scan with camera"
+  },
+  "scanner": {
+    "pageTitle": "Scan and capture",
+    "pageHelp": "Add items with the camera: barcode, cover text or batch photos.",
+    "collection": "Collection",
+    "collectionPlaceholder": "Choose a collection",
+    "pickCollection": "Choose a collection to start.",
+    "modes": "Mode",
+    "mode": {
+      "barcode": "Barcode",
+      "ocr": "Cover photo (OCR)",
+      "batch": "Batch capture"
+    },
+    "open": "Open scanner",
+    "title": "Scan code",
+    "preview": "Camera preview",
+    "aim": "Point the camera at the barcode or QR code.",
+    "manualOnly": "Type the code by hand.",
+    "manualLabel": "Manual code (EAN/UPC/ISBN)",
+    "manualUse": "Use code",
+    "torchOn": "Turn flashlight on",
+    "torchOff": "Turn flashlight off",
+    "secureContextHint": "The camera only works over HTTPS or localhost. Serve HOARD behind nginx with TLS or use manual entry.",
+    "error": {
+      "insecure": "The camera needs a secure connection (HTTPS or localhost).",
+      "unsupported": "This browser cannot use the camera.",
+      "denied": "Camera permission denied. Enable it in the browser.",
+      "notFound": "No camera found.",
+      "unknown": "Could not open the camera."
+    },
+    "invalidCode": "The code “{{code}}” is not valid.",
+    "scanned": "Code read: {{code}}",
+    "lookupError": "Could not query the catalog.",
+    "ocrQuery": "Text read: {{query}}",
+    "added": "Added: {{title}}",
+    "matches": "Matches in your catalog",
+    "noMatches": "No local matches. You can create the item below.",
+    "owned": "You own {{count}}",
+    "add": "Add",
+    "addMatch": "Add {{title}}",
+    "condition": "Condition",
+    "newItem": "New item",
+    "titleLabel": "Title",
+    "catalog": "Catalog",
+    "catalogPlaceholder": "Choose a catalog",
+    "noCatalogs": "This collection has no linked catalogs.",
+    "createAndAdd": "Create and add",
+    "addError": "Could not add the item.",
+    "ocrUnavailable": "Local OCR is not installed (files missing in /ocr). See the user guide.",
+    "ocrRead": "Read text",
+    "ocrEmpty": "No text detected. Try more light.",
+    "ocrError": "Text reading failed."
+  },
+  "capture": {
+    "shoot": "Take photo",
+    "taken": "{{count}} photos queued",
+    "assigned": "Photo assigned.",
+    "assignError": "Could not upload the photo.",
+    "queue": "Queued photos ({{count}})",
+    "empty": "No photos queued.",
+    "photoAlt": "Photo {{number}}",
+    "assignTo": "Assign to item",
+    "pickItem": "Choose an item",
+    "assign": "Assign",
+    "discard": "Discard"
+  },
+  "priceImport": {
+    "title": "Import prices",
+    "subtitle": "Load prices from a local CSV or JSON file, no internet needed.",
+    "fileTitle": "File",
+    "fileHint": "Choose the file and which column holds each value.",
+    "file": "CSV or JSON file",
+    "mapping": "File columns",
+    "notMapped": "— not used —",
+    "mappingHelp": "Pick the price column and at least one column to identify the item (id, EAN, SKU or name).",
+    "defaultsTitle": "Defaults",
+    "defaultsHint": "Used when the file has no such column.",
+    "defaultCurrency": "Currency",
+    "defaultCondition": "Condition",
+    "defaultSource": "Source",
+    "onDuplicate": "If the price already exists",
+    "dupSkip": "Skip it",
+    "dupUpdate": "Update it",
+    "preview": "Preview",
+    "commit": "Import",
+    "error": "Could not read the file.",
+    "previewTitle": "Preview",
+    "resultTitle": "Result",
+    "summary": "{{ok}} ready, {{duplicates}} duplicates, {{errors}} with errors.",
+    "committed": "Imported: {{created}} new, {{updated}} updated.",
+    "reportCaption": "Result per row",
+    "matchedBy": "by {{by}}",
+    "truncated": "Only the first 1000 rows are shown.",
+    "fields": {
+      "price": "Price",
+      "itemId": "Catalog item id",
+      "ean": "EAN",
+      "upc": "UPC",
+      "sku": "SKU",
+      "isbn": "ISBN",
+      "name": "Name",
+      "currency": "Currency",
+      "condition": "Condition",
+      "priceDate": "Price date",
+      "isComplete": "Complete",
+      "source": "Source",
+      "region": "Region",
+      "notes": "Notes"
+    },
+    "status": {
+      "ok": "Ready",
+      "duplicate": "Duplicate",
+      "error": "Error"
+    },
+    "col": {
+      "row": "Row",
+      "status": "Status",
+      "item": "Item",
+      "price": "Price",
+      "detail": "Detail"
+    }
+  },
+  "fxManual": {
+    "title": "Manual exchange rates",
+    "description": "Enter rates for any currency pair, with date and source. They work without internet.",
+    "date": "Date",
+    "base": "From (1 unit of)",
+    "quote": "To",
+    "rate": "Rate",
+    "source": "Source",
+    "pair": "Pair",
+    "add": "Add",
+    "empty": "No manual rates yet.",
+    "invalid": "Use 3-letter currency codes and a rate above zero.",
+    "error": "Could not save the rate.",
+    "deleteLabel": "Delete rate {{pair}}",
+    "baseCurrency": "Base currency for totals",
+    "provider": "Online rate source",
+    "providerOff": "Off (manual only)",
+    "providerDolarapi": "dolarapi.com / argentinadatos.com",
+    "providerHint": "Optional: reaches the internet. Off by default.",
+    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked."
+  },
+  "roi": {
+    "title": "Profit & loss (ROI)",
+    "currency": "Currency",
+    "exportCsv": "Export CSV",
+    "exportFailed": "Export failed",
+    "cost": "Cost",
+    "realized": "Realized",
+    "unrealized": "Unrealized",
+    "totalPnl": "Total P&L",
+    "chartTitle": "Realized vs unrealized by collection",
+    "chartDescription": "Profit or loss already realized by sales versus the unrealized valuation of items held",
+    "incomplete": "{{count}} items excluded: an amount could not be converted (missing exchange rate)"
+  },
+  "insurance": {
+    "title": "Insurance report",
+    "description": "Printable inventory with photos, serial number, condition and estimated value.",
+    "collection": "Collection",
+    "selectCollection": "Select a collection",
+    "downloadPdf": "Download PDF",
+    "printable": "Printable version",
+    "failed": "Could not generate the report"
+  },
+  "gaps": {
+    "title": "Gaps",
+    "views": "Collection views",
+    "catalogs": "Catalogs of the collection",
+    "noCatalogs": "This collection has no linked catalogs yet",
+    "completeness": "Completeness of {{name}}",
+    "ownedOfTotal": "{{owned}} of {{total}}",
+    "missingCount": "{{count}} missing",
+    "costToComplete": "~{{cost}} to complete",
+    "wishlisted": "{{count}} in wishlist",
+    "totals": "{{percent}}% complete, {{missing}} missing, about {{cost}} to complete",
+    "missingTitle": "Missing items",
+    "missingSummary": "{{count}} missing, about {{cost}}",
+    "nothingMissing": "Nothing missing here",
+    "noPrice": "No price",
+    "inWishlist": "In wishlist (priority {{priority}})",
+    "addToWishlist": "Add to wishlist",
+    "addToWishlistLabel": "Add {{title}} to wishlist",
+    "sort": {
+      "title": "Title",
+      "price_asc": "Price (low to high)",
+      "price_desc": "Price (high to low)",
+      "year": "Year",
+      "priority": "Wishlist priority"
+    }
+  },
+  "shelf": {
+    "title": "Virtual shelf",
+    "controls": "Shelf controls",
+    "region": "Shelf",
+    "groupBy": "Group by",
+    "view": "View",
+    "covers": "Covers",
+    "spines": "Spines",
+    "zoom": "Zoom",
+    "count": "{{count}} items",
+    "empty": "No items on this shelf",
+    "unassigned": "Unassigned",
+    "group": {
+      "none": "No grouping",
+      "location": "Location",
+      "platform": "Platform",
+      "kind": "Type",
+      "condition": "Condition"
+    },
+    "sort": {
+      "title": "Title",
+      "year": "Year",
+      "acquired": "Acquired",
+      "recent": "Recently added"
+    }
   }
 }

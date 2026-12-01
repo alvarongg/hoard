@@ -31,6 +31,8 @@ services:
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost,http://localhost:3000}
       UPLOAD_DIR: /app/uploads
+      # true = air-gapped: blocks every feature that needs the internet
+      OFFLINE_MODE: ${OFFLINE_MODE:-false}
     volumes:
       - ./backend:/app
       - ./catalogs:/app/catalogs:ro
@@ -71,6 +73,25 @@ services:
       - uploads:/usr/share/nginx/uploads:ro
     depends_on:
       - frontend
+      - backend
+
+  # Optional price scraper. OFF by default: start it with
+  #   docker compose --profile scraper up -d scraper
+  # The core app does not depend on it. Needs an API token (Settings > Extension)
+  # and an explicit host allowlist; honours robots.txt and rate limits per host.
+  scraper:
+    profiles: ["scraper"]
+    build:
+      context: ./scraper
+    container_name: hoard_scraper
+    restart: unless-stopped
+    environment:
+      HOARD_API_URL: http://backend:8000
+      HOARD_API_TOKEN: ${SCRAPER_API_TOKEN:-}
+      SCRAPER_ALLOWED_HOSTS: ${SCRAPER_ALLOWED_HOSTS:-}
+      SCRAPER_MIN_INTERVAL_SECONDS: ${SCRAPER_MIN_INTERVAL_SECONDS:-10}
+      SCRAPER_POLL_SECONDS: ${SCRAPER_POLL_SECONDS:-900}
+    depends_on:
       - backend
 
 volumes:

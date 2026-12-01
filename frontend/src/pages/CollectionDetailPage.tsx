@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { useParams, useNavigate } from "react-router-dom";
+import { Link, useParams, useNavigate } from "react-router-dom";
 import { useCollection } from "../hooks/useCollection";
 import { useCollectionItems } from "../hooks/useCollectionItems";
 import { useCollectionCatalogItems } from "../hooks/useCollectionCatalogItems";
@@ -79,6 +79,14 @@ export function CollectionDetailPage() {
             </p>
           )}
         </div>
+        <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
+          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent underline">
+            {t("gaps.title")}
+          </Link>
+          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent underline">
+            {t("shelf.title")}
+          </Link>
+        </nav>
         <Button
           onClick={() => setShowAddItemModal(true)}
           aria-label={t("items.add")}

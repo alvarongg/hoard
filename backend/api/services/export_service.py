@@ -23,6 +23,15 @@ from api.services.csv_import_service import CsvImportService
 from core.exceptions import NotFoundError
 
 SCHEMA_VERSION = "1.0"
+#: Owned-item columns of the collection CSV export (after ``title``).
+ITEM_CSV_COLUMNS = (
+    "serial_number", "lot_number", "region", "condition", "purchase_price",
+    "purchase_currency", "purchase_date", "warranty_expires_on",
+)
+
+
+def _iso(value: object) -> str | None:
+    return value.isoformat() if hasattr(value, "isoformat") else None
 
 
 class ExportService:
@@ -62,6 +71,11 @@ class ExportService:
                         if item.purchase_price is not None
                         else None
                     ),
+                    serial_number=item.serial_number,
+                    lot_number=item.lot_number,
+                    region=item.region,
+                    purchase_date=_iso(item.purchase_date),
+                    warranty_expires_on=_iso(item.warranty_expires_on),
                     components=[
                         {
                             "component_name": c.component_name,
@@ -96,6 +110,26 @@ class ExportService:
             items=item_exports,
             catalog_items=catalog_items,
         )
+
+    async def export_collection_csv(self, collection_id: str) -> str:
+        """CSV of the owned copies of a collection (one row per copy)."""
+        if await self._db.get(Collection, collection_id) is None:
+            raise NotFoundError(f"Collection '{collection_id}' not found")
+        rows = await self._db.execute(
+            select(CollectionItem, CatalogItem.title)
+            .join(CatalogItem, CatalogItem.id == CollectionItem.catalog_item_id)
+            .where(CollectionItem.collection_id == collection_id)
+            .order_by(CatalogItem.title)
+        )
+        buffer = io.StringIO()
+        writer = csv.DictWriter(buffer, fieldnames=["title", *ITEM_CSV_COLUMNS])
+        writer.writeheader()
+        for item, title in rows.all():
+            record = {c: getattr(item, c) for c in ITEM_CSV_COLUMNS}
+            record["purchase_date"] = _iso(item.purchase_date)
+            record["warranty_expires_on"] = _iso(item.warranty_expires_on)
+            writer.writerow({"title": item.title_override or title, **record})
+        return buffer.getvalue()
 
     async def export_catalog_json(self, catalog_id: str) -> CatalogExport:
         catalog = await self._db.get(Catalog, catalog_id)

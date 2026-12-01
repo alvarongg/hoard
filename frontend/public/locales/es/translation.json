@@ -54,7 +54,12 @@
     "backups": "Copias",
     "settings": "Configuración",
     "pending": "Pendientes",
-    "myItems": "Mis ítems"
+    "myItems": "Mis ítems",
+    "loans": "Préstamos",
+    "maintenance": "Mantenimiento",
+    "trash": "Papelera",
+    "locations": "Ubicaciones",
+    "scan": "Escanear"
   },
   "home": {
     "welcome": "Bienvenido a H.O.A.R.D.",
@@ -766,8 +771,12 @@
       "catalogs": "Catálogos",
       "data": "Datos",
       "extension": "Extensión",
-      "fx": "Cotización"
-    }
+      "fx": "Cotización",
+      "customFields": "Campos personalizados",
+      "audit": "Registro de cambios"
+    },
+    "reduceMotion": "Reducir animaciones",
+    "reduceMotionHint": "Desactiva la mayoría de las animaciones. También respeta la configuración del sistema."
   },
   "catalogLibrary": {
     "title": "Catálogos oficiales",
@@ -1048,14 +1057,22 @@
       "language": "Idioma",
       "label": "Sello",
       "format": "Formato",
-      "unlicensed": "Solo sin licencia"
+      "unlicensed": "Solo sin licencia",
+      "photo": "Foto",
+      "photoAny": "Todas",
+      "photoWith": "Con foto",
+      "photoWithout": "Sin foto",
+      "price": "Último precio (USD)",
+      "priceMin": "Desde",
+      "priceMax": "Hasta"
     },
     "sort": {
       "label": "Ordenar por",
       "title": "Título",
       "yearDesc": "Año (más nuevo)",
       "yearAsc": "Año (más antiguo)",
-      "recent": "Agregados recientemente"
+      "recent": "Agregados recientemente",
+      "relevance": "Relevancia"
     },
     "pagination": {
       "label": "Paginación de resultados",
@@ -1120,7 +1137,8 @@
         "http_error": "error HTTP",
         "not_found": "sin imagen en el origen"
       }
-    }
+    },
+    "didYouMean": "Sin coincidencias exactas. Mostrando resultados parecidos a: {{title}}"
   },
   "parts": {
     "title": "Partes",
@@ -1254,6 +1272,74 @@
     "deleteCopy": "Eliminar la copia",
     "deleteConfirm": "Se elimina la copia de todas las colecciones. ¿Seguro?",
     "deleteYes": "Sí, eliminar"
+  },
+  "itemExtras": {
+    "identity": {
+      "serial": "Número de serie",
+      "lot": "Lote",
+      "region": "Región",
+      "purchaseDate": "Fecha de compra",
+      "warrantyExpires": "Vencimiento de la garantía",
+      "warranty": {
+        "active": "Garantía vigente · faltan {{count}} d",
+        "expiringSoon": "Garantía por vencer · faltan {{count}} d",
+        "expired": "Garantía vencida hace {{count}} d"
+      }
+    },
+    "attachments": {
+      "title": "Documentos",
+      "hint": "Factura, manual o certificado de grading (PDF o imagen). Se guardan en este servidor y solo se ven con sesión iniciada.",
+      "kind": "Tipo de documento",
+      "kinds": {
+        "invoice": "Factura",
+        "manual": "Manual",
+        "certificate": "Certificado de grading",
+        "other": "Otro"
+      },
+      "titleField": "Título (opcional)",
+      "upload": "Adjuntar un documento",
+      "badType": "Solo se aceptan archivos PDF, JPEG, PNG o WebP",
+      "error": "No se pudo guardar el documento",
+      "empty": "No hay documentos adjuntos",
+      "preview": "Vista previa",
+      "previewOf": "Vista previa de {{name}}",
+      "previewAlt": "Vista previa de {{name}}",
+      "download": "Descargar",
+      "downloadOf": "Descargar {{name}}",
+      "delete": "Borrar",
+      "deleteOf": "Borrar {{name}}",
+      "deleteYes": "Sí, borrar"
+    },
+    "relations": {
+      "title": "Ítems relacionados",
+      "hint": "Vinculá esta copia con otras que tengas: manual, caja, DLC, consola o accesorio.",
+      "empty": "No hay ítems relacionados",
+      "add": "Vincular un ítem",
+      "type": "El ítem vinculado es…",
+      "search": "Buscar entre tus ítems",
+      "noResults": "No se encontraron ítems",
+      "link": "Vincular",
+      "linkOf": "Vincular {{name}}",
+      "unlink": "Desvincular",
+      "unlinkOf": "Desvincular {{name}}",
+      "error": "No se pudo vincular el ítem",
+      "outgoing": {
+        "manual": "Manual",
+        "box": "Caja",
+        "dlc": "DLC",
+        "console": "Consola",
+        "accessory": "Accesorio",
+        "related": "Relacionado"
+      },
+      "incoming": {
+        "manual": "Manual de",
+        "box": "Caja de",
+        "dlc": "DLC de",
+        "console": "Consola de",
+        "accessory": "Accesorio de",
+        "related": "Relacionado"
+      }
+    }
   },
   "sources": {
     "kinds": {
@@ -1422,8 +1508,10 @@
         "under_target": "Bajo objetivo",
         "back_in_stock": "Con stock",
         "new_low": "Nuevo mínimo",
-        "watch_failing": "Lectura fallando"
-      }
+        "watch_failing": "Lectura fallando",
+        "warranty_expiring": "Garantía por vencer"
+      },
+      "warranty": "{{title}}: la garantía vence el {{date}} (faltan {{count}} d)"
     },
     "activity": {
       "title": "Actividad reciente",
@@ -1516,7 +1604,11 @@
     "addToLabel": "Colección de destino para {{title}}",
     "addConfirm": "Agregar {{title}} a la colección elegida",
     "add": "Agregar",
-    "inCollection": "Buscar y filtrar en esta colección"
+    "inCollection": "Buscar y filtrar en esta colección",
+    "price": "Precio de compra",
+    "withPrice": "Con precio",
+    "withoutPrice": "Sin precio",
+    "tags": "Etiquetas"
   },
   "wipe": {
     "title": "Borrar toda la colección",
@@ -1542,5 +1634,481 @@
     "backupReady": "Backup descargado: {{file}}. Guardalo antes de continuar.",
     "backupAgain": "Descargar de nuevo",
     "backupFirst": "El botón para borrar se habilita cuando descargues el backup."
+  },
+  "notifications": {
+    "title": "Avisos",
+    "bell": "Avisos: {{count}}",
+    "empty": "Nada requiere tu atención.",
+    "kind": {
+      "loan_overdue": "{{title}} lleva {{days}} días vencido (prestado a {{detail}})",
+      "loan_due_soon": "{{title}} debe volver en {{days}} días (prestado a {{detail}})",
+      "maintenance_overdue": "{{title}}: {{detail}} lleva {{days}} días vencido",
+      "maintenance_due_soon": "{{title}}: {{detail}} vence en {{days}} días"
+    }
+  },
+  "loans": {
+    "title": "Préstamos",
+    "pageTitle": "Ítems prestados",
+    "filter": "Filtrar préstamos",
+    "filters": {
+      "active": "Prestados ahora",
+      "overdue": "Vencidos",
+      "returned": "Devueltos"
+    },
+    "empty": "No hay préstamos aquí.",
+    "item": "Ítem",
+    "borrower": "Prestado a",
+    "contact": "Contacto",
+    "expectedReturn": "Devolución esperada",
+    "loanedAt": "Prestado el",
+    "status": "Estado",
+    "onLoan": "Prestado",
+    "returnedOn": "Devuelto el {{date}}",
+    "overdueDays": "{{count}} días vencido",
+    "lend": "Prestar",
+    "lendError": "No se pudo prestar este ítem. Quizás ya está prestado.",
+    "lentTo": "Prestado a {{name}}",
+    "expectedOn": "devolver antes del {{date}}",
+    "markReturned": "Marcar devuelto",
+    "markReturnedFor": "Marcar {{title}} como devuelto",
+    "history": "Historial de préstamos",
+    "historyEmpty": "Este ítem nunca fue prestado.",
+    "stillOut": "sigue fuera"
+  },
+  "maintenance": {
+    "title": "Mantenimiento",
+    "pageTitle": "Planificador de mantenimiento",
+    "view": "Vista",
+    "filter": "Filtrar mantenimiento",
+    "views": {
+      "list": "Lista",
+      "calendar": "Calendario"
+    },
+    "states": {
+      "pending": "Pendientes",
+      "overdue": "Vencidos",
+      "done": "Hechos"
+    },
+    "empty": "No hay mantenimiento aquí.",
+    "type": "Tipo (p. ej. batería)",
+    "dueDate": "Fecha límite",
+    "intervalDays": "Repetir cada (días)",
+    "schedule": "Programar",
+    "nonePending": "Sin mantenimiento pendiente.",
+    "everyDays": "cada {{count}} días",
+    "overdue": "Vencido",
+    "done": "Hecho",
+    "markDone": "Marcar hecho",
+    "markDoneFor": "Marcar mantenimiento de {{title}} como hecho",
+    "history": "Historial de mantenimiento"
+  },
+  "tags": {
+    "title": "Etiquetas",
+    "add": "Agregar etiqueta",
+    "placeholder": "Nueva etiqueta y Enter",
+    "remove": "Quitar etiqueta {{tag}}"
+  },
+  "smartLists": {
+    "title": "Listas inteligentes",
+    "empty": "Guardá un filtro para reutilizarlo.",
+    "name": "Nombre de la lista",
+    "save": "Guardar",
+    "delete": "Eliminar la lista {{name}}"
+  },
+  "customFields": {
+    "title": "Campos personalizados",
+    "hint": "Definí qué datos extra tiene cada subcategoría. Aparecen en el formulario y en la ficha de cada ítem.",
+    "mainCategory": "Categoría",
+    "subCategory": "Subcategoría",
+    "empty": "Esta subcategoría no tiene campos personalizados.",
+    "add": "Agregar campo",
+    "key": "Clave (a-z, 0-9, _)",
+    "keyInvalid": "Usá minúsculas, números y _, empezando con letra.",
+    "label": "Nombre visible",
+    "type": "Tipo",
+    "options": "Opciones (separadas por coma)",
+    "required": "Obligatorio",
+    "create": "Crear campo",
+    "choose": "Elegir…",
+    "editLabel": "Editar el campo {{name}}",
+    "deleteLabel": "Eliminar el campo {{name}}",
+    "deleteYes": "Sí, eliminar",
+    "types": {
+      "text": "Texto",
+      "number": "Número",
+      "date": "Fecha",
+      "boolean": "Sí / No",
+      "select": "Lista de opciones"
+    }
+  },
+  "history": {
+    "title": "Historial de cambios",
+    "adminTitle": "Registro de cambios",
+    "adminHint": "Quién cambió qué y cuándo, en todos los ítems.",
+    "empty": "Sin cambios registrados.",
+    "system": "Sistema",
+    "emptyValue": "(vacío)",
+    "filterType": "Tipo de ítem",
+    "filterUser": "Usuario",
+    "actions": {
+      "created": "Creado",
+      "deleted": "Enviado a la papelera",
+      "restored": "Restaurado",
+      "purged": "Eliminado definitivamente",
+      "updated": "Modificado"
+    }
+  },
+  "trash": {
+    "title": "Papelera",
+    "description": "Los ítems eliminados se pueden restaurar hasta que se vacíe la papelera.",
+    "empty": "Vaciar papelera",
+    "emptyConfirm": "Se eliminará todo para siempre.",
+    "emptyYes": "Sí, vaciar",
+    "filterType": "Tipo",
+    "allTypes": "Todos",
+    "emptyTitle": "La papelera está vacía",
+    "emptyDescription": "Lo que elimines aparecerá acá.",
+    "item": "Ítem",
+    "type": "Tipo",
+    "deletedAt": "Eliminado",
+    "actions": "Acciones",
+    "restore": "Restaurar",
+    "restoreLabel": "Restaurar {{name}}",
+    "purge": "Eliminar para siempre",
+    "purgeLabel": "Eliminar {{name}} para siempre",
+    "types": {
+      "collection_item": "Ítem de colección",
+      "catalog_item": "Ítem de catálogo",
+      "wishlist_item": "Ítem de wishlist"
+    },
+    "retention": {
+      "title": "Conservación de la papelera",
+      "days": "Días de conservación",
+      "hint": "Pasado ese plazo los ítems se eliminan solos. 0 = solo se vacía a mano.",
+      "invalid": "Ingresá un número entre 0 y 3650.",
+      "saved": "Guardado."
+    }
+  },
+  "locations": {
+    "title": "Ubicaciones",
+    "treeLabel": "Árbol de ubicaciones",
+    "itemsCount_one": "{{count}} ítem",
+    "itemsCount_other": "{{count}} ítems",
+    "name": "Nombre",
+    "kind": "Tipo (casa, habitación, caja...)",
+    "kinds": {
+      "house": "casa",
+      "room": "habitación",
+      "furniture": "mueble",
+      "shelf": "estante",
+      "box": "caja"
+    },
+    "itemsTable": "Ítems en esta ubicación",
+    "selectAll": "Seleccionar todos los ítems",
+    "select": "Seleccionar {{title}}",
+    "item": "Ítem",
+    "condition": "Condición",
+    "where": "Ubicación",
+    "batchActions": "Acciones sobre los ítems seleccionados",
+    "selectedCount_one": "{{count}} seleccionado",
+    "selectedCount_other": "{{count}} seleccionados",
+    "moveTo": "Mover a",
+    "noLocation": "Sin ubicación",
+    "moveSelected": "Mover seleccionados",
+    "breadcrumbs": "Ruta de ubicación",
+    "root": "Todas las ubicaciones",
+    "addChild": "Agregar sububicación",
+    "create": "Crear",
+    "deleteConfirm": "¿Eliminar \"{{name}}\"? Sus ítems y sububicaciones pasan a la ubicación superior.",
+    "whatIsHere": "Qué hay aquí",
+    "includeDescendants_one": "Incluir sububicaciones ({{count}} ítem en total)",
+    "includeDescendants_other": "Incluir sububicaciones ({{count}} ítems en total)",
+    "emptyHere": "Todavía no hay nada aquí",
+    "emptyHereHint": "Asigná ítems desde la lista \"Sin asignar\".",
+    "unassigned": "Ítems sin ubicación",
+    "unassignedHint": "Ítems que todavía no tienen ubicación. Seleccionalos y movelos a una ubicación.",
+    "filterItems": "Filtrar por título",
+    "noUnassigned": "Todos los ítems tienen ubicación",
+    "addRoot": "Nueva ubicación",
+    "emptyTree": "Todavía no hay ubicaciones. Creá la primera (por ejemplo, tu casa).",
+    "pickOne": "Elegí una ubicación",
+    "pickOneHint": "Seleccioná una del árbol para ver qué contiene."
+  },
+  "labels": {
+    "title": "Etiquetas QR",
+    "sheet": "Hoja de etiquetas imprimible",
+    "qrFor": "Código QR de {{title}}",
+    "kind": {
+      "location": "Ubicación",
+      "item": "Ítem"
+    },
+    "printSelected": "Imprimir etiquetas de la selección",
+    "printLocation": "Imprimir etiqueta de la ubicación",
+    "nothing": "No hay etiquetas seleccionadas",
+    "nothingHint": "Elegí una ubicación o ítems desde la página de Ubicaciones.",
+    "size": "Tamaño de etiqueta",
+    "sizes": {
+      "small": "Chica (38 mm)",
+      "medium": "Mediana (63 mm)",
+      "large": "Grande (95 mm)"
+    },
+    "print": "Imprimir",
+    "hint": "Imprimí en papel A4 al 100 % de escala. Los QR se generan en este servidor y no necesitan internet.",
+    "download": "Descargar {{format}} de {{title}}",
+    "opening": "Abriendo...",
+    "notFound": "Esta etiqueta apunta a algo que ya no existe."
+  },
+  "audit": {
+    "start": "Iniciar auditoría",
+    "listTitle": "Auditorías",
+    "none": "Todavía no hay auditorías",
+    "noneHint": "Iniciá una desde una ubicación.",
+    "title": "Auditoría: {{path}}",
+    "backToLocation": "Volver a la ubicación",
+    "summary": "Esperados {{expected}}, encontrados {{found}}, faltantes {{missing}}, sobrantes {{surplus}}.",
+    "summaryShort": "{{found}} encontrados, {{missing}} faltantes, {{surplus}} sobrantes",
+    "status": {
+      "pending": "Por revisar",
+      "found": "Encontrados",
+      "missing": "Faltantes",
+      "surplus": "Sobrantes (figuran en otra ubicación)"
+    },
+    "sessionStatus": {
+      "open": "Abierta",
+      "closed": "Cerrada"
+    },
+    "cameFrom": "estaba en: {{path}}",
+    "markFound": "Encontrado",
+    "markMissing": "Falta",
+    "undo": "Deshacer",
+    "markFoundLabel": "Marcar {{title}} como encontrado",
+    "markMissingLabel": "Marcar {{title}} como faltante",
+    "undoLabel": "Deshacer la marca de {{title}}",
+    "codeLabel": "Código escaneado o enlace del ítem",
+    "codePlaceholder": "Pegá o escribí un código de etiqueta y presioná Enter",
+    "addCode": "Agregar",
+    "scanFailed": "Ese código no es una etiqueta de ítem válida o el ítem no existe.",
+    "close": "Cerrar auditoría",
+    "unassignMissing": "Quitar también la ubicación de los faltantes",
+    "apply": "Aplicar correcciones",
+    "applied": "Correcciones aplicadas: {{moved}} sobrantes movidos aquí, {{unassigned}} faltantes sin ubicación.",
+    "alreadyApplied": "Las correcciones de esta auditoría ya se aplicaron.",
+    "scanWithCamera": "Escanear con la cámara"
+  },
+  "scanner": {
+    "pageTitle": "Escanear y capturar",
+    "pageHelp": "Sumá ítems con la cámara: código de barras, texto de la tapa o fotos en lote.",
+    "collection": "Colección",
+    "collectionPlaceholder": "Elegí una colección",
+    "pickCollection": "Elegí una colección para empezar.",
+    "modes": "Modo",
+    "mode": {
+      "barcode": "Código de barras",
+      "ocr": "Foto de la tapa (OCR)",
+      "batch": "Captura por lote"
+    },
+    "open": "Abrir escáner",
+    "title": "Escanear código",
+    "preview": "Vista previa de la cámara",
+    "aim": "Apuntá la cámara al código de barras o QR.",
+    "manualOnly": "Ingresá el código a mano.",
+    "manualLabel": "Código manual (EAN/UPC/ISBN)",
+    "manualUse": "Usar código",
+    "torchOn": "Encender linterna",
+    "torchOff": "Apagar linterna",
+    "secureContextHint": "La cámara solo funciona en HTTPS o localhost. Publicá HOARD detrás de nginx con TLS o usá el ingreso manual.",
+    "error": {
+      "insecure": "La cámara requiere una conexión segura (HTTPS o localhost).",
+      "unsupported": "Este navegador no permite usar la cámara.",
+      "denied": "Permiso de cámara denegado. Habilitalo en el navegador.",
+      "notFound": "No se encontró ninguna cámara.",
+      "unknown": "No se pudo abrir la cámara."
+    },
+    "invalidCode": "El código «{{code}}» no es válido.",
+    "scanned": "Código leído: {{code}}",
+    "lookupError": "No se pudo consultar el catálogo.",
+    "ocrQuery": "Texto leído: {{query}}",
+    "added": "Agregado: {{title}}",
+    "matches": "Coincidencias en tu catálogo",
+    "noMatches": "Sin coincidencias locales. Podés crear el ítem abajo.",
+    "owned": "Ya tenés {{count}}",
+    "add": "Agregar",
+    "addMatch": "Agregar {{title}}",
+    "condition": "Condición",
+    "newItem": "Ítem nuevo",
+    "titleLabel": "Título",
+    "catalog": "Catálogo",
+    "catalogPlaceholder": "Elegí un catálogo",
+    "noCatalogs": "Esta colección no tiene catálogos asociados.",
+    "createAndAdd": "Crear y agregar",
+    "addError": "No se pudo agregar el ítem.",
+    "ocrUnavailable": "El OCR local no está instalado (faltan los archivos en /ocr). Mirá la guía de usuario.",
+    "ocrRead": "Leer texto",
+    "ocrEmpty": "No se detectó texto. Probá con más luz.",
+    "ocrError": "Falló la lectura de texto."
+  },
+  "capture": {
+    "shoot": "Sacar foto",
+    "taken": "{{count}} fotos en cola",
+    "assigned": "Foto asignada.",
+    "assignError": "No se pudo subir la foto.",
+    "queue": "Fotos en cola ({{count}})",
+    "empty": "No hay fotos en cola.",
+    "photoAlt": "Foto {{number}}",
+    "assignTo": "Asignar a ítem",
+    "pickItem": "Elegí un ítem",
+    "assign": "Asignar",
+    "discard": "Descartar"
+  },
+  "priceImport": {
+    "title": "Importar precios",
+    "subtitle": "Cargá precios desde un CSV o JSON local, sin internet.",
+    "fileTitle": "Archivo",
+    "fileHint": "Elegí el archivo y qué columna es cada dato.",
+    "file": "Archivo CSV o JSON",
+    "mapping": "Columnas del archivo",
+    "notMapped": "— no usar —",
+    "mappingHelp": "Indicá la columna del precio y al menos una para identificar el ítem (id, EAN, SKU o nombre).",
+    "defaultsTitle": "Valores por defecto",
+    "defaultsHint": "Se usan cuando el archivo no trae la columna.",
+    "defaultCurrency": "Moneda",
+    "defaultCondition": "Estado",
+    "defaultSource": "Fuente",
+    "onDuplicate": "Si el precio ya existe",
+    "dupSkip": "Omitir",
+    "dupUpdate": "Actualizar",
+    "preview": "Vista previa",
+    "commit": "Importar",
+    "error": "No se pudo leer el archivo.",
+    "previewTitle": "Vista previa",
+    "resultTitle": "Resultado",
+    "summary": "{{ok}} listas, {{duplicates}} duplicadas, {{errors}} con error.",
+    "committed": "Importado: {{created}} nuevos, {{updated}} actualizados.",
+    "reportCaption": "Resultado por fila",
+    "matchedBy": "por {{by}}",
+    "truncated": "Se muestran solo las primeras 1000 filas.",
+    "fields": {
+      "price": "Precio",
+      "itemId": "Id de catálogo",
+      "ean": "EAN",
+      "upc": "UPC",
+      "sku": "SKU",
+      "isbn": "ISBN",
+      "name": "Nombre",
+      "currency": "Moneda",
+      "condition": "Estado",
+      "priceDate": "Fecha del precio",
+      "isComplete": "Completo",
+      "source": "Fuente",
+      "region": "Región",
+      "notes": "Notas"
+    },
+    "status": {
+      "ok": "Listo",
+      "duplicate": "Duplicado",
+      "error": "Error"
+    },
+    "col": {
+      "row": "Fila",
+      "status": "Estado",
+      "item": "Ítem",
+      "price": "Precio",
+      "detail": "Detalle"
+    }
+  },
+  "fxManual": {
+    "title": "Cotizaciones manuales",
+    "description": "Cargá tasas para cualquier par de monedas, con fecha y fuente. Funcionan sin internet.",
+    "date": "Fecha",
+    "base": "De (1 unidad de)",
+    "quote": "A",
+    "rate": "Tasa",
+    "source": "Fuente",
+    "pair": "Par",
+    "add": "Agregar",
+    "empty": "Todavía no hay cotizaciones manuales.",
+    "invalid": "Usá códigos de 3 letras y una tasa mayor a cero.",
+    "error": "No se pudo guardar la tasa.",
+    "deleteLabel": "Borrar la tasa {{pair}}",
+    "baseCurrency": "Moneda base de los totales",
+    "provider": "Fuente online de cotizaciones",
+    "providerOff": "Apagada (solo manual)",
+    "providerDolarapi": "dolarapi.com / argentinadatos.com",
+    "providerHint": "Opcional: consulta internet. Viene apagada.",
+    "offlineMode": "El servidor está en modo sin internet (OFFLINE_MODE): las fuentes online están bloqueadas."
+  },
+  "roi": {
+    "title": "Ganancias y pérdidas (ROI)",
+    "currency": "Moneda",
+    "exportCsv": "Exportar CSV",
+    "exportFailed": "Error al exportar",
+    "cost": "Costo",
+    "realized": "Realizado",
+    "unrealized": "No realizado",
+    "totalPnl": "P&L total",
+    "chartTitle": "Realizado vs no realizado por colección",
+    "chartDescription": "Resultado ya realizado por ventas frente a la valuación no realizada de los ítems en mano",
+    "incomplete": "{{count}} ítems excluidos: un monto no se pudo convertir (falta cotización)"
+  },
+  "insurance": {
+    "title": "Informe de seguro",
+    "description": "Inventario imprimible con fotos, serie, condición y valor estimado.",
+    "collection": "Colección",
+    "selectCollection": "Elegí una colección",
+    "downloadPdf": "Descargar PDF",
+    "printable": "Versión imprimible",
+    "failed": "No se pudo generar el informe"
+  },
+  "gaps": {
+    "title": "Lagunas",
+    "views": "Vistas de la colección",
+    "catalogs": "Catálogos de la colección",
+    "noCatalogs": "Esta colección todavía no tiene catálogos vinculados",
+    "completeness": "Completitud de {{name}}",
+    "ownedOfTotal": "{{owned}} de {{total}}",
+    "missingCount": "{{count}} faltan",
+    "costToComplete": "~{{cost}} para completar",
+    "wishlisted": "{{count}} en la wishlist",
+    "totals": "{{percent}}% completo, faltan {{missing}}, unos {{cost}} para completar",
+    "missingTitle": "Ítems faltantes",
+    "missingSummary": "Faltan {{count}}, unos {{cost}}",
+    "nothingMissing": "No falta nada acá",
+    "noPrice": "Sin precio",
+    "inWishlist": "En la wishlist (prioridad {{priority}})",
+    "addToWishlist": "Agregar a wishlist",
+    "addToWishlistLabel": "Agregar {{title}} a la wishlist",
+    "sort": {
+      "title": "Título",
+      "price_asc": "Precio (menor a mayor)",
+      "price_desc": "Precio (mayor a menor)",
+      "year": "Año",
+      "priority": "Prioridad de wishlist"
+    }
+  },
+  "shelf": {
+    "title": "Estantería virtual",
+    "controls": "Controles de la estantería",
+    "region": "Estantería",
+    "groupBy": "Agrupar por",
+    "view": "Vista",
+    "covers": "Carátulas",
+    "spines": "Lomos",
+    "zoom": "Zoom",
+    "count": "{{count}} ítems",
+    "empty": "No hay ítems en esta estantería",
+    "unassigned": "Sin asignar",
+    "group": {
+      "none": "Sin agrupar",
+      "location": "Ubicación",
+      "platform": "Plataforma",
+      "kind": "Tipo",
+      "condition": "Condición"
+    },
+    "sort": {
+      "title": "Título",
+      "year": "Año",
+      "acquired": "Adquisición",
+      "recent": "Agregados recientemente"
+    }
   }
 }

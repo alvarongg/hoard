@@ -98,6 +98,13 @@ Este estado también decide qué precio de PriceCharting se usa para valorar la 
 - **Incompleto / A mejorar**: marcas para objetivos. *Incompleto* ("quiero completarlo") y *A mejorar* (con las partes a mejorar y la condición objetivo de cada una) muestran insignias en las listas y filtran.
 - Cada copia admite historial de transacciones, mantenimiento programado (por ejemplo cambio de batería) y el valor se puede refrescar a pedido.
 
+### Identificación, garantía, documentos y relaciones
+
+- **Serie, lote y región**: cada ejemplar tiene número de serie, lote y región propios (PAL, NTSC-U, NTSC-J…). La región del ejemplar manda sobre la del catálogo en filtros y facetas. El buscador de "Mis ítems" encuentra por serie y lote. Se incluyen en la exportación JSON, en el CSV de la colección (`/api/export/collections/{id}?format=csv`) y en la importación JSON.
+- **Garantía**: la ficha tiene fecha de compra y vencimiento de la garantía, con un aviso de estado (vigente, por vencer, vencida). Las garantías que vencen en los próximos 30 días aparecen en las alertas del dashboard y llevan a la ficha.
+- **Documentos**: en la ficha, "Documentos" adjunta facturas, manuales o certificados de grading (PDF, JPEG, PNG o WebP). Se guardan en el disco del servidor, bajo `UPLOAD_DIR/_private`, y solo se descargan con la sesión iniciada. Hay vista previa, descarga y borrado. El tamaño máximo es `ATTACHMENT_MAX_MB` (20 MB por defecto) y se valida el contenido del archivo, no solo su extensión.
+- **Ítems relacionados**: "Ítems relacionados" vincula esta copia con otras que ya tenés (manual, caja, DLC, consola, accesorio o relacionado) y se ve desde ambas fichas. Las partes de una misma copia (caja y manual en el mismo paquete) siguen en "Partes y estados".
+
 ### Buscadores
 
 - **Buscador de colecciones** (`Mis ítems`, `/my-items`, y la caja del encabezado): texto (título, edición, notas o etiquetas), colección, tipo, plataforma, región, país, años, condición, partes, autenticidad, dónde se compró, rangos de pagado y valor en USD, fechas de adquisición, fotos (con/sin) y estado (incompleto, a mejorar). Orden por recientes, título, valor, pagado, variación % o fecha de adquisición; vista grilla o lista; desde cada resultado se puede agregar a otra colección.
@@ -138,7 +145,21 @@ Cada widget indica cuántos ítems usaron cada fuente.
 
 ## Dólar vs peso
 
-Los precios se guardan en la moneda original y se convierten a USD y ARS con la cotización **del día en que se registraron** (o la anterior más cercana). La cotización viene de dolarapi.com (valores actuales, cada 6 horas) y argentinadatos.com (historia: oficial, blue, bolsa/MEP y contado con liqui). Por defecto se usa el dólar **blue**, lado **venta**; se cambia en Configuración → General.
+Los precios se guardan en la moneda original y se convierten a USD y ARS con la cotización **del día en que se registraron** (o la anterior más cercana). La cotización se carga **a mano** (Configuración → Cotización: cualquier par de monedas, con fecha y fuente) o, si se activa, desde un proveedor online opcional (dolarapi.com y argentinadatos.com; viene apagado). Con `OFFLINE_MODE=true` el proveedor online queda bloqueado. Por defecto se usa el dólar **blue**, lado **venta**; se cambia en Configuración → General.
+
+**Cotizaciones manuales y moneda base.** En Configuración → Cotización cargás tasas del tipo «1 EUR = 1,08 USD» para cualquier moneda; las conversiones entre monedas sin tasa directa cruzan por USD. La **moneda base** define en qué moneda se expresan los totales. El valor de la colección usa estas tasas.
+
+## Importar precios desde un archivo
+
+Configuración → Datos → **Importar precios**: subí un CSV o JSON local, elegí qué columna es el precio y cómo identificar el ítem (id de catálogo, EAN/UPC/SKU/ISBN o nombre exacto), mirá la **vista previa** con los errores por fila (sin match, ambiguo, precio inválido) y confirmá. Los precios van al historial de precios; si ya existe el mismo (ítem, estado, fecha, fuente) se omite o se actualiza según elijas. Funciona sin internet.
+
+## Alertas de precio con fuente local
+
+Los precios importados o cargados a mano también disparan alertas en el centro de avisos de la página principal: si el último precio de un ítem de la wishlist está por debajo de su precio máximo, aparece «Bajo tu objetivo» sin necesitar la extensión.
+
+## Scraper opcional
+
+`docker compose --profile scraper up -d scraper` levanta un servicio aparte (apagado por defecto) que lee las páginas de los seguimientos vencidos. Solo visita los hosts de `SCRAPER_ALLOWED_HOSTS`, respeta robots.txt y espera `SCRAPER_MIN_INTERVAL_SECONDS` entre pedidos al mismo host. Lee precios de JSON-LD (schema.org) o meta tags.
 
 **Veredicto de un movimiento** (se compara el precio inicial y final en USD y en ARS; ±2 % cuenta como "sin cambio"):
 
@@ -149,6 +170,14 @@ Los precios se guardan en la moneda original y se convierten a USD y ARS con la 
 | Subió / Bajó solo por el dólar | El precio en pesos se mueve pero en dólares no: lo explica la cotización, no la tienda. |
 | Movimiento mixto | Direcciones contrarias o sin patrón claro. |
 | Sin comparación / Pocos datos | Faltan lecturas con cotización (hacen falta al menos 2). |
+
+## Préstamos, mantenimiento y avisos
+
+- **Préstamos** (menú *Préstamos* y panel en la página de cada ejemplar): registrá a quién se lo prestaste, fecha, devolución esperada y contacto. Un ejemplar solo puede estar prestado una vez a la vez. La vista *Prestados ahora* ordena por devolución esperada y destaca los **vencidos** (con texto "N días vencido", no solo color); *Marcar devuelto* cierra el préstamo. El historial por ejemplar conserva todos los préstamos anteriores.
+- **Mantenimiento** (menú *Mantenimiento* y panel en cada ejemplar): programá tareas con fecha límite y, opcionalmente, un **intervalo en días**. Al marcar una tarea recurrente como hecha se crea sola la siguiente (fecha de hecho + intervalo). El planificador ofrece vista **lista** (pendientes, vencidos, hechos) y vista **calendario** mensual.
+- **Avisos** (campana del encabezado): lista préstamos vencidos o por vencer (3 días) y mantenimientos vencidos o próximos (14 días). Se calcula en el servidor al consultar (`GET /api/notifications`), sin servicios externos ni internet.
+- Para desarrolladores: `backend/core/events.py` es un bus de eventos interno (`loan.created`, `loan.returned`, `maintenance.created`, `maintenance.completed`) donde otros módulos pueden suscribirse con `subscribe()`; no envía nada fuera del servidor.
+- Migración: `010_loans_maintenance` (tabla `item_loans`, columna `maintenance_schedules.interval_days`); en producción también se aplica de forma idempotente al arrancar.
 
 ## Offline
 
@@ -196,3 +225,95 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
 descargado en Configuración › Datos › Copias.
+
+## Animaciones / Animations
+
+La interfaz usa micro-animaciones (transiciones de página, indicador de navegación, feedback al pulsar botones, tarjetas, modales). Se desactivan automáticamente si tu sistema pide reducir el movimiento (`prefers-reduced-motion`). También puedes desactivarlas en **Ajustes → General → Reducir animaciones**; la preferencia se guarda en este navegador.
+## Etiquetas y listas inteligentes
+
+- **Etiquetas**: en la ficha de cada ítem (sección *Etiquetas*) escribí una etiqueta y
+  presioná Enter. Se ignoran duplicados (sin distinguir mayúsculas) y hay un máximo de 20
+  por ítem. Se sugieren las que ya usaste.
+- **Filtrar**: en *Mis ítems* aparecen las etiquetas con su cantidad; marcar varias
+  muestra los ítems que las tienen todas. También hay filtros *Foto* y *Precio de compra*.
+- **Listas inteligentes**: con filtros activos, escribí un nombre y *Guardar*. Quedan en la
+  barra lateral de *Mis ítems* y se aplican con un clic. Cada usuario ve solo las suyas.
+  Ejemplo: «Sin foto ni precio» = Foto *Sin fotos* + Precio *Sin precio*.
+
+## Papelera
+
+Eliminar un ítem de colección, de catálogo o de la wishlist lo envía a la **Papelera**
+(menú principal). Desde ahí cualquier usuario puede **restaurarlo**. Un ítem de catálogo
+no se puede eliminar mientras una colección tenga una copia, y para restaurar un ítem de
+colección o wishlist su ítem de catálogo no debe estar en la papelera.
+
+El admin puede eliminar para siempre, vaciar la papelera y elegir cuántos días se
+conservan los ítems (por defecto 30; `0` = solo se vacía a mano). La depuración por plazo
+se ejecuta con `POST /api/trash/purge-expired`.
+
+## Historial de cambios
+
+La ficha de cada ítem de colección tiene una sección **Historial de cambios**: quién,
+cuándo, qué campo y valor anterior → nuevo, además de creación, envío a la papelera,
+restauración y borrado definitivo. El admin ve el registro global en
+*Configuración › Registro de cambios*, filtrable por tipo de ítem y usuario.
+
+## Campos personalizados por categoría (Configuración › Campos personalizados, admin)
+
+Elegí categoría y subcategoría y definí campos de tipo texto, número, fecha, sí/no o lista
+de opciones (opcionalmente obligatorios). Aparecen en el formulario de alta y en la ficha
+de los ítems de esa subcategoría, y el servidor valida tipo, opciones y obligatoriedad.
+La clave y el tipo no se pueden cambiar una vez creado el campo. Eliminar un campo no
+borra los valores ya guardados en los ítems.
+## Ubicaciones, etiquetas QR y auditoría de inventario
+
+**Ubicaciones** (menú *Ubicaciones*): árbol jerárquico de profundidad libre (casa › habitación › mueble › caja). Cada nodo muestra la ruta (breadcrumbs), cuántos ítems tiene y la vista *Qué hay aquí* (con o sin sububicaciones). En *Ítems sin ubicación* se seleccionan varios ítems y se mueven en lote a cualquier ubicación. Al eliminar una ubicación, sus ítems y sububicaciones suben al padre.
+
+**Etiquetas QR**: desde una ubicación (*Imprimir etiqueta de la ubicación*) o desde la selección de ítems (*Imprimir etiquetas de la selección*) se abre una hoja A4 imprimible en tres tamaños (38, 63 y 95 mm) con descarga individual en PNG o SVG. El QR codifica `<PUBLIC_BASE_URL>/l/<id>` (ubicación) o `/i/<id>` (ítem); si `PUBLIC_BASE_URL` está vacío se usa el origen desde el que se pide la hoja. Los QR se generan en el servidor (librería `qrcode`), sin internet. Al abrir el enlace, la app resuelve el destino y redirige a la ficha.
+
+**Auditoría de inventario**: *Iniciar auditoría* en una ubicación crea una sesión con los ítems esperados. Se marcan como *encontrados* o *faltantes* (a mano o pegando el código/enlace de la etiqueta). Un ítem leído que figura en otra ubicación queda como *sobrante*. Al cerrar, lo no revisado pasa a *faltante*. *Aplicar correcciones* mueve los sobrantes a la ubicación auditada y, opcionalmente, quita la ubicación de los faltantes.
+
+Variable de entorno nueva: `PUBLIC_BASE_URL` (opcional). Migración: `012_locations`.
+## Escanear y capturar con la cámara (menú «Escanear»)
+
+Elegí una colección y uno de los tres modos:
+
+- **Código de barras / QR**: abre la cámara (usa `BarcodeDetector` del navegador si existe, y si no el decodificador ZXing incluido en la app, sin CDN). Hay linterna (si el dispositivo la tiene) y un campo para escribir el código a mano. El código se normaliza (UPC-A → EAN-13, ISBN-10 → ISBN-13) y se busca en `GET /api/lookup?code=` entre los ítems de catálogo locales (columna `barcode`, más `ean`/`upc`/`isbn` heredadas). Te propone coincidencias; **Agregar** hace el alta rápida en la colección, guarda el código en la copia y asocia el catálogo si hacía falta. Sin coincidencia podés crear el ítem mínimo (título + catálogo).
+- **Foto de la tapa (OCR)**: opcional y 100 % local con tesseract.js. El worker y el núcleo wasm se copian solos a `frontend/public/ocr/` al hacer `npm run build`/`dev` (`npm run ocr:assets`). Los **datos de idioma no se incluyen**: descargá una vez `eng.traineddata.gz`, `spa.traineddata.gz`, etc. (paquete `tessdata_fast`) y dejalos en `frontend/public/ocr/lang/` (o montá un volumen en `/ocr/lang` en nginx). Si falta algo, el modo muestra «OCR no instalado» y no pide nada a internet. El texto leído se busca por título en `GET /api/lookup/title?q=`.
+- **Captura por lote**: sacá N fotos seguidas; quedan en IndexedDB (base `hoard-capture`) aunque cierres la pestaña, y después asignás cada una a un ítem de la colección (se sube como foto del ítem) o la descartás.
+
+Los catálogos importados por CSV pueden traer columnas `barcode`, `ean`, `upc` o `isbn`, y los JSON de catálogo los mismos campos por ítem.
+
+### La cámara exige un contexto seguro
+
+Los navegadores solo dejan usar la cámara en **HTTPS o `localhost`**. En un homelab accedido por `http://192.168.x.x` la cámara queda bloqueada (la app lo avisa y deja el ingreso manual). Soluciones: publicar HOARD con TLS en nginx (certificado propio o de una CA interna instalada en el móvil; ver `nginx/conf.d/`), por ejemplo un `server { listen 443 ssl; ssl_certificate ...; ssl_certificate_key ...; location / { proxy_pass http://frontend; } location /api/ { proxy_pass http://backend; } }`; o, solo en Chrome para pruebas, marcar el origen en `chrome://flags/#unsafely-treat-insecure-origin-as-secure`.
+## ROI y ganancias reales (Estadísticas)
+
+En Estadísticas, la sección **Ganancias y pérdidas (ROI)** calcula por ítem, colección,
+categoría y total:
+
+- **Costo** = compra + envío + impuestos + comisiones (transacciones de compra/canje). Si un
+  ítem no tiene transacciones de compra se usa su precio de compra.
+- **Realizado**: ítems con venta; resultado = venta menos gastos del vendedor, menos costo.
+- **No realizado**: ítems en mano; valor actual (valor de mercado del ítem o último precio
+  del catálogo) menos costo.
+- ROI % = resultado / costo. Elegí la moneda del informe (USD o ARS); se convierte con las
+  cotizaciones guardadas, sin internet. Los ítems con un monto sin cotización se excluyen y
+  se avisa cuántos.
+- **Exportar CSV** descarga una fila por ítem más una fila TOTAL.
+
+## Informe de seguro (Estadísticas)
+
+Elegí una colección y la moneda, y descargá el **PDF** (foto en miniatura, serie, condición,
+valor estimado, total, fecha y moneda) o abrí la **versión imprimible** (HTML) para imprimir
+desde el navegador. El valor usa el valor asegurado del ítem, si no el de mercado, si no el
+último precio del catálogo. Todo se genera localmente en el servidor, sin servicios externos.
+Por API: `GET /api/reports/insurance?collection_id=…&format=pdf|html&currency=USD|ARS`
+(también acepta `item_ids` para una selección).
+## Búsqueda tolerante, lagunas y estantería virtual
+
+**Búsqueda de catálogo.** Ignora mayúsculas y acentos ("pokemon" encuentra "Pokémon"), tolera errores de tipeo ("zelad" muestra "The Legend of Zelda" con un aviso), ordena por relevancia (coincidencia al inicio primero) y resalta lo encontrado. Filtros combinables: categoría/tipo, colección, año, con o sin foto y rango del último precio en USD. En PostgreSQL usa índices `pg_trgm` y texto completo (se crean solos si la base lo permite; si no, la búsqueda sigue funcionando con coincidencia por vocabulario). Todo funciona sin internet.
+
+**Lagunas** (`Colección → Lagunas`). Por cada catálogo vinculado a la colección muestra el porcentaje de completitud, cuántos ítems faltan y el costo estimado para completar (último precio conocido, preferiendo "loose"). Al elegir un catálogo se listan los faltantes con precio; se pueden ordenar por precio, año o prioridad de wishlist y agregarse a la wishlist con un clic.
+
+**Estantería virtual** (`Colección → Estantería virtual`). Grilla de carátulas (foto propia o de catálogo) o de lomos, con zoom, agrupada por ubicación, plataforma, tipo o condición y ordenada por título, año o adquisición. Carga las imágenes de forma diferida y solo dibuja las filas visibles, por lo que soporta miles de ítems.

@@ -29,6 +29,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,ico,png,svg}"],
+        // OCR worker/wasm are large and optional: fetched on demand, never precached.
+        globIgnores: ["ocr/**"],
         runtimeCaching: [
           {
             urlPattern: /\/locales\/.*\/translation\.json$/,

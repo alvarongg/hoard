@@ -6,9 +6,10 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from api.schemas._types import StrUUID
+from api.schemas._types import Barcode, StrUUID
+from api.schemas.smart_list import normalize_tags
 
 # ---------------------------------------------------------------------------
 # CollectionItem schemas
@@ -122,10 +123,23 @@ class CollectionItemBase(BaseModel):
         None,
         description="Free-text notes about the item's condition",
     )
+    serial_number: str | None = Field(None, max_length=100, description="Serial number")
+    lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
+    region: str | None = Field(
+        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    )
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
         None,
         description="Extra per-item fields (jsonb)",
     )
+    tags: list[str] | None = Field(None, description="Free-form labels")
+
+    @field_validator("tags")
+    @classmethod
+    def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
+        return normalize_tags(value)
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemCreate(CollectionItemBase):
@@ -191,6 +205,7 @@ class CollectionItemUpdate(BaseModel):
         description="Where the item is stored",
     )
     supplier_id: str | None = Field(None, description="Supplier UUID")
+    location_id: str | None = Field(None, description="Location tree node UUID")
     is_authentic: bool | None = Field(
         None, description="Legacy flag (False = not original)"
     )
@@ -213,9 +228,22 @@ class CollectionItemUpdate(BaseModel):
     condition_notes: str | None = Field(
         None, description="Free-text notes about the item's condition"
     )
+    serial_number: str | None = Field(None, max_length=100, description="Serial number")
+    lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
+    region: str | None = Field(
+        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    )
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
         None, description="Extra per-item fields (jsonb)"
     )
+    tags: list[str] | None = Field(None, description="Free-form labels")
+
+    @field_validator("tags")
+    @classmethod
+    def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
+        return normalize_tags(value)
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemResponse(BaseModel):
@@ -232,6 +260,7 @@ class CollectionItemResponse(BaseModel):
     purchase_date: date | None = Field(None, description="Purchase date")
     acquisition_type: str | None = Field(None, description="Acquisition type")
     storage_location: str | None = Field(None, description="Storage location")
+    location_id: StrUUID | None = Field(None, description="Location tree node UUID")
     supplier_id: StrUUID | None = Field(None, description="Supplier UUID")
     is_authentic: bool = Field(True, description="Whether authentic")
     authenticity: str = Field("original", description="original | repro | bootleg")
@@ -252,10 +281,19 @@ class CollectionItemResponse(BaseModel):
         False, description="Acquired from a wishlist entry"
     )
     supplier_name: str | None = None
+    sub_category_id: StrUUID | None = Field(
+        None, description="Sub-category of the catalog item (selects the custom fields)"
+    )
     authenticity_notes: str | None = Field(None, description="Authenticity notes")
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")
+    serial_number: str | None = Field(None, description="Serial number")
+    lot_number: str | None = Field(None, description="Production lot / batch")
+    region: str | None = Field(None, description="Region of this copy")
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(None, description="Extra fields")
+    tags: list[str] | None = Field(None, description="Free-form labels")
+    barcode: str | None = Field(None, description="Scanned EAN-13 code of this copy")
     catalog_title: str | None = Field(
         None, description="Resolved title of the linked catalog item"
     )

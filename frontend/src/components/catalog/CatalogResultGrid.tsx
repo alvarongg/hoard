@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import type { CatalogSearchCard } from "../../types/catalogSearch";
 import { ItemCover } from "../ui/ItemCover";
 import { Badge } from "../ui/Badge";
+import { Highlighted } from "./Highlighted";
 import { rememberScroll } from "../../lib/scrollRestore";
 
 interface CatalogResultGridProps {
@@ -37,7 +38,9 @@ export function CatalogResultGrid({ items, showCatalog = true }: CatalogResultGr
               size="fluid"
             />
             <div className="flex min-w-0 flex-1 flex-col gap-1">
-              <span className="line-clamp-2 text-sm font-semibold text-content">{item.title}</span>
+              <span className="line-clamp-2 text-sm font-semibold text-content">
+                <Highlighted text={item.title} ranges={item.highlight?.title} />
+              </span>
               <span className="flex flex-wrap gap-1">
                 {item.region && <Badge label={item.region} tone="neutral" />}
                 {item.country && <Badge label={item.country} tone="neutral" />}

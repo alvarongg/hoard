@@ -1,0 +1,85 @@
+import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import { useSmartLists } from "../../hooks/useSmartLists";
+import { filterToState, stateToFilter } from "../../lib/smartListFilter";
+import type { MyItemsState } from "../../lib/collectionSearchState";
+
+interface SmartListsProps {
+  state: MyItemsState;
+  onApply: (next: MyItemsState) => void;
+  /** Saving needs at least one active filter. */
+  canSave: boolean;
+}
+
+/** Saved filters ("smart lists"): apply one with a click, save the current filter, delete. */
+export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
+  const { t } = useTranslation();
+  const lists = useSmartLists();
+  const [name, setName] = useState("");
+  const items = lists.data ?? [];
+
+  const save = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = name.trim();
+    if (!trimmed) return;
+    lists.create.mutate(
+      { name: trimmed, definition: stateToFilter(state) },
+      { onSuccess: () => setName("") },
+    );
+  };
+
+  return (
+    <section aria-labelledby="smart-lists-title" className="space-y-2 text-sm">
+      <h3 id="smart-lists-title" className="font-medium">
+        {t("smartLists.title")}
+      </h3>
+      {items.length === 0 ? (
+        <p className="text-content-muted">{t("smartLists.empty")}</p>
+      ) : (
+        <ul className="space-y-1">
+          {items.map((list) => (
+            <li key={list.id} className="flex items-center gap-1">
+              <button
+                type="button"
+                className="min-w-0 flex-1 truncate rounded px-2 py-1 text-left hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                onClick={() => onApply(filterToState(list.definition, state))}
+              >
+                {list.name}
+              </button>
+              <button
+                type="button"
+                className="rounded px-1 text-gray-500 hover:text-red-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                aria-label={t("smartLists.delete", { name: list.name })}
+                onClick={() => lists.remove.mutate(list.id)}
+              >
+                ×
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      <form onSubmit={save} className="flex gap-1">
+        <input
+          value={name}
+          maxLength={100}
+          aria-label={t("smartLists.name")}
+          placeholder={t("smartLists.name")}
+          className="min-w-0 flex-1 rounded border border-border bg-surface px-2 py-1"
+          onChange={(e) => setName(e.target.value)}
+        />
+        <button
+          type="submit"
+          disabled={!canSave || !name.trim() || lists.create.isPending}
+          className="rounded bg-blue-600 px-2 py-1 text-white disabled:opacity-50"
+        >
+          {t("smartLists.save")}
+        </button>
+      </form>
+      {lists.create.isError && (
+        <p role="alert" className="text-red-600">
+          {lists.create.error.message}
+        </p>
+      )}
+    </section>
+  );
+}

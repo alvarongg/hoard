@@ -95,3 +95,16 @@ class TimestampMixin:
         onupdate=func.now(),
         nullable=False,
     )
+
+
+class SoftDeleteMixin:
+    """Mixin for entities that go to the trash instead of being deleted.
+
+    ``core.soft_delete`` hides rows with ``deleted_at`` set from every ORM
+    SELECT unless the statement opts in with ``include_deleted``.
+    """
+
+    deleted_at: Mapped[datetime | None] = mapped_column(
+        DateTime,
+        nullable=True,
+    )

@@ -20,3 +20,10 @@ afterEach(() => {
 afterAll(() => {
   server.close();
 });
+
+// jsdom lacks PointerEvent; motion's press gestures dispatch it on focus/keyboard.
+if (typeof window !== "undefined" && !("PointerEvent" in window)) {
+  class PointerEventPolyfill extends MouseEvent {}
+  Object.defineProperty(window, "PointerEvent", { value: PointerEventPolyfill, configurable: true });
+  Object.defineProperty(globalThis, "PointerEvent", { value: PointerEventPolyfill, configurable: true });
+}

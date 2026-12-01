@@ -51,6 +51,8 @@ export interface MyItemsState {
   toComplete: boolean;
   toImprove: boolean;
   hasPhotos: TriState;
+  hasPrice: TriState;
+  tags: string[];
   sort: SortKey;
   page: number;
   view: "grid" | "list";
@@ -67,6 +69,8 @@ export function emptyState(): MyItemsState {
     toComplete: false,
     toImprove: false,
     hasPhotos: "",
+    hasPrice: "",
+    tags: [],
     sort: "recent",
     page: 1,
     view: "grid",
@@ -82,6 +86,9 @@ export function parseState(sp: URLSearchParams): MyItemsState {
   s.toImprove = sp.get("to_improve") === "true";
   const photos = sp.get("has_photos");
   s.hasPhotos = photos === "true" || photos === "false" ? photos : "";
+  const price = sp.get("has_price");
+  s.hasPrice = price === "true" || price === "false" ? price : "";
+  s.tags = sp.getAll("tag");
   const sort = sp.get("sort");
   s.sort = (SORTS as readonly string[]).includes(sort ?? "") ? (sort as SortKey) : "recent";
   const page = Number.parseInt(sp.get("page") ?? "1", 10);
@@ -99,6 +106,8 @@ export function toParams(s: MyItemsState): URLSearchParams {
   if (s.toComplete) sp.set("to_complete", "true");
   if (s.toImprove) sp.set("to_improve", "true");
   if (s.hasPhotos) sp.set("has_photos", s.hasPhotos);
+  if (s.hasPrice) sp.set("has_price", s.hasPrice);
+  for (const tag of s.tags) sp.append("tag", tag);
   if (s.sort !== "recent") sp.set("sort", s.sort);
   if (s.page > 1) sp.set("page", String(s.page));
   if (s.view === "list") sp.set("view", "list");
@@ -126,5 +135,7 @@ export function activeFilterCount(s: MyItemsState): number {
   if (s.toComplete) n += 1;
   if (s.toImprove) n += 1;
   if (s.hasPhotos) n += 1;
+  if (s.hasPrice) n += 1;
+  n += s.tags.length;
   return n;
 }

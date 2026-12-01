@@ -9,11 +9,14 @@ from pathlib import Path
 
 from sqlalchemy import func, inspect, select, text
 from sqlalchemy.engine import Connection
+from sqlalchemy.engine.reflection import Inspector
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
 
 from api.models import Base  # noqa: F401  (imports every model)
 from api.models.user import User
+from core.barcode_backfill import backfill_catalog_barcodes
 from core.config import get_settings
+from core.search_setup import ensure_search_support
 from core.security import hash_password
 
 logger = logging.getLogger(__name__)
@@ -59,6 +62,28 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("price_observations", "resolved_url", "VARCHAR(2000)", "VARCHAR(2000)"),
     ("price_observations", "structured_price_text", "VARCHAR(200)", "VARCHAR(200)"),
     ("price_observations", "picked_price_text", "VARCHAR(200)", "VARCHAR(200)"),
+    # B1: serial / lot / region, warranty.
+    ("collection_items", "serial_number", "VARCHAR(100)", "VARCHAR(100)"),
+    ("collection_items", "lot_number", "VARCHAR(100)", "VARCHAR(100)"),
+    ("collection_items", "region", "VARCHAR(50)", "VARCHAR(50)"),
+    ("collection_items", "warranty_expires_on", "DATE", "DATE"),
+    ("maintenance_schedules", "interval_days", "INTEGER", "INTEGER"),
+    # Trash (soft delete).
+    ("collection_items", "deleted_at", "TIMESTAMP", "DATETIME"),
+    ("catalog_items", "deleted_at", "TIMESTAMP", "DATETIME"),
+    ("wishlist_items", "deleted_at", "TIMESTAMP", "DATETIME"),
+    # Location tree: structured location of each copy.
+    ("collection_items", "location_id", "UUID REFERENCES locations(id) ON DELETE SET NULL",
+     "CHAR(36) REFERENCES locations(id) ON DELETE SET NULL"),
+    # Scanner/EAN matching: canonical barcode (see core.barcode).
+    ("catalog_items", "barcode", "VARCHAR(32)", "VARCHAR(32)"),
+    ("collection_items", "barcode", "VARCHAR(32)", "VARCHAR(32)"),
+)
+
+#: Barcode indexes, created on both dialects (``IF NOT EXISTS``).
+BARCODE_INDEXES: tuple[str, ...] = (
+    "CREATE INDEX IF NOT EXISTS ix_catalog_items_barcode ON catalog_items (barcode)",
+    "CREATE INDEX IF NOT EXISTS ix_collection_items_barcode ON collection_items (barcode)",
 )
 
 #: Idempotent data backfills run after the columns/tables exist (both dialects).
@@ -95,7 +120,19 @@ PG_INDEXES: tuple[str, ...] = (
     "(watch_id, observed_at)",
     "CREATE INDEX IF NOT EXISTS ix_price_history_item_cond ON catalog_price_history "
     "(catalog_item_id, condition, price_date)",
+    "CREATE INDEX IF NOT EXISTS ix_collection_items_location ON collection_items (location_id)",
 )
+
+
+def _ensure_barcodes(sync_conn: Connection, insp: Inspector) -> None:
+    """Create the barcode indexes and backfill catalog barcodes from legacy codes."""
+    if not insp.has_table("catalog_items"):
+        return
+    for stmt in BARCODE_INDEXES:
+        table = stmt.split(" ON ")[1].split(" ")[0]
+        if insp.has_table(table):
+            sync_conn.execute(text(stmt))
+    backfill_catalog_barcodes(sync_conn)
 
 
 def _add_missing_columns(sync_conn: Connection) -> None:
@@ -115,6 +152,8 @@ def _add_missing_columns(sync_conn: Connection) -> None:
     if is_pg:
         for stmt in PG_INDEXES:
             sync_conn.execute(text(stmt))
+    _ensure_barcodes(sync_conn, insp)
+    ensure_search_support(sync_conn)
     if insp.has_table("collection_items") and insp.has_table("collection_item_memberships"):
         for stmt in BACKFILLS:
             sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})

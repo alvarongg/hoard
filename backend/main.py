@@ -7,10 +7,10 @@ from pathlib import Path
 
 from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
 
 from api.auth import get_current_user, require_admin
 from api.routes.accessories import router as accessories_router
+from api.routes.audit import router as audit_router
 from api.routes.auth import public_router as auth_public_router
 from api.routes.auth import router as auth_router
 from api.routes.backups import router as backups_router
@@ -43,22 +43,39 @@ from api.routes.collector_workflow import (
 )
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
+from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
+from api.routes.gaps import router as gaps_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
+from api.routes.item_attachments import attachments_router, item_attachments_router
 from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.item_relations import relations_router
+from api.routes.loans import router as loans_router
+from api.routes.locations import audits_router as audits_router
+from api.routes.locations import qr_router as qr_router
+from api.routes.locations import resolve_router as resolve_router
+from api.routes.locations import router as locations_router
+from api.routes.lookup import router as lookup_router
+from api.routes.maintenance_planner import router as maintenance_planner_router
+from api.routes.notifications import router as notifications_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
+from api.routes.price_import import router as price_import_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
+from api.routes.reports import router as reports_router
 from api.routes.search import router as search_router
+from api.routes.shelf import router as shelf_router
 from api.routes.sightings import router as sightings_router
+from api.routes.smart_lists import router as smart_lists_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
+from api.routes.trash import router as trash_router
 from api.routes.users import router as users_router
 from api.routes.wishlist import router as wishlist_router
 from core.config import get_settings
@@ -78,6 +95,7 @@ from core.exceptions import (
     ToolUnavailableError,
     ValidationError,
 )
+from core.static import PublicUploadFiles
 
 settings = get_settings()
 
@@ -91,9 +109,10 @@ async def _fx_loop() -> None:
         try:
             async with async_session_factory() as session:
                 svc = FxService(session)
-                if await svc.needs_backfill():
-                    await svc.backfill()
-                await svc.refresh_latest()
+                if await svc.online_enabled():  # opt-in provider, never in OFFLINE_MODE
+                    if await svc.needs_backfill():
+                        await svc.backfill()
+                    await svc.refresh_latest()
         except asyncio.CancelledError:
             raise
         except Exception:  # provider down: retry on the next cycle
@@ -180,6 +199,7 @@ app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
 app.include_router(part_types_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_watches_router, prefix="/api", dependencies=_AUTH)
 app.include_router(extension_router, prefix="/api", dependencies=_AUTH)
+app.include_router(lookup_router, prefix="/api", dependencies=_AUTH)
 app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalogs_router, prefix="/api", dependencies=_AUTH)
@@ -197,10 +217,14 @@ app.include_router(item_components_collection_router, prefix="/api", dependencie
 app.include_router(item_components_router, prefix="/api", dependencies=_AUTH)
 app.include_router(search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_history_router, prefix="/api", dependencies=_AUTH)
+app.include_router(price_import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(transactions_router, prefix="/api", dependencies=_AUTH)
 app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
+app.include_router(reports_router, prefix="/api", dependencies=_AUTH)
 app.include_router(dashboard_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
+app.include_router(gaps_router, prefix="/api", dependencies=_AUTH)
+app.include_router(shelf_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)
@@ -215,6 +239,20 @@ app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_attachments_router, prefix="/api", dependencies=_AUTH)
+app.include_router(attachments_router, prefix="/api", dependencies=_AUTH)
+app.include_router(relations_router, prefix="/api", dependencies=_AUTH)
+app.include_router(loans_router, prefix="/api", dependencies=_AUTH)
+app.include_router(maintenance_planner_router, prefix="/api", dependencies=_AUTH)
+app.include_router(notifications_router, prefix="/api", dependencies=_AUTH)
+app.include_router(trash_router, prefix="/api", dependencies=_AUTH)
+app.include_router(audit_router, prefix="/api", dependencies=_AUTH)
+app.include_router(smart_lists_router, prefix="/api", dependencies=_AUTH)
+app.include_router(field_schemas_router, prefix="/api", dependencies=_AUTH)
+app.include_router(locations_router, prefix="/api", dependencies=_AUTH)
+app.include_router(qr_router, prefix="/api", dependencies=_AUTH)
+app.include_router(resolve_router, prefix="/api", dependencies=_AUTH)
+app.include_router(audits_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")
@@ -226,4 +264,4 @@ async def health() -> dict[str, str]:
 # Serve uploaded images via StaticFiles (Nginx handles this in production)
 _upload_path = Path(settings.UPLOAD_DIR)
 if _upload_path.is_dir():
-    app.mount("/uploads", StaticFiles(directory=str(_upload_path)), name="uploads")
+    app.mount("/uploads", PublicUploadFiles(directory=str(_upload_path)), name="uploads")

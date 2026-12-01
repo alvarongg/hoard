@@ -11,6 +11,7 @@ interface SearchBarProps {
 }
 
 const SORT_LABEL: Record<SortKey, string> = {
+  relevance: "relevance",
   title: "title",
   year_desc: "yearDesc",
   year_asc: "yearAsc",
