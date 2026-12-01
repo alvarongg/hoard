@@ -41,12 +41,54 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Super Nintendo Entertainment System",
+        "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Satellaview",
+        "url": "https://en.wikipedia.org/wiki/Satellaview"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sufami Turbo",
+        "url": "https://en.wikipedia.org/wiki/Sufami_Turbo"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Super NES Classic Edition",
+        "url": "https://en.wikipedia.org/wiki/Super_NES_Classic_Edition"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (snes)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/snes.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-snes",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "SNES"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -88,6 +130,13 @@
       },
       "developer": null,
       "external_id": "cv:8-bitdo-snes-mini-classic-purple-wireless-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-super-nintendo/8-bitdo-snes-mini-classic-purple-wireless-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -97,6 +146,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": "2017-12-10",
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/8-bitdo-snes-mini-classic-purple-wireless-controller"
+        }
+      ],
       "subtitle": null,
       "title": "8 Bitdo  SNES Mini Classic Purple Wireless Controller",
       "variation": "8 Bitdo Mini Classic Purple Wireless Controller",
@@ -140,6 +196,13 @@
       },
       "developer": null,
       "external_id": "cv:8-bitdo-snes-mini-classic-wireless-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-super-nintendo/8-bitdo-snes-mini-classic-wireless-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -149,6 +212,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": "2017-12-10",
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/8-bitdo-snes-mini-classic-wireless-controller"
+        }
+      ],
       "subtitle": null,
       "title": "8 Bitdo  SNES Mini Classic Wireless Controller",
       "variation": "8 Bitdo Mini Classic Wireless Controller",
@@ -183,6 +253,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-snes-stick-super-l5-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/ascii-snes-stick-super-l5-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -192,6 +269,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-snes-stick-super-l5-controller"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII SNES Stick Super L5 Controller",
       "variation": "ASCII Stick Super L5 Controller",
@@ -229,6 +313,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-super-famicom-fighter-stick",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/ascii-super-famicom-fighter-stick",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -239,6 +330,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-super-famicom-fighter-stick"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII Super Famicom Fighter Stick",
       "variation": "ASCII Super Famicom Fighter Stick",
@@ -272,13 +370,22 @@
       },
       "developer": null,
       "external_id": "cv:acclaim-snes-dual-turbo-wireless-remote-system-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/acclaim-snes-dual-turbo-wireless-remote-system-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/acclaim-snes-dual-turbo-wireless-remote-system-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/acclaim-snes-dual-turbo-wireless-remote-system-controller/acclaim-snes-dual-turbo-wireless-remote-system-controller-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/acclaim-snes-dual-turbo-wireless-remote-system-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/acclaim-snes-dual-turbo-wireless-remote-system-controller/acclaim-snes-dual-turbo-wireless-remote-system-controller-2.webp"
@@ -292,6 +399,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/acclaim-snes-dual-turbo-wireless-remote-system-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Acclaim SNES Dual Turbo Wireless Remote System Controller",
       "variation": "Acclaim Dual Turbo Wireless Remote System Controller",
@@ -329,6 +443,13 @@
       },
       "developer": null,
       "external_id": "cv:asciipad-snes-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/asciipad-snes-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -338,6 +459,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciipad-snes-controller"
+        }
+      ],
       "subtitle": null,
       "title": "AsciiPad SNES Controller",
       "variation": "AsciiPad Controller",
@@ -378,6 +506,13 @@
       },
       "developer": null,
       "external_id": "cv:asciiware-snes-super-advantage-controller-eu",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-super-nintendo/asciiware-snes-super-advantage-controller-eu",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -387,6 +522,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciiware-snes-super-advantage-controller-eu"
+        }
+      ],
       "subtitle": null,
       "title": "Asciiware SNES Super Advantage Controller [EU]",
       "variation": "Asciiware Super Advantage Controller",
@@ -427,6 +569,13 @@
       },
       "developer": null,
       "external_id": "cv:asciiware-snes-super-advantage-controller-us",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/asciiware-snes-super-advantage-controller-us",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -436,6 +585,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciiware-snes-super-advantage-controller-us"
+        }
+      ],
       "subtitle": null,
       "title": "Asciiware SNES Super Advantage Controller [US]",
       "variation": "Asciiware Super Advantage Controller",
@@ -478,26 +634,31 @@
       "external_id": "cv:dahoon-electronics-snes-speed-pad-kor",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21864/snes-speed-pad-kor-1655512354-57.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21865/snes-speed-pad-kor-1655512354-30.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21866/snes-speed-pad-kor-1655512359-37.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21867/snes-speed-pad-kor-1655512359-84.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21868/snes-speed-pad-kor-1655512363-39.webp"
@@ -511,6 +672,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor"
+        }
+      ],
       "subtitle": null,
       "title": "Dahoon Electronics SNES Speed Pad [KOR]",
       "variation": "Dahoon Electronics Speed Pad",
@@ -554,23 +722,34 @@
       },
       "developer": null,
       "external_id": "cv:doc-s-hi-tech-snes-four-more-multiplayer-adapter",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/super-nintendo/docs-hi-tech-snes-four-and-more-multiplayer-adapter",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17030/four-more-multiplayer-adapter-front-1620200558-62.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17031/four-more-multiplayer-adapter-back-1620200558-99.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17032/four-more-multiplayer-adapter-side-1620200563-68.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17033/four-more-multiplayer-adapter-detail-1620200564-41.webp"
@@ -584,6 +763,13 @@
       "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter"
+        }
+      ],
       "subtitle": null,
       "title": "Doc's Hi Tech SNES Four & More Multiplayer Adapter",
       "variation": "Doc's Hi Tech Four & More Multiplayer Adapter",

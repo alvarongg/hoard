@@ -169,3 +169,19 @@ confirma, y las ambiguas llevan `custom_fields.possible_duplicate_of`.
 
 `mapper.py`, `wikidata.py` y `covers.apply_covers` son el generador SPARQL anterior de NES y
 Genesis; ya no se usa desde `build.py` (NES/Genesis salen ahora de No-Intro).
+
+## Fuentes, PriceCharting y fotos de respaldo (formato v2.1)
+
+- **`sources`** (catálogo e ítem) e **`images[].page_url`**: DAT de la plataforma y DATs de
+  metadatos usados (blob de GitHub de libretro-database), página exacta de cada thumbnail,
+  artículo/lista de Wikipedia, ficha de consolevariations y archivo de Commons.
+  Hardware/accesorios: `python3 -m scripts.gen_catalog.hwsources` enriquece los `hw-*`/`acc-*`
+  existentes sin red ni cambiar ids (y `hardware.finalize` ya lo emite en cada build).
+- **PriceCharting** (`pricecharting.py`): `external_links` con la URL candidata (`verified:false`)
+  según la regla de `CATALOG_FORMAT_V2_1.md`; plataformas sin slug no llevan link.
+- **Fotos de respaldo**, en orden, con `custom_fields.image_match`: `exact` > `same_game` >
+  `fuzzy` (normalizador estricto, `fuzzy.py`, mismo repo de thumbnails) > `wikipedia`
+  (infobox del artículo, `wikiimages.py`; sólo si es `Infobox video game`, la plataforma figura
+  en `platforms` y el título coincide) > `wikidata` (P18/P3383/P154 del artículo aceptado).
+  Todo se cachea en `.cache/wikipedia/gameimages.json` y `wikidata-images.json`: el job mensual
+  sólo consulta lo que falta (`--no-network` usa sólo caché).

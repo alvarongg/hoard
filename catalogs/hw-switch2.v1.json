@@ -89,12 +89,34 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch 2",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (switch2)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/switch2.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-switch2",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo Switch 2"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -115,13 +137,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-switch-2/nintendo-switch-2-bee-001",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -134,6 +165,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 (JP)",
       "variation": null,
@@ -156,13 +204,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-na",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch-2/nintendo-switch-2-bee-001",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -175,6 +232,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 (NA)",
       "variation": null,
@@ -197,13 +271,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-pal",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-switch-2/nintendo-switch-2-bee-001",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -216,6 +299,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 (PAL)",
       "variation": null,
@@ -239,13 +339,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-jp-mariokartworldbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-switch-2/nintendo-switch-2-bee-001-mario-kart-world-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -258,6 +367,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (JP)",
       "variation": null,
@@ -281,13 +407,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-na-mariokartworldbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch-2/nintendo-switch-2-bee-001-mario-kart-world-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -300,6 +435,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (NA)",
       "variation": null,
@@ -323,13 +475,22 @@
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-pal-mariokartworldbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-switch-2/nintendo-switch-2-bee-001-mario-kart-world-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -342,6 +503,23 @@
       "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
       "release_date": "2025-06-05",
       "release_year": 2025,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch_2",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (PAL)",
       "variation": null,

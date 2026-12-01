@@ -41,12 +41,39 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Master System",
+        "url": "https://en.wikipedia.org/wiki/Master_System"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (sms)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/sms.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-sms",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Master System"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -85,8 +112,16 @@
       },
       "developer": null,
       "external_id": "cv:competition-pro-master-system-professional-control-pad",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-master-system/competition-pro-master-system-professional-control-pad",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/competition-pro-master-system-professional-control-pad",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/14026/competition-pro-professional-control-pad-front-1600193379-98.webp"
@@ -100,6 +135,13 @@
       "related_items_group": "5deb74c7-aae3-5942-abb6-7a17ea422dc7",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/competition-pro-master-system-professional-control-pad"
+        }
+      ],
       "subtitle": null,
       "title": "Competition Pro Master System Professional Control Pad",
       "variation": "Competition Pro Master System Professional Control Pad",

@@ -41,12 +41,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation models",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation (console)",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (psx)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/psx.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-psx",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -88,6 +120,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wu-tang-clan-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/activision-wu-tang-clan-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -98,6 +137,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": "1999-11-30",
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wu-tang-clan-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wu-Tang Clan Controller",
       "variation": "Activision Wu-Tang Clan Controller",
@@ -135,6 +181,13 @@
       },
       "developer": null,
       "external_id": "cv:alps-playstation-blue-interactive-gamepad",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/alps-playstation-blue-interactive-gamepad",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -144,6 +197,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/alps-playstation-blue-interactive-gamepad"
+        }
+      ],
       "subtitle": null,
       "title": "Alps PlayStation Blue Interactive Gamepad",
       "variation": "Alps PlayStation Blue Interactive Gamepad",
@@ -178,6 +238,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-playstation-arcade-stick",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/ascii-playstation-arcade-stick",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -187,6 +254,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-playstation-arcade-stick"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii PlayStation Arcade stick",
       "variation": "Ascii PlayStation Arcade stick",
@@ -228,6 +302,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-playstation-beatmania-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation/ascii-playstation-beatmania-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -237,6 +318,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": "1998-10-01",
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-playstation-beatmania-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii PlayStation Beatmania Controller",
       "variation": "Ascii PlayStation Beatmania Controller",
@@ -268,6 +356,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-playstation-biohazard-2-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/ascii-playstation-biohazard-2-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -276,6 +371,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-playstation-biohazard-2-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii PlayStation Biohazard 2 Controller",
       "variation": "Ascii PlayStation Biohazard 2 Controller",
@@ -317,6 +419,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-playstation-grip-one-handed-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation/ascii-playstation-grip-one-handed-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -326,6 +435,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": 1997,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-playstation-grip-one-handed-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii PlayStation Grip One Handed Controller",
       "variation": "Ascii PlayStation Grip One Handed Controller",
@@ -366,6 +482,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-playstation-v-jump-golden-fishing-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation/ascii-playstation-v-jump-golden-fishing-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -377,6 +500,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-playstation-v-jump-golden-fishing-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii PlayStation V-Jump Golden Fishing Controller",
       "variation": "Ascii PlayStation V-Jump Golden Fishing Controller",
@@ -414,6 +544,13 @@
       },
       "developer": null,
       "external_id": "cv:asciiware-playstation-arcade-stick",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/asciiware-playstation-arcade-stick",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -423,6 +560,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciiware-playstation-arcade-stick"
+        }
+      ],
       "subtitle": null,
       "title": "Asciiware PlayStation Arcade Stick",
       "variation": "Asciiware PlayStation Arcade Stick",
@@ -460,6 +604,13 @@
       },
       "developer": null,
       "external_id": "cv:banpresto-playstation-kids-station",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/banpresto-playstation-kids-station",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -469,6 +620,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/banpresto-playstation-kids-station"
+        }
+      ],
       "subtitle": null,
       "title": "Banpresto PlayStation Kids Station",
       "variation": "Banpresto PlayStation Kids Station",
@@ -510,13 +668,22 @@
       },
       "developer": null,
       "external_id": "cv:disney-playstation-treasure-planet-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation/disney-playstation-treasure-planet-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/disney-playstation-treasure-planet-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7439/sony-playstation-treasure-planet-controller-1582276740-79.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/disney-playstation-treasure-planet-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7440/sony-playstation-treasure-planet-controller-back-1582276740-74.webp"
@@ -530,6 +697,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/disney-playstation-treasure-planet-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Disney PlayStation Treasure Planet Controller",
       "variation": "Disney PlayStation Treasure Planet Controller",
@@ -570,8 +744,16 @@
       },
       "developer": null,
       "external_id": "cv:eidos-playstation-tomb-raider-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation/eidos-playstation-tomb-raider-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11165/tomb-raider-bundle-front-1591960401-97.webp"
@@ -586,6 +768,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Eidos PlayStation Tomb Raider Controller",
       "variation": "Eidos PlayStation Tomb Raider Controller",
@@ -620,8 +809,16 @@
       },
       "developer": null,
       "external_id": "cv:eidos-playstation-tomb-raider-iii-controller-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/eidos-playstation-tomb-raider-iii-controller-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-iii-controller-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11166/tomb-raider-iii-bundle-front-1591960531-2.webp"
@@ -636,6 +833,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-iii-controller-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Eidos PlayStation Tomb Raider III Controller Bundle",
       "variation": "Eidos PlayStation Tomb Raider III Controller Bundle",
@@ -676,8 +880,16 @@
       },
       "developer": null,
       "external_id": "cv:england-football-team-playstation-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation/england-football-team-playstation-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/england-football-team-playstation-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/5066/england-football-team-themed-playstation-controller-front-1558883962-1.webp"
@@ -692,6 +904,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/england-football-team-playstation-controller"
+        }
+      ],
       "subtitle": null,
       "title": "England Football Team PlayStation Controller",
       "variation": "England Football Team PlayStation Controller",
@@ -732,18 +951,28 @@
       },
       "developer": null,
       "external_id": "cv:fission-fishing-controller-for-playstation",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation/interact-playstation-fission-fishing-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/fission-fishing-controller-for-playstation",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29144/edCIHodBw3eD3IyEIENxhW3v1F2XJQ-metaSU1HXzgzNTcuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fission-fishing-controller-for-playstation",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29142/3yXrVT8yAcaiycauKfPBWwRfKnQPV0-metaSU1HXzgzNTguSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fission-fishing-controller-for-playstation",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29143/8bc16eZ371HUoKPyiUbyLKcMl0Hvkn-metaSU1HXzgzNTkuSlBH-.jpg"
@@ -757,6 +986,13 @@
       "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/fission-fishing-controller-for-playstation"
+        }
+      ],
       "subtitle": null,
       "title": "InterAct PlayStation Fission Fishing Controller",
       "variation": "InterAct PlayStation Fission Fishing Controller",

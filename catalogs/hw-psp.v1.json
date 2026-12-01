@@ -89,12 +89,34 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation Portable",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (psp)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/psp.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-psp",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PSP"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -117,6 +139,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:pspgo-pspn1000-world-pearlwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/psp-go-psp-n1000-pearl-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -125,6 +154,18 @@
       "related_items_group": "65202380-290f-5495-bb6a-b26ed6f67c30",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PSP Go PSP-N1000 Pearl White (WORLD)",
       "variation": "Pearl White",
@@ -149,13 +190,22 @@
       },
       "developer": null,
       "external_id": "hw:psp:pspgo-pspn1000-world-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/psp-go-psp-n1000-piano-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PSP_Go_-_Piano_Black.JPG",
           "source": "Wikimedia Commons: File:PSP Go - Piano Black.JPG (CC BY 3.0, Ybes03)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/PSP_Go_-_Piano_Black.JPG/960px-PSP_Go_-_Piano_Black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PSPGo_-_Piano_Black.png",
           "source": "Wikimedia Commons: File:PSPGo - Piano Black.png (CC BY-SA 3.0, PSP_GO_0104.jpg: ADwarf\nderivative work: Alphathon™ (talk))",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/PSPGo_-_Piano_Black.png/960px-PSPGo_-_Piano_Black.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -168,6 +218,28 @@
       "related_items_group": "65202380-290f-5495-bb6a-b26ed6f67c30",
       "release_date": "2009-10-01",
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PSP_Go_-_Piano_Black.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:PSP_Go_-_Piano_Black.JPG"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PSPGo_-_Piano_Black.png",
+          "url": "https://commons.wikimedia.org/wiki/File:PSPGo_-_Piano_Black.png"
+        }
+      ],
       "subtitle": null,
       "title": "PSP Go PSP-N1000 Piano Black (WORLD)",
       "variation": "Piano Black",
@@ -191,6 +263,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:pspstreet-pspe1000-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-psp/psp-street-psp-e1000-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -199,6 +278,13 @@
       "related_items_group": "192a6387-ee50-56de-99ca-9858468f4b3d",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PSP Street PSP-E1000 Black (PAL)",
       "variation": "Black",
@@ -223,6 +309,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1000-jp-ceramicwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-psp/playstation-portable-psp-1000-ceramic-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -231,6 +324,18 @@
       "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable PSP-1000 Ceramic White (JP)",
       "variation": "Ceramic White",
@@ -255,6 +360,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1000-jp-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-psp/playstation-portable-psp-1000-piano-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -263,6 +375,18 @@
       "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
       "release_date": "2004-12-12",
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable PSP-1000 Piano Black (JP)",
       "variation": "Piano Black",
@@ -286,6 +410,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1001-na-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-psp-1001-piano-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -294,6 +425,13 @@
       "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
       "release_date": "2005-03-24",
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable PSP-1001 Piano Black (NA)",
       "variation": "Piano Black",
@@ -317,6 +455,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1004-pal-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-psp/playstation-portable-psp-1004-piano-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -325,6 +470,13 @@
       "related_items_group": "47cf0b35-db13-5661-84ba-5d94dc69fea0",
       "release_date": "2005-09-01",
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable PSP-1004 Piano Black (PAL)",
       "variation": "Piano Black",
@@ -349,6 +501,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-blossompink",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-blossom-pink",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -357,6 +516,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Blossom Pink (WORLD)",
       "variation": "Blossom Pink",
@@ -381,6 +552,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-lilacpurple",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-lilac-purple",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -389,6 +567,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Lilac Purple (WORLD)",
       "variation": "Lilac Purple",
@@ -413,6 +603,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-mysticsilver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-mystic-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -421,6 +618,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Mystic Silver (WORLD)",
       "variation": "Mystic Silver",
@@ -445,6 +654,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-pearlwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-pearl-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -453,6 +669,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Pearl White (WORLD)",
       "variation": "Pearl White",
@@ -477,6 +705,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-piano-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -485,6 +720,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Piano Black (WORLD)",
       "variation": "Piano Black",
@@ -509,6 +756,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-radiantred",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-radiant-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -517,6 +771,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Radiant Red (WORLD)",
       "variation": "Radiant Red",
@@ -541,6 +807,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-spiritedgreen",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-spirited-green",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -549,6 +822,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Spirited Green (WORLD)",
       "variation": "Spirited Green",
@@ -573,6 +858,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-turquoisegreen",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-turquoise-green",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -581,6 +873,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Turquoise Green (WORLD)",
       "variation": "Turquoise Green",
@@ -605,6 +909,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportablebrite-psp3000-world-vibrantblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-brite-psp-3000-vibrant-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -613,6 +924,18 @@
       "related_items_group": "22a9739a-91b7-58da-b57e-9fee41b87c3d",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Brite PSP-3000 Vibrant Blue (WORLD)",
       "variation": "Vibrant Blue",
@@ -638,6 +961,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportableslimlite-psp2000-na-black-starwarsbattlefrontrenegadesquadrondarthvaderlimitededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-slim-and-lite-psp-2000-black-star-wars-battlefront-renegade-squadron-darth-vader-limited-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -646,6 +976,18 @@
       "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Slim & Lite PSP-2000 Black Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition (NA)",
       "variation": "Black Star Wars Battlefront: Renegade Squadron Darth Vader Limited Edition",
@@ -670,6 +1012,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportableslimlite-psp2000-world-ceramicwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-slim-and-lite-psp-2000-ceramic-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -678,6 +1027,18 @@
       "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Slim & Lite PSP-2000 Ceramic White (WORLD)",
       "variation": "Ceramic White",
@@ -702,6 +1063,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportableslimlite-psp2000-world-icesilver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-slim-and-lite-psp-2000-ice-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -710,6 +1078,18 @@
       "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Slim & Lite PSP-2000 Ice Silver (WORLD)",
       "variation": "Ice Silver",
@@ -734,6 +1114,13 @@
       },
       "developer": null,
       "external_id": "hw:psp:playstationportableslimlite-psp2000-world-pianoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/psp/playstation-portable-slim-and-lite-psp-2000-piano-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -742,6 +1129,18 @@
       "related_items_group": "b1f2941f-dce5-5f14-8988-53e87dcafa45",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation Portable",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation Portable Slim & Lite PSP-2000 Piano Black (WORLD)",
       "variation": "Piano Black",

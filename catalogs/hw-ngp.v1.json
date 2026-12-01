@@ -89,12 +89,34 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Neo Geo Pocket",
+        "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (ngp)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/ngp.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-ngp",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Neo Geo Pocket"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -117,11 +139,13 @@
       "external_id": "hw:ngp:neogeopocket-jp-monochrome",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.jpg",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Neo-Geo-Pocket-Anthra-Left.jpg/960px-Neo-Geo-Pocket-Anthra-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.png",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.png (CC0, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Neo-Geo-Pocket-Anthra-Left.png/960px-Neo-Geo-Pocket-Anthra-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -134,6 +158,23 @@
       "related_items_group": "9b2f2958-6462-56ba-9c14-a14d4dc2439e",
       "release_date": "1998-10-28",
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.png"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Monochrome (JP)",
       "variation": "Monochrome",
@@ -155,13 +196,22 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-neo-geo-pocket-color/neo-geo-pocket-color",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Anthra-Left.png",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Anthra-Left.png (CC0, OliverGalvin)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Neo-Geo-Pocket-Color-Anthra-Left.png/960px-Neo-Geo-Pocket-Color-Anthra-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.jpg",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -174,6 +224,23 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": "1999-03-16",
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Anthra-Left.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Anthra-Left.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color (JP)",
       "variation": null,
@@ -196,6 +263,13 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-anthracite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-anthracite",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "SNK",
@@ -204,6 +278,13 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Anthracite (NA)",
       "variation": "Anthracite",
@@ -226,13 +307,22 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-blue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-blue",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.png",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.png (CC0, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Neo-Geo-Pocket-Color-Blue-Left.png/960px-Neo-Geo-Pocket-Color-Blue-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.jpg",
           "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -245,6 +335,23 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Blue (NA)",
       "variation": "Blue",
@@ -267,6 +374,13 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-clear",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-clear",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "SNK",
@@ -275,6 +389,13 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Clear (NA)",
       "variation": "Clear",
@@ -297,6 +418,13 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-oceanblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-ocean-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "SNK",
@@ -305,6 +433,13 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Ocean Blue (NA)",
       "variation": "Ocean Blue",
@@ -327,6 +462,13 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-platinumsilver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-platinum-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "SNK",
@@ -335,6 +477,13 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Platinum Silver (NA)",
       "variation": "Platinum Silver",
@@ -357,6 +506,13 @@
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-stoneblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/neo-geo-pocket-color/neo-geo-pocket-color-stone-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "SNK",
@@ -365,6 +521,13 @@
       "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Neo_Geo_Pocket_Color",
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        }
+      ],
       "subtitle": null,
       "title": "Neo Geo Pocket Color Stone Blue (NA)",
       "variation": "Stone Blue",

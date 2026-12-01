@@ -41,12 +41,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Wii",
+        "url": "https://en.wikipedia.org/wiki/Wii"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Wii Mini",
+        "url": "https://en.wikipedia.org/wiki/Wii_Mini"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (wii)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/wii.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-wii",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Wii"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -79,6 +111,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-tony-hawk-shred-birdhouse-skateboard",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-tony-hawk-shred-birdhouse-skateboard",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -89,6 +128,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-tony-hawk-shred-birdhouse-skateboard"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Tony Hawk Shred Birdhouse Skateboard",
       "variation": "Activision Tony Hawk Shred Birdhouse Skateboard",
@@ -125,6 +171,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-dj-hero-turntable-kit",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-dj-hero-turntable-kit",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -134,6 +187,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-dj-hero-turntable-kit"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii DJ Hero Turntable Kit",
       "variation": "Activision Wii DJ Hero Turntable Kit",
@@ -174,6 +234,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-grave-digger-monster-jam-wheel",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-grave-digger-monster-jam-wheel",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -183,6 +250,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": "2010-11-09",
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-grave-digger-monster-jam-wheel"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Grave Digger Monster Jam Wheel",
       "variation": "Activision Wii Grave Digger Monster Jam Wheel",
@@ -220,6 +294,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-guitar-hero-5-guitar",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-guitar-hero-5-guitar",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -229,6 +310,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-guitar-hero-5-guitar"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Guitar Hero 5 Guitar",
       "variation": "Activision Wii Guitar Hero 5 Guitar",
@@ -266,6 +354,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-guitar-hero-sunburst-guitar",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-guitar-hero-sunburst-guitar",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -275,6 +370,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-guitar-hero-sunburst-guitar"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Guitar Hero Sunburst guitar",
       "variation": "Activision Wii Guitar Hero Sunburst guitar",
@@ -306,6 +408,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-les-paul-guitar",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-les-paul-guitar",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -314,6 +423,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-les-paul-guitar"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Les Paul Guitar",
       "variation": "Activision Wii Les Paul Guitar",
@@ -351,6 +467,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-rock-band-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-rock-band-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -360,6 +483,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": "2008-06-22",
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-rock-band-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Rock Band Bundle",
       "variation": "Activision Wii Rock Band Bundle",
@@ -400,6 +530,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-skylanders-super-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-skylanders-super-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -410,6 +547,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": "2014-11-27",
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-skylanders-super-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Skylanders Super Bundle",
       "variation": "Activision Wii Skylanders Super Bundle",
@@ -447,6 +591,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-wii-warriors-of-rock-guitar",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/activision-wii-warriors-of-rock-guitar",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -456,6 +607,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-wii-warriors-of-rock-guitar"
+        }
+      ],
       "subtitle": null,
       "title": "Activision Wii Warriors of Rock Guitar",
       "variation": "Activision Wii Warriors of Rock Guitar",
@@ -492,6 +650,13 @@
       },
       "developer": null,
       "external_id": "cv:big-ben-wii-zapper",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/big-ben-wii-zapper",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -501,6 +666,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/big-ben-wii-zapper"
+        }
+      ],
       "subtitle": null,
       "title": "Big Ben Wii Zapper",
       "variation": "Big Ben Wii Zapper",
@@ -537,6 +709,13 @@
       },
       "developer": null,
       "external_id": "cv:biif-remote-and-bunchuk-v2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/biif-remote-and-bunchuk-v2-controllers",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -547,6 +726,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/biif-remote-and-bunchuk-v2"
+        }
+      ],
       "subtitle": null,
       "title": "Biif Remote and Bunchuk v2 Controllers",
       "variation": "Biif Remote and Bunchuk v2 Controllers",
@@ -590,6 +776,13 @@
       },
       "developer": null,
       "external_id": "cv:blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -599,6 +792,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": "2010-10-29",
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote"
+        }
+      ],
       "subtitle": null,
       "title": "Blue Ocean Wii Doctor Who Sonic Screwdriver Wiimote",
       "variation": "Blue Ocean Wii Doctor Who Sonic Screwdriver Wiimote",
@@ -632,28 +832,40 @@
       },
       "developer": null,
       "external_id": "cv:cta-wii-bowling-ball",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/cta-wii-bowling-ball",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15535/wii-bowling-ball-1609045127-81.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15536/wii-bowling-ball-1609045127-37.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15537/wii-bowling-ball-1609045145-94.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15538/wii-bowling-ball-1609045149-59.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15539/wii-bowling-ball-other-1609045159-62.webp"
@@ -667,6 +879,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball"
+        }
+      ],
       "subtitle": null,
       "title": "CTA Wii Bowling Ball",
       "variation": "CTA Wii Bowling Ball",
@@ -700,13 +919,22 @@
       },
       "developer": null,
       "external_id": "cv:cta-wii-inflatable-go-kart",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/cta-wii-inflatable-go-kart",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-inflatable-go-kart",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23598/cta-inflatable-go-kart-for-nintendo-wii-front-1667549940-26.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cta-wii-inflatable-go-kart",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/36551/manual2025-04-06-051254.jpg"
@@ -720,6 +948,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cta-wii-inflatable-go-kart"
+        }
+      ],
       "subtitle": null,
       "title": "CTA Wii Inflatable Go-kart",
       "variation": "CTA Wii Inflatable Go-kart",
@@ -759,13 +994,22 @@
       },
       "developer": null,
       "external_id": "cv:crown-wii-inflatable-racing-kart",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/crown-wii-inflatable-racing-kart",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/crown-wii-inflatable-racing-kart",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/15418/inflatable-racing-kart-front-1607200727-14.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/crown-wii-inflatable-racing-kart",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/19822/inflatable-racing-kart-back-1643759280-5.webp"
@@ -780,6 +1024,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/crown-wii-inflatable-racing-kart"
+        }
+      ],
       "subtitle": null,
       "title": "Crown Wii Inflatable Racing Kart",
       "variation": "Crown Wii Inflatable Racing Kart",
@@ -823,13 +1074,22 @@
       },
       "developer": null,
       "external_id": "cv:ea-sports-wii-active-leg-strap",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/ea-sports-wii-active-leg-strap",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/ea-sports-wii-active-leg-strap",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22359/ea-sports-active-leg-strap-front-1657562952-77.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/ea-sports-wii-active-leg-strap",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22360/ea-sports-active-leg-strap-1657562952-43.webp"
@@ -843,6 +1103,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": "2009-05-19",
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ea-sports-wii-active-leg-strap"
+        }
+      ],
       "subtitle": null,
       "title": "EA SPORTS Wii Active Leg Strap",
       "variation": "EA SPORTS Wii Active Leg Strap",
@@ -883,8 +1150,16 @@
       },
       "developer": null,
       "external_id": "cv:everlast-wii-fit-balance-board-platform",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/everlast-wii-fit-balance-board-platform",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/everlast-wii-fit-balance-board-platform",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24135/everlast-wii-fit-balance-board-platform-side-1670757471-88.webp"
@@ -898,6 +1173,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/everlast-wii-fit-balance-board-platform"
+        }
+      ],
       "subtitle": null,
       "title": "Everlast Wii Fit Balance Board Platform",
       "variation": "Everlast Wii Fit Balance Board Platform",
@@ -938,8 +1220,16 @@
       },
       "developer": null,
       "external_id": "cv:everlast-wiifit-2lb-dumbells",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/everlast-wiifit-2lb-dumbells",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/everlast-wiifit-2lb-dumbells",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24134/everlast-2lb-wiifit-dumbells-other-1670757220-83.webp"
@@ -953,6 +1243,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/everlast-wiifit-2lb-dumbells"
+        }
+      ],
       "subtitle": null,
       "title": "Everlast WiiFit 2lb Dumbells",
       "variation": "Everlast WiiFit 2lb Dumbells",
@@ -993,13 +1290,22 @@
       },
       "developer": null,
       "external_id": "cv:first-mote-wii-my-disney-princess-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/first-mote-wii-my-disney-princess-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/first-mote-wii-my-disney-princess-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18872/wii-my-first-mote-disney-princess-wii-remote-side-1637817671-59.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/first-mote-wii-my-disney-princess-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18873/wii-my-first-mote-disney-princess-wii-remote-front-1637817672-86.webp"
@@ -1013,6 +1319,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/first-mote-wii-my-disney-princess-controller"
+        }
+      ],
       "subtitle": null,
       "title": "First Mote Wii My Disney Princess Controller",
       "variation": "First Mote Wii My Disney Princess Controller",
@@ -1052,18 +1365,28 @@
       },
       "developer": null,
       "external_id": "cv:freestylegames-wii-dj-hero-turntable-renegade-edition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/freestylegames-wii-dj-hero-turntable-renegade-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/freestylegames-wii-dj-hero-turntable-renegade-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17949/dj-hero-turntable-renegade-edition-front-1626190439-96.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/freestylegames-wii-dj-hero-turntable-renegade-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17950/dj-hero-turntable-renegade-edition-front-1626190439-70.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/freestylegames-wii-dj-hero-turntable-renegade-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17951/dj-hero-turntable-renegade-edition-other-1626190442-96.webp"
@@ -1078,6 +1401,13 @@
       "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/freestylegames-wii-dj-hero-turntable-renegade-edition"
+        }
+      ],
       "subtitle": null,
       "title": "FreeStyleGames Wii DJ Hero Turntable Renegade Edition",
       "variation": "FreeStyleGames Wii DJ Hero Turntable Renegade Edition",

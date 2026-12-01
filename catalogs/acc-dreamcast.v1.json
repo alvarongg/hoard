@@ -41,12 +41,39 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Dreamcast",
+        "url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (dreamcast)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/dreamcast.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-dreamcast",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Dreamcast"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -79,6 +106,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-sega-dreamcast-pad-ft-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-dreamcast/ascii-sega-dreamcast-pad-ft-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -88,6 +122,13 @@
       "related_items_group": "6b6b7e36-c049-54c6-a251-8cc368c2f64c",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-sega-dreamcast-pad-ft-controller"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII Sega Dreamcast Pad FT Controller",
       "variation": "ASCII Dreamcast Pad FT Controller",
@@ -128,8 +169,16 @@
       },
       "developer": null,
       "external_id": "cv:dreamcast-dream-blaster-lightgun",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-sega-dreamcast/dreamcast-dream-blaster-lightgun",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dreamcast-dream-blaster-lightgun",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21778/dreamcast-dream-blaster-other-1655057500-87.webp"
@@ -143,6 +192,13 @@
       "related_items_group": "6b6b7e36-c049-54c6-a251-8cc368c2f64c",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dreamcast-dream-blaster-lightgun"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast Dream Blaster Lightgun",
       "variation": "Dreamcast Dream Blaster Lightgun",

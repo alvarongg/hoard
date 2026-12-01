@@ -68,12 +68,34 @@
     "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
     "source_type": "no-intro",
     "source_url": "https://github.com/libretro/libretro-database",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+      },
+      {
+        "kind": "image",
+        "name": "libretro-thumbnails: Nintendo_-_Pokemon_Mini",
+        "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "pokemini",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Pokémon mini"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -97,16 +119,19 @@
       "external_id": "nointro:pokemini:00D8C968",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pichu%20Bros.%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pichu%20Bros.%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pichu%20Bros.%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pichu%20Bros.%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pichu%20Bros.%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pichu%20Bros.%20Mini%20%28Japan%29.png"
@@ -117,6 +142,28 @@
       "region": "JP",
       "related_items_group": "802fcf3f-d3b0-53f7-b868-448d0ed753ea",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pichu Bros. Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pichu%20Bros.%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pichu Bros. Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pichu%20Bros.%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pichu Bros. Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pichu%20Bros.%20Mini%20%28Japan%29.png"
+        }
+      ],
       "title": "Pichu Bros. Mini",
       "variation": null
     },
@@ -141,16 +188,19 @@
       "external_id": "nointro:pokemini:199D7AB1",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
@@ -161,6 +211,33 @@
       "region": "JP",
       "related_items_group": "69098a4e-709f-56ba-ad78-82e192340d19",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Anime Card Daisakusen (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Anime Card Daisakusen (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Anime Card Daisakusen (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Anime%20Card%20Daisakusen%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Anime Card Daisakusen",
       "variation": null
     },
@@ -185,16 +262,19 @@
       "external_id": "nointro:pokemini:AE2DDE60",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Japan%29.png"
@@ -205,6 +285,33 @@
       "region": "JP",
       "related_items_group": "dcd0a3b6-0163-504d-8cde-cb01975d7540",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini",
       "variation": null
     },
@@ -229,16 +336,19 @@
       "external_id": "nointro:pokemini:938D3819",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20%28USA%29.png"
@@ -249,6 +359,33 @@
       "region": "NA",
       "related_items_group": "dcd0a3b6-0163-504d-8cde-cb01975d7540",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28USA%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini",
       "variation": null
     },
@@ -273,16 +410,19 @@
       "external_id": "nointro:pokemini:54ACB670",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20%28Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Europe%29.png"
@@ -293,6 +433,33 @@
       "region": "PAL",
       "related_items_group": "dcd0a3b6-0163-504d-8cde-cb01975d7540",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini (Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20%28Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini (Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20%28Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini (Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20%28Europe%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini",
       "variation": null
     },
@@ -317,16 +484,19 @@
       "external_id": "nointro:pokemini:F5192440",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
@@ -337,6 +507,33 @@
       "region": "JP",
       "related_items_group": "60265449-8d24-50f3-bcce-267f34210538",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Baseline Judge (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Baseline Judge (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Baseline Judge (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Japan%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Baseline Judge",
       "variation": "GameCube"
     },
@@ -361,16 +558,19 @@
       "external_id": "nointro:pokemini:0CFB4D1C",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
@@ -381,6 +581,33 @@
       "region": "NA",
       "related_items_group": "60265449-8d24-50f3-bcce-267f34210538",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Baseline Judge (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Baseline Judge (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Baseline Judge (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28USA%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Baseline Judge",
       "variation": "GameCube"
     },
@@ -405,16 +632,19 @@
       "external_id": "nointro:pokemini:0E1E150B",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
@@ -425,6 +655,33 @@
       "region": "PAL",
       "related_items_group": "60265449-8d24-50f3-bcce-267f34210538",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Baseline Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Baseline Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Baseline Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Baseline%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Baseline Judge",
       "variation": "GameCube"
     },
@@ -449,16 +706,19 @@
       "external_id": "nointro:pokemini:BA504497",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
@@ -469,6 +729,33 @@
       "region": "PAL",
       "related_items_group": "e63990e2-0d84-59c2-aa41-05b04057ff84",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Chansey%27s%20Dribble%20%28Europe%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Chansey's Dribble",
       "variation": "GameCube"
     },
@@ -493,16 +780,19 @@
       "external_id": "nointro:pokemini:F15964AF",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
@@ -513,6 +803,33 @@
       "region": "PAL",
       "related_items_group": "213a9c41-1d78-5e4f-82ac-aeb87b045511",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Pikachu's Rocket Start (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Pikachu's Rocket Start (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Pikachu's Rocket Start (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Pikachu%27s%20Rocket%20Start%20%28Europe%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Pikachu's Rocket Start",
       "variation": "GameCube"
     },
@@ -537,16 +854,19 @@
       "external_id": "nointro:pokemini:D09DB45C",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
@@ -557,6 +877,33 @@
       "region": "JP",
       "related_items_group": "79acf68b-114d-5e56-b5b9-64b1376fa681",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Ricochet Dribble (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Ricochet Dribble (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Ricochet Dribble (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28Japan%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Ricochet Dribble",
       "variation": "GameCube"
     },
@@ -581,16 +928,19 @@
       "external_id": "nointro:pokemini:3322ED38",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
@@ -601,6 +951,33 @@
       "region": "NA",
       "related_items_group": "79acf68b-114d-5e56-b5b9-64b1376fa681",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Ricochet Dribble (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Ricochet Dribble (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Ricochet Dribble (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Ricochet%20Dribble%20%28USA%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Ricochet Dribble",
       "variation": "GameCube"
     },
@@ -625,16 +1002,19 @@
       "external_id": "nointro:pokemini:44C5271E",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
@@ -645,6 +1025,33 @@
       "region": "NA",
       "related_items_group": "3b72bc75-b28a-5f9a-97d6-6c9c1557061e",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Rocket Start (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Rocket Start (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Rocket Start (USA) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Rocket%20Start%20%28USA%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Rocket Start",
       "variation": "GameCube"
     },
@@ -669,16 +1076,19 @@
       "external_id": "nointro:pokemini:9FD4D48B",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
@@ -689,6 +1099,33 @@
       "region": "PAL",
       "related_items_group": "754522ac-ee79-543e-b498-372e81336cef",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Party Mini - Slowking's Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Party Mini - Slowking's Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Party Mini - Slowking's Judge (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Party%20Mini%20-%20Slowking%27s%20Judge%20%28Europe%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Party Mini: Slowking's Judge",
       "variation": "GameCube"
     },
@@ -713,16 +1150,19 @@
       "external_id": "nointro:pokemini:398D47DE",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
@@ -733,6 +1173,33 @@
       "region": "JP",
       "related_items_group": "1e1a877d-967f-5d5b-bb1f-eff86e8693a6",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Pinball Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Pinball Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Pinball Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Pinball Mini",
       "variation": null
     },
@@ -759,16 +1226,19 @@
       "external_id": "nointro:pokemini:A0091534",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
@@ -779,6 +1249,33 @@
       "region": "NA/PAL",
       "related_items_group": "1e1a877d-967f-5d5b-bb1f-eff86e8693a6",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Pinball Mini (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Pinball Mini (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Pinball Mini (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Pinball%20Mini%20%28USA%2C%20Europe%29.png"
+        }
+      ],
       "title": "Pokemon Pinball Mini",
       "variation": null
     },
@@ -803,16 +1300,19 @@
       "external_id": "nointro:pokemini:95AFAE59",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
@@ -823,6 +1323,33 @@
       "region": "JP",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": null
     },
@@ -847,16 +1374,19 @@
       "external_id": "nointro:pokemini:DA278854",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
@@ -867,6 +1397,33 @@
       "region": "JP",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Japan%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": "GameCube"
     },
@@ -891,16 +1448,19 @@
       "external_id": "nointro:pokemini:6F8AE656",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
@@ -911,6 +1471,33 @@
       "region": "NA",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (USA) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (USA) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (USA) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%29%20%28GameCube%20Preview%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": "GameCube Preview"
     },
@@ -937,16 +1524,19 @@
       "external_id": "nointro:pokemini:2B348340",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
@@ -957,6 +1547,33 @@
       "region": "NA/PAL",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28USA%2C%20Europe%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": null
     },
@@ -981,16 +1598,19 @@
       "external_id": "nointro:pokemini:22101046",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
@@ -1001,6 +1621,33 @@
       "region": "PAL",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": null
     },
@@ -1025,16 +1672,19 @@
       "external_id": "nointro:pokemini:3004C354",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29.png"
@@ -1045,6 +1695,33 @@
       "region": "PAL",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": null
     },
@@ -1069,16 +1746,19 @@
       "external_id": "nointro:pokemini:0E7752E8",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
@@ -1089,6 +1769,33 @@
       "region": "PAL",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (Germany) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (Germany) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (Germany) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28Germany%29%20%28GameCube%20Preview%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": "GameCube Preview"
     },
@@ -1113,16 +1820,19 @@
       "external_id": "nointro:pokemini:7776F2BB",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
@@ -1133,6 +1843,33 @@
       "region": "PAL",
       "related_items_group": "28897761-dd41-53f9-94ab-4dd5eec255ca",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection (France) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection (France) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection (France) (GameCube Preview).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20%28France%29%20%28GameCube%20Preview%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection",
       "variation": "GameCube Preview"
     },
@@ -1157,16 +1894,19 @@
       "external_id": "nointro:pokemini:76A1BBF8",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
@@ -1177,6 +1917,33 @@
       "region": "JP",
       "related_items_group": "25c173ae-9fcb-5de6-9f5c-cf322c7e1e11",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Puzzle Collection Vol. 2 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Puzzle Collection Vol. 2 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Puzzle Collection Vol. 2 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Puzzle%20Collection%20Vol.%202%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Puzzle Collection Vol. 2",
       "variation": null
     },
@@ -1201,16 +1968,19 @@
       "external_id": "nointro:pokemini:F8C842B5",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Race%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Race%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Race%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Race%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Race%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Race%20Mini%20%28Japan%29.png"
@@ -1221,6 +1991,33 @@
       "region": "JP",
       "related_items_group": "d2573e64-06a1-5efc-a767-bff1df0cfe85",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Race Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Race%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Race Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Race%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Race Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Race%20Mini%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Race Mini",
       "variation": null
     },
@@ -1245,16 +2042,19 @@
       "external_id": "nointro:pokemini:B4B5CC20",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Shock%20Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Shock%20Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Shock%20Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
@@ -1265,6 +2065,33 @@
       "region": "JP",
       "related_items_group": "22139fbe-5a89-5e2f-b31e-1d7fc096335d",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Shock Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Shock Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Shock Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Shock%20Tetris%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Shock Tetris",
       "variation": null
     },
@@ -1289,16 +2116,19 @@
       "external_id": "nointro:pokemini:D55FC4C8",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
@@ -1309,6 +2139,33 @@
       "region": "JP",
       "related_items_group": "756428b2-502c-50b0-aa91-96396b680e4f",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Sodateyasan Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Sodateyasan Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Sodateyasan Mini (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Sodateyasan%20Mini%20%28Japan%29.png"
+        }
+      ],
       "title": "Pokemon Sodateyasan Mini",
       "variation": null
     },
@@ -1338,16 +2195,19 @@
       "external_id": "nointro:pokemini:2FB23527",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
@@ -1358,6 +2218,33 @@
       "region": "PAL",
       "related_items_group": "f26527a6-25d2-5069-b92a-dd5b83a67b7c",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Tetris (Europe) (En,Ja,Fr).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Tetris (Europe) (En,Ja,Fr).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Tetris (Europe) (En,Ja,Fr).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Tetris%20%28Europe%29%20%28En%2CJa%2CFr%29.png"
+        }
+      ],
       "title": "Pokemon Tetris",
       "variation": null
     },
@@ -1384,16 +2271,19 @@
       "external_id": "nointro:pokemini:8A2FC063",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
@@ -1404,6 +2294,33 @@
       "region": "NA/PAL",
       "related_items_group": "4c135645-8abf-5fe6-a987-b26fae5def8e",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Zany Cards (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Zany Cards (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Zany Cards (USA, Europe).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28USA%2C%20Europe%29.png"
+        }
+      ],
       "title": "Pokemon Zany Cards",
       "variation": null
     },
@@ -1428,16 +2345,19 @@
       "external_id": "nointro:pokemini:830DA957",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28France%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Zany%20Cards%20%28France%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28France%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28France%29.png"
@@ -1448,6 +2368,33 @@
       "region": "PAL",
       "related_items_group": "4c135645-8abf-5fe6-a987-b26fae5def8e",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Zany Cards (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28France%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Zany Cards (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28France%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Zany Cards (France).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28France%29.png"
+        }
+      ],
       "title": "Pokemon Zany Cards",
       "variation": null
     },
@@ -1472,16 +2419,19 @@
       "external_id": "nointro:pokemini:C009D501",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28Germany%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Pokemon%20Zany%20Cards%20%28Germany%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28Germany%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28Germany%29.png"
@@ -1492,6 +2442,33 @@
       "region": "PAL",
       "related_items_group": "4c135645-8abf-5fe6-a987-b26fae5def8e",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Pokemon Zany Cards (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Pokemon%20Zany%20Cards%20%28Germany%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Pokemon Zany Cards (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Pokemon%20Zany%20Cards%20%28Germany%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Pokemon Zany Cards (Germany).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Pokemon%20Zany%20Cards%20%28Germany%29.png"
+        }
+      ],
       "title": "Pokemon Zany Cards",
       "variation": null
     },
@@ -1515,16 +2492,19 @@
       "external_id": "nointro:pokemini:0186EA70",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
@@ -1535,6 +2515,28 @@
       "region": "JP",
       "related_items_group": "fe69a0a2-af3c-5ed5-bbc4-361d3bbcdcee",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Snorlax's Lunch Time (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Snorlax's Lunch Time (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Snorlax's Lunch Time (Japan) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Japan%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Snorlax's Lunch Time",
       "variation": "GameCube"
     },
@@ -1558,16 +2560,19 @@
       "external_id": "nointro:pokemini:B9324F30",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
@@ -1578,6 +2583,28 @@
       "region": "PAL",
       "related_items_group": "fe69a0a2-af3c-5ed5-bbc4-361d3bbcdcee",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Snorlax's Lunch Time (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Snorlax's Lunch Time (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Snorlax's Lunch Time (Europe) (GameCube).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Snorlax%27s%20Lunch%20Time%20%28Europe%29%20%28GameCube%29.png"
+        }
+      ],
       "title": "Snorlax's Lunch Time",
       "variation": "GameCube"
     },
@@ -1601,16 +2628,19 @@
       "external_id": "nointro:pokemini:33B3492B",
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Togepi%20no%20Daibouken%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Boxarts/Togepi%20no%20Daibouken%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Togepi%20no%20Daibouken%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Titles/Togepi%20no%20Daibouken%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Togepi%20no%20Daibouken%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/master/Named_Snaps/Togepi%20no%20Daibouken%20%28Japan%29.png"
@@ -1621,6 +2651,28 @@
       "region": "JP",
       "related_items_group": "367b3fa8-6edc-5b97-877f-88de2b750501",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Pokemon Mini)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Pokemon%20Mini.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Togepi no Daibouken (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Boxarts/Togepi%20no%20Daibouken%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Togepi no Daibouken (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Titles/Togepi%20no%20Daibouken%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Togepi no Daibouken (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Pokemon_Mini/blob/master/Named_Snaps/Togepi%20no%20Daibouken%20%28Japan%29.png"
+        }
+      ],
       "title": "Togepi no Daibouken",
       "variation": null
     }

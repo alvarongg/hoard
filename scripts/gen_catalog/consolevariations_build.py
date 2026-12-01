@@ -16,7 +16,7 @@ from pathlib import Path
 from scripts.gen_catalog import hardware as hw
 
 ATTRIBUTION = "Datos e imágenes: consolevariations.com (con permiso)"
-CV_VERSION = "1.1.0"
+CV_VERSION = "1.3.0"
 
 # consolevariations platform slug (/database/<slug>) -> (catalog id, sub-platform label)
 PLATFORM_MAP: dict[str, tuple[str, str]] = {

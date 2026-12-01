@@ -41,12 +41,49 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch Lite",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_Lite"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch (OLED model)",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_(OLED_model)"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (switch)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/switch.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-switch",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo Switch"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -86,6 +123,13 @@
       },
       "developer": null,
       "external_id": "cv:8bitdo-switch-sn30-bluetooth-gamepad",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/8bitdo-switch-sn30-bluetooth-gamepad",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -95,6 +139,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/8bitdo-switch-sn30-bluetooth-gamepad"
+        }
+      ],
       "subtitle": null,
       "title": "8Bitdo Switch SN30 Bluetooth Gamepad",
       "variation": "8Bitdo Switch SN30 Bluetooth Gamepad",
@@ -132,6 +183,13 @@
       },
       "developer": null,
       "external_id": "cv:8bitdo-switch-sf30-pro-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/8bitdo-switch-sf30-pro-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -141,6 +199,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/8bitdo-switch-sf30-pro-controller"
+        }
+      ],
       "subtitle": null,
       "title": "8bitdo Switch SF30 Pro Controller",
       "variation": "8bitdo Switch SF30 Pro Controller",
@@ -177,6 +242,13 @@
       },
       "developer": null,
       "external_id": "cv:biogenik-switch-holiday-bundle-player-s-pack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/biogenik-switch-holiday-bundle-players-pack",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -186,6 +258,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/biogenik-switch-holiday-bundle-player-s-pack"
+        }
+      ],
       "subtitle": null,
       "title": "Biogenik Switch Holiday Bundle Player's Pack",
       "variation": "Biogenik Switch Holiday Bundle Player's Pack",
@@ -223,6 +302,13 @@
       },
       "developer": null,
       "external_id": "cv:biogenik-switch-wireless-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/biogenik-switch-wireless-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -232,6 +318,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/biogenik-switch-wireless-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Biogenik Switch wireless controller",
       "variation": "Biogenik Switch wireless controller",
@@ -271,13 +364,22 @@
       },
       "developer": null,
       "external_id": "cv:columbus-circle-switch-face-to-face-arcade",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-switch/columbus-circle-switch-face-to-face-arcade",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/columbus-circle-switch-face-to-face-arcade",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/4510/nintendo-switch-face-to-face-arcade-cabinet-front-1555705257-13.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/columbus-circle-switch-face-to-face-arcade",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/4511/nintendo-switch-face-to-face-arcade-cabinet-1555705257-72.webp"
@@ -291,6 +393,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/columbus-circle-switch-face-to-face-arcade"
+        }
+      ],
       "subtitle": null,
       "title": "Columbus Circle Switch Face-to-Face Arcade",
       "variation": "Columbus Circle Switch Face-to-Face Arcade",
@@ -331,13 +440,22 @@
       },
       "developer": null,
       "external_id": "cv:doyoky-retro-joy-con",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/doyoky-switch-retro-joy-con-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/doyoky-retro-joy-con",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29857/SGnBOXgCTEAK37NiWejvnBTChDswn3-metaMjMwMzEwMTYyNjk2XzJfMjE2MHgud2VicA==-.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/doyoky-retro-joy-con",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29858/zxR3NYUy1lNJzq0Es4FooFnumWHRTD-metaMjMwMzEwMTYyNzA0KDEpXzIxNjB4LndlYnA=-.webp"
@@ -351,6 +469,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/doyoky-retro-joy-con"
+        }
+      ],
       "subtitle": null,
       "title": "Doyoky Switch Retro Joy-Con Controller",
       "variation": "Doyoky Switch Retro Joy-Con Controller",
@@ -385,8 +510,16 @@
       },
       "developer": null,
       "external_id": "cv:ematic-nintendo-switch-wireless-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/ematic-nintendo-switch-wireless-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/ematic-nintendo-switch-wireless-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/19927/ematic-n-switch-wireless-controller-1644272353-54.webp"
@@ -400,6 +533,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ematic-nintendo-switch-wireless-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Ematic Nintendo Switch Wireless Controller",
       "variation": "Ematic Switch Wireless Controller",
@@ -440,38 +580,52 @@
       },
       "developer": null,
       "external_id": "cv:funlab-switch-turquoise-wireless-pro-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/funlab-switch-turquoise-wireless-pro-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18681/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-front-1636053273-26.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18682/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-front-1636053273-9.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18683/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-front-1636053277-15.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18684/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-other-1636053278-84.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18685/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-detail-1636053282-27.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18686/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-detail-1636053283-52.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18687/funlab-wireless-pro-controller-for-nintendo-switchswitch-lite-turquoise-detail-1636053287-50.webp"
@@ -485,6 +639,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-wireless-pro-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Funlab Switch Turquoise Wireless Pro Controller",
       "variation": "Funlab Switch Turquoise Wireless Pro Controller",
@@ -526,28 +687,40 @@
       },
       "developer": null,
       "external_id": "cv:funlab-switch-turquoise-purple-wireless-joycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/funlab-switch-turquoise-purple-wireless-joycon",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18688/funlab-wireless-joycon-controller-for-nintendo-switchlite-turquoisepurple-detail-1636053512-93.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18689/funlab-wireless-joycon-controller-for-nintendo-switchlite-turquoisepurple-front-1636053512-42.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18690/funlab-wireless-joycon-controller-for-nintendo-switchlite-turquoisepurple-front-1636053515-19.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18691/funlab-wireless-joycon-controller-for-nintendo-switchlite-turquoisepurple-detail-1636053516-80.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18692/funlab-wireless-joycon-controller-for-nintendo-switchlite-turquoisepurple-1636053519-6.webp"
@@ -561,6 +734,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/funlab-switch-turquoise-purple-wireless-joycon"
+        }
+      ],
       "subtitle": null,
       "title": "Funlab Switch Turquoise/Purple Wireless JoyCon",
       "variation": "Funlab Switch Turquoise/Purple Wireless JoyCon",
@@ -602,18 +782,28 @@
       },
       "developer": null,
       "external_id": "cv:cult-of-the-lamb-licensed-joy-con-b-for-switch-goat-of-the-year-edition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/massive-monster-switch-goat-of-the-year-joy-con",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cult-of-the-lamb-licensed-joy-con-b-for-switch-goat-of-the-year-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/34725/RjT5QxWrPkAvj6w9xOFmSK190E6lN6-metaNGY0ZTkwXzVjZGMzYTFlMmE4NzQwNmNhMjQ1ZTZhMzc3OTJiNWEwfm12Mi53ZWJw-.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cult-of-the-lamb-licensed-joy-con-b-for-switch-goat-of-the-year-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/34726/XuJrGOv1i3BKlG0vrarHP3XM30Grw8-metaNGY0ZTkwXzhjZTYyYzY1NmM0ZjRlOGE5NWNhYzY4YjE3YWExNmE5fm12Mi53ZWJw-.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cult-of-the-lamb-licensed-joy-con-b-for-switch-goat-of-the-year-edition",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/34727/N72Lh4XaVSDUVjtmuoyeoQaPBk6ZuE-metaNGY0ZTkwX2E1YWNjMzQ4YjQ5NjQxMDc5ZTExOGUzYzdlY2ZmNjJifm12Mi53ZWJw-.webp"
@@ -629,6 +819,13 @@
       "related_items_group": "21627f53-1b39-52f4-ae74-c9082e91c875",
       "release_date": null,
       "release_year": 2024,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cult-of-the-lamb-licensed-joy-con-b-for-switch-goat-of-the-year-edition"
+        }
+      ],
       "subtitle": null,
       "title": "Massive Monster Switch Goat of the Year Joy-Con",
       "variation": "Massive Monster Switch Goat of the Year Joy-Con",
@@ -662,6 +859,13 @@
       },
       "developer": null,
       "external_id": "cv:active-patch-black-pixel-dock-cover",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/active-patch-black-pixel-dock-cover",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -671,6 +875,13 @@
       "related_items_group": "2f2d3427-523c-5dc7-b14f-fab0fa0bd8be",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/active-patch-black-pixel-dock-cover"
+        }
+      ],
       "subtitle": null,
       "title": "Active Patch Black Pixel Dock Cover",
       "variation": "Active Patch Black Pixel Dock Cover",

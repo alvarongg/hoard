@@ -41,12 +41,54 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega Genesis",
+        "url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega CD",
+        "url": "https://en.wikipedia.org/wiki/Sega_CD"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: 32X",
+        "url": "https://en.wikipedia.org/wiki/32X"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega Nomad",
+        "url": "https://en.wikipedia.org/wiki/Sega_Nomad"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (genesis)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/genesis.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-genesis",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Genesis"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -82,8 +124,16 @@
       },
       "developer": null,
       "external_id": "cv:asciiware-mega-drive-md-6-asciipad",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-sega-genesis/asciiware-mega-drive-md-6-asciipad",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/asciiware-mega-drive-md-6-asciipad",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/asciiware-mega-drive-md-6-asciipad/asciiware-mega-drive-md-6-asciipad-1.webp"
@@ -97,6 +147,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciiware-mega-drive-md-6-asciipad"
+        }
+      ],
       "subtitle": null,
       "title": "ASCIIware Mega Drive MD-6 ASCIIPad",
       "variation": "ASCIIware Mega Drive MD-6 ASCIIPad",
@@ -138,6 +195,13 @@
       },
       "developer": null,
       "external_id": "cv:amstrad-mega-pc-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-sega-genesis/amstrad-mega-pc-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -148,6 +212,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/amstrad-mega-pc-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Amstrad Mega PC Controller",
       "variation": "Amstrad Mega PC Controller",
@@ -187,18 +258,28 @@
       },
       "developer": null,
       "external_id": "cv:codemasters-genesis-game-genie",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-genesis/codemasters-genesis-game-genie",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/codemasters-genesis-game-genie",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24417/sega-genesis-game-genie-side-1672017930-35.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/codemasters-genesis-game-genie",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24418/sega-genesis-game-genie-front-1672017934-36.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/codemasters-genesis-game-genie",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24419/sega-genesis-game-genie-front-1672018000-93.webp"
@@ -212,6 +293,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/codemasters-genesis-game-genie"
+        }
+      ],
       "subtitle": null,
       "title": "Codemasters Genesis Game Genie",
       "variation": "Codemasters Genesis Game Genie",
@@ -252,8 +340,16 @@
       },
       "developer": null,
       "external_id": "cv:competition-pro-megadrive-control-pad-series-2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-genesis/competition-pro-megadrive-control-pad-series-2",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/competition-pro-megadrive-control-pad-series-2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17170/competition-pro-professional-control-pad-series-2-front-1621016641-6.webp"
@@ -267,6 +363,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/competition-pro-megadrive-control-pad-series-2"
+        }
+      ],
       "subtitle": null,
       "title": "Competition Pro MegaDrive Control Pad Series 2",
       "variation": "Competition Pro MegaDrive Control Pad Series 2",
@@ -307,18 +410,28 @@
       },
       "developer": null,
       "external_id": "cv:dempa-micomsoft-mega-drive-xe-1ap-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-genesis/dempa-micomsoft-mega-drive-xe-1ap-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dempa-micomsoft-mega-drive-xe-1ap-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23537/dempa-micomsoft-xe-1ap-1667071969-13.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dempa-micomsoft-mega-drive-xe-1ap-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23538/dempa-micomsoft-xe-1ap-1667071969-64.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dempa-micomsoft-mega-drive-xe-1ap-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23539/dempa-micomsoft-xe-1ap-back-1667071973-5.webp"
@@ -332,6 +445,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dempa-micomsoft-mega-drive-xe-1ap-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Dempa Micomsoft Mega Drive XE-1AP Controller",
       "variation": "Dempa Micomsoft Mega Drive XE-1AP Controller",
@@ -376,18 +496,28 @@
       },
       "developer": null,
       "external_id": "cv:front-fareast-super-magic-drive",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-genesis/front-fareast-super-magic-drive",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/front-fareast-super-magic-drive",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24818/super-magic-drive-1673956857-20.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/front-fareast-super-magic-drive",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24819/super-magic-drive-1673956858-46.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/front-fareast-super-magic-drive",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24820/super-magic-drive-front-1673956861-2.webp"
@@ -401,6 +531,13 @@
       "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/front-fareast-super-magic-drive"
+        }
+      ],
       "subtitle": null,
       "title": "Front Fareast Super Magic Drive",
       "variation": "Front Fareast Super Magic Drive",

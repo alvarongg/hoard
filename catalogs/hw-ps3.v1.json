@@ -89,12 +89,39 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 3 models",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Timeline of PlayStation 3 SKUs",
+        "url": "https://en.wikipedia.org/wiki/Timeline_of_PlayStation_3_SKUs"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (ps3)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/ps3.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-ps3",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation 3"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -113,13 +140,22 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cech4000",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-cech-4000",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-Eye.png",
           "source": "Wikimedia Commons: File:Sony-PlayStation-3-Eye.png (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sony-PlayStation-3-Eye.png/960px-Sony-PlayStation-3-Eye.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_3_hall_at_E3_20060510.jpg",
           "source": "Wikimedia Commons: File:PlayStation 3 hall at E3 20060510.jpg (CC BY-SA 2.0, Barry Mulling)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/PlayStation_3_hall_at_E3_20060510.jpg/960px-PlayStation_3_hall_at_E3_20060510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -132,6 +168,23 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation 3 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sony-PlayStation-3-Eye.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-Eye.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PlayStation_3_hall_at_E3_20060510.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:PlayStation_3_hall_at_E3_20060510.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECH-4000",
       "variation": null,
@@ -156,6 +209,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cecha00-jp-pianoblack-20gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-3/playstation-3-cecha00-piano-black-20-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -164,6 +224,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": "2006-11-11",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHA00 Piano Black 20 GB (JP)",
       "variation": "Piano Black 20 GB",
@@ -188,6 +255,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cecha01-na-pianoblack-20gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-cecha01-piano-black-20-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -196,6 +270,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": "2006-11-17",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHA01 Piano Black 20 GB (NA)",
       "variation": "Piano Black 20 GB",
@@ -220,6 +301,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechb00-jp-pianoblack-60gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-3/playstation-3-cechb00-piano-black-60-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -228,6 +316,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": "2006-11-11",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHB00 Piano Black 60 GB (JP)",
       "variation": "Piano Black 60 GB",
@@ -252,6 +347,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechb01-na-pianoblack-60gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-cechb01-piano-black-60-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -260,6 +362,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": "2006-11-17",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHB01 Piano Black 60 GB (NA)",
       "variation": "Piano Black 60 GB",
@@ -284,6 +393,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-ceche01-na-pianoblack-80gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-ceche01-piano-black-80-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -292,6 +408,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHE01 Piano Black 80 GB (NA)",
       "variation": "Piano Black 80 GB",
@@ -316,6 +439,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechg01-na-pianoblack-40gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-cechg01-piano-black-40-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -324,6 +454,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 CECHG01 Piano Black 40 GB (NA)",
       "variation": "Piano Black 40 GB",
@@ -347,6 +484,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-pal-pianoblack-60gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-3/playstation-3-piano-black-60-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -355,6 +499,13 @@
       "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
       "release_date": "2007-03-23",
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Piano Black 60 GB (PAL)",
       "variation": "Piano Black 60 GB",
@@ -379,6 +530,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2000a-world-charcoalblack-120gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-2000a-charcoal-black-120-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -387,6 +545,13 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": "2009-09-01",
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-2000A Charcoal Black 120 GB (WORLD)",
       "variation": "Charcoal Black 120 GB",
@@ -412,6 +577,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2000b-world-charcoalblack-250gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-2000b-charcoal-black-250-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -420,6 +592,18 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 3 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-2000B Charcoal Black 250 GB (WORLD)",
       "variation": "Charcoal Black 250 GB",
@@ -444,6 +628,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2500a-world-charcoalblack-160gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-2500a-charcoal-black-160-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -452,6 +643,13 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": null,
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-2500A Charcoal Black 160 GB (WORLD)",
       "variation": "Charcoal Black 160 GB",
@@ -476,6 +674,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2500b-world-charcoalblack-320gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-2500b-charcoal-black-320-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -484,6 +689,13 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": null,
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-2500B Charcoal Black 320 GB (WORLD)",
       "variation": "Charcoal Black 320 GB",
@@ -508,6 +720,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech3000a-world-charcoalblack-160gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-3000a-charcoal-black-160-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -516,6 +735,13 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-3000A Charcoal Black 160 GB (WORLD)",
       "variation": "Charcoal Black 160 GB",
@@ -540,6 +766,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech3000b-world-charcoalblack-320gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-slim-cech-3000b-charcoal-black-320-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -548,6 +781,13 @@
       "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Slim CECH-3000B Charcoal Black 320 GB (WORLD)",
       "variation": "Charcoal Black 320 GB",
@@ -573,6 +813,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3superslim-cech4000a-world-charcoalblack-12gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-super-slim-cech-4000a-charcoal-black-12-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -581,6 +828,18 @@
       "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 3 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Super Slim CECH-4000A Charcoal Black 12 GB (WORLD)",
       "variation": "Charcoal Black 12 GB",
@@ -606,6 +865,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3superslim-cech4000b-world-charcoalblack-250gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-super-slim-cech-4000b-charcoal-black-250-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -614,6 +880,18 @@
       "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 3 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Super Slim CECH-4000B Charcoal Black 250 GB (WORLD)",
       "variation": "Charcoal Black 250 GB",
@@ -638,6 +916,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3superslim-cech4000c-world-charcoalblack-500gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-super-slim-cech-4000c-charcoal-black-500-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -646,6 +931,13 @@
       "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Super Slim CECH-4000C Charcoal Black 500 GB (WORLD)",
       "variation": "Charcoal Black 500 GB",
@@ -670,6 +962,13 @@
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3superslim-cech4200-world-charcoalblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/playstation-3-super-slim-cech-4200-charcoal-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -678,6 +977,18 @@
       "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_3_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 3 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 3 Super Slim CECH-4200 Charcoal Black (WORLD)",
       "variation": "Charcoal Black",

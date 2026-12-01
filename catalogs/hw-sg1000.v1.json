@@ -90,12 +90,39 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: SG-1000",
+        "url": "https://en.wikipedia.org/wiki/SG-1000"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (sg1000)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/sg1000.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-sg1000",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "SG-1000"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -123,6 +150,13 @@
       "related_items_group": "0f3fa846-70a6-52cd-90f6-7fb4f3d6bf31",
       "release_date": null,
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        }
+      ],
       "subtitle": null,
       "title": "Othello Multivision (JP)",
       "variation": null,
@@ -148,11 +182,13 @@
       "external_id": "hw:sg1000:sc3000-sc3000-jp",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sega_SC-3000_wb.jpg",
           "source": "Wikimedia Commons: File:Sega SC-3000 wb.jpg (CC BY 3.0, Bilby)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sega_SC-3000_wb.jpg/960px-Sega_SC-3000_wb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Yeno_SC-3000.jpg",
           "source": "Wikimedia Commons: File:Yeno SC-3000.jpg (CC BY-SA 4.0, Darktrym)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Yeno_SC-3000.jpg/960px-Yeno_SC-3000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -165,6 +201,28 @@
       "related_items_group": "509ff55a-31c8-5d55-a226-9c11547c266a",
       "release_date": null,
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sega_SC-3000_wb.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Sega_SC-3000_wb.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Yeno_SC-3000.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Yeno_SC-3000.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "SC-3000 SC-3000 (JP)",
       "variation": null,
@@ -189,11 +247,13 @@
       "external_id": "hw:sg1000:sc3000h-sc3000h-jp",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:SC-3000H_computer.jpg",
           "source": "Wikimedia Commons: File:SC-3000H computer.jpg (CC0, Matthew Paul Argall)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SC-3000H_computer.jpg/960px-SC-3000H_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:SEGA_SC-3000H_cropped.jpg",
           "source": "Wikimedia Commons: File:SEGA SC-3000H cropped.jpg (CC0, Matthew Paul Argall)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/SEGA_SC-3000H_cropped.jpg/960px-SEGA_SC-3000H_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -206,6 +266,23 @@
       "related_items_group": "4afaeced-88cb-5d91-a7fa-28d0d69beab5",
       "release_date": null,
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:SC-3000H_computer.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:SC-3000H_computer.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:SEGA_SC-3000H_cropped.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:SEGA_SC-3000H_cropped.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "SC-3000H SC-3000H (JP)",
       "variation": null,
@@ -238,6 +315,18 @@
       "related_items_group": "4b1ec5c1-fdf9-5d1a-9059-b3eedf9dc895",
       "release_date": "1983-07-15",
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        }
+      ],
       "subtitle": null,
       "title": "SG-1000 SG-1000 White/Red (JP)",
       "variation": "White/Red",
@@ -280,11 +369,13 @@
       "external_id": "cv:dina-2-in-1",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dina-2-in-1",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/26533/fLt8fZFIgVeUy839lNZUtVnIVkZ1cs-metaSU1HXzEwMTUuanBlZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dina-2-in-1",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26534/DQtITGZUA3jnymEUuiV3hYJmydNmJh-metaSU1HXzEwMTYuanBlZw==-.jpg"
@@ -299,6 +390,13 @@
       "related_items_group": "e831ddc5-304b-5e75-9972-d5997f1218b2",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dina-2-in-1"
+        }
+      ],
       "subtitle": null,
       "title": "Bit Corporation SG-1000 console",
       "variation": "Bit Corporation SG-1000",
@@ -330,6 +428,13 @@
       "related_items_group": "33a98cb2-6796-524e-a50e-cb93b72abec8",
       "release_date": null,
       "release_year": 1984,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        }
+      ],
       "subtitle": null,
       "title": "SG-1000 II SG-1000 II White/Red (JP)",
       "variation": "White/Red",
@@ -359,6 +464,13 @@
       "related_items_group": "277b95db-2a8b-5b9d-b7d7-0c645e016507",
       "release_date": "1985-10-20",
       "release_year": 1985,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: SG-1000",
+          "url": "https://en.wikipedia.org/wiki/SG-1000"
+        }
+      ],
       "subtitle": null,
       "title": "SG-1000 Mark III (JP)",
       "variation": null,

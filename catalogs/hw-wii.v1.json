@@ -90,12 +90,39 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Wii",
+        "url": "https://en.wikipedia.org/wiki/Wii"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Wii Mini",
+        "url": "https://en.wikipedia.org/wiki/Wii_Mini"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (wii)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/wii.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-wii",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Wii"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -130,6 +157,13 @@
       },
       "developer": null,
       "external_id": "cv:argos-wii-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/nintendo-wii-argos-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -140,6 +174,13 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/argos-wii-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Wii Argos Bundle",
       "variation": "Wii Argos Bundle",
@@ -165,6 +206,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-jp-black-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-wii/wii-rvl-001-black-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -173,6 +221,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 Black Black (JP)",
       "variation": "Black Black",
@@ -199,6 +259,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-napal-black-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-rvl-001-black-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -207,6 +274,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 Black Black (NA/PAL)",
       "variation": "Black Black",
@@ -233,6 +312,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-napal-red-supermariobros25thanniversaryedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-rvl-001-red-super-mario-bros-25th-anniversary-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -241,6 +327,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 Red Super Mario Bros. 25th Anniversary Edition (NA/PAL)",
       "variation": "Red Super Mario Bros. 25th Anniversary Edition",
@@ -265,6 +363,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-jp-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-wii/wii-rvl-001-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -273,6 +378,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": "2006-12-02",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White (JP)",
       "variation": "White",
@@ -305,6 +422,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": "2008-04-26",
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White (KR)",
       "variation": "White",
@@ -329,6 +458,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-na-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-rvl-001-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -337,6 +473,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": "2006-11-19",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White (NA)",
       "variation": "White",
@@ -361,6 +509,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-pal-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/wii-rvl-001-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -369,6 +524,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": "2006-12-08",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White (PAL)",
       "variation": "White",
@@ -395,6 +562,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-napal-white-mariokartwiibundlewiiwheel",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-rvl-001-white-mario-kart-wii-bundle-wii-wheel",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -403,6 +577,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White [Mario Kart Wii Bundle (Wii Wheel)] (NA/PAL)",
       "variation": "White",
@@ -429,6 +615,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wii-rvl001-napal-white-wiisportsbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-rvl-001-white-wii-sports-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -437,6 +630,18 @@
       "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
       "release_date": null,
       "release_year": 2007,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii RVL-001 White [Wii Sports Bundle] (NA/PAL)",
       "variation": "White",
@@ -461,6 +666,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wiifamilyedition-rvl101-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-family-edition-rvl-101-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -469,6 +681,18 @@
       "related_items_group": "ae5a711e-62e7-5fff-b9f1-984beb7da20e",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii Family Edition RVL-101 Black (NA)",
       "variation": "Black",
@@ -493,6 +717,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wiimini-rvl201-na-redblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii/wii-mini-rvl-201-red-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -501,6 +732,18 @@
       "related_items_group": "b2479117-7d0f-56af-a0f7-7f3343dbca87",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii Mini RVL-201 Red/Black (NA)",
       "variation": "Red/Black",
@@ -525,6 +768,13 @@
       },
       "developer": null,
       "external_id": "hw:wii:wiimini-rvl201-pal-redblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii/wii-mini-rvl-201-red-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -533,6 +783,18 @@
       "related_items_group": "b2479117-7d0f-56af-a0f7-7f3343dbca87",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Wii",
+          "url": "https://en.wikipedia.org/wiki/Wii"
+        }
+      ],
       "subtitle": null,
       "title": "Wii Mini RVL-201 Red/Black (PAL)",
       "variation": "Red/Black",

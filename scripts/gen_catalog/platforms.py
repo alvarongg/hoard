@@ -59,7 +59,7 @@ def _part(pid: str, label: str, dat: str, thumbs: str) -> dict[str, str]:
 
 def _single(
     cid: str, name: str, brand: str, platform: str, media: str, source: str,
-    dat: str, thumbs: str, *, version: str = "1.0.0", description: str | None = None,
+    dat: str, thumbs: str, *, version: str = "1.1.0", description: str | None = None,
     template: str | None = None,
 ) -> dict[str, Any]:
     return {
@@ -79,7 +79,7 @@ def _single(
 
 def _multi(
     cid: str, name: str, brand: str, platform: str, media: str, source: str,
-    parts: list[dict[str, str]], *, version: str = "1.0.0", description: str | None = None,
+    parts: list[dict[str, str]], *, version: str = "1.1.0", description: str | None = None,
 ) -> dict[str, Any]:
     return {
         "id": cid,
@@ -103,7 +103,7 @@ PLATFORMS: dict[str, dict[str, Any]] = {p["id"]: p for p in [
     # ---- No-Intro: Nintendo ----
     _single("nes", "Nintendo NES / Famicom", _N, "NES / Famicom", "cartridge", "nointro",
             "Nintendo - Nintendo Entertainment System", "Nintendo_-_Nintendo_Entertainment_System",
-            version="2.0.0"),
+            version="2.1.0"),
     _single("fds", "Nintendo Famicom Disk System", _N, "Famicom Disk System", "disc", "nointro",
             "Nintendo - Family Computer Disk System", "Nintendo_-_Family_Computer_Disk_System"),
     _multi("snes", "Nintendo SNES / Super Famicom", _N, "SNES / Super Famicom", "cartridge", "nointro", [
@@ -120,10 +120,10 @@ PLATFORMS: dict[str, dict[str, Any]] = {p["id"]: p for p in [
     _multi("gameboy", "Nintendo Game Boy / Game Boy Color", _N, "Game Boy", "cartridge", "nointro", [
         _part("gb", "Game Boy", "Nintendo - Game Boy", "Nintendo_-_Game_Boy"),
         _part("gbc", "Game Boy Color", "Nintendo - Game Boy Color", "Nintendo_-_Game_Boy_Color"),
-    ], version="1.1.0",
+    ], version="1.2.0",
         description="Todas las ediciones de Game Boy y Game Boy Color (No-Intro)"),
     _single("gba", "Nintendo Game Boy Advance", _N, "Game Boy Advance", "cartridge", "nointro",
-            "Nintendo - Game Boy Advance", "Nintendo_-_Game_Boy_Advance", version="1.1.0",
+            "Nintendo - Game Boy Advance", "Nintendo_-_Game_Boy_Advance", version="1.2.0",
             description="Todas las ediciones de Game Boy Advance (No-Intro)"),
     # DS: the libretro "Nintendo DSi" DAT only holds DSiWare (digital), so it is excluded.
     _single("nds", "Nintendo DS", _N, "Nintendo DS", "cartridge", "nointro",
@@ -142,7 +142,7 @@ PLATFORMS: dict[str, dict[str, Any]] = {p["id"]: p for p in [
     _single("gg", "Sega Game Gear", _S, "Game Gear", "cartridge", "nointro",
             "Sega - Game Gear", "Sega_-_Game_Gear"),
     _single("genesis", "Sega Mega Drive / Genesis", _S, "Mega Drive / Genesis", "cartridge", "nointro",
-            "Sega - Mega Drive - Genesis", "Sega_-_Mega_Drive_-_Genesis", version="2.0.0"),
+            "Sega - Mega Drive - Genesis", "Sega_-_Mega_Drive_-_Genesis", version="2.1.0"),
     _single("32x", "Sega 32X", _S, "32X", "cartridge", "nointro",
             "Sega - 32X", "Sega_-_32X"),
     _single("pico", "Sega Pico", _S, "Sega Pico", "cartridge", "nointro",
@@ -178,27 +178,27 @@ PLATFORMS: dict[str, dict[str, Any]] = {p["id"]: p for p in [
     {
         "id": "wiiu", "name": "Nintendo Wii U", "brand": _N, "platform": "Wii U",
         "media": "disc", "source": "wikipedia", "template": "disc", "sub_category": "Wii U",
-        "version": "1.0.0", "description": "Juegos físicos de Wii U (Wikipedia)",
+        "version": "1.1.0", "description": "Juegos físicos de Wii U (Wikipedia)",
         "wiki_page": "List of Wii U games", "parts": [],
     },
     {
         "id": "switch", "name": "Nintendo Switch", "brand": _N, "platform": "Nintendo Switch",
         "media": "card", "source": "wikipedia", "template": "cartridge",
-        "sub_category": "Nintendo Switch", "version": "1.0.0",
+        "sub_category": "Nintendo Switch", "version": "1.1.0",
         "description": "Juegos físicos de Nintendo Switch (Wikipedia)",
         "wiki_page": "List of Nintendo Switch games (0–9 and A)", "parts": [],
     },
     {
         "id": "switch2", "name": "Nintendo Switch 2", "brand": _N, "platform": "Nintendo Switch 2",
         "media": "mixed", "source": "wikipedia", "template": "cartridge",
-        "sub_category": "Nintendo Switch 2", "version": "1.0.0",
+        "sub_category": "Nintendo Switch 2", "version": "1.1.0",
         "description": "Juegos físicos de Nintendo Switch 2 (Wikipedia)",
         "wiki_page": "List of Nintendo Switch 2 games", "parts": [],
     },
     {
         "id": "neogeo", "name": "SNK Neo Geo AES / MVS", "brand": "SNK",
         "platform": "Neo Geo AES / MVS", "media": "cartridge", "source": "wikipedia",
-        "template": "cartridge", "sub_category": "Neo Geo AES / MVS", "version": "1.0.0",
+        "template": "cartridge", "sub_category": "Neo Geo AES / MVS", "version": "1.1.0",
         "description": "Juegos de Neo Geo AES/MVS (Wikipedia)",
         "wiki_page": "List of Neo Geo games", "parts": [],
     },

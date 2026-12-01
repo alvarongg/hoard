@@ -68,12 +68,64 @@
     "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
     "source_type": "no-intro",
     "source_url": "https://github.com/libretro/libretro-database",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "metadata",
+        "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+        "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+      },
+      {
+        "kind": "image",
+        "name": "libretro-thumbnails: Nintendo_-_Virtual_Boy",
+        "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "vb",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Virtual Boy"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -100,18 +152,28 @@
       },
       "developer": "T&E Soft",
       "external_id": "nointro:vb:BB71B522",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/3-d-tetris",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/3-D%20Tetris%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/3-D%20Tetris%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/3-D%20Tetris%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/3-D%20Tetris%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/3-D%20Tetris%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/3-D%20Tetris%20%28USA%29.png"
@@ -122,6 +184,63 @@
       "region": "NA",
       "related_items_group": "14f9c009-7ccf-5c17-a396-621cb123b0ae",
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/3-D Tetris (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/3-D%20Tetris%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/3-D Tetris (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/3-D%20Tetris%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/3-D Tetris (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/3-D%20Tetris%20%28USA%29.png"
+        }
+      ],
       "title": "3-D Tetris",
       "variation": null
     },
@@ -149,18 +268,28 @@
       },
       "developer": "Intelligent Systems",
       "external_id": "nointro:vb:C9710A36",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/galactic-pinball",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
@@ -171,6 +300,43 @@
       "region": "JP/NA",
       "related_items_group": "90f3fea9-86db-5cec-8909-9900ecc0a117",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Galactic Pinball (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Galactic Pinball (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Galactic Pinball (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
       "title": "Galactic Pinball",
       "variation": null
     },
@@ -196,18 +362,28 @@
       },
       "developer": "Technical Engineering Support",
       "external_id": "nointro:vb:2199AF41",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/golf",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Golf%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Golf%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Golf%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Golf%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Golf%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Golf%20%28USA%29.png"
@@ -218,6 +394,58 @@
       "region": "NA",
       "related_items_group": "417096d0-3168-5b33-b2fc-8048a7e9a9af",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Golf (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Golf%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Golf (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Golf%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Golf (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Golf%20%28USA%29.png"
+        }
+      ],
       "title": "Golf",
       "variation": null
     },
@@ -243,18 +471,28 @@
       },
       "developer": "Betop",
       "external_id": "nointro:vb:83CB6A00",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/innsmouth-no-yakata",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Innsmouth%20no%20Yakata%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Innsmouth%20no%20Yakata%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Innsmouth%20no%20Yakata%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Innsmouth%20no%20Yakata%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Innsmouth%20no%20Yakata%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Innsmouth%20no%20Yakata%20%28Japan%29.png"
@@ -265,6 +503,58 @@
       "region": "JP",
       "related_items_group": "19fda748-00a4-55f6-a46b-a4c03d79a5e5",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Innsmouth no Yakata (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Innsmouth no Yakata (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Innsmouth no Yakata (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        }
+      ],
       "title": "Innsmouth no Yakata",
       "variation": null
     },
@@ -290,18 +580,28 @@
       },
       "developer": "Atlus",
       "external_id": "nointro:vb:A44DE03C",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/jack-bros",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Jack%20Bros.%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Jack%20Bros.%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Jack%20Bros.%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Jack%20Bros.%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Jack%20Bros.%20%28USA%29.png"
@@ -312,6 +612,58 @@
       "region": "NA",
       "related_items_group": "bbd6db6f-42e3-58ac-ac00-2a968b3a2929",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Jack Bros. (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Jack%20Bros.%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Jack Bros. (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Jack%20Bros.%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Jack Bros. (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Jack%20Bros.%20%28USA%29.png"
+        }
+      ],
       "title": "Jack Bros.",
       "variation": null
     },
@@ -337,18 +689,28 @@
       },
       "developer": "Atlus",
       "external_id": "nointro:vb:CAB61E8B",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/jack-bros-no-meiro-de-hiihoo",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
@@ -359,6 +721,58 @@
       "region": "JP",
       "related_items_group": "4fce2efd-ba86-5fcf-8648-50c0628f6452",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Jack Bros. no Meiro de Hiihoo! (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Jack Bros. no Meiro de Hiihoo! (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Jack Bros. no Meiro de Hiihoo! (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        }
+      ],
       "title": "Jack Bros. no Meiro de Hiihoo!",
       "variation": null
     },
@@ -386,18 +800,28 @@
       },
       "developer": "Nintendo",
       "external_id": "nointro:vb:A47DE78C",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/mario-clash",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
@@ -408,6 +832,43 @@
       "region": "JP/NA",
       "related_items_group": "cb2861f6-cfb8-5fb2-9cb4-e3feea8ba254",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Mario Clash (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Mario Clash (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Mario Clash (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
       "title": "Mario Clash",
       "variation": null
     },
@@ -435,18 +896,28 @@
       },
       "developer": "Nintendo",
       "external_id": "nointro:vb:7CE7460D",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/marios-tennis",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
@@ -457,6 +928,43 @@
       "region": "JP/NA",
       "related_items_group": "384c99cb-769b-5ea3-95a1-9e21290a631b",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Mario's Tennis (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Mario's Tennis (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Mario's Tennis (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
       "title": "Mario's Tennis",
       "variation": null
     },
@@ -482,18 +990,28 @@
       },
       "developer": "Saffire Corporation",
       "external_id": "nointro:vb:DF4D56B4",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/nesters-funky-bowling",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Nester%27s%20Funky%20Bowling%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Nester%27s%20Funky%20Bowling%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Nester%27s%20Funky%20Bowling%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
@@ -504,6 +1022,58 @@
       "region": "NA",
       "related_items_group": "0ae34bd0-2987-54ff-9c61-20ac1a60223b",
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Nester's Funky Bowling (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Nester's Funky Bowling (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Nester's Funky Bowling (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        }
+      ],
       "title": "Nester's Funky Bowling",
       "variation": null
     },
@@ -530,18 +1100,28 @@
       },
       "developer": "Hudson",
       "external_id": "nointro:vb:19BB2DFB",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/panic-bomber",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Panic%20Bomber%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Panic%20Bomber%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Panic%20Bomber%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Panic%20Bomber%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Panic%20Bomber%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Panic%20Bomber%20%28USA%29.png"
@@ -552,6 +1132,63 @@
       "region": "NA",
       "related_items_group": "10950441-fad6-5928-bd17-40506befff68",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Panic Bomber (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Panic%20Bomber%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Panic Bomber (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Panic%20Bomber%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Panic Bomber (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Panic%20Bomber%20%28USA%29.png"
+        }
+      ],
       "title": "Panic Bomber",
       "variation": null
     },
@@ -577,18 +1214,28 @@
       },
       "developer": "Technical Engineering Support",
       "external_id": "nointro:vb:7E85C45D",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/red-alarm",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Red%20Alarm%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Red%20Alarm%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Red%20Alarm%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Red%20Alarm%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Red%20Alarm%20%28Japan%29.png"
@@ -599,6 +1246,58 @@
       "region": "JP",
       "related_items_group": "aa822992-e7c8-5007-b3a6-3782a3f0875e",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Red Alarm (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Red%20Alarm%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Red Alarm (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Red%20Alarm%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Red Alarm (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Red%20Alarm%20%28Japan%29.png"
+        }
+      ],
       "title": "Red Alarm",
       "variation": null
     },
@@ -623,18 +1322,28 @@
       },
       "developer": "Technical Engineering Support",
       "external_id": "nointro:vb:AA10A7B4",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/red-alarm",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Red%20Alarm%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Red%20Alarm%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Red%20Alarm%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Red%20Alarm%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Red%20Alarm%20%28USA%29.png"
@@ -645,6 +1354,53 @@
       "region": "NA",
       "related_items_group": "aa822992-e7c8-5007-b3a6-3782a3f0875e",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Red Alarm (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Red%20Alarm%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Red Alarm (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Red%20Alarm%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Red Alarm (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Red%20Alarm%20%28USA%29.png"
+        }
+      ],
       "title": "Red Alarm",
       "variation": null
     },
@@ -671,18 +1427,28 @@
       },
       "developer": "Bandai Namco",
       "external_id": "nointro:vb:44788197",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/sd-gundam-dimension-war",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
@@ -693,6 +1459,63 @@
       "region": "JP",
       "related_items_group": "73b57e57-f247-57c8-a61e-ab101793d95c",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/SD Gundam - Dimension War (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/SD Gundam - Dimension War (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/SD Gundam - Dimension War (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        }
+      ],
       "title": "SD Gundam: Dimension War",
       "variation": null
     },
@@ -719,18 +1542,28 @@
       },
       "developer": "Taito",
       "external_id": "nointro:vb:FA44402D",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/space-invaders-virtual-collection",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
@@ -741,6 +1574,63 @@
       "region": "JP",
       "related_items_group": "acbb26ce-8335-56d0-a5c9-0f9ea9b49865",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Space Invaders - Virtual Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Space Invaders - Virtual Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Space Invaders - Virtual Collection (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        }
+      ],
       "title": "Space Invaders: Virtual Collection",
       "variation": null
     },
@@ -766,18 +1656,28 @@
       },
       "developer": "Tomcat System",
       "external_id": "nointro:vb:60895693",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/space-squash",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Space%20Squash%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Squash%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Space%20Squash%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Space%20Squash%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Space%20Squash%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Space%20Squash%20%28Japan%29.png"
@@ -788,6 +1688,58 @@
       "region": "JP",
       "related_items_group": "0549c96b-cee9-56d3-8485-6cab44e843b9",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Space Squash (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Space%20Squash%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Space Squash (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Space%20Squash%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Space Squash (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Space%20Squash%20%28Japan%29.png"
+        }
+      ],
       "title": "Space Squash",
       "variation": null
     },
@@ -813,18 +1765,28 @@
       },
       "developer": "Technical Engineering Support",
       "external_id": "nointro:vb:6BA07915",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/t-and-e-virtual-golf",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/T_E%20Virtual%20Golf%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/T_E%20Virtual%20Golf%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/T_E%20Virtual%20Golf%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/T_E%20Virtual%20Golf%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/T_E%20Virtual%20Golf%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/T_E%20Virtual%20Golf%20%28Japan%29.png"
@@ -835,6 +1797,58 @@
       "region": "JP",
       "related_items_group": "da899cd4-734a-5a10-8692-58682a048798",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/T_E Virtual Golf (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/T_E Virtual Golf (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/T_E Virtual Golf (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        }
+      ],
       "title": "T&E Virtual Golf",
       "variation": null
     },
@@ -862,18 +1876,28 @@
       },
       "developer": "Nintendo",
       "external_id": "nointro:vb:36103000",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/teleroboxer",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
@@ -884,6 +1908,43 @@
       "region": "JP/NA",
       "related_items_group": "c15c3851-5057-5eb2-a359-276a92d1bc4b",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Teleroboxer (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Teleroboxer (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Teleroboxer (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
       "title": "Teleroboxer",
       "variation": null
     },
@@ -910,18 +1971,28 @@
       },
       "developer": "Hudson",
       "external_id": "nointro:vb:40498F5E",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/tobidase-panibon",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Tobidase%21%20Panibon%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Tobidase%21%20Panibon%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Tobidase%21%20Panibon%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Tobidase%21%20Panibon%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Tobidase%21%20Panibon%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Tobidase%21%20Panibon%20%28Japan%29.png"
@@ -932,6 +2003,63 @@
       "region": "JP",
       "related_items_group": "cac8d333-e994-5861-8fb7-456aa5762573",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Tobidase! Panibon (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Tobidase%21%20Panibon%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Tobidase! Panibon (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Tobidase%21%20Panibon%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Tobidase! Panibon (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Tobidase%21%20Panibon%20%28Japan%29.png"
+        }
+      ],
       "title": "Tobidase! Panibon",
       "variation": null
     },
@@ -961,18 +2089,28 @@
       },
       "developer": "Locomotive Corporation",
       "external_id": "nointro:vb:3CCB67AE",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/v-tetris",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/V-Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/V-Tetris%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/V-Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/V-Tetris%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/V-Tetris%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/V-Tetris%20%28Japan%29.png"
@@ -983,6 +2121,63 @@
       "region": "JP",
       "related_items_group": "26bef37f-957b-5d7d-9299-c88b90f30057",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: franchise (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/franchise/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/V-Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/V-Tetris%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/V-Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/V-Tetris%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/V-Tetris (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/V-Tetris%20%28Japan%29.png"
+        }
+      ],
       "title": "V-Tetris",
       "variation": null
     },
@@ -1008,18 +2203,28 @@
       },
       "developer": "Hudson",
       "external_id": "nointro:vb:9E9B8B92",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/vertical-force",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Vertical%20Force%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Vertical%20Force%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Vertical%20Force%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Vertical%20Force%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Vertical%20Force%20%28Japan%29.png"
@@ -1030,6 +2235,58 @@
       "region": "JP",
       "related_items_group": "a5d71f02-e8a6-5b27-b916-28ba01980f80",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Vertical Force (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Vertical%20Force%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Vertical Force (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Vertical%20Force%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Vertical Force (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Vertical%20Force%20%28Japan%29.png"
+        }
+      ],
       "title": "Vertical Force",
       "variation": null
     },
@@ -1055,18 +2312,28 @@
       },
       "developer": "Hudson",
       "external_id": "nointro:vb:4C32BA5E",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/vertical-force",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Vertical%20Force%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Vertical%20Force%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Vertical%20Force%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Vertical%20Force%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Vertical%20Force%20%28USA%29.png"
@@ -1077,6 +2344,58 @@
       "region": "NA",
       "related_items_group": "a5d71f02-e8a6-5b27-b916-28ba01980f80",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Vertical Force (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Vertical%20Force%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Vertical Force (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Vertical%20Force%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Vertical Force (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Vertical%20Force%20%28USA%29.png"
+        }
+      ],
       "title": "Vertical Force",
       "variation": null
     },
@@ -1105,18 +2424,28 @@
       },
       "developer": "Athena",
       "external_id": "nointro:vb:20688279",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/virtual-bowling",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Bowling%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Bowling%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Bowling%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Bowling%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Bowling%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Bowling%20%28Japan%29.png"
@@ -1127,6 +2456,58 @@
       "region": "JP",
       "related_items_group": "cd5bc56d-4f08-5d32-a6f5-1f4710441b68",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual Bowling (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Bowling%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual Bowling (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Bowling%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual Bowling (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Bowling%20%28Japan%29.png"
+        }
+      ],
       "title": "Virtual Bowling",
       "variation": null
     },
@@ -1154,18 +2535,28 @@
       },
       "developer": "Nintendo",
       "external_id": "nointro:vb:133E9372",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/virtual-boy-wario-land",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
@@ -1176,6 +2567,43 @@
       "region": "JP/NA",
       "related_items_group": "568d1a9c-9888-568f-98a2-55ca882a9c83",
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual Boy Wario Land (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual Boy Wario Land (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual Boy Wario Land (Japan, USA) (En).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
       "title": "Virtual Boy Wario Land",
       "variation": null
     },
@@ -1201,18 +2629,28 @@
       },
       "developer": "Locomotive Corporation",
       "external_id": "nointro:vb:526CC969",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/virtual-fishing",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Fishing%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Fishing%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Fishing%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Fishing%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Fishing%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Fishing%20%28Japan%29.png"
@@ -1223,6 +2661,58 @@
       "region": "JP",
       "related_items_group": "72036cee-fa85-5fa1-849e-0f1a9f611fed",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual Fishing (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Fishing%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual Fishing (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Fishing%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual Fishing (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Fishing%20%28Japan%29.png"
+        }
+      ],
       "title": "Virtual Fishing",
       "variation": null
     },
@@ -1248,18 +2738,28 @@
       },
       "developer": "Nacoty",
       "external_id": "nointro:vb:8989FE0A",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/virtual-lab",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Lab%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Lab%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Lab%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Lab%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Lab%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Lab%20%28Japan%29.png"
@@ -1270,6 +2770,58 @@
       "region": "JP",
       "related_items_group": "d67decc7-369c-57cc-91b5-cecca24d1c8c",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual Lab (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Lab%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual Lab (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Lab%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual Lab (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Lab%20%28Japan%29.png"
+        }
+      ],
       "title": "Virtual Lab",
       "variation": null
     },
@@ -1295,18 +2847,28 @@
       },
       "developer": "Kemco",
       "external_id": "nointro:vb:736B40D6",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/virtual-league-baseball",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20League%20Baseball%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20League%20Baseball%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20League%20Baseball%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20League%20Baseball%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20League%20Baseball%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20League%20Baseball%20%28USA%29.png"
@@ -1317,6 +2879,58 @@
       "region": "NA",
       "related_items_group": "4ca89b0c-d007-576b-8a23-18a9159b279a",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual League Baseball (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20League%20Baseball%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual League Baseball (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20League%20Baseball%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual League Baseball (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20League%20Baseball%20%28USA%29.png"
+        }
+      ],
       "title": "Virtual League Baseball",
       "variation": null
     },
@@ -1342,18 +2956,28 @@
       },
       "developer": "Kemco",
       "external_id": "nointro:vb:9BA8BB5E",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/virtual-pro-yakyuu-95",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
@@ -1364,6 +2988,58 @@
       "region": "JP",
       "related_items_group": "5749919b-4e42-589f-9a00-6aa86c1647ec",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release month (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releasemonth/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Virtual Pro Yakyuu '95 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Virtual Pro Yakyuu '95 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Virtual Pro Yakyuu '95 (Japan).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        }
+      ],
       "title": "Virtual Pro Yakyuu '95",
       "variation": null
     },
@@ -1388,18 +3064,28 @@
       },
       "developer": "Ocean",
       "external_id": "nointro:vb:82A95E51",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/waterworld",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Waterworld%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "box_front",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Waterworld%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Waterworld%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "title_screen",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Waterworld%20%28USA%29.png"
         },
         {
+          "page_url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Waterworld%20%28USA%29.png",
           "source": "libretro-thumbnails",
           "type": "screenshot",
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Waterworld%20%28USA%29.png"
@@ -1410,6 +3096,53 @@
       "region": "NA",
       "related_items_group": "74ff1e57-2941-5ba2-91ef-23a2aad70363",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "No-Intro DAT (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/no-intro/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: developer (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/developer/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: publisher (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/publisher/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: release year (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/releaseyear/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: genre (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/genre/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "metadata",
+          "name": "libretro metadata: serial (Nintendo - Virtual Boy)",
+          "url": "https://github.com/libretro/libretro-database/blob/master/metadat/serial/Nintendo%20-%20Virtual%20Boy.dat"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Boxarts/Waterworld (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Boxarts/Waterworld%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Titles/Waterworld (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Titles/Waterworld%20%28USA%29.png"
+        },
+        {
+          "kind": "image",
+          "name": "libretro-thumbnails: Named_Snaps/Waterworld (USA).png",
+          "url": "https://github.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/blob/master/Named_Snaps/Waterworld%20%28USA%29.png"
+        }
+      ],
       "title": "Waterworld",
       "variation": null
     }
