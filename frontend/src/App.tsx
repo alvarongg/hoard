@@ -39,6 +39,8 @@ import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
 import { LoginPage } from "./pages/LoginPage";
+import { LoansPage } from "./pages/LoansPage";
+import { MaintenancePage } from "./pages/MaintenancePage";
 import { RequireAuth } from "./components/auth/RequireAuth";
 import { AuthProvider } from "./hooks/useAuth";
 import { FxProvider } from "./hooks/useFx";
@@ -92,6 +94,8 @@ export const appRoutes: RouteObject[] = [
       { path: "dashboard/:widget", element: <DashboardWidgetPage /> },
       { path: "stats", element: <StatsPage /> },
       { path: "pending", element: <PendingPage /> },
+      { path: "loans", element: <LoansPage /> },
+      { path: "maintenance", element: <MaintenancePage /> },
       { path: "accessories", element: <AccessoriesPage /> },
       { path: "export", element: <ExportPage /> },
       { path: "import", element: <ImportPage /> },

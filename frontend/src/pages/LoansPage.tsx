@@ -1,0 +1,105 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { Badge } from "../components/ui/Badge";
+import { Button } from "../components/ui/Button";
+import { EmptyState } from "../components/ui/EmptyState";
+import { ErrorMessage } from "../components/ui/ErrorMessage";
+import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { useLoans } from "../hooks/useLoans";
+import type { LoanEntry, LoanFilter } from "../types/loan";
+
+const FILTERS: LoanFilter[] = ["active", "overdue", "returned"];
+
+function StatusBadge({ loan }: { loan: LoanEntry }) {
+  const { t } = useTranslation();
+  if (loan.isOverdue) {
+    return <Badge tone="danger" icon="⚠" label={t("loans.overdueDays", { count: loan.daysOverdue })} />;
+  }
+  if (loan.status === "returned") {
+    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ?? "" })} />;
+  }
+  return <Badge tone="neutral" label={t("loans.onLoan")} />;
+}
+
+/** Everything lent out right now, overdue loans highlighted, plus returned history. */
+export function LoansPage() {
+  const { t } = useTranslation();
+  const [filter, setFilter] = useState<LoanFilter>("active");
+  const { data: loans = [], isLoading, isError, markReturned } = useLoans(filter);
+
+  return (
+    <div className="flex flex-col gap-4">
+      <h1 className="text-2xl font-bold">{t("loans.pageTitle")}</h1>
+      <div role="group" aria-label={t("loans.filter")} className="flex gap-2">
+        {FILTERS.map((f) => (
+          <Button
+            key={f}
+            type="button"
+            variant={filter === f ? "primary" : "secondary"}
+            aria-pressed={filter === f}
+            onClick={() => setFilter(f)}
+          >
+            {t(`loans.filters.${f}`)}
+          </Button>
+        ))}
+      </div>
+      {isLoading && <LoadingSpinner />}
+      {isError && <ErrorMessage message={t("common.error")} />}
+      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} />}
+      {loans.length > 0 && (
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <caption className="sr-only">{t("loans.pageTitle")}</caption>
+            <thead>
+              <tr className="border-b border-gray-300">
+                <th scope="col" className="p-2">{t("loans.item")}</th>
+                <th scope="col" className="p-2">{t("loans.borrower")}</th>
+                <th scope="col" className="p-2">{t("loans.loanedAt")}</th>
+                <th scope="col" className="p-2">{t("loans.expectedReturn")}</th>
+                <th scope="col" className="p-2">{t("loans.status")}</th>
+                <th scope="col" className="p-2">{t("common.actions")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {loans.map((loan) => (
+                <tr key={loan.id} className={`border-b border-gray-200 ${loan.isOverdue ? "bg-red-50" : ""}`}>
+                  <td className="p-2">
+                    {loan.collectionId ? (
+                      <Link
+                        className="text-blue-700 hover:underline"
+                        to={`/collections/${loan.collectionId}/items/${loan.collectionItemId}`}
+                      >
+                        {loan.itemTitle}
+                      </Link>
+                    ) : (
+                      loan.itemTitle
+                    )}
+                  </td>
+                  <td className="p-2">{loan.borrowerName}</td>
+                  <td className="p-2">{loan.loanedAt}</td>
+                  <td className="p-2">{loan.expectedReturn ?? "—"}</td>
+                  <td className="p-2">
+                    <StatusBadge loan={loan} />
+                  </td>
+                  <td className="p-2">
+                    {loan.status === "active" && (
+                      <Button
+                        type="button"
+                        variant="secondary"
+                        onClick={() => markReturned.mutate(loan.id)}
+                        aria-label={t("loans.markReturnedFor", { title: loan.itemTitle })}
+                      >
+                        {t("loans.markReturned")}
+                      </Button>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}

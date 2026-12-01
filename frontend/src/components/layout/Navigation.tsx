@@ -46,6 +46,16 @@ export function Navigation() {
           </NavLink>
         </li>
         <li>
+          <NavLink to="/loans" className={linkClass}>
+            {t("navigation.loans")}
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/maintenance" className={linkClass}>
+            {t("navigation.maintenance")}
+          </NavLink>
+        </li>
+        <li>
           <NavLink to="/stats" className={linkClass}>
             {t("navigation.stats")}
           </NavLink>

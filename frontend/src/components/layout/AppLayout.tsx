@@ -4,6 +4,7 @@ import { Navigation } from "./Navigation";
 import { HeaderSearch } from "./HeaderSearch";
 import { SkipLink } from "../ui/SkipLink";
 import { OfflineBanner } from "../offline/OfflineBanner";
+import { NotificationBell } from "../notifications/NotificationBell";
 import { SyncStatusPanel } from "../offline/SyncStatusPanel";
 import { OperationQueuedAnnouncer } from "../offline/OperationQueuedAnnouncer";
 import { AnnouncementProvider } from "../../hooks/useAnnouncement";
@@ -29,6 +30,7 @@ export function AppLayout() {
             </div>
             <div className="flex items-center gap-4">
               <HeaderSearch />
+              <NotificationBell />
               <SyncStatusPanel />
               {user && (
                 <div className="flex items-center gap-2 text-sm">

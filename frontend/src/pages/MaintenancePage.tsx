@@ -1,0 +1,124 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
+import { Badge } from "../components/ui/Badge";
+import { Button } from "../components/ui/Button";
+import { EmptyState } from "../components/ui/EmptyState";
+import { ErrorMessage } from "../components/ui/ErrorMessage";
+import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { useMaintenancePlanner } from "../hooks/useMaintenancePlanner";
+import { monthGrid } from "../lib/dates";
+import type { MaintenanceRange, MaintenanceState } from "../types/maintenance";
+
+type View = "list" | "calendar";
+const STATES: MaintenanceState[] = ["pending", "overdue", "done"];
+const VIEWS: View[] = ["list", "calendar"];
+
+/** Planner of scheduled maintenance: list view and month calendar. */
+export function MaintenancePage() {
+  const { t } = useTranslation();
+  const now = new Date();
+  const [view, setView] = useState<View>("list");
+  const [state, setState] = useState<MaintenanceState>("pending");
+  const [cursor, setCursor] = useState({ year: now.getFullYear(), month: now.getMonth() });
+
+  const grid = monthGrid(cursor.year, cursor.month);
+  const range: MaintenanceRange =
+    view === "calendar"
+      ? { state: "all", start: grid[0]?.date, end: grid[grid.length - 1]?.date }
+      : { state };
+  const { data: entries = [], isLoading, isError, complete } = useMaintenancePlanner(range);
+
+  const shiftMonth = (delta: number) => {
+    const next = new Date(cursor.year, cursor.month + delta, 1);
+    setCursor({ year: next.getFullYear(), month: next.getMonth() });
+  };
+
+  return (
+    <div className="flex flex-col gap-4">
+      <h1 className="text-2xl font-bold">{t("maintenance.pageTitle")}</h1>
+      <div className="flex flex-wrap gap-4">
+        <div role="group" aria-label={t("maintenance.view")} className="flex gap-2">
+          {VIEWS.map((v) => (
+            <Button
+              key={v}
+              type="button"
+              variant={view === v ? "primary" : "secondary"}
+              aria-pressed={view === v}
+              onClick={() => setView(v)}
+            >
+              {t(`maintenance.views.${v}`)}
+            </Button>
+          ))}
+        </div>
+        {view === "list" ? (
+          <div role="group" aria-label={t("maintenance.filter")} className="flex gap-2">
+            {STATES.map((s) => (
+              <Button
+                key={s}
+                type="button"
+                variant={state === s ? "primary" : "secondary"}
+                aria-pressed={state === s}
+                onClick={() => setState(s)}
+              >
+                {t(`maintenance.states.${s}`)}
+              </Button>
+            ))}
+          </div>
+        ) : (
+          <div className="flex gap-2">
+            <Button type="button" variant="secondary" onClick={() => shiftMonth(-1)}>
+              {t("common.previous")}
+            </Button>
+            <Button type="button" variant="secondary" onClick={() => shiftMonth(1)}>
+              {t("common.next")}
+            </Button>
+          </div>
+        )}
+      </div>
+      {isLoading && <LoadingSpinner />}
+      {isError && <ErrorMessage message={t("common.error")} />}
+      {view === "calendar" && !isLoading && (
+        <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} />
+      )}
+      {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
+      {view === "list" && entries.length > 0 && (
+        <ul className="flex flex-col divide-y divide-gray-200">
+          {entries.map((entry) => (
+            <li
+              key={entry.id}
+              className={`flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-red-50" : ""}`}
+            >
+              <Link
+                className="font-medium text-blue-700 hover:underline"
+                to={
+                  entry.collectionId
+                    ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
+                    : "/maintenance"
+                }
+              >
+                {entry.itemTitle}
+              </Link>
+              <span>{entry.maintenanceType}</span>
+              <span>{entry.dueDate}</span>
+              {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
+              {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
+              {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
+              {!entry.isDone && (
+                <Button
+                  type="button"
+                  variant="secondary"
+                  onClick={() => complete.mutate(entry.id)}
+                  aria-label={t("maintenance.markDoneFor", { title: entry.itemTitle })}
+                >
+                  {t("maintenance.markDone")}
+                </Button>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}

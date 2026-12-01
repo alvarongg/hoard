@@ -39,6 +39,7 @@ export interface MaintenanceSchedule {
   maintenanceType: string;
   dueDate: string;
   notes?: string | null;
+  intervalDays?: number | null;
   isDone: boolean;
   doneDate?: string | null;
   doneNotes?: string | null;
@@ -50,4 +51,5 @@ export interface MaintenanceCreate {
   maintenanceType: string;
   dueDate: string;
   notes?: string | null;
+  intervalDays?: number | null;
 }
