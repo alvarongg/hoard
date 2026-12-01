@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Stock detection from the text a shop page shows (es/en/pt/fr/de/it/ja basics).
 
 The extension sends ``stock_text`` as segments joined with `` | `` and tagged by where

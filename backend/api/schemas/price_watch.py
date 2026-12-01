@@ -3,17 +3,54 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
+from api.services.price_parse import NUMBER_FORMATS
+from api.services.stock_parse import MAX_CUSTOM_REGEX, STOCK_STATUSES
+
 _MAX_SELECTORS_BYTES = 8192
-_SELECTOR_KEYS = {"name", "price", "stock", "extra", "adapter"}
+_SELECTOR_KEYS = {"name", "price", "stock", "extra", "adapter", "stock_pattern"}
 _MAX_EXTRA_KEYS = 20
 _MAX_EXTRA_TEXT = 200
 WATCH_SOURCES = {"pricecharting"}
+
+
+def _check_stock_pattern(pattern: object) -> None:
+    if not isinstance(pattern, dict) or not isinstance(pattern.get("regex"), str):
+        raise ValueError("stock_pattern must be an object with a regex")
+    regex = pattern["regex"]
+    if not regex or len(regex) > MAX_CUSTOM_REGEX:
+        raise ValueError("stock_pattern regex must have 1-200 characters")
+    try:
+        re.compile(regex)
+    except re.error as exc:
+        raise ValueError(f"stock_pattern regex is invalid: {exc}") from exc
+    status = pattern.get("status")
+    if status is not None and (status not in STOCK_STATUSES or status == "unknown"):
+        raise ValueError("stock_pattern status is not a valid stock status")
+    group = pattern.get("group")
+    if group is not None and not isinstance(group, str | int):
+        raise ValueError("stock_pattern group must be a name or an index")
+
+
+def _check_currency(value: str | None) -> str | None:
+    if value is None:
+        return None
+    code = value.strip().upper()
+    if not re.fullmatch(r"[A-Z]{3}", code):
+        raise ValueError("currency must be a 3-letter ISO code")
+    return code
+
+
+def _check_number_format(value: str | None) -> str | None:
+    if value is not None and value not in NUMBER_FORMATS:
+        raise ValueError("number_format must be auto, eu or us")
+    return value
 
 
 def _check_url(url: str) -> str:
@@ -28,7 +65,20 @@ class WatchCreate(BaseModel):
     selectors: dict[str, Any] = Field(default_factory=dict)
     interval_minutes: int = Field(default=360, ge=15, le=7 * 24 * 60)
     currency_hint: str | None = Field(default=None, min_length=3, max_length=3)
+    currency_override: str | None = Field(default=None, max_length=3)
+    number_format: str = "auto"
+    label: str | None = Field(default=None, max_length=200)
     source: str | None = Field(default=None, max_length=30)
+
+    @field_validator("currency_override")
+    @classmethod
+    def _override(cls, v: str | None) -> str | None:
+        return _check_currency(v) if v else None
+
+    @field_validator("number_format")
+    @classmethod
+    def _format(cls, v: str) -> str:
+        return _check_number_format(v) or "auto"
 
     @field_validator("source")
     @classmethod
@@ -46,7 +96,9 @@ class WatchCreate(BaseModel):
     @classmethod
     def _selectors(cls, v: dict[str, Any]) -> dict[str, Any]:
         if set(v) - _SELECTOR_KEYS:
-            raise ValueError("selectors may only contain name, price, stock, extra and adapter")
+            raise ValueError(
+                "selectors may only contain name, price, stock, extra, adapter and stock_pattern"
+            )
         extra = v.get("extra")
         if extra is not None and (
             not isinstance(extra, dict)
@@ -54,6 +106,8 @@ class WatchCreate(BaseModel):
             or not all(isinstance(k, str) and isinstance(s, dict) for k, s in extra.items())
         ):
             raise ValueError("extra must map up to 20 keys to selectors")
+        if v.get("stock_pattern") is not None:
+            _check_stock_pattern(v["stock_pattern"])
         adapter = v.get("adapter")
         if adapter is not None and (not isinstance(adapter, str) or len(adapter) > 30):
             raise ValueError("adapter must be a short string")
@@ -67,6 +121,26 @@ class WatchUpdate(BaseModel):
     interval_minutes: int | None = Field(default=None, ge=15, le=7 * 24 * 60)
     enabled: bool | None = None
     currency_hint: str | None = Field(default=None, min_length=3, max_length=3)
+    url: str | None = None
+    label: str | None = Field(default=None, max_length=200)
+    # "" clears the manual currency (back to automatic detection).
+    currency_override: str | None = Field(default=None, max_length=3)
+    number_format: str | None = None
+
+    @field_validator("url")
+    @classmethod
+    def _url(cls, v: str | None) -> str | None:
+        return _check_url(v) if v else None
+
+    @field_validator("currency_override")
+    @classmethod
+    def _override(cls, v: str | None) -> str | None:
+        return _check_currency(v) if v else v
+
+    @field_validator("number_format")
+    @classmethod
+    def _format(cls, v: str | None) -> str | None:
+        return _check_number_format(v)
 
     @field_validator("selectors")
     @classmethod
@@ -93,6 +167,17 @@ class WatchResponse(BaseModel):
     last_price: Decimal | None = None
     last_currency: str | None = None
     last_in_stock: bool | None = None
+    last_stock_status: str | None = None
+    last_stock_quantity: int | None = None
+    prev_stock_status: str | None = None
+    stock_changed_at: datetime | None = None
+    last_stock_source: str | None = None
+    last_stock_reason: str | None = None
+    label: str | None = None
+    currency_override: str | None = None
+    number_format: str = "auto"
+    config_version: int = 1
+    readings_valid_from: datetime | None = None
     created_at: datetime
     item_title: str | None = None
     due: bool = False
@@ -149,6 +234,13 @@ class ObservationResponse(BaseModel):
     price: Decimal | None = None
     currency: str | None = None
     in_stock: bool | None = None
+    stock_status: str | None = None
+    stock_quantity: int | None = None
+    stock_source: str | None = None
+    stock_reason: str | None = None
+    currency_source: str | None = None
+    config_version: int | None = None
+    stale: bool = False
     price_usd: Decimal | None = None
     price_ars: Decimal | None = None
     fx_rate: Decimal | None = None
@@ -172,7 +264,47 @@ class DailyEntryResponse(BaseModel):
     price_usd: Decimal | None = None
     price_ars: Decimal | None = None
     in_stock: bool | None = None
+    stock_status: str | None = None
+    stock_quantity: int | None = None
     extra_prices: dict[str, float | None] | None = None
     reads_count: int = 0
     last_read_at: datetime | None = None
     error: str | None = None
+    stale: bool = False
+
+
+class ConfigVersionResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    version: int
+    config: dict[str, Any]
+    changed_fields: list[str] | None = None
+    created_at: datetime
+
+
+class ParsePreviewRequest(BaseModel):
+    """Texts read from a page (by the extension) to see how the app would interpret them."""
+
+    price_text: str | None = Field(default=None, max_length=200)
+    stock_text: str | None = Field(default=None, max_length=300)
+    currency_hint: str | None = Field(default=None, max_length=3)
+    currency_override: str | None = Field(default=None, max_length=3)
+    number_format: str = "auto"
+    stock_pattern: dict[str, Any] | None = None
+
+    @field_validator("currency_override", "currency_hint")
+    @classmethod
+    def _code(cls, v: str | None) -> str | None:
+        return _check_currency(v) if v else None
+
+    @field_validator("number_format")
+    @classmethod
+    def _format(cls, v: str) -> str:
+        return _check_number_format(v) or "auto"
+
+    @field_validator("stock_pattern")
+    @classmethod
+    def _pattern(cls, v: dict[str, Any] | None) -> dict[str, Any] | None:
+        if v is not None:
+            _check_stock_pattern(v)
+        return v

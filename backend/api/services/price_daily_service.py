@@ -81,6 +81,8 @@ class PriceDailyService:
         has_price = obs.ok and (obs.price is not None or bool(obs.extra_prices))
         if has_price:
             previous = await self._previous_read(watch.id, day)
+            if previous is not None and previous.currency != obs.currency:
+                previous = None  # a different currency starts a new series
             if previous is None:
                 row.status = STATUS_FIRST
             elif _same_prices(previous, obs.price, obs.extra_prices):
@@ -90,6 +92,7 @@ class PriceDailyService:
             row.price, row.currency = obs.price, obs.currency
             row.price_usd, row.price_ars = obs.price_usd, obs.price_ars
             row.in_stock, row.extra_prices = obs.in_stock, obs.extra_prices
+            row.stock_status, row.stock_quantity = obs.stock_status, obs.stock_quantity
             row.reads_count = (row.reads_count or 0) + 1
             row.last_read_at, row.error = obs.observed_at, None
         elif row.status not in READ_STATUSES:

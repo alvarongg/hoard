@@ -8,9 +8,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.auth import get_current_user
 from api.models.user import User
 from api.schemas.price_watch import (
+    ConfigVersionResponse,
     DailyEntryResponse,
     ObservationIn,
     ObservationResponse,
+    ParsePreviewRequest,
     WatchCreate,
     WatchResponse,
     WatchUpdate,
@@ -45,11 +47,31 @@ async def extension_status(svc: PriceWatchService = Depends(get_service)) -> dic
     return await svc.extension_status()
 
 
+@router.post("/preview")
+async def preview_reading(body: ParsePreviewRequest) -> dict:
+    """How the app interprets a price/stock text read from a page (nothing is stored)."""
+    return PriceWatchService.preview(body)
+
+
 @router.put("/{watch_id}", response_model=WatchResponse)
 async def update_watch(
-    watch_id: str, body: WatchUpdate, svc: PriceWatchService = Depends(get_service)
+    watch_id: str,
+    body: WatchUpdate,
+    user: User = Depends(get_current_user),
+    svc: PriceWatchService = Depends(get_service),
 ) -> dict:
-    return await svc.serialize(await svc.update(watch_id, body))
+    """Edit url, name, interval, selectors, currency and number format.
+
+    Changing what a reading means (url, selectors, currency, number format) hides the
+    old readings and asks the extension to read again right away.
+    """
+    return await svc.serialize(await svc.update(watch_id, body, user.id))
+
+
+@router.get("/{watch_id}/config-history", response_model=list[ConfigVersionResponse])
+async def config_history(watch_id: str, svc: PriceWatchService = Depends(get_service)):
+    """Every saved configuration of the watch, newest first."""
+    return await svc.config_history(watch_id)
 
 
 @router.delete("/{watch_id}", status_code=status.HTTP_204_NO_CONTENT)
@@ -66,19 +88,20 @@ async def request_check(watch_id: str, svc: PriceWatchService = Depends(get_serv
 @router.get("/{watch_id}/observations", response_model=list[ObservationResponse])
 async def observations(
     watch_id: str, days: int = Query(365, ge=1, le=3650),
+    include_stale: bool = False,
     svc: PriceWatchService = Depends(get_service),
 ):
-    await svc.get(watch_id)
-    return await svc.observations(watch_id, days)
+    return await svc.observations(watch_id, days, include_stale)
 
 
 @router.get("/{watch_id}/daily", response_model=list[DailyEntryResponse])
 async def daily_entries(
     watch_id: str, days: int = Query(365, ge=1, le=3650),
+    include_stale: bool = False,
     svc: PriceWatchService = Depends(get_service),
 ):
     """One entry per day (read changed/unchanged, no_reading or error)."""
-    return await svc.daily(watch_id, days)
+    return await svc.daily(watch_id, days, include_stale)
 
 
 @router.get("/{watch_id}/analysis")
