@@ -79,6 +79,11 @@ docker compose up -d --build
 - Ingresá con `ADMIN_USERNAME` (por defecto `admin`) y tu `ADMIN_PASSWORD`.
 - Para cargar catálogos oficiales desde **Configuración → Catálogos** el backend necesita `CATALOG_LIBRARY_URL` (o un volumen con `catalogs/` en `CATALOG_LIBRARY_DIR`); ver [`docs/ADMIN.md`](docs/ADMIN.md#variables-de-entorno).
 
+### Modo sin internet y scraper opcional
+
+- `OFFLINE_MODE=true` (en `.env`) bloquea todo lo que necesita internet: proveedor online de cotizaciones, biblioteca remota de catálogos, espejo de imágenes y consulta de PriceCharting. El núcleo funciona igual con cotizaciones manuales y precios importados desde archivo.
+- El scraper de precios es un servicio aparte y apagado por defecto: `docker compose --profile scraper up -d scraper` (requiere `SCRAPER_API_TOKEN` y `SCRAPER_ALLOWED_HOSTS`; respeta robots.txt y limita la frecuencia por host). El núcleo no depende de él.
+
 ### Unraid
 
 Ver [`docs/DEPLOY_UNRAID.md`](docs/DEPLOY_UNRAID.md): clon en `/mnt/user/appdata/hoard`, `docker-compose.yml` local con puerto 8085, rebuild con la imagen `docker:27-cli`, backup previo y E2E con Playwright.
