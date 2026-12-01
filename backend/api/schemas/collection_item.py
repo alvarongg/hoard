@@ -6,9 +6,10 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from api.schemas._types import StrUUID
+from api.schemas.smart_list import normalize_tags
 
 # ---------------------------------------------------------------------------
 # CollectionItem schemas
@@ -126,6 +127,12 @@ class CollectionItemBase(BaseModel):
         None,
         description="Extra per-item fields (jsonb)",
     )
+    tags: list[str] | None = Field(None, description="Free-form labels")
+
+    @field_validator("tags")
+    @classmethod
+    def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
+        return normalize_tags(value)
 
 
 class CollectionItemCreate(CollectionItemBase):
@@ -216,6 +223,12 @@ class CollectionItemUpdate(BaseModel):
     custom_fields: dict | None = Field(
         None, description="Extra per-item fields (jsonb)"
     )
+    tags: list[str] | None = Field(None, description="Free-form labels")
+
+    @field_validator("tags")
+    @classmethod
+    def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
+        return normalize_tags(value)
 
 
 class CollectionItemResponse(BaseModel):
@@ -256,6 +269,7 @@ class CollectionItemResponse(BaseModel):
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")
     custom_fields: dict | None = Field(None, description="Extra fields")
+    tags: list[str] | None = Field(None, description="Free-form labels")
     catalog_title: str | None = Field(
         None, description="Resolved title of the linked catalog item"
     )

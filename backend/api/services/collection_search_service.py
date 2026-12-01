@@ -60,6 +60,10 @@ class SearchParams:
     acquired_from: date | None = None
     acquired_to: date | None = None
     has_photos: bool | None = None
+    has_price: bool | None = None
+    tags: list[str] = field(default_factory=list)
+    #: Resolved from ``tags`` by ``search`` (item ids holding every tag).
+    tag_item_ids: list[str] | None = None
     sort: str = "recent"
     page: int = 1
     page_size: int = 24
@@ -141,6 +145,11 @@ def _conditions(p: SearchParams, exclude: str | None = None) -> list[Any]:
     if p.has_photos is not None:
         has = exists().where(ItemImage.collection_item_id == CollectionItem.id)
         out.append(has if p.has_photos else ~has)
+    if p.has_price is not None:
+        price = CollectionItem.purchase_price.is_not(None)
+        out.append(price if p.has_price else ~price)
+    if p.tag_item_ids is not None:
+        out.append(CollectionItem.id.in_(p.tag_item_ids))
     return out
 
 
@@ -161,6 +170,8 @@ class CollectionSearchService:
         p.page_size = max(1, min(MAX_PAGE_SIZE, p.page_size))
         sort = p.sort if p.sort in SORTS else "recent"
         p.sort = sort
+        if p.tags:
+            p.tag_item_ids = await self._ids_with_tags(p.tags)
         conds = _conditions(p)
         valuation: Valuation | None = None
         if p.needs_valuation:
@@ -208,6 +219,18 @@ class CollectionSearchService:
         }
 
     # -- value filters / sort (Python: needs FX and price history) ------------
+
+    async def _ids_with_tags(self, tags: list[str]) -> list[str]:
+        """Ids of the copies carrying every tag (case-insensitive)."""
+        wanted = {t.strip().lower() for t in tags if t.strip()}
+        rows = await self._db.execute(
+            select(CollectionItem.id, CollectionItem.tags).where(CollectionItem.tags.is_not(None))
+        )
+        return [
+            item_id
+            for item_id, item_tags in rows.all()
+            if wanted <= {str(t).lower() for t in (item_tags or [])}
+        ]
 
     @staticmethod
     def _filter_values(
@@ -321,6 +344,7 @@ class CollectionSearchService:
                         for cid in sorted(members[r.id], key=lambda x: names.get(x, ""))
                     ],
                     "title": r.title_override or ci.title,
+                    "tags": list(r.tags or []),
                     "edition": r.variant_description or ci.version_name or ci.variation,
                     "catalog_id": c.id,
                     "catalog_name": c.name,

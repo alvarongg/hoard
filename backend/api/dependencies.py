@@ -25,6 +25,7 @@ from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
 from api.services.csv_import_service import CsvImportService
 from api.services.export_service import ExportService
+from api.services.field_schema_service import FieldSchemaService
 from api.services.image_service import ImageService
 from api.services.item_component_service import ItemComponentService
 from api.services.item_parts_service import ItemPartsService
@@ -283,3 +284,8 @@ def get_trash_service(db: AsyncSession = Depends(get_db)) -> TrashService:
 def get_audit_service(db: AsyncSession = Depends(get_db)) -> AuditService:
     """Provide an AuditService instance."""
     return AuditService(db)
+
+
+def get_field_schema_service(db: AsyncSession = Depends(get_db)) -> FieldSchemaService:
+    """Provide a FieldSchemaService instance."""
+    return FieldSchemaService(db)

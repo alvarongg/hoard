@@ -21,6 +21,7 @@ from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.audit_service import AuditService, snapshot
+from api.services.field_schema_service import FieldSchemaService
 from api.services.item_parts_service import ItemPartsService
 from api.services.trash_service import TrashService
 from core.exceptions import NotFoundError, ValidationError
@@ -211,6 +212,9 @@ class CollectionItemService:
         self._validate_category_compatibility(collection, catalog_item)
 
         payload = data.model_dump(exclude=_CREATE_ONLY)
+        await FieldSchemaService(self._db).validate_values(
+            catalog_item.catalog.sub_category_id, data.custom_fields, enforce_required=True
+        )
         if payload.get("custom_fields") is None:
             payload.pop("custom_fields", None)
         sync_authenticity(payload)
@@ -260,6 +264,14 @@ class CollectionItemService:
         if new_catalog_id and new_catalog_id != item.catalog_item_id:
             await self._validate_edition(item, new_catalog_id)
             item.catalog_item_id = new_catalog_id
+
+        if "custom_fields" in update_data:
+            current = await self._get_catalog_item(item.catalog_item_id)
+            await FieldSchemaService(self._db).validate_values(
+                current.catalog.sub_category_id,
+                update_data["custom_fields"],
+                enforce_required=True,
+            )
 
         for field, value in update_data.items():
             setattr(item, field, value)

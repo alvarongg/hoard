@@ -44,6 +44,7 @@ from api.routes.collector_workflow import (
 )
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
+from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
@@ -56,6 +57,7 @@ from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
 from api.routes.search import router as search_router
+from api.routes.smart_lists import router as smart_lists_router
 from api.routes.sightings import router as sightings_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
@@ -219,6 +221,8 @@ app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
 app.include_router(trash_router, prefix="/api", dependencies=_AUTH)
 app.include_router(audit_router, prefix="/api", dependencies=_AUTH)
+app.include_router(smart_lists_router, prefix="/api", dependencies=_AUTH)
+app.include_router(field_schemas_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")
