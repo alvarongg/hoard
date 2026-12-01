@@ -63,6 +63,6 @@ export function PriorityBadge({ priority, className = "" }: PriorityBadgeProps) 
   const config = getPriorityConfig(priority);
 
   return (
-    <Badge label={config.label} tone={config.tone} icon={config.icon} className={className} />
+    <Badge label={t("wishlist.priorityBadge", { value: config.label })} tone={config.tone} icon={config.icon} className={className} />
   );
 }

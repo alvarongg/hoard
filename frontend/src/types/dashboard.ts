@@ -1,3 +1,5 @@
+import type { ItemOrigin } from "./itemOrigin";
+
 export interface DashboardCollection {
   id: string;
   name: string;
@@ -234,6 +236,8 @@ export interface SearchHit {
   changePct: number | null;
   photoPath: string | null;
   coverImageUrl: string | null;
+  coverFallbackUrl?: string | null;
+  origin?: ItemOrigin | null;
   createdAt: string;
 }
 

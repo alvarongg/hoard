@@ -1,3 +1,4 @@
+import type { ItemOrigin } from "./itemOrigin";
 import type { CatalogImage, ExternalLink, SourceEntry } from "./catalogSearch";
 
 export type ItemCondition =
@@ -119,6 +120,9 @@ export interface CollectionItem {
   catalogTitle: string | null;
   catalogName: string | null;
   catalogCoverImageUrl?: string | null;
+  /** Remote original of a mirrored cover, tried when the local copy fails. */
+  catalogCoverFallbackUrl?: string | null;
+  origin?: ItemOrigin | null;
   createdAt: string;
   updatedAt: string;
 }

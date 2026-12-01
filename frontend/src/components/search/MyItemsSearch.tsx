@@ -6,6 +6,7 @@ import { collectionSearchApi } from "../../services/collectionSearchApi";
 import { uploadUrl } from "../../services/imagesApi";
 import { useCollections } from "../../hooks/useCollections";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "../items/ItemOriginChips";
 import { SmartLists } from "./SmartLists";
 import { useTags } from "../../hooks/useSmartLists";
 import { Badge } from "../ui/shadcn/badge";
@@ -410,7 +411,12 @@ function HitCard({
       : "flex gap-3 p-3";
   return (
     <li className={rowClass}>
-      <ItemCover src={photo} fallbackSrc={hit.coverImageUrl} title={hit.title} size="md" />
+      <ItemCover
+        src={photo ?? hit.coverImageUrl}
+        fallbackSrc={photo ? hit.coverImageUrl : hit.coverFallbackUrl}
+        title={hit.title}
+        size="md"
+      />
       <div className="min-w-0 flex-1 space-y-1">
         <h3 className="truncate font-semibold">
           <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
@@ -418,10 +424,13 @@ function HitCard({
           </Link>
         </h3>
         <p className="truncate text-xs text-content-muted">
-          {[hit.catalogName, hit.edition, hit.region, hit.year, hit.serialNumber && `S/N ${hit.serialNumber}`]
+          {(hit.origin
+            ? [hit.edition, hit.serialNumber && `S/N ${hit.serialNumber}`]
+            : [hit.catalogName, hit.edition, hit.region, hit.year, hit.serialNumber && `S/N ${hit.serialNumber}`])
             .filter(Boolean)
             .join(" · ")}
         </p>
+        <ItemOriginChips origin={hit.origin} />
         <div className="flex flex-wrap gap-1">
           <Badge variant="secondary">{t(CONDITION_KEYS[hit.condition as ItemCondition] ?? "", { defaultValue: hit.condition })}</Badge>
           {hit.partsCode && (

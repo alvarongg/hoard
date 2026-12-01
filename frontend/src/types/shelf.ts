@@ -10,6 +10,7 @@ export interface ShelfEntry {
   condition: string | null;
   location: string | null;
   coverUrl: string | null;
+  coverFallbackUrl?: string | null;
   photoPath: string | null;
   group: string | null;
 }

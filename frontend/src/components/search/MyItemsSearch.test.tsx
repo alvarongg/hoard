@@ -98,6 +98,30 @@ describe("MyItemsSearch", () => {
     expect(screen.getByText("$90.00")).toBeInTheDocument();
   });
 
+  it("shows the category path and the offline cover of each hit", async () => {
+    const result = searchFixture();
+    const hit = result.items[0];
+    if (!hit) throw new Error("fixture without hits");
+    result.items = [{
+      ...hit,
+      coverImageUrl: "/uploads/catalog/ab/ab.webp",
+      coverFallbackUrl: "https://raw.example/Tetris%20%28World%29.png",
+      origin: {
+        category: "Videojuegos", subCategory: "Game Boy", catalogId: "cat", catalogName: "Game Boy",
+        platform: "GB", region: "NTSC-U", language: null, year: 1989,
+      },
+    }];
+    vi.mocked(collectionSearchApi.search).mockResolvedValue(result);
+    renderSearch();
+    await screen.findByText("Tetris");
+    expect(screen.getByRole("group", { name: "itemOrigin.label" })).toHaveTextContent(
+      "Videojuegos › Game Boy",
+    );
+    expect(screen.getByRole("img", { name: "Tetris" })).toHaveAttribute(
+      "src", "/uploads/catalog/ab/ab.webp",
+    );
+  });
+
   it("has no accessibility violations", async () => {
     const { container } = renderSearch();
     await screen.findByText("Tetris");

@@ -4,6 +4,7 @@ import type { CollectionItem, ItemCondition } from "../../types/item";
 import { uploadUrl } from "../../services/imagesApi";
 import { ItemBadges } from "./ItemBadges";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "./ItemOriginChips";
 import { Money } from "../ui/Money";
 
 interface ItemCardProps {
@@ -48,7 +49,11 @@ export function ItemCard({
             primaryImageUrl ??
             (item.primaryImagePath ? uploadUrl(item.primaryImagePath) : item.catalogCoverImageUrl)
           }
-          fallbackSrc={item.catalogCoverImageUrl}
+          fallbackSrc={
+            primaryImageUrl || item.primaryImagePath
+              ? item.catalogCoverImageUrl
+              : item.catalogCoverFallbackUrl
+          }
           title={catalogTitle ?? item.catalogTitle ?? ""}
           size="lg"
         />
@@ -65,7 +70,8 @@ export function ItemCard({
           (catalogTitle ?? item.catalogTitle ?? item.catalogItemId)
         )}
       </h3>
-      {(catalogName ?? item.catalogName) && (
+      <ItemOriginChips origin={item.origin} className="mt-1" />
+      {!item.origin && (catalogName ?? item.catalogName) && (
         <p className="text-xs text-gray-400">
           {catalogName ?? item.catalogName}
         </p>

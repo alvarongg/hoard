@@ -33,6 +33,12 @@ vi.mock("react-i18next", () => ({
         "wishlist.urgency.high": "High",
         "wishlist.urgency.medium": "Medium",
         "wishlist.urgency.low": "Low",
+        "wishlist.priorityBadge": `Priority: ${params?.value ?? ""}`,
+        "wishlist.urgencyBadge": `Urgency: ${params?.value ?? ""}`,
+        "itemOrigin.label": "Item origin",
+        "itemOrigin.category": "Category",
+        "itemOrigin.region": "Region",
+        "itemOrigin.year": "Year",
       };
       return translations[key] ?? key;
     },
@@ -84,12 +90,43 @@ describe("WishlistCard", () => {
 
   it("renders priority badge", () => {
     renderCard({ priority: 2 });
-    expect(screen.getByText("High")).toBeInTheDocument();
+    expect(screen.getByText("Priority: High")).toBeInTheDocument();
   });
 
   it("renders urgency badge", () => {
     renderCard({ urgency: "high" });
-    expect(screen.getByText("High")).toBeInTheDocument();
+    expect(screen.getByText("Urgency: High")).toBeInTheDocument();
+  });
+
+  it("labels priority and urgency so equal values are distinguishable", () => {
+    renderCard({ priority: 3, urgency: "medium" });
+    expect(screen.getByText("Priority: Medium")).toBeInTheDocument();
+    expect(screen.getByText("Urgency: Medium")).toBeInTheDocument();
+  });
+
+  it("shows the category path, region and year of the item", () => {
+    renderCard({
+      origin: {
+        category: "Videojuegos", subCategory: "Nintendo 64", catalogId: "c1",
+        catalogName: "Nintendo 64", platform: "Nintendo 64", region: "NA",
+        language: null, year: 1998,
+      },
+    });
+    const group = screen.getByRole("group", { name: "Item origin" });
+    expect(group).toHaveTextContent("Videojuegos › Nintendo 64");
+    expect(group).toHaveTextContent("NA");
+    expect(group).toHaveTextContent("1998");
+  });
+
+  it("uses the offline cover and falls back to the remote original", () => {
+    renderCard({
+      catalogTitle: "Ocarina of Time",
+      catalogCoverImageUrl: "/uploads/catalog/cb/cb.webp",
+      catalogCoverFallbackUrl: "https://raw.example/Zelda%20%28USA%29.png",
+    });
+    expect(screen.getByRole("img", { name: "Ocarina of Time" })).toHaveAttribute(
+      "src", "/uploads/catalog/cb/cb.webp",
+    );
   });
 
   it("renders budget when present", () => {

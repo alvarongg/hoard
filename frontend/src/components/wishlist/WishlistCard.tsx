@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "../items/ItemOriginChips";
 import { Money } from "../ui/Money";
 import { Link } from "react-router-dom";
 import type { WishlistItem } from "../../types/wishlist";
@@ -43,6 +44,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
       <div className="flex items-start justify-between gap-3">
         <ItemCover
           src={item.catalogCoverImageUrl}
+          fallbackSrc={item.catalogCoverFallbackUrl}
           title={item.catalogTitle ?? ""}
           size="md"
         />
@@ -55,6 +57,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
               <Badge label={t("wishlist.acquired")} tone="success" pop />
             )}
           </div>
+
+          <ItemOriginChips origin={item.origin} className="mt-1" />
 
           <div className="mt-2 flex flex-wrap gap-2">
             <PriorityBadge priority={item.priority} />
