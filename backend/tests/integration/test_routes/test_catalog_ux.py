@@ -88,7 +88,7 @@ async def test_global_search_all_catalogs_with_cover_and_pagination(client: Asyn
 
 
 async def test_text_search_is_multi_token_and_escaped(client: AsyncClient) -> None:
-    assert _titles(await _search(client, q="pokemon red")) == []  # accent-sensitive, exact tokens
+    assert _titles(await _search(client, q="pokemon red")) == ["Pokémon Red"]  # accent-insensitive
     assert _titles(await _search(client, q="Pok red")) == ["Pokémon Red"]
     assert (await _search(client, q="100%"))["total"] == 0
 

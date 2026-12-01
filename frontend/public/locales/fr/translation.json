@@ -1057,14 +1057,22 @@
       "language": "Langue",
       "label": "Label",
       "format": "Format",
-      "unlicensed": "Sans licence uniquement"
+      "unlicensed": "Sans licence uniquement",
+      "photo": "Photo",
+      "photoAny": "Toutes",
+      "photoWith": "Avec photo",
+      "photoWithout": "Sans photo",
+      "price": "Dernier prix (USD)",
+      "priceMin": "De",
+      "priceMax": "À"
     },
     "sort": {
       "label": "Trier par",
       "title": "Titre",
       "yearDesc": "Année (récent)",
       "yearAsc": "Année (ancien)",
-      "recent": "Ajoutés récemment"
+      "recent": "Ajoutés récemment",
+      "relevance": "Pertinence"
     },
     "pagination": {
       "label": "Pagination des résultats",
@@ -1129,7 +1137,8 @@
         "http_error": "erreur HTTP",
         "not_found": "pas d'image à la source"
       }
-    }
+    },
+    "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}"
   },
   "parts": {
     "title": "Éléments",
@@ -2048,5 +2057,57 @@
     "downloadPdf": "Télécharger le PDF",
     "printable": "Version imprimable",
     "failed": "Impossible de générer le rapport"
+  },
+  "gaps": {
+    "title": "Manques",
+    "views": "Vues de la collection",
+    "catalogs": "Catalogues de la collection",
+    "noCatalogs": "Cette collection n'a pas encore de catalogue lié",
+    "completeness": "Complétude de {{name}}",
+    "ownedOfTotal": "{{owned}} sur {{total}}",
+    "missingCount": "{{count}} manquants",
+    "costToComplete": "~{{cost}} pour compléter",
+    "wishlisted": "{{count}} dans la wishlist",
+    "totals": "{{percent}} % complet, {{missing}} manquants, environ {{cost}} pour compléter",
+    "missingTitle": "Éléments manquants",
+    "missingSummary": "{{count}} manquants, environ {{cost}}",
+    "nothingMissing": "Rien ne manque ici",
+    "noPrice": "Pas de prix",
+    "inWishlist": "Dans la wishlist (priorité {{priority}})",
+    "addToWishlist": "Ajouter à la wishlist",
+    "addToWishlistLabel": "Ajouter {{title}} à la wishlist",
+    "sort": {
+      "title": "Titre",
+      "price_asc": "Prix (croissant)",
+      "price_desc": "Prix (décroissant)",
+      "year": "Année",
+      "priority": "Priorité de la wishlist"
+    }
+  },
+  "shelf": {
+    "title": "Étagère virtuelle",
+    "controls": "Contrôles de l'étagère",
+    "region": "Étagère",
+    "groupBy": "Grouper par",
+    "view": "Vue",
+    "covers": "Jaquettes",
+    "spines": "Tranches",
+    "zoom": "Zoom",
+    "count": "{{count}} éléments",
+    "empty": "Aucun élément sur cette étagère",
+    "unassigned": "Non attribué",
+    "group": {
+      "none": "Sans groupe",
+      "location": "Emplacement",
+      "platform": "Plateforme",
+      "kind": "Type",
+      "condition": "État"
+    },
+    "sort": {
+      "title": "Titre",
+      "year": "Année",
+      "acquired": "Acquisition",
+      "recent": "Ajoutés récemment"
+    }
   }
 }

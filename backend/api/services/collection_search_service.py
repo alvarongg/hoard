@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import Any
 
-from sqlalchemy import Text, and_, cast, distinct, exists, func, or_, select, true
+from sqlalchemy import Text, and_, case, cast, distinct, exists, func, or_, select, true
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
@@ -20,10 +20,12 @@ from api.models.collection import (
 from api.models.image import ItemImage
 from api.models.supplier import Supplier
 from api.services.valuation_service import Valuation, as_date
+from core.text_search import correct_tokens, highlight_ranges, tokenize, vocabulary
 
-SORTS = ("recent", "title", "value", "paid", "change", "acquired")
+SORTS = ("relevance", "recent", "title", "value", "paid", "change", "acquired")
 VALUE_SORTS = {"value", "paid", "change"}
 MAX_PAGE_SIZE = 100
+VOCABULARY_SAMPLE = 20000
 
 FACETS = (
     "collection",
@@ -64,6 +66,8 @@ class SearchParams:
     tags: list[str] = field(default_factory=list)
     #: Resolved from ``tags`` by ``search`` (item ids holding every tag).
     tag_item_ids: list[str] | None = None
+    #: token -> spelling variants, filled by the service when the query needs typo tolerance.
+    expanded: dict[str, list[str]] = field(default_factory=dict)
     sort: str = "recent"
     page: int = 1
     page_size: int = 24
@@ -98,10 +102,16 @@ def _like_escape(token: str) -> str:
 def _conditions(p: SearchParams, exclude: str | None = None) -> list[Any]:
     out: list[Any] = []
     if p.q:
-        for token in p.q.split():
-            like = f"%{_like_escape(token)}%"
+        for raw in p.q.split():
+            token = (tokenize(raw) or [raw.lower()])[0]
+            like = f"%{_like_escape(raw)}%"
+            folded = [
+                CatalogItem.search_text.like(f"%{_like_escape(v)}%", escape="\\")
+                for v in p.expanded.get(token, [token])
+            ]
             out.append(
                 or_(
+                    *folded,
                     CollectionItem.title_override.ilike(like, escape="\\"),
                     CatalogItem.title.ilike(like, escape="\\"),
                     CatalogItem.subtitle.ilike(like, escape="\\"),
@@ -156,7 +166,15 @@ def _conditions(p: SearchParams, exclude: str | None = None) -> list[Any]:
     return out
 
 
-def _order(sort: str):
+def _order(sort: str, q: str | None = None):
+    if sort == "relevance" and tokenize(q):
+        phrase = _like_escape(" ".join(tokenize(q)))
+        bucket = case(
+            (CatalogItem.search_text.like(f"{phrase}%", escape="\\"), 0),
+            (CatalogItem.search_text.like(f"% {phrase}%", escape="\\"), 1),
+            else_=2,
+        )
+        return [bucket, func.lower(_DISPLAY_TITLE), CollectionItem.id]
     if sort == "title":
         return [func.lower(_DISPLAY_TITLE), CollectionItem.id]
     if sort == "acquired":
@@ -175,6 +193,7 @@ class CollectionSearchService:
         p.sort = sort
         if p.tags:
             p.tag_item_ids = await self._ids_with_tags(p.tags)
+        fuzzy = await self._widen_if_empty(p)
         conds = _conditions(p)
         valuation: Valuation | None = None
         if p.needs_valuation:
@@ -203,7 +222,7 @@ class CollectionSearchService:
                     await self._db.execute(
                         _from(select(CollectionItem))
                         .where(and_(true(), *conds))
-                        .order_by(*_order(sort))
+                        .order_by(*_order(sort, p.q))
                         .limit(p.page_size)
                         .offset((p.page - 1) * p.page_size)
                     )
@@ -211,7 +230,11 @@ class CollectionSearchService:
             )
             valuation = await Valuation.load(self._db, page_rows)
         items = await self._serialize(page_rows, valuation)
+        words = {w for t in tokenize(p.q) for w in p.expanded.get(t, [t])}
+        for item in items:
+            item["highlight"] = {"title": highlight_ranges(item["title"], words)}
         return {
+            "fuzzy": fuzzy,
             "items": items,
             "total": total,
             "page": p.page,
@@ -220,6 +243,31 @@ class CollectionSearchService:
             "sort": sort,
             "facets": await self._facets(p),
         }
+
+    async def _widen_if_empty(self, p: SearchParams) -> bool:
+        """Typo tolerance: with no hits, map tokens to close words of the owned titles."""
+        p.expanded = {}
+        tokens = tokenize(p.q)
+        if not tokens:
+            return False
+        count = (
+            await self._db.execute(
+                _from(select(func.count(CollectionItem.id))).where(and_(true(), *_conditions(p)))
+            )
+        ).scalar_one()
+        if count:
+            return False
+        base = SearchParams(**{**p.__dict__, "q": None, "expanded": {}})
+        texts = (
+            await self._db.execute(
+                _from(select(CatalogItem.search_text))
+                .where(and_(true(), *_conditions(base)))
+                .limit(VOCABULARY_SAMPLE)
+            )
+        ).scalars()
+        fixed = correct_tokens(tokens, vocabulary(texts))
+        p.expanded = {t: v for t, v in fixed.items() if v != [t]}
+        return bool(p.expanded)
 
     # -- value filters / sort (Python: needs FX and price history) ------------
 

@@ -43,7 +43,7 @@ async def search_my_items(
     has_photos: bool | None = None,
     has_price: bool | None = None,
     tag: list[str] = Query(default_factory=list),
-    sort: str = Query("recent"),
+    sort: str | None = Query(None, description="relevance (default with q) or recent"),
     page: int = Query(1, ge=1),
     page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
     db: AsyncSession = Depends(get_db),
@@ -72,7 +72,7 @@ async def search_my_items(
         has_photos=has_photos,
         has_price=has_price,
         tags=tag,
-        sort=sort,
+        sort=sort or ("relevance" if (q or "").strip() else "recent"),
         page=page,
         page_size=page_size,
     )

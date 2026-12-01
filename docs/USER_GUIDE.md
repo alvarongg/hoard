@@ -310,3 +310,10 @@ desde el navegador. El valor usa el valor asegurado del ítem, si no el de merca
 último precio del catálogo. Todo se genera localmente en el servidor, sin servicios externos.
 Por API: `GET /api/reports/insurance?collection_id=…&format=pdf|html&currency=USD|ARS`
 (también acepta `item_ids` para una selección).
+## Búsqueda tolerante, lagunas y estantería virtual
+
+**Búsqueda de catálogo.** Ignora mayúsculas y acentos ("pokemon" encuentra "Pokémon"), tolera errores de tipeo ("zelad" muestra "The Legend of Zelda" con un aviso), ordena por relevancia (coincidencia al inicio primero) y resalta lo encontrado. Filtros combinables: categoría/tipo, colección, año, con o sin foto y rango del último precio en USD. En PostgreSQL usa índices `pg_trgm` y texto completo (se crean solos si la base lo permite; si no, la búsqueda sigue funcionando con coincidencia por vocabulario). Todo funciona sin internet.
+
+**Lagunas** (`Colección → Lagunas`). Por cada catálogo vinculado a la colección muestra el porcentaje de completitud, cuántos ítems faltan y el costo estimado para completar (último precio conocido, preferiendo "loose"). Al elegir un catálogo se listan los faltantes con precio; se pueden ordenar por precio, año o prioridad de wishlist y agregarse a la wishlist con un clic.
+
+**Estantería virtual** (`Colección → Estantería virtual`). Grilla de carátulas (foto propia o de catálogo) o de lomos, con zoom, agrupada por ubicación, plataforma, tipo o condición y ordenada por título, año o adquisición. Carga las imágenes de forma diferida y solo dibuja las filas visibles, por lo que soporta miles de ítems.

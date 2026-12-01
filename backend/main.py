@@ -45,6 +45,7 @@ from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
 from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
+from api.routes.gaps import router as gaps_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
 from api.routes.item_attachments import attachments_router, item_attachments_router
@@ -68,6 +69,7 @@ from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
 from api.routes.reports import router as reports_router
 from api.routes.search import router as search_router
+from api.routes.shelf import router as shelf_router
 from api.routes.sightings import router as sightings_router
 from api.routes.smart_lists import router as smart_lists_router
 from api.routes.stats import router as stats_router
@@ -221,6 +223,8 @@ app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
 app.include_router(reports_router, prefix="/api", dependencies=_AUTH)
 app.include_router(dashboard_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
+app.include_router(gaps_router, prefix="/api", dependencies=_AUTH)
+app.include_router(shelf_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)

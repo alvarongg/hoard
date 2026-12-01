@@ -76,3 +76,32 @@ class CollectionCatalogService:
         if catalog is None:
             raise NotFoundError(f"Catalog '{catalog_id}' not found")
         return catalog
+
+
+async def resolve_catalog_ids(db: AsyncSession, collection_id: str) -> tuple[str, ...]:
+    """Catalogs a collection draws from; falls back to its sub-category's catalogs."""
+    linked = tuple(
+        (
+            await db.execute(
+                select(CollectionCatalog.catalog_id).where(
+                    CollectionCatalog.collection_id == collection_id
+                )
+            )
+        ).scalars()
+    )
+    if linked:
+        return linked
+    collection = await db.get(Collection, collection_id)
+    if collection is None:
+        raise NotFoundError(f"Collection '{collection_id}' not found")
+    if collection.restricted_to_sub_category_id:
+        return tuple(
+            (
+                await db.execute(
+                    select(Catalog.id).where(
+                        Catalog.sub_category_id == collection.restricted_to_sub_category_id
+                    )
+                )
+            ).scalars()
+        )
+    return ()

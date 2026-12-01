@@ -1057,14 +1057,22 @@
       "language": "Idioma",
       "label": "Sello",
       "format": "Formato",
-      "unlicensed": "Solo sin licencia"
+      "unlicensed": "Solo sin licencia",
+      "photo": "Foto",
+      "photoAny": "Todas",
+      "photoWith": "Con foto",
+      "photoWithout": "Sin foto",
+      "price": "Último precio (USD)",
+      "priceMin": "Desde",
+      "priceMax": "Hasta"
     },
     "sort": {
       "label": "Ordenar por",
       "title": "Título",
       "yearDesc": "Año (más nuevo)",
       "yearAsc": "Año (más antiguo)",
-      "recent": "Agregados recientemente"
+      "recent": "Agregados recientemente",
+      "relevance": "Relevancia"
     },
     "pagination": {
       "label": "Paginación de resultados",
@@ -1129,7 +1137,8 @@
         "http_error": "error HTTP",
         "not_found": "sin imagen en el origen"
       }
-    }
+    },
+    "didYouMean": "Sin coincidencias exactas. Mostrando resultados parecidos a: {{title}}"
   },
   "parts": {
     "title": "Partes",
@@ -2048,5 +2057,57 @@
     "downloadPdf": "Descargar PDF",
     "printable": "Versión imprimible",
     "failed": "No se pudo generar el informe"
+  },
+  "gaps": {
+    "title": "Lagunas",
+    "views": "Vistas de la colección",
+    "catalogs": "Catálogos de la colección",
+    "noCatalogs": "Esta colección todavía no tiene catálogos vinculados",
+    "completeness": "Completitud de {{name}}",
+    "ownedOfTotal": "{{owned}} de {{total}}",
+    "missingCount": "{{count}} faltan",
+    "costToComplete": "~{{cost}} para completar",
+    "wishlisted": "{{count}} en la wishlist",
+    "totals": "{{percent}}% completo, faltan {{missing}}, unos {{cost}} para completar",
+    "missingTitle": "Ítems faltantes",
+    "missingSummary": "Faltan {{count}}, unos {{cost}}",
+    "nothingMissing": "No falta nada acá",
+    "noPrice": "Sin precio",
+    "inWishlist": "En la wishlist (prioridad {{priority}})",
+    "addToWishlist": "Agregar a wishlist",
+    "addToWishlistLabel": "Agregar {{title}} a la wishlist",
+    "sort": {
+      "title": "Título",
+      "price_asc": "Precio (menor a mayor)",
+      "price_desc": "Precio (mayor a menor)",
+      "year": "Año",
+      "priority": "Prioridad de wishlist"
+    }
+  },
+  "shelf": {
+    "title": "Estantería virtual",
+    "controls": "Controles de la estantería",
+    "region": "Estantería",
+    "groupBy": "Agrupar por",
+    "view": "Vista",
+    "covers": "Carátulas",
+    "spines": "Lomos",
+    "zoom": "Zoom",
+    "count": "{{count}} ítems",
+    "empty": "No hay ítems en esta estantería",
+    "unassigned": "Sin asignar",
+    "group": {
+      "none": "Sin agrupar",
+      "location": "Ubicación",
+      "platform": "Plataforma",
+      "kind": "Tipo",
+      "condition": "Condición"
+    },
+    "sort": {
+      "title": "Título",
+      "year": "Año",
+      "acquired": "Adquisición",
+      "recent": "Agregados recientemente"
+    }
   }
 }

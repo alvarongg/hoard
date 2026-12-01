@@ -3,13 +3,10 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends, Query
-from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import require_admin
 from api.dependencies import get_catalog_image_service, get_catalog_search_service, get_db
-from api.models.catalog import Catalog
-from api.models.collection import Collection, CollectionCatalog
 from api.services.catalog_image_service import CatalogImageService, mirror_runner
 from api.services.catalog_search_service import (
     DEFAULT_FACETS,
@@ -18,9 +15,9 @@ from api.services.catalog_search_service import (
     CatalogSearchService,
     SearchParams,
 )
+from api.services.collection_catalog_service import resolve_catalog_ids
 from core.config import get_settings
 from core.database import async_session_factory
-from core.exceptions import NotFoundError
 
 router = APIRouter(prefix="/catalog-search", tags=["catalog-search"])
 images_router = APIRouter(
@@ -32,33 +29,7 @@ images_router = APIRouter(
 _ALL_FACETS = (*FACETS, "year", "unlicensed")
 
 
-async def _collection_catalog_ids(db: AsyncSession, collection_id: str) -> tuple[str, ...]:
-    """Catalogs a collection draws from; falls back to its sub-category's catalogs."""
-    linked = tuple(
-        (
-            await db.execute(
-                select(CollectionCatalog.catalog_id).where(
-                    CollectionCatalog.collection_id == collection_id
-                )
-            )
-        ).scalars()
-    )
-    if linked:
-        return linked
-    collection = await db.get(Collection, collection_id)
-    if collection is None:
-        raise NotFoundError(f"Collection '{collection_id}' not found")
-    if collection.restricted_to_sub_category_id:
-        return tuple(
-            (
-                await db.execute(
-                    select(Catalog.id).where(
-                        Catalog.sub_category_id == collection.restricted_to_sub_category_id
-                    )
-                )
-            ).scalars()
-        )
-    return ()
+_collection_catalog_ids = resolve_catalog_ids
 
 
 @router.get("/items")
@@ -85,7 +56,10 @@ async def search_items(
     year_min: int | None = Query(None, ge=0, le=3000),
     year_max: int | None = Query(None, ge=0, le=3000),
     unlicensed: bool | None = None,
-    sort: str = Query("title"),
+    has_photo: bool | None = Query(None, description="Only items with / without a cover"),
+    price_min: float | None = Query(None, ge=0, description="Latest USD price, minimum"),
+    price_max: float | None = Query(None, ge=0, description="Latest USD price, maximum"),
+    sort: str | None = Query(None, description="relevance (default with q) or title"),
     skip: int = Query(0, ge=0),
     limit: int = Query(48, ge=1, le=120),
     facets: str | None = Query(
@@ -105,18 +79,31 @@ async def search_items(
         year_min=year_min,
         year_max=year_max,
         unlicensed=unlicensed,
+        has_photo=has_photo,
+        price_min=price_min,
+        price_max=price_max,
         filters={
             "kind": kind, "brand": brand, "region": region, "country": country,
             "platform": platform, "variation": variation, "publisher": publisher,
             "developer": developer, "genre": genre, "language": language,
             "label": label, "format": format,
         },
-        sort=sort if sort in SORTS else "title",
+        sort=sort if sort in SORTS else ("relevance" if q.strip() else "title"),
         skip=skip,
         limit=limit,
         facets=wanted or DEFAULT_FACETS,
     )
     return await service.search(params, with_facets=with_facets)
+
+
+@router.get("/suggest")
+async def suggest_items(
+    q: str = Query("", max_length=200),
+    limit: int = Query(8, ge=1, le=20),
+    service: CatalogSearchService = Depends(get_catalog_search_service),
+) -> list[dict]:
+    """Autocomplete titles for the search box (accent- and case-insensitive)."""
+    return await service.suggest(q, limit)
 
 
 # ------------------------------------------------------------------
