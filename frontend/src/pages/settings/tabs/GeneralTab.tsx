@@ -4,6 +4,7 @@ import { LanguageSelector } from "../../../components/layout/LanguageSelector";
 import { ThemeToggle } from "../../../components/ui/ThemeToggle";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
 import { Button } from "../../../components/ui/shadcn/button";
+import { useMotionPreference } from "../../../components/motion";
 import { useAuth } from "../../../hooks/useAuth";
 import { useFx } from "../../../hooks/useFx";
 import { fxApi } from "../../../services/fxApi";
@@ -17,6 +18,7 @@ export function GeneralTab() {
   const { display, setDisplay, settings } = useFx();
   const qc = useQueryClient();
   const isAdmin = user?.role === "admin";
+  const { reduceMotion, setReduceMotion } = useMotionPreference();
 
   const save = useMutation({
     mutationFn: (data: { rateType?: FxRateType; side?: FxSide; display?: FxDisplay }) =>
@@ -40,6 +42,18 @@ export function GeneralTab() {
             <p className="mb-1 text-sm font-medium">{t("settings.language")}</p>
             <LanguageSelector />
           </div>
+          <label className="flex items-start gap-2 text-sm">
+            <input
+              type="checkbox"
+              checked={reduceMotion}
+              onChange={(e) => setReduceMotion(e.target.checked)}
+              className="mt-1"
+            />
+            <span>
+              <span className="block font-medium">{t("settings.reduceMotion")}</span>
+              <span className="text-content-muted">{t("settings.reduceMotionHint")}</span>
+            </span>
+          </label>
         </CardContent>
       </Card>
 

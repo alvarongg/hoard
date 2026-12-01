@@ -1,3 +1,6 @@
+import { motion } from "framer-motion";
+import { HOVER_LIFT_PX, SPRING } from "../../lib/motion";
+
 interface CardProps {
   children: React.ReactNode;
   title?: string;
@@ -8,7 +11,9 @@ export function Card({ children, title, className = "" }: CardProps) {
   const titleId = title ? `card-${title.toLowerCase().replace(/\s+/g, "-")}` : undefined;
 
   return (
-    <article
+    <motion.article
+      whileHover={{ y: HOVER_LIFT_PX }}
+      transition={SPRING}
       aria-labelledby={titleId}
       className={`rounded-lg border border-gray-200 bg-white p-4 shadow-sm ${className}`}
     >
@@ -18,6 +23,6 @@ export function Card({ children, title, className = "" }: CardProps) {
         </h3>
       )}
       {children}
-    </article>
+    </motion.article>
   );
 }

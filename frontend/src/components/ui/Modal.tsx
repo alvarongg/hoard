@@ -1,5 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
+import { scaleIn } from "../../lib/motion";
 
 interface ModalProps {
   isOpen: boolean;
@@ -72,7 +74,7 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
       onCancel={handleCancel}
       onClose={onClose}
     >
-      <div className="min-w-80 p-6">
+      <motion.div className="min-w-80 p-6" variants={scaleIn} initial="hidden" animate="visible">
         <div className="mb-4 flex items-center justify-between">
           <h2 id={titleId} className="text-lg font-semibold">
             {title}
@@ -86,7 +88,7 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
           </button>
         </div>
         {children}
-      </div>
+      </motion.div>
     </dialog>
   );
 }

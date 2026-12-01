@@ -767,7 +767,9 @@
       "data": "Daten",
       "extension": "Erweiterung",
       "fx": "Wechselkurs"
-    }
+    },
+    "reduceMotion": "Animationen reduzieren",
+    "reduceMotionHint": "Schaltet die meisten Animationen ab. Berücksichtigt auch die Systemeinstellung."
   },
   "catalogLibrary": {
     "title": "Offizielle Kataloge",

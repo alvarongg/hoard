@@ -767,7 +767,9 @@
       "data": "Data",
       "extension": "Extension",
       "fx": "Exchange rate"
-    }
+    },
+    "reduceMotion": "Reduce animations",
+    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting."
   },
   "catalogLibrary": {
     "title": "Official catalogs",

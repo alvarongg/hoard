@@ -43,6 +43,7 @@ import { RequireAuth } from "./components/auth/RequireAuth";
 import { AuthProvider } from "./hooks/useAuth";
 import { FxProvider } from "./hooks/useFx";
 import { HeroUIProvider } from "@heroui/react";
+import { MotionProvider } from "./components/motion";
 
 const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -147,6 +148,7 @@ export function App() {
       client={queryClient}
       persistOptions={{ persister, maxAge: CACHE_MAX_AGE_MS }}
     >
+      <MotionProvider>
       <HeroUIProvider>
         <AuthProvider>
           <FxProvider>
@@ -156,6 +158,7 @@ export function App() {
           </FxProvider>
         </AuthProvider>
       </HeroUIProvider>
+      </MotionProvider>
     </PersistQueryClientProvider>
   );
 }

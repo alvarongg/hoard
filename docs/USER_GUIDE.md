@@ -196,3 +196,7 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
 descargado en Configuración › Datos › Copias.
+
+## Animaciones / Animations
+
+La interfaz usa micro-animaciones (transiciones de página, indicador de navegación, feedback al pulsar botones, tarjetas, modales). Se desactivan automáticamente si tu sistema pide reducir el movimiento (`prefers-reduced-motion`). También puedes desactivarlas en **Ajustes → General → Reducir animaciones**; la preferencia se guarda en este navegador.

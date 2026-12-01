@@ -76,3 +76,30 @@ html {
 html.dark {
   color-scheme: dark;
 }
+
+/* Motion: shimmer skeleton (transform/opacity only) and forced reduce-motion toggle */
+.hoard-skeleton {
+  position: relative;
+  overflow: hidden;
+}
+.hoard-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  animation: hoard-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes hoard-shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+:root[data-reduce-motion] *,
+:root[data-reduce-motion] *::before,
+:root[data-reduce-motion] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
