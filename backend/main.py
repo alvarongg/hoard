@@ -53,6 +53,7 @@ from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.item_copies import router as item_copies_router
 from api.routes.item_relations import relations_router
 from api.routes.loans import router as loans_router
 from api.routes.locations import audits_router as audits_router
@@ -208,6 +209,7 @@ app.include_router(catalog_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collections_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_copies_router, prefix="/api", dependencies=_AUTH)
 app.include_router(item_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(suppliers_router, prefix="/api", dependencies=_AUTH)

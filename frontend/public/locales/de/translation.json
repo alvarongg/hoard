@@ -2159,5 +2159,27 @@
     "choose": "Katalogeintrag",
     "noMatches": "Keine Ergebnisse",
     "submit": "Hinzufügen"
+  },
+  "copies": {
+    "duplicateTitle": "Du besitzt diesen Artikel bereits",
+    "alreadyHere": "Bereits in dieser Sammlung: {{count}}. Das neue Exemplar wird Exemplar Nr. {{next}}.",
+    "alreadyElsewhere": "Auch in anderen Sammlungen: {{count}}. Du kannst es wiederverwenden, statt ein neues anzulegen.",
+    "existingCopy": "In {{where}} ({{condition}})",
+    "useExisting": "Vorhandenes Exemplar verwenden",
+    "orNewCopy": "Oder fahre unten fort, um ein neues, eigenes Exemplar zu erfassen.",
+    "copyN": "Exemplar {{n}}",
+    "countLabel": "Exemplare: {{count}}",
+    "show": "Exemplare anzeigen ({{count}})",
+    "hide": "Exemplare ausblenden",
+    "title": "Exemplare vergleichen ({{count}})",
+    "caption": "Zustand jedes Exemplars und seiner Teile",
+    "attribute": "Merkmal",
+    "current": "dieses",
+    "differs": "Abweichend",
+    "differences": "Zeilen mit Unterschieden: {{count}}",
+    "identical": "Alle Exemplare sind im gleichen Zustand.",
+    "conditionOf": "Zustand von {{copy}}",
+    "partOf": "{{part}} von {{copy}}",
+    "missing": "Fehlt"
   }
 }

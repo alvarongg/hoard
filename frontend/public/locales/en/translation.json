@@ -2159,5 +2159,27 @@
     "choose": "Catalog item",
     "noMatches": "No results",
     "submit": "Add"
+  },
+  "copies": {
+    "duplicateTitle": "You already own this item",
+    "alreadyHere": "Already in this collection: {{count}}. A new copy will be copy #{{next}}.",
+    "alreadyElsewhere": "Also in other collections: {{count}}. You can reuse it instead of creating a new one.",
+    "existingCopy": "In {{where}} ({{condition}})",
+    "useExisting": "Use the existing copy",
+    "orNewCopy": "Or keep going below to register a new, separate copy.",
+    "copyN": "Copy {{n}}",
+    "countLabel": "Copies: {{count}}",
+    "show": "Show copies ({{count}})",
+    "hide": "Hide copies",
+    "title": "Compare copies ({{count}})",
+    "caption": "Condition of each copy and of each of its parts",
+    "attribute": "Attribute",
+    "current": "this one",
+    "differs": "Differs",
+    "differences": "Rows with differences: {{count}}",
+    "identical": "All copies are in the same state.",
+    "conditionOf": "Condition of {{copy}}",
+    "partOf": "{{part}} of {{copy}}",
+    "missing": "Missing"
   }
 }

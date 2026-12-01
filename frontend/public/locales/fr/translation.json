@@ -2159,5 +2159,27 @@
     "choose": "Élément du catalogue",
     "noMatches": "Aucun résultat",
     "submit": "Ajouter"
+  },
+  "copies": {
+    "duplicateTitle": "Vous possédez déjà cet objet",
+    "alreadyHere": "Déjà dans cette collection : {{count}}. La nouvelle sera l'exemplaire n° {{next}}.",
+    "alreadyElsewhere": "Aussi dans d'autres collections : {{count}}. Vous pouvez le réutiliser au lieu d'en créer un nouveau.",
+    "existingCopy": "Dans {{where}} ({{condition}})",
+    "useExisting": "Utiliser l'exemplaire existant",
+    "orNewCopy": "Ou continuez ci-dessous pour enregistrer un nouvel exemplaire distinct.",
+    "copyN": "Exemplaire {{n}}",
+    "countLabel": "Exemplaires : {{count}}",
+    "show": "Voir les exemplaires ({{count}})",
+    "hide": "Masquer les exemplaires",
+    "title": "Comparer les exemplaires ({{count}})",
+    "caption": "État de chaque exemplaire et de chacune de ses parties",
+    "attribute": "Attribut",
+    "current": "celui-ci",
+    "differs": "Diffère",
+    "differences": "Lignes avec différences : {{count}}",
+    "identical": "Tous les exemplaires sont dans le même état.",
+    "conditionOf": "État de {{copy}}",
+    "partOf": "{{part}} de {{copy}}",
+    "missing": "Manquant"
   }
 }
