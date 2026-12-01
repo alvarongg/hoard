@@ -41,3 +41,9 @@ class ToolUnavailableError(DomainError):
     """Raised when a required external tool (e.g. pg_dump) is missing."""
 
     pass
+
+
+class RestoreFailedError(DomainError):
+    """Raised when pg_restore reports errors while restoring a backup."""
+
+    pass

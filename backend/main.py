@@ -66,6 +66,7 @@ from core.exception_handlers import (
     duplicate_handler,
     file_validation_handler,
     not_found_handler,
+    restore_failed_handler,
     service_unavailable_handler,
     validation_handler,
 )
@@ -73,6 +74,7 @@ from core.exceptions import (
     DuplicateError,
     FileValidationError,
     NotFoundError,
+    RestoreFailedError,
     ToolUnavailableError,
     ValidationError,
 )
@@ -165,6 +167,7 @@ app.add_exception_handler(DuplicateError, duplicate_handler)
 app.add_exception_handler(ValidationError, validation_handler)
 app.add_exception_handler(FileValidationError, file_validation_handler)
 app.add_exception_handler(ToolUnavailableError, service_unavailable_handler)
+app.add_exception_handler(RestoreFailedError, restore_failed_handler)
 
 
 # Register routers

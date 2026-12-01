@@ -7,6 +7,7 @@ from core.exceptions import (
     DuplicateError,
     FileValidationError,
     NotFoundError,
+    RestoreFailedError,
     ToolUnavailableError,
     ValidationError,
 )
@@ -39,3 +40,10 @@ async def service_unavailable_handler(
 ) -> JSONResponse:
     """Map ToolUnavailableError to 503."""
     return JSONResponse(status_code=503, content={"detail": exc.message})
+
+
+async def restore_failed_handler(
+    request: Request, exc: RestoreFailedError
+) -> JSONResponse:
+    """Map RestoreFailedError to 500 with pg_restore's error lines."""
+    return JSONResponse(status_code=500, content={"detail": exc.message})

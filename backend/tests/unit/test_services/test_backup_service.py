@@ -19,7 +19,12 @@ from sqlalchemy.ext.asyncio import (
 
 from api.schemas.backup import BackupConfigUpdate
 from api.services.backup_service import SCHEMA_VERSION, BackupService
-from core.exceptions import NotFoundError, ToolUnavailableError, ValidationError
+from core.exceptions import (
+    NotFoundError,
+    RestoreFailedError,
+    ToolUnavailableError,
+    ValidationError,
+)
 
 
 @pytest.fixture()
@@ -167,6 +172,79 @@ async def test_restore_invalid_archive_raises(service, backup_dir):
         service.restore(name)
 
 
+_TIMEOUT_STDERR = (
+    "pg_restore: error: could not execute query: ERROR:  unrecognized "
+    'configuration parameter "transaction_timeout"\n'
+    "Command was: SET transaction_timeout = 0;\n"
+    "pg_restore: warning: errors ignored on restore: 1\n"
+)
+
+
+def _valid_archive(backup_dir: str) -> str:
+    dump = b"DATA"
+    return _write_archive(
+        Path(backup_dir),
+        dump=dump,
+        manifest={
+            "schema_version": SCHEMA_VERSION,
+            "database_sha256": hashlib.sha256(dump).hexdigest(),
+        },
+    )
+
+
+def _mock_pg_restore(monkeypatch, returncode: int, stderr: str):
+    calls = []
+    monkeypatch.setattr(
+        "api.services.backup_service.shutil.which", lambda name: "/usr/bin/x"
+    )
+
+    def fake_run(cmd, **kwargs):
+        calls.append(cmd)
+
+        class R:
+            pass
+
+        r = R()
+        r.returncode = returncode
+        r.stderr = stderr
+        return r
+
+    monkeypatch.setattr("api.services.backup_service.subprocess.run", fake_run)
+    return calls
+
+
+@pytest.mark.parametrize(
+    ("returncode", "stderr"),
+    [(0, ""), (1, _TIMEOUT_STDERR)],
+    ids=["clean", "newer-pg_dump-setting"],
+)
+async def test_restore_succeeds(service, backup_dir, monkeypatch, returncode, stderr):
+    name = _valid_archive(backup_dir)
+    calls = _mock_pg_restore(monkeypatch, returncode, stderr)
+    result = service.restore(name)
+    assert result.restored is True
+    assert calls[0][0] == "pg_restore"
+    assert "postgresql://x/y" in calls[0]
+
+
+async def test_restore_real_error_raises(service, backup_dir, monkeypatch):
+    name = _valid_archive(backup_dir)
+    stderr = _TIMEOUT_STDERR + (
+        'pg_restore: error: could not execute query: ERROR:  relation "x" '
+        "does not exist\n"
+    )
+    _mock_pg_restore(monkeypatch, 1, stderr)
+    with pytest.raises(RestoreFailedError, match='relation "x"'):
+        service.restore(name)
+
+
+async def test_restore_fatal_exit_raises(service, backup_dir, monkeypatch):
+    name = _valid_archive(backup_dir)
+    _mock_pg_restore(monkeypatch, 2, "connection refused")
+    with pytest.raises(RestoreFailedError, match="connection refused"):
+        service.restore(name)
+
+
 # ---------------------------------------------------------------------------
 # config
 # ---------------------------------------------------------------------------
@@ -209,3 +287,12 @@ async def test_retention_keeps_min_n_created(service, monkeypatch, backup_dir):
 async def test_get_unknown_raises(service):
     with pytest.raises(NotFoundError):
         service.get_path("hoard-backup-does-not-exist.tar.gz")
+
+
+def test_libpq_url_drops_the_sqlalchemy_driver() -> None:
+    from api.services.backup_service import libpq_url
+
+    assert libpq_url("postgresql+asyncpg://u:p@db:5432/hoard") == "postgresql://u:p@db:5432/hoard"
+    assert libpq_url("postgresql://u:p@db/hoard") == "postgresql://u:p@db/hoard"
+    assert libpq_url("postgres+psycopg://u@h/d") == "postgresql://u@h/d"
+    assert libpq_url("sqlite+aiosqlite:///:memory:") == "sqlite+aiosqlite:///:memory:"

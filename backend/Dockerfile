@@ -16,7 +16,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Create upload directory
-RUN mkdir -p /app/uploads
+RUN mkdir -p /app/uploads /app/backups
 
 # Make entrypoint executable
 RUN chmod +x entrypoint.sh

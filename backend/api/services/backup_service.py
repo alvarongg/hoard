@@ -22,10 +22,58 @@ from api.schemas.backup import (
     BackupInfo,
     RestoreResult,
 )
-from core.exceptions import NotFoundError, ToolUnavailableError, ValidationError
+from core.exceptions import (
+    NotFoundError,
+    RestoreFailedError,
+    ToolUnavailableError,
+    ValidationError,
+)
 
 SCHEMA_VERSION = "1.0"
 CONFIG_KEY = "backups.config"
+
+
+def libpq_url(database_url: str) -> str:
+    """SQLAlchemy URL -> libpq URL for pg_dump/pg_restore.
+
+    ``postgresql+asyncpg://u:p@h/db`` is not understood by the PostgreSQL client
+    tools; they need ``postgresql://u:p@h/db``.
+    """
+    scheme, sep, rest = database_url.partition("://")
+    if not sep:
+        return database_url
+    base = scheme.split("+", 1)[0]
+    if base in ("postgres", "postgresql"):
+        return f"postgresql://{rest}"
+    return database_url
+
+
+# Settings that a newer pg_dump writes into the dump but an older server does
+# not know (e.g. pg_dump 17 emits ``SET transaction_timeout = 0``, which a
+# PostgreSQL 14 server rejects). Failing to set them is harmless.
+_IGNORABLE_RESTORE_ERRORS = ("transaction_timeout",)
+
+
+def restore_errors(returncode: int, stderr: str) -> list[str]:
+    """Return pg_restore's real errors; empty when the restore succeeded.
+
+    pg_restore exits 1 if any statement failed. Errors that only concern
+    settings unknown to an older server are ignored; anything else counts.
+    """
+    if returncode == 0:
+        return []
+    errors = [
+        line.strip()
+        for line in stderr.splitlines()
+        if "error:" in line.lower()
+    ]
+    real = [
+        e for e in errors
+        if not any(key in e for key in _IGNORABLE_RESTORE_ERRORS)
+    ]
+    if returncode == 1 and errors and not real:
+        return []
+    return real or [stderr.strip()[-500:] or f"exit code {returncode}"]
 
 
 class BackupService:
@@ -34,7 +82,7 @@ class BackupService:
     def __init__(self, db: AsyncSession, backup_dir: str, database_url: str) -> None:
         self._db = db
         self._dir = Path(backup_dir)
-        self._database_url = database_url
+        self._database_url = libpq_url(database_url)
 
     # ------------------------------------------------------------------
     # Create
@@ -189,11 +237,17 @@ class BackupService:
             with tarfile.open(path, "r:gz") as tar:
                 tar.extract("database.dump", tmp)  # noqa: S202 (verified above)
             dump = os.path.join(tmp, "database.dump")
-            subprocess.run(
+            proc = subprocess.run(
                 ["pg_restore", "--clean", "--if-exists", "-d",
                  self._database_url, dump],
-                check=True,
+                check=False,
                 capture_output=True,
+                text=True,
+            )
+        errors = restore_errors(proc.returncode, proc.stderr or "")
+        if errors:
+            raise RestoreFailedError(
+                "pg_restore failed: " + " | ".join(errors[:5])
             )
         return RestoreResult(restored=True, filename=backup_id)
 
