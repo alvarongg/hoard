@@ -189,8 +189,8 @@ test('admin adds "Garantía" to the item, then adds it choosing each part with i
   await page.goto(`/collections/${collectionId}`);
   await page.getByRole('button', { name: /add item|agregar/i }).click();
   const dialog = page.getByRole('dialog');
-  await dialog.getByRole('searchbox').or(dialog.getByRole('textbox').first()).first().fill(title);
-  await dialog.getByRole('button', { name: /^(pick|elegir) /i }).first().click();
+  await dialog.getByPlaceholder(/search|buscar/i).first().fill(title);
+  await dialog.getByRole('button', { name: new RegExp(`^(pick|elegir) .*${title}`, 'i') }).click();
 
   await dialog.getByTestId('parts-picker').locator('summary').click();
   await expect(dialog.getByTestId('parts-picker')).toHaveAttribute('open', '');
