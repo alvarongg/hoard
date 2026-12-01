@@ -67,6 +67,15 @@ Un **catálogo** describe productos (no tu copia): juegos por plataforma, consol
 
 Una **colección** agrupa tus ejemplares. Tipos: *Categoría única* (restringida a una subcategoría, por ejemplo "Juegos de N64"), *Multi categoría* (temática, por ejemplo "Todo de Zelda") y *Mixta* (sin restricciones). Pueden tener una meta de cantidad de ítems (`goal`), que alimenta el avance del dashboard.
 
+### Varias subcategorías en una colección de categoría única
+
+Una colección de *Categoría única* puede tener **varias subcategorías de la misma categoría**, por ejemplo "Famicom" y "Famicom Disk System", o "Nintendo Switch 1" y "Nintendo Switch 2". Al crearla, elegí la categoría y marcá las subcategorías (casillas). No se pueden mezclar subcategorías de categorías distintas, y solo se pueden agregar ítems de alguna de las subcategorías elegidas.
+
+- **Catálogos automáticos.** Al elegir subcategorías, los catálogos activos que existan para ellas se vinculan solos a la colección. El formulario muestra cuáles se van a asignar.
+- **Editar después.** En la tarjeta de la colección, el botón *Subcategorías* abre el editor. Al agregar subcategorías se vinculan los catálogos nuevos (sin duplicar los ya vinculados). Debajo del editor podés quitar o agregar catálogos a mano.
+- **Quitar una subcategoría** no borra ítems: los ya cargados siguen en la colección y el editor avisa cuántos quedaron fuera. Los catálogos ya vinculados tampoco se desvinculan solos.
+- Las colecciones existentes conservan su subcategoría actual (se migra automáticamente).
+
 ### Alta de un ejemplar
 
 Desde la colección → **Agregar ítem** se busca en los catálogos asociados a la colección y se elige la edición exacta. Dos modos:

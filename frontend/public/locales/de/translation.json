@@ -95,7 +95,13 @@
       "subCategory": "Unterkategorie",
       "subCategoryRequired": "Unterkategorie ist für Einzelkategorie-Sammlungen erforderlich",
       "mainCategory": "Hauptkategorie",
-      "selectMainCategory": "Hauptkategorie auswählen"
+      "selectMainCategory": "Hauptkategorie auswählen",
+      "subCategories": "Unterkategorien",
+      "subCategoriesHint": "Du kannst mehrere derselben Kategorie wählen, zum Beispiel Famicom und Famicom Disk System.",
+      "autoCatalogsTitle": "Kataloge, die automatisch zugewiesen werden",
+      "autoCatalogsNone": "Für diese Unterkategorien gibt es noch keine Kataloge.",
+      "removeSubCategoryWarning_one": "Du entfernst {{count}} Unterkategorie. Bereits hinzugefügte Einträge bleiben erhalten.",
+      "removeSubCategoryWarning_other": "Du entfernst {{count}} Unterkategorien. Bereits hinzugefügte Einträge bleiben erhalten."
     },
     "stats": {
       "title": "Sammlungsstatistiken",
@@ -130,7 +136,13 @@
     "announceCreated": "{{name}} erstellt",
     "announceCreateError": "Erstellen fehlgeschlagen",
     "announceDeleted": "Gelöscht",
-    "announceDeleteError": "Löschen fehlgeschlagen"
+    "announceDeleteError": "Löschen fehlgeschlagen",
+    "manageSubCategories": "Unterkategorien",
+    "manageSubCategoriesLabel": "Unterkategorien und Kataloge von {{name}} verwalten",
+    "manageSubCategoriesTitle": "Unterkategorien und Kataloge: {{name}}",
+    "announceSubCategoriesSaved": "Unterkategorien gespeichert. Zugewiesene Kataloge: {{catalogs}}. Behaltene Einträge außerhalb der Unterkategorien: {{items}}.",
+    "announceSubCategoriesError": "Die Unterkategorien konnten nicht gespeichert werden",
+    "subCategoriesSavedSummary": "Gespeichert. Automatisch zugewiesene Kataloge: {{catalogs}}. Einträge, die in der Sammlung bleiben, obwohl ihre Unterkategorie entfernt wurde: {{items}}."
   },
   "catalogs": {
     "title": "Kataloge",

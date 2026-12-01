@@ -95,7 +95,13 @@
       "subCategory": "Subcategoria",
       "subCategoryRequired": "A subcategoria é obrigatória para coleções de categoria única",
       "mainCategory": "Categoria Principal",
-      "selectMainCategory": "Selecione a categoria principal"
+      "selectMainCategory": "Selecione a categoria principal",
+      "subCategories": "Subcategorias",
+      "subCategoriesHint": "Você pode escolher várias da mesma categoria, por exemplo Famicom e Famicom Disk System.",
+      "autoCatalogsTitle": "Catálogos que serão atribuídos automaticamente",
+      "autoCatalogsNone": "Ainda não há catálogos para estas subcategorias.",
+      "removeSubCategoryWarning_one": "Você vai remover {{count}} subcategoria. Os itens já cadastrados são mantidos.",
+      "removeSubCategoryWarning_other": "Você vai remover {{count}} subcategorias. Os itens já cadastrados são mantidos."
     },
     "stats": {
       "title": "Estatísticas da Coleção",
@@ -130,7 +136,13 @@
     "announceCreated": "{{name}} criado",
     "announceCreateError": "Falha ao criar",
     "announceDeleted": "Excluído",
-    "announceDeleteError": "Falha ao excluir"
+    "announceDeleteError": "Falha ao excluir",
+    "manageSubCategories": "Subcategorias",
+    "manageSubCategoriesLabel": "Gerenciar subcategorias e catálogos de {{name}}",
+    "manageSubCategoriesTitle": "Subcategorias e catálogos: {{name}}",
+    "announceSubCategoriesSaved": "Subcategorias salvas. Catálogos atribuídos: {{catalogs}}. Itens mantidos fora das subcategorias: {{items}}.",
+    "announceSubCategoriesError": "Não foi possível salvar as subcategorias",
+    "subCategoriesSavedSummary": "Salvo. Catálogos atribuídos automaticamente: {{catalogs}}. Itens que continuam na coleção embora a subcategoria tenha sido removida: {{items}}."
   },
   "catalogs": {
     "title": "Catálogos",

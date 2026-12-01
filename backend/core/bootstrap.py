@@ -102,6 +102,15 @@ BACKFILLS: tuple[str, ...] = (
     "WHERE m.collection_id = ci.collection_id AND m.collection_item_id = ci.id)",
 )
 
+#: Every single_category collection links its legacy sub-category (W3-B).
+SUB_CATEGORY_BACKFILL: str = (
+    "INSERT INTO collection_sub_categories (collection_id, sub_category_id) "
+    "SELECT c.id, c.restricted_to_sub_category_id FROM collections c "
+    "WHERE c.restricted_to_sub_category_id IS NOT NULL "
+    "AND NOT EXISTS (SELECT 1 FROM collection_sub_categories s "
+    "WHERE s.collection_id = c.id AND s.sub_category_id = c.restricted_to_sub_category_id)"
+)
+
 #: Indexes that back the faceted catalog search (PostgreSQL only; ``IF NOT EXISTS``).
 PG_INDEXES: tuple[str, ...] = (
     "CREATE INDEX IF NOT EXISTS ix_catalogs_kind ON catalogs (kind)",
@@ -161,6 +170,8 @@ def _add_missing_columns(sync_conn: Connection) -> None:
     if insp.has_table("collection_items") and insp.has_table("collection_item_memberships"):
         for stmt in BACKFILLS:
             sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})
+    if insp.has_table("collections") and insp.has_table("collection_sub_categories"):
+        sync_conn.execute(text(SUB_CATEGORY_BACKFILL))
 
 
 async def ensure_schema(engine: AsyncEngine) -> None:
