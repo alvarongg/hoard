@@ -350,3 +350,12 @@ Por API: `GET /api/reports/insurance?collection_id=…&format=pdf|html&currency=
 **Un precio por día.** Cada watch guarda una entrada por día (día calendario en la zona `PRICE_TIMEZONE`, por defecto `America/Argentina/Buenos_Aires`), aunque el precio no cambie: «Primera lectura», «Cambió» o «Sin cambio». Los días en que no hubo lectura quedan como «Sin lectura» o «Error», sin precio (no se inventan valores). Se ve en «Mostrar historial › Precio diario».
 
 **Gráfico.** Ya no se corta el eje izquierdo; al pasar el mouse sobre un punto (o con los botones «Punto anterior / siguiente» por teclado) aparece el valor, fecha, moneda, condición (loose/cib/new…) y fuente.
+
+## Variantes por región e idioma en el catálogo
+
+Cuando una misma edición (mismo título, plataforma, revisión y edición limitada) solo cambia de región o idioma (NA / PAL / JP, listas de idiomas), la búsqueda del catálogo la muestra **una sola vez** con chips de regiones («NA · PAL · JP»). Ediciones distintas (Rev 1, Taikenban, Limited Edition, versiones v1.01, otras plataformas o remakes con otro título) **no** se agrupan.
+
+- **Ficha:** la sección «Variantes por región e idioma» enlaza a cada variante, que sigue siendo un ítem propio (portada, código de barras, SKU, precio y PriceCharting propios), y compara los campos que difieren. Para la colección o la wishlist se elige la variante concreta; el aviso de duplicado y las copias ×N siguen contando por variante exacta.
+- **Filtros:** si filtrás por región (por ejemplo JP), el grupo aparece representado por su variante JP. Los conteos de las facetas cuentan grupos.
+- **Ajustes › General › Variantes en la búsqueda:** activar o desactivar la agrupación (activa por defecto) y elegir región e idioma preferidos para la variante que representa cada grupo. Se guardan en este navegador.
+- **Datos:** la clave de agrupación (`variant_key`) se calcula al importar o editar un ítem y se rellena sola al arrancar para los ítems existentes.
