@@ -16,6 +16,14 @@ export interface Collection {
   theme: string | null;
   themeDescription: string | null;
   restrictedToSubCategoryId: string | null;
+  /** All sub-categories of a single_category collection. */
+  subCategoryIds?: string[];
+  /** Category shared by those sub-categories. */
+  mainCategoryId?: string | null;
+  /** Catalogs linked automatically by the last create/update. */
+  autoAssignedCatalogIds?: string[];
+  /** Items kept although their sub-category was removed (last update). */
+  orphanedItemCount?: number;
   goalDescription: string | null;
   goalItemsCount: number | null;
   displayOrder: DisplayOrder;
@@ -31,6 +39,7 @@ export interface CollectionCreate {
   collectionType: CollectionType;
   theme?: string;
   restrictedToSubCategoryId?: string;
+  subCategoryIds?: string[];
   goalDescription?: string;
   goalItemsCount?: number;
   displayOrder?: DisplayOrder;
@@ -46,6 +55,7 @@ export interface CollectionUpdate {
   displayOrder?: DisplayOrder;
   isPublic?: boolean;
   isActive?: boolean;
+  subCategoryIds?: string[];
 }
 
 /**

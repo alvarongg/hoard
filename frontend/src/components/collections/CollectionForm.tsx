@@ -4,17 +4,24 @@ import type { CollectionType } from "../../types/collection";
 import type { MainCategory, SubCategory } from "../../types/category";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
+import type { Catalog } from "../../types/catalog";
+import { SubCategoryCheckboxGroup } from "./SubCategoryCheckboxGroup";
+import { AutoCatalogsPreview } from "./AutoCatalogsPreview";
 import { Button } from "../ui/Button";
 
 interface CollectionFormData {
   name: string;
   description: string;
   collectionType: CollectionType;
+  /** First selected sub-category (legacy single-value field). */
   restrictedToSubCategoryId: string;
+  subCategoryIds: string[];
 }
 
 interface CollectionFormProps {
   initialData?: Partial<CollectionFormData>;
+  /** Catalogs known to the app; used to preview which ones get linked automatically. */
+  catalogs?: Catalog[];
   mainCategories: MainCategory[];
   subCategories: SubCategory[];
   onMainCategoryChange: (mainCategoryId: string) => void;
@@ -31,6 +38,7 @@ const COLLECTION_TYPE_OPTIONS: CollectionType[] = [
 
 export function CollectionForm({
   initialData,
+  catalogs = [],
   mainCategories,
   subCategories,
   onMainCategoryChange,
@@ -48,13 +56,16 @@ export function CollectionForm({
     initialData?.collectionType ?? "single_category",
   );
   const [mainCategoryId, setMainCategoryId] = useState("");
-  const [subCategoryId, setSubCategoryId] = useState(
-    initialData?.restrictedToSubCategoryId ?? "",
+  const [subCategoryIds, setSubCategoryIds] = useState<string[]>(
+    initialData?.subCategoryIds ??
+      (initialData?.restrictedToSubCategoryId
+        ? [initialData.restrictedToSubCategoryId]
+        : []),
   );
   const [errors, setErrors] = useState<Record<string, string>>({});
 
   useEffect(() => {
-    setSubCategoryId("");
+    setSubCategoryIds([]);
   }, [mainCategoryId]);
 
   function handleMainCategoryChange(id: string) {
@@ -69,7 +80,7 @@ export function CollectionForm({
       newErrors.name = t("collections.form.nameRequired");
     }
 
-    if (collectionType === "single_category" && !subCategoryId) {
+    if (collectionType === "single_category" && subCategoryIds.length === 0) {
       newErrors.subCategory = t("collections.form.subCategoryRequired");
     }
 
@@ -85,7 +96,8 @@ export function CollectionForm({
       name: name.trim(),
       description: description.trim(),
       collectionType,
-      restrictedToSubCategoryId: subCategoryId,
+      restrictedToSubCategoryId: subCategoryIds[0] ?? "",
+      subCategoryIds,
     });
   }
 
@@ -97,11 +109,6 @@ export function CollectionForm({
   const mainCategoryOptions = mainCategories.map((mc) => ({
     value: mc.id,
     label: mc.name,
-  }));
-
-  const subCategoryOptions = subCategories.map((sc) => ({
-    value: sc.id,
-    label: sc.name,
   }));
 
   const showCategorySelectors = collectionType === "single_category";
@@ -142,14 +149,17 @@ export function CollectionForm({
             error={errors.mainCategory}
           />
 
-          <Select
-            label={t("collections.form.subCategory")}
-            options={subCategoryOptions}
-            value={subCategoryId}
-            onChange={(e) => setSubCategoryId(e.target.value)}
-            placeholder={t("collections.form.selectSubCategory")}
+          <SubCategoryCheckboxGroup
+            options={subCategories}
+            selectedIds={subCategoryIds}
+            onChange={setSubCategoryIds}
             error={errors.subCategory}
             disabled={!mainCategoryId}
+          />
+
+          <AutoCatalogsPreview
+            catalogs={catalogs}
+            selectedSubCategoryIds={subCategoryIds}
           />
         </>
       )}

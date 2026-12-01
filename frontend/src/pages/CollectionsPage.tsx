@@ -8,12 +8,19 @@ import { CollectionForm } from "../components/collections/CollectionForm";
 import { Button } from "../components/ui/Button";
 import { Modal } from "../components/ui/Modal";
 import { useAnnouncement } from "../hooks/useAnnouncement";
+import { useCatalogs } from "../hooks/useCatalogs";
+import { CollectionSubCategoriesEditor } from "../components/collections/CollectionSubCategoriesEditor";
+import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
 
 export function CollectionsPage() {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const announce = useAnnouncement();
-  const { data, isLoading, error, create, remove } = useCollections();
+  const { data, isLoading, error, create, update, remove } = useCollections();
+  const catalogs = useCatalogs();
+  const [managedId, setManagedId] = useState<string | null>(null);
+  const managed = data?.find((collection) => collection.id === managedId);
+  const managedSubCategories = useSubCategories(managed?.mainCategoryId ?? "");
   const [showCreateModal, setShowCreateModal] = useState(false);
   const [selectedMainCategoryId, setSelectedMainCategoryId] = useState("");
   const mainCategories = useMainCategories();
@@ -40,13 +47,21 @@ export function CollectionsPage() {
   );
 
   const handleCreate = useCallback(
-    (formData: { name: string; description: string; collectionType: string; restrictedToSubCategoryId: string }) => {
+    (formData: {
+      name: string;
+      description: string;
+      collectionType: string;
+      restrictedToSubCategoryId: string;
+      subCategoryIds: string[];
+    }) => {
       create.mutate(
         {
           name: formData.name,
           description: formData.description || undefined,
           collectionType: formData.collectionType as "single_category" | "multi_category" | "mixed",
           restrictedToSubCategoryId: formData.restrictedToSubCategoryId || undefined,
+          subCategoryIds:
+            formData.subCategoryIds.length > 0 ? formData.subCategoryIds : undefined,
         },
         { onSuccess: () => {
           setShowCreateModal(false);
@@ -59,6 +74,28 @@ export function CollectionsPage() {
       );
     },
     [create, t, announce],
+  );
+
+  const handleSaveSubCategories = useCallback(
+    (subCategoryIds: string[]) => {
+      if (!managed) return;
+      update.mutate(
+        { id: managed.id, data: { subCategoryIds } },
+        {
+          onSuccess: (saved) => {
+            announce(
+              t("collections.announceSubCategoriesSaved", {
+                catalogs: saved.autoAssignedCatalogIds?.length ?? 0,
+                items: saved.orphanedItemCount ?? 0,
+              }),
+            );
+          },
+          onError: () =>
+            announce(t("collections.announceSubCategoriesError"), "assertive"),
+        },
+      );
+    },
+    [managed, update, t, announce],
   );
 
   function handleCloseModal() {
@@ -88,6 +125,7 @@ export function CollectionsPage() {
           error={error}
           onEdit={handleEdit}
           onDelete={handleDelete}
+          onManageSubCategories={setManagedId}
         />
       </section>
 
@@ -97,6 +135,7 @@ export function CollectionsPage() {
         title={t("collections.create")}
       >
         <CollectionForm
+          catalogs={catalogs.data ?? []}
           mainCategories={mainCategories.data ?? []}
           subCategories={subCategories.data ?? []}
           onMainCategoryChange={setSelectedMainCategoryId}
@@ -104,6 +143,36 @@ export function CollectionsPage() {
           onCancel={handleCloseModal}
           isLoading={create.isPending}
         />
+      </Modal>
+
+      <Modal
+        isOpen={managed !== undefined}
+        onClose={() => setManagedId(null)}
+        title={t("collections.manageSubCategoriesTitle", { name: managed?.name ?? "" })}
+      >
+        {managed && (
+          <div className="space-y-4">
+            <CollectionSubCategoriesEditor
+              key={(managed.subCategoryIds ?? []).join(",")}
+              currentIds={managed.subCategoryIds ?? []}
+              subCategories={managedSubCategories.data ?? []}
+              catalogs={catalogs.data ?? []}
+              onSave={handleSaveSubCategories}
+              onCancel={() => setManagedId(null)}
+              isSaving={update.isPending}
+              error={update.isError ? t("collections.announceSubCategoriesError") : undefined}
+            />
+            {update.data && update.data.id === managed.id && (
+              <p role="status" className="text-sm text-gray-700">
+                {t("collections.subCategoriesSavedSummary", {
+                  catalogs: update.data.autoAssignedCatalogIds?.length ?? 0,
+                  items: update.data.orphanedItemCount ?? 0,
+                })}
+              </p>
+            )}
+            <CollectionCatalogsSection collectionId={managed.id} />
+          </div>
+        )}
       </Modal>
     </main>
   );
