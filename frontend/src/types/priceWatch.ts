@@ -17,6 +17,35 @@ export interface PriceWatch {
   createdAt: string;
   itemTitle: string | null;
   due: boolean;
+  /** paused | pending (never read) | error | due | ok */
+  scanState: ScanState;
+  nextCheckAt: string | null;
+  checkRequestedAt: string | null;
+  source: string | null;
+}
+
+export type ScanState = "paused" | "pending" | "error" | "due" | "ok";
+
+export interface ExtensionStatus {
+  lastSeenAt: string | null;
+  /** Minutes since the extension last called the API (computed by the server). */
+  ageMinutes: number | null;
+  cycleMinutes: number;
+}
+
+export type DailyStatus = "first" | "changed" | "unchanged" | "no_reading" | "error";
+
+export interface PriceDailyEntry {
+  day: string;
+  status: DailyStatus;
+  price: string | number | null;
+  currency: string | null;
+  priceUsd: string | number | null;
+  priceArs: string | number | null;
+  inStock: boolean | null;
+  readsCount: number;
+  lastReadAt: string | null;
+  error: string | null;
 }
 
 export interface PriceObservation {
@@ -33,6 +62,7 @@ export interface PriceObservation {
   inStock: boolean | null;
   priceUsd: string | number | null;
   priceArs: string | number | null;
+  extraPrices?: Record<string, number | null> | null;
   fxRate: string | number | null;
   fxType: string | null;
 }

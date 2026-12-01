@@ -184,6 +184,7 @@ async def test_watch_exposes_scan_state_and_extension_heartbeat(client: AsyncCli
     await client.get("/api/extension/watches")
     status = (await client.get("/api/price-watches/extension-status")).json()
     assert status["last_seen_at"] is not None and status["cycle_minutes"] == 5
+    assert status["age_minutes"] == 0
     await client.post(
         f"/api/extension/watches/{created['id']}/observations",
         json={"ok": False, "error": "sin permiso para https://x/*"},

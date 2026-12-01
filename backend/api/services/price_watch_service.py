@@ -289,7 +289,14 @@ class PriceWatchService:
     async def extension_status(self) -> dict[str, Any]:
         row = await self._s.get(AppSetting, EXTENSION_SEEN_KEY)
         seen = row.value.get("at") if row and row.value else None
-        return {"last_seen_at": seen, "cycle_minutes": EXTENSION_CYCLE_MINUTES}
+        age = None
+        if seen:
+            age = max(0, int((_now() - datetime.fromisoformat(seen)).total_seconds() // 60))
+        return {
+            "last_seen_at": seen,
+            "age_minutes": age,
+            "cycle_minutes": EXTENSION_CYCLE_MINUTES,
+        }
 
     async def daily(self, watch_id: str, days: int = 365) -> list[PriceDailyEntry]:
         await self.get(watch_id)

@@ -632,7 +632,9 @@
       "investmentVsValue": "Vergleich von Investition und aktuellem Wert",
       "categoryDistribution": "Kumulierter aktueller Wert pro Kategorie",
       "acquisitionTimeline": "Anzahl der pro Zeitraum erworbenen Objekte"
-    }
+    },
+    "prevPoint": "Vorheriger Punkt",
+    "nextPoint": "Nächster Punkt"
   },
   "accessories": {
     "title": "Zubehör",
@@ -1005,6 +1007,45 @@
       "fx_driven_up": "Nur wegen des Dollars gestiegen",
       "fx_driven_down": "Nur wegen des Dollars gesunken",
       "mixed": "Gemischte Bewegung"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "Fällig",
+      "pending": "Erste Prüfung ausstehend",
+      "error": "Fehler",
+      "paused": "Pausiert"
+    },
+    "nextCheck": "Nächste Prüfung: {{when}}",
+    "errorReason": "Letzte Prüfung fehlgeschlagen: {{reason}}",
+    "unknownError": "unbekannter Grund",
+    "extensionSeen": "Erweiterung zuletzt gesehen: {{when}} (vor {{minutes}} Min.).",
+    "extensionStale": "Die Erweiterung hat den Server seit {{minutes}} Min. nicht kontaktiert (zuletzt: {{when}}). Chrome öffnen und das Popup der Erweiterung prüfen (Berechtigungen, Verknüpfung, Pause).",
+    "extensionNever": "Die Erweiterung hat diesen Server noch nie kontaktiert. Installieren und unter Einstellungen > Erweiterung verknüpfen.",
+    "checkRequested": "Prüfung angefordert. Die Erweiterung übernimmt sie innerhalb von {{minutes}} Minuten.",
+    "activity": {
+      "title": "Letzte Aktivität",
+      "read": "Messwert gespeichert",
+      "failed": "Fehlgeschlagen: {{reason}}"
+    },
+    "tooltip": {
+      "original": "Originalpreis",
+      "condition": "Zustand",
+      "source": "Quelle",
+      "currency": "Währung",
+      "previousPage": "Messwert einer früheren Seite"
+    },
+    "daily": {
+      "title": "Tagespreis",
+      "day": "Tag",
+      "price": "Preis",
+      "status": "Status",
+      "statuses": {
+        "first": "Erster Messwert",
+        "changed": "Geändert",
+        "unchanged": "Unverändert",
+        "no_reading": "Kein Messwert",
+        "error": "Fehler"
+      }
     }
   },
   "catalogUx": {
