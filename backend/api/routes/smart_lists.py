@@ -34,7 +34,9 @@ async def list_tags(db: AsyncSession = Depends(get_db)) -> list[TagCount]:
 
 
 @router.get("/smart-lists", response_model=list[SmartListResponse])
-async def list_smart_lists(service: SmartListService = Depends(_service)) -> list[SmartListResponse]:
+async def list_smart_lists(
+    service: SmartListService = Depends(_service),
+) -> list[SmartListResponse]:
     """The current user's smart lists."""
     return await service.list()  # type: ignore[return-value]
 

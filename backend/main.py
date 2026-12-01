@@ -57,8 +57,8 @@ from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
 from api.routes.search import router as search_router
-from api.routes.smart_lists import router as smart_lists_router
 from api.routes.sightings import router as sightings_router
+from api.routes.smart_lists import router as smart_lists_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
