@@ -212,3 +212,23 @@ async def test_extension_token_can_upload_but_only_through_extension_path(
         files={"file": ("a.png", png_bytes((4, 4, 4)), "image/png")},
     )
     assert anon.status_code == 401
+
+
+async def test_image_targets_search_filter_and_pending_count(
+    client: AsyncClient, ids: dict
+) -> None:
+    await _post(client, ids["wl"], png_bytes((8, 8, 8)))
+    found = (await client.get("/api/extension/image-targets?q=zel")).json()
+    assert found == [{"id": ids["wl"], "title": "Zelda II", "pending_images": 1}]
+    assert (await client.get("/api/extension/image-targets?q=mario")).json() == []
+    by_col = (await client.get(f"/api/extension/image-targets?collection_id={ids['col']}")).json()
+    assert [t["id"] for t in by_col] == [ids["wl"]]
+    other = (await client.get(f"/api/extension/image-targets?collection_id={uuid4()}")).json()
+    assert other == []
+
+
+async def test_image_collections_lists_collections_with_open_wishlist(
+    client: AsyncClient, ids: dict
+) -> None:
+    cols = (await client.get("/api/extension/image-collections")).json()
+    assert cols == [{"id": ids["col"], "name": "C"}]

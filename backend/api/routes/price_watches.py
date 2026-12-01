@@ -2,11 +2,10 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, Form, Query, UploadFile, status
+from fastapi import APIRouter, Depends, Query, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import get_current_user
-from api.dependencies import get_contributed_image_service
 from api.models.user import User
 from api.schemas.price_watch import (
     DailyEntryResponse,
@@ -17,7 +16,6 @@ from api.schemas.price_watch import (
     WatchUpdate,
     WishlistCandidate,
 )
-from api.services.contributed_image_service import ContributedImageService
 from api.services.fx_service import FxService
 from api.services.price_watch_service import PriceWatchService
 from core.database import get_async_session
@@ -138,23 +136,3 @@ async def extension_observation(
     watch_id: str, body: ObservationIn, svc: PriceWatchService = Depends(get_service)
 ):
     return await svc.record(watch_id, body)
-
-
-@ext_router.post("/wishlist/{wishlist_item_id}/images", status_code=status.HTTP_201_CREATED)
-async def extension_upload_image(
-    wishlist_item_id: str,
-    file: UploadFile,
-    origin_url: str | None = Form(None, max_length=2000),
-    page_url: str | None = Form(None, max_length=2000),
-    user: User = Depends(get_current_user),
-    svc: ContributedImageService = Depends(get_contributed_image_service),
-) -> dict:
-    """Attach a picture captured in the browser to the wishlist item's catalog item.
-
-    The bytes come from the extension (the backend never fetches ``origin_url``);
-    the image is stored as ``unassigned`` until the user picks its part.
-    """
-    data = await file.read()
-    return await svc.add(
-        wishlist_item_id, data, origin_url=origin_url, page_url=page_url, user_id=user.id
-    )

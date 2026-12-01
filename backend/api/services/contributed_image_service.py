@@ -16,12 +16,13 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from PIL import Image, UnidentifiedImageError
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
 from api.models.catalog import CatalogItem
-from api.models.wishlist import WishlistItem
+from api.models.collection import Collection
+from api.models.wishlist import WishlistItem, WishlistItemCollection
 from api.services.catalog_image_service import (
     CatalogImageService,
     local_url_for,
@@ -30,7 +31,7 @@ from api.services.catalog_image_service import (
 )
 from api.services.catalog_search_service import invalidate_cache
 from core.exceptions import DuplicateError, FileValidationError, NotFoundError
-from core.image_roles import UNASSIGNED_TYPE
+from core.image_roles import UNASSIGNED_TYPE, count_unassigned
 
 #: ``source`` of entries contributed through the extension.
 EXTENSION_SOURCE = "extension"
@@ -88,6 +89,9 @@ def _write(path: Path, data: bytes) -> None:
     tmp.replace(path)
 
 
+_OPEN = (WishlistItem.is_active.is_(True), WishlistItem.is_acquired.is_(False))
+
+
 class ContributedImageService:
     """Attach user-contributed pictures to the catalog item of a wishlist entry."""
 
@@ -107,6 +111,52 @@ class ContributedImageService:
         if row is None or row.catalog_item is None:
             raise NotFoundError(f"Wishlist item '{wishlist_item_id}' not found")
         return row.catalog_item
+
+    async def collections(self) -> list[dict]:
+        """Collections with at least one open wishlist entry."""
+        rows = await self._db.execute(
+            select(Collection.id, Collection.name)
+            .where(
+                Collection.id.in_(
+                    select(WishlistItem.collection_id).where(*_OPEN)
+                ) | Collection.id.in_(
+                    select(WishlistItemCollection.collection_id)
+                    .join(WishlistItem, WishlistItem.id == WishlistItemCollection.wishlist_item_id)
+                    .where(*_OPEN)
+                )
+            )
+            .order_by(Collection.name)
+        )
+        return [{"id": r[0], "name": r[1]} for r in rows.all()]
+
+    async def targets(self, q: str | None, collection_id: str | None, limit: int) -> list[dict]:
+        """Open wishlist items (searchable by title, filterable by collection)."""
+        stmt = (
+            select(WishlistItem)
+            .options(selectinload(WishlistItem.catalog_item))
+            .join(CatalogItem, WishlistItem.catalog_item_id == CatalogItem.id)
+            .where(*_OPEN)
+            .order_by(CatalogItem.title)
+            .limit(limit)
+        )
+        if q:
+            stmt = stmt.where(CatalogItem.title.ilike(f"%{q}%"))
+        if collection_id:
+            linked = select(WishlistItemCollection.wishlist_item_id).where(
+                WishlistItemCollection.collection_id == collection_id
+            )
+            stmt = stmt.where(
+                or_(WishlistItem.collection_id == collection_id, WishlistItem.id.in_(linked))
+            )
+        rows = (await self._db.execute(stmt)).scalars().all()
+        return [
+            {
+                "id": w.id,
+                "title": w.catalog_item.title,
+                "pending_images": count_unassigned(w.catalog_item.images),
+            }
+            for w in rows
+        ]
 
     async def add(
         self,
