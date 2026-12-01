@@ -95,7 +95,7 @@ describe("datos estructurados y señales genéricas", () => {
     const obs = toObservation(makeWatch("w", "tienda.example.com"), r);
     expect(obs.price_text).toBe("USD 12.00");
     expect(obs.structured_price_text).toBeUndefined();
-    expect(obs.stock_text).toBe("Out of stock");
+    expect(obs.stock_text).toBe("text=Agotado");
   });
 
   it("desafío anti-bot: se informa sin intentar resolverlo", async () => {

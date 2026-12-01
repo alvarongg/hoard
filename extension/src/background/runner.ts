@@ -1,5 +1,6 @@
 // Ciclo de revisión con dependencias inyectadas (testeable sin Chrome).
-import type { ApiResult, ObservationBody, PageReading, ReadLogEntry, Watch } from "@/types";
+import { buildStockText } from "@/shared/stockText";
+import type { ApiResult, ObservationBody, PageReading, ReadLogEntry, StockParts, Watch } from "@/types";
 import {
   CHALLENGE_BACKOFF_MS,
   detectLoginWall,
@@ -51,14 +52,16 @@ export const LOGIN_REQUIRED = "requiere iniciar sesión";
 export const CHALLENGE = "requiere verificación del navegador";
 export const NO_PERMISSION = "sin permiso para";
 
-const STOCK_BY_HINT = { in: "In stock", out: "Out of stock" } as const;
-
 /** Convierte la lectura en el cuerpo de la observación (la extensión no interpreta precios). */
 export function toObservation(watch: Watch, r: PageReading): ObservationBody {
   if (r.challenge && !r.priceFound) return { ok: false, error: CHALLENGE };
   const wall = detectLoginWall(watch.url, r.finalUrl, r.hasPassword, r.priceFound);
   if (wall) return { ok: false, error: LOGIN_REQUIRED };
-  if (!r.priceFound) return { ok: false, error: PRICE_NOT_FOUND };
+  if (!r.priceFound) {
+    // Una página agotada suele no mostrar precio: el stock se informa igual.
+    const soldOut = buildStockText(stockPartsOf(r, true));
+    return soldOut ? { ok: false, error: PRICE_NOT_FOUND, stock_text: soldOut } : { ok: false, error: PRICE_NOT_FOUND };
+  }
 
   // Datos estructurados primero; si la página ofrece varios precios distintos
   // (variantes) no se pueden asociar a la variante vigilada y manda el elemento marcado.
@@ -70,12 +73,26 @@ export function toObservation(watch: Watch, r: PageReading): ObservationBody {
   if (structuredText) body.structured_price_text = structuredText.slice(0, 200);
   if (r.priceText) body.picked_price_text = r.priceText.slice(0, 200);
 
-  const hint = !st?.availability && !r.stockText && r.stockHint ? STOCK_BY_HINT[r.stockHint] : "";
-  const stock = [st?.availability, r.stockText, hint].filter(Boolean).join(" | ").slice(0, 300);
+  const stock = buildStockText(stockPartsOf(r, Boolean(st)), { useLd: Boolean(st) });
   if (stock) body.stock_text = stock;
   if (r.extraTexts && Object.keys(r.extraTexts).length) body.extra_texts = r.extraTexts;
   if (r.resolvedUrl) body.resolved_url = r.resolvedUrl;
   return body;
+}
+
+/** Señales de stock de la lectura (compatibles con lecturas sin `stockParts`). */
+function stockPartsOf(r: PageReading, useStructured: boolean): StockParts {
+  const parts: StockParts = { ...(r.stockParts ?? {}) };
+  if (!r.stockParts) {
+    parts.sel = r.stockText;
+    parts.ld = r.structured?.availability ?? "";
+    parts.dom = r.stockHint === "out" ? "Out of stock" : r.stockHint === "in" ? "In stock" : "";
+  }
+  if (!useStructured) {
+    parts.ld = "";
+    parts.inv = "";
+  }
+  return parts;
 }
 
 function errorText(e: unknown): string {

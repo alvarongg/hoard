@@ -153,4 +153,26 @@ describe("PriceWatchPanel", () => {
     expect(screen.getByText("priceWatch.daily.statuses.first")).toBeInTheDocument();
     expect(screen.getByText("priceWatch.activity.title")).toBeInTheDocument();
   });
+
+  it("shows the detected stock status with its quantity and the reason", async () => {
+    mockApi([{ ...watch, last_stock_status: "low", last_stock_quantity: 2, last_stock_source: "text", last_stock_reason: "only 2 left", label: "Tienda X" }]);
+    renderPanel();
+    expect(await screen.findByText("priceWatch.stock.withQuantity")).toBeInTheDocument();
+    expect(screen.getByText("priceWatch.stock.detected")).toBeInTheDocument();
+    expect(screen.getByText("Tienda X")).toBeInTheDocument();
+    expect(screen.queryByText("priceWatch.inStock")).not.toBeInTheDocument();
+  });
+
+  it("opens the edit dialog for a watch", async () => {
+    HTMLDialogElement.prototype.showModal = function (this: HTMLDialogElement) {
+      this.setAttribute("open", "");
+    };
+    HTMLDialogElement.prototype.close = function (this: HTMLDialogElement) {
+      this.removeAttribute("open");
+    };
+    mockApi([watch]);
+    renderPanel();
+    await userEvent.click(await screen.findByRole("button", { name: "priceWatch.edit.button" }));
+    expect(await screen.findByRole("heading", { name: "priceWatch.edit.title" })).toBeInTheDocument();
+  });
 });

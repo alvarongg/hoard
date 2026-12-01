@@ -11,17 +11,27 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.app_setting import AppSetting
 from api.models.catalog import CatalogItem
-from api.models.price_watch import PriceDailyEntry, PriceObservation, PriceWatch
+from api.models.price_watch import (
+    PriceDailyEntry,
+    PriceObservation,
+    PriceWatch,
+    PriceWatchConfigVersion,
+)
 from api.models.wishlist import WishlistItem
-from api.schemas.price_watch import ObservationIn, WatchCreate, WatchUpdate
+from api.schemas.price_watch import ObservationIn, ParsePreviewRequest, WatchCreate, WatchUpdate
 from api.services.fx_service import FxService, analyze_move
-from api.services.price_daily_service import PriceDailyService
-from api.services.price_parse import default_currency_for, domain_of, parse_price, parse_stock
+from api.services.price_daily_service import PriceDailyService, local_day
+from api.services.price_parse import default_currency_for, detect_currency, domain_of, parse_price
+from api.services.stock_parse import STATUS_UNKNOWN, StockReading, read_stock
 from core.exceptions import NotFoundError, ValidationError
 
 EXTENSION_SEEN_KEY = "extension_last_seen"
 EXTENSION_CYCLE_MINUTES = 5
 ERROR_RETRY_MINUTES = 30
+# Config fields archived in the history; the first group changes what a reading means.
+READING_FIELDS = ("url", "selectors", "currency_hint", "currency_override", "number_format")
+OTHER_CONFIG_FIELDS = ("interval_minutes", "enabled", "label")
+CONFIG_FIELDS = READING_FIELDS + OTHER_CONFIG_FIELDS
 
 
 def _now() -> datetime:
@@ -124,6 +134,9 @@ class PriceWatchService:
             existing.enabled = True
             existing.currency_hint = data.currency_hint or existing.currency_hint
             existing.source = data.source or existing.source
+            existing.currency_override = data.currency_override or existing.currency_override
+            existing.label = data.label or existing.label
+            existing.number_format = data.number_format
             watch = existing
         else:
             watch = PriceWatch(
@@ -133,21 +146,125 @@ class PriceWatchService:
                 selectors=data.selectors,
                 interval_minutes=data.interval_minutes,
                 currency_hint=data.currency_hint or default_currency_for(domain),
+                currency_override=data.currency_override,
+                number_format=data.number_format,
+                label=data.label,
                 source=data.source,
+                config_version=1,
                 created_by=user_id,
             )
             self._s.add(watch)
+            await self._s.flush()
+            self._archive(watch, 1, list(CONFIG_FIELDS), user_id)
         await self._s.commit()
         await self._s.refresh(watch)
         return watch
 
-    async def update(self, watch_id: str, data: WatchUpdate) -> PriceWatch:
+    def _config_of(self, watch: PriceWatch) -> dict[str, Any]:
+        return {name: getattr(watch, name) for name in CONFIG_FIELDS}
+
+    def _archive(
+        self, watch: PriceWatch, version: int, changed: list[str], user_id: str | None
+    ) -> None:
+        self._s.add(
+            PriceWatchConfigVersion(
+                watch_id=watch.id,
+                version=version,
+                config=self._config_of(watch),
+                changed_fields=changed,
+                changed_by=user_id,
+            )
+        )
+
+    async def _url_in_use(self, watch: PriceWatch, url: str) -> bool:
+        other = (
+            await self._s.execute(
+                select(PriceWatch.id).where(
+                    PriceWatch.wishlist_item_id == watch.wishlist_item_id,
+                    PriceWatch.url == url,
+                    PriceWatch.id != watch.id,
+                )
+            )
+        ).first()
+        return other is not None
+
+    def _invalidate_readings(self, watch: PriceWatch, now: datetime) -> None:
+        """Old readings were made with another configuration: hide them and re-read now."""
+        watch.readings_valid_from = now
+        watch.last_checked_at = None
+        watch.last_status = None
+        watch.last_error = None
+        watch.last_price = None
+        watch.last_currency = None
+        watch.last_in_stock = None
+        watch.last_stock_status = None
+        watch.last_stock_quantity = None
+        watch.last_stock_source = None
+        watch.last_stock_reason = None
+        watch.prev_stock_status = None
+        watch.stock_changed_at = None
+        watch.check_requested_at = now
+
+    async def update(
+        self, watch_id: str, data: WatchUpdate, user_id: str | None = None
+    ) -> PriceWatch:
         watch = await self.get(watch_id)
-        for key, value in data.model_dump(exclude_unset=True).items():
+        values = data.model_dump(exclude_unset=True)
+        if values.get("url") is None:
+            values.pop("url", None)
+        if values.get("number_format") is None:
+            values.pop("number_format", None)
+        if "currency_override" in values:
+            values["currency_override"] = values["currency_override"] or None
+        if "label" in values:
+            values["label"] = (values["label"] or "").strip() or None
+        if "url" in values and values["url"] != watch.url:
+            if await self._url_in_use(watch, values["url"]):
+                raise ValidationError("Another watch of this item already uses that url")
+        before = self._config_of(watch)
+        for key, value in values.items():
             setattr(watch, key, value)
+        if "url" in values:
+            watch.domain = domain_of(watch.url) or watch.domain
+        changed = [k for k in CONFIG_FIELDS if self._config_of(watch)[k] != before[k]]
+        if changed:
+            now = _now()
+            watch.config_version = (watch.config_version or 1) + 1
+            if "url" in changed:
+                watch.url_changed_at = now
+            if set(changed) & set(READING_FIELDS):
+                self._invalidate_readings(watch, now)
+            self._archive(watch, watch.config_version, changed, user_id)
         await self._s.commit()
         await self._s.refresh(watch)
         return watch
+
+    async def config_history(self, watch_id: str) -> list[PriceWatchConfigVersion]:
+        await self.get(watch_id)
+        rows = await self._s.execute(
+            select(PriceWatchConfigVersion)
+            .where(PriceWatchConfigVersion.watch_id == watch_id)
+            .order_by(PriceWatchConfigVersion.version.desc())
+        )
+        return list(rows.scalars())
+
+    @staticmethod
+    def preview(body: ParsePreviewRequest) -> dict[str, Any]:
+        """How a price/stock text read from a page is interpreted (nothing is stored)."""
+        parsed = parse_price(
+            body.price_text, body.currency_hint, body.number_format, body.currency_override
+        )
+        stock = read_stock(body.stock_text, body.stock_pattern)
+        detected = detect_currency(body.price_text)
+        return {
+            "price": float(parsed[0]) if parsed else None,
+            "currency": parsed[1] if parsed else None,
+            "currency_source": _currency_source(
+                body.currency_override, detected, body.currency_hint, structured=False
+            ),
+            "detected_currency": detected,
+            "stock": _stock_dict(stock),
+        }
 
     async def delete(self, watch_id: str) -> None:
         await self._s.delete(await self.get(watch_id))
@@ -198,12 +315,25 @@ class PriceWatchService:
             resolved_url=data.resolved_url,
         )
         hint = "USD" if is_pc else watch.currency_hint
-        parsed = parse_price(price_text, hint) if data.ok else None
+        override = None if is_pc else watch.currency_override
+        parsed = (
+            parse_price(price_text, hint, watch.number_format or "auto", override)
+            if data.ok
+            else None
+        )
+        obs.config_version = watch.config_version
+        stock = read_stock(data.stock_text, (watch.selectors or {}).get("stock_pattern"))
+        self._apply_stock(obs, stock)
         if data.ok and parsed is None and price_text is not None:
             obs.ok, obs.error = False, "Could not read a price from the selected text"
         if parsed:
             obs.price, obs.currency = parsed[0], parsed[1]
-            obs.in_stock = parse_stock(data.stock_text)
+            obs.currency_source = _currency_source(
+                override, detect_currency(price_text), hint,
+                structured=bool(
+                    data.structured_price_text and price_text == data.structured_price_text
+                ),
+            )
             if obs.currency:
                 cfg = await self._fx.get_settings()
                 conv = await self._fx.convert(
@@ -216,8 +346,6 @@ class PriceWatchService:
                 if conv["rate"] is not None:
                     obs.fx_rate = Decimal(str(conv["rate"]))
                 obs.fx_type = cfg["rate_type"]
-        elif data.ok:
-            obs.in_stock = parse_stock(data.stock_text)
 
         self._s.add(obs)
         await self._s.flush()
@@ -229,6 +357,7 @@ class PriceWatchService:
             watch.last_price = obs.price
             watch.last_currency = obs.currency
             watch.last_in_stock = obs.in_stock
+        self._track_stock(watch, stock, now)
         if is_pc and obs.ok:
             from api.services.pricecharting_service import PriceChartingService
 
@@ -238,20 +367,54 @@ class PriceWatchService:
         await self._s.refresh(obs)
         return obs
 
-    async def observations(self, watch_id: str, days: int = 365) -> list[PriceObservation]:
+    @staticmethod
+    def _apply_stock(obs: PriceObservation, stock: StockReading) -> None:
+        obs.in_stock = stock.in_stock
+        if stock.status == STATUS_UNKNOWN:
+            return
+        obs.stock_status, obs.stock_quantity = stock.status, stock.quantity
+        obs.stock_source, obs.stock_reason = stock.source, (stock.reason or "")[:100] or None
+
+    @staticmethod
+    def _track_stock(watch: PriceWatch, stock: StockReading, now: datetime) -> None:
+        """Remember the latest known stock and when it changed (for the alerts)."""
+        if stock.status == STATUS_UNKNOWN:
+            return
+        if stock.status != watch.last_stock_status:
+            watch.prev_stock_status = watch.last_stock_status
+            watch.stock_changed_at = now
+        watch.last_stock_status = stock.status
+        watch.last_stock_quantity = stock.quantity
+        watch.last_stock_source = stock.source
+        watch.last_stock_reason = (stock.reason or "")[:100] or None
+        watch.last_in_stock = stock.in_stock
+
+    async def observations(
+        self, watch_id: str, days: int = 365, include_stale: bool = False
+    ) -> list[PriceObservation]:
+        """Readings in time order; stale ones (older configuration) only on request."""
         since = _now() - timedelta(days=days)
+        watch = await self.get(watch_id)
+        cutoff = watch.readings_valid_from
         rows = await self._s.execute(
             select(PriceObservation)
             .where(PriceObservation.watch_id == watch_id, PriceObservation.observed_at >= since)
             .order_by(PriceObservation.observed_at)
         )
-        return list(rows.scalars())
+        result = []
+        for obs in rows.scalars():
+            obs.stale = bool(cutoff and obs.observed_at < cutoff)  # type: ignore[attr-defined]
+            if include_stale or not obs.stale:  # type: ignore[attr-defined]
+                result.append(obs)
+        return result
 
     async def analysis(self, watch_id: str, days: int = 365) -> dict[str, Any]:
         obs = [o for o in await self.observations(watch_id, days) if o.ok and o.price is not None]
-        priced = [o for o in obs if o.price_usd is not None and o.price_ars is not None]
+        currency = obs[-1].currency if obs else None
+        same = [o for o in obs if o.currency == currency]  # never mix currencies in a series
+        priced = [o for o in same if o.price_usd is not None and o.price_ars is not None]
         if len(priced) < 2:
-            return {"points": len(priced), "verdict": "insufficient_data"}
+            return {"points": len(priced), "verdict": "insufficient_data", "currency": currency}
         first, last = priced[0], priced[-1]
         result = analyze_move(
             {"usd": float(first.price_usd), "ars": float(first.price_ars)},
@@ -263,6 +426,8 @@ class PriceWatchService:
             "to": last.observed_at.isoformat(),
             "first": {"usd": float(first.price_usd), "ars": float(first.price_ars)},
             "last": {"usd": float(last.price_usd), "ars": float(last.price_ars)},
+            "currency": currency,
+            "excluded_other_currency": len(obs) - len(same),
             "min_usd": float(min(o.price_usd for o in priced)),
             "max_usd": float(max(o.price_usd for o in priced)),
             **result,
@@ -298,6 +463,33 @@ class PriceWatchService:
             "cycle_minutes": EXTENSION_CYCLE_MINUTES,
         }
 
-    async def daily(self, watch_id: str, days: int = 365) -> list[PriceDailyEntry]:
-        await self.get(watch_id)
-        return await PriceDailyService(self._s).list(watch_id, days)
+    async def daily(
+        self, watch_id: str, days: int = 365, include_stale: bool = False
+    ) -> list[PriceDailyEntry]:
+        watch = await self.get(watch_id)
+        rows = await PriceDailyService(self._s).list(watch_id, days)
+        cutoff = watch.readings_valid_from
+        first_valid = local_day(cutoff) if cutoff else None
+        for row in rows:
+            row.stale = bool(first_valid and row.day < first_valid)  # type: ignore[attr-defined]
+        return rows if include_stale else [r for r in rows if not r.stale]  # type: ignore[attr-defined]
+
+
+def _currency_source(
+    override: str | None, detected: str | None, hint: str | None, structured: bool
+) -> str | None:
+    if override:
+        return "manual"
+    if detected:
+        return "structured" if structured else "detected"
+    return "hint" if hint else None
+
+
+def _stock_dict(stock: StockReading) -> dict[str, Any]:
+    return {
+        "status": stock.status,
+        "quantity": stock.quantity,
+        "source": stock.source,
+        "reason": stock.reason,
+        "in_stock": stock.in_stock,
+    }

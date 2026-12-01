@@ -23,6 +23,12 @@ export function PriceWatchChart({ observations, source }: PriceWatchChartProps) 
         (k) => `${t(`globalPrice.conditions.${k}`)} ${formatCurrency(Number(o.extraPrices?.[k]), "USD")}`,
       );
       if (conditions.length) lines.push(`${t("priceWatch.tooltip.condition")}: ${conditions.join(" · ")}`);
+      if (o.stockStatus && o.stockStatus !== "unknown") {
+        const qty = o.stockQuantity != null ? ` (${o.stockQuantity})` : "";
+        const why = o.stockReason ? ` · ${o.stockSource ? `${t(`priceWatch.stock.source.${o.stockSource}`)}: ` : ""}${o.stockReason}` : "";
+        lines.push(`${t("priceWatch.tooltip.stock")}: ${t(`priceWatch.stock.status.${o.stockStatus}`)}${qty}${why}`);
+      }
+      if (o.currencySource) lines.push(`${t("priceWatch.tooltip.currency")}: ${o.currency ?? ""} (${t(`priceWatch.edit.currencySource.${o.currencySource}`, { defaultValue: o.currencySource })})`);
       if (source) lines.push(`${t("priceWatch.tooltip.source")}: ${source}`);
       return lines;
     };

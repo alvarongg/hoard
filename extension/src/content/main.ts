@@ -43,6 +43,8 @@ let host: HTMLElement | null = null;
 let shadow: ShadowRoot | null = null;
 let highlight: HTMLElement | null = null;
 let title = "";
+/** Modo edición: campo único de un watch existente (se guarda directo, sin alta pendiente). */
+let editField: FieldName | null = null;
 
 function isOwnEvent(e: Event): boolean {
   return e.composedPath().includes(host as EventTarget);
@@ -103,12 +105,14 @@ function render(): void {
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "HOARD Price Watch");
   const h = document.createElement("h1");
-  h.textContent = `Vigilar: ${title}`;
+  h.textContent = editField ? `Editar ${editField}: ${title}` : `Vigilar: ${title}`;
   panel.append(h);
   const step = currentStep(flow);
   const msg = document.createElement("div");
   msg.setAttribute("aria-live", "polite");
-  msg.textContent = step ? STEP_PROMPTS[step] : "Listo. Abrí el popup de la extensión para confirmar y guardar.";
+  msg.textContent = step
+    ? editField ? `Marcá el elemento de ${step} en la página` : STEP_PROMPTS[step]
+    : editField ? "Listo. Selector guardado: el watch se vuelve a leer ahora." : "Listo. Abrí el popup de la extensión para confirmar y guardar.";
   panel.append(msg);
   const row = document.createElement("div");
   row.className = "row";
@@ -131,7 +135,10 @@ function render(): void {
 function advance(next: PickFlow): void {
   flow = next;
   if (isDone(flow)) {
-    void chrome.runtime.sendMessage({ type: "pickDone", selectors: flow.selectors });
+    const picked = editField ? flow.selectors[editField] : null;
+    void chrome.runtime.sendMessage(
+      editField && picked ? { type: "editPickDone", field: editField, selector: picked } : { type: "pickDone", selectors: flow.selectors },
+    );
     render();
     teardownListeners();
     return;
@@ -164,11 +171,12 @@ function cancel(): void {
   void chrome.runtime.sendMessage({ type: "pickCancel" });
 }
 
-function start(itemTitle: string): void {
+function start(itemTitle: string, field?: FieldName): void {
   host?.remove();
   teardownListeners();
   title = itemTitle;
-  flow = initialFlow();
+  editField = field ?? null;
+  flow = initialFlow(field);
   suggestions = suggestFields(document);
   host = document.createElement("div");
   host.id = HOST_ID;
@@ -185,7 +193,7 @@ function start(itemTitle: string): void {
 
 if (!window.__hoardPriceWatchLoaded) {
   window.__hoardPriceWatchLoaded = true;
-  chrome.runtime.onMessage.addListener((msg: { type?: string; title?: string }, sender) => {
-    if (sender.id === chrome.runtime.id && msg?.type === "startPick") start(msg.title ?? "");
+  chrome.runtime.onMessage.addListener((msg: { type?: string; title?: string; field?: FieldName }, sender) => {
+    if (sender.id === chrome.runtime.id && msg?.type === "startPick") start(msg.title ?? "", msg.field);
   });
 }

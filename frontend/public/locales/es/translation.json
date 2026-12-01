@@ -1059,7 +1059,8 @@
       "condition": "Condición",
       "source": "Fuente",
       "currency": "Moneda",
-      "previousPage": "Lectura de una página anterior"
+      "previousPage": "Lectura de una página anterior",
+      "stock": "Stock"
     },
     "daily": {
       "title": "Precio diario",
@@ -1072,6 +1073,94 @@
         "unchanged": "Sin cambio",
         "no_reading": "Sin lectura",
         "error": "Error"
+      },
+      "stock": "Stock"
+    },
+    "stock": {
+      "status": {
+        "in_stock": "En stock",
+        "low": "Poco stock",
+        "last_one": "Última unidad",
+        "out_of_stock": "Agotado",
+        "preorder": "Preventa"
+      },
+      "withQuantity": "{{status}} ({{count}})",
+      "detected": "Detectado por {{why}}",
+      "source": {
+        "sel": "Elemento marcado",
+        "ld": "Datos estructurados",
+        "inv": "Inventario",
+        "meta": "Meta de la página",
+        "attr": "Atributo de la página",
+        "text": "Texto",
+        "dom": "Botón de compra",
+        "custom": "Patrón propio"
+      }
+    },
+    "otherCurrencyExcluded": "{{count}} lectura(s) en otra moneda distinta de {{currency}} quedan fuera del análisis.",
+    "edit": {
+      "button": "Editar",
+      "title": "Editar seguimiento de precio",
+      "url": "URL de la página",
+      "label": "Nombre",
+      "interval": "Revisar cada (minutos)",
+      "currency": "Moneda de los precios de esta página",
+      "currencyAuto": "Detectar automáticamente",
+      "currencyHelp": "La detección usa el símbolo o código del texto y luego los datos de la página. Elegí una moneda para forzarla.",
+      "numberFormat": "Formato de números",
+      "formats": {
+        "auto": "Automático",
+        "eu": "1.234,56 (coma decimal)",
+        "us": "1,234.56 (punto decimal)"
+      },
+      "fields": {
+        "name": "Nombre",
+        "price": "Precio",
+        "stock": "Stock",
+        "url": "URL",
+        "selectors": "Selectores",
+        "currency_override": "Moneda",
+        "number_format": "Formato de números",
+        "interval_minutes": "Intervalo",
+        "enabled": "Activo",
+        "label": "Nombre",
+        "currency_hint": "Moneda sugerida"
+      },
+      "css": "Selector CSS",
+      "xpath": "XPath",
+      "stockPattern": "Patrón de stock (regex)",
+      "regex": "Expresión regular",
+      "regexStatus": "Estado si coincide",
+      "regexStatusAuto": "Según la cantidad",
+      "regexGroup": "Grupo de la cantidad",
+      "pickHelp": "Para elegir un elemento haciendo clic en la página, usá el popup de la extensión: Editar y luego Elegir.",
+      "rereadNote": "Al guardar se ocultan las lecturas viejas y se pide a la extensión que lea esta página de nuevo enseguida.",
+      "errors": {
+        "url": "Ingresá una URL http(s) válida.",
+        "interval": "El intervalo debe ser un número entero de al menos 15 minutos.",
+        "regex": "La expresión regular es inválida o supera los 200 caracteres.",
+        "noChanges": "No hay nada para guardar."
+      },
+      "test": {
+        "title": "Probar la lectura",
+        "help": "Pegá los textos que muestra la tienda para ver cómo se leen con esta configuración.",
+        "priceText": "Texto del precio",
+        "stockText": "Texto del stock",
+        "run": "Probar",
+        "failed": "No se pudo ejecutar la prueba.",
+        "noPrice": "No se pudo leer un precio de ese texto.",
+        "noStock": "Ese texto no informa stock.",
+        "price": "Precio: {{value}} (moneda: {{source}})"
+      },
+      "currencySource": {
+        "manual": "manual",
+        "structured": "datos de la página",
+        "detected": "símbolo del texto",
+        "hint": "valor por defecto de la tienda"
+      },
+      "history": {
+        "title": "Historial de configuración",
+        "entry": "Versión {{version}} · {{when}} · {{fields}}"
       }
     }
   },
@@ -1731,7 +1820,9 @@
       "loan_overdue": "{{title}} lleva {{days}} días vencido (prestado a {{detail}})",
       "loan_due_soon": "{{title}} debe volver en {{days}} días (prestado a {{detail}})",
       "maintenance_overdue": "{{title}}: {{detail}} lleva {{days}} días vencido",
-      "maintenance_due_soon": "{{title}}: {{detail}} vence en {{days}} días"
+      "maintenance_due_soon": "{{title}}: {{detail}} vence en {{days}} días",
+      "stock_last_one": "{{title}}: última unidad disponible en {{detail}}",
+      "stock_back": "{{title}} volvió a tener stock en {{detail}}"
     }
   },
   "loans": {

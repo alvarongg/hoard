@@ -12,7 +12,31 @@ export type Selectors = Partial<Record<FieldName, FieldSelector>> & {
   extra?: Record<string, FieldSelector>;
   /** Adaptador de sitio (p. ej. "pricecharting"). */
   adapter?: string;
+  /** Regex propia para el stock de este watch (el backend la aplica al texto leído). */
+  stock_pattern?: StockPattern;
 };
+
+export interface StockPattern {
+  regex: string;
+  status?: "in_stock" | "low" | "last_one" | "out_of_stock" | "preorder";
+  /** Grupo con la cantidad (nombre o índice). */
+  group?: string | number;
+}
+
+export type StockStatus = "in_stock" | "low" | "last_one" | "out_of_stock" | "preorder" | "unknown";
+
+/** Señales de stock leídas en la página, cada una con su origen. */
+export interface StockParts {
+  sel?: string;
+  ld?: string;
+  inv?: string;
+  meta?: string;
+  attr?: string;
+  text?: string[];
+  dom?: string;
+}
+
+export type NumberFormat = "auto" | "eu" | "us";
 
 export interface WishlistOption {
   id: string;
@@ -37,8 +61,34 @@ export interface Watch {
   last_price: string | null;
   last_currency: string | null;
   last_in_stock: boolean | null;
+  last_stock_status?: StockStatus | null;
+  last_stock_quantity?: number | null;
+  last_stock_reason?: string | null;
+  label?: string | null;
+  currency_override?: string | null;
+  number_format?: NumberFormat;
+  config_version?: number;
   item_title: string;
   due: boolean;
+}
+
+/** Campos editables de un watch existente (PUT /api/extension/watches/{id}). */
+export interface WatchPatch {
+  url?: string;
+  label?: string;
+  interval_minutes?: number;
+  selectors?: Selectors;
+  currency_override?: string;
+  number_format?: NumberFormat;
+  enabled?: boolean;
+}
+
+export interface PreviewResponse {
+  price: number | null;
+  currency: string | null;
+  currency_source: string | null;
+  detected_currency: string | null;
+  stock: { status: StockStatus; quantity: number | null; source: string | null; reason: string | null };
 }
 
 export interface WatchCreate {
@@ -96,6 +146,8 @@ export interface PageReading {
   nameText: string;
   priceText: string;
   stockText: string;
+  /** Señales de stock con su origen (selector, JSON-LD, meta, atributo, texto de la página, botón). */
+  stockParts?: StockParts;
   priceFound: boolean;
   hasPassword: boolean;
   finalUrl: string;
@@ -121,6 +173,8 @@ export interface StructuredReading {
   currency: string;
   /** Disponibilidad en palabras ("In stock", "Out of stock", ...). */
   availability: string;
+  /** inventoryLevel del JSON-LD (cantidad), si la hay. */
+  inventory?: string;
   /** Varias ofertas con precios distintos: no se puede asociar a la variante. */
   ambiguous: boolean;
   source: string;

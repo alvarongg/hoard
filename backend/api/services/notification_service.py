@@ -5,16 +5,22 @@ Computed on demand from the database; no external service involved.
 
 from __future__ import annotations
 
-from datetime import date, timedelta
+from datetime import UTC, date, datetime, timedelta
 
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from api.models.catalog import CatalogItem
+from api.models.price_watch import PriceWatch
+from api.models.wishlist import WishlistItem
 from api.schemas.notification import NotificationItem, NotificationSummary
 from api.services.loan_service import LoanService
 from api.services.maintenance_service import MaintenanceService
 
 DEFAULT_LOAN_DAYS_AHEAD = 3
 DEFAULT_MAINTENANCE_DAYS_AHEAD = 14
+STOCK_ALERT_DAYS = 7
+_STOCK_AVAILABLE = ("in_stock", "low", "last_one")
 
 
 class NotificationService:
@@ -23,6 +29,7 @@ class NotificationService:
     def __init__(self, db: AsyncSession) -> None:
         self._loans = LoanService(db)
         self._maintenance = MaintenanceService(db)
+        self._db = db
 
     async def summary(
         self,
@@ -33,6 +40,7 @@ class NotificationService:
         items = [
             *await self._loan_items(today, loan_days_ahead),
             *await self._maintenance_items(today, maintenance_days_ahead),
+            *await self._stock_items(),
         ]
         items.sort(key=lambda n: (_SEVERITY_ORDER[n.severity], n.due_date or today))
         return NotificationSummary(
@@ -84,6 +92,46 @@ class NotificationService:
                 )
             )
         return out
+
+    async def _stock_items(self) -> list[NotificationItem]:
+        """Watches that just became 'last one' or came back in stock (last week)."""
+        since = datetime.now(UTC).replace(tzinfo=None) - timedelta(days=STOCK_ALERT_DAYS)
+        rows = await self._db.execute(
+            select(PriceWatch, CatalogItem.title)
+            .join(WishlistItem, WishlistItem.id == PriceWatch.wishlist_item_id)
+            .join(CatalogItem, CatalogItem.id == WishlistItem.catalog_item_id)
+            .where(PriceWatch.enabled.is_(True), PriceWatch.stock_changed_at >= since)
+        )
+        out: list[NotificationItem] = []
+        for watch, title in rows.all():
+            kind = _stock_kind(watch)
+            if kind is None:
+                continue
+            changed = watch.stock_changed_at
+            out.append(
+                NotificationItem(
+                    key=f"stock:{watch.id}:{kind}:{changed.isoformat()}",
+                    kind=kind,
+                    severity="warning" if kind == "stock_last_one" else "info",
+                    item_title=title,
+                    wishlist_item_id=watch.wishlist_item_id,
+                    watch_id=watch.id,
+                    related_id=watch.id,
+                    due_date=changed.date(),
+                    days=(date.today() - changed.date()).days,
+                    detail=watch.domain,
+                )
+            )
+        return out
+
+
+def _stock_kind(watch: PriceWatch) -> str | None:
+    if watch.last_stock_status == "last_one":
+        return "stock_last_one"
+    came_back = watch.prev_stock_status == "out_of_stock"
+    if came_back and watch.last_stock_status in _STOCK_AVAILABLE:
+        return "stock_back"
+    return None
 
 
 _SEVERITY_ORDER = {"critical": 0, "warning": 1, "info": 2}

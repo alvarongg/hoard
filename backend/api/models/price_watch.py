@@ -51,6 +51,21 @@ class PriceWatch(Base, UUIDMixin, TimestampMixin):
     last_price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     last_currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
     last_in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    last_stock_status: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    last_stock_quantity: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    # When the stock status last changed and what it was before (drives the alerts).
+    prev_stock_status: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    last_stock_source: Mapped[str | None] = mapped_column(String(10), nullable=True)
+    last_stock_reason: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    stock_changed_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+
+    # Editable reading configuration (each change bumps config_version and is archived).
+    label: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    currency_override: Mapped[str | None] = mapped_column(String(3), nullable=True)
+    number_format: Mapped[str] = mapped_column(String(10), default="auto", nullable=False)
+    config_version: Mapped[int] = mapped_column(Integer, default=1, nullable=False)
+    # Readings before this moment were made with an older configuration (hidden by default).
+    readings_valid_from: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 
     created_by: Mapped[str | None] = mapped_column(
         DBUUID(), ForeignKey("users.id", ondelete="SET NULL"), nullable=True
@@ -84,6 +99,13 @@ class PriceObservation(Base, UUIDMixin):
     price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
     in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    stock_status: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    stock_quantity: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    stock_source: Mapped[str | None] = mapped_column(String(10), nullable=True)
+    stock_reason: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    # How the currency was decided: manual | structured | detected | hint
+    currency_source: Mapped[str | None] = mapped_column(String(12), nullable=True)
+    config_version: Mapped[int | None] = mapped_column(Integer, nullable=True)
     price_usd: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     price_ars: Mapped[Decimal | None] = mapped_column(Numeric(16, 2), nullable=True)
     fx_rate: Mapped[Decimal | None] = mapped_column(Numeric(14, 4), nullable=True)
@@ -94,6 +116,26 @@ class PriceObservation(Base, UUIDMixin):
     resolved_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
 
     watch: Mapped[PriceWatch] = relationship(back_populates="observations")
+
+
+class PriceWatchConfigVersion(Base, UUIDMixin):
+    """Archived configuration of a watch (one row per change, newest = current)."""
+
+    __tablename__ = "price_watch_config_versions"
+    __table_args__ = (UniqueConstraint("watch_id", "version", name="uq_watch_config_version"),)
+
+    watch_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("price_watches.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    version: Mapped[int] = mapped_column(Integer, nullable=False)
+    config: Mapped[dict] = mapped_column(_JSON, nullable=False, default=dict)
+    changed_fields: Mapped[list | None] = mapped_column(_JSON, nullable=True)
+    changed_by: Mapped[str | None] = mapped_column(
+        DBUUID(), ForeignKey("users.id", ondelete="SET NULL"), nullable=True
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime, server_default=func.now(), nullable=False
+    )
 
 
 class PriceDailyEntry(Base, UUIDMixin):
@@ -116,6 +158,8 @@ class PriceDailyEntry(Base, UUIDMixin):
     price_usd: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     price_ars: Mapped[Decimal | None] = mapped_column(Numeric(16, 2), nullable=True)
     in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    stock_status: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    stock_quantity: Mapped[int | None] = mapped_column(Integer, nullable=True)
     extra_prices: Mapped[dict | None] = mapped_column(_JSON, nullable=True)
     reads_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
     last_read_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)

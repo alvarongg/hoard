@@ -1059,7 +1059,8 @@
       "condition": "Condition",
       "source": "Source",
       "currency": "Currency",
-      "previousPage": "Reading from a previous page"
+      "previousPage": "Reading from a previous page",
+      "stock": "Stock"
     },
     "daily": {
       "title": "Daily price",
@@ -1072,6 +1073,94 @@
         "unchanged": "Unchanged",
         "no_reading": "No reading",
         "error": "Error"
+      },
+      "stock": "Stock"
+    },
+    "stock": {
+      "status": {
+        "in_stock": "In stock",
+        "low": "Low stock",
+        "last_one": "Last one",
+        "out_of_stock": "Out of stock",
+        "preorder": "Pre-order"
+      },
+      "withQuantity": "{{status}} ({{count}})",
+      "detected": "Detected from {{why}}",
+      "source": {
+        "sel": "Selected element",
+        "ld": "Structured data",
+        "inv": "Inventory",
+        "meta": "Page meta",
+        "attr": "Page attribute",
+        "text": "Text",
+        "dom": "Buy button",
+        "custom": "Custom pattern"
+      }
+    },
+    "otherCurrencyExcluded": "{{count}} reading(s) in another currency than {{currency}} are left out of the analysis.",
+    "edit": {
+      "button": "Edit",
+      "title": "Edit price watch",
+      "url": "Page URL",
+      "label": "Name",
+      "interval": "Check every (minutes)",
+      "currency": "Currency of the prices on this page",
+      "currencyAuto": "Detect automatically",
+      "currencyHelp": "Detection uses the symbol or code in the text, then the page data. Pick a currency to force it.",
+      "numberFormat": "Number format",
+      "formats": {
+        "auto": "Automatic",
+        "eu": "1.234,56 (comma decimal)",
+        "us": "1,234.56 (dot decimal)"
+      },
+      "fields": {
+        "name": "Name",
+        "price": "Price",
+        "stock": "Stock",
+        "url": "URL",
+        "selectors": "Selectors",
+        "currency_override": "Currency",
+        "number_format": "Number format",
+        "interval_minutes": "Interval",
+        "enabled": "Enabled",
+        "label": "Name",
+        "currency_hint": "Currency hint"
+      },
+      "css": "CSS selector",
+      "xpath": "XPath",
+      "stockPattern": "Stock pattern (regex)",
+      "regex": "Regular expression",
+      "regexStatus": "Status when it matches",
+      "regexStatusAuto": "From the quantity",
+      "regexGroup": "Quantity group",
+      "pickHelp": "To pick an element by clicking on the page, use the extension popup: Edit, then Choose.",
+      "rereadNote": "Saving hides the old readings and asks the extension to read this page again right away.",
+      "errors": {
+        "url": "Enter a valid http(s) URL.",
+        "interval": "The interval must be a whole number of at least 15 minutes.",
+        "regex": "The regular expression is invalid or longer than 200 characters.",
+        "noChanges": "There is nothing to save."
+      },
+      "test": {
+        "title": "Test the reading",
+        "help": "Paste the texts the shop shows to see how they are read with this setup.",
+        "priceText": "Price text",
+        "stockText": "Stock text",
+        "run": "Test",
+        "failed": "The test could not run.",
+        "noPrice": "No price could be read from that text.",
+        "noStock": "No stock information in that text.",
+        "price": "Price: {{value}} (currency: {{source}})"
+      },
+      "currencySource": {
+        "manual": "manual",
+        "structured": "page data",
+        "detected": "symbol in text",
+        "hint": "shop default"
+      },
+      "history": {
+        "title": "Configuration history",
+        "entry": "Version {{version}} · {{when}} · {{fields}}"
       }
     }
   },
@@ -1731,7 +1820,9 @@
       "loan_overdue": "{{title}} is {{days}} days overdue (lent to {{detail}})",
       "loan_due_soon": "{{title}} is due back in {{days}} days (lent to {{detail}})",
       "maintenance_overdue": "{{title}}: {{detail}} is {{days}} days overdue",
-      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days"
+      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days",
+      "stock_last_one": "{{title}}: last unit available at {{detail}}",
+      "stock_back": "{{title}} is back in stock at {{detail}}"
     }
   },
   "loans": {
