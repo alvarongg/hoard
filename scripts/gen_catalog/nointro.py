@@ -23,7 +23,7 @@ from collections.abc import Iterable
 from pathlib import Path
 from urllib.parse import quote
 
-from scripts.gen_catalog import covers
+from scripts.gen_catalog import covers, fuzzy, pricecharting, sources
 
 DB_RAW = "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/{field}/{system}.dat"
 META_FIELDS = ("developer", "publisher", "releaseyear", "releasemonth", "genre", "serial", "franchise")
@@ -266,9 +266,17 @@ class ThumbIndex:
         names = covers.fetch_names(repo, cache_dir, use_network=use_network)
         self.files = {kind: set(names.get(kind, [])) for kind in covers.KINDS}
         self.indexes = {kind: covers.build_index(names.get(kind, [])) for kind in covers.KINDS}
+        self.fuzzy_index = fuzzy.build_fuzzy_index(names)
 
     def images(self, names: list[str], head: str, region: str | None) -> tuple[list[dict], str | None]:
-        return images_for(names, head, region, self.repo, self.files, self.indexes)
+        out, match = images_for(names, head, region, self.repo, self.files, self.indexes)
+        if out:
+            return out, match
+        # Fallback: stricter normalizer (numerals, editions, '&'/'and') over every kind, same repo only.
+        picks = fuzzy.pick_fuzzy(self.fuzzy_index, head, region)
+        out = [{"url": covers.RAW.format(repo=self.repo, kind=kind, name=quote(name)),
+                "type": _KIND_TYPE[kind], "source": IMAGE_SOURCE} for kind, name in picks]
+        return out, ("fuzzy" if out else None)
 
 
 def release_flags(game: dict, name: str) -> tuple[str, list[str], dict, bool] | None:
@@ -288,6 +296,7 @@ def make_item(
     *, prefix: str, system_id: str, platform_label: str, name: str, head: str, info: dict,
     crc: str, meta: dict[str, str], images: list[dict], match: str | None,
     source_label: str, name_key: str, extra_custom: dict | None = None, serial: str | None = None,
+    dat_system: str | None = None, dat_source: str = "no-intro",
 ) -> dict:
     region = "/".join(info["regions"]) or None  # e.g. "NA/PAL" for (USA, Europe)
     year = int(meta["releaseyear"]) if meta.get("releaseyear", "").isdigit() else None
@@ -308,9 +317,15 @@ def make_item(
         "source": source_label,
         **(extra_custom or {}),
     }
-    return {
+    title = display_title(head)
+    item_sources = []
+    if dat_system:
+        item_sources.append(sources.dat_source(dat_source, dat_system, "data"))
+        item_sources += [sources.dat_source(f, dat_system, "metadata") for f in META_FIELDS if meta.get(f)]
+    links = [pricecharting.link(system_id, region, title)]
+    row = {
         "external_id": f"{prefix}:{system_id}:{crc or covers.normalize_title(name)}",
-        "title": display_title(head),
+        "title": title,
         "region": region,
         "language": ",".join(info["languages"]) or None,
         "developer": meta.get("developer"),
@@ -321,7 +336,15 @@ def make_item(
         "cover_image_url": images[0]["url"] if images else None,
         "images": images,
         "custom_fields": {k: v for k, v in custom.items() if v not in (None, [], "")},
+        "sources": item_sources,
+        "external_links": [lk for lk in links if lk],
     }
+    if not row["external_links"]:
+        del row["external_links"]
+    sources.add_image_pages(row)
+    if not row.get("sources"):
+        row.pop("sources", None)
+    return row
 
 
 def clean_meta(meta: dict[str, dict[str, str]], crc: str) -> dict[str, str]:
@@ -369,6 +392,7 @@ def build_items(
             prefix="nointro", system_id=system_id, platform_label=platform_label, name=name,
             head=head, info=info, crc=crc, meta=clean_meta(meta, crc), images=images, match=match,
             source_label="No-Intro via libretro-database", name_key="no_intro_name",
+            dat_system=dat_system,
         ))
     return items
 

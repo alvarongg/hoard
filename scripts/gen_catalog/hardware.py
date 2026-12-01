@@ -28,7 +28,7 @@ import uuid
 from pathlib import Path
 
 CURATED_DIR = Path(__file__).resolve().parent / "hardware"
-CATALOG_VERSION = "1.0.0"
+CATALOG_VERSION = "1.2.0"
 # The importer on main only accepts "1.0" (v2 is a strict superset and unknown keys are
 # ignored). Switch to "2.0" once CatalogImportService.SUPPORTED_VERSIONS includes it.
 SCHEMA_VERSION = "2.0"
@@ -617,7 +617,10 @@ def finalize(pid: str, cfg: dict, items: list[dict], *, kind: str = "console", c
     }
     if cv:
         catalog["attribution"] = "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha."
-    return {"schema_version": SCHEMA_VERSION, "entity_type": "catalog", "catalog": catalog, "items": out_items}
+    from scripts.gen_catalog import hwsources
+
+    return hwsources.enrich_doc(
+        {"schema_version": SCHEMA_VERSION, "entity_type": "catalog", "catalog": catalog, "items": out_items})
 
 
 def collect_items(pid: str, *, images: bool = True, offline: bool = False) -> tuple[list[dict], dict]:

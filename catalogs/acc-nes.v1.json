@@ -41,12 +41,54 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Entertainment System models",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Entertainment System",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Family Computer Disk System",
+        "url": "https://en.wikipedia.org/wiki/Family_Computer_Disk_System"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: NES Classic Edition",
+        "url": "https://en.wikipedia.org/wiki/NES_Classic_Edition"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (nes)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/nes.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-nes",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "NES"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -79,6 +121,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-nes-stick-l5-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/ascii-nes-stick-l5-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -88,6 +137,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-nes-stick-l5-controller"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII NES Stick L5 Controller",
       "variation": "ASCII NES Stick L5 Controller",
@@ -124,6 +180,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-famicom-turbofile",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/ascii-famicom-turbofile",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -133,6 +196,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-famicom-turbofile"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii Famicom Turbofile",
       "variation": "Ascii Turbofile",
@@ -169,6 +239,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-famicom-turbofile-ii",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/ascii-famicom-turbofile-ii",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -178,6 +255,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-famicom-turbofile-ii"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii Famicom Turbofile II",
       "variation": "Ascii Turbofile II",
@@ -218,6 +302,13 @@
       },
       "developer": null,
       "external_id": "cv:bandai-famicom-family-trainer",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/bandai-famicom-family-trainer",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -227,6 +318,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bandai-famicom-family-trainer"
+        }
+      ],
       "subtitle": null,
       "title": "Bandai Famicom Family Trainer",
       "variation": "Bandai Family Trainer",
@@ -264,6 +362,13 @@
       },
       "developer": null,
       "external_id": "cv:bandai-famicom-super-controller-ii",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/bandai-famicom-super-controller-ii",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -273,6 +378,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bandai-famicom-super-controller-ii"
+        }
+      ],
       "subtitle": null,
       "title": "Bandai Famicom Super Controller II",
       "variation": "Bandai Super Controller II",
@@ -313,8 +425,16 @@
       },
       "developer": null,
       "external_id": "cv:datach-famicom-joint-rom-system",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/datach-famicom-joint-rom-system",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/datach-famicom-joint-rom-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/5677/datach-joint-rom-system-front-1565832327-69.webp"
@@ -328,6 +448,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": 1992,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/datach-famicom-joint-rom-system"
+        }
+      ],
       "subtitle": null,
       "title": "Datach Famicom Joint Rom System",
       "variation": "Datach Joint Rom System",
@@ -368,8 +495,16 @@
       },
       "developer": null,
       "external_id": "cv:famicom-bps-max-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famicom-bps-max-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-bps-max-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24101/bps-max-front-1670708410-94.webp"
@@ -383,6 +518,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-bps-max-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom BPS-Max Controller",
       "variation": "BPS-Max Controller",
@@ -422,33 +564,46 @@
       },
       "developer": null,
       "external_id": "cv:famicom-fam-net-ii-network-adapter",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famicom-fam-net-ii-network-adapter",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25230/fam-net-ii-detail-1676490843-61.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25232/fam-net-ii-detail-1676490847-39.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25233/fam-net-ii-front-1676490848-67.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25234/fam-net-ii-side-1676490851-73.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24241/fam-net-ii-front-1671286997-54.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25231/fam-net-ii-other-1676490843-37.webp"
@@ -463,6 +618,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-fam-net-ii-network-adapter"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom FAM-NET II Network Adapter",
       "variation": "FAM-NET II Network Adapter",
@@ -502,13 +664,22 @@
       },
       "developer": null,
       "external_id": "cv:famicom-hori-power-and-rf-reel-cable",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famicom-hori-power-and-rf-reel-cable",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-hori-power-and-rf-reel-cable",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11345/hori-famicom-power-and-rf-reel-cable-1592218075-18.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-hori-power-and-rf-reel-cable",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11346/hori-famicom-power-and-rf-reel-cable-side-1592218075-13.webp"
@@ -522,6 +693,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-hori-power-and-rf-reel-cable"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom Hori Power and RF Reel Cable",
       "variation": "Hori Power and RF Reel Cable",
@@ -561,6 +739,13 @@
       },
       "developer": null,
       "external_id": "cv:famicom-interactor",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famicom-interactor",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -571,6 +756,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-interactor"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom Interactor",
       "variation": "Interactor",
@@ -610,8 +802,16 @@
       },
       "developer": null,
       "external_id": "cv:famicom-multi-box",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famicom-multi-box",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-multi-box",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24243/multi-box-front-1671287881-15.webp"
@@ -625,6 +825,13 @@
       "related_items_group": "9c8b0663-aa6d-5f83-9026-536d2db592b9",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-multi-box"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom Multi-Box",
       "variation": "Multi-Box",
@@ -664,13 +871,22 @@
       },
       "developer": null,
       "external_id": "cv:famicom-system-rack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom-disk-system/famicom-system-rack",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-system-rack",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24517/famicom-system-rack-1672546892-72.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-system-rack",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24518/famicom-system-rack-1672546892-60.webp"
@@ -684,6 +900,13 @@
       "related_items_group": "a24ec8eb-69bf-5b05-bb56-aa188d97c75d",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-system-rack"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom System Rack",
       "variation": "Famicom System Rack",
@@ -720,6 +943,13 @@
       },
       "developer": null,
       "external_id": "cv:acclaim-nes-double-player",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/acclaim-nes-double-player",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -729,6 +959,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/acclaim-nes-double-player"
+        }
+      ],
       "subtitle": null,
       "title": "Acclaim NES Double Player",
       "variation": "Acclaim Double Player",
@@ -763,6 +1000,13 @@
       },
       "developer": null,
       "external_id": "cv:acclaim-nes-double-player-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/acclaim-nes-double-player-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -772,6 +1016,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/acclaim-nes-double-player-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Acclaim NES Double Player Controller",
       "variation": "Acclaim Double Player Controller",
@@ -813,6 +1064,13 @@
       },
       "developer": null,
       "external_id": "cv:acclaim-nes-remote-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/acclaim-nes-remote-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -822,6 +1080,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": "1989-01-01",
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/acclaim-nes-remote-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Acclaim NES Remote Controller",
       "variation": "Acclaim Remote Controller",
@@ -858,6 +1123,13 @@
       },
       "developer": null,
       "external_id": "cv:acclaim-remote-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/acclaim-remote-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -867,6 +1139,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/acclaim-remote-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Acclaim Remote Controller",
       "variation": "Acclaim Remote Controller",
@@ -903,6 +1182,13 @@
       },
       "developer": null,
       "external_id": "cv:aladdin-nes-deck-enhancer",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/aladdin-nes-deck-enhancer",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -912,6 +1198,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/aladdin-nes-deck-enhancer"
+        }
+      ],
       "subtitle": null,
       "title": "Aladdin NES Deck Enhancer",
       "variation": "Aladdin Deck Enhancer",
@@ -953,6 +1246,13 @@
       },
       "developer": null,
       "external_id": "cv:bandai-nes-mega-programmable-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/bandai-nes-mega-programmable-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -962,6 +1262,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": "1987-05-16",
       "release_year": 1987,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bandai-nes-mega-programmable-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Bandai NES Mega Programmable Controller",
       "variation": "Bandai Mega Programmable Controller",
@@ -1003,6 +1310,13 @@
       },
       "developer": null,
       "external_id": "cv:bandai-nes-super-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/bandai-nes-super-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1012,6 +1326,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bandai-nes-super-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Bandai NES Super Controller",
       "variation": "Bandai Super Controller",
@@ -1053,6 +1374,13 @@
       },
       "developer": null,
       "external_id": "cv:broderbund-nes-u-force-power-field-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/broderbund-nes-u-force-power-field-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1062,6 +1390,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/broderbund-nes-u-force-power-field-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Broderbund NES U-Force Power Field Controller",
       "variation": "Broderbund U-Force Power Field Controller",
@@ -1099,8 +1434,16 @@
       },
       "developer": null,
       "external_id": "cv:galoob-nes-game-genie",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/galoob-nes-game-genie",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/galoob-nes-game-genie",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/14364/galoob-nes-game-genie-front-1601390849-43.webp"
@@ -1114,6 +1457,13 @@
       "related_items_group": "c669e99b-fe35-5ff7-97d9-337bc7e8c9d5",
       "release_date": null,
       "release_year": 1990,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/galoob-nes-game-genie"
+        }
+      ],
       "subtitle": null,
       "title": "Galoob NES Game Genie",
       "variation": "Galoob Game Genie",

@@ -29,7 +29,7 @@ import uuid
 from pathlib import Path
 from typing import Any
 
-from scripts.gen_catalog import covers
+from scripts.gen_catalog import covers, pricecharting, sources
 
 API = "https://en.wikipedia.org/w/api.php"
 USER_AGENT = "hoard-catalog-generator/1.0 (alvarogarciainfo@gmail.com)"
@@ -503,13 +503,23 @@ def build_items(
     items: list[dict] = []
     for page in PAGES[cfg["id"]]:
         text = fetch_wikitext(page, cache_dir, use_network=use_network)
-        items.extend(ROW_PARSERS[cfg["id"]](text, cfg, today, report))
+        rows = ROW_PARSERS[cfg["id"]](text, cfg, today, report)
+        for row in rows:
+            row["sources"] = [sources.src(f"Wikipedia: {page}", sources.wiki_url(page), "data")]
+        items.extend(rows)
     titles = sorted({i["_image_title"] for i in items if i.get("_image_title")})
     images = fetch_page_images(titles, cache_dir, use_network=use_network) if titles else {}
     for item in items:
-        url = images.get(item.pop("_image_title", None) or "")
+        article = item.pop("_image_title", None)
+        url = images.get(article or "")
         if url:
             item["images"] = [{"url": url, "type": image_type(url), "source": "wikipedia"}]
             item["cover_image_url"] = url
+            item["custom_fields"]["image_match"] = "wikipedia"
+            item["sources"].append(sources.src(f"Wikipedia: {article}", sources.wiki_url(article), "image"))
+        link = pricecharting.link(cfg["id"], item.get("region"), item["title"])
+        if link:
+            item["external_links"] = [link]
+        sources.add_image_pages(item)
     items.sort(key=lambda i: (i["title"].lower(), i["external_id"]))
     return items

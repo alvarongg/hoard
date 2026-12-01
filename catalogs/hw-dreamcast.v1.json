@@ -90,12 +90,39 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Dreamcast",
+        "url": "https://en.wikipedia.org/wiki/Dreamcast"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (dreamcast)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/dreamcast.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-dreamcast",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Dreamcast"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -117,6 +144,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-jp-clear-skeleton",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-dreamcast/dreamcast-clear-skeleton",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -125,6 +159,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast Clear Skeleton (JP)",
       "variation": "Clear Skeleton",
@@ -148,6 +189,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-hkt3000-jp-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-dreamcast/dreamcast-hkt-3000-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -156,6 +204,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": "1998-11-27",
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast HKT-3000 White (JP)",
       "variation": "White",
@@ -180,8 +235,16 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-hkt3010-na-black-segasportsblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-dreamcast/dreamcast-hkt-3010-black-sega-sports-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Sports-Black-Console.jpg",
           "source": "Wikimedia Commons: File:Sega-Dreamcast-Sports-Black-Console.jpg (CC0, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sega-Dreamcast-Sports-Black-Console.jpg/960px-Sega-Dreamcast-Sports-Black-Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -194,6 +257,18 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sega-Dreamcast-Sports-Black-Console.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Sports-Black-Console.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast HKT-3010 Black Sega Sports Black (NA)",
       "variation": "Black Sega Sports Black",
@@ -217,6 +292,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-hkt3020-pal-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-sega-dreamcast/dreamcast-hkt-3020-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -225,6 +307,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": "1999-10-14",
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast HKT-3020 White (PAL)",
       "variation": "White",
@@ -256,6 +345,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast HKT-3030 White (BR)",
       "variation": "White",
@@ -279,6 +375,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-mk51000-na-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-dreamcast/dreamcast-mk-51000-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -287,6 +390,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": "1999-09-09",
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast MK-51000 White (NA)",
       "variation": "White",
@@ -310,6 +420,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcast-jp-pink-hellokittylimitededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-dreamcast/dreamcast-pink-hello-kitty-limited-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -318,6 +435,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast Pink Hello Kitty Limited Edition (JP)",
       "variation": "Pink Hello Kitty Limited Edition",
@@ -359,6 +483,13 @@
       },
       "developer": null,
       "external_id": "cv:blink182-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-dreamcast/sega-dreamcast-blink182-console",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -370,6 +501,13 @@
       "related_items_group": "231ef9e8-2c7f-504a-aa43-30af3f2bd536",
       "release_date": "2000-05-19",
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/blink182-console"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Dreamcast Blink182 Console",
       "variation": "Dreamcast Blink182",
@@ -391,8 +529,16 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcastdivers2000cx1-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-dreamcast/dreamcast-divers-2000-cx-1",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Dreamcast_DIVERS_2000_CX-1_01.jpg",
           "source": "Wikimedia Commons: File:Dreamcast DIVERS 2000 CX-1 01.jpg (CC BY-SA 2.0, Chris Ainsworth from Las Vegas, USA)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dreamcast_DIVERS_2000_CX-1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
@@ -405,6 +551,18 @@
       "related_items_group": "c24d7bcb-8405-575a-b5bf-bfab2669e419",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Dreamcast_DIVERS_2000_CX-1_01.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Dreamcast_DIVERS_2000_CX-1_01.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast Divers 2000 CX-1 (JP)",
       "variation": null,
@@ -426,6 +584,13 @@
       },
       "developer": null,
       "external_id": "hw:dreamcast:dreamcastr7-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-dreamcast/dreamcast-r7",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -434,6 +599,13 @@
       "related_items_group": "0617dfd4-0dd8-507d-8cdc-8b3468984b36",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Dreamcast",
+          "url": "https://en.wikipedia.org/wiki/Dreamcast"
+        }
+      ],
       "subtitle": null,
       "title": "Dreamcast R7 (JP)",
       "variation": null,

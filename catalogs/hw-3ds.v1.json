@@ -89,12 +89,49 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo 3DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo 2DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_2DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: New Nintendo 3DS",
+        "url": "https://en.wikipedia.org/wiki/New_Nintendo_3DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: New Nintendo 2DS XL",
+        "url": "https://en.wikipedia.org/wiki/New_Nintendo_2DS_XL"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (3ds)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/3ds.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-3ds",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo 3DS"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -116,6 +153,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-blackturquoise",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-2ds-xl-jan-001-black-turquoise",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -124,6 +168,13 @@
       "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 2DS XL JAN-001 Black/Turquoise (WORLD)",
       "variation": "Black/Turquoise",
@@ -147,6 +198,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-pinkwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-2ds-xl-jan-001-pink-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -155,6 +213,13 @@
       "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 2DS XL JAN-001 Pink/White (WORLD)",
       "variation": "Pink/White",
@@ -178,6 +243,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-whiteorange",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-2ds-xl-jan-001-white-orange",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -186,6 +258,13 @@
       "related_items_group": "90a147a1-557a-5efd-a93b-c0d5335c444c",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 2DS XL JAN-001 White/Orange (WORLD)",
       "variation": "White/Orange",
@@ -209,8 +288,16 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3ds-ktr001-world-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-ktr-001-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_black.jpeg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS black.jpeg (CC BY-SA 4.0, Dexter0101)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/New_Nintendo_3DS_black.jpeg/960px-New_Nintendo_3DS_black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -223,6 +310,18 @@
       "related_items_group": "829de35d-006a-5951-a95e-fd712941d240",
       "release_date": null,
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_black.jpeg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_black.jpeg"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS KTR-001 Black (WORLD)",
       "variation": "Black",
@@ -246,6 +345,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3ds-ktr001-world-white",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-ktr-001-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -254,6 +360,13 @@
       "related_items_group": "829de35d-006a-5951-a95e-fd712941d240",
       "release_date": null,
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS KTR-001 White (WORLD)",
       "variation": "White",
@@ -277,8 +390,16 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-world-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-xl-red-001-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
@@ -291,6 +412,18 @@
       "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
       "release_date": null,
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS XL RED-001 Black (WORLD)",
       "variation": "Black",
@@ -314,6 +447,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-world-metallicblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-xl-red-001-metallic-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -322,6 +462,13 @@
       "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
       "release_date": null,
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS XL RED-001 Metallic Blue (WORLD)",
       "variation": "Metallic Blue",
@@ -345,13 +492,22 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-na-samusedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-xl-red-001-samus-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_-_bottom.jpg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS XL - bottom.jpg (CC BY 2.0, Antoine Turmel)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/New_Nintendo_3DS_XL_-_bottom.jpg/960px-New_Nintendo_3DS_XL_-_bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -364,6 +520,23 @@
       "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
       "release_date": null,
       "release_year": 2015,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_XL_-_bottom.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_-_bottom.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS XL RED-001 Samus Edition (NA)",
       "variation": "Samus Edition",
@@ -387,13 +560,22 @@
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-na-thelegendofmajorasmaskedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-xl-red-001-the-legend-of-majoras-mask-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS XL in metallic black.jpg (CC BY 4.0, ProtoKiwi)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/New_Nintendo_3DS_XL_in_metallic_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_-_bottom.jpg",
           "source": "Wikimedia Commons: File:New Nintendo 3DS XL - bottom.jpg (CC BY 2.0, Antoine Turmel)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/New_Nintendo_3DS_XL_-_bottom.jpg/960px-New_Nintendo_3DS_XL_-_bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -406,6 +588,23 @@
       "related_items_group": "83a57df2-7aa2-5100-bc91-68f60ed73e58",
       "release_date": null,
       "release_year": 2015,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_XL_in_metallic_black.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_in_metallic_black.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:New_Nintendo_3DS_XL_-_bottom.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_XL_-_bottom.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS XL RED-001 The Legend of Majora's Mask Edition (NA)",
       "variation": "The Legend of Majora's Mask Edition",
@@ -430,6 +629,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-2ds-ftr-001-black-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -438,6 +644,13 @@
       "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 2DS FTR-001 Black/Blue (NA/PAL)",
       "variation": "Black/Blue",
@@ -462,6 +675,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackred",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-2ds-ftr-001-black-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -470,6 +690,13 @@
       "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 2DS FTR-001 Black/Red (NA/PAL)",
       "variation": "Black/Red",
@@ -494,6 +721,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-2ds-ftr-001-transparent-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -502,6 +736,13 @@
       "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 2DS FTR-001 Transparent Blue (NA/PAL)",
       "variation": "Transparent Blue",
@@ -526,6 +767,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentred",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-2ds-ftr-001-transparent-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -534,6 +782,13 @@
       "related_items_group": "fa3dee44-083e-559f-b305-ca9481beeb32",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 2DS FTR-001 Transparent Red (NA/PAL)",
       "variation": "Transparent Red",
@@ -557,8 +812,16 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-aquablue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-aqua-blue",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Aqua_Blue_open.png",
           "source": "Wikimedia Commons: File:Nintendo 3DS Aqua Blue open.png (CC BY-SA 3.0, Green Yoshi)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nintendo_3DS_Aqua_Blue_open.png/960px-Nintendo_3DS_Aqua_Blue_open.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -571,6 +834,18 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_3DS_Aqua_Blue_open.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Aqua_Blue_open.png"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Aqua Blue (WORLD)",
       "variation": "Aqua Blue",
@@ -594,6 +869,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-cobaltblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-cobalt-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -602,6 +884,13 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Cobalt Blue (WORLD)",
       "variation": "Cobalt Blue",
@@ -625,13 +914,22 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-cosmoblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-cosmo-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg",
           "source": "Wikimedia Commons: File:Nintendo 3DS Cosmo Black bottom 20110605.jpg (CC BY-SA 2.0, Cheng-en Cheng)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg/960px-Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Cosmo_Black_top_20110605.jpg",
           "source": "Wikimedia Commons: File:Nintendo 3DS Cosmo Black top 20110605.jpg (CC BY-SA 2.0, Cheng-en Cheng)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nintendo_3DS_Cosmo_Black_top_20110605.jpg/960px-Nintendo_3DS_Cosmo_Black_top_20110605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -644,6 +942,23 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Cosmo_Black_bottom_20110605.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_3DS_Cosmo_Black_top_20110605.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_Cosmo_Black_top_20110605.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Cosmo Black (WORLD)",
       "variation": "Cosmo Black",
@@ -667,6 +982,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-flamered",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-flame-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -675,6 +997,13 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Flame Red (WORLD)",
       "variation": "Flame Red",
@@ -698,6 +1027,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-mistypink",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-misty-pink",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -706,6 +1042,13 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Misty Pink (WORLD)",
       "variation": "Misty Pink",
@@ -729,6 +1072,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-pearlwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-ctr-001-pearl-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -737,6 +1087,13 @@
       "related_items_group": "9b82a08c-4c96-587b-ba56-bad0a948d40a",
       "release_date": null,
       "release_year": 2011,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS CTR-001 Pearl White (WORLD)",
       "variation": "Pearl White",
@@ -760,6 +1117,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-blueblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-blue-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -768,6 +1132,13 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 Blue/Black (WORLD)",
       "variation": "Blue/Black",
@@ -791,13 +1162,22 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-na-newsupermariobros2limitededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-new-super-mario-bros-2-limited-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.jpg",
           "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png",
           "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-XL-angled.png/960px-Nintendo-3DS-XL-angled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -810,6 +1190,23 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 New Super Mario Bros. 2 Limited Edition (NA)",
       "variation": "New Super Mario Bros. 2 Limited Edition",
@@ -833,6 +1230,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-pinkwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-pink-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -841,6 +1245,13 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 Pink/White (WORLD)",
       "variation": "Pink/White",
@@ -864,6 +1275,13 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-redblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-red-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -872,6 +1290,13 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 Red/Black (WORLD)",
       "variation": "Red/Black",
@@ -895,8 +1320,16 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-silverblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-silver-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_XL_Silver_%2B_Black.jpeg",
           "source": "Wikimedia Commons: File:Nintendo 3DS XL Silver + Black.jpeg (CC BY-SA 3.0, Arkhandar)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nintendo_3DS_XL_Silver_%2B_Black.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
@@ -909,6 +1342,18 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_3DS_XL_Silver_+_Black.jpeg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_3DS_XL_Silver_%2B_Black.jpeg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 Silver/Black (WORLD)",
       "variation": "Silver/Black",
@@ -933,13 +1378,22 @@
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-napal-thelegendofzeldaalinkbetweenworldslimitededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/nintendo-3ds-xl-spr-001-the-legend-of-zelda-a-link-between-worlds-limited-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.jpg",
           "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nintendo-3DS-XL-angled.jpg/960px-Nintendo-3DS-XL-angled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png",
           "source": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-XL-angled.png/960px-Nintendo-3DS-XL-angled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -952,6 +1406,23 @@
       "related_items_group": "f6db0be8-3bbb-530f-87c3-b7ebd82ea3fc",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_3DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo-3DS-XL-angled.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 3DS XL SPR-001 The Legend of Zelda: A Link Between Worlds Limited Edition (NA/PAL)",
       "variation": "The Legend of Zelda: A Link Between Worlds Limited Edition",

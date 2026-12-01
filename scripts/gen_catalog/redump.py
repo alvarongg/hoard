@@ -115,7 +115,7 @@ def build_items(
             meta=nointro.clean_meta(meta, first["crc"]), images=images, match=match,
             source_label="Redump via libretro-database", name_key="redump_name",
             extra_custom={"discs": discs, "disc_count": len(edition) if discs else None},
-            serial=first["serial"],
+            serial=first["serial"], dat_system=dat_system, dat_source="redump",
         )
         if item["external_id"] in used_ids:  # extremely rare crc clash
             continue

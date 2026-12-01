@@ -89,12 +89,44 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DS Lite",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DS_Lite"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DSi",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DSi"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (nds)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/nds.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-nds",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo DS"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -117,6 +149,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-candypink",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-ntr-001-candy-pink",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -125,6 +164,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Candy Pink (NA/PAL)",
       "variation": "Candy Pink",
@@ -149,6 +195,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-electricblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-ntr-001-electric-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -157,6 +210,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Electric Blue (NA/PAL)",
       "variation": "Electric Blue",
@@ -181,6 +241,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-graphiteblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-ntr-001-graphite-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -189,6 +256,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Graphite Black (NA/PAL)",
       "variation": "Graphite Black",
@@ -212,6 +286,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-jp-titanium",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-ds/nintendo-ds-ntr-001-titanium",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -220,6 +301,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": "2004-12-02",
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Titanium (JP)",
       "variation": "Titanium",
@@ -243,6 +331,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-na-titanium",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-ntr-001-titanium",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -251,6 +346,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": "2004-11-21",
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Titanium (NA)",
       "variation": "Titanium",
@@ -274,6 +376,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-pal-titanium",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-ds/nintendo-ds-ntr-001-titanium",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -282,6 +391,13 @@
       "related_items_group": "88e810cc-70ee-58b2-b704-a6c96851ac0c",
       "release_date": "2005-03-11",
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS NTR-001 Titanium (PAL)",
       "variation": "Titanium",
@@ -305,6 +421,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-coralpink",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-lite-usg-001-coral-pink",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -313,6 +436,13 @@
       "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
       "release_date": null,
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS Lite USG-001 Coral Pink (WORLD)",
       "variation": "Coral Pink",
@@ -336,6 +466,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-metallicred",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-lite-usg-001-metallic-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -344,6 +481,13 @@
       "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
       "release_date": null,
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS Lite USG-001 Metallic Red (WORLD)",
       "variation": "Metallic Red",
@@ -367,6 +511,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-onyxblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-lite-usg-001-onyx-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -375,6 +526,13 @@
       "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
       "release_date": null,
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS Lite USG-001 Onyx Black (WORLD)",
       "variation": "Onyx Black",
@@ -398,8 +556,16 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-polarwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-ds-lite-usg-001-polar-white",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_DS_Lite_Polar_White_%284737664037%29.png",
           "source": "Wikimedia Commons: File:Nintendo DS Lite Polar White (4737664037).png (CC BY 2.0, Irfan Johanda)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nintendo_DS_Lite_Polar_White_%284737664037%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
@@ -412,6 +578,18 @@
       "related_items_group": "3c73234d-d74c-54a2-a583-0d537252aee8",
       "release_date": null,
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_DS_Lite_Polar_White_(4737664037).png",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_DS_Lite_Polar_White_%284737664037%29.png"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DS Lite USG-001 Polar White (WORLD)",
       "variation": "Polar White",
@@ -435,6 +613,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-matteblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-twl-001-matte-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -443,6 +628,13 @@
       "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi TWL-001 Matte Black (WORLD)",
       "variation": "Matte Black",
@@ -466,6 +658,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-mattewhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-twl-001-matte-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -474,6 +673,13 @@
       "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi TWL-001 Matte White (WORLD)",
       "variation": "Matte White",
@@ -497,6 +703,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-metallicblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-twl-001-metallic-blue",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -505,6 +718,13 @@
       "related_items_group": "c8141f23-a3fe-5e1a-8fec-0103ed946f17",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi TWL-001 Metallic Blue (WORLD)",
       "variation": "Metallic Blue",
@@ -528,13 +748,22 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-bronze",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-xl-utl-001-bronze",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg",
           "source": "Wikimedia Commons: File:Nintendo DSi XL (black-bronze, European PAL model) - front view (open).jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg/960px-Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg",
           "source": "Wikimedia Commons: File:Nintendo DSi XL (black-bronze, European PAL model) - rear view (closed).jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg/960px-Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -547,6 +776,23 @@
       "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_DSi_XL_(black-bronze,_European_PAL_model)_-_front_view_(open).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_front_view_%28open%29.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_DSi_XL_(black-bronze,_European_PAL_model)_-_rear_view_(closed).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_DSi_XL_%28black-bronze%2C_European_PAL_model%29_-_rear_view_%28closed%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi XL UTL-001 Bronze (WORLD)",
       "variation": "Bronze",
@@ -570,6 +816,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-burgundy",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-xl-utl-001-burgundy",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -578,6 +831,13 @@
       "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi XL UTL-001 Burgundy (WORLD)",
       "variation": "Burgundy",
@@ -601,6 +861,13 @@
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-winered",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/nintendo-dsi-xl-utl-001-wine-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -609,6 +876,13 @@
       "related_items_group": "99d2c167-bbc9-50a1-a94a-36881e80e0d2",
       "release_date": null,
       "release_year": 2009,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_DS",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo DSi XL UTL-001 Wine Red (WORLD)",
       "variation": "Wine Red",

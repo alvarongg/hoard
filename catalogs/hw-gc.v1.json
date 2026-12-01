@@ -89,12 +89,29 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: GameCube",
+        "url": "https://en.wikipedia.org/wiki/GameCube"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (gc)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/gc.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-gc",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "GameCube"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -116,6 +133,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-indigo",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gamecube/gamecube-dol-001-indigo",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -124,6 +148,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": "2001-09-14",
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Indigo (JP)",
       "variation": "Indigo",
@@ -147,6 +178,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-indigo",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-001-indigo",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -155,6 +193,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": "2001-11-18",
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Indigo (NA)",
       "variation": "Indigo",
@@ -178,6 +223,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-indigo",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gamecube/gamecube-dol-001-indigo",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -186,6 +238,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": "2002-05-03",
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Indigo (PAL)",
       "variation": "Indigo",
@@ -209,6 +268,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-jetblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gamecube/gamecube-dol-001-jet-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -217,6 +283,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Jet Black (JP)",
       "variation": "Jet Black",
@@ -240,6 +313,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-jetblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-001-jet-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -248,6 +328,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Jet Black (NA)",
       "variation": "Jet Black",
@@ -271,6 +358,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-jetblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gamecube/gamecube-dol-001-jet-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -279,6 +373,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Jet Black (PAL)",
       "variation": "Jet Black",
@@ -303,6 +404,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-orange-orangejponly",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gamecube/gamecube-dol-001-orange-orange-jp-only",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -311,6 +419,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Orange Orange (JP only) (JP)",
       "variation": "Orange Orange (JP only)",
@@ -335,6 +450,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-pearlwhite-pearlwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gamecube/gamecube-dol-001-pearl-white-pearl-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -343,6 +465,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Pearl White Pearl White (JP)",
       "variation": "Pearl White Pearl White",
@@ -366,6 +495,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-001-platinum",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -374,6 +510,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Platinum (NA)",
       "variation": "Platinum",
@@ -397,6 +540,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-platinum",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gamecube/gamecube-dol-001-platinum",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -405,6 +555,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Platinum (PAL)",
       "variation": "Platinum",
@@ -430,6 +587,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum-mariokartdoubledashbundlemarioedition-mariokartdoubledashbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-001-platinum-mario-kart-double-dash-bundle-mario-edition-mario-kart-double-dash-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -438,6 +602,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Platinum Mario Kart: Double Dash!! Bundle (Mario Edition) [Mario Kart Double Dash Bundle] (NA)",
       "variation": "Platinum Mario Kart: Double Dash!! Bundle (Mario Edition)",
@@ -463,6 +634,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum-thelegendofzeldathewindwakerlimitededition-windwakerbundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-001-platinum-the-legend-of-zelda-the-wind-waker-limited-edition-wind-waker-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -471,6 +649,13 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-001 Platinum The Legend of Zelda: The Wind Waker Limited Edition [Wind Waker Bundle] (NA)",
       "variation": "Platinum The Legend of Zelda: The Wind Waker Limited Edition",
@@ -496,6 +681,13 @@
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol101-na-black-dol101nodigitalavport",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gamecube/gamecube-dol-101-black-dol-101-no-digital-av-port",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -504,6 +696,18 @@
       "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: GameCube",
+          "url": "https://en.wikipedia.org/wiki/GameCube"
+        }
+      ],
       "subtitle": null,
       "title": "GameCube DOL-101 Black DOL-101 (no digital AV port) (NA)",
       "variation": "Black DOL-101 (no digital AV port)",

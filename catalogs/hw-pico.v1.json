@@ -89,12 +89,34 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega Pico",
+        "url": "https://en.wikipedia.org/wiki/Sega_Pico"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (pico)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/pico.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-pico",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Sega Pico"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -122,6 +144,13 @@
       "related_items_group": "41aefd0b-cdf2-5a0f-92d4-f5a89dda39d7",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Pico",
+          "url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        }
+      ],
       "subtitle": null,
       "title": "Advanced Pico Beena (JP)",
       "variation": null,
@@ -145,11 +174,13 @@
       "external_id": "hw:pico:segapico-na",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png",
           "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg",
           "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -162,6 +193,23 @@
       "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
       "release_date": "1994-08-01",
       "release_year": 1994,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Pico",
+          "url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:SEGA_Pico_folded.png",
+          "url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sega_Pico_in_Wrap_(14558395586).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Pico (NA)",
       "variation": null,
@@ -185,11 +233,13 @@
       "external_id": "hw:pico:segapico-pal",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png",
           "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg",
           "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -202,6 +252,23 @@
       "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
       "release_date": null,
       "release_year": 1994,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Pico",
+          "url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:SEGA_Pico_folded.png",
+          "url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sega_Pico_in_Wrap_(14558395586).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Pico (PAL)",
       "variation": null,
@@ -226,11 +293,13 @@
       "external_id": "hw:pico:segapico-hpc6000-jp",
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png",
           "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg",
           "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -243,6 +312,23 @@
       "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
       "release_date": "1993-06-26",
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Pico",
+          "url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:SEGA_Pico_folded.png",
+          "url": "https://commons.wikimedia.org/wiki/File:SEGA_Pico_folded.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Sega_Pico_in_Wrap_(14558395586).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Sega_Pico_in_Wrap_%2814558395586%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Pico HPC-6000 (JP)",
       "variation": null,

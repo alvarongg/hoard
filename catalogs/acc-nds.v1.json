@@ -41,12 +41,49 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DS Lite",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DS_Lite"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo DSi",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DSi"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (nds)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/nds.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-nds",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo DS"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -85,6 +122,13 @@
       },
       "developer": null,
       "external_id": "cv:agatsuma-nintendo-ds-tv-tuner",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-ds/agatsuma-nintendo-ds-tv-tuner",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -94,6 +138,13 @@
       "related_items_group": "25d68f18-2c36-549c-87ed-4d6ff3bc9839",
       "release_date": "2006-04-29",
       "release_year": 2006,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/agatsuma-nintendo-ds-tv-tuner"
+        }
+      ],
       "subtitle": null,
       "title": "Agatsuma Nintendo DS TV Tuner",
       "variation": "Agatsuma DS TV Tuner",
@@ -133,8 +184,16 @@
       },
       "developer": null,
       "external_id": "cv:crayola-4-pack-styluses",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/crayola-4-pack-styluses",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/crayola-4-pack-styluses",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/18516/crayola-4-pack-styluses-front-1633643944-21.webp"
@@ -148,6 +207,13 @@
       "related_items_group": "25d68f18-2c36-549c-87ed-4d6ff3bc9839",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/crayola-4-pack-styluses"
+        }
+      ],
       "subtitle": null,
       "title": "Crayola 4-Pack Styluses",
       "variation": "Crayola 4-Pack Styluses",
@@ -186,8 +252,16 @@
       },
       "developer": null,
       "external_id": "cv:crayola-ds-lite-skin-stylus-3-pack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-ds/crayola-ds-lite-skin-stylus-3-pack",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/crayola-ds-lite-skin-stylus-3-pack",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/19524/crayola-ds-lite-skin-stylus-3-pack-front-1641427566-73.webp"
@@ -201,6 +275,13 @@
       "related_items_group": "218e638d-bdf2-5222-a2f4-08a7494ad2f6",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/crayola-ds-lite-skin-stylus-3-pack"
+        }
+      ],
       "subtitle": null,
       "title": "Crayola DS Lite Skin + Stylus 3-Pack",
       "variation": "Crayola DS Lite Skin + Stylus 3-Pack",

@@ -89,12 +89,29 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Virtual Boy",
+        "url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (vb)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/vb.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-vb",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Virtual Boy"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -116,6 +133,13 @@
       },
       "developer": null,
       "external_id": "hw:vb:virtualboy-vue001-jp-redblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-virtual-boy/virtual-boy-vue-001-red-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -124,6 +148,13 @@
       "related_items_group": "4d8a25bf-dacf-5e2d-89ea-2c768bf5863e",
       "release_date": "1995-07-21",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Virtual_Boy",
+          "url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Virtual Boy VUE-001 Red/Black (JP)",
       "variation": "Red/Black",
@@ -147,6 +178,13 @@
       },
       "developer": null,
       "external_id": "hw:vb:virtualboy-vue001-na-redblack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/virtual-boy/virtual-boy-vue-001-red-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -155,6 +193,13 @@
       "related_items_group": "4d8a25bf-dacf-5e2d-89ea-2c768bf5863e",
       "release_date": "1995-08-14",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Virtual_Boy",
+          "url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Virtual Boy VUE-001 Red/Black (NA)",
       "variation": "Red/Black",

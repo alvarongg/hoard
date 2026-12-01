@@ -41,12 +41,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 2 models",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 2",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (ps2)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/ps2.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-ps2",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation 2"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -84,6 +116,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-playstation-2-rock-band-eu",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/activision-playstation-2-rock-band-eu",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -93,6 +132,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-eu"
+        }
+      ],
       "subtitle": null,
       "title": "Activision PlayStation 2 Rock Band [EU]",
       "variation": "Activision PlayStation 2 Rock Band",
@@ -132,6 +178,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-playstation-2-rock-band-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/activision-playstation-2-rock-band-jp",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -141,6 +194,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-jp"
+        }
+      ],
       "subtitle": null,
       "title": "Activision PlayStation 2 Rock Band [JP]",
       "variation": "Activision PlayStation 2 Rock Band",
@@ -181,6 +241,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-playstation-2-rock-band-na",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/activision-playstation-2-rock-band-na",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -190,6 +257,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-na"
+        }
+      ],
       "subtitle": null,
       "title": "Activision PlayStation 2 Rock Band [NA]",
       "variation": "Activision PlayStation 2 Rock Band",
@@ -227,6 +301,13 @@
       },
       "developer": null,
       "external_id": "cv:bigben-playstation-gunstation-2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/bigben-playstation-gunstation-2",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -236,6 +317,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bigben-playstation-gunstation-2"
+        }
+      ],
       "subtitle": null,
       "title": "BigBen PlayStation Gunstation 2",
       "variation": "BigBen PlayStation Gunstation 2",
@@ -277,6 +365,13 @@
       },
       "developer": null,
       "external_id": "cv:capcom-playstation-2-street-fighter-chun-li-edition-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/capcom-playstation-2-street-fighter-chun-li-edition-controller",
+          "verified": false
+        }
+      ],
       "images": [],
       "is_limited_edition": true,
       "language": null,
@@ -287,6 +382,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/capcom-playstation-2-street-fighter-chun-li-edition-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Capcom PlayStation 2 Street Fighter Chun-Li Edition Controller",
       "variation": "Capcom PlayStation 2 Street Fighter Chun-Li Edition Controller",
@@ -327,23 +429,34 @@
       },
       "developer": null,
       "external_id": "cv:capcom-playstation-street-fighter-ryu-edition-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/capcom-playstation-street-fighter-ryu-edition-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11429/street-fighter-ps2-controller-ryu-edition-front-1592315497-44.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29148/capcom-playstation-street-fighter-ryu-edition-controller-front-view2023-08-11-175122.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29149/capcom-playstation-street-fighter-ryu-edition-controller-back-view2023-08-11-175124.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29150/capcom-playstation-street-fighter-ryu-edition-controller-front-view2023-08-11-175142.jpg"
@@ -358,6 +471,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Capcom Playstation Street Fighter Ryu Edition Controller",
       "variation": "Capcom Playstation Street Fighter Ryu Edition Controller",
@@ -392,8 +512,16 @@
       },
       "developer": null,
       "external_id": "cv:domina-lara-croft-tomb-raider-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/domina-lara-croft-tomb-raider-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/domina-lara-croft-tomb-raider-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11164/lara-croft-tomb-raider-front-1591960198-5.webp"
@@ -408,6 +536,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/domina-lara-croft-tomb-raider-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Domina Lara Croft Tomb Raider Controller",
       "variation": "Domina Lara Croft Tomb Raider Controller",
@@ -448,8 +583,16 @@
       },
       "developer": null,
       "external_id": "cv:eidos-playstation-2-tomb-raider-legend-hitman-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/eidos-playstation-2-tomb-raider-legend-hitman-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/eidos-playstation-2-tomb-raider-legend-hitman-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/11167/tomb-raider-legend-hitman-eidos-controller-front-1591960681-91.webp"
@@ -463,6 +606,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/eidos-playstation-2-tomb-raider-legend-hitman-controller"
+        }
+      ],
       "subtitle": null,
       "title": "Eidos PlayStation 2 Tomb Raider Legend + Hitman Controller",
       "variation": "Eidos PlayStation 2 Tomb Raider Legend + Hitman Controller",
@@ -498,13 +648,22 @@
       },
       "developer": null,
       "external_id": "cv:freak-series-berserker-controller-for-ps2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/freak-playstation-2-series-berserker-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-berserker-controller-for-ps2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29095/freak-playstation-2-series-berserker-controller-front-view2023-08-10-215112.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-berserker-controller-for-ps2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29094/freak-playstation-2-series-berserker-controller-front-view2023-08-10-215110.jpg"
@@ -519,6 +678,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/freak-series-berserker-controller-for-ps2"
+        }
+      ],
       "subtitle": null,
       "title": "Freak Playstation 2 Series Berserker Controller",
       "variation": "Freak Playstation 2 Series Berserker Controller",
@@ -554,13 +720,22 @@
       },
       "developer": null,
       "external_id": "cv:freak-series-fleshy-controller-for-ps2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/freak-playstation-2-series-fleshy-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-fleshy-controller-for-ps2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29097/freak-playstation-2-series-fleshy-controller-front-view2023-08-10-215601.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-fleshy-controller-for-ps2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29096/freak-playstation-2-series-fleshy-controller-back-view2023-08-10-215559.jpg"
@@ -575,6 +750,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/freak-series-fleshy-controller-for-ps2"
+        }
+      ],
       "subtitle": null,
       "title": "Freak Playstation 2 Series Fleshy Controller",
       "variation": "Freak Playstation 2 Series Fleshy Controller",
@@ -610,6 +792,13 @@
       },
       "developer": null,
       "external_id": "cv:16mb-memory-card-with-magicgate-ps2-sony-playstation-2-katana-games-accessories-inc",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/katana-games-playstation-2-16mb-memory-card",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -619,6 +808,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/16mb-memory-card-with-magicgate-ps2-sony-playstation-2-katana-games-accessories-inc"
+        }
+      ],
       "subtitle": null,
       "title": "Katana Games PlayStation 2 16MB Memory card",
       "variation": "Katana Games PlayStation 2 16MB Memory card",
@@ -649,43 +845,58 @@
       },
       "developer": null,
       "external_id": "cv:capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/nubytech-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-2.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-3.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-4.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-5.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-6.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-7.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-8.webp"
@@ -700,6 +911,13 @@
       "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller"
+        }
+      ],
       "subtitle": null,
       "title": "NubyTech PlayStation 2 Biohazard 4 Black Prototype Chainsaw Controller",
       "variation": "NubyTech PlayStation 2 Biohazard 4 Black Prototype Chainsaw Controller",

@@ -42,8 +42,8 @@ def test_platform_entries_are_complete() -> None:
 def test_gameboy_and_gba_keep_their_part_ids() -> None:
     assert [p["id"] for p in platforms.PLATFORMS["gameboy"]["parts"]] == ["gb", "gbc"]
     assert [p["id"] for p in platforms.PLATFORMS["gba"]["parts"]] == ["gba"]
-    assert platforms.PLATFORMS["nes"]["version"] == "2.0.0"
-    assert platforms.PLATFORMS["genesis"]["version"] == "2.0.0"
+    assert platforms.PLATFORMS["nes"]["version"] == "2.1.0"
+    assert platforms.PLATFORMS["genesis"]["version"] == "2.1.0"
 
 
 def test_component_templates_have_exactly_one_primary() -> None:

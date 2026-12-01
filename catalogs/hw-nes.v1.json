@@ -90,12 +90,54 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Entertainment System models",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Entertainment System",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Family Computer Disk System",
+        "url": "https://en.wikipedia.org/wiki/Family_Computer_Disk_System"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: NES Classic Edition",
+        "url": "https://en.wikipedia.org/wiki/NES_Classic_Edition"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (nes)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/nes.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-nes",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "NES"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -133,6 +175,13 @@
       },
       "developer": null,
       "external_id": "cv:bobmark-international-mt-777dx-famiclone-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/bobmark-international-mt-777dx-famiclone-console",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -142,6 +191,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/bobmark-international-mt-777dx-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "BobMark International MT-777DX Famiclone Console",
       "variation": "BobMark International MT-777DX Famiclone",
@@ -185,6 +241,7 @@
       "external_id": "cv:cca-nes-top-game-vg-8000-famiclone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cca-nes-top-game-vg-8000-famiclone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20767/famiclone-cce-top-game-vg-8000-br-front-1650663576-1.webp"
@@ -198,6 +255,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cca-nes-top-game-vg-8000-famiclone"
+        }
+      ],
       "subtitle": null,
       "title": "CCA NES Top Game VG 8000 Famiclone",
       "variation": "CCA NES Top Game VG 8000 Famiclone",
@@ -240,36 +304,43 @@
       "external_id": "cv:dendy-classic-2-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13567/dendy-classic-2-front-1598384461-70.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13561/dendy-classic-2-front-1598384451-38.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13562/dendy-classic-2-back-1598384451-61.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13563/dendy-classic-2-front-1598384455-52.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13564/dendy-classic-2-detail-1598384455-48.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13565/dendy-classic-2-detail-1598384457-28.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13566/dendy-classic-2-side-1598384459-66.webp"
@@ -283,6 +354,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Classic 2 Famiclone Console",
       "variation": "Dendy Classic 2 Famiclone",
@@ -325,31 +403,37 @@
       "external_id": "cv:dendy-classic-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13560/dendy-classic-front-1598384271-17.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13555/dendy-classic-back-1598384263-52.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13556/dendy-classic-detail-1598384263-89.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13557/dendy-classic-front-1598384266-8.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13558/dendy-classic-front-1598384267-62.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13559/dendy-classic-other-1598384270-35.webp"
@@ -363,6 +447,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Classic Famiclone Console",
       "variation": "Dendy Classic Famiclone",
@@ -406,26 +497,31 @@
       "external_id": "cv:dendy-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/7933/dendy-famiclone-front-1586006681-87.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7936/dendy-famiclone-front-1586006705-60.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7937/dendy-famiclone-front-1586006712-43.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7934/dendy-famiclone-front-1586006690-99.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7935/dendy-famiclone-front-1586006693-54.webp"
@@ -439,6 +535,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": 1994,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Famiclone Console",
       "variation": "Dendy Famiclone",
@@ -481,31 +584,37 @@
       "external_id": "cv:dendy-junior-ii-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13541/dendy-junior-ii-side-1598383115-14.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13536/dendy-junior-ii-other-1598383107-65.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13537/dendy-junior-ii-1598383107-24.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13538/dendy-junior-ii-detail-1598383110-70.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13539/dendy-junior-ii-back-1598383111-27.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13540/dendy-junior-ii-front-1598383114-38.webp"
@@ -519,6 +628,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Junior II Famiclone Console",
       "variation": "Dendy Junior II Famiclone",
@@ -561,36 +677,43 @@
       "external_id": "cv:dendy-junior-iip-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13548/dendy-junior-iip-back-1598383495-9.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13542/dendy-junior-iip-detail-1598383485-83.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13543/dendy-junior-iip-detail-1598383485-45.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13544/dendy-junior-iip-detail-1598383488-7.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13545/dendy-junior-iip-back-1598383489-39.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13546/dendy-junior-iip-front-1598383491-9.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13547/dendy-junior-iip-front-1598383492-39.webp"
@@ -604,6 +727,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Junior IIP Famiclone Console",
       "variation": "Dendy Junior IIP Famiclone",
@@ -646,31 +776,37 @@
       "external_id": "cv:dendy-junior-ivp-famiclone-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13549/dendy-junior-ivp-front-1598383761-57.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13550/dendy-junior-ivp-detail-1598383761-12.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13551/dendy-junior-ivp-other-1598383764-24.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13552/dendy-junior-ivp-other-1598383765-39.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13553/dendy-junior-ivp-front-1598383767-76.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/13554/dendy-junior-ivp-back-1598383768-45.webp"
@@ -684,6 +820,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Dendy Junior IVP Famiclone Console",
       "variation": "Dendy Junior IVP Famiclone",
@@ -727,6 +870,7 @@
       "external_id": "cv:dynacom-dynavision-2-famiclone-br",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dynacom-dynavision-2-famiclone-br",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20770/famiclone-dynavision-2-br-front-1650666875-31.webp"
@@ -740,6 +884,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dynacom-dynavision-2-famiclone-br"
+        }
+      ],
       "subtitle": null,
       "title": "Dynacom Dynavision 2 Famiclone [BR]",
       "variation": "Dynacom Dynavision 2 Famiclone",
@@ -780,18 +931,28 @@
       },
       "developer": null,
       "external_id": "cv:fc-compatible-player-famiclone-pink-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/fc-compatible-player-famiclone-pink-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-compatible-player-famiclone-pink-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29765/7jY158SG7tB0mq0b0yqEDAkhsCBMgs-metaRFNDMDQxMzEuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-compatible-player-famiclone-pink-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29766/DQJfIyENeecVxWWDgqNhE1OuxFJ2xR-metaRFNDMDQxMzIuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-compatible-player-famiclone-pink-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29767/QnW4eSbRQAul3Xn6w4CBnCyShVLN8R-metaRFNDMDQxMzMuSlBH-.jpg"
@@ -805,6 +966,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/fc-compatible-player-famiclone-pink-console"
+        }
+      ],
       "subtitle": null,
       "title": "FC Compatible Player Famiclone Pink Console",
       "variation": "FC Compatible Player Famiclone Pink",
@@ -845,23 +1013,34 @@
       },
       "developer": null,
       "external_id": "cv:fc-home-88-famiclone-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/fc-home-88-famiclone-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29761/NFzOo3W3ZNYVyx9MqoeJhHA96pDY0Q-metaRFNDMDQxMjcuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29762/sOFenjbF794e3cL6pH0Ke6PjdXNIBj-metaRFNDMDQxMjguSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29763/QNm0zhi6hi7iUsaowZVzFjvbloHrWe-metaRFNDMDQxMjkuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29764/NbUoupdzcgFzp86tGcWXRTa5P4mfIw-metaRFNDMDQxMzAuSlBH-.jpg"
@@ -875,6 +1054,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "FC Home 88 Famiclone Console",
       "variation": "FC Home 88 Famiclone",
@@ -915,23 +1101,34 @@
       },
       "developer": null,
       "external_id": "cv:fami-comfort-famiclone-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/fami-comfort-famiclone-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29768/zYGdMpCU0wcZle6C4RVmKn09Z9BxxL-metaRFNDMDQxMzQuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/33141/fami-comfort-famiclone-console-detail-closeup2024-06-01-195345.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/33142/fami-comfort-famiclone-console-box-art2024-06-01-195409.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29769/XgBp7taxI1K8YX1pWSUuf4Z3u2htum-metaRFNDMDQxMzUuSlBH-.jpg"
@@ -945,6 +1142,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console"
+        }
+      ],
       "subtitle": null,
       "title": "Fami Comfort Famiclone Console",
       "variation": "Fami Comfort Famiclone",
@@ -988,26 +1192,31 @@
       "external_id": "cv:famiclone-ken-boy-console",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/24125/ken-boy-1670749643-100.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24126/ken-boy-1670749643-88.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24127/ken-boy-other-1670749647-87.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24362/ken-boy-side-1671825155-86.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24363/ken-boy-front-1671825155-38.webp"
@@ -1021,6 +1230,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console"
+        }
+      ],
       "subtitle": null,
       "title": "Famiclone Ken Boy Console",
       "variation": "Famiclone Ken Boy",
@@ -1061,13 +1277,22 @@
       },
       "developer": null,
       "external_id": "cv:famiclone-tv-game-9000-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/famiclone-tv-game-9000-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-tv-game-9000-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/31803/famiclone-tv-game-9000-console2024-03-20-101614.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/famiclone-tv-game-9000-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23266/tv-game-9000-aros-front-1665317436-4.webp"
@@ -1081,6 +1306,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famiclone-tv-game-9000-console"
+        }
+      ],
       "subtitle": null,
       "title": "Famiclone TV-GAME 9000 Console",
       "variation": "Famiclone TV-GAME 9000",
@@ -1123,6 +1355,7 @@
       "external_id": "cv:famicom-clone-console-tw",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/famicom-clone-console-tw",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/13869/famicom-clone-tw-front-1599503729-99.webp"
@@ -1136,6 +1369,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/famicom-clone-console-tw"
+        }
+      ],
       "subtitle": null,
       "title": "Famicom Clone Console [TW]",
       "variation": "Clone",
@@ -1176,13 +1416,22 @@
       },
       "developer": null,
       "external_id": "cv:game-computer-famiclone-gold-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/game-computer-famiclone-gold-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-computer-famiclone-gold-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29759/2mK1jjD5Gc3qYdQ4BnW6IRzgWGHBM8-metaRFNDMDQxMjUuSlBH-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-computer-famiclone-gold-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29760/sFb4uSIdGNBmdA5VUF4gB5ws9moTPw-metaRFNDMDQxMjYuSlBH-.jpg"
@@ -1196,6 +1445,13 @@
       "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-computer-famiclone-gold-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Computer Famiclone Gold Console",
       "variation": "Game Computer Famiclone Gold",
@@ -1219,6 +1475,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:familycomputer-hvc001-jp-redwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/family-computer-hvc-001-red-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1227,6 +1490,13 @@
       "related_items_group": "8848bf94-faad-5df8-b079-b5d382fda518",
       "release_date": "1983-07-15",
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Family Computer HVC-001 Red/White (JP)",
       "variation": "Red/White",
@@ -1250,6 +1520,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:familycomputerav-hvc101-jp-graywhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/family-computer-av-hvc-101-gray-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1258,6 +1535,13 @@
       "related_items_group": "293c55d3-ed13-566c-93b5-428ea37bc620",
       "release_date": "1993-12-01",
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Family Computer AV HVC-101 Gray/White (JP)",
       "variation": "Gray/White",
@@ -1280,8 +1564,16 @@
       },
       "developer": null,
       "external_id": "hw:nes:familycomputerdisksystem-hvc022-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom-disk-system/family-computer-disk-system-hvc-022",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg",
           "source": "Wikimedia Commons: File:Family Computer Disk System for sale used in Kanagawa 2022 Aug 14 06PM.jpeg (CC BY 4.0, Nesnad)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg/960px-Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -1294,6 +1586,18 @@
       "related_items_group": "5a375d4f-9d32-542c-aa8e-fdadb7570786",
       "release_date": "1986-02-21",
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg",
+          "url": "https://commons.wikimedia.org/wiki/File:Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg"
+        }
+      ],
       "subtitle": null,
       "title": "Family Computer Disk System HVC-022 (JP)",
       "variation": null,
@@ -1337,6 +1641,7 @@
       "external_id": "cv:cce-nes-top-game-vg-9000-famiclone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cce-nes-top-game-vg-9000-famiclone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20768/nes-clone-cce-top-game-vg-9000-br-front-1650665337-75.webp"
@@ -1350,6 +1655,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1990,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cce-nes-top-game-vg-9000-famiclone"
+        }
+      ],
       "subtitle": null,
       "title": "CCE NES Top Game VG 9000 Famiclone",
       "variation": "CCE Top Game VG 9000 Famiclone",
@@ -1393,21 +1705,25 @@
       "external_id": "cv:cce-nes-turbo-game-vg-9000t-famiclone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20867/nes-clone-cce-turbo-game-vg-9000t-br-front-1651088407-6.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24206/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974818-16.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24207/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974818-82.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24208/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974821-95.webp"
@@ -1421,6 +1737,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1991,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone"
+        }
+      ],
       "subtitle": null,
       "title": "CCE NES Turbo Game VG 9000T Famiclone",
       "variation": "CCE Turbo Game VG 9000T Famiclone",
@@ -1464,36 +1787,43 @@
       "external_id": "cv:dismac-bit-system",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/21192/bit-system-1652581941-78.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21193/bit-system-1652581941-77.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21194/bit-system-1652581947-5.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24197/bit-system-other-1670974146-22.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24198/bit-system-front-1670974146-54.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24199/bit-system-front-1670974149-56.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/dismac-bit-system",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24200/bit-system-front-1670974150-33.webp"
@@ -1507,6 +1837,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dismac-bit-system"
+        }
+      ],
       "subtitle": null,
       "title": "Dismac Bit System",
       "variation": "Dismac Bit System",
@@ -1550,6 +1887,7 @@
       "external_id": "cv:dynacom-daynavision-4-radical-nes-clone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dynacom-daynavision-4-radical-nes-clone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/31357/2JaiRIgB9Kz8bHyD3OuRxQ53vmmTFH-metaaW1hZ2VzICgxKS5qcGVn-.jpg"
@@ -1563,6 +1901,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": "1995-05-01",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dynacom-daynavision-4-radical-nes-clone"
+        }
+      ],
       "subtitle": null,
       "title": "Dynacom / Daynavision 4 Radical Console",
       "variation": "Dynacom / Daynavision 4 Radical",
@@ -1606,6 +1951,7 @@
       "external_id": "cv:dynacom-nes-dynavision-3-action-clone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-3-action-clone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20772/nes-clone-dynavision-action-br-front-1650667272-97.webp"
@@ -1619,6 +1965,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1991,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-3-action-clone"
+        }
+      ],
       "subtitle": null,
       "title": "Dynacom NES  Dynavision 3 Action Clone",
       "variation": "Dynacom Dynavision 3 Action Clone",
@@ -1662,6 +2015,7 @@
       "external_id": "cv:dynacom-nes-dynavision-radical-3-clone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-radical-3-clone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20771/nes-clone-dynavision-radical-br-front-1650667194-5.webp"
@@ -1675,6 +2029,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1991,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-radical-3-clone"
+        }
+      ],
       "subtitle": null,
       "title": "Dynacom NES Dynavision Radical 3 Clone",
       "variation": "Dynacom Dynavision Radical 3 Clone",
@@ -1718,6 +2079,7 @@
       "external_id": "cv:dynacom-nes-handy-vision-clone",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dynacom-nes-handy-vision-clone",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/20773/nes-clone-handy-vision-br-front-1650667667-83.webp"
@@ -1731,6 +2093,13 @@
       "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dynacom-nes-handy-vision-clone"
+        }
+      ],
       "subtitle": null,
       "title": "Dynacom NES Handy Vision Clone",
       "variation": "Dynacom Handy Vision Clone",
@@ -1753,13 +2122,22 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/nintendo-classic-mini-family-computer-clv-101",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20170617.jpg",
           "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20161110.jpg",
           "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -1772,6 +2150,23 @@
       "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
       "release_date": "2016-11-10",
       "release_year": 2016,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_CLV-101_20170617.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20170617.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_CLV-101_20161110.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20161110.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Classic Mini: Family Computer CLV-101 (JP)",
       "variation": null,
@@ -1795,13 +2190,22 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp-weeklyshonenjump50thanniversary",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/nintendo-classic-mini-family-computer-clv-101-weekly-shonen-jump-50th-anniversary",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20170617.jpg",
           "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20161110.jpg",
           "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -1814,6 +2218,23 @@
       "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
       "release_date": null,
       "release_year": 2016,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_CLV-101_20170617.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20170617.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_CLV-101_20161110.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20161110.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Classic Mini: Family Computer CLV-101 Weekly Shonen Jump 50th Anniversary (JP)",
       "variation": "Weekly Shonen Jump 50th Anniversary",
@@ -1838,6 +2259,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoclassicmininintendoentertainmentsystem-clv001-napal-nesclassicedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-classic-mini-nintendo-entertainment-system-clv-001-nes-classic-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1846,6 +2274,13 @@
       "related_items_group": "c7ed8b01-1b65-504a-b324-b4dec17cc7f1",
       "release_date": "2016-11-11",
       "release_year": 2016,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Classic Mini: Nintendo Entertainment System CLV-001 NES Classic Edition (NA/PAL)",
       "variation": "NES Classic Edition",
@@ -1869,6 +2304,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-pal-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nes/nintendo-entertainment-system-nes-001-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1877,6 +2319,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray (PAL)",
       "variation": "Gray",
@@ -1901,6 +2350,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-controldeck",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-control-deck",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1909,6 +2365,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1985,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray Control Deck (NA)",
       "variation": "Gray Control Deck",
@@ -1933,6 +2396,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-actionset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-action-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1941,6 +2411,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1988,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray [Action Set] (NA)",
       "variation": "Gray",
@@ -1965,6 +2442,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-challengeset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-challenge-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1973,6 +2457,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1990,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray [Challenge Set] (NA)",
       "variation": "Gray",
@@ -1997,6 +2488,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-deluxesetrob",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-deluxe-set-rob",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -2005,6 +2503,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1985,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray [Deluxe Set (R.O.B.)] (NA)",
       "variation": "Gray",
@@ -2029,6 +2534,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-powerset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-power-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -2037,6 +2549,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray [Power Set] (NA)",
       "variation": "Gray",
@@ -2061,6 +2580,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-sportsset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-001-gray-sports-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -2069,6 +2595,13 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-001 Gray [Sports Set] (NA)",
       "variation": "Gray",
@@ -2094,6 +2627,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes101-na-gray-toploader",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/nintendo-entertainment-system-nes-101-gray-top-loader",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -2102,6 +2642,18 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Entertainment System",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-101 Gray Top-loader (NA)",
       "variation": "Gray Top-loader",
@@ -2127,6 +2679,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:nintendoentertainmentsystem-nes101-pal-gray-toploader",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nes/nintendo-entertainment-system-nes-101-gray-top-loader",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -2135,6 +2694,18 @@
       "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
       "release_date": null,
       "release_year": 1993,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Entertainment System",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Entertainment System NES-101 Gray Top-loader (PAL)",
       "variation": "Gray Top-loader",
@@ -2157,6 +2728,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:sharpfamicomtv-c1-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/sharp-famicom-tv-c1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sharp",
@@ -2165,6 +2743,13 @@
       "related_items_group": "7b41621d-8f14-5e34-b110-6ad245c209cd",
       "release_date": null,
       "release_year": 1983,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Sharp Famicom TV C1 (JP)",
       "variation": null,
@@ -2188,6 +2773,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:sharpfamicomtitler-an510-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/sharp-famicom-titler-an-510-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sharp",
@@ -2196,6 +2788,13 @@
       "related_items_group": "354427dc-cda8-5c11-ab23-a27c81f87eb3",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Sharp Famicom Titler AN-510 Black (JP)",
       "variation": "Black",
@@ -2218,6 +2817,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:sharpnintendotelevision-c1-na",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nes/sharp-nintendo-television-c1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sharp",
@@ -2226,6 +2832,13 @@
       "related_items_group": "d7730ff9-c20e-52f0-9fdc-772d42323dfb",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Sharp Nintendo Television C1 (NA)",
       "variation": null,
@@ -2249,6 +2862,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:sharptwinfamicom-an500b-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/sharp-twin-famicom-an-500b-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sharp",
@@ -2257,6 +2877,13 @@
       "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Sharp Twin Famicom AN-500B Black (JP)",
       "variation": "Black",
@@ -2280,6 +2907,13 @@
       },
       "developer": null,
       "external_id": "hw:nes:sharptwinfamicom-an500r-jp-red",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-famicom/sharp-twin-famicom-an-500r-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sharp",
@@ -2288,6 +2922,13 @@
       "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
       "release_date": null,
       "release_year": 1986,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Entertainment_System_models",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models"
+        }
+      ],
       "subtitle": null,
       "title": "Sharp Twin Famicom AN-500R Red (JP)",
       "variation": "Red",
