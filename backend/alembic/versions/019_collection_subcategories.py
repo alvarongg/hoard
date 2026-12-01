@@ -1,7 +1,7 @@
 """N sub-categories per collection
 
 Revision ID: 019_collection_subcategories
-Revises: 017_pricecharting_url
+Revises: 018_wishlist_collections
 Create Date: 2026-12-01
 
 Adds ``collection_sub_categories`` and backfills it from the legacy

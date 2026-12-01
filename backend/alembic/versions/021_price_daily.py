@@ -1,7 +1,7 @@
 """daily price entry per price watch
 
 Revision ID: 021_price_daily
-Revises: 017_pricecharting_url
+Revises: 019_collection_subcategories
 Create Date: 2026-12-01
 
 Creates ``price_daily_entries`` (one row per watch and day). Idempotent: production
@@ -15,7 +15,7 @@ import sqlalchemy as sa
 from alembic import op
 
 revision: str = "021_price_daily"
-down_revision: str | None = "017_pricecharting_url"
+down_revision: str | None = "019_collection_subcategories"
 branch_labels: str | Sequence[str] | None = None
 depends_on: str | Sequence[str] | None = None
 
