@@ -89,6 +89,13 @@ El resumen de la copia se calcula a partir de las **partes** presentes, según s
 
 Este estado también decide qué precio de PriceCharting se usa para valorar la copia (ver [dashboard](#cómo-se-calcula-el-valor)).
 
+### Ítems repetidos y copias
+
+- **Ya lo tenés en otra colección.** Al elegir un ítem en «Agregar ítem», si esa misma edición ya está cargada, aparece un aviso con las copias existentes. «Usar la copia existente» la vincula a la colección actual (una sola copia compartida por ambas, sin duplicar datos). Si preferís otra copia física, seguí con el formulario y se crea una nueva.
+- **Copias iguales en una colección.** Cada alta de la misma edición es una copia distinta. En la lista se ven agrupadas en una tarjeta con la marca «×2» y un botón para desplegar cada copia con su estado.
+- **Comparar copias.** En la página de cualquiera de las copias aparece «Comparar copias»: una tabla con el estado general y el de cada parte (caja, manual, cartucho/disco, inserts…) lado a lado. Las filas que difieren se resaltan y llevan la etiqueta «Difiere» (no solo color).
+- **Editar por copia y por parte.** Cada celda es un selector: cambiás el estado de una copia o de una parte, o la marcás como «Falta». El cambio se guarda al instante.
+
 ### Autenticidad, compra y fotos
 
 - **Autenticidad**: Original, Repro o Bootleg (con notas). Es un filtro de "Mis ítems".

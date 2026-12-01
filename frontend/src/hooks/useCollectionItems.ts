@@ -27,6 +27,7 @@ export function useCollectionItems(collectionId: string, filters: CollectionItem
     queryClient.invalidateQueries({ queryKey: key });
     queryClient.invalidateQueries({ queryKey: ["items"] });
     queryClient.invalidateQueries({ queryKey: ["wishlist"] });
+    queryClient.invalidateQueries({ queryKey: ["duplicate-check"] });
   };
 
   const addItem = useMutation<CollectionItem, Error, CollectionItemCreate>({

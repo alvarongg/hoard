@@ -24,6 +24,7 @@ import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { Modal } from "../ui/Modal";
 import { Select } from "../ui/Select";
 import { CustomFieldsEditor } from "./CustomFieldsEditor";
+import { DuplicateNotice } from "./DuplicateNotice";
 import { PartsPicker } from "./PartsPicker";
 import { useCatalog } from "../../hooks/useCatalog";
 import { useFieldSchemas } from "../../hooks/useFieldSchemas";
@@ -261,6 +262,12 @@ function ItemFormStep({
           {t("addItem.change")}
         </Button>
       </div>
+
+      <DuplicateNotice
+        collectionId={collectionId}
+        catalogItemId={advanced ? editionId : card.id}
+        onShared={onDone}
+      />
 
       <label className="flex items-center gap-2 text-sm">
         <input type="checkbox" checked={advanced} onChange={(e) => onAdvanced(e.target.checked)} />

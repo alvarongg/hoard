@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useParams } from "react-router-dom";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { CopiesComparison } from "../components/items/CopiesComparison";
 import { ItemAttachments } from "../components/items/ItemAttachments";
 import { ItemBadges } from "../components/items/ItemBadges";
 import { ItemIdentityFields, type ItemIdentityValues } from "../components/items/ItemIdentityFields";
@@ -183,6 +184,8 @@ export function CollectionItemPage() {
           </p>
         </div>
       </div>
+
+      <CopiesComparison itemId={itemId} collectionId={collectionId} />
 
       <section aria-labelledby="item-details" className="mt-6 rounded-lg border border-gray-200 p-4">
         <h2 id="item-details" className="text-lg font-semibold">
