@@ -44,7 +44,7 @@ describe("BatchCapture", () => {
     await userEvent.selectOptions(await screen.findByLabelText("capture.assignTo"), "i1");
     await userEvent.click(screen.getByRole("button", { name: "capture.assign" }));
     await waitFor(() => expect(upload).toHaveBeenCalledTimes(1));
-    expect(upload.mock.calls[0][0]).toBe("i1");
+    expect(upload.mock.calls[0]?.[0]).toBe("i1");
     await waitFor(async () => expect(await listCaptures()).toHaveLength(0));
   });
 

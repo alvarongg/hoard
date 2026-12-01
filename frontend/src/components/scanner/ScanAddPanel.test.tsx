@@ -33,7 +33,7 @@ describe("ScanAddPanel", () => {
     render(<ScanAddPanel collectionId="c1" code="0045496830434" matches={[match]} onAdded={vi.fn()} />);
     await userEvent.click(screen.getByRole("button", { name: "scanner.addMatch:Super Mario Bros" }));
     expect(mutate).toHaveBeenCalledTimes(1);
-    expect(mutate.mock.calls[0][0]).toMatchObject({
+    expect(mutate.mock.calls[0]?.[0]).toMatchObject({
       catalogId: "cat1",
       collectionItem: { catalogItemId: "ci1", condition: "good" },
       extra: { catalogItemId: "ci1", barcode: "0045496830434" },
@@ -48,7 +48,7 @@ describe("ScanAddPanel", () => {
     await userEvent.type(screen.getByLabelText("scanner.titleLabel"), "Zelda");
     await userEvent.selectOptions(screen.getByLabelText("scanner.catalog"), "cat1");
     await userEvent.click(create);
-    expect(mutate.mock.calls[0][0]).toMatchObject({
+    expect(mutate.mock.calls[0]?.[0]).toMatchObject({
       catalogId: "cat1",
       title: "Zelda",
       extra: { barcode: "4006381333931" },
@@ -59,7 +59,7 @@ describe("ScanAddPanel", () => {
     render(<ScanAddPanel collectionId="c1" code={null} matches={[match]} onAdded={vi.fn()} />);
     await userEvent.selectOptions(screen.getByLabelText("scanner.condition"), "mint");
     await userEvent.click(screen.getByRole("button", { name: "scanner.addMatch:Super Mario Bros" }));
-    expect(mutate.mock.calls[0][0].collectionItem.condition).toBe("mint");
+    expect(mutate.mock.calls[0]?.[0]?.collectionItem.condition).toBe("mint");
   });
 
   it("has no accessibility violations", async () => {

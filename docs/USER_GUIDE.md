@@ -196,3 +196,17 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
 descargado en Configuración › Datos › Copias.
+
+## Escanear y capturar con la cámara (menú «Escanear»)
+
+Elegí una colección y uno de los tres modos:
+
+- **Código de barras / QR**: abre la cámara (usa `BarcodeDetector` del navegador si existe, y si no el decodificador ZXing incluido en la app, sin CDN). Hay linterna (si el dispositivo la tiene) y un campo para escribir el código a mano. El código se normaliza (UPC-A → EAN-13, ISBN-10 → ISBN-13) y se busca en `GET /api/lookup?code=` entre los ítems de catálogo locales (columna `barcode`, más `ean`/`upc`/`isbn` heredadas). Te propone coincidencias; **Agregar** hace el alta rápida en la colección, guarda el código en la copia y asocia el catálogo si hacía falta. Sin coincidencia podés crear el ítem mínimo (título + catálogo).
+- **Foto de la tapa (OCR)**: opcional y 100 % local con tesseract.js. El worker y el núcleo wasm se copian solos a `frontend/public/ocr/` al hacer `npm run build`/`dev` (`npm run ocr:assets`). Los **datos de idioma no se incluyen**: descargá una vez `eng.traineddata.gz`, `spa.traineddata.gz`, etc. (paquete `tessdata_fast`) y dejalos en `frontend/public/ocr/lang/` (o montá un volumen en `/ocr/lang` en nginx). Si falta algo, el modo muestra «OCR no instalado» y no pide nada a internet. El texto leído se busca por título en `GET /api/lookup/title?q=`.
+- **Captura por lote**: sacá N fotos seguidas; quedan en IndexedDB (base `hoard-capture`) aunque cierres la pestaña, y después asignás cada una a un ítem de la colección (se sube como foto del ítem) o la descartás.
+
+Los catálogos importados por CSV pueden traer columnas `barcode`, `ean`, `upc` o `isbn`, y los JSON de catálogo los mismos campos por ítem.
+
+### La cámara exige un contexto seguro
+
+Los navegadores solo dejan usar la cámara en **HTTPS o `localhost`**. En un homelab accedido por `http://192.168.x.x` la cámara queda bloqueada (la app lo avisa y deja el ingreso manual). Soluciones: publicar HOARD con TLS en nginx (certificado propio o de una CA interna instalada en el móvil; ver `nginx/conf.d/`), por ejemplo un `server { listen 443 ssl; ssl_certificate ...; ssl_certificate_key ...; location / { proxy_pass http://frontend; } location /api/ { proxy_pass http://backend; } }`; o, solo en Chrome para pruebas, marcar el origen en `chrome://flags/#unsafely-treat-insecure-origin-as-secure`.
