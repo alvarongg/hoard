@@ -1,6 +1,7 @@
 // Lectura de una URL en una pestaña inactiva del navegador del usuario.
 // Solo lee: no hace clic ni envía formularios. Cierra la pestaña SIEMPRE.
 import { fallbackFor } from "@/shared/adapters";
+import { NO_PERMISSION } from "./runner";
 import { extractInPage } from "@/shared/extract";
 import type { PageReading, Watch } from "@/types";
 
@@ -38,7 +39,7 @@ async function extract(tabId: number, watch: Watch): Promise<PageReading> {
 export async function readPageInTab(watch: Watch): Promise<PageReading> {
   const origin = `${new URL(watch.url).origin}/*`;
   if (!(await chrome.permissions.contains({ origins: [origin] }))) {
-    throw new Error(`sin permiso para ${origin}`);
+    throw new Error(`${NO_PERMISSION} ${origin}`);
   }
   const tab = await chrome.tabs.create({ url: watch.url, active: false });
   const tabId = tab.id;
