@@ -64,16 +64,26 @@ class CollectionService:
             data.collection_type, sub_ids[0] if sub_ids else None
         )
 
+        sub_service = CollectionSubCategoryService(self._db)
+        if data.collection_type == "single_category":
+            # Validate first and set the legacy column at construction: any query
+            # run after ``add`` autoflushes the INSERT, which must already satisfy
+            # check_single_category_restriction.
+            restricted_id = (await sub_service.load_valid(sub_ids))[0].id
+        else:
+            restricted_id = data.restricted_to_sub_category_id
+            await self._ensure_sub_category_exists(restricted_id)
+
         collection = Collection(
             **data.model_dump(exclude={"sub_category_ids", "restricted_to_sub_category_id"}),
+            restricted_to_sub_category_id=restricted_id,
             sub_categories=[],
         )
         report = SubCategorySyncReport()
-        self._db.add(collection)
-        if data.collection_type == "single_category":
-            report = await CollectionSubCategoryService(self._db).apply(collection, sub_ids)
-        else:
-            collection.restricted_to_sub_category_id = data.restricted_to_sub_category_id
+        with self._db.no_autoflush:
+            self._db.add(collection)
+            if data.collection_type == "single_category":
+                report = await sub_service.apply(collection, sub_ids)
         await self._db.commit()
         await self._db.refresh(collection)
         return self._with_report(collection, report)
@@ -259,6 +269,13 @@ class CollectionService:
                     "restricted_to_sub_category_id is required for single_category collections"
                 )
         # Note: We allow restricted_to_sub_category_id to be None for other types
+
+    async def _ensure_sub_category_exists(self, sub_category_id: str | None) -> None:
+        """Raise ValidationError (422) instead of a foreign-key error (500)."""
+        if sub_category_id is None:
+            return
+        if await self._db.get(SubCategory, sub_category_id) is None:
+            raise ValidationError(f"Sub-category '{sub_category_id}' does not exist")
 
     async def _check_name_unique(
         self, name: str, *, exclude_id: str | None = None

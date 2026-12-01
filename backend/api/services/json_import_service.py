@@ -34,6 +34,22 @@ def _parse_date(value: object) -> date | None:
         return None
 
 
+VALID_COLLECTION_TYPES = frozenset({"single_category", "multi_category", "mixed"})
+
+
+def importable_collection_type(requested: object, *, fallback: str, has_restriction: bool) -> str:
+    """Collection type to store on import.
+
+    Exports carry no sub-category, and ``single_category`` without one violates
+    ``check_single_category_restriction``; unknown types are not valid either.
+    """
+    if requested not in VALID_COLLECTION_TYPES:
+        return fallback
+    if requested == "single_category" and not has_restriction:
+        return fallback
+    return str(requested)
+
+
 class JsonImportService:
     """Imports a collection-export JSON envelope idempotently."""
 
@@ -144,7 +160,9 @@ class JsonImportService:
         if existing is None:
             collection = Collection(
                 name=name,
-                collection_type=coll_data.get("collection_type", "mixed"),
+                collection_type=importable_collection_type(
+                    coll_data.get("collection_type"), fallback="mixed", has_restriction=False
+                ),
             )
             actions.append({"op": "create_collection", "obj": collection})
             changes.append(
@@ -160,8 +178,10 @@ class JsonImportService:
                     "op": "update_collection",
                     "obj": existing,
                     "fields": {
-                        "collection_type": coll_data.get(
-                            "collection_type", existing.collection_type
+                        "collection_type": importable_collection_type(
+                            coll_data.get("collection_type"),
+                            fallback=existing.collection_type,
+                            has_restriction=existing.restricted_to_sub_category_id is not None,
                         )
                     },
                 }

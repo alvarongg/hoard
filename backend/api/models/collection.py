@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING
 
 from sqlalchemy import (
     Boolean,
+    CheckConstraint,
     Date,
     DateTime,
     ForeignKey,
@@ -45,6 +46,16 @@ class Collection(UUIDMixin, TimestampMixin, Base):
     """Personal collection model — single_category, multi_category, or mixed."""
 
     __tablename__ = "collections"
+    # Mirrors database/schema.sql so SQLite-based tests catch the same violations
+    # PostgreSQL does. Existing databases already have it (create_all skips them).
+    __table_args__ = (
+        CheckConstraint(
+            "(collection_type = 'single_category' "
+            "AND restricted_to_sub_category_id IS NOT NULL) "
+            "OR collection_type <> 'single_category'",
+            name="check_single_category_restriction",
+        ),
+    )
 
     name: Mapped[str] = mapped_column(String(200), nullable=False)
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
