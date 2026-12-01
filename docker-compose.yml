@@ -33,6 +33,7 @@ services:
       UPLOAD_DIR: /app/uploads
     volumes:
       - ./backend:/app
+      - ./catalogs:/app/catalogs:ro
       - uploads:/app/uploads
     ports:
       - "8000:8000"
