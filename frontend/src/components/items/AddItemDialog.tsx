@@ -23,7 +23,11 @@ import { ItemCover } from "../ui/ItemCover";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { Modal } from "../ui/Modal";
 import { Select } from "../ui/Select";
+import { CustomFieldsEditor } from "./CustomFieldsEditor";
 import { PartsPicker } from "./PartsPicker";
+import { useCatalog } from "../../hooks/useCatalog";
+import { useFieldSchemas } from "../../hooks/useFieldSchemas";
+import { cleanValues, type CustomValues } from "../../lib/customFields";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "./PurchaseSourceSelect";
 
 interface AddItemDialogProps {
@@ -181,6 +185,9 @@ function ItemFormStep({
   const [purchaseDate, setPurchaseDate] = useState("");
   const [notes, setNotes] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [custom, setCustom] = useState<CustomValues>({});
+  const catalog = useCatalog(card.catalogId);
+  const fieldSchemas = useFieldSchemas(catalog.data?.subCategoryId);
 
   const variants = useVariants(advanced ? card.id : undefined);
   const template = useItemComponents(editionId);
@@ -213,6 +220,8 @@ function ItemFormStep({
       ...(source.purchaseSource ? { purchaseSource: source.purchaseSource } : {}),
       ...(source.acquisitionSource ? { acquisitionSource: source.acquisitionSource } : {}),
     };
+    const customFields = cleanValues(custom);
+    if (Object.keys(customFields).length > 0) body.customFields = customFields;
     if ((advanced || partsTouched) && parts.length > 0) body.parts = parts;
     if (advanced) {
       if (country) body.countryOfOrigin = country.toUpperCase();
@@ -290,6 +299,13 @@ function ItemFormStep({
           <PurchaseSourceSelect value={source} onChange={setSource} />
         </div>
       </div>
+
+      {(fieldSchemas.data ?? []).length > 0 && (
+        <fieldset className="flex flex-col gap-2">
+          <legend className="text-sm font-medium">{t("customFields.title")}</legend>
+          <CustomFieldsEditor fields={fieldSchemas.data ?? []} values={custom} onChange={setCustom} />
+        </fieldset>
+      )}
 
       {template.isLoading && <LoadingSpinner />}
       {templateParts && (

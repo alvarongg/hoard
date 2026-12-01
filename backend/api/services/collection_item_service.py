@@ -21,9 +21,10 @@ from api.models.item_attachment import ItemAttachment
 from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
-from api.services.item_attachment_service import remove_item_attachment_files
+from api.services.audit_service import AuditService, snapshot
+from api.services.field_schema_service import FieldSchemaService
 from api.services.item_parts_service import ItemPartsService
-from core.config import get_settings
+from api.services.trash_service import TrashService
 from core.exceptions import NotFoundError, ValidationError
 
 #: purchase_source -> (supplier name, supplier type). Created on first use.
@@ -190,6 +191,8 @@ class CollectionItemService:
             item.primary_image_path = primary.get(item.id)  # type: ignore[attr-defined]
             item.from_wishlist = item.id in acquired  # type: ignore[attr-defined]
             item.supplier_name = sup_names.get(item.supplier_id or "")  # type: ignore[attr-defined]
+            catalog = item.catalog_item.catalog if item.catalog_item else None
+            item.sub_category_id = catalog.sub_category_id if catalog else None  # type: ignore[attr-defined]
 
     # ------------------------------------------------------------------
     # Writes
@@ -212,6 +215,9 @@ class CollectionItemService:
         self._validate_category_compatibility(collection, catalog_item)
 
         payload = data.model_dump(exclude=_CREATE_ONLY)
+        await FieldSchemaService(self._db).validate_values(
+            catalog_item.catalog.sub_category_id, data.custom_fields, enforce_required=True
+        )
         if payload.get("custom_fields") is None:
             payload.pop("custom_fields", None)
         sync_authenticity(payload)
@@ -230,6 +236,9 @@ class CollectionItemService:
         parts = ItemPartsService(self._db)
         rows = await parts.ensure_parts(item, data.parts)
         await parts._refresh_summary(item, rows)  # noqa: SLF001
+        AuditService(self._db).record_event(
+            "collection_item", item.id, "created", catalog_item.title
+        )
         await self._db.commit()
         return await self.get_by_id(item.id)
 
@@ -246,6 +255,7 @@ class CollectionItemService:
                 same ``related_items_group``.
         """
         item = await self.get_by_id(item_id)
+        before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
         purchase_source = update_data.pop("purchase_source", None)
         sync_authenticity(update_data)
@@ -258,27 +268,34 @@ class CollectionItemService:
             await self._validate_edition(item, new_catalog_id)
             item.catalog_item_id = new_catalog_id
 
+        if "custom_fields" in update_data:
+            current = await self._get_catalog_item(item.catalog_item_id)
+            await FieldSchemaService(self._db).validate_values(
+                current.catalog.sub_category_id,
+                update_data["custom_fields"],
+                enforce_required=True,
+            )
+
         for field, value in update_data.items():
             setattr(item, field, value)
 
         await self._db.flush()
         await ItemPartsService(self._db).refresh(item)
+        AuditService(self._db).record_changes(
+            "collection_item", item.id, before, snapshot(item), item.title_override
+        )
         await self._db.commit()
         return await self.get_by_id(item.id)
 
     async def delete(self, item_id: str) -> None:
-        """Delete the physical copy (hard delete, every membership goes with it).
+        """Move the physical copy to the trash (restorable from there).
 
         Raises:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_by_id(item_id)
-        await self._db.execute(
-            delete(ItemAttachment).where(ItemAttachment.collection_item_id == item_id)
-        )
-        await self._db.delete(item)
+        await TrashService(self._db).move_to_trash("collection_item", item)
         await self._db.commit()
-        remove_item_attachment_files(get_settings().UPLOAD_DIR, item_id)
 
     # ------------------------------------------------------------------
     # Memberships

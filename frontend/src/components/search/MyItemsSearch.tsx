@@ -6,6 +6,8 @@ import { collectionSearchApi } from "../../services/collectionSearchApi";
 import { uploadUrl } from "../../services/imagesApi";
 import { useCollections } from "../../hooks/useCollections";
 import { ItemCover } from "../ui/ItemCover";
+import { SmartLists } from "./SmartLists";
+import { useTags } from "../../hooks/useSmartLists";
 import { Badge } from "../ui/shadcn/badge";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { ErrorMessage } from "../ui/ErrorMessage";
@@ -88,6 +90,7 @@ export function MyItemsSearch({ collectionId }: Props) {
   }, [qDraft, state, setState]);
 
   const params = useMemo(() => toApiParams(state, collectionId), [state, collectionId]);
+  const knownTags = useTags().data ?? [];
   const query = useQuery({
     queryKey: ["my-items-search", params.toString()],
     queryFn: () => collectionSearchApi.search(params),
@@ -139,6 +142,12 @@ export function MyItemsSearch({ collectionId }: Props) {
           )}
         </div>
 
+        <SmartLists
+          state={state}
+          canSave={filterCount > 0 || state.q.trim() !== ""}
+          onApply={(next) => setState({ ...next, sort: next.sort, view: state.view })}
+        />
+
         <fieldset className="space-y-1 text-sm">
           <legend className="font-medium">{t("mySearch.goals")}</legend>
           <label className="flex items-center gap-2">
@@ -169,7 +178,46 @@ export function MyItemsSearch({ collectionId }: Props) {
               <option value="false">{t("mySearch.withoutPhotos")}</option>
             </select>
           </label>
+          <label className="mt-2 flex flex-col gap-1">
+            {t("mySearch.price")}
+            <select
+              className="rounded border border-border bg-surface px-2 py-1"
+              value={state.hasPrice}
+              onChange={(e) => update({ hasPrice: e.target.value as TriState })}
+            >
+              <option value="">{t("mySearch.any")}</option>
+              <option value="true">{t("mySearch.withPrice")}</option>
+              <option value="false">{t("mySearch.withoutPrice")}</option>
+            </select>
+          </label>
         </fieldset>
+
+        {knownTags.length > 0 && (
+          <fieldset className="text-sm">
+            <legend className="mb-1 font-medium">{t("mySearch.tags")}</legend>
+            <ul className="max-h-40 space-y-1 overflow-auto pr-1">
+              {knownTags.map((k) => (
+                <li key={k.tag}>
+                  <label className="flex items-center gap-2">
+                    <input
+                      type="checkbox"
+                      checked={state.tags.some((x) => x.toLowerCase() === k.tag.toLowerCase())}
+                      onChange={(e) =>
+                        update({
+                          tags: e.target.checked
+                            ? [...state.tags, k.tag]
+                            : state.tags.filter((x) => x.toLowerCase() !== k.tag.toLowerCase()),
+                        })
+                      }
+                    />
+                    <span className="min-w-0 flex-1 truncate">{k.tag}</span>
+                    <span className="text-xs text-content-muted">{k.count}</span>
+                  </label>
+                </li>
+              ))}
+            </ul>
+          </fieldset>
+        )}
 
         {data &&
           FACET_NAMES.filter((n) => !hidden.has(n) && (data.facets[n]?.length ?? 0) > 0).map((name) => (

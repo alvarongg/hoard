@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from api.auth import get_current_user, require_admin
 from api.routes.accessories import router as accessories_router
+from api.routes.audit import router as audit_router
 from api.routes.auth import public_router as auth_public_router
 from api.routes.auth import router as auth_router
 from api.routes.backups import router as backups_router
@@ -42,6 +43,7 @@ from api.routes.collector_workflow import (
 )
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
+from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
@@ -60,9 +62,11 @@ from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
 from api.routes.search import router as search_router
 from api.routes.sightings import router as sightings_router
+from api.routes.smart_lists import router as smart_lists_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
+from api.routes.trash import router as trash_router
 from api.routes.users import router as users_router
 from api.routes.wishlist import router as wishlist_router
 from core.config import get_settings
@@ -226,6 +230,10 @@ app.include_router(relations_router, prefix="/api", dependencies=_AUTH)
 app.include_router(loans_router, prefix="/api", dependencies=_AUTH)
 app.include_router(maintenance_planner_router, prefix="/api", dependencies=_AUTH)
 app.include_router(notifications_router, prefix="/api", dependencies=_AUTH)
+app.include_router(trash_router, prefix="/api", dependencies=_AUTH)
+app.include_router(audit_router, prefix="/api", dependencies=_AUTH)
+app.include_router(smart_lists_router, prefix="/api", dependencies=_AUTH)
+app.include_router(field_schemas_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")

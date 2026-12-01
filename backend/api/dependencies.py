@@ -6,6 +6,7 @@ from fastapi import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
+from api.services.audit_service import AuditService
 from api.services.backup_service import BackupService
 from api.services.catalog_image_service import CatalogImageService
 from api.services.catalog_import_service import CatalogImportService
@@ -24,6 +25,7 @@ from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
 from api.services.csv_import_service import CsvImportService
 from api.services.export_service import ExportService
+from api.services.field_schema_service import FieldSchemaService
 from api.services.image_service import ImageService
 from api.services.item_attachment_service import ItemAttachmentService
 from api.services.item_component_service import ItemComponentService
@@ -42,6 +44,7 @@ from api.services.search_service import SearchService
 from api.services.stats_service import StatsService
 from api.services.supplier_service import SupplierService
 from api.services.transaction_service import TransactionService
+from api.services.trash_service import TrashService
 from api.services.wishlist_service import WishlistService
 from core.config import Settings, get_settings
 from core.database import get_async_session
@@ -296,3 +299,16 @@ def get_loan_service(
 ) -> LoanService:
     """Provide a LoanService instance."""
     return LoanService(db)
+def get_trash_service(db: AsyncSession = Depends(get_db)) -> TrashService:
+    """Provide a TrashService instance."""
+    return TrashService(db)
+
+
+def get_audit_service(db: AsyncSession = Depends(get_db)) -> AuditService:
+    """Provide an AuditService instance."""
+    return AuditService(db)
+
+
+def get_field_schema_service(db: AsyncSession = Depends(get_db)) -> FieldSchemaService:
+    """Provide a FieldSchemaService instance."""
+    return FieldSchemaService(db)

@@ -85,6 +85,11 @@ export function Navigation() {
           </NavLink>
         </li>
         <li>
+          <NavLink to="/trash" className={linkClass}>
+            {t("navigation.trash")}
+          </NavLink>
+        </li>
+        <li>
           <NavLink to="/settings" className={linkClass}>
             {({ isActive }) => <NavLabel isActive={isActive}>{t("navigation.settings")}</NavLabel>}
           </NavLink>

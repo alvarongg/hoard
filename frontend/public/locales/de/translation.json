@@ -56,7 +56,8 @@
     "pending": "Ausstehend",
     "myItems": "Meine Objekte",
     "loans": "Verleih",
-    "maintenance": "Wartung"
+    "maintenance": "Wartung",
+    "trash": "Papierkorb"
   },
   "home": {
     "welcome": "Willkommen bei H.O.A.R.D.",
@@ -768,7 +769,9 @@
       "catalogs": "Kataloge",
       "data": "Daten",
       "extension": "Erweiterung",
-      "fx": "Wechselkurs"
+      "fx": "Wechselkurs",
+      "customFields": "Eigene Felder",
+      "audit": "Änderungsprotokoll"
     },
     "reduceMotion": "Animationen reduzieren",
     "reduceMotionHint": "Schaltet die meisten Animationen ab. Berücksichtigt auch die Systemeinstellung."
@@ -1590,7 +1593,11 @@
     "addToLabel": "Zielsammlung für {{title}}",
     "addConfirm": "{{title}} zur gewählten Sammlung hinzufügen",
     "add": "Hinzufügen",
-    "inCollection": "In dieser Sammlung suchen und filtern"
+    "inCollection": "In dieser Sammlung suchen und filtern",
+    "price": "Kaufpreis",
+    "withPrice": "Mit Preis",
+    "withoutPrice": "Ohne Preis",
+    "tags": "Tags"
   },
   "wipe": {
     "title": "Gesamte Sammlung löschen",
@@ -1683,5 +1690,92 @@
     "markDone": "Als erledigt markieren",
     "markDoneFor": "Wartung von {{title}} als erledigt markieren",
     "history": "Wartungsverlauf"
+  },
+  "tags": {
+    "title": "Tags",
+    "add": "Tag hinzufügen",
+    "placeholder": "Neues Tag und Enter",
+    "remove": "Tag {{tag}} entfernen"
+  },
+  "smartLists": {
+    "title": "Intelligente Listen",
+    "empty": "Speichere einen Filter, um ihn wiederzuverwenden.",
+    "name": "Name der Liste",
+    "save": "Speichern",
+    "delete": "Liste {{name}} löschen"
+  },
+  "customFields": {
+    "title": "Eigene Felder",
+    "hint": "Lege fest, welche zusätzlichen Daten jede Unterkategorie hat. Sie erscheinen im Formular und auf der Seite jedes Eintrags.",
+    "mainCategory": "Kategorie",
+    "subCategory": "Unterkategorie",
+    "empty": "Diese Unterkategorie hat keine eigenen Felder.",
+    "add": "Feld hinzufügen",
+    "key": "Schlüssel (a-z, 0-9, _)",
+    "keyInvalid": "Kleinbuchstaben, Ziffern und _, beginnend mit einem Buchstaben.",
+    "label": "Bezeichnung",
+    "type": "Typ",
+    "options": "Optionen (durch Komma getrennt)",
+    "required": "Pflichtfeld",
+    "create": "Feld anlegen",
+    "choose": "Auswählen…",
+    "editLabel": "Feld {{name}} bearbeiten",
+    "deleteLabel": "Feld {{name}} löschen",
+    "deleteYes": "Ja, löschen",
+    "types": {
+      "text": "Text",
+      "number": "Zahl",
+      "date": "Datum",
+      "boolean": "Ja / Nein",
+      "select": "Auswahlliste"
+    }
+  },
+  "history": {
+    "title": "Änderungsverlauf",
+    "adminTitle": "Änderungsprotokoll",
+    "adminHint": "Wer hat was wann geändert, über alle Einträge.",
+    "empty": "Keine Änderungen aufgezeichnet.",
+    "system": "System",
+    "emptyValue": "(leer)",
+    "filterType": "Eintragstyp",
+    "filterUser": "Benutzer",
+    "actions": {
+      "created": "Erstellt",
+      "deleted": "In den Papierkorb verschoben",
+      "restored": "Wiederhergestellt",
+      "purged": "Endgültig gelöscht",
+      "updated": "Geändert"
+    }
+  },
+  "trash": {
+    "title": "Papierkorb",
+    "description": "Gelöschte Einträge lassen sich wiederherstellen, bis der Papierkorb geleert wird.",
+    "empty": "Papierkorb leeren",
+    "emptyConfirm": "Alles wird endgültig gelöscht.",
+    "emptyYes": "Ja, leeren",
+    "filterType": "Typ",
+    "allTypes": "Alle",
+    "emptyTitle": "Der Papierkorb ist leer",
+    "emptyDescription": "Was du löschst, erscheint hier.",
+    "item": "Eintrag",
+    "type": "Typ",
+    "deletedAt": "Gelöscht",
+    "actions": "Aktionen",
+    "restore": "Wiederherstellen",
+    "restoreLabel": "{{name}} wiederherstellen",
+    "purge": "Endgültig löschen",
+    "purgeLabel": "{{name}} endgültig löschen",
+    "types": {
+      "collection_item": "Sammlungseintrag",
+      "catalog_item": "Katalogeintrag",
+      "wishlist_item": "Wunschlisteneintrag"
+    },
+    "retention": {
+      "title": "Aufbewahrung im Papierkorb",
+      "days": "Aufbewahrungstage",
+      "hint": "Nach dieser Frist werden Einträge automatisch gelöscht. 0 = nur manuelles Leeren.",
+      "invalid": "Gib eine Zahl zwischen 0 und 3650 ein.",
+      "saved": "Gespeichert."
+    }
   }
 }

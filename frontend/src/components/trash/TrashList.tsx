@@ -1,0 +1,61 @@
+import { useTranslation } from "react-i18next";
+import { Button } from "../ui/Button";
+import { EmptyState } from "../ui/EmptyState";
+import type { TrashEntry } from "../../types/trash";
+
+interface TrashListProps {
+  entries: TrashEntry[];
+  isAdmin: boolean;
+  onRestore: (entry: TrashEntry) => void;
+  onPurge: (entry: TrashEntry) => void;
+}
+
+/** Table of trashed rows with restore (everyone) and delete-forever (admin). */
+export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListProps) {
+  const { t, i18n } = useTranslation();
+  if (entries.length === 0) {
+    return <EmptyState title={t("trash.emptyTitle")} description={t("trash.emptyDescription")} />;
+  }
+  return (
+    <table className="w-full text-left text-sm">
+      <caption className="sr-only">{t("trash.title")}</caption>
+      <thead>
+        <tr className="border-b border-gray-200">
+          <th scope="col" className="py-2">{t("trash.item")}</th>
+          <th scope="col">{t("trash.type")}</th>
+          <th scope="col">{t("trash.deletedAt")}</th>
+          <th scope="col"><span className="sr-only">{t("trash.actions")}</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        {entries.map((entry) => (
+          <tr key={`${entry.entityType}-${entry.entityId}`} className="border-b border-gray-100">
+            <td className="py-2 font-medium">{entry.label}</td>
+            <td>{t(`trash.types.${entry.entityType}`)}</td>
+            <td>{new Date(entry.deletedAt).toLocaleString(i18n.language)}</td>
+            <td className="flex justify-end gap-2 py-2">
+              <Button
+                variant="secondary"
+                type="button"
+                aria-label={t("trash.restoreLabel", { name: entry.label })}
+                onClick={() => onRestore(entry)}
+              >
+                {t("trash.restore")}
+              </Button>
+              {isAdmin && (
+                <Button
+                  variant="danger"
+                  type="button"
+                  aria-label={t("trash.purgeLabel", { name: entry.label })}
+                  onClick={() => onPurge(entry)}
+                >
+                  {t("trash.purge")}
+                </Button>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
