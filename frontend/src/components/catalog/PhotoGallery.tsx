@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { CatalogImage } from "../../types/catalogSearch";
 import { ItemCover } from "../ui/ItemCover";
+import { ExternalAnchor } from "./SourcesList";
 
 interface PhotoGalleryProps {
   images: CatalogImage[];
@@ -21,6 +22,17 @@ export function PhotoGallery({ images, coverUrl, coverLocalUrl, title }: PhotoGa
   return (
     <div className="flex w-full max-w-sm flex-col gap-2">
       <ItemCover src={src} fallbackSrc={fallback} title={title} size="fluid" />
+      {current && (current.source || current.license || current.pageUrl) && (
+        <p className="text-xs text-content-muted" data-testid="photo-credit">
+          {[current.source, current.license].filter(Boolean).join(" · ")}
+          {current.pageUrl && (
+            <>
+              {current.source || current.license ? " · " : ""}
+              <ExternalAnchor href={current.pageUrl}>{t("sources.photoSource")}</ExternalAnchor>
+            </>
+          )}
+        </p>
+      )}
       {images.length > 1 && (
         <ul className="flex flex-wrap gap-2" aria-label={t("catalogUx.photos.title")}>
           {images.map((img, i) => (

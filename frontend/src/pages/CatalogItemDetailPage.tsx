@@ -11,7 +11,10 @@ import { PhotoGallery } from "../components/catalog/PhotoGallery";
 import { VariantsSection } from "../components/catalog/VariantsSection";
 import { PriceHistorySection } from "../components/priceHistory/PriceHistorySection";
 import { useCollections } from "../hooks/useCollections";
-import { useOwnership, usePriceLookup } from "../hooks/useCollectorWorkflow";
+import { useOwnership } from "../hooks/useCollectorWorkflow";
+import { GlobalPriceCard } from "../components/priceHistory/GlobalPriceCard";
+import { ItemSources } from "../components/catalog/ItemSources";
+import { CatalogItemPartsEditor } from "../components/catalog/CatalogItemPartsEditor";
 import { useUpdateCatalogItem } from "../hooks/useUpdateCatalogItem";
 import { useWishlist } from "../hooks/useWishlist";
 import { collectionItemsApi } from "../services/collectionItemsApi";
@@ -22,7 +25,6 @@ import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { Input } from "../components/ui/Input";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Modal } from "../components/ui/Modal";
 import { Select } from "../components/ui/Select";
@@ -40,7 +42,6 @@ export function CatalogItemDetailPage() {
   const from = (location.state as { from?: string } | null)?.from;
   const listUrl = from ?? (item ? `/catalogs/${item.catalogId}` : "/catalogs");
   const { data: ownership } = useOwnership(itemId);
-  const priceLookup = usePriceLookup(itemId as string);
   const { data: collections = [] } = useCollections();
   const wishlist = useWishlist();
 
@@ -49,11 +50,14 @@ export function CatalogItemDetailPage() {
   const [showEdit, setShowEdit] = useState(false);
   const updateItem = useUpdateCatalogItem(itemId as string);
   const [wishlistCollection, setWishlistCollection] = useState("");
-  const [priceUrl, setPriceUrl] = useState("");
   const [addError, setAddError] = useState<string | null>(null);
 
   if (isLoading) return <LoadingSpinner />;
   if (isError || !item) return <ErrorMessage message={t("common.error")} />;
+
+  const hasPhoto = Boolean(
+    item.coverImageUrl || item.coverLocalUrl || (item.images ?? []).length > 0,
+  );
 
   const handleAdd = async (result: AddToCollectionResult) => {
     setAddError(null);
@@ -102,6 +106,14 @@ export function CatalogItemDetailPage() {
           coverLocalUrl={item.coverLocalUrl}
           title={item.title}
         />
+        {!hasPhoto && isAdmin && (
+          <p className="text-sm text-amber-700" data-testid="no-photo-hint">
+            {t("sources.noPhotoHint")}{" "}
+            <a href="#photo-editor" className="underline">
+              {t("sources.noPhotoAction")}
+            </a>
+          </p>
+        )}
         <div>
         <h1 className="text-2xl font-bold">{item.title}</h1>
         {item.subtitle && <p className="text-gray-600">{item.subtitle}</p>}
@@ -164,37 +176,21 @@ export function CatalogItemDetailPage() {
 
       {item.description && <p>{item.description}</p>}
 
-      <Card>
-        <h2 className="mb-2 text-lg font-semibold">
-          {t("collector.price.title")}
-        </h2>
-        <div className="mb-3 flex items-end gap-2">
-          <div className="flex-1">
-            <Input
-              label={t("collector.price.url")}
-              placeholder="https://www.pricecharting.com/game/famicom/..."
-              value={priceUrl}
-              onChange={(e) => setPriceUrl(e.target.value)}
-            />
-          </div>
-          <Button
-            type="button"
-            onClick={() => priceLookup.mutate(priceUrl)}
-            disabled={!priceUrl.trim() || priceLookup.isPending}
-          >
-            {t("collector.price.lookup")}
-          </Button>
-        </div>
-        {priceLookup.isError && (
-          <p className="mb-2 text-sm text-red-600">
-            {t("collector.price.error")}
-          </p>
-        )}
-      </Card>
+      <GlobalPriceCard catalogItemId={item.id} />
+
+      <ItemSources item={item} />
 
       <VariantsSection itemId={item.id} />
 
-      {isAdmin && <PhotoEditor itemId={item.id} images={item.images ?? []} />}
+      {isAdmin && (
+        <CatalogItemPartsEditor itemId={item.id} catalogId={item.catalogId} />
+      )}
+
+      {isAdmin && (
+        <div id="photo-editor">
+          <PhotoEditor itemId={item.id} images={item.images ?? []} />
+        </div>
+      )}
 
       <PriceHistorySection catalogItemId={item.id} />
 

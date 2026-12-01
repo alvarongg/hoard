@@ -8,6 +8,7 @@ import { AddToCollectionForm } from "../components/collector/AddToCollectionForm
 import type { AddToCollectionResult } from "../components/collector/AddToCollectionForm";
 import { PriceAggregatesPanel } from "../components/wishlist/PriceAggregatesPanel";
 import { PriceWatchPanel } from "../components/priceWatch/PriceWatchPanel";
+import { GlobalPriceCard } from "../components/priceHistory/GlobalPriceCard";
 import { ItemCover } from "../components/ui/ItemCover";
 import { SightingList } from "../components/wishlist/SightingList";
 import { SightingForm } from "../components/wishlist/SightingForm";
@@ -217,6 +218,8 @@ export function WishlistDetailPage() {
       </div>
 
       <PriceAggregatesPanel aggregates={item.priceAggregates} currency={item.currency} />
+
+      <GlobalPriceCard catalogItemId={item.catalogItemId} />
 
       <PriceWatchPanel wishlistItemId={item.id} />
 

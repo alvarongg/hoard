@@ -47,6 +47,7 @@ from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
@@ -95,6 +96,20 @@ async def _fx_loop() -> None:
         await asyncio.sleep(6 * 3600)
 
 
+async def _mirror_retry_loop() -> None:
+    """Re-run the image mirror for rate-limited / transient failures that are due."""
+    from api.services.catalog_image_service import retry_due_images
+
+    while True:
+        await asyncio.sleep(300)
+        try:
+            await retry_due_images()
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            logging.getLogger(__name__).warning("mirror retry loop failed", exc_info=True)
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Create missing tables and the first admin before serving requests."""
@@ -107,14 +122,22 @@ async def lifespan(_app: FastAPI):
     async with async_session_factory() as session:
         await ensure_admin(session)
         await ensure_reference_data(session)
+        try:
+            from api.services.pricecharting_service import PriceChartingService
+
+            await PriceChartingService(session).backfill()
+        except Exception:  # never block startup on the tracking backfill
+            logging.getLogger(__name__).warning("PriceCharting backfill failed", exc_info=True)
     task = asyncio.create_task(_fx_loop())
     # Resume a half-done image mirror (pending rows survive restarts).
     resume = asyncio.create_task(kick_mirror())
+    retry_loop = asyncio.create_task(_mirror_retry_loop())
     try:
         yield
     finally:
         mirror_runner.stop()
         resume.cancel()
+        retry_loop.cancel()
         task.cancel()
 
 
@@ -148,6 +171,7 @@ _AUTH = [Depends(get_current_user)]
 app.include_router(auth_router, prefix="/api", dependencies=_AUTH)
 app.include_router(users_router, prefix="/api", dependencies=_AUTH)
 app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
+app.include_router(part_types_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_watches_router, prefix="/api", dependencies=_AUTH)
 app.include_router(extension_router, prefix="/api", dependencies=_AUTH)
 app.include_router(categories_router, prefix="/api", dependencies=_AUTH)

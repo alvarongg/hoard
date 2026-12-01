@@ -88,6 +88,12 @@ def _components_to_json(components) -> list[dict] | None:
     return [c.model_dump(exclude_none=True) for c in components]
 
 
+def _dump_list(entries) -> list[dict] | None:
+    if not entries:
+        return None
+    return [e.model_dump(exclude_none=True) for e in entries]
+
+
 def _images_to_json(images) -> list[dict] | None:
     if not images:
         return None
@@ -381,6 +387,7 @@ class CatalogImportService:
             "platform": meta.platform,
             "media": meta.media,
             "components": _components_to_json(meta.components),
+            "sources": _dump_list(meta.sources),
         }
 
         if existing is None:
@@ -451,6 +458,8 @@ class CatalogImportService:
         images = _images_to_json(payload.images)
         fields["images"] = images
         fields["components"] = _components_to_json(payload.components)
+        fields["sources"] = _dump_list(payload.sources)
+        fields["external_links"] = _dump_list(payload.external_links)
         if images and not fields.get("cover_image_url"):
             fields["cover_image_url"] = images[0]["url"]
 

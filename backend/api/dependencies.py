@@ -30,12 +30,10 @@ from api.services.item_parts_service import ItemPartsService
 from api.services.json_import_service import JsonImportService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
+from api.services.part_type_service import PartTypeService
 from api.services.pending_service import PendingService
 from api.services.price_history_service import PriceHistoryService
-from api.services.price_lookup_service import (
-    PriceChartingClient,
-    PriceLookupService,
-)
+from api.services.pricecharting_service import PriceChartingService
 from api.services.quick_add_service import QuickAddService
 from api.services.search_service import SearchService
 from api.services.stats_service import StatsService
@@ -256,15 +254,11 @@ def get_pending_service(
     return PendingService(db)
 
 
-def get_price_lookup_service(
+def get_pricecharting_service(
     db: AsyncSession = Depends(get_db),
-    settings: Settings = Depends(get_settings),
-) -> PriceLookupService:
-    """Provide a PriceLookupService (on-demand PriceCharting)."""
-    client = PriceChartingClient(settings.price_lookup_allowed_hosts_list)
-    return PriceLookupService(
-        db, client, enabled=settings.PRICE_LOOKUP_ENABLED
-    )
+) -> PriceChartingService:
+    """Provide a PriceChartingService (global price tracking; never fetches)."""
+    return PriceChartingService(db)
 
 
 def get_item_parts_service(
@@ -272,3 +266,8 @@ def get_item_parts_service(
 ) -> ItemPartsService:
     """Provide an ItemPartsService instance."""
     return ItemPartsService(db)
+
+
+def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
+    """Provide a PartTypeService instance."""
+    return PartTypeService(db)

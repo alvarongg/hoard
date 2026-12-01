@@ -47,6 +47,18 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("item_components", "component_key", "VARCHAR(50)", "VARCHAR(50)"),
     ("item_components", "role", "VARCHAR(30)", "VARCHAR(30)"),
     ("item_images", "component_key", "VARCHAR(50)", "VARCHAR(50)"),
+    # R1: sources, external links, photo-mirror retry state, global price watches.
+    ("catalogs", "sources", "JSONB", "JSON"),
+    ("catalog_items", "sources", "JSONB", "JSON"),
+    ("catalog_items", "external_links", "JSONB", "JSON"),
+    ("catalog_images", "error_kind", "VARCHAR(30)", "VARCHAR(30)"),
+    ("catalog_images", "retry_at", "TIMESTAMP", "DATETIME"),
+    ("price_watches", "source", "VARCHAR(30)", "VARCHAR(30)"),
+    ("price_observations", "extra_texts", "JSONB", "JSON"),
+    ("price_observations", "extra_prices", "JSONB", "JSON"),
+    ("price_observations", "resolved_url", "VARCHAR(2000)", "VARCHAR(2000)"),
+    ("price_observations", "structured_price_text", "VARCHAR(200)", "VARCHAR(200)"),
+    ("price_observations", "picked_price_text", "VARCHAR(200)", "VARCHAR(200)"),
 )
 
 #: Idempotent data backfills run after the columns/tables exist (both dialects).

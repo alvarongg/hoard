@@ -64,7 +64,9 @@ test('simple add: search the catalog, pick, short form, item appears', async ({ 
   // Simple mode never shows per-part conditions.
   await expect(dialog.getByLabel(/^(condition|condición)$/i)).toBeVisible();
   await expect(dialog.getByLabel(/purchase source|fuente de compra/i)).toBeVisible();
-  await expect(dialog.getByText(/^(parts|partes)$/i)).toHaveCount(0);
+  // The parts list is collapsed behind "Elegir partes" (one click opens it).
+  await expect(dialog.getByTestId('parts-picker')).not.toHaveAttribute('open', '');
+  await expect(dialog.getByLabel(/condición de|condition of/i).first()).toBeHidden();
 
   await dialog.getByLabel(/^(authenticity|autenticidad)$/i).selectOption('repro');
   await dialog.getByLabel(/^(price|precio)$/i).fill('12.5');

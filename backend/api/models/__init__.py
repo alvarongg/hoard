@@ -16,6 +16,7 @@ from api.models.collection import (
 from api.models.fx import FxRate
 from api.models.image import ItemImage
 from api.models.maintenance import MaintenanceSchedule
+from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
 from api.models.price_history import CatalogPriceHistory
 from api.models.price_watch import PriceObservation, PriceWatch
@@ -46,6 +47,7 @@ __all__ = [
     "ItemTransaction",
     "MainCategory",
     "MaintenanceSchedule",
+    "PartType",
     "PendingCompletion",
     "PriceObservation",
     "PriceWatch",

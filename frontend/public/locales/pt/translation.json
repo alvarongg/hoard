@@ -871,7 +871,9 @@
     "developer": "Desenvolvedor",
     "variation": "Variante",
     "variationPlaceholder": "ex.: com jogo / teclado / top-loader",
-    "variationDetails": "Detalhes da variante"
+    "variationDetails": "Detalhes da variante",
+    "pricechartingLink": "Link do PriceCharting",
+    "invalidUrl": "Deve começar com http:// ou https://"
   },
   "auth": {
     "subtitle": "Acesse sua coleção",
@@ -1095,7 +1097,28 @@
       "failures": "Falhas ({{count}})",
       "loadError": "Não foi possível ler o estado",
       "startError": "Não foi possível iniciar o download",
-      "missing": "Sem imagem na origem: {{missing}}"
+      "missing": "Sem imagem na origem: {{missing}}",
+      "retrying": "Nova tentativa automática pendente: {{count}}",
+      "reasonsTitle": "Motivos",
+      "status": {
+        "failed": "Falhas",
+        "pending": "Pendentes",
+        "missing": "Ignoradas"
+      },
+      "reasons": {
+        "rate_limited": "limite de requisições (429)",
+        "server_error": "erro do servidor de origem",
+        "network": "erro de rede",
+        "not_image": "não é uma imagem válida",
+        "html": "resposta HTML",
+        "lfs_pointer": "ponteiro Git LFS",
+        "symlink": "link simbólico sem destino",
+        "svg": "SVG ignorado",
+        "too_large": "arquivo muito grande",
+        "blocked_host": "host não permitido",
+        "http_error": "erro HTTP",
+        "not_found": "sem imagem na origem"
+      }
     }
   },
   "parts": {
@@ -1175,7 +1198,10 @@
       "book": "Livro",
       "dust_jacket": "Sobrecapa",
       "extras": "Extras"
-    }
+    },
+    "choose": "Escolher partes",
+    "chosenCount": "{{held}} de {{total}}",
+    "retired": "parte removida do catálogo"
   },
   "addItem": {
     "title": "Adicionar item",
@@ -1227,5 +1253,106 @@
     "deleteCopy": "Excluir a cópia",
     "deleteConfirm": "A cópia será excluída de todas as coleções. Tem certeza?",
     "deleteYes": "Sim, excluir"
+  },
+  "sources": {
+    "kinds": {
+      "data": "Dados",
+      "image": "Imagens",
+      "metadata": "Metadados",
+      "price": "Preço"
+    },
+    "sites": {
+      "pricecharting": "PriceCharting"
+    },
+    "itemTitle": "Fontes deste item",
+    "catalogTitle": "Fontes",
+    "attribution": "Os dados e as imagens pertencem às suas fontes e são usados conforme suas licenças.",
+    "photoSource": "Ver na fonte",
+    "noPhotoHint": "Sem foto nas fontes — envie uma.",
+    "noPhotoAction": "Ir ao editor de fotos"
+  },
+  "globalPrice": {
+    "title": "Preço global (PriceCharting)",
+    "loadError": "Não foi possível ler o preço global.",
+    "openLink": "Ver no PriceCharting",
+    "search": "Buscar no PriceCharting",
+    "verified": "link verificado",
+    "unverified": "link não verificado",
+    "notTracked": "O preço é acompanhado ao adicionar o item a uma lista de desejos.",
+    "states": {
+      "pending": "Pendente: a extensão lerá no seu navegador.",
+      "verifying": "Verificando no navegador: o PriceCharting pediu uma verificação.",
+      "error": "Erro: {{reason}}",
+      "ok": "Atualizado em {{date}}"
+    },
+    "unknownError": "motivo desconhecido",
+    "condition": "Estado",
+    "price": "Preço",
+    "chartTitle": "Histórico de preço global",
+    "conditions": {
+      "loose": "Solto",
+      "cib": "Completo (CIB)",
+      "new": "Novo / lacrado",
+      "graded": "Graduado",
+      "boxOnly": "Só caixa",
+      "manualOnly": "Só manual"
+    }
+  },
+  "partsEditor": {
+    "title": "Partes do item",
+    "source": "Origem da lista: {{source}}",
+    "sources": {
+      "item": "este item",
+      "catalog": "modelo do catálogo",
+      "sub_category": "subcategoria",
+      "kind_default": "modelo por tipo"
+    },
+    "list": "Partes",
+    "primary": "Principal",
+    "primaryOf": "{{part}} é a parte principal",
+    "default": "Normalmente incluída",
+    "defaultOf": "{{part}} vem normalmente incluída",
+    "moveUp": "Subir {{part}}",
+    "moveDown": "Descer {{part}}",
+    "remove": "Remover {{part}}",
+    "addFromLibrary": "Adicionar parte da biblioteca",
+    "searchPlaceholder": "Buscar parte…",
+    "add": "Adicionar",
+    "newType": "Não está? Criar um tipo de parte",
+    "newTypeName": "Nome",
+    "role": "Papel",
+    "roles": {
+      "primary": "Principal",
+      "packaging": "Embalagem",
+      "documentation": "Documentação",
+      "insert": "Inserto",
+      "accessory": "Acessório"
+    },
+    "createAndAdd": "Criar e adicionar",
+    "createError": "Não foi possível criar o tipo de parte.",
+    "needPrimary": "Marque exatamente uma parte como principal.",
+    "saved": "Partes salvas.",
+    "saveError": "Não foi possível salvar as partes.",
+    "resetDone": "Modelo restaurado.",
+    "applyConfirm": "Aplicar estas partes a todos os itens do catálogo? As listas próprias de cada item serão descartadas.",
+    "appliedAll": "Partes aplicadas a todo o catálogo.",
+    "loadError": "Não foi possível ler as partes.",
+    "save": "Salvar partes",
+    "reset": "Restaurar o modelo",
+    "applyToCatalog": "Aplicar a todo o catálogo"
+  },
+  "partTypes": {
+    "title": "Partes",
+    "description": "Biblioteca de tipos de partes (caixa, manual, garantia…) para os modelos dos itens.",
+    "loadError": "Não foi possível ler a biblioteca de partes.",
+    "name": "Nome do novo tipo",
+    "add": "Adicionar tipo",
+    "filter": "Filtrar",
+    "createError": "Não foi possível criar (já existe?).",
+    "deleteError": "Não é possível excluir: é padrão ou está em uso.",
+    "builtin": "padrão",
+    "rename": "Renomear",
+    "renameOf": "Renomear {{part}}",
+    "deleteOf": "Excluir {{part}}"
   }
 }

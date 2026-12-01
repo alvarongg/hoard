@@ -15,6 +15,12 @@ _CURRENCY_MARKERS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"£|gbp", re.I), "GBP"),
     (re.compile(r"¥|円|jpy|yen", re.I), "JPY"),
     (re.compile(r"r\$|brl", re.I), "BRL"),
+    (re.compile(r"\bmxn\b|\bmx\$|\bmex\$", re.I), "MXN"),
+    (re.compile(r"\bclp\b|\bcl\$", re.I), "CLP"),
+    (re.compile(r"\bcop\b|\bcol\$", re.I), "COP"),
+    (re.compile(r"\buyu\b|\$u\b|\buy\$", re.I), "UYU"),
+    (re.compile(r"\bcad\b|\bca\$|\bc\$", re.I), "CAD"),
+    (re.compile(r"\baud\b|\bau\$|\ba\$", re.I), "AUD"),
 ]
 
 _OUT_OF_STOCK = re.compile(

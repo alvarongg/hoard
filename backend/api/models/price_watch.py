@@ -27,6 +27,8 @@ class PriceWatch(Base, UUIDMixin, TimestampMixin):
     selectors: Mapped[dict] = mapped_column(_JSON, nullable=False, default=dict)
     interval_minutes: Mapped[int] = mapped_column(Integer, default=360, nullable=False)
     enabled: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
+    # "pricecharting" for auto-created global-price watches; None for shop watches.
+    source: Mapped[str | None] = mapped_column(String(30), nullable=True, index=True)
     currency_hint: Mapped[str | None] = mapped_column(String(3), nullable=True)
     check_requested_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 
@@ -64,6 +66,9 @@ class PriceObservation(Base, UUIDMixin):
     name_text: Mapped[str | None] = mapped_column(String(500), nullable=True)
     price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
     stock_text: Mapped[str | None] = mapped_column(String(300), nullable=True)
+    # Diagnostics sent by the extension (schema.org value / heuristically picked text).
+    structured_price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    picked_price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
     price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
     in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
@@ -71,5 +76,9 @@ class PriceObservation(Base, UUIDMixin):
     price_ars: Mapped[Decimal | None] = mapped_column(Numeric(16, 2), nullable=True)
     fx_rate: Mapped[Decimal | None] = mapped_column(Numeric(14, 4), nullable=True)
     fx_type: Mapped[str | None] = mapped_column(String(24), nullable=True)
+    # Extra readings (PriceCharting): raw texts and parsed USD amounts per key.
+    extra_texts: Mapped[dict | None] = mapped_column(_JSON, nullable=True)
+    extra_prices: Mapped[dict | None] = mapped_column(_JSON, nullable=True)
+    resolved_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
 
     watch: Mapped[PriceWatch] = relationship(back_populates="observations")

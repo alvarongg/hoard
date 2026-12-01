@@ -23,7 +23,7 @@ import { ItemCover } from "../ui/ItemCover";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { Modal } from "../ui/Modal";
 import { Select } from "../ui/Select";
-import { PartsEditor } from "./PartsEditor";
+import { PartsPicker } from "./PartsPicker";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "./PurchaseSourceSelect";
 
 interface AddItemDialogProps {
@@ -175,6 +175,7 @@ function ItemFormStep({
   const [source, setSource] = useState<PurchaseSourceValue>({});
   const [authenticity, setAuthenticity] = useState<Authenticity>("original");
   const [parts, setParts] = useState<PartInput[]>([]);
+  const [partsTouched, setPartsTouched] = useState(false);
   const [country, setCountry] = useState("");
   const [storage, setStorage] = useState("");
   const [purchaseDate, setPurchaseDate] = useState("");
@@ -182,13 +183,20 @@ function ItemFormStep({
   const [error, setError] = useState<string | null>(null);
 
   const variants = useVariants(advanced ? card.id : undefined);
-  const template = useItemComponents(advanced ? editionId : undefined);
+  const template = useItemComponents(editionId);
   const templateParts = template.data?.components;
 
   // Defaults come from the effective template; re-seed when the edition changes.
   useEffect(() => {
     if (templateParts) {
-      setParts(templateParts.map((p) => ({ key: p.key, isPresent: p.default })));
+      setParts(
+        templateParts.map((p) => ({
+          key: p.key,
+          isPresent: p.default,
+          condition: p.default ? "good" : null,
+        })),
+      );
+      setPartsTouched(false);
     }
   }, [templateParts]);
 
@@ -205,8 +213,8 @@ function ItemFormStep({
       ...(source.purchaseSource ? { purchaseSource: source.purchaseSource } : {}),
       ...(source.acquisitionSource ? { acquisitionSource: source.acquisitionSource } : {}),
     };
+    if ((advanced || partsTouched) && parts.length > 0) body.parts = parts;
     if (advanced) {
-      if (parts.length > 0) body.parts = parts;
       if (country) body.countryOfOrigin = country.toUpperCase();
       if (storage) body.storageLocation = storage;
       if (purchaseDate) body.purchaseDate = purchaseDate;
@@ -283,6 +291,24 @@ function ItemFormStep({
         </div>
       </div>
 
+      {template.isLoading && <LoadingSpinner />}
+      {templateParts && (
+        <PartsPicker
+          open={advanced}
+          template={templateParts.map((p) => ({
+            key: p.key,
+            nameEs: p.nameEs,
+            nameEn: p.nameEn,
+            role: p.role,
+          }))}
+          value={parts}
+          onChange={(next) => {
+            setParts(next);
+            setPartsTouched(true);
+          }}
+        />
+      )}
+
       {advanced && (
         <div className="flex flex-col gap-3">
           {editions.length > 1 && (
@@ -291,19 +317,6 @@ function ItemFormStep({
               value={editionId}
               onChange={(e) => setEditionId(e.target.value)}
               options={editions}
-            />
-          )}
-          {template.isLoading && <LoadingSpinner />}
-          {templateParts && (
-            <PartsEditor
-              template={templateParts.map((p) => ({
-                key: p.key,
-                nameEs: p.nameEs,
-                nameEn: p.nameEn,
-                role: p.role,
-              }))}
-              value={parts}
-              onChange={setParts}
             />
           )}
           <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
