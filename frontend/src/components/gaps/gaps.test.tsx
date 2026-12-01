@@ -89,7 +89,7 @@ describe("MissingItemsList", () => {
     await screen.findByText("Metroid");
     await userEvent.selectOptions(screen.getByLabelText("catalogUx.sort.label"), "price_desc");
     await waitFor(() =>
-      expect(vi.mocked(gapsApi.missing).mock.calls.at(-1)?.[2]).toMatchObject({ sort: "price_desc" }),
+      expect(vi.mocked(gapsApi.missing).mock.calls.slice(-1)[0]?.[2]).toMatchObject({ sort: "price_desc" }),
     );
   });
 
