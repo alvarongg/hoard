@@ -30,7 +30,7 @@ async function extract(tabId: number, watch: Watch): Promise<PageReading> {
   const [res] = await chrome.scripting.executeScript({
     target: { tabId },
     func: extractInPage,
-    args: [watch.selectors, PRICE_WAIT_MS, TEXT_CAP, { fallback: fallbackFor(watch.url, watch.selectors), title: watch.item_title }],
+    args: [watch.selectors, PRICE_WAIT_MS, TEXT_CAP, { fallback: fallbackFor(watch.url, watch.selectors), title: watch.item_title, stockRegex: watch.selectors.stock_pattern?.regex }],
   });
   if (!res?.result) throw new Error("la página no devolvió datos");
   return res.result as PageReading;

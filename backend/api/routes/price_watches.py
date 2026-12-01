@@ -159,3 +159,20 @@ async def extension_observation(
     watch_id: str, body: ObservationIn, svc: PriceWatchService = Depends(get_service)
 ):
     return await svc.record(watch_id, body)
+
+
+@ext_router.put("/watches/{watch_id}", response_model=WatchResponse)
+async def extension_update_watch(
+    watch_id: str,
+    body: WatchUpdate,
+    user: User = Depends(get_current_user),
+    svc: PriceWatchService = Depends(get_service),
+) -> dict:
+    """The extension saves a picked selector (or an edited setting) of an existing watch."""
+    return await svc.serialize(await svc.update(watch_id, body, user.id))
+
+
+@ext_router.post("/preview")
+async def extension_preview(body: ParsePreviewRequest) -> dict:
+    """How the app would read the texts the extension just tested on a page."""
+    return PriceWatchService.preview(body)

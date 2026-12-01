@@ -206,3 +206,12 @@ async def test_daily_entry_carries_stock_and_currency(client, ids) -> None:
     rows = (await client.get(f"/api/price-watches/{w['id']}/daily")).json()
     assert rows[-1]["stock_status"] == "low" and rows[-1]["stock_quantity"] == 3
     assert rows[-1]["currency"] == "USD"
+
+
+async def test_extension_can_update_watch_and_preview(client, ids) -> None:
+    w = await _create(client, ids["wl"])
+    sel = {"price": {"css": ".x", "xpath": "", "sample": "", "attr": None}}
+    r = await client.put(f"/api/extension/watches/{w['id']}", json={"selectors": sel})
+    assert r.status_code == 200 and r.json()["config_version"] == 2
+    p = await client.post("/api/extension/preview", json={"price_text": "US$ 5", "stock_text": "last one"})
+    assert p.json()["currency"] == "USD" and p.json()["stock"]["status"] == "last_one"

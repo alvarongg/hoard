@@ -46,7 +46,7 @@ function setup(watches: Watch[], read: (w: Watch) => Promise<PageReading>, over:
 describe("toObservation", () => {
   const w = makeWatch("w1");
   it("ok con textos crudos y sin interpretar", () => {
-    expect(toObservation(w, reading({ stockText: "Agotado" }))).toEqual({ ok: true, name_text: "Zelda", price_text: "$ 10", picked_price_text: "$ 10", stock_text: "Agotado" });
+    expect(toObservation(w, reading({ stockText: "Agotado" }))).toEqual({ ok: true, name_text: "Zelda", price_text: "$ 10", picked_price_text: "$ 10", stock_text: "sel=Agotado" });
   });
   it("precio no encontrado", () => {
     expect(toObservation(w, reading({ priceFound: false, priceText: "" }))).toEqual({ ok: false, error: "selector de precio no encontrado" });

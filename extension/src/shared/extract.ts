@@ -8,6 +8,8 @@ export interface ExtractOptions {
   fallback?: Selectors;
   /** Título del ítem de la wishlist (para elegir la mejor coincidencia en búsquedas). */
   title?: string;
+  /** Regex propia de stock del watch: también elige qué frase de la página se envía. */
+  stockRegex?: string;
 }
 
 /**
@@ -116,9 +118,14 @@ export async function extractInPage(
 
   const readStructured = (): PageReading["structured"] => {
     // 1) JSON-LD
-    type O = { price: string; currency: string; avail: string; range: boolean };
+    type O = { price: string; currency: string; avail: string; range: boolean; inventory: string };
     const offers: O[] = [];
     let name = "";
+    const inventoryOf = (o: Raw): string => {
+      const level = o.inventoryLevel as unknown;
+      const raw = level && typeof level === "object" ? ((level as Raw).value ?? (level as Raw).minValue) : level;
+      return raw === undefined || raw === null || !/^\d{1,6}$/.test(String(raw).trim()) ? "" : String(raw).trim();
+    };
     const collectOffer = (o: Raw): void => {
       const spec = (asList(o.priceSpecification)[0] ?? {}) as Raw;
       if (isType(o, "AggregateOffer") && o.offers) {
@@ -133,6 +140,7 @@ export async function extractInPage(
         currency: String(o.priceCurrency ?? spec.priceCurrency ?? ""),
         avail: availWords(o.availability),
         range,
+        inventory: inventoryOf(o),
       });
     };
     const visit = (node: unknown, depth: number): void => {
@@ -162,6 +170,7 @@ export async function extractInPage(
         price: first.price,
         currency: first.currency || metaContent('meta[property="product:price:currency"], meta[itemprop="priceCurrency"]'),
         availability: avail,
+        inventory: offers.find((o) => o.inventory)?.inventory ?? "",
         ambiguous: distinct.size > 1 || offers.some((o) => o.range),
         source: "json-ld",
       };
@@ -213,6 +222,60 @@ export async function extractInPage(
       firstAdd.getAttribute("aria-disabled") === "true" ||
       /(^|[\s_-])disabled([\s_-]|$)/i.test(firstAdd.className?.toString() ?? "");
     return disabled ? "out" : "in";
+  };
+
+  // ---------- stock: señales con su origen (el backend las interpreta) ----------
+  const STOCK_CANDIDATE = new RegExp(
+    "(only|just)\\s+(\\d+|one)\\s+(left|remaining|in stock)|last\\s+(one|item|unit|piece|copy)|\\d+\\s+(left|remaining)|in stock\\s*[(:]\\s*\\d+|low stock|limited stock|few left|out of stock|sold out|unavailable|pre-?order|" +
+      "solo\\s+(queda|quedan|hay)|quedan?\\s+\\d+|[uú]ltim[oa]s?\\s+unidad|agotad|sin stock|sin existencias|no disponible|preventa|" +
+      "esgotad|restam|[uú]ltima unidade|pr[eé]-?venda|dernier|plus que|il (n'en )?reste|[eé]puis|rupture|pr[eé]commande|" +
+      "nur noch|ausverkauft|vorbestell|nicht (mehr )?(verf|liefer)|letzte|ultim[oa]\\s+(pezzo|disponibile)|solo\\s+\\d+\\s+disponibil|esaurit|prevendita|在庫|残り|売り切れ|予約|品切れ|完売",
+    "i",
+  );
+  let customStock: RegExp | null = null;
+  try {
+    customStock = opts.stockRegex ? new RegExp(opts.stockRegex, "i") : null;
+  } catch {
+    customStock = null;
+  }
+  const stockPhrases = (): string[] => {
+    const skip = "nav,footer,header,aside,script,style,noscript,[class*=related],[class*=recommend],[class*=carousel],[class*=similar],[class*=cookie],[id*=cookie]";
+    const found: string[] = [];
+    const seen = new Set<string>();
+    const nodes = Array.from(document.body?.querySelectorAll("p,span,div,li,strong,b,em,small,label,td,h2,h3,h4,a,button") ?? []).slice(0, 4000);
+    for (const el of nodes) {
+      const raw = norm(el.textContent);
+      if (!raw || raw.length > 100 || el.closest(skip)) continue;
+      if (!STOCK_CANDIDATE.test(raw) && !(customStock && customStock.test(raw))) continue;
+      const key = raw.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      found.push(raw);
+      if (found.length >= 2) break;
+    }
+    return found;
+  };
+  const stockAttr = (): string => {
+    const el = document.querySelector("[data-stock],[data-inventory],[data-stock-quantity],[data-available-quantity],[data-qty-available]");
+    if (!el) return "";
+    for (const a of ["data-stock", "data-inventory", "data-stock-quantity", "data-available-quantity", "data-qty-available"]) {
+      const v = el.getAttribute(a)?.trim();
+      if (v && /^\d{1,6}$/.test(v)) return v;
+    }
+    return "";
+  };
+  const stockParts = (structured: PageReading["structured"]): PageReading["stockParts"] => {
+    const metaAvail = metaContent('meta[property="product:availability"], meta[property="og:availability"], meta[name="availability"]');
+    const hint = stockHint();
+    return {
+      sel: read("stock"),
+      ld: structured?.availability ?? "",
+      inv: structured?.inventory ?? "",
+      meta: metaAvail,
+      attr: stockAttr(),
+      text: stockPhrases(),
+      dom: hint === "out" ? "Out of stock" : hint === "in" ? "In stock" : "",
+    };
   };
 
   // ---------- desafíos anti-bot (solo se detectan; nunca se resuelven) ----------
@@ -268,6 +331,7 @@ export async function extractInPage(
     nameText: read("name") || structured?.name || "",
     priceText,
     stockText: read("stock"),
+    stockParts: stockParts(structured),
     priceFound: Boolean(priceText || structured?.price || (wantsAdapterPage && Object.keys(extraTexts).length)),
     hasPassword: Boolean(document.querySelector("input[type=password]")),
     finalUrl: location.href,
