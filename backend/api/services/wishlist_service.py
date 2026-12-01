@@ -22,6 +22,7 @@ from api.schemas.wishlist import (
     WishlistItemUpdate,
 )
 from api.services.collection_item_service import CollectionItemService
+from api.services.trash_service import TrashService
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
@@ -294,13 +295,13 @@ class WishlistService:
         await self._db.commit()
 
     async def delete(self, wishlist_item_id: str) -> None:
-        """Delete a wishlist item.
+        """Move a wishlist item to the trash.
 
         Raises:
             NotFoundError: If the wishlist item does not exist.
         """
         item = await self.get(wishlist_item_id)
-        await self._db.delete(item)
+        await TrashService(self._db).move_to_trash("wishlist_item", item)
         await self._db.commit()
 
     async def mark_acquired(

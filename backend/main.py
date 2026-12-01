@@ -59,6 +59,7 @@ from api.routes.sightings import router as sightings_router
 from api.routes.stats import router as stats_router
 from api.routes.suppliers import router as suppliers_router
 from api.routes.transactions import router as transactions_router
+from api.routes.trash import router as trash_router
 from api.routes.users import router as users_router
 from api.routes.wishlist import router as wishlist_router
 from core.config import get_settings
@@ -215,6 +216,7 @@ app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
+app.include_router(trash_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")

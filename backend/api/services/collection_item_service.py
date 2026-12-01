@@ -21,6 +21,7 @@ from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.item_parts_service import ItemPartsService
+from api.services.trash_service import TrashService
 from core.exceptions import NotFoundError, ValidationError
 
 #: purchase_source -> (supplier name, supplier type). Created on first use.
@@ -264,13 +265,13 @@ class CollectionItemService:
         return await self.get_by_id(item.id)
 
     async def delete(self, item_id: str) -> None:
-        """Delete the physical copy (hard delete, every membership goes with it).
+        """Move the physical copy to the trash (restorable from there).
 
         Raises:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_by_id(item_id)
-        await self._db.delete(item)
+        await TrashService(self._db).move_to_trash("collection_item", item)
         await self._db.commit()
 
     # ------------------------------------------------------------------

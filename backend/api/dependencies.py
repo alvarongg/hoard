@@ -39,6 +39,7 @@ from api.services.search_service import SearchService
 from api.services.stats_service import StatsService
 from api.services.supplier_service import SupplierService
 from api.services.transaction_service import TransactionService
+from api.services.trash_service import TrashService
 from api.services.wishlist_service import WishlistService
 from core.config import Settings, get_settings
 from core.database import get_async_session
@@ -271,3 +272,8 @@ def get_item_parts_service(
 def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
     """Provide a PartTypeService instance."""
     return PartTypeService(db)
+
+
+def get_trash_service(db: AsyncSession = Depends(get_db)) -> TrashService:
+    """Provide a TrashService instance."""
+    return TrashService(db)
