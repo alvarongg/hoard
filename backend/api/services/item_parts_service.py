@@ -188,8 +188,29 @@ class ItemPartsService:
                     "is_present": r.is_present,
                     "condition": r.condition,
                     "condition_notes": r.condition_notes,
+                    "retired": False,
+                    "unrecorded": False,
                 }
             )
+        # Parts the catalog dropped after this copy was registered stay visible.
+        in_template = {e["key"] for e in template}
+        for r in rows:
+            if r.component_key and r.component_key not in in_template:
+                parts.append(
+                    {
+                        "key": r.component_key,
+                        "name_es": r.component_name,
+                        "name_en": r.component_name,
+                        "role": r.role or "accessory",
+                        "default": False,
+                        "component_id": r.id,
+                        "is_present": r.is_present,
+                        "condition": r.condition,
+                        "condition_notes": r.condition_notes,
+                        "retired": True,
+                        "unrecorded": False,
+                    }
+                )
         return {"parts": parts, "summary": item.parts_summary}
 
     async def update_parts(self, item_id: str, inputs: list[PartInput]) -> dict:

@@ -291,7 +291,9 @@ class CatalogService:
                 raise ValidationError(f"Unknown image url '{img.url}'")
             manual = bool((prev or {}).get("manual")) or img.manual or is_local_url(img.url)
             entry = {"url": img.url, "type": img.type, "source": img.source
-                     or (prev or {}).get("source"), "manual": manual}
+                     or (prev or {}).get("source"), "manual": manual,
+                     "page_url": (prev or {}).get("page_url"),
+                     "license": (prev or {}).get("license")}
             out.append({k: v for k, v in entry.items() if v is not None})
         item.images = out or None
         item.cover_image_url = out[0]["url"] if out else None
@@ -343,6 +345,69 @@ class CatalogService:
             "source": "kind_default",
             "components": template_for(catalog.kind, catalog.media),
         }
+
+    async def set_item_components(self, item_id: str, parts: list[dict]) -> dict:
+        """Admin: write the item's parts override and keep it across re-imports."""
+        from api.services.part_type_service import PartTypeService
+
+        item = await self.get_item(item_id)
+        clean = await PartTypeService(self._db).validate_parts(parts)
+        if not clean:
+            raise ValidationError(
+                "An item needs at least one part; use reset to restore the template"
+            )
+        item.components = clean
+        self._mark_edited(item, "components")
+        await self._db.commit()
+        invalidate_cache()
+        return await self.effective_components(item_id)
+
+    async def reset_item_components(self, item_id: str) -> dict:
+        """Admin: drop the override so the catalog template applies again."""
+        item = await self.get_item(item_id)
+        item.components = None
+        cf = dict(item.custom_fields or {})
+        cf[EDITED_FIELDS_KEY] = sorted(set(cf.get(EDITED_FIELDS_KEY) or []) - {"components"})
+        item.custom_fields = cf
+        await self._db.commit()
+        invalidate_cache()
+        return await self.effective_components(item_id)
+
+    async def set_catalog_components(
+        self, catalog_id: str, parts: list[dict], clear_item_overrides: bool = False
+    ) -> dict:
+        """Admin: edit the catalog template (applies to every item without override)."""
+        from api.services.part_type_service import PartTypeService
+
+        catalog = await self.get_catalog(catalog_id)
+        catalog.components = await PartTypeService(self._db).validate_parts(parts) or None
+        cleared = 0
+        if clear_item_overrides:
+            rows = (
+                await self._db.execute(
+                    select(CatalogItem).where(
+                        CatalogItem.catalog_id == catalog_id,
+                        CatalogItem.components.is_not(None),
+                    )
+                )
+            ).scalars().all()
+            for it in rows:
+                it.components = None
+                cf = dict(it.custom_fields or {})
+                cf[EDITED_FIELDS_KEY] = sorted(
+                    set(cf.get(EDITED_FIELDS_KEY) or []) - {"components"}
+                )
+                it.custom_fields = cf
+                cleared += 1
+        await self._db.commit()
+        invalidate_cache()
+        return {"components": catalog.components or [], "cleared_overrides": cleared}
+
+    @staticmethod
+    def _mark_edited(item: CatalogItem, field: str) -> None:
+        cf = dict(item.custom_fields or {})
+        cf[EDITED_FIELDS_KEY] = sorted(set(cf.get(EDITED_FIELDS_KEY) or []) | {field})
+        item.custom_fields = cf
 
     # ------------------------------------------------------------------
     # Search

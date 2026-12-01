@@ -21,6 +21,7 @@ from api.schemas.catalog import (
     CatalogUpdate,
 )
 from api.schemas.csv_import import BatchImportResult
+from api.schemas.part_type import PartsOverride
 from api.services.catalog_search_service import CatalogSearchService
 from api.services.catalog_service import CatalogService
 from api.services.csv_import_service import CsvImportService
@@ -91,6 +92,19 @@ async def delete_catalog(
 ) -> None:
     """Delete a catalog."""
     await service.delete_catalog(catalog_id)
+
+
+@router.put("/{catalog_id}/components", dependencies=_ADMIN)
+async def put_catalog_components(
+    catalog_id: str,
+    data: PartsOverride,
+    clear_item_overrides: bool = Query(False),
+    service: CatalogService = Depends(get_catalog_service),
+) -> dict:
+    """Admin: set the catalog's default parts for all its items."""
+    return await service.set_catalog_components(
+        catalog_id, [p.model_dump() for p in data.components], clear_item_overrides
+    )
 
 
 # ------------------------------------------------------------------
@@ -246,6 +260,27 @@ async def get_catalog_item_components(
 ) -> dict:
     """Effective component template: item > catalog > sub-category > kind default."""
     return await service.effective_components(item_id)
+
+
+@catalog_items_router.put("/{item_id}/components", dependencies=_ADMIN)
+async def put_catalog_item_components(
+    item_id: str,
+    data: PartsOverride,
+    service: CatalogService = Depends(get_catalog_service),
+) -> dict:
+    """Admin: replace the item's parts (validated against the part types library)."""
+    return await service.set_item_components(
+        item_id, [p.model_dump() for p in data.components]
+    )
+
+
+@catalog_items_router.delete("/{item_id}/components", dependencies=_ADMIN)
+async def reset_catalog_item_components(
+    item_id: str,
+    service: CatalogService = Depends(get_catalog_service),
+) -> dict:
+    """Admin: remove the item override ("restablecer a la plantilla")."""
+    return await service.reset_item_components(item_id)
 
 
 @catalog_items_router.post(

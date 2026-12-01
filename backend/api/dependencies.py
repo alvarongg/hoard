@@ -30,6 +30,7 @@ from api.services.item_parts_service import ItemPartsService
 from api.services.json_import_service import JsonImportService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
+from api.services.part_type_service import PartTypeService
 from api.services.pending_service import PendingService
 from api.services.price_history_service import PriceHistoryService
 from api.services.price_lookup_service import (
@@ -272,3 +273,8 @@ def get_item_parts_service(
 ) -> ItemPartsService:
     """Provide an ItemPartsService instance."""
     return ItemPartsService(db)
+
+
+def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
+    """Provide a PartTypeService instance."""
+    return PartTypeService(db)

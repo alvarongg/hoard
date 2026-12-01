@@ -39,6 +39,10 @@ class CatalogImage(UUIDMixin, Base):
     )
     attempts: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
     error: Mapped[str | None] = mapped_column(Text, nullable=True)
+    #: Machine-readable failure reason (rate_limited, not_image, html, lfs_pointer...).
+    error_kind: Mapped[str | None] = mapped_column(String(30), nullable=True)
+    #: Transient failures are retried automatically once this time has passed.
+    retry_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
     size_bytes: Mapped[int | None] = mapped_column(BigInteger, nullable=True)
     width: Mapped[int | None] = mapped_column(Integer, nullable=True)
     height: Mapped[int | None] = mapped_column(Integer, nullable=True)
