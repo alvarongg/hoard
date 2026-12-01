@@ -60,6 +60,7 @@ from api.routes.locations import audits_router as audits_router
 from api.routes.locations import qr_router as qr_router
 from api.routes.locations import resolve_router as resolve_router
 from api.routes.locations import router as locations_router
+from api.routes.lookup import router as lookup_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
@@ -193,6 +194,7 @@ app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
 app.include_router(part_types_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_watches_router, prefix="/api", dependencies=_AUTH)
 app.include_router(extension_router, prefix="/api", dependencies=_AUTH)
+app.include_router(lookup_router, prefix="/api", dependencies=_AUTH)
 app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalogs_router, prefix="/api", dependencies=_AUTH)

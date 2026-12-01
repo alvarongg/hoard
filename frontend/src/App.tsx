@@ -47,6 +47,7 @@ import { AuditPage } from "./pages/AuditPage";
 import { LoginPage } from "./pages/LoginPage";
 import { LoansPage } from "./pages/LoansPage";
 import { MaintenancePage } from "./pages/MaintenancePage";
+import { ScanPage } from "./pages/ScanPage";
 import { RequireAuth } from "./components/auth/RequireAuth";
 import { AuthProvider } from "./hooks/useAuth";
 import { FxProvider } from "./hooks/useFx";
@@ -118,6 +119,7 @@ export const appRoutes: RouteObject[] = [
       { path: "audits/:auditId", element: <AuditPage /> },
       { path: "l/:id", element: <LandingPage kind="location" /> },
       { path: "i/:id", element: <LandingPage kind="item" /> },
+      { path: "scan", element: <ScanPage /> },
     ],
   },
     ],

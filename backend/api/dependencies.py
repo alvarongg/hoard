@@ -36,6 +36,7 @@ from api.services.json_import_service import JsonImportService
 from api.services.loan_service import LoanService
 from api.services.label_service import LabelService
 from api.services.location_service import LocationService
+from api.services.lookup_service import LookupService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
 from api.services.part_type_service import PartTypeService
@@ -328,3 +329,6 @@ def get_inventory_audit_service(db: AsyncSession = Depends(get_db)) -> Inventory
 def get_field_schema_service(db: AsyncSession = Depends(get_db)) -> FieldSchemaService:
     """Provide a FieldSchemaService instance."""
     return FieldSchemaService(db)
+def get_lookup_service(db: AsyncSession = Depends(get_db)) -> LookupService:
+    """Provide a LookupService instance."""
+    return LookupService(db)

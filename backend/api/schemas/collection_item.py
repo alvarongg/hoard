@@ -8,8 +8,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from api.schemas._types import StrUUID
 from api.schemas.smart_list import normalize_tags
+from api.schemas._types import Barcode, StrUUID
 
 # ---------------------------------------------------------------------------
 # CollectionItem schemas
@@ -139,6 +139,7 @@ class CollectionItemBase(BaseModel):
     @classmethod
     def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
         return normalize_tags(value)
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemCreate(CollectionItemBase):
@@ -242,6 +243,7 @@ class CollectionItemUpdate(BaseModel):
     @classmethod
     def _clean_tags(cls, value: list[str] | None) -> list[str] | None:
         return normalize_tags(value)
+    barcode: Barcode = Field(None, description="Scanned code of this copy")
 
 
 class CollectionItemResponse(BaseModel):
@@ -291,6 +293,7 @@ class CollectionItemResponse(BaseModel):
     warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(None, description="Extra fields")
     tags: list[str] | None = Field(None, description="Free-form labels")
+    barcode: str | None = Field(None, description="Scanned EAN-13 code of this copy")
     catalog_title: str | None = Field(
         None, description="Resolved title of the linked catalog item"
     )

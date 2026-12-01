@@ -11,6 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.models.catalog import Catalog, CatalogItem
 from api.schemas.catalog import CatalogItemCreate
 from api.schemas.csv_import import BatchImportError, BatchImportResult
+from core.barcode import normalize_barcode
 from core.exceptions import NotFoundError, ValidationError
 
 
@@ -28,11 +29,11 @@ class CsvImportService:
     SCHEMA_COLUMNS = frozenset(
         {
             "subtitle", "description", "manufacturer", "publisher",
-            "developer", "brand", "language", "region", "rarity",
+            "developer", "brand", "language", "region", "rarity", "barcode",
         }
     )
     #: Optional columns that exist on the model but not on the schema.
-    MODEL_COLUMNS = frozenset({"sku", "upc"})
+    MODEL_COLUMNS = frozenset({"sku", "upc", "ean", "isbn"})
     OPTIONAL_COLUMNS = SCHEMA_COLUMNS | MODEL_COLUMNS
 
     def __init__(self, db: AsyncSession) -> None:
@@ -153,6 +154,11 @@ class CsvImportService:
             key: values.pop(key)
             for key in self.MODEL_COLUMNS & values.keys()
         }
+        if "barcode" not in values:
+            legacy = (normalize_barcode(extra.get(k)) for k in ("ean", "upc", "isbn"))
+            values_barcode = next((c for c in legacy if c), None)
+            if values_barcode:
+                values["barcode"] = values_barcode
         data = CatalogItemCreate(catalog_id=catalog_id, **values)
         return CatalogItem(**data.model_dump(), **extra)
 

@@ -58,7 +58,8 @@
     "loans": "Prêts",
     "maintenance": "Entretien",
     "trash": "Corbeille",
-    "locations": "Emplacements"
+    "locations": "Emplacements",
+    "scan": "Scanner"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -1883,5 +1884,70 @@
     "apply": "Appliquer les corrections",
     "applied": "Corrections appliquées : {{moved}} objets en trop déplacés ici, {{unassigned}} manquants sans emplacement.",
     "alreadyApplied": "Les corrections de cet inventaire ont déjà été appliquées."
+  },
+  "scanner": {
+    "pageTitle": "Scanner et capturer",
+    "pageHelp": "Ajoutez des objets avec la caméra : code-barres, texte de la couverture ou photos en lot.",
+    "collection": "Collection",
+    "collectionPlaceholder": "Choisissez une collection",
+    "pickCollection": "Choisissez une collection pour commencer.",
+    "modes": "Mode",
+    "mode": {
+      "barcode": "Code-barres",
+      "ocr": "Photo de couverture (OCR)",
+      "batch": "Capture en lot"
+    },
+    "open": "Ouvrir le scanner",
+    "title": "Scanner un code",
+    "preview": "Aperçu de la caméra",
+    "aim": "Pointez la caméra vers le code-barres ou le QR code.",
+    "manualOnly": "Saisissez le code à la main.",
+    "manualLabel": "Code manuel (EAN/UPC/ISBN)",
+    "manualUse": "Utiliser le code",
+    "torchOn": "Allumer la lampe",
+    "torchOff": "Éteindre la lampe",
+    "secureContextHint": "La caméra ne fonctionne qu'en HTTPS ou localhost. Servez HOARD derrière nginx avec TLS ou utilisez la saisie manuelle.",
+    "error": {
+      "insecure": "La caméra nécessite une connexion sécurisée (HTTPS ou localhost).",
+      "unsupported": "Ce navigateur ne peut pas utiliser la caméra.",
+      "denied": "Accès à la caméra refusé. Activez-le dans le navigateur.",
+      "notFound": "Aucune caméra trouvée.",
+      "unknown": "Impossible d'ouvrir la caméra."
+    },
+    "invalidCode": "Le code « {{code}} » n'est pas valide.",
+    "scanned": "Code lu : {{code}}",
+    "lookupError": "Impossible d'interroger le catalogue.",
+    "ocrQuery": "Texte lu : {{query}}",
+    "added": "Ajouté : {{title}}",
+    "matches": "Correspondances dans votre catalogue",
+    "noMatches": "Aucune correspondance locale. Vous pouvez créer l'objet ci-dessous.",
+    "owned": "Vous en avez {{count}}",
+    "add": "Ajouter",
+    "addMatch": "Ajouter {{title}}",
+    "condition": "État",
+    "newItem": "Nouvel objet",
+    "titleLabel": "Titre",
+    "catalog": "Catalogue",
+    "catalogPlaceholder": "Choisissez un catalogue",
+    "noCatalogs": "Cette collection n'a aucun catalogue associé.",
+    "createAndAdd": "Créer et ajouter",
+    "addError": "Impossible d'ajouter l'objet.",
+    "ocrUnavailable": "L'OCR local n'est pas installé (fichiers manquants dans /ocr). Voir le guide utilisateur.",
+    "ocrRead": "Lire le texte",
+    "ocrEmpty": "Aucun texte détecté. Essayez avec plus de lumière.",
+    "ocrError": "Échec de la lecture du texte."
+  },
+  "capture": {
+    "shoot": "Prendre une photo",
+    "taken": "{{count}} photos en file",
+    "assigned": "Photo attribuée.",
+    "assignError": "Impossible d'envoyer la photo.",
+    "queue": "Photos en file ({{count}})",
+    "empty": "Aucune photo en file.",
+    "photoAlt": "Photo {{number}}",
+    "assignTo": "Attribuer à l'objet",
+    "pickItem": "Choisissez un objet",
+    "assign": "Attribuer",
+    "discard": "Supprimer"
   }
 }

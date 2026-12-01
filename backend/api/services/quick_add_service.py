@@ -168,16 +168,16 @@ class QuickAddService:
         link = await self._db.get(
             CollectionCatalog, (collection_id, data.catalog_id)
         )
-        if link is None:
+        if link is None and data.catalog_item_id is not None:
+            # A catalog item proposed by /lookup: link its catalog on the fly.
+            self._db.add(CollectionCatalog(collection_id=collection_id, catalog_id=catalog.id))
+        elif link is None:
             raise ValidationError(
                 "El catálogo no está asociado a la colección; "
                 "asocialo o creá uno rápido primero"
             )
 
-        catalog_item = CatalogItem(catalog_id=catalog.id, title=data.title)
-        self._db.add(catalog_item)
-        await self._db.flush()
-        catalog.total_items = (catalog.total_items or 0) + 1
+        catalog_item = await self._resolve_catalog_item(catalog, data)
 
         from api.models.collection import CollectionItemMembership
         from api.services.collection_item_service import (
@@ -195,6 +195,7 @@ class QuickAddService:
             ci_payload, src.purchase_source
         )
         ci_payload["catalog_item_id"] = catalog_item.id
+        ci_payload["barcode"] = data.barcode or src.barcode
         if ci_payload.get("custom_fields") is None:
             ci_payload.pop("custom_fields", None)
         collection_item = CollectionItem(
@@ -211,12 +212,13 @@ class QuickAddService:
         rows = await parts.ensure_parts(collection_item, src.parts)
         await parts._refresh_summary(collection_item, rows)  # noqa: SLF001
 
-        await self._pending.open(
-            "catalog_item",
-            catalog_item.id,
-            list(_CATALOG_ITEM_PENDING_FIELDS),
-            commit=False,
-        )
+        if data.catalog_item_id is None:
+            await self._pending.open(
+                "catalog_item",
+                catalog_item.id,
+                list(_CATALOG_ITEM_PENDING_FIELDS),
+                commit=False,
+            )
         await self._db.commit()
         await self._db.refresh(collection_item)
         # Reload with the catalog_item relationship so the response can
@@ -231,3 +233,24 @@ class QuickAddService:
             .where(CollectionItem.id == collection_item.id)
         )
         return result.scalar_one()
+
+    async def _resolve_catalog_item(
+        self, catalog: Catalog, data: CatalogItemQuickAdd
+    ) -> CatalogItem:
+        """Reuse the proposed catalog item, or create a minimal one."""
+        if data.catalog_item_id is not None:
+            existing = await self._db.get(CatalogItem, data.catalog_item_id)
+            if existing is None or str(existing.catalog_id) != str(catalog.id):
+                raise NotFoundError(
+                    f"Catalog item '{data.catalog_item_id}' not found in the catalog"
+                )
+            if data.barcode and not existing.barcode:
+                existing.barcode = data.barcode
+            return existing
+        catalog_item = CatalogItem(
+            catalog_id=catalog.id, title=data.title, barcode=data.barcode
+        )
+        self._db.add(catalog_item)
+        await self._db.flush()
+        catalog.total_items = (catalog.total_items or 0) + 1
+        return catalog_item

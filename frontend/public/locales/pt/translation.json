@@ -58,7 +58,8 @@
     "loans": "Empréstimos",
     "maintenance": "Manutenção",
     "trash": "Lixeira",
-    "locations": "Locais"
+    "locations": "Locais",
+    "scan": "Escanear"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",
@@ -1883,5 +1884,70 @@
     "apply": "Aplicar correções",
     "applied": "Correções aplicadas: {{moved}} itens sobrando movidos para cá, {{unassigned}} faltantes sem local.",
     "alreadyApplied": "As correções desta auditoria já foram aplicadas."
+  },
+  "scanner": {
+    "pageTitle": "Escanear e capturar",
+    "pageHelp": "Adicione itens com a câmera: código de barras, texto da capa ou fotos em lote.",
+    "collection": "Coleção",
+    "collectionPlaceholder": "Escolha uma coleção",
+    "pickCollection": "Escolha uma coleção para começar.",
+    "modes": "Modo",
+    "mode": {
+      "barcode": "Código de barras",
+      "ocr": "Foto da capa (OCR)",
+      "batch": "Captura em lote"
+    },
+    "open": "Abrir leitor",
+    "title": "Escanear código",
+    "preview": "Pré-visualização da câmera",
+    "aim": "Aponte a câmera para o código de barras ou QR.",
+    "manualOnly": "Digite o código manualmente.",
+    "manualLabel": "Código manual (EAN/UPC/ISBN)",
+    "manualUse": "Usar código",
+    "torchOn": "Ligar lanterna",
+    "torchOff": "Desligar lanterna",
+    "secureContextHint": "A câmera só funciona em HTTPS ou localhost. Sirva o HOARD atrás do nginx com TLS ou use a entrada manual.",
+    "error": {
+      "insecure": "A câmera exige conexão segura (HTTPS ou localhost).",
+      "unsupported": "Este navegador não pode usar a câmera.",
+      "denied": "Permissão de câmera negada. Ative-a no navegador.",
+      "notFound": "Nenhuma câmera encontrada.",
+      "unknown": "Não foi possível abrir a câmera."
+    },
+    "invalidCode": "O código “{{code}}” não é válido.",
+    "scanned": "Código lido: {{code}}",
+    "lookupError": "Não foi possível consultar o catálogo.",
+    "ocrQuery": "Texto lido: {{query}}",
+    "added": "Adicionado: {{title}}",
+    "matches": "Correspondências no seu catálogo",
+    "noMatches": "Sem correspondências locais. Você pode criar o item abaixo.",
+    "owned": "Você já tem {{count}}",
+    "add": "Adicionar",
+    "addMatch": "Adicionar {{title}}",
+    "condition": "Condição",
+    "newItem": "Novo item",
+    "titleLabel": "Título",
+    "catalog": "Catálogo",
+    "catalogPlaceholder": "Escolha um catálogo",
+    "noCatalogs": "Esta coleção não tem catálogos associados.",
+    "createAndAdd": "Criar e adicionar",
+    "addError": "Não foi possível adicionar o item.",
+    "ocrUnavailable": "O OCR local não está instalado (faltam arquivos em /ocr). Veja o guia do usuário.",
+    "ocrRead": "Ler texto",
+    "ocrEmpty": "Nenhum texto detectado. Tente com mais luz.",
+    "ocrError": "Falha na leitura do texto."
+  },
+  "capture": {
+    "shoot": "Tirar foto",
+    "taken": "{{count}} fotos na fila",
+    "assigned": "Foto atribuída.",
+    "assignError": "Não foi possível enviar a foto.",
+    "queue": "Fotos na fila ({{count}})",
+    "empty": "Nenhuma foto na fila.",
+    "photoAlt": "Foto {{number}}",
+    "assignTo": "Atribuir ao item",
+    "pickItem": "Escolha um item",
+    "assign": "Atribuir",
+    "discard": "Descartar"
   }
 }
