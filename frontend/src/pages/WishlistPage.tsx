@@ -7,11 +7,15 @@ import { WishlistCard } from "../components/wishlist/WishlistCard";
 import { GoalCopies } from "../components/wishlist/GoalCopies";
 import { WishlistFilters } from "../components/wishlist/WishlistFilters";
 import { WishlistForm } from "../components/wishlist/WishlistForm";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { CardGrid, CardGridSkeleton, CardItem } from "../components/motion";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Modal } from "../components/ui/Modal";
 import { useAnnouncement } from "../hooks/useAnnouncement";
-import type { WishlistItemCreate, WishlistItemUpdate, Urgency } from "../types/wishlist";
+import type {
+  WishlistItemCreate,
+  WishlistItemUpdate,
+  Urgency,
+} from "../types/wishlist";
 
 /**
  * WishlistPage - Page component for viewing and managing wishlist items.
@@ -79,10 +83,15 @@ export function WishlistPage() {
     navigate(`/wishlist/${id}`);
   };
 
-  const handleFormSubmit = async (data: WishlistItemCreate | WishlistItemUpdate) => {
+  const handleFormSubmit = async (
+    data: WishlistItemCreate | WishlistItemUpdate,
+  ) => {
     try {
       if (editingItem) {
-        await update.mutateAsync({ id: editingItem, data: data as WishlistItemUpdate });
+        await update.mutateAsync({
+          id: editingItem,
+          data: data as WishlistItemUpdate,
+        });
       } else {
         await create.mutateAsync(data as WishlistItemCreate);
         announce(t("wishlist.announceCreated"));
@@ -102,12 +111,16 @@ export function WishlistPage() {
     setCollectionId(undefined);
   };
 
-  const editingItemData = editingItem ? items?.find((i) => i.id === editingItem) : null;
+  const editingItemData = editingItem
+    ? items?.find((i) => i.id === editingItem)
+    : null;
 
   return (
     <main className="space-y-6">
       <header className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900">{t("wishlist.title")}</h1>
+        <h1 className="text-2xl font-bold text-gray-900">
+          {t("wishlist.title")}
+        </h1>
         <button
           onClick={handleCreate}
           className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -131,7 +144,7 @@ export function WishlistPage() {
         onClear={handleClearFilters}
       />
 
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <CardGridSkeleton />}
 
       {error && <ErrorMessage message={error.message} />}
 
@@ -143,21 +156,31 @@ export function WishlistPage() {
 
       {items && items.length > 0 && (
         <section aria-label={t("wishlist.title")}>
-          <ul role="list" className="grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((item) => (
-              <li key={item.id}>
-                <WishlistCard
-                  item={item}
-                  onEdit={handleEdit}
-                  onDelete={handleDelete}
-                  onView={handleView}
-                  onAddOwnedCopy={(id, collectionItemId) =>
-                    acquireExisting.mutate({ id, collectionItemId })
-                  }
-                  busy={acquireExisting.isPending}
-                />
-              </li>
-            ))}
+          <ul
+            role="list"
+            className="grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            <CardGrid count={items.length}>
+              {items.map((item, index) => (
+                <CardItem
+                  as="li"
+                  key={item.id}
+                  index={index}
+                  count={items.length}
+                >
+                  <WishlistCard
+                    item={item}
+                    onEdit={handleEdit}
+                    onDelete={handleDelete}
+                    onView={handleView}
+                    onAddOwnedCopy={(id, collectionItemId) =>
+                      acquireExisting.mutate({ id, collectionItemId })
+                    }
+                    busy={acquireExisting.isPending}
+                  />
+                </CardItem>
+              ))}
+            </CardGrid>
           </ul>
         </section>
       )}

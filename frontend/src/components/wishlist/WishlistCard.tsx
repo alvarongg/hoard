@@ -52,7 +52,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
               {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
             </h2>
             {item.isAcquired && (
-              <Badge label={t("wishlist.acquired")} tone="success" />
+              <Badge label={t("wishlist.acquired")} tone="success" pop />
             )}
           </div>
 

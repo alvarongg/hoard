@@ -1,3 +1,6 @@
+import { motion } from "framer-motion";
+import { fadeUp } from "../../lib/motion";
+
 interface MetricCardProps {
   label: string;
   value: string;
@@ -7,7 +10,12 @@ interface MetricCardProps {
 /** MetricCard - a single labelled metric. Null-ROI callers pass explanatory text as value. */
 export function MetricCard({ label, value, hint }: MetricCardProps) {
   return (
-    <div className="rounded-lg border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800">
+    <motion.div
+      variants={fadeUp}
+      initial="hidden"
+      animate="visible"
+      className="rounded-lg border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800"
+    >
       <p className="text-sm text-gray-500 dark:text-gray-400">{label}</p>
       <p className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
         {value}
@@ -15,6 +23,6 @@ export function MetricCard({ label, value, hint }: MetricCardProps) {
       {hint && (
         <p className="mt-1 text-xs text-gray-400 dark:text-gray-500">{hint}</p>
       )}
-    </div>
+    </motion.div>
   );
 }

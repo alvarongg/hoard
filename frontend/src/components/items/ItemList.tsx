@@ -3,7 +3,7 @@ import { groupCopies } from "../../lib/copyGroups";
 import type { CatalogItem, CollectionItem } from "../../types/item";
 import { ItemCard } from "./ItemCard";
 import { ItemCopiesGroup } from "./ItemCopiesGroup";
-import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { CardGrid, CardGridSkeleton, CardItem } from "../motion";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 
@@ -29,7 +29,12 @@ export function ItemList({
   const byId = new Map(catalogItems.map((c) => [c.id, c]));
 
   if (isLoading) {
-    return <LoadingSpinner />;
+    return (
+      <CardGridSkeleton
+        cards={8}
+        className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+      />
+    );
   }
 
   if (error) {
@@ -40,33 +45,43 @@ export function ItemList({
     return <EmptyState title={t("items.empty")} />;
   }
 
+  const groups = groupCopies(items);
+
   return (
     <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
-      {groupCopies(items).map((group) => {
-        const catalogTitle = byId.get(group.catalogItemId)?.title;
-        if (group.items.length > 1) {
+      <CardGrid count={groups.length}>
+        {groups.map((group, index) => {
+          const catalogTitle = byId.get(group.catalogItemId)?.title;
+          if (group.items.length > 1) {
+            return (
+              <CardItem
+                key={group.catalogItemId}
+                index={index}
+                count={groups.length}
+              >
+                <ItemCopiesGroup
+                  items={group.items}
+                  catalogTitle={catalogTitle}
+                  collectionId={collectionId}
+                  onEdit={onEdit}
+                />
+              </CardItem>
+            );
+          }
+          const [item] = group.items;
+          if (!item) return null;
           return (
-            <ItemCopiesGroup
-              key={group.catalogItemId}
-              items={group.items}
-              catalogTitle={catalogTitle}
-              collectionId={collectionId}
-              onEdit={onEdit}
-            />
+            <CardItem key={item.id} index={index} count={groups.length}>
+              <ItemCard
+                item={item}
+                catalogTitle={catalogTitle}
+                onEdit={onEdit}
+                collectionId={collectionId}
+              />
+            </CardItem>
           );
-        }
-        const [item] = group.items;
-        if (!item) return null;
-        return (
-          <ItemCard
-            key={item.id}
-            item={item}
-            catalogTitle={catalogTitle}
-            onEdit={onEdit}
-            collectionId={collectionId}
-          />
-        );
-      })}
+        })}
+      </CardGrid>
     </div>
   );
 }

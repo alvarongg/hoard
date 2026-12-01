@@ -1,4 +1,12 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
 import { MotionConfig } from "framer-motion";
 import { REDUCE_MOTION_STORAGE_KEY } from "../../lib/motion";
 
@@ -35,14 +43,22 @@ export function MotionProvider({ children }: { children: ReactNode }) {
   }, []);
 
   useEffect(() => {
-    document.documentElement.toggleAttribute("data-reduce-motion", reduceMotion);
+    document.documentElement.toggleAttribute(
+      "data-reduce-motion",
+      reduceMotion,
+    );
   }, [reduceMotion]);
 
-  const value = useMemo(() => ({ reduceMotion, setReduceMotion }), [reduceMotion, setReduceMotion]);
+  const value = useMemo(
+    () => ({ reduceMotion, setReduceMotion }),
+    [reduceMotion, setReduceMotion],
+  );
 
   return (
     <MotionPreferenceContext.Provider value={value}>
-      <MotionConfig reducedMotion={reduceMotion ? "always" : "user"}>{children}</MotionConfig>
+      <MotionConfig reducedMotion={reduceMotion ? "always" : "user"}>
+        {children}
+      </MotionConfig>
     </MotionPreferenceContext.Provider>
   );
 }
