@@ -1,5 +1,8 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import type { CollectionItem, ItemCondition } from "../../types/item";
+import { uploadUrl } from "../../services/imagesApi";
+import { ItemBadges } from "./ItemBadges";
 import { ItemCover } from "../ui/ItemCover";
 import { Money } from "../ui/Money";
 
@@ -9,9 +12,12 @@ interface ItemCardProps {
   catalogName?: string;
   primaryImageUrl?: string;
   onEdit?: (id: string) => void;
+  /** When set, the title links to the item page inside this collection. */
+  collectionId?: string;
 }
 
 const CONDITION_KEYS: Record<ItemCondition, string> = {
+  sealed: "items.sealed",
   mint: "items.mint",
   near_mint: "items.nearMint",
   excellent: "items.excellent",
@@ -26,6 +32,7 @@ export function ItemCard({
   catalogName,
   primaryImageUrl,
   onEdit,
+  collectionId,
 }: ItemCardProps) {
   const { t } = useTranslation();
   const headingId = `item-${item.id}`;
@@ -37,13 +44,26 @@ export function ItemCard({
     >
       <div className="mb-3 flex justify-center">
         <ItemCover
-          src={primaryImageUrl ?? item.catalogCoverImageUrl}
+          src={
+            primaryImageUrl ??
+            (item.primaryImagePath ? uploadUrl(item.primaryImagePath) : item.catalogCoverImageUrl)
+          }
+          fallbackSrc={item.catalogCoverImageUrl}
           title={catalogTitle ?? item.catalogTitle ?? ""}
           size="lg"
         />
       </div>
       <h3 id={headingId} className="text-base font-semibold text-gray-900">
-        {catalogTitle ?? item.catalogTitle ?? item.catalogItemId}
+        {collectionId ? (
+          <Link
+            to={`/collections/${collectionId}/items/${item.id}`}
+            className="hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
+          >
+            {catalogTitle ?? item.catalogTitle ?? item.catalogItemId}
+          </Link>
+        ) : (
+          (catalogTitle ?? item.catalogTitle ?? item.catalogItemId)
+        )}
       </h3>
       {(catalogName ?? item.catalogName) && (
         <p className="text-xs text-gray-400">
@@ -53,6 +73,7 @@ export function ItemCard({
       <p className="mt-1 text-sm text-gray-500">
         {t("items.condition")}: {t(CONDITION_KEYS[item.condition])}
       </p>
+      <ItemBadges item={item} />
       {item.purchasePrice !== null && (
         <p className="mt-1 text-sm text-gray-600">
           {t("items.price")}:{" "}

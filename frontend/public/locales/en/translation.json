@@ -222,7 +222,8 @@
       "language": "Language",
       "region": "Region",
       "rarity": "Rarity"
-    }
+    },
+    "sealed": "Sealed"
   },
   "images": {
     "title": "Images",
@@ -427,7 +428,16 @@
     "announceCreated": "Wishlist item added",
     "announceCreateError": "Failed to create",
     "announceDeleted": "Deleted",
-    "announceDeleteError": "Failed to delete"
+    "announceDeleteError": "Failed to delete",
+    "ownership": {
+      "acquired": "Acquired",
+      "owned": "You already own this copy in another collection.",
+      "addCopy": "Add that copy to this collection",
+      "edition": "You own the {{edition}} edition"
+    },
+    "goals": {
+      "title": "Copies to complete or improve"
+    }
   },
   "errors": {
     "generic": "Something went wrong",
@@ -1087,5 +1097,135 @@
       "startError": "Could not start the download",
       "missing": "No image at the source: {{missing}}"
     }
+  },
+  "parts": {
+    "title": "Parts",
+    "badges": "Copy status",
+    "incomplete": "Incomplete",
+    "toImprove": "To improve",
+    "fromWishlist": "Acquired from wishlist",
+    "nothing": "No parts",
+    "only": "Only {{part}}",
+    "conditionOf": "Condition of {{part}}",
+    "notesOf": "Notes on {{part}}",
+    "summary": {
+      "sealed": "Sealed",
+      "cib": "CIB (complete in box)",
+      "completeNoManual": "Complete without manual",
+      "boxOnly": "Box only",
+      "manualOnly": "Manual only",
+      "loose": "Loose",
+      "custom": "Partial"
+    },
+    "authenticity": {
+      "label": "Authenticity",
+      "original": "Original",
+      "repro": "Repro",
+      "bootleg": "Bootleg"
+    },
+    "filters": {
+      "title": "Collection filters",
+      "any": "Any"
+    },
+    "source": {
+      "label": "Purchase source",
+      "none": "Not specified",
+      "suppliers": "Suppliers",
+      "fixed": "Options",
+      "physical_store": "Physical store",
+      "fair": "Fair / convention",
+      "gift": "Gift",
+      "other": "Other",
+      "otherLabel": "Which one?",
+      "quickAdd": "+ Add supplier",
+      "newSupplier": "Supplier name",
+      "nameRequired": "Name is required",
+      "addError": "Could not create the supplier"
+    },
+    "names": {
+      "cartridge": "Cartridge",
+      "box": "Box",
+      "manual": "Manual",
+      "tray": "Tray / inner protector",
+      "inserts": "Inserts",
+      "spine_card": "Spine card / obi",
+      "protective_sleeve": "Protective sleeve / bag",
+      "registration_card": "Registration / warranty card",
+      "disc": "Disc",
+      "case": "Case",
+      "game_key_card": "Game-Key Card",
+      "console": "Console",
+      "bags": "Bags",
+      "warranty_card": "Warranty card",
+      "power_supply": "Power supply",
+      "av_cable": "AV cable",
+      "controllers": "Controllers",
+      "accessories": "Accessories",
+      "accessory": "Accessory",
+      "record": "Vinyl record",
+      "jacket": "Jacket",
+      "inner_sleeve": "Inner sleeve",
+      "insert": "Insert",
+      "obi": "Obi strip",
+      "poster": "Poster",
+      "hype_sticker": "Hype sticker",
+      "booklet": "Booklet",
+      "back_inlay": "Back inlay",
+      "slipcase": "Slipcase",
+      "book": "Book",
+      "dust_jacket": "Dust jacket",
+      "extras": "Extras"
+    }
+  },
+  "addItem": {
+    "title": "Add item",
+    "searchHint": "Search the collection's catalogs and pick the edition you own.",
+    "results": "Results",
+    "pick": "Pick {{title}}",
+    "formLabel": "Item details",
+    "change": "Change item",
+    "advanced": "Advanced mode (parts and per-part condition)",
+    "currency": "Currency",
+    "edition": "Edition",
+    "country": "Country (ISO-2)",
+    "purchaseDate": "Purchase date",
+    "submit": "Add to collection",
+    "error": "Could not add the item"
+  },
+  "photos": {
+    "title": "Photos",
+    "general": "General",
+    "uploadTag": "Tag new photos as",
+    "upload": "Upload photos (file or camera)",
+    "hint": "You can pick several. JPEG, PNG or WebP, up to 10 MB.",
+    "error": "Some photo could not be uploaded",
+    "empty": "No photos of your own yet",
+    "primary": "Primary",
+    "tagOf": "Part shown in {{name}}",
+    "makePrimary": "Make primary",
+    "moveUp": "Move photo up",
+    "moveDown": "Move photo down",
+    "remove": "Delete photo"
+  },
+  "itemPage": {
+    "saved": "Changes saved",
+    "partsSaved": "Parts saved",
+    "details": "Copy details",
+    "edition": "Specific edition",
+    "goals": "Goals",
+    "markIncomplete": "Mark as incomplete (I want to complete it)",
+    "markImprove": "Mark as to improve",
+    "improvePart": "Improve {{part}}",
+    "targetOf": "Target condition for {{part}}",
+    "noTarget": "No target",
+    "saveParts": "Save parts",
+    "collections": "Collections",
+    "removeFrom": "Remove from {{name}}",
+    "remove": "Remove",
+    "addTo": "Also add to collection",
+    "add": "Add",
+    "deleteCopy": "Delete the copy",
+    "deleteConfirm": "The copy is deleted from every collection. Sure?",
+    "deleteYes": "Yes, delete"
   }
 }

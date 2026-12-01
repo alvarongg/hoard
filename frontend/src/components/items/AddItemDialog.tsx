@@ -1,0 +1,343 @@
+import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
+import { useCatalogItemSearch, useItemComponents, useVariants } from "../../hooks/useCatalogSearch";
+import { useCollectionItems } from "../../hooks/useCollectionItems";
+import { CONDITIONS, CONDITION_KEYS } from "../../lib/parts";
+import { PAGE_SIZE, emptyState, type SearchState } from "../../lib/catalogSearchState";
+import type { CatalogSearchCard } from "../../types/catalogSearch";
+import type {
+  Authenticity,
+  CollectionItem,
+  CollectionItemCreate,
+  ItemCondition,
+  PartInput,
+} from "../../types/item";
+import { CatalogFilters } from "../catalog/CatalogFilters";
+import { Pagination } from "../catalog/Pagination";
+import { SearchBar } from "../catalog/SearchBar";
+import { Button } from "../ui/Button";
+import { EmptyState } from "../ui/EmptyState";
+import { ErrorMessage } from "../ui/ErrorMessage";
+import { Input } from "../ui/Input";
+import { ItemCover } from "../ui/ItemCover";
+import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { Modal } from "../ui/Modal";
+import { Select } from "../ui/Select";
+import { PartsEditor } from "./PartsEditor";
+import { PurchaseSourceSelect, type PurchaseSourceValue } from "./PurchaseSourceSelect";
+
+interface AddItemDialogProps {
+  collectionId: string;
+  isOpen: boolean;
+  onClose: () => void;
+  onAdded?: (item: CollectionItem) => void;
+}
+
+const AUTHENTICITY: Authenticity[] = ["original", "repro", "bootleg"];
+const CURRENCIES = ["USD", "ARS"];
+
+/**
+ * "Agregar ítem": search the collection's catalogs with photos and filters, then a short form
+ * (simple mode) or the full per-part form (advanced mode).
+ */
+export function AddItemDialog({ collectionId, isOpen, onClose, onAdded }: AddItemDialogProps) {
+  const { t } = useTranslation();
+  const [picked, setPicked] = useState<CatalogSearchCard | null>(null);
+  const [search, setSearch] = useState<SearchState>(emptyState());
+  const [advanced, setAdvanced] = useState(false);
+
+  const close = () => {
+    setPicked(null);
+    setSearch(emptyState());
+    setAdvanced(false);
+    onClose();
+  };
+
+  return (
+    <Modal isOpen={isOpen} onClose={close} title={t("addItem.title")} wide>
+      {picked ? (
+        <ItemFormStep
+          key={picked.id}
+          collectionId={collectionId}
+          card={picked}
+          advanced={advanced}
+          onAdvanced={setAdvanced}
+          onBack={() => setPicked(null)}
+          onDone={(item) => {
+            onAdded?.(item);
+            close();
+          }}
+        />
+      ) : (
+        <SearchStep collectionId={collectionId} state={search} onState={setSearch} onPick={setPicked} />
+      )}
+    </Modal>
+  );
+}
+
+function SearchStep({
+  collectionId,
+  state,
+  onState,
+  onPick,
+}: {
+  collectionId: string;
+  state: SearchState;
+  onState: (s: SearchState) => void;
+  onPick: (c: CatalogSearchCard) => void;
+}) {
+  const { t } = useTranslation();
+  const search = useCatalogItemSearch(state, undefined, collectionId);
+
+  return (
+    <div>
+      <p className="text-sm text-gray-600">{t("addItem.searchHint")}</p>
+      <div className="mt-3">
+        <SearchBar state={state} placeholder={t("catalogUx.searchInCatalog")} onChange={onState} />
+      </div>
+      <div className="mt-4 grid gap-4 lg:grid-cols-[15rem_minmax(0,1fr)]">
+        <aside aria-label={t("catalogUx.filters.title")} className="max-h-[60vh] overflow-y-auto">
+          <CatalogFilters state={state} data={search.data} mode="global" onChange={onState} />
+        </aside>
+        <section aria-label={t("addItem.results")} aria-busy={search.isFetching}>
+          {search.isLoading && <LoadingSpinner />}
+          {search.error && (
+            <ErrorMessage message={t("errors.loadFailed")} onRetry={() => search.refetch()} />
+          )}
+          {search.data &&
+            (search.data.items.length === 0 ? (
+              <EmptyState title={t("items.empty")} />
+            ) : (
+              <>
+                <p role="status" className="mb-2 text-sm text-gray-600">
+                  {t("catalogUx.resultsCount", { count: search.data.total })}
+                </p>
+                <ul className="grid max-h-[55vh] grid-cols-2 gap-3 overflow-y-auto sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+                  {search.data.items.map((card) => (
+                    <li key={card.id}>
+                      <button
+                        type="button"
+                        onClick={() => onPick(card)}
+                        aria-label={t("addItem.pick", { title: card.title })}
+                        className="flex h-full w-full flex-col gap-1 rounded-lg border border-gray-200 p-2 text-left hover:border-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
+                      >
+                        <ItemCover
+                          src={card.coverLocalUrl ?? card.coverUrl}
+                          fallbackSrc={card.coverLocalUrl ? card.coverUrl : null}
+                          title={card.title}
+                          size="fluid"
+                        />
+                        <span className="line-clamp-2 text-sm font-semibold">{card.title}</span>
+                        <span className="truncate text-xs text-gray-500">
+                          {[card.region ?? card.country, card.releaseYear, card.variation]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+                <Pagination
+                  page={state.page}
+                  total={search.data.total}
+                  pageSize={PAGE_SIZE}
+                  onPage={(page) => onState({ ...state, page })}
+                />
+              </>
+            ))}
+        </section>
+      </div>
+    </div>
+  );
+}
+
+function ItemFormStep({
+  collectionId,
+  card,
+  advanced,
+  onAdvanced,
+  onBack,
+  onDone,
+}: {
+  collectionId: string;
+  card: CatalogSearchCard;
+  advanced: boolean;
+  onAdvanced: (v: boolean) => void;
+  onBack: () => void;
+  onDone: (item: CollectionItem) => void;
+}) {
+  const { t } = useTranslation();
+  const { addItem } = useCollectionItems(collectionId);
+  const [editionId, setEditionId] = useState(card.id);
+  const [condition, setCondition] = useState<ItemCondition>("good");
+  const [price, setPrice] = useState("");
+  const [currency, setCurrency] = useState("USD");
+  const [source, setSource] = useState<PurchaseSourceValue>({});
+  const [authenticity, setAuthenticity] = useState<Authenticity>("original");
+  const [parts, setParts] = useState<PartInput[]>([]);
+  const [country, setCountry] = useState("");
+  const [storage, setStorage] = useState("");
+  const [purchaseDate, setPurchaseDate] = useState("");
+  const [notes, setNotes] = useState("");
+  const [error, setError] = useState<string | null>(null);
+
+  const variants = useVariants(advanced ? card.id : undefined);
+  const template = useItemComponents(advanced ? editionId : undefined);
+  const templateParts = template.data?.components;
+
+  // Defaults come from the effective template; re-seed when the edition changes.
+  useEffect(() => {
+    if (templateParts) {
+      setParts(templateParts.map((p) => ({ key: p.key, isPresent: p.default })));
+    }
+  }, [templateParts]);
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    const body: CollectionItemCreate = {
+      catalogItemId: advanced ? editionId : card.id,
+      condition,
+      authenticity,
+      purchaseCurrency: currency,
+      ...(price ? { purchasePrice: Number(price) } : {}),
+      ...(source.supplierId ? { supplierId: source.supplierId } : {}),
+      ...(source.purchaseSource ? { purchaseSource: source.purchaseSource } : {}),
+      ...(source.acquisitionSource ? { acquisitionSource: source.acquisitionSource } : {}),
+    };
+    if (advanced) {
+      if (parts.length > 0) body.parts = parts;
+      if (country) body.countryOfOrigin = country.toUpperCase();
+      if (storage) body.storageLocation = storage;
+      if (purchaseDate) body.purchaseDate = purchaseDate;
+      if (notes) body.notes = notes;
+    }
+    addItem.mutate(body, {
+      onSuccess: onDone,
+      onError: (err) => setError(err.message || t("addItem.error")),
+    });
+  };
+
+  const editions = (variants.data ?? []).map((v) => ({
+    value: v.id,
+    label: [v.region ?? v.country, v.releaseYear, v.variation].filter(Boolean).join(" · ") || v.title,
+  }));
+
+  return (
+    <form onSubmit={submit} className="flex flex-col gap-4" aria-label={t("addItem.formLabel")}>
+      <div className="flex items-center gap-3">
+        <ItemCover
+          src={card.coverLocalUrl ?? card.coverUrl}
+          fallbackSrc={card.coverLocalUrl ? card.coverUrl : null}
+          title={card.title}
+          size="sm"
+        />
+        <div className="min-w-0 flex-1">
+          <p className="truncate font-semibold">{card.title}</p>
+          <p className="truncate text-sm text-gray-500">
+            {[card.catalogName, card.region ?? card.country, card.releaseYear]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+        </div>
+        <Button type="button" variant="secondary" onClick={onBack}>
+          {t("addItem.change")}
+        </Button>
+      </div>
+
+      <label className="flex items-center gap-2 text-sm">
+        <input type="checkbox" checked={advanced} onChange={(e) => onAdvanced(e.target.checked)} />
+        {t("addItem.advanced")}
+      </label>
+
+      <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <Select
+          label={t("items.condition")}
+          value={condition}
+          onChange={(e) => setCondition(e.target.value as ItemCondition)}
+          options={CONDITIONS.map((c) => ({ value: c, label: t(CONDITION_KEYS[c]) }))}
+        />
+        <Input
+          label={t("items.price")}
+          type="number"
+          min="0"
+          step="0.01"
+          inputMode="decimal"
+          value={price}
+          onChange={(e) => setPrice(e.target.value)}
+        />
+        <Select
+          label={t("addItem.currency")}
+          value={currency}
+          onChange={(e) => setCurrency(e.target.value)}
+          options={CURRENCIES.map((c) => ({ value: c, label: c }))}
+        />
+        <Select
+          label={t("parts.authenticity.label")}
+          value={authenticity}
+          onChange={(e) => setAuthenticity(e.target.value as Authenticity)}
+          options={AUTHENTICITY.map((a) => ({ value: a, label: t(`parts.authenticity.${a}`) }))}
+        />
+        <div className="md:col-span-2">
+          <PurchaseSourceSelect value={source} onChange={setSource} />
+        </div>
+      </div>
+
+      {advanced && (
+        <div className="flex flex-col gap-3">
+          {editions.length > 1 && (
+            <Select
+              label={t("addItem.edition")}
+              value={editionId}
+              onChange={(e) => setEditionId(e.target.value)}
+              options={editions}
+            />
+          )}
+          {template.isLoading && <LoadingSpinner />}
+          {templateParts && (
+            <PartsEditor
+              template={templateParts.map((p) => ({
+                key: p.key,
+                nameEs: p.nameEs,
+                nameEn: p.nameEn,
+                role: p.role,
+              }))}
+              value={parts}
+              onChange={setParts}
+            />
+          )}
+          <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+            <Input
+              label={t("addItem.country")}
+              maxLength={2}
+              value={country}
+              onChange={(e) => setCountry(e.target.value)}
+            />
+            <Input label={t("items.storage")} value={storage} onChange={(e) => setStorage(e.target.value)} />
+            <Input
+              label={t("addItem.purchaseDate")}
+              type="date"
+              value={purchaseDate}
+              onChange={(e) => setPurchaseDate(e.target.value)}
+            />
+            <Input label={t("items.notes")} value={notes} onChange={(e) => setNotes(e.target.value)} />
+          </div>
+        </div>
+      )}
+
+      {error && (
+        <p role="alert" className="text-sm text-red-600">
+          {error}
+        </p>
+      )}
+      <div className="flex justify-end gap-2">
+        <Button type="button" variant="secondary" onClick={onBack}>
+          {t("addItem.change")}
+        </Button>
+        <Button type="submit" isLoading={addItem.isPending}>
+          {t("addItem.submit")}
+        </Button>
+      </div>
+    </form>
+  );
+}

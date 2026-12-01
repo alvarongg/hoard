@@ -1,0 +1,98 @@
+import { useTranslation } from "react-i18next";
+import { CONDITIONS, CONDITION_KEYS, partName } from "../../lib/parts";
+import type { ItemCondition, PartInput } from "../../types/item";
+
+export interface PartTemplate {
+  key: string;
+  nameEs: string | null;
+  nameEn?: string | null;
+  role: string;
+}
+
+interface PartsEditorProps {
+  template: PartTemplate[];
+  value: PartInput[];
+  onChange: (next: PartInput[]) => void;
+}
+
+/** Advanced mode: presence, condition and notes for every part of the effective template. */
+export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
+  const { t } = useTranslation();
+  const byKey = new Map(value.map((p) => [p.key, p]));
+
+  const patch = (key: string, change: Partial<PartInput>) => {
+    onChange(
+      template.map((tpl) => {
+        const current = byKey.get(tpl.key) ?? { key: tpl.key, isPresent: false };
+        return tpl.key === key ? { ...current, ...change } : current;
+      }),
+    );
+  };
+
+  return (
+    <fieldset className="rounded-md border border-gray-200 p-3">
+      <legend className="px-1 text-sm font-semibold text-gray-800">{t("parts.title")}</legend>
+      <ul className="flex flex-col gap-3">
+        {template.map((tpl) => {
+          const part = byKey.get(tpl.key) ?? { key: tpl.key, isPresent: false };
+          const name = partName(t, tpl.key, tpl.nameEs);
+          const base = `part-${tpl.key}`;
+          return (
+            <li
+              key={tpl.key}
+              className="grid items-end gap-2 sm:grid-cols-[minmax(9rem,1fr)_10rem_minmax(8rem,1.5fr)]"
+            >
+              <label className="flex items-center gap-2 text-sm font-medium">
+                <input
+                  type="checkbox"
+                  checked={part.isPresent}
+                  onChange={(e) =>
+                    patch(tpl.key, {
+                      isPresent: e.target.checked,
+                      condition: e.target.checked ? part.condition : null,
+                    })
+                  }
+                />
+                {name}
+              </label>
+              <div className="flex flex-col gap-1">
+                <label htmlFor={`${base}-cond`} className="text-xs text-gray-600">
+                  {t("parts.conditionOf", { part: name })}
+                </label>
+                <select
+                  id={`${base}-cond`}
+                  disabled={!part.isPresent}
+                  value={part.condition ?? ""}
+                  onChange={(e) =>
+                    patch(tpl.key, { condition: (e.target.value || null) as ItemCondition | null })
+                  }
+                  className="rounded-md border border-gray-300 px-2 py-1.5 text-sm disabled:opacity-50"
+                >
+                  <option value="">—</option>
+                  {CONDITIONS.map((c) => (
+                    <option key={c} value={c}>
+                      {t(CONDITION_KEYS[c])}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="flex flex-col gap-1">
+                <label htmlFor={`${base}-notes`} className="text-xs text-gray-600">
+                  {t("parts.notesOf", { part: name })}
+                </label>
+                <input
+                  id={`${base}-notes`}
+                  type="text"
+                  disabled={!part.isPresent}
+                  value={part.conditionNotes ?? ""}
+                  onChange={(e) => patch(tpl.key, { conditionNotes: e.target.value })}
+                  className="rounded-md border border-gray-300 px-2 py-1.5 text-sm disabled:opacity-50"
+                />
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </fieldset>
+  );
+}

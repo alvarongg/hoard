@@ -161,6 +161,16 @@ async def add_collection_item(
 items_router = APIRouter(prefix="/items", tags=["collection-items"])
 
 
+@items_router.get("", response_model=list[CollectionItemResponse])
+async def list_goal_items(
+    goals: bool = Query(True, description="Only copies to complete and/or improve"),
+    collection_id: str | None = Query(None),
+    service: CollectionItemService = Depends(get_collection_item_service),
+) -> list[CollectionItemResponse]:
+    """Copies flagged "Incompleto" / "A mejorar" across collections (wishlist view)."""
+    return await service.list_goals(collection_id)
+
+
 @items_router.get("/{item_id}", response_model=CollectionItemResponse)
 async def get_collection_item(
     item_id: str,

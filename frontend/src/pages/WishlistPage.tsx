@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 import { useWishlist } from "../hooks/useWishlist";
 import { WishlistCard } from "../components/wishlist/WishlistCard";
+import { GoalCopies } from "../components/wishlist/GoalCopies";
 import { WishlistFilters } from "../components/wishlist/WishlistFilters";
 import { WishlistForm } from "../components/wishlist/WishlistForm";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
@@ -41,6 +42,7 @@ export function WishlistPage() {
     create,
     update,
     remove,
+    acquireExisting,
   } = useWishlist({
     priority,
     urgency,
@@ -141,12 +143,18 @@ export function WishlistPage() {
                   onEdit={handleEdit}
                   onDelete={handleDelete}
                   onView={handleView}
+                  onAddOwnedCopy={(id, collectionItemId) =>
+                    acquireExisting.mutate({ id, collectionItemId })
+                  }
+                  busy={acquireExisting.isPending}
                 />
               </li>
             ))}
           </ul>
         </section>
       )}
+
+      <GoalCopies />
 
       <Modal
         isOpen={isFormOpen}

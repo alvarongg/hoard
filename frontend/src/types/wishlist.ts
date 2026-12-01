@@ -2,6 +2,16 @@ export type Urgency = "low" | "medium" | "high" | "critical";
 export type Priority = 1 | 2 | 3 | 4 | 5;
 export type SightingDecision = "buy" | "pass" | "wait" | "negotiate";
 
+export interface WishlistOwnership {
+  /** owned: same catalog item · edition: another edition of the same group · none */
+  state: "owned" | "edition" | "none";
+  collectionItemId?: string | null;
+  /** The owned copy already belongs to the wishlist's collection. */
+  inCollection?: boolean;
+  editionLabel?: string | null;
+  editionCatalogItemId?: string | null;
+}
+
 export interface WishlistItem {
   id: string;
   catalogTitle?: string | null;
@@ -25,6 +35,7 @@ export interface WishlistItem {
   isAcquired: boolean;
   acquiredDate: string | null;
   acquiredCollectionItemId: string | null;
+  ownership?: WishlistOwnership | null;
   createdAt: string;
   updatedAt: string;
 }

@@ -11,6 +11,7 @@ import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 
 const CONDITIONS: ItemCondition[] = [
+  "sealed",
   "mint",
   "near_mint",
   "excellent",

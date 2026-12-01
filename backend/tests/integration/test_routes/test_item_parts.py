@@ -464,3 +464,15 @@ async def test_catalog_search_limited_to_collection_catalogs(client: AsyncClient
         "/api/catalog-search/items", params={"collection_id": "00000000-0000-0000-0000-0000000000aa"}
     )
     assert missing.status_code == 404
+
+
+async def test_goal_listing_across_collections(client: AsyncClient) -> None:
+    a = await _collection(client, "GA")
+    b = await _collection(client, "GB")
+    tetris = await _catalog_item(client, "tetris", region="NA")
+    flagged = await _add(client, a, tetris["id"], to_complete=True)
+    await _add(client, b, tetris["id"])
+    allg = (await client.get("/api/items")).json()
+    assert [i["id"] for i in allg] == [flagged["id"]]
+    assert (await client.get("/api/items", params={"collection_id": b})).json() == []
+    assert (await client.get("/api/items", params={"collection_id": "x" * 36})).status_code == 404

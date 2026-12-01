@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from sqlalchemy import exists, select
+from sqlalchemy import exists, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -112,6 +112,21 @@ class CollectionItemService:
             query.order_by(CollectionItem.created_at.desc()).offset(skip).limit(limit)
         )
         items = list(result.scalars().all())
+        await self._decorate(items, collection_id)
+        return items
+
+    async def list_goals(self, collection_id: str | None = None) -> list[CollectionItem]:
+        """Copies marked "Incompleto" and/or "A mejorar" (optionally within a collection)."""
+        query = (
+            select(CollectionItem)
+            .options(*self._load_options())
+            .where(or_(CollectionItem.to_complete.is_(True), CollectionItem.to_improve.is_(True)))
+        )
+        if collection_id:
+            await self._get_collection(collection_id)
+            query = query.where(membership_filter(collection_id))
+        result = await self._db.execute(query.order_by(CollectionItem.created_at.desc()))
+        items = list(result.scalars())
         await self._decorate(items, collection_id)
         return items
 

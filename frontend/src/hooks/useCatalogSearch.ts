@@ -2,8 +2,12 @@ import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tansta
 import { catalogSearchApi, type ImageInput } from "../services/catalogSearchApi";
 import { toApiQuery, type SearchState } from "../lib/catalogSearchState";
 
-export function useCatalogItemSearch(state: SearchState, catalogId?: string) {
-  const query = toApiQuery(state, { catalogId });
+export function useCatalogItemSearch(
+  state: SearchState,
+  catalogId?: string,
+  collectionId?: string,
+) {
+  const query = toApiQuery(state, { catalogId, collectionId });
   return useQuery({
     queryKey: ["catalog-search", query],
     queryFn: () => catalogSearchApi.search(query),

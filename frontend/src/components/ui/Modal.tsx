@@ -6,9 +6,11 @@ interface ModalProps {
   onClose: () => void;
   title: string;
   children: React.ReactNode;
+  /** Use most of the viewport width (search + filters, photo editors). */
+  wide?: boolean;
 }
 
-export function Modal({ isOpen, onClose, title, children }: ModalProps) {
+export function Modal({ isOpen, onClose, title, children, wide = false }: ModalProps) {
   const { t } = useTranslation();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
@@ -66,7 +68,7 @@ export function Modal({ isOpen, onClose, title, children }: ModalProps) {
       ref={dialogRef}
       aria-modal="true"
       aria-labelledby={titleId}
-      className="rounded-lg border-none p-0 shadow-xl backdrop:bg-black/50"
+      className={`rounded-lg border-none p-0 shadow-xl backdrop:bg-black/50 ${wide ? "w-[min(96vw,84rem)] max-w-none" : ""}`}
       onCancel={handleCancel}
       onClose={onClose}
     >

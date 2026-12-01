@@ -6,12 +6,15 @@ import type { WishlistItem } from "../../types/wishlist";
 import { Badge } from "../ui/Badge";
 import { PriorityBadge } from "./PriorityBadge";
 import { UrgencyBadge } from "./UrgencyBadge";
+import { OwnershipNotice } from "./OwnershipNotice";
 
 interface WishlistCardProps {
   item: WishlistItem;
   onEdit: (id: string) => void;
   onDelete: (id: string) => void;
   onView: (id: string) => void;
+  onAddOwnedCopy?: (wishlistId: string, collectionItemId: string) => void;
+  busy?: boolean;
 }
 
 /**
@@ -23,7 +26,7 @@ interface WishlistCardProps {
  * - Edit, delete, and view details actions
  * - Acquired status indicator
  */
-export function WishlistCard({ item, onEdit, onDelete, onView }: WishlistCardProps) {
+export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, busy }: WishlistCardProps) {
   const { t } = useTranslation();
   const headingId = `wishlist-item-${item.id}`;
 
@@ -61,6 +64,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView }: WishlistCardPro
           </div>
         </div>
       </div>
+
+      <OwnershipNotice item={item} onAddCopy={onAddOwnedCopy} busy={busy} />
 
       <div className="mt-3 space-y-1 text-sm text-gray-600">
         {item.maxPrice !== null && (
