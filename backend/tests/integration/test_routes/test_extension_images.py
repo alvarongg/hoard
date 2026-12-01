@@ -232,3 +232,25 @@ async def test_image_collections_lists_collections_with_open_wishlist(
 ) -> None:
     cols = (await client.get("/api/extension/image-collections")).json()
     assert cols == [{"id": ids["col"], "name": "C"}]
+
+
+async def test_catalog_search_card_ignores_unassigned_cover_and_counts_pending(
+    client: AsyncClient, ids: dict
+) -> None:
+    from api.services.catalog_search_service import invalidate_cache
+
+    await _post(client, ids["wl"], png_bytes((11, 12, 13)))
+    invalidate_cache()
+    cards = (await client.get("/api/catalog-search/items?q=Zelda")).json()["items"]
+    card = next(c for c in cards if c["id"] == ids["item"])
+    assert card["pending_images"] == 1
+    assert card["cover_url"] is None and card["image_count"] == 0
+
+
+async def test_insert_is_an_assignable_part(client: AsyncClient, ids: dict) -> None:
+    up = (await _post(client, ids["wl"], png_bytes((21, 22, 23)))).json()
+    r = await client.put(
+        f"/api/catalog-items/{ids['item']}/images",
+        json={"images": [{"url": up["url"], "type": "insert", "manual": True}]},
+    )
+    assert r.status_code == 200 and r.json()["images"][0]["type"] == "insert"

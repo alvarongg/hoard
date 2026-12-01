@@ -335,7 +335,7 @@ class CatalogImageIn(BaseModel):
 IMAGE_TYPES = frozenset(
     {
         "box_front", "box_back", "cartridge", "disc", "manual", "title_screen",
-        "screenshot", "console", "photo", "other", "unassigned",
+        "screenshot", "console", "photo", "insert", "other", "unassigned",
     }
 )
 

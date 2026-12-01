@@ -24,6 +24,7 @@ from api.services.component_templates import ROLES, template_for
 from api.services.trash_service import TrashService
 from core.config import get_settings
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
+from core.image_roles import UNASSIGNED_TYPE
 
 #: Provenance fields of contributed pictures that an edit of the list must keep.
 KEPT_IMAGE_KEYS = ("origin_url", "sha256", "thumb_url", "width", "height",
@@ -251,7 +252,8 @@ class CatalogService:
             resp = CatalogItemResponse.model_validate(it)
             for img in resp.images or []:
                 img.local_url = img.url if is_local_url(img.url) else mapping.get(img.url)
-            cover = it.cover_image_url or (resp.images[0].url if resp.images else None)
+            classified = [i for i in resp.images or [] if i.type != UNASSIGNED_TYPE]
+            cover = it.cover_image_url or (classified[0].url if classified else None)
             if cover:
                 resp.cover_local_url = cover if is_local_url(cover) else mapping.get(cover)
             out.append(resp)
@@ -276,7 +278,7 @@ class CatalogService:
                 {"url": stored["url"], "type": image_type, "source": "manual", "manual": True}
             )
         item.images = images
-        classified = [i for i in images if i.get("type") != "unassigned"]
+        classified = [i for i in images if i.get("type") != UNASSIGNED_TYPE]
         if not item.cover_image_url and classified:
             item.cover_image_url = classified[0]["url"]
         await self._db.commit()
@@ -310,7 +312,7 @@ class CatalogService:
             out.append({k: v for k, v in entry.items() if v is not None})
         item.images = out or None
         # Unclassified pictures never become the cover by themselves.
-        classified = [i for i in out if i.get("type") != "unassigned"]
+        classified = [i for i in out if i.get("type") != UNASSIGNED_TYPE]
         item.cover_image_url = classified[0]["url"] if classified else None
         cf = dict(item.custom_fields or {})
         cf[EDITED_FIELDS_KEY] = sorted(
