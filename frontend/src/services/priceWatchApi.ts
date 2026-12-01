@@ -1,6 +1,10 @@
-import { fetchApi } from "./api";
+import { fetchApi, toSnakeCase } from "./api";
 import type {
   ExtensionStatus,
+  ReadingPreview,
+  ReadingPreviewRequest,
+  WatchConfigVersion,
+  WatchEditPatch,
   PriceDailyEntry,
   PriceObservation,
   PriceWatch,
@@ -13,16 +17,20 @@ export const priceWatchApi = {
       `/price-watches${wishlistItemId ? `?wishlist_item_id=${wishlistItemId}` : ""}`,
     ),
 
-  update: (
-    id: string,
-    data: { enabled?: boolean; intervalMinutes?: number },
-  ): Promise<PriceWatch> =>
+  update: (id: string, data: WatchEditPatch): Promise<PriceWatch> =>
     fetchApi<PriceWatch>(`/price-watches/${id}`, {
       method: "PUT",
-      body: JSON.stringify({
-        enabled: data.enabled,
-        interval_minutes: data.intervalMinutes,
-      }),
+      body: JSON.stringify(toSnakeCase(data)),
+    }),
+
+  configHistory: (id: string): Promise<WatchConfigVersion[]> =>
+    fetchApi<WatchConfigVersion[]>(`/price-watches/${id}/config-history`),
+
+  /** How the app reads a price/stock text with the given currency and format (nothing is stored). */
+  preview: (data: ReadingPreviewRequest): Promise<ReadingPreview> =>
+    fetchApi<ReadingPreview>("/price-watches/preview", {
+      method: "POST",
+      body: JSON.stringify(toSnakeCase(data)),
     }),
 
   remove: (id: string): Promise<void> =>

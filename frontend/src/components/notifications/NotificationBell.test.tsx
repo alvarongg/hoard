@@ -94,3 +94,24 @@ describe("NotificationBell", () => {
     expect(await axe(container)).toHaveNoViolations();
   });
 });
+
+describe("NotificationBell stock alerts", () => {
+  it("links last-one and back-in-stock alerts to the wishlist item", async () => {
+    mockUse.mockReturnValue({
+      data: {
+        count: 2,
+        criticalCount: 0,
+        items: [
+          { key: "s1", kind: "stock_last_one", severity: "warning", itemTitle: "Zelda II", wishlistItemId: "w9", watchId: "x", relatedId: "x", days: 0, detail: "shop.example.com" },
+          { key: "s2", kind: "stock_back", severity: "info", itemTitle: "Mario", wishlistItemId: "w8", watchId: "y", relatedId: "y", days: 1, detail: "otra.example.com" },
+        ],
+      },
+    });
+    renderBell();
+    await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));
+    const links = screen.getAllByRole("link");
+    expect(links[0]).toHaveAttribute("href", "/wishlist/w9");
+    expect(links[0]).toHaveTextContent("notifications.kind.stock_last_one");
+    expect(links[1]).toHaveAttribute("href", "/wishlist/w8");
+  });
+});

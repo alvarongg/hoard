@@ -119,7 +119,7 @@ class NotificationService:
                     related_id=watch.id,
                     due_date=changed.date(),
                     days=(date.today() - changed.date()).days,
-                    detail=f"{watch.domain}|{watch.last_stock_quantity or ''}",
+                    detail=watch.domain,
                 )
             )
         return out

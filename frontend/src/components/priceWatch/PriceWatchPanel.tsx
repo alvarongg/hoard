@@ -10,6 +10,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ui
 import { pctChange } from "../../lib/money";
 import { PriceWatchChart } from "./PriceWatchChart";
 import { PriceWatchDaily } from "./PriceWatchDaily";
+import { StockBadge } from "./StockBadge";
+import { WatchEditDialog } from "./WatchEditDialog";
 import { VerdictBadge } from "./VerdictBadge";
 import type { PriceObservation, PriceWatch } from "../../types/priceWatch";
 
@@ -91,6 +93,11 @@ function WatchDetail({ watch }: { watch: PriceWatch }) {
       ) : (
         <p className="text-sm text-content-muted">{t("priceWatch.needMoreReadings")}</p>
       )}
+      {a?.excludedOtherCurrency ? (
+        <p className="text-xs text-content-muted" role="note">
+          {t("priceWatch.otherCurrencyExcluded", { count: a.excludedOtherCurrency, currency: a.currency ?? "" })}
+        </p>
+      ) : null}
       <PriceWatchChart observations={observations.data ?? []} source={watch.domain} />
       <PriceWatchDaily entries={daily.data ?? []} />
       <ActivityLog observations={observations.data ?? []} />
@@ -100,8 +107,9 @@ function WatchDetail({ watch }: { watch: PriceWatch }) {
 
 export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) {
   const { t } = useTranslation();
-  const { list, toggle, check, remove } = usePriceWatches(wishlistItemId);
+  const { list, toggle, edit, check, remove } = usePriceWatches(wishlistItemId);
   const [openId, setOpenId] = useState<string | null>(null);
+  const [editingId, setEditingId] = useState<string | null>(null);
   const extension = useExtensionStatus();
   const watches = list.data ?? [];
 
@@ -125,7 +133,10 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
             {watches.map((w) => (
               <li key={w.id} className="rounded-md border border-border p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <MarketplaceLink url={w.url}>{w.domain}</MarketplaceLink>
+                  <div className="flex flex-col">
+                    <MarketplaceLink url={w.url}>{w.domain}</MarketplaceLink>
+                    {w.label && <span className="text-xs text-content-muted">{w.label}</span>}
+                  </div>
                   <div className="flex flex-wrap items-center gap-2">
                     {w.lastPrice != null && w.lastCurrency && (
                       <span className="font-semibold">
@@ -136,8 +147,20 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                         />
                       </span>
                     )}
-                    {w.lastInStock === true && <Badge variant="success">{t("priceWatch.inStock")}</Badge>}
-                    {w.lastInStock === false && <Badge variant="destructive">{t("priceWatch.outOfStock")}</Badge>}
+                    {w.lastStockStatus && w.lastStockStatus !== "unknown" ? (
+                      <StockBadge
+                        status={w.lastStockStatus}
+                        quantity={w.lastStockQuantity}
+                        source={w.lastStockSource}
+                        reason={w.lastStockReason}
+                        showReason
+                      />
+                    ) : (
+                      <>
+                        {w.lastInStock === true && <Badge variant="success">{t("priceWatch.inStock")}</Badge>}
+                        {w.lastInStock === false && <Badge variant="destructive">{t("priceWatch.outOfStock")}</Badge>}
+                      </>
+                    )}
                     <Badge variant={STATE_VARIANT[w.scanState]}>{t(`priceWatch.state.${w.scanState}`)}</Badge>
                   </div>
                 </div>
@@ -164,6 +187,9 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                   >
                     {openId === w.id ? t("priceWatch.hideHistory") : t("priceWatch.showHistory")}
                   </Button>
+                  <Button size="sm" variant="outline" onClick={() => setEditingId(w.id)}>
+                    {t("priceWatch.edit.button")}
+                  </Button>
                   <Button size="sm" variant="outline" onClick={() => check.mutate(w.id)}>
                     {t("priceWatch.checkNow")}
                   </Button>
@@ -184,6 +210,17 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                   </p>
                 )}
                 {openId === w.id && <WatchDetail watch={w} />}
+                {editingId === w.id && (
+                  <WatchEditDialog
+                    watch={w}
+                    isOpen
+                    saving={edit.isPending}
+                    onClose={() => setEditingId(null)}
+                    onSave={async (patch) => {
+                      await edit.mutateAsync({ id: w.id, patch });
+                    }}
+                  />
+                )}
               </li>
             ))}
           </ul>

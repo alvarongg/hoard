@@ -22,6 +22,83 @@ export interface PriceWatch {
   nextCheckAt: string | null;
   checkRequestedAt: string | null;
   source: string | null;
+  lastStockStatus?: StockStatus | null;
+  lastStockQuantity?: number | null;
+  lastStockSource?: StockSource | null;
+  lastStockReason?: string | null;
+  label?: string | null;
+  currencyOverride?: string | null;
+  numberFormat?: NumberFormat;
+  configVersion?: number;
+  readingsValidFrom?: string | null;
+}
+
+export type StockStatus = "in_stock" | "low" | "last_one" | "out_of_stock" | "preorder" | "unknown";
+/** Where the stock reading came from (tag sent by the extension; "custom" = per-watch regex). */
+export type StockSource = "sel" | "ld" | "inv" | "meta" | "attr" | "text" | "dom" | "custom";
+export type NumberFormat = "auto" | "eu" | "us";
+
+export interface FieldSelector {
+  css?: string;
+  xpath?: string;
+  sample?: string;
+  attr?: string | null;
+}
+
+export interface StockPattern {
+  regex: string;
+  status?: Exclude<StockStatus, "unknown">;
+  group?: string | number;
+}
+
+export interface WatchSelectors {
+  name?: FieldSelector;
+  price?: FieldSelector;
+  stock?: FieldSelector;
+  stockPattern?: StockPattern;
+  [key: string]: unknown;
+}
+
+/** Editable fields of a watch (all optional: only the ones that change are sent). */
+export interface WatchEditPatch {
+  url?: string;
+  label?: string;
+  intervalMinutes?: number;
+  enabled?: boolean;
+  /** "" clears the manual currency (automatic detection). */
+  currencyOverride?: string;
+  numberFormat?: NumberFormat;
+  selectors?: WatchSelectors;
+}
+
+export interface WatchConfigVersion {
+  version: number;
+  config: Record<string, unknown>;
+  changedFields: string[] | null;
+  createdAt: string;
+}
+
+export interface ReadingPreviewRequest {
+  priceText?: string;
+  stockText?: string;
+  currencyHint?: string | null;
+  currencyOverride?: string;
+  numberFormat: NumberFormat;
+  stockPattern?: StockPattern;
+}
+
+export interface ReadingPreview {
+  price: number | null;
+  currency: string | null;
+  currencySource: "manual" | "structured" | "detected" | "hint" | null;
+  detectedCurrency: string | null;
+  stock: {
+    status: StockStatus;
+    quantity: number | null;
+    source: StockSource | null;
+    reason: string | null;
+    inStock: boolean | null;
+  };
 }
 
 export type ScanState = "paused" | "pending" | "error" | "due" | "ok";
@@ -43,6 +120,8 @@ export interface PriceDailyEntry {
   priceUsd: string | number | null;
   priceArs: string | number | null;
   inStock: boolean | null;
+  stockStatus?: StockStatus | null;
+  stockQuantity?: number | null;
   readsCount: number;
   lastReadAt: string | null;
   error: string | null;
@@ -60,6 +139,13 @@ export interface PriceObservation {
   price: string | number | null;
   currency: string | null;
   inStock: boolean | null;
+  stockStatus?: StockStatus | null;
+  stockQuantity?: number | null;
+  stockSource?: StockSource | null;
+  stockReason?: string | null;
+  currencySource?: string | null;
+  configVersion?: number | null;
+  stale?: boolean;
   priceUsd: string | number | null;
   priceArs: string | number | null;
   extraPrices?: Record<string, number | null> | null;
@@ -86,4 +172,7 @@ export interface PriceWatchAnalysis {
   last?: { usd: number; ars: number };
   minUsd?: number;
   maxUsd?: number;
+  /** Currency of the series (readings in another currency are left out). */
+  currency?: string | null;
+  excludedOtherCurrency?: number;
 }

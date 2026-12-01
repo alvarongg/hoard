@@ -28,7 +28,7 @@ export function regexProblem(source: string): string {
   if (!source) return "";
   if (source.length > MAX_REGEX) return `La regex supera ${MAX_REGEX} caracteres.`;
   try {
-    new RegExp(source, "i");
+    new RegExp(source.replace(/\(\?P</g, "(?<"), "i"); // el backend usa sintaxis Python
     return "";
   } catch (e) {
     return `Regex inválida: ${e instanceof Error ? e.message : String(e)}`;

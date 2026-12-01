@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Badge } from "../ui/shadcn/badge";
 import { formatCurrency } from "../../lib/money";
+import { StockBadge } from "./StockBadge";
 import type { DailyStatus, PriceDailyEntry } from "../../types/priceWatch";
 
 const MAX_ROWS = 30;
@@ -27,6 +28,7 @@ export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
             <tr className="text-left text-xs text-content-muted">
               <th scope="col">{t("priceWatch.daily.day")}</th>
               <th scope="col">{t("priceWatch.daily.price")}</th>
+              <th scope="col">{t("priceWatch.daily.stock")}</th>
               <th scope="col">{t("priceWatch.daily.status")}</th>
             </tr>
           </thead>
@@ -37,6 +39,9 @@ export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
                   {e.day}
                 </th>
                 <td>{e.price != null && e.currency ? formatCurrency(Number(e.price), e.currency) : "—"}</td>
+                <td>
+                  <StockBadge status={e.stockStatus} quantity={e.stockQuantity} />
+                </td>
                 <td>
                   <Badge variant={VARIANT[e.status]} title={e.error ?? undefined}>
                     {t(`priceWatch.daily.statuses.${e.status}`)}

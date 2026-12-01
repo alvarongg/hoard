@@ -234,7 +234,7 @@ export async function extractInPage(
   );
   let customStock: RegExp | null = null;
   try {
-    customStock = opts.stockRegex ? new RegExp(opts.stockRegex, "i") : null;
+    customStock = opts.stockRegex ? new RegExp(opts.stockRegex.replace(/\(\?P</g, "(?<"), "i") : null;
   } catch {
     customStock = null;
   }
