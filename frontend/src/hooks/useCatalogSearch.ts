@@ -1,13 +1,23 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { catalogSearchApi, type ImageInput } from "../services/catalogSearchApi";
+import { useVariantPrefs } from "../lib/variantPrefs";
 import { toApiQuery, type SearchState } from "../lib/catalogSearchState";
 
 export function useCatalogItemSearch(
   state: SearchState,
   catalogId?: string,
   collectionId?: string,
+  options: { group?: boolean } = {},
 ) {
-  const query = toApiQuery(state, { catalogId, collectionId });
+  const prefs = useVariantPrefs();
+  const group = (options.group ?? true) && prefs.group;
+  const query = toApiQuery(state, {
+    catalogId,
+    collectionId,
+    group,
+    preferRegion: prefs.preferRegion,
+    preferLanguage: prefs.preferLanguage,
+  });
   return useQuery({
     queryKey: ["catalog-search", query],
     queryFn: () => catalogSearchApi.search(query),
@@ -19,6 +29,14 @@ export function useVariants(itemId: string | undefined) {
   return useQuery({
     queryKey: ["catalog-item", itemId, "variants"],
     queryFn: () => catalogSearchApi.variants(itemId as string),
+    enabled: Boolean(itemId),
+  });
+}
+
+export function useRegionalVariants(itemId: string | undefined) {
+  return useQuery({
+    queryKey: ["catalog-item", itemId, "regional-variants"],
+    queryFn: () => catalogSearchApi.regionalVariants(itemId as string),
     enabled: Boolean(itemId),
   });
 }

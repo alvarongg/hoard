@@ -92,7 +92,7 @@ function SearchStep({
   onPick: (c: CatalogSearchCard) => void;
 }) {
   const { t } = useTranslation();
-  const search = useCatalogItemSearch(state, undefined, collectionId);
+  const search = useCatalogItemSearch(state, undefined, collectionId, { group: false });
 
   return (
     <div>

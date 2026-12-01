@@ -796,7 +796,14 @@
       "audit": "Change log"
     },
     "reduceMotion": "Reduce animations",
-    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting."
+    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting.",
+    "variants": {
+      "title": "Variants in search",
+      "hint": "The same edition that only differs by region or language shows up once.",
+      "group": "Group regional/language variants in search",
+      "region": "Preferred region",
+      "language": "Preferred language"
+    }
   },
   "catalogLibrary": {
     "title": "Official catalogs",
@@ -1197,7 +1204,27 @@
         "not_found": "no image at the source"
       }
     },
-    "didYouMean": "No exact matches. Showing results similar to: {{title}}"
+    "didYouMean": "No exact matches. Showing results similar to: {{title}}",
+    "regional": {
+      "title": "Region and language variants",
+      "hint": "This edition exists in {{count}} variants. Pick the specific one to add it to your collection or wishlist.",
+      "compare": "Variant comparison",
+      "variant": "Variant",
+      "current": "Current",
+      "count_one": "{{count}} variant",
+      "count_other": "{{count}} variants",
+      "fields": {
+        "region": "Region",
+        "country": "Country",
+        "language": "Language",
+        "releaseDate": "Release",
+        "barcode": "Barcode",
+        "sku": "SKU",
+        "publisher": "Publisher",
+        "coverImageUrl": "Cover",
+        "pricechartingUrl": "PriceCharting"
+      }
+    }
   },
   "parts": {
     "title": "Parts",

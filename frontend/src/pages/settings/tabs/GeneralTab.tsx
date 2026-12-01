@@ -5,6 +5,7 @@ import { ThemeToggle } from "../../../components/ui/ThemeToggle";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
 import { Button } from "../../../components/ui/shadcn/button";
 import { useMotionPreference } from "../../../components/motion";
+import { VariantPrefsCard } from "../VariantPrefsCard";
 import { useAuth } from "../../../hooks/useAuth";
 import { useFx } from "../../../hooks/useFx";
 import { fxApi } from "../../../services/fxApi";
@@ -56,6 +57,8 @@ export function GeneralTab() {
           </label>
         </CardContent>
       </Card>
+
+      <VariantPrefsCard />
 
       <Card>
         <CardHeader>

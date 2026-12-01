@@ -796,7 +796,14 @@
       "audit": "Journal des modifications"
     },
     "reduceMotion": "Réduire les animations",
-    "reduceMotionHint": "Désactive la plupart des animations. Respecte aussi le réglage du système."
+    "reduceMotionHint": "Désactive la plupart des animations. Respecte aussi le réglage du système.",
+    "variants": {
+      "title": "Variantes dans la recherche",
+      "hint": "Une même édition qui ne change que de région ou de langue n'apparaît qu'une fois.",
+      "group": "Regrouper les variantes régionales/linguistiques dans la recherche",
+      "region": "Région préférée",
+      "language": "Langue préférée"
+    }
   },
   "catalogLibrary": {
     "title": "Catalogues officiels",
@@ -1197,7 +1204,27 @@
         "not_found": "pas d'image à la source"
       }
     },
-    "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}"
+    "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}",
+    "regional": {
+      "title": "Variantes par région et langue",
+      "hint": "Cette édition existe en {{count}} variantes. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
+      "compare": "Comparaison des variantes",
+      "variant": "Variante",
+      "current": "Actuelle",
+      "count_one": "{{count}} variante",
+      "count_other": "{{count}} variantes",
+      "fields": {
+        "region": "Région",
+        "country": "Pays",
+        "language": "Langue",
+        "releaseDate": "Sortie",
+        "barcode": "Code-barres",
+        "sku": "SKU",
+        "publisher": "Éditeur",
+        "coverImageUrl": "Jaquette",
+        "pricechartingUrl": "PriceCharting"
+      }
+    }
   },
   "parts": {
     "title": "Éléments",
