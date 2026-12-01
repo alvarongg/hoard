@@ -1542,5 +1542,27 @@
     "backupReady": "Sauvegarde téléchargée : {{file}}. Conservez-la avant de continuer.",
     "backupAgain": "Télécharger à nouveau",
     "backupFirst": "Le bouton de suppression s'active une fois la sauvegarde téléchargée."
+  },
+  "roi": {
+    "title": "Profits et pertes (ROI)",
+    "currency": "Devise",
+    "exportCsv": "Exporter en CSV",
+    "exportFailed": "Échec de l'export",
+    "cost": "Coût",
+    "realized": "Réalisé",
+    "unrealized": "Non réalisé",
+    "totalPnl": "P&L total",
+    "chartTitle": "Réalisé vs non réalisé par collection",
+    "chartDescription": "Résultat déjà réalisé par les ventes face à la valorisation latente des objets conservés",
+    "incomplete": "{{count}} objets exclus : un montant n'a pas pu être converti (taux de change manquant)"
+  },
+  "insurance": {
+    "title": "Rapport d'assurance",
+    "description": "Inventaire imprimable avec photos, numéro de série, état et valeur estimée.",
+    "collection": "Collection",
+    "selectCollection": "Choisir une collection",
+    "downloadPdf": "Télécharger le PDF",
+    "printable": "Version imprimable",
+    "failed": "Impossible de générer le rapport"
   }
 }

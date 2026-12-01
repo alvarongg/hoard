@@ -1542,5 +1542,27 @@
     "backupReady": "Backup descargado: {{file}}. Guardalo antes de continuar.",
     "backupAgain": "Descargar de nuevo",
     "backupFirst": "El botón para borrar se habilita cuando descargues el backup."
+  },
+  "roi": {
+    "title": "Ganancias y pérdidas (ROI)",
+    "currency": "Moneda",
+    "exportCsv": "Exportar CSV",
+    "exportFailed": "Error al exportar",
+    "cost": "Costo",
+    "realized": "Realizado",
+    "unrealized": "No realizado",
+    "totalPnl": "P&L total",
+    "chartTitle": "Realizado vs no realizado por colección",
+    "chartDescription": "Resultado ya realizado por ventas frente a la valuación no realizada de los ítems en mano",
+    "incomplete": "{{count}} ítems excluidos: un monto no se pudo convertir (falta cotización)"
+  },
+  "insurance": {
+    "title": "Informe de seguro",
+    "description": "Inventario imprimible con fotos, serie, condición y valor estimado.",
+    "collection": "Colección",
+    "selectCollection": "Elegí una colección",
+    "downloadPdf": "Descargar PDF",
+    "printable": "Versión imprimible",
+    "failed": "No se pudo generar el informe"
   }
 }

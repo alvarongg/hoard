@@ -1542,5 +1542,27 @@
     "backupReady": "Backup heruntergeladen: {{file}}. Bewahre es auf, bevor du fortfährst.",
     "backupAgain": "Erneut herunterladen",
     "backupFirst": "Der Löschen-Button wird aktiv, sobald du das Backup heruntergeladen hast."
+  },
+  "roi": {
+    "title": "Gewinn und Verlust (ROI)",
+    "currency": "Währung",
+    "exportCsv": "CSV exportieren",
+    "exportFailed": "Export fehlgeschlagen",
+    "cost": "Kosten",
+    "realized": "Realisiert",
+    "unrealized": "Nicht realisiert",
+    "totalPnl": "Gesamt-G&V",
+    "chartTitle": "Realisiert vs. nicht realisiert je Sammlung",
+    "chartDescription": "Durch Verkäufe realisiertes Ergebnis gegenüber der nicht realisierten Bewertung gehaltener Objekte",
+    "incomplete": "{{count}} Objekte ausgeschlossen: ein Betrag konnte nicht umgerechnet werden (Wechselkurs fehlt)"
+  },
+  "insurance": {
+    "title": "Versicherungsbericht",
+    "description": "Druckbares Inventar mit Fotos, Seriennummer, Zustand und geschätztem Wert.",
+    "collection": "Sammlung",
+    "selectCollection": "Sammlung auswählen",
+    "downloadPdf": "PDF herunterladen",
+    "printable": "Druckversion",
+    "failed": "Bericht konnte nicht erstellt werden"
   }
 }
