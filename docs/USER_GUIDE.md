@@ -1,637 +1,179 @@
-# 🐉 H.O.A.R.D. - Guía del Coleccionista
+# 🐉 H.O.A.R.D. — Guía del usuario
 
-> **"Build your H.O.A.R.D."** - Todo lo que podés hacer con tu sistema de gestión de colecciones
+Guía de todo lo que se puede hacer en la aplicación. Para instalar y administrar el sistema ver [`ADMIN.md`](ADMIN.md) y [`DEPLOY_UNRAID.md`](DEPLOY_UNRAID.md); para la extensión de Chrome, [`EXTENSION.md`](EXTENSION.md).
 
----
+Menú principal (barra de navegación): **Inicio · Colecciones · Catálogos · Wishlist · Buscar · Mis ítems · Pendientes · Estadísticas · Accesorios · Configuración**. La búsqueda del encabezado busca en tus ítems.
 
-## 🎯 ¿Qué es H.O.A.R.D.?
+## Índice
 
-**H.O.A.R.D.** es tu asistente personal para organizar, valorizar y proteger tus colecciones como un dragón custodia sus tesoros. Ya sea que colecciones videojuegos, vinilos, libros, figuras, cartas TCG o cualquier otra cosa, H.O.A.R.D. te ayuda a:
-
-✅ **Organizar** tus items con detalle extremo  
-✅ **Valorizar** tu colección en tiempo real  
-✅ **Proteger** tus inversiones con backups  
-✅ **Descubrir** qué te falta completar  
-✅ **Compartir** tu colección con orgullo  
-
----
-
-## 🗂️ Tipos de Colecciones
-
-### **1. Colecciones Single-Category (Una sola categoría)**
-
-Perfectas para coleccionistas especializados.
-
-**Ejemplos:**
-- "Mi Colección Nintendo 64" → Solo juegos de N64
-- "Vinilos de Rock Clásico" → Solo vinilos de ese género
-- "Tolkien en español" → Solo libros de Tolkien en español
-- "Pokemon TCG Base Set" → Solo cartas de ese set
-
-**Características:**
-- Restricción automática a una subcategoría
-- Filtros específicos para ese tipo de item
-- Objetivos de completitud claros
-- Estadísticas especializadas
+1. [Ingreso y usuarios](#ingreso-y-usuarios)
+2. [Configuración](#configuración)
+3. [Catálogos](#catálogos)
+4. [Colecciones](#colecciones)
+5. [Wishlist](#wishlist)
+6. [Página principal (dashboard)](#página-principal-dashboard)
+7. [Dólar vs peso](#dólar-vs-peso)
+8. [Offline](#offline)
+9. [Importar, exportar y backups](#importar-exportar-y-backups)
+10. [Accesibilidad e idiomas](#accesibilidad-e-idiomas)
+11. [Otras secciones](#otras-secciones)
 
 ---
 
-### **2. Colecciones Multi-Category (Temáticas)**
-
-Para reunir TODO lo relacionado con un tema o franquicia.
-
-**Ejemplos:**
-- **"The Legend of Zelda - Colección Completa"**
-  - 🎮 Juegos (NES, SNES, N64, Switch, etc.)
-  - 🎵 Soundtracks (vinilos, CDs)
-  - 📚 Art books, guías, novelas
-  - 🧸 Figuras, amiibos
-  - 🎴 Cartas TCG
-
-- **"Star Wars Universe"**
-  - 🎮 Videojuegos
-  - 📚 Libros, comics
-  - 🧸 Figuras (Vintage, Black Series, etc.)
-  - 🎴 Trading cards
-  - 🎬 Películas, series
-
-**Características:**
-- Tema/franquicia unificadora
-- Vista por categorías
-- Estadísticas consolidadas
-- Búsqueda cross-category
-
----
-
-### **3. Colecciones Mixed (Sin restricciones)**
-
-Para colecciones personales sin un patrón definido.
-
-**Ejemplos:**
-- "Mis Favoritos de Infancia"
-- "Regalos Especiales"
-- "Ediciones Limitadas Random"
-
-**Características:**
-- Total libertad
-- Items de cualquier categoría
-- Organización por tags personalizados
-
----
-
-## 📦 Gestión de Items
-
-### **Agregar un Item a tu Colección**
-
-**Opción 1: Desde el Catálogo**
-1. Buscar el item en el catálogo maestro
-2. Ver todas las versiones disponibles (USA, Japan, PAL, etc.)
-3. Seleccionar la versión exacta que tenés
-4. Agregar a tu colección
-5. Completar detalles específicos:
-   - Estado (Mint, Near Mint, Good, etc.)
-   - Completitud (¿Tenés caja? ¿Manual? ¿Insertos?)
-   - Precio de compra
-   - Dónde lo compraste
-   - Dónde lo guardás físicamente
-
-**Opción 2: Agregar Manualmente**
-1. Crear el item desde cero
-2. Completar toda la información:
-   - Título, idioma, región
-   - Fabricante, editorial, desarrollador
-   - Código de barras (UPC/EAN)
-   - Fecha de lanzamiento
-3. Subir fotos de TU item específico
-4. Guardar en tu colección
-
----
-
-### **Tracking Detallado de Items**
-
-Para cada item en tu colección podés registrar:
-
-#### **Información Básica**
-- Título (y título alternativo si aplica)
-- Versión específica (USA v1.2, Japan First Print, etc.)
-- Variación (Gold Cartridge, Red Case, Chase variant, etc.)
-- Idioma y región
-- Fabricante y editorial
-
-#### **Estado y Condición**
-- **Condición general:** Mint, Near Mint, Excellent, Good, Fair, Poor
-- **Completitud:** ¿Está completo?
-- **Componentes individuales:**
-  - Caja: Presente/Ausente, Condición
-  - Manual: Presente/Ausente, Condición
-  - Insertos: Presente/Ausente, Condición
-  - Cartucho/Disco: Condición
-  - Extras: Posters, mapas, etc.
-
-#### **Valorización**
-- Precio de compra original
-- Fecha de compra
-- Valor de mercado actual
-- Fuente del valor (PriceCharting, eBay, manual)
-- Historial de valorización (gráfico)
-
-#### **Grading (si aplica)**
-- ¿Está gradeado? (PSA, BGS, WATA, CGC)
-- Grado asignado
-- Número de certificación
-- Fecha de grading
-
-#### **Almacenamiento**
-- Ubicación física (Estante A, Caja 3, etc.)
-- Posición específica
-- Accesorios de protección asignados
-
-#### **Imágenes**
-- Subir fotos ilimitadas de TU item
-- Marcar foto principal
-- Tipos: Frontal, trasera, detalle, daños, certificado
-
----
-
-### **Historial de Transacciones**
-
-Para cada item podés registrar:
-
-**Tipos de transacciones:**
-- 💰 Compra (cuándo, dónde, precio)
-- 💵 Venta (si lo vendiste)
-- 🔄 Intercambio (trade)
-- 🎁 Regalo recibido/dado
-- 🔧 Reparación (fecha, costo, proveedor)
-- 📊 Tasación profesional
-- 🛡️ Grading (envío, costo, resultado)
-- 💼 Seguro (póliza, valor)
-
-**Información por transacción:**
-- Fecha
-- Monto total (con desglose de envío, impuestos, fees)
-- Proveedor/Vendedor
-- Método de pago
-- Número de factura
-- Recibo/Comprobante (foto)
-- Notas
-
----
-
-## 🔍 Catálogo Maestro
-
-### **Explorar el Catálogo**
-
-El catálogo maestro contiene información de referencia sobre productos.
-
-**Qué podés hacer:**
-- Buscar items por nombre, fabricante, año
-- Ver todas las versiones de un producto
-  - Ejemplo: "Mega Man" → ver versión USA e idioma vs "Rockman" versión JAP
-- Ver historial de precios del mercado
-- Comparar variaciones (color, edición, etc.)
-- Agregar items a tu colección
-- Agregar items a tu wishlist
-
-**Importar Catálogos:**
-- Importar catálogos completos desde JSON/CSV
-- Importar desde APIs externas:
-  - IGDB (videojuegos)
-  - Discogs (música)
-  - PriceCharting (valores)
-  - Y más...
-
----
-
-## 🎯 Wishlist (Lista de Deseos)
-
-### **Agregar Items a tu Wishlist**
-
-**Qué podés especificar:**
-- Item específico del catálogo que buscás
-- Condición deseada (mínimo aceptable)
-- ¿Debe estar completo?
-- Presupuesto máximo
-- Prioridad (1-5 estrellas)
-- Urgencia (baja, media, alta, crítica)
-- Variante específica requerida (si aplica)
-- Notas de búsqueda
-
----
-
-### **Registrar Avistamientos**
-
-Cuando encontrás el item que buscás, registrá el avistamiento:
-
-**Información del avistamiento:**
-- ¿Dónde lo viste? (tienda, marketplace, vendedor)
-- Precio actual
-- Condición observada
-- ¿Está completo?
-- URL del producto
-- Fotos del avistamiento
-- ¿Está disponible todavía?
-- Cantidad disponible
-
-**Hacer seguimiento:**
-- ¿Lo contactaste?
-- ¿Qué método usaste? (email, teléfono, mensaje)
-- ¿Qué te respondieron?
-- Decisión: ¿Interesado? ¿Pasás? ¿Esperás? ¿Negociando?
-- Fecha de decisión
-
-**Marcar como adquirido:**
-- Cuando finalmente lo comprás
-- Se vincula automáticamente al item en tu colección
-- Histórico de avistamientos se mantiene
-
----
-
-## 🏪 Proveedores y Tiendas
-
-### **Gestionar tus Proveedores**
-
-**Tipos de proveedores:**
-- Tiendas físicas locales
-- Marketplaces online (MercadoLibre, eBay)
-- Vendedores privados
-- Casas de subastas
-
-**Información por proveedor:**
-- Nombre y tipo
-- Ubicación (país, ciudad, dirección)
-- Contacto (web, email, teléfono, redes)
-- Rating personal (0-5 estrellas)
-- Notas y experiencias
-- Marcar como favorito
-- Ver historial de compras
-
----
-
-## 🛡️ Accesorios de Protección
-
-### **Stock de Accesorios**
-
-**Tipos de accesorios:**
-- Cajas protectoras (para cartuchos, games, etc.)
-- Sleeves (para cartas TCG)
-- Display stands (para figuras)
-- Storage boxes (cajas de almacenamiento)
-- Grading holders
-
-**Control de stock:**
-- Cantidad total que tenés
-- Cantidad actualmente en uso
-- Cantidad disponible (calculado automáticamente)
-- Alerta de stock bajo
-- Cantidad a reordenar
-
-**Asignar a items:**
-- Qué items usan qué accesorios
-- Stock se actualiza automáticamente
-- Ver qué items tienen protección
-
----
-
-## 📊 Estadísticas y Valorización
-
-### **Dashboard Personal**
-
-**Vista general:**
-- Total de items en todas las colecciones
-- Valorización total de tu H.O.A.R.D.
-- ROI (Return on Investment) general
-- Últimas adquisiciones
-- Items más valiosos
-- Wishlist de alta prioridad
-
-**Gráficos:**
-- 📈 Valorización a lo largo del tiempo
-- 🥧 Distribución por categoría
-- 📅 Timeline de adquisiciones
-- 💰 Inversión vs Valor actual
-- 🎯 Progreso de completitud
-
----
-
-### **Estadísticas por Colección**
-
-Para cada colección:
-- Total de items
-- Valorización total
-- Ganancia/Pérdida
-- ROI porcentual
-- Items completos vs incompletos
-- Items gradeados
-- Desglose por categoría (para multi-category)
-- Gráficos específicos
-
----
-
-## 💾 Backups y Seguridad
-
-### **Backups Automáticos**
-
-**Configurar backups:**
-- Frecuencia (diario, semanal, mensual)
-- Qué incluir:
-  - ✅ Base de datos completa
-  - ✅ Imágenes de items
-  - ✅ Configuración
-- Dónde guardar:
-  - Local (en el servidor)
-  - Google Drive
-  - Dropbox
-  - AWS S3 (opcional)
-
-**Gestión de backups:**
-- Ver listado de backups
-- Descargar backup específico
-- Restaurar desde backup
-- Rotación automática (mantener últimos N backups)
-
----
-
-## 📥 Importar y Exportar
-
-### **Importar Datos**
-
-**Formatos soportados:**
-- JSON (estructura completa)
-- CSV (catálogos simples)
-
-**Qué podés importar:**
-- Catálogos completos
-- Colecciones
-- Items individuales
-- Wishlist
-
-**Proceso:**
-1. Subir archivo
-2. Preview de datos a importar
-3. Validación automática
-4. Merge con datos existentes
-5. Confirmación
-
----
-
-### **Exportar Datos**
-
-**Qué podés exportar:**
-- Colección completa (JSON)
-- Catálogo (JSON/CSV)
-- Estadísticas (PDF/Excel)
-- Lista de items para impresión
-
-**Usos:**
-- Backup manual
-- Compartir colección
-- Importar en otro sistema
-- Análisis externo (Excel)
-
----
-
-## 🌍 Multi-idioma y Accesibilidad
-
-### **Cambiar Idioma**
-
-**Idiomas soportados:**
-- 🇪🇸 Español
-- 🇬🇧 Inglés
-- 🇵🇹 Portugués
-- 🇫🇷 Francés
-- 🇩🇪 Alemán
-- 🇯🇵 Japonés
-- Y más... (en crecimiento)
-
-**Cómo cambiar:**
-1. Ir a Configuración
-2. Seleccionar idioma preferido
-3. La interfaz se actualiza instantáneamente
-4. Las traducciones se guardan en tu perfil
-
----
-
-### **Contribuir con Traducciones**
-
-**¿Hablás otro idioma? ¡Ayudá a la comunidad!**
-
-**Cómo contribuir:**
-1. Ir a Configuración → Traducciones
-2. Ver idiomas disponibles y su % de completitud
-3. Elegir un idioma para traducir
-4. Ver strings sin traducir
-5. Agregar tus traducciones
-6. Submit para revisión
-7. ¡Ganás un badge de traductor!
-
-**Beneficios:**
-- Badge especial de "Contributor"
-- Créditos en la app
-- Ayudás a otros coleccionistas
-- Practicás idiomas
-
----
-
-### **Accesibilidad**
-
-**H.O.A.R.D. está diseñado para TODOS:**
-
-**Características de accesibilidad:**
-- ♿ Navegación completa por teclado
-- 🗣️ Soporte para lectores de pantalla (NVDA, JAWS, VoiceOver)
-- 🎨 Alto contraste / Dark mode
-- 🔍 Zoom hasta 200% sin pérdida de funcionalidad
-- ⚡ Reducción de animaciones (para sensibilidad al movimiento)
-- 📱 Diseño responsive (móvil, tablet, desktop)
-- 🎯 Focus indicators claros
-- ⏭️ Skip links para navegación rápida
-
-**Cumplimiento:** WCAG 2.1 AA (Web Content Accessibility Guidelines)
-
----
-
-## 📱 PWA (Progressive Web App)
-
-### **Instalá H.O.A.R.D. como App**
-
-**Ventajas:**
-- Funciona offline
-- Ícono en tu escritorio/pantalla de inicio
-- Notificaciones push (futuro)
-- Rendimiento mejorado
-
-**Cómo instalar:**
-
-**En Desktop:**
-1. Abrí H.O.A.R.D. en Chrome/Edge
-2. Buscá el ícono de instalación en la barra de URL
-3. Click en "Instalar"
-4. ¡Listo! Ahora tenés H.O.A.R.D. como app
-
-**En Mobile:**
-1. Abrí H.O.A.R.D. en Chrome (Android) o Safari (iOS)
-2. Menú → "Agregar a pantalla de inicio"
-3. ¡Ya podés usar H.O.A.R.D. como app nativa!
-
-**Funcionalidad offline:**
-- Ver tu colección sin internet
-- Agregar items (se sincronizan al reconectar)
-- Ver estadísticas
-- Buscar en tu colección
-
----
-
-## 🎮 Casos de Uso Reales
-
-### **Caso 1: Coleccionista de Retro Gaming**
-
-**Setup:**
-- Colección "Nintendo 64 - Librería Completa" (single-category)
-- Colección "Zelda Forever" (multi-category)
-- Wishlist con 20 juegos faltantes
-
-**Workflow típico:**
-1. Buscar un juego en MercadoLibre
-2. ¿Lo tengo? → Buscar en H.O.A.R.D.
-3. No lo tengo → Registrar avistamiento en wishlist
-4. Comprar el juego
-5. Marcar como adquirido en wishlist
-6. Agregar a colección con fotos, precio, estado
-7. Asignar caja protectora del stock
-8. Ver cómo creció la valorización de la colección
-
----
-
-### **Caso 2: Coleccionista de Vinilos**
-
-**Setup:**
-- Colección "Soundtracks de Videojuegos" (single-category)
-- Colección "Pink Floyd Discografía Completa" (single-category)
-
-**Workflow típico:**
-1. Importar catálogo de Discogs
-2. Identificar qué vinilos tengo vs cuáles faltan
-3. Registrar estado de cada vinilo (con fotos)
-4. Trackear proveedores confiables
-5. Ver valorización (algunos vinilos aumentan mucho)
-6. Backup automático a Google Drive
-
----
-
-### **Caso 3: Coleccionista de TCG (Pokemon)**
-
-**Setup:**
-- Colección "Pokemon Base Set" (single-category)
-- Colección "Charizards de todos los sets" (multi-category)
-- Wishlist con cartas específicas en grading PSA
-
-**Workflow típico:**
-1. Agregar carta a colección
-2. Registrar condición detallada
-3. ¿Enviar a gradear?
-4. Registrar transacción de grading (costo, fecha)
-5. Actualizar con resultado de PSA
-6. Actualizar valor de mercado
-7. Asignar sleeve protector del stock
-
----
-
-### **Caso 4: Coleccionista Multi-Categoría**
-
-**Setup:**
-- Colección "Star Wars Universe" (multi-category)
-  - Juegos
-  - Figuras
-  - Libros
-  - Trading cards
-
-**Workflow típico:**
-1. Ver estadísticas por categoría
-2. Identificar categoría con menos items
-3. Buscar items de esa categoría en wishlist
-4. Registrar avistamientos
-5. Ver valorización total cross-category
-6. Exportar lista para mostrar a amigos
-
----
-
-## 🎁 Features Especiales
-
-### **Para Aseguradoras**
-- Exportar inventario completo con valores
-- Fotos de cada item
-- Comprobantes de compra
-- Valorización actualizada
-
-### **Para Venta**
-- Marcar items "En Venta"
-- Precio de venta deseado
-- Generar listado automático
-- Historial de ventas
-
-### **Para Colecciones Compartidas**
-- Multi-usuario (Fase 5)
-- Permisos granulares
-- Quién agregó qué item
-- Colaboración en wishlist
-
----
-
-## 💡 Tips y Trucos
-
-### **Organización**
-- Usá tags personalizados para filtrar rápido
-- Creá colecciones temáticas para agrupar
-- Registrá ubicación física para encontrar items rápido
-- Subí fotos de calidad (ayuda a recordar condición)
-
-### **Valorización**
-- Actualizá valores regularmente
-- Usá fuentes confiables (PriceCharting, eBay Sold)
-- Registrá todas las transacciones para ROI real
-- Aprovechá gráficos para ver tendencias
-
-### **Wishlist**
-- Sé específico con la versión que buscás
-- Registrá TODOS los avistamientos
-- Compará precios antes de comprar
-- Usá prioridades para enfocarte
-
-### **Backups**
-- Configurá backups automáticos a la nube
-- Hacé backups manuales antes de cambios grandes
-- Descargá backup local cada tanto
-- Verificá que las imágenes están incluidas
-
----
-
-## 🆘 Preguntas Frecuentes
-
-**P: ¿Puedo usar H.O.A.R.D. sin internet?**
-R: Sí, gracias a PWA. Podés ver y editar offline, se sincroniza al reconectar.
-
-**P: ¿Hay límite de imágenes?**
-R: No, pero recomendamos imágenes optimizadas para no llenar el disco.
-
-**P: ¿Puedo importar mi colección existente?**
-R: Sí, soportamos JSON y CSV. También podés agregar manualmente.
-
-**P: ¿Mis datos están seguros?**
-R: Sí, backups automáticos a cloud, base de datos robusta, self-hosted.
-
-**P: ¿Cuántas colecciones puedo crear?**
-R: Ilimitadas. Organizá como quieras.
-
-**P: ¿Puedo compartir mi colección?**
-R: Sí, podés exportar a JSON/PDF o marcar colección como pública (futuro).
-
-**P: ¿Soporta otros idiomas?**
-R: Sí, múltiples idiomas. Además, podés contribuir traducciones.
-
-**P: ¿Es gratis?**
-R: Sí, H.O.A.R.D. es open source y self-hosted. Gratis para siempre.
-
----
-
-**"Build your H.O.A.R.D. - Guard your treasures like a dragon"** 🐉✨
+## Ingreso y usuarios
+
+- Toda la aplicación requiere sesión. La pantalla de ingreso pide **Usuario** y **Contraseña**. La sesión dura 7 días (cookie `hoard_session`, `HttpOnly`).
+- Después de 5 intentos fallidos en 15 minutos (misma IP y usuario) el ingreso se bloquea temporalmente ("Demasiados intentos").
+- El primer administrador se crea al arrancar por primera vez (ver [`ADMIN.md`](ADMIN.md#primer-administrador)). Si su contraseña fue generada, la app obliga a cambiarla en el primer ingreso.
+- Roles: **Administrador** (todo, incluida la edición de catálogos, la gestión de usuarios, la cotización y el espejo de fotos) y **Usuario** (usa colecciones, wishlist, dashboard y la extensión).
+- Los usuarios los crea un administrador en **Configuración → Usuarios** con una contraseña temporal (mínimo 8 caracteres); el usuario debe cambiarla al ingresar. Desde la misma tabla el admin cambia el rol, activa/desactiva, restablece la clave o elimina.
+
+## Configuración
+
+Módulo con siete pestañas (`/settings/<pestaña>`); **Usuarios** solo la ve el administrador.
+
+| Pestaña | Qué contiene |
+|---|---|
+| **General** | Tema (claro, oscuro o automático) e idioma (se guardan en este navegador). **Moneda a mostrar**: Dólares, Pesos argentinos o Ambos. **Tipo de dólar** (oficial, blue, MEP, contado con liqui, mayorista, tarjeta, cripto) y **cotización usada** (compra o venta) con la que se convierten todos los precios. |
+| **Mi cuenta** | Tu usuario y rol, cierre de sesión y cambio de contraseña. |
+| **Usuarios** (admin) | Alta, rol, activo, restablecer clave, eliminar. |
+| **Catálogos** | **Catálogos oficiales** (cargar desde la biblioteca del proyecto), crear catálogo, importar catálogo, **espejo de fotos** (progreso, iniciar/detener, reintentar fallidas), **biblioteca de tipos de parte** y la **estructura** categoría → subcategoría → catálogo. |
+| **Datos** | Accesos a Importar, Exportar y Backups. |
+| **Extensión** | Estado de la extensión (vinculada / instalada sin vincular / no detectada), descarga, creación y revocación de claves (`hoard_…`) y vinculación con un click. |
+| **Cotización** | Última cotización de cada tipo de dólar, botón **Actualizar cotizaciones** (admin) y gráfico del último año. |
+
+## Catálogos
+
+Un **catálogo** describe productos (no tu copia): juegos por plataforma, consolas (`hw-*`), accesorios (`acc-*`) y libros. Vienen unos 78 catálogos oficiales y ~75 000 ítems (ver [`CATALOGS.md`](CATALOGS.md)). Los administradores los cargan desde **Configuración → Catálogos → Catálogos oficiales** (botón **Cargar**: crea, actualiza u omite ítems de forma idempotente) o importan un archivo propio.
+
+### Buscar
+
+- **Búsqueda global** (`Buscar`, `/search`): una caja para todos los catálogos ("Buscar en todos los catálogos…"). La búsqueda tolera errores de tipeo (umbral de similitud configurable, `SEARCH_SIMILARITY_THRESHOLD`).
+- **Búsqueda dentro de un catálogo**: en la página del catálogo ("Buscar en este catálogo…"). Desde una colección, la búsqueda se limita a los catálogos asociados a ella (o a los de su subcategoría).
+- **Filtros facetados** con conteos: tipo, marca, región, país de publicación, plataforma, variación, editor, desarrollador, género, idioma, sello, formato, rango de años y "solo sin licencia". Orden: título, año (más nuevo/antiguo) o agregados recientemente. Paginación de 48 resultados por página (hasta 120).
+- El estado de la búsqueda vive en la URL: el botón **Volver a los resultados** y el botón atrás del navegador conservan filtros y página.
+
+### Ítem de catálogo
+
+- **Ediciones** ("Otras ediciones"): las variantes de un mismo juego/modelo (regiones, revisiones, colores) comparten un grupo y se listan juntas.
+- **Fuentes**: cada ítem y catálogo muestra de dónde salen sus datos y fotos (DAT de No-Intro/Redump, Wikipedia, consolevariations.com, Open Library, Wikimedia Commons) con enlaces a la página exacta, más la nota de atribución.
+- **Fotos**: galería con los tipos disponibles (caja frente/dorso, cartucho, disco, manual, pantalla de título, captura, consola, foto). Las fotos externas se **espejan en disco** como WebP (máx. 800 px) para verlas sin depender de la fuente; mientras tanto se muestra la original. Un ítem sin foto muestra un marcador y la sugerencia de subir una.
+- **Edición (administrador)**: editar título, región, fabricante, editor, desarrollador, variante, detalle de la variante, notas y **enlace de PriceCharting**; **gestionar fotos** (subir varias imágenes o sacarlas con la cámara, elegir tipo, reordenar, borrar). Los campos editados quedan marcados "Editado", sobreviven a una recarga del catálogo oficial y aparecen en el widget de calidad del dashboard.
+- **Partes editables** (administrador): cada catálogo trae una plantilla de partes (por ejemplo, cartucho/caja/manual) que se puede cambiar para todo el catálogo o para un ítem concreto. La biblioteca de **tipos de parte** (Configuración → Catálogos) permite agregar, renombrar y borrar tipos propios; los de fábrica y los que están en uso no se pueden borrar.
+- **Agregar a colección / Agregar a wishlist** desde la ficha. El aviso de propiedad dice si ya lo tenés en alguna colección.
+- **Precio global (PriceCharting)**: ver [Wishlist](#wishlist).
+
+## Colecciones
+
+Una **colección** agrupa tus ejemplares. Tipos: *Categoría única* (restringida a una subcategoría, por ejemplo "Juegos de N64"), *Multi categoría* (temática, por ejemplo "Todo de Zelda") y *Mixta* (sin restricciones). Pueden tener una meta de cantidad de ítems (`goal`), que alimenta el avance del dashboard.
+
+### Alta de un ejemplar
+
+Desde la colección → **Agregar ítem** se busca en los catálogos asociados a la colección y se elige la edición exacta. Dos modos:
+
+- **Simple**: colección, estado general, autenticidad, medio de compra, precio y moneda, fecha, proveedor, ubicación física y notas. Las partes se crean automáticamente con la plantilla del ítem (las "normalmente incluidas" quedan presentes).
+- **Avanzado** ("partes y condición por parte"): además marcás qué partes tenés y la condición de cada una (sellado, mint, near mint, excelente, bueno, regular, malo) y notas por parte.
+
+### Partes y estados
+
+El resumen de la copia se calcula a partir de las **partes** presentes, según su rol en la plantilla:
+
+| Estado | Cuándo |
+|---|---|
+| Sellado | Todas las partes presentes están selladas (o la condición general es sellado). |
+| CIB (completo en caja) | Parte principal + embalaje (+ documentación si la plantilla la tiene). |
+| Completo sin manual | Principal + embalaje, falta la documentación. |
+| Solo caja / Solo manual | Solo esa parte. |
+| Suelto | Solo la parte principal. |
+| Parcial | Cualquier otra combinación. |
+
+Este estado también decide qué precio de PriceCharting se usa para valorar la copia (ver [dashboard](#cómo-se-calcula-el-valor)).
+
+### Autenticidad, compra y fotos
+
+- **Autenticidad**: Original, Repro o Bootleg (con notas). Es un filtro de "Mis ítems".
+- **Medio de compra**: proveedor registrado (con alta rápida "+ Agregar proveedor"), tienda física, feria/convención, regalo u otro, o un marketplace de la lista de opciones fijas. Se guarda en `acquisition_source` y es filtro.
+- **Fotos por parte**: cada foto puede etiquetarse con la parte que muestra (caja, manual, etc.).
+- **Un ejemplar en varias colecciones**: desde la página del ítem, "Agregar también a la colección" lo hace miembro de otra colección sin duplicarlo; "Quitar de…" lo saca de una; "Eliminar la copia" lo borra de todas. Los totales de cada colección cuentan al ejemplar una vez en cada una.
+- **Incompleto / A mejorar**: marcas para objetivos. *Incompleto* ("quiero completarlo") y *A mejorar* (con las partes a mejorar y la condición objetivo de cada una) muestran insignias en las listas y filtran.
+- Cada copia admite historial de transacciones, mantenimiento programado (por ejemplo cambio de batería) y el valor se puede refrescar a pedido.
+
+### Buscadores
+
+- **Buscador de colecciones** (`Mis ítems`, `/my-items`, y la caja del encabezado): texto (título, edición, notas o etiquetas), colección, tipo, plataforma, región, país, años, condición, partes, autenticidad, dónde se compró, rangos de pagado y valor en USD, fechas de adquisición, fotos (con/sin) y estado (incompleto, a mejorar). Orden por recientes, título, valor, pagado, variación % o fecha de adquisición; vista grilla o lista; desde cada resultado se puede agregar a otra colección.
+
+## Wishlist
+
+- **Alta**: desde un ítem de catálogo ("Agregar a wishlist") o desde la página de la wishlist. Se define prioridad, urgencia, **precio máximo** y moneda (ARS/USD), condición deseada, si debe estar completo, variante específica y notas de búsqueda.
+- **Avistamientos**: registrás dónde y a qué precio viste el ítem; se calculan agregados (promedio, mínimo y máximo, y cantidad de avistamientos).
+- **Adquirido**: hay dos caminos. "Ya lo conseguí" crea el ejemplar en la colección a partir de la wishlist. "Marcar como adquirido" vincula un ejemplar que ya existe. También se puede agregar un ejemplar que ya tenés a la colección de la wishlist.
+- **Otra edición**: si ya tenés otra edición del mismo juego/modelo (mismo título o mismo grupo de ediciones), la wishlist y el dashboard lo avisan ("Ya tenés otra edición").
+- **Vigilancia de precios**: asociás páginas de tiendas al ítem con la extensión ([`EXTENSION.md`](EXTENSION.md)). La ficha del ítem muestra cada página con último precio, stock, error, historial, **Revisar ahora**, **Pausar/Reanudar** y el veredicto real vs cambiario. Frecuencia por defecto: 360 minutos (mínimo 15, máximo 7 días).
+- **PriceCharting (precio global)**: al agregar un ítem a cualquier wishlist el backend crea un watch `pricecharting` (una lectura por día) con selectores predefinidos. El servidor **no** consulta PriceCharting; lo lee la extensión desde tu navegador. La tarjeta "Precio global" muestra el estado (pendiente, verificando en el navegador, error, actualizado), el enlace (verificado o no), el historial y los precios por estado: suelto, completo (CIB), nuevo/sellado, graduado, solo caja, solo manual. Si el enlace del catálogo era un candidato, la extensión lo corrige y lo marca verificado.
+
+## Página principal (dashboard)
+
+La portada (`/`) muestra ocho widgets; cada uno tiene "Ver todo" (`/dashboard/<widget>`). Todo el dinero se muestra en USD y ARS según la preferencia de moneda.
+
+| Widget | Qué muestra | Cómo se calcula |
+|---|---|---|
+| **Resumen** | Ítems, colecciones, pagado, valor estimado, ganancia no realizada, avance hacia las metas. | Pagado = suma de lo pagado convertido a USD al día de compra. Valor = ver abajo. Ganancia % = (valor − pagado) / pagado, **solo** sobre ítems que tienen ambos datos. "N sin precio de compra" cuenta los ítems sin pagado. Avance = ítems de la colección / meta (tope 100 %). |
+| **Lista de deseos** | Cantidad, presupuesto, ofertas bajo tu máximo, las más cercanas, agregadas recientemente, "ya tenés otra edición". | Presupuesto = suma de los precios máximos en USD. Oferta = mejor precio observado (menor USD, con stock o stock desconocido) de las páginas vigiladas. Bajo objetivo si oferta ≤ máximo; "más cerca" ordena por cuánto se pasa del máximo. |
+| **Últimos escaneados** | Últimas lecturas de la extensión, lecturas con error ("Requiere acción" si es login/captcha), próximo chequeo. | Cambios de stock contra la lectura anterior ("volvió el stock", "se agotó"). Próximo chequeo = menor `última lectura + frecuencia` (o ya, si pediste "Revisar ahora"). |
+| **Movimientos de precio** | Mayores subas y bajas a 7, 30 o 90 días, para la wishlist y para tu colección. | Compara el primer y el último precio del período en USD y en ARS y aplica el veredicto real vs cambiario (ver [Dólar vs peso](#dólar-vs-peso)). Wishlist: lecturas de las tiendas. Colección: serie de PriceCharting (o lecturas observadas). Se ordena por % en USD; top 5. |
+| **Alertas** | Ofertas bajo tu máximo, "volvió el stock", "nuevo mínimo" y "lectura fallando". | Ventana de 14 días. Nuevo mínimo = último precio menor a todos los anteriores. Fallando = 3 lecturas seguidas con error. Cada alerta se puede descartar (y restaurar). |
+| **Actividad reciente** | Ítems agregados, ítems modificados (más de 5 min después de crearse) y wishlist adquiridos. | Orden por fecha, últimos 10. |
+| **Valor en el tiempo** | Gráfico de pagado vs valor, en USD o ARS. | Hasta 48 puntos entre la primera adquisición y hoy; en cada fecha suma solo lo adquirido hasta entonces, con el valor y la cotización de esa fecha. |
+| **Calidad de datos** | Ítems sin foto, ítems de catálogo editados a mano y (admin) ítems sin verificar. | Contadores y los 8 más recientes con enlace para corregirlos. |
+
+### Cómo se calcula el valor
+
+El valor en USD de cada ejemplar es, en este orden:
+
+1. **PriceCharting**: último precio del estado de sus partes (sellado → nuevo, CIB → cib, suelto → loose, solo caja → box_only, solo manual → manual_only; si está graduado se prueba primero "graded"), con una cadena de respaldo (por ejemplo, sellado prueba nuevo → cib → suelto).
+2. **Observado**: último precio leído por las páginas vigiladas del mismo ítem.
+3. **Lo pagado**.
+
+Cada widget indica cuántos ítems usaron cada fuente.
+
+## Dólar vs peso
+
+Los precios se guardan en la moneda original y se convierten a USD y ARS con la cotización **del día en que se registraron** (o la anterior más cercana). La cotización viene de dolarapi.com (valores actuales, cada 6 horas) y argentinadatos.com (historia: oficial, blue, bolsa/MEP y contado con liqui). Por defecto se usa el dólar **blue**, lado **venta**; se cambia en Configuración → General.
+
+**Veredicto de un movimiento** (se compara el precio inicial y final en USD y en ARS; ±2 % cuenta como "sin cambio"):
+
+| Veredicto | Significado |
+|---|---|
+| Sin cambios | Ambos varían menos del 2 %. |
+| Subió / Bajó de verdad | El precio en USD sube/baja (y el de ARS acompaña, o el USD se mueve aunque el ARS no). |
+| Subió / Bajó solo por el dólar | El precio en pesos se mueve pero en dólares no: lo explica la cotización, no la tienda. |
+| Movimiento mixto | Direcciones contrarias o sin patrón claro. |
+| Sin comparación / Pocos datos | Faltan lecturas con cotización (hacen falta al menos 2). |
+
+## Offline
+
+La aplicación es una PWA instalable (la actualización se ofrece con un aviso, no es automática). Sin conexión:
+
+- Un banner avisa "Sin conexión — los cambios se guardarán y sincronizarán al reconectar".
+- Las altas, ediciones y bajas (JSON) se guardan en una **cola local** (IndexedDB) en orden de llegada y se aplican al volver la conexión. Las lecturas usan la caché local.
+- No se encolan operaciones que necesitan al servidor en el momento: backups, importación de catálogos, biblioteca de catálogos y consulta de precios.
+- Antes de reenviar una edición o baja se compara la fecha de modificación del servidor: si cambió desde que encolaste, queda en **conflicto** y elegís "Mantener mi cambio" o "Descartar mi cambio". Un error 4xx marca la operación como **fallida** (se puede reintentar o descartar). Un error de red reintenta hasta 5 veces.
+- El panel **Estado de sincronización** muestra pendientes, aplicadas, en conflicto y fallidas.
+
+## Importar, exportar y backups
+
+- **Importar** (`/import`): JSON (máx. 10 MB) con **vista previa** que informa lo que se va a crear/actualizar/omitir antes de escribir. Los administradores importan catálogos propios (JSON con `entity_type: "catalog"`) en `/settings/catalog-import`, también con vista previa, y cargan ítems en un catálogo existente desde un **CSV** en la página del catálogo (encabezados validados, tamaño máximo por archivo).
+- **Exportar** (`/export`): una colección en JSON, un catálogo en JSON o CSV, y la wishlist en JSON.
+- **Backups** (`/settings/backups`): crear uno a pedido, descargar, **restaurar** (con confirmación), borrar y configurar el automático (diario, semanal o mensual, y cuántos conservar: 1 a 365; por defecto semanal y 7). Cada backup es un `.tar.gz` con un volcado `pg_dump -Fc`, `manifest.json` y checksums; el servidor lo verifica antes de restaurar. La retención solo se aplica si el backup nuevo salió bien. Las fotos (carpeta de uploads) **no** van dentro del backup: respaldalas aparte (ver [`ADMIN.md`](ADMIN.md#backups)).
+
+## Accesibilidad e idiomas
+
+- **Idiomas**: español, inglés, portugués, francés y alemán (selector en el encabezado y en Configuración → General). Se detecta el del navegador y se recuerda; el inglés es el idioma de respaldo.
+- **Accesibilidad** (objetivo WCAG 2.1 AA): enlace "saltar al contenido", navegación por teclado, estados anunciados a lectores de pantalla (regiones `aria-live`), color nunca como único indicador, gráficos con tabla de datos equivalente, respeto de `prefers-reduced-motion` y temas claro/oscuro con contraste verificado. Detalle en [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
+
+## Otras secciones
+
+- **Proveedores**: tiendas y vendedores con país; alta rápida desde el formulario de compra; listado de compras por proveedor.
+- **Pendientes**: registros creados con datos faltantes (por ejemplo desde las altas rápidas de proveedor o catálogo) que podés completar cuando quieras; se cierran solos al completar todos los campos.
+- **Accesorios**: stock de protectores (cajas, fundas) con alerta de stock bajo y asignación a ítems.
+- **Estadísticas** (`/stats`): totales por colección y categoría, valoración, línea de tiempo y ROI.

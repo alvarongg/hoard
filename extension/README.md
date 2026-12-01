@@ -53,6 +53,18 @@ página y el content script nunca lo ven.
    y pulsá **Guardar y permitir sitio**: pide el permiso del origen (gesto del usuario) y
    hace `POST /api/extension/watches`.
 
+### Lectura y adaptadores (v0.2.0)
+
+En cada revisión se leen primero los **datos estructurados** de la página (JSON-LD `Product`,
+microdata `itemprop`, meta `product:price:*` / `og:*`) y después tu selección (css → xpath →
+texto parecido). Si el watch no tiene selector, o ya no lo encuentra, se usa el **adaptador**
+de la tienda (`src/shared/adapters.ts`): Mercado Libre, eBay, Amazon, ZenMarket y PriceCharting.
+Sus selectores no están validados contra páginas vivas (ver `docs/REVIEW.md`). PriceCharting
+usa selectores predefinidos, lee los precios por estado como `extra_texts` y, si la página es
+una lista de resultados, abre la mejor coincidencia y reporta `resolved_url`.
+
+Guía completa para usuarios: [`../docs/EXTENSION.md`](../docs/EXTENSION.md).
+
 ### Revisión periódica
 
 - Alarma cada 15 min, al iniciar el navegador y botón **Revisar ahora**. El backend decide
