@@ -1,6 +1,8 @@
 import { useTranslation } from "react-i18next";
+import { groupCopies } from "../../lib/copyGroups";
 import type { CatalogItem, CollectionItem } from "../../types/item";
 import { ItemCard } from "./ItemCard";
+import { ItemCopiesGroup } from "./ItemCopiesGroup";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
@@ -39,14 +41,27 @@ export function ItemList({
   }
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
-      {items.map((item) => {
-        const catalogItem = byId.get(item.catalogItemId);
+    <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
+      {groupCopies(items).map((group) => {
+        const catalogTitle = byId.get(group.catalogItemId)?.title;
+        if (group.items.length > 1) {
+          return (
+            <ItemCopiesGroup
+              key={group.catalogItemId}
+              items={group.items}
+              catalogTitle={catalogTitle}
+              collectionId={collectionId}
+              onEdit={onEdit}
+            />
+          );
+        }
+        const [item] = group.items;
+        if (!item) return null;
         return (
           <ItemCard
             key={item.id}
             item={item}
-            catalogTitle={catalogItem?.title}
+            catalogTitle={catalogTitle}
             onEdit={onEdit}
             collectionId={collectionId}
           />

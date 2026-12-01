@@ -2130,5 +2130,27 @@
       "catalog": "Origen: catálogo",
       "none": "Sin URL: se usa la búsqueda"
     }
+  },
+  "copies": {
+    "duplicateTitle": "Ya tenés este ítem",
+    "alreadyHere": "Ya está en esta colección: {{count}}. La nueva será la copia n.º {{next}}.",
+    "alreadyElsewhere": "También está en otras colecciones: {{count}}. Podés reutilizarlo en vez de crear uno nuevo.",
+    "existingCopy": "En {{where}} ({{condition}})",
+    "useExisting": "Usar la copia existente",
+    "orNewCopy": "O seguí abajo para registrar una copia nueva y separada.",
+    "copyN": "Copia {{n}}",
+    "countLabel": "Copias: {{count}}",
+    "show": "Ver copias ({{count}})",
+    "hide": "Ocultar copias",
+    "title": "Comparar copias ({{count}})",
+    "caption": "Estado de cada copia y de cada una de sus partes",
+    "attribute": "Atributo",
+    "current": "esta",
+    "differs": "Difiere",
+    "differences": "Filas con diferencias: {{count}}",
+    "identical": "Todas las copias están en el mismo estado.",
+    "conditionOf": "Estado de {{copy}}",
+    "partOf": "{{part}} de {{copy}}",
+    "missing": "Falta"
   }
 }
