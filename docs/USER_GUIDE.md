@@ -196,3 +196,13 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
 descargado en Configuración › Datos › Copias.
+
+## Ubicaciones, etiquetas QR y auditoría de inventario
+
+**Ubicaciones** (menú *Ubicaciones*): árbol jerárquico de profundidad libre (casa › habitación › mueble › caja). Cada nodo muestra la ruta (breadcrumbs), cuántos ítems tiene y la vista *Qué hay aquí* (con o sin sububicaciones). En *Ítems sin ubicación* se seleccionan varios ítems y se mueven en lote a cualquier ubicación. Al eliminar una ubicación, sus ítems y sububicaciones suben al padre.
+
+**Etiquetas QR**: desde una ubicación (*Imprimir etiqueta de la ubicación*) o desde la selección de ítems (*Imprimir etiquetas de la selección*) se abre una hoja A4 imprimible en tres tamaños (38, 63 y 95 mm) con descarga individual en PNG o SVG. El QR codifica `<PUBLIC_BASE_URL>/l/<id>` (ubicación) o `/i/<id>` (ítem); si `PUBLIC_BASE_URL` está vacío se usa el origen desde el que se pide la hoja. Los QR se generan en el servidor (librería `qrcode`), sin internet. Al abrir el enlace, la app resuelve el destino y redirige a la ficha.
+
+**Auditoría de inventario**: *Iniciar auditoría* en una ubicación crea una sesión con los ítems esperados. Se marcan como *encontrados* o *faltantes* (a mano o pegando el código/enlace de la etiqueta). Un ítem leído que figura en otra ubicación queda como *sobrante*. Al cerrar, lo no revisado pasa a *faltante*. *Aplicar correcciones* mueve los sobrantes a la ubicación auditada y, opcionalmente, quita la ubicación de los faltantes.
+
+Variable de entorno nueva: `PUBLIC_BASE_URL` (opcional). Migración: `012_locations`.
