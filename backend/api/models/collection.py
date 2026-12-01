@@ -75,6 +75,18 @@ class Collection(UUIDMixin, TimestampMixin, Base):
         secondary="collection_catalogs",
         back_populates="collections",
     )
+    #: All sub-categories of a single_category collection (N:M). The legacy
+    #: ``restricted_to_sub_category_id`` column mirrors the first one.
+    sub_categories: Mapped[list[SubCategory]] = relationship(
+        secondary="collection_sub_categories",
+        lazy="selectin",
+        order_by="SubCategory.name",
+    )
+
+    @property
+    def sub_category_ids(self) -> list[str]:
+        """Ids of every sub-category linked to the collection."""
+        return [str(sub.id) for sub in self.sub_categories]
 
     def __repr__(self) -> str:
         return f"<Collection(id={self.id!r}, name={self.name!r})>"
@@ -279,6 +291,29 @@ class CollectionCatalog(TimestampMixin, Base):
         return (
             f"<CollectionCatalog(collection_id={self.collection_id!r}, "
             f"catalog_id={self.catalog_id!r})>"
+        )
+
+
+class CollectionSubCategory(TimestampMixin, Base):
+    """Association: sub-categories a collection accepts (N:M)."""
+
+    __tablename__ = "collection_sub_categories"
+
+    collection_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("collections.id", ondelete="CASCADE"),
+        primary_key=True,
+    )
+    sub_category_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("sub_categories.id", ondelete="RESTRICT"),
+        primary_key=True,
+    )
+
+    def __repr__(self) -> str:
+        return (
+            f"<CollectionSubCategory(collection_id={self.collection_id!r}, "
+            f"sub_category_id={self.sub_category_id!r})>"
         )
 
 
