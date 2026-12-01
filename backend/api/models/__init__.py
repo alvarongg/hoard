@@ -2,6 +2,7 @@
 
 from api.models.accessory import AccessoryStock, ItemAccessory, ItemComponent
 from api.models.app_setting import AppSetting
+from api.models.audit_log import AuditLog, SavedFilter
 from api.models.base import Base, TimestampMixin, UUIDMixin
 from api.models.catalog import Catalog, CatalogItem
 from api.models.catalog_image import CatalogImage
@@ -31,6 +32,7 @@ __all__ = [
     "AccessoryStock",
     "ApiToken",
     "AppSetting",
+    "AuditLog",
     "Base",
     "Catalog",
     "CatalogImage",
@@ -56,9 +58,13 @@ __all__ = [
     "User",
     "StandardComponent",
     "SubCategory",
+    "SavedFilter",
     "Supplier",
     "TimestampMixin",
     "UUIDMixin",
     "WishlistItem",
     "WishlistSighting",
 ]
+
+# Hide trashed rows from every ORM SELECT (see core/soft_delete.py).
+from core import soft_delete as _soft_delete  # noqa: E402,F401

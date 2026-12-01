@@ -16,7 +16,7 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
 
-from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
+from api.models.base import DBUUID, Base, SoftDeleteMixin, TimestampMixin, UUIDMixin
 
 if TYPE_CHECKING:
     from api.models.collection import Collection
@@ -69,7 +69,7 @@ class Catalog(UUIDMixin, TimestampMixin, Base):
         return f"<Catalog(id={self.id!r}, name={self.name!r})>"
 
 
-class CatalogItem(UUIDMixin, TimestampMixin, Base):
+class CatalogItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     """Catalog item model — each version/language/variation is a unique record."""
 
     __tablename__ = "catalog_items"

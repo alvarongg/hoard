@@ -23,7 +23,14 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
 
-from api.models.base import DBUUID, Base, StringArray, TimestampMixin, UUIDMixin
+from api.models.base import (
+    DBUUID,
+    Base,
+    SoftDeleteMixin,
+    StringArray,
+    TimestampMixin,
+    UUIDMixin,
+)
 
 if TYPE_CHECKING:
     from api.models.accessory import ItemAccessory, ItemComponent
@@ -73,7 +80,7 @@ class Collection(UUIDMixin, TimestampMixin, Base):
         return f"<Collection(id={self.id!r}, name={self.name!r})>"
 
 
-class CollectionItem(UUIDMixin, TimestampMixin, Base):
+class CollectionItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     """Collection item model — a real item the user owns in a collection."""
 
     __tablename__ = "collection_items"
