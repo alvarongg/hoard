@@ -1084,7 +1084,8 @@
       "stop": "Stop",
       "failures": "Failed ({{count}})",
       "loadError": "Could not read the status",
-      "startError": "Could not start the download"
+      "startError": "Could not start the download",
+      "missing": "No image at the source: {{missing}}"
     }
   }
 }

@@ -1084,7 +1084,8 @@
       "stop": "Arrêter",
       "failures": "Échecs ({{count}})",
       "loadError": "Impossible de lire l'état",
-      "startError": "Impossible de lancer le téléchargement"
+      "startError": "Impossible de lancer le téléchargement",
+      "missing": "Sans image à la source : {{missing}}"
     }
   }
 }

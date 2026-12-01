@@ -319,7 +319,7 @@ export const handlers = [
 
   http.get(`${API_URL}/catalog-images/status`, () => {
     return HttpResponse.json({
-      total: 120, done: 100, pending: 15, failed: 5, mirrored_bytes: 5_000_000,
+      total: 120, done: 100, pending: 15, failed: 5, missing: 3, mirrored_bytes: 5_000_000,
       total_bytes: 1_000_000_000_000, free_bytes: 500_000_000_000, used_bytes: 1,
       job: { running: false, phase: "idle", processed: 0, succeeded: 0, failed: 0, error: null },
     });

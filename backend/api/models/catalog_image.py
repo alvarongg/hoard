@@ -13,6 +13,8 @@ from api.models.base import Base, UUIDMixin
 STATUS_PENDING = "pending"
 STATUS_DONE = "done"
 STATUS_FAILED = "failed"
+#: The source has no picture (404/410): skipped, shown with the placeholder.
+STATUS_MISSING = "missing"
 
 
 class CatalogImage(UUIDMixin, Base):

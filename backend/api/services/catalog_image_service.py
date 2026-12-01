@@ -25,6 +25,7 @@ import logging
 import os
 import shutil
 import socket
+import time
 import urllib.parse
 from collections.abc import Callable
 from datetime import UTC, datetime
@@ -39,6 +40,7 @@ from api.models.catalog import Catalog, CatalogItem
 from api.models.catalog_image import (
     STATUS_DONE,
     STATUS_FAILED,
+    STATUS_MISSING,
     STATUS_PENDING,
     CatalogImage,
 )
@@ -119,12 +121,27 @@ def disk_usage(upload_dir: str) -> dict[str, int]:
     return {"total_bytes": usage.total, "free_bytes": usage.free, "used_bytes": usage.used}
 
 
+_PUBLIC_HOSTS: dict[str, float] = {}
+_PUBLIC_TTL = 600.0
+
+
+class _DnsError(Exception):
+    """Name resolution failed (network down): retry later, do not blame the URL."""
+
+
 def _host_is_public(host: str) -> bool:
-    """True when every address ``host`` resolves to is a public one (SSRF guard)."""
+    """True when every address ``host`` resolves to is a public one (SSRF guard).
+
+    Raises:
+        _DnsError: If the name cannot be resolved right now.
+    """
+    now = time.monotonic()
+    if _PUBLIC_HOSTS.get(host, 0.0) > now:
+        return True
     try:
         infos = socket.getaddrinfo(host, None)
-    except OSError:
-        return False
+    except OSError as exc:
+        raise _DnsError(f"DNS lookup failed for {host}: {exc}") from exc
     for info in infos:
         ip = ipaddress.ip_address(info[4][0])
         if (
@@ -132,6 +149,7 @@ def _host_is_public(host: str) -> bool:
             or ip.is_multicast or ip.is_reserved or ip.is_unspecified
         ):
             return False
+    _PUBLIC_HOSTS[host] = now + _PUBLIC_TTL
     return True
 
 
@@ -279,7 +297,7 @@ class CatalogImageService:
                 func.coalesce(func.sum(CatalogImage.size_bytes), 0),
             ).group_by(CatalogImage.status)
         )
-        counts = {STATUS_PENDING: 0, STATUS_DONE: 0, STATUS_FAILED: 0}
+        counts = {STATUS_PENDING: 0, STATUS_DONE: 0, STATUS_FAILED: 0, STATUS_MISSING: 0}
         size = 0
         for status, n, total in rows:
             counts[status] = n
@@ -289,6 +307,7 @@ class CatalogImageService:
             "done": counts[STATUS_DONE],
             "pending": counts[STATUS_PENDING],
             "failed": counts[STATUS_FAILED],
+            "missing": counts[STATUS_MISSING],
             "mirrored_bytes": size,
             **disk_usage(self._upload_dir),
         }
@@ -330,6 +349,7 @@ class ImageMirrorRunner:
             "processed": 0,
             "succeeded": 0,
             "failed": 0,
+            "missing": 0,
             "error": None,
             "phase": "idle",
         }
@@ -500,6 +520,7 @@ class ImageMirrorRunner:
             ok, error, meta = await self._mirror_one(
                 client, url, digest, upload_dir, settings, host_check
             )
+            missing = (not ok) and error == _MISSING
             async with session_factory() as db:
                 row = await db.get(CatalogImage, row_id)
                 if row is not None:
@@ -508,12 +529,20 @@ class ImageMirrorRunner:
                         row.status = STATUS_DONE
                         row.error = None
                         row.size_bytes, row.width, row.height = meta
+                    elif missing:
+                        row.status = STATUS_MISSING
+                        row.error = (error or "")[:500]
                     else:
                         row.status = STATUS_FAILED
                         row.error = (error or "")[:500]
                     await db.commit()
             self.state["processed"] += 1
-            self.state["succeeded" if ok else "failed"] += 1
+            if ok:
+                self.state["succeeded"] += 1
+            elif missing:
+                self.state["missing"] += 1
+            else:
+                self.state["failed"] += 1
             await asyncio.sleep(settings.IMAGE_MIRROR_DELAY_SECONDS)
 
     async def _mirror_one(self, client, url, digest, upload_dir, settings, host_check):
@@ -529,11 +558,13 @@ class ImageMirrorRunner:
                 webp, width, height = await asyncio.to_thread(process_image, data)
                 await asyncio.to_thread(_write_atomic, target, webp)
                 return True, None, (len(webp), width, height)
+            except _MissingError:
+                return False, _MISSING, (None, None, None)
             except _PermanentError as exc:
                 return False, str(exc), (None, None, None)
             except FileValidationError as exc:
                 return False, str(exc), (None, None, None)
-            except (httpx.HTTPError, _TransientError, OSError) as exc:
+            except (httpx.HTTPError, _TransientError, _DnsError, OSError) as exc:
                 last_error = f"{type(exc).__name__}: {exc}"
                 if attempt < settings.IMAGE_MIRROR_MAX_ATTEMPTS:
                     await asyncio.sleep(min(2 ** (attempt - 1), 8) * 0.5)
@@ -573,6 +604,8 @@ class ImageMirrorRunner:
                     continue
                 if resp.status_code in (429,) or resp.status_code >= 500:
                     raise _TransientError(f"HTTP {resp.status_code}")
+                if resp.status_code in (404, 410):
+                    raise _MissingError()
                 if resp.status_code != 200:
                     raise _PermanentError(f"HTTP {resp.status_code}")
                 buf = bytearray()
@@ -582,6 +615,13 @@ class ImageMirrorRunner:
                         raise _PermanentError("Image exceeds the 15 MB limit")
                 return bytes(buf)
         raise _PermanentError("Too many redirects")
+
+
+_MISSING = "no image at the source (404/410)"
+
+
+class _MissingError(Exception):
+    """The source has no picture for this item: skipped, not a failure."""
 
 
 class _PermanentError(Exception):

@@ -1084,7 +1084,8 @@
       "stop": "Stoppen",
       "failures": "Fehlgeschlagen ({{count}})",
       "loadError": "Status konnte nicht gelesen werden",
-      "startError": "Download konnte nicht gestartet werden"
+      "startError": "Download konnte nicht gestartet werden",
+      "missing": "Kein Bild an der Quelle: {{missing}}"
     }
   }
 }

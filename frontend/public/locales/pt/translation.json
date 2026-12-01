@@ -1084,7 +1084,8 @@
       "stop": "Parar",
       "failures": "Falhas ({{count}})",
       "loadError": "Não foi possível ler o estado",
-      "startError": "Não foi possível iniciar o download"
+      "startError": "Não foi possível iniciar o download",
+      "missing": "Sem imagem na origem: {{missing}}"
     }
   }
 }

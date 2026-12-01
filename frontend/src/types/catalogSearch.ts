@@ -67,6 +67,7 @@ export interface MirrorStatus {
   done: number;
   pending: number;
   failed: number;
+  missing: number;
   mirroredBytes: number;
   totalBytes: number;
   freeBytes: number;

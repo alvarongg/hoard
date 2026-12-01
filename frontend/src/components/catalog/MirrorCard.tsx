@@ -45,6 +45,11 @@ export function MirrorCard() {
         {t("catalogUx.mirror.counts", { pending: s.pending, failed: s.failed })}
         {running ? ` · ${t("catalogUx.mirror.running")}` : ""}
       </p>
+      {s.missing > 0 && (
+        <p className="text-sm text-content-muted">
+          {t("catalogUx.mirror.missing", { missing: s.missing })}
+        </p>
+      )}
       {s.job.error && (
         <p role="alert" className="text-sm text-red-600">
           {s.job.error}

@@ -1084,7 +1084,8 @@
       "stop": "Detener",
       "failures": "Fallidas ({{count}})",
       "loadError": "No se pudo leer el estado",
-      "startError": "No se pudo iniciar la descarga"
+      "startError": "No se pudo iniciar la descarga",
+      "missing": "Sin imagen en el origen: {{missing}}"
     }
   }
 }

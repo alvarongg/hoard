@@ -150,19 +150,20 @@ async def test_permanent_failures_are_recorded_and_retryable(factory, tmp_path: 
         return httpx.Response(200, content=png_bytes())
 
     runner = await _run(factory, tmp_path, handler)
-    assert runner.state["failed"] == 2
+    # 404 = the source has no picture: skipped ("missing"), not a failure
+    assert (runner.state["failed"], runner.state["missing"]) == (1, 1)
     async with factory() as s:
-        fails = await CatalogImageService(s, str(tmp_path)).failures()
-        assert {f["url"].rsplit("/", 1)[1] for f in fails} == {
-            "tetris-pal.png", "tetris-na-back.png",
-        }
-        assert any("404" in f["error"] for f in fails)
+        svc = CatalogImageService(s, str(tmp_path))
+        fails = await svc.failures()
+        assert [f["url"].rsplit("/", 1)[1] for f in fails] == ["tetris-na-back.png"]
+        stats = await svc.stats()
+        assert (stats["failed"], stats["missing"], stats["done"]) == (1, 1, 1)
     fail["on"] = False
     runner = await _run(factory, tmp_path, handler, retry_failed=True)
-    assert runner.state["succeeded"] == 1
+    assert runner.state["succeeded"] == 0 and runner.state["failed"] == 1
     async with factory() as s:
         stats = await CatalogImageService(s, str(tmp_path)).stats()
-        assert (stats["done"], stats["failed"]) == (2, 1)
+        assert (stats["done"], stats["failed"], stats["missing"]) == (1, 1, 1)
 
 
 async def test_transient_errors_are_retried(factory, tmp_path: Path) -> None:
@@ -213,7 +214,8 @@ async def test_private_hosts_are_blocked(factory, tmp_path: Path) -> None:
         assert row.status == "failed" and "not a public address" in row.error
     assert cis._host_is_public("127.0.0.1") is False
     assert cis._host_is_public("10.1.2.3") is False
-    assert cis._host_is_public("nonexistent.invalid") is False
+    with pytest.raises(cis._DnsError):
+        cis._host_is_public("nonexistent.invalid")
 
 
 async def test_git_symlink_text_files_are_followed(factory, tmp_path: Path) -> None:
@@ -271,6 +273,28 @@ async def test_urls_added_while_running_are_picked_up(factory, tmp_path: Path) -
     async with factory() as s:
         stats = await CatalogImageService(s, str(tmp_path)).stats()
     assert (stats["total"], stats["done"], stats["pending"]) == (2, 2, 0)
+
+
+async def test_dns_outage_is_retried_not_recorded_as_blocked_host(
+    factory, tmp_path: Path
+) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    calls = {"n": 0}
+
+    def flaky(host: str) -> bool:
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise cis._DnsError("offline")
+        return True
+
+    runner = ImageMirrorRunner()
+    await runner.start(
+        session_factory=factory, upload_dir=str(tmp_path),
+        client_factory=_client_factory(lambda r: httpx.Response(200, content=png_bytes())),
+        host_check=flaky,
+    )
+    await runner.wait()
+    assert runner.state["succeeded"] == 1 and calls["n"] == 2
 
 
 async def test_non_http_urls_are_not_queued(factory, tmp_path: Path) -> None:
