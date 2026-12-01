@@ -6,6 +6,7 @@ import { useCollectionItems } from "../hooks/useCollectionItems";
 import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
 import { MyItemsSearch } from "../components/search/MyItemsSearch";
 import { WishlistInCollection } from "../components/collections/WishlistInCollection";
+import { ManageSubCategoriesButton } from "../components/collections/ManageSubCategoriesButton";
 import { AddItemDialog } from "../components/items/AddItemDialog";
 import { TransactionList } from "../components/transactions/TransactionList";
 import { TransactionForm } from "../components/transactions/TransactionForm";
@@ -79,6 +80,7 @@ export function CollectionDetailPage() {
             {t("shelf.title")}
           </Link>
         </nav>
+        <ManageSubCategoriesButton collection={collection.data} />
         <Button
           onClick={() => setShowAddItemModal(true)}
           aria-label={t("items.add")}

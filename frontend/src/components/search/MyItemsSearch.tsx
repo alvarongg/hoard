@@ -29,6 +29,8 @@ import {
 } from "../../lib/collectionSearchState";
 import { pct, usd } from "../dashboard/format";
 import { Highlighted } from "../catalog/Highlighted";
+import { HitCopies } from "./HitCopies";
+import { groupHits } from "../../lib/groupHits";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
 
@@ -338,8 +340,14 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
                 : "mt-3 divide-y divide-border rounded-lg border border-border"
             }
           >
-            {data.items.map((hit) => (
-              <HitCard key={hit.id} hit={hit} layout={state.view} lang={i18n.language} />
+            {groupHits(data.items).map((copies) => (
+              <HitCard
+                key={copies[0]!.id}
+                hit={copies[0]!}
+                copies={copies}
+                layout={state.view}
+                lang={i18n.language}
+              />
             ))}
           </ul>
         )}
@@ -370,7 +378,17 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
   );
 }
 
-function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list"; lang: string }) {
+function HitCard({
+  hit,
+  copies,
+  layout,
+  lang,
+}: {
+  hit: SearchHit;
+  copies: SearchHit[];
+  layout: "grid" | "list";
+  lang: string;
+}) {
   const { t } = useTranslation();
   const qc = useQueryClient();
   const collections = useCollections();
@@ -418,6 +436,7 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
           )}
         </div>
         <p className="text-xs text-content-muted">{hit.collections.map((c) => c.name).join(", ")}</p>
+        {copies.length > 1 && <HitCopies copies={copies} />}
         <p className="text-sm">
           {t("mySearch.paid")}: <strong>{usd(hit.paidUsd)}</strong> · {t("mySearch.value")}:{" "}
           <strong>{usd(hit.valueUsd)}</strong>

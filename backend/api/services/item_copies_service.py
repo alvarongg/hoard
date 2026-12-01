@@ -86,7 +86,7 @@ class ItemCopiesService:
                 await self._db.execute(
                     select(CollectionItem)
                     .where(CollectionItem.catalog_item_id == catalog_item_id)
-                    .order_by(CollectionItem.created_at)
+                    .order_by(CollectionItem.created_at, CollectionItem.id)
                 )
             ).scalars()
         )

@@ -397,6 +397,7 @@ class CollectionSearchService:
                     "title": r.title_override or ci.title,
                     "edition": r.variant_description or ci.version_name or ci.variation,
                     "catalog_id": c.id,
+                    "catalog_item_id": ci.id,
                     "catalog_name": c.name,
                     "kind": c.kind,
                     "platform": c.platform,

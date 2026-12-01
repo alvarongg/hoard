@@ -208,6 +208,7 @@ export interface SearchHit {
   title: string;
   edition: string | null;
   catalogId: string;
+  catalogItemId?: string;
   catalogName: string;
   kind: string | null;
   platform: string | null;
