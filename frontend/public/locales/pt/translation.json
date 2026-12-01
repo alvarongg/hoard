@@ -984,5 +984,108 @@
       "fx_driven_down": "Caiu só pelo dólar",
       "mixed": "Movimento misto"
     }
+  },
+  "catalogUx": {
+    "kinds": {
+      "videogame": "Videogames",
+      "console": "Consoles",
+      "accessory": "Acessórios",
+      "music_vinyl": "Música (vinil)",
+      "music_cd": "Música (CD)",
+      "book": "Livros"
+    },
+    "imageTypes": {
+      "box_front": "Caixa (frente)",
+      "box_back": "Caixa (verso)",
+      "cartridge": "Cartucho",
+      "disc": "Disco",
+      "manual": "Manual",
+      "title_screen": "Tela de título",
+      "screenshot": "Captura",
+      "console": "Console",
+      "photo": "Foto",
+      "other": "Outro"
+    },
+    "breadcrumb": "Trilha de navegação",
+    "backToResults": "Voltar aos resultados",
+    "searchAll": "Buscar em todos os catálogos…",
+    "searchInCatalog": "Buscar neste catálogo…",
+    "results": "Resultados",
+    "resultsCount": "{{count}} resultados",
+    "catalogList": "Catálogos disponíveis ({{count}})",
+    "edited": "Editado",
+    "filters": {
+      "title": "Filtros",
+      "clear": "Limpar filtros",
+      "showMore": "Ver mais {{count}}",
+      "showLess": "Ver menos",
+      "year": "Ano",
+      "yearFrom": "Ano de",
+      "yearTo": "Ano até",
+      "noYears": "Sem dados de ano",
+      "kind": "Tipo",
+      "brand": "Marca",
+      "region": "Região",
+      "country": "País de publicação",
+      "platform": "Plataforma",
+      "variation": "Variação",
+      "publisher": "Editora",
+      "developer": "Desenvolvedor",
+      "genre": "Gênero",
+      "language": "Idioma",
+      "label": "Selo",
+      "format": "Formato",
+      "unlicensed": "Somente sem licença"
+    },
+    "sort": {
+      "label": "Ordenar por",
+      "title": "Título",
+      "yearDesc": "Ano (mais novo)",
+      "yearAsc": "Ano (mais antigo)",
+      "recent": "Adicionados recentemente"
+    },
+    "pagination": {
+      "label": "Paginação dos resultados",
+      "prev": "Anterior",
+      "next": "Próxima",
+      "status": "Página {{current}} de {{total}}"
+    },
+    "variants": {
+      "title": "Outras edições"
+    },
+    "photos": {
+      "title": "Fotos",
+      "manage": "Gerenciar fotos",
+      "upload": "Enviar fotos (arquivo ou câmera)",
+      "uploadHint": "Escolha várias imagens ou tire a foto com a câmera do dispositivo.",
+      "uploadType": "Tipo das novas fotos",
+      "type": "Tipo",
+      "makePrimary": "Tornar principal",
+      "moveUp": "Subir",
+      "moveDown": "Descer",
+      "remove": "Remover",
+      "empty": "Este item não tem fotos",
+      "primary": "Principal",
+      "manual": "Manual",
+      "official": "Oficial",
+      "saved": "Alterações salvas",
+      "error": "Não foi possível salvar a foto"
+    },
+    "mirror": {
+      "title": "Imagens offline",
+      "description": "Baixa as imagens dos catálogos para o servidor para usar o app sem internet.",
+      "progress": "Imagens offline: {{done}}/{{total}}",
+      "disk": "Ocupam {{used}}; {{free}} livres",
+      "counts": "Pendentes: {{pending}} · Falhas: {{failed}}",
+      "running": "baixando",
+      "start": "Iniciar download",
+      "resume": "Retomar download",
+      "retryFailed": "Tentar as falhas de novo",
+      "stop": "Parar",
+      "failures": "Falhas ({{count}})",
+      "loadError": "Não foi possível ler o estado",
+      "startError": "Não foi possível iniciar o download",
+      "missing": "Sem imagem na origem: {{missing}}"
+    }
   }
 }

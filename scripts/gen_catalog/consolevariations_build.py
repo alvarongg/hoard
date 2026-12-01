@@ -324,6 +324,6 @@ def _write(b, doc: dict, stats: dict) -> dict:
     content = b._dump(doc)
     fname = f"{cat['id']}.v1.json"
     (b.CATALOGS_DIR / fname).write_text(content, encoding="utf-8")
-    b._update_manifest(cat["id"], {"name": cat["name"], "description": cat["description"],
-                                   "version": cat["version"], "file": fname}, len(doc["items"]), content)
+    b._update_manifest({"id": cat["id"], "name": cat["name"], "description": cat["description"],
+                        "version": cat["version"], "file": fname}, len(doc["items"]), content)
     return stats

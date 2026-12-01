@@ -47,21 +47,11 @@ test.describe("Collector workflow E2E", () => {
     await dialog.getByRole("button", { name: /save|guardar/i }).click();
     await expect(dialog).toBeHidden();
 
-    // Open the NES catalog (the one with many items).
+    // Global catalog search: open the first item of the grid.
     await page.goto("/catalogs");
-    await page.waitForLoadState("networkidle");
-    await page
-      .locator("a[href^='/catalogs/']")
-      .filter({ hasText: /nintendo|famicom/i })
-      .first()
-      .click();
-
-    // From catalog detail, click "View item" on the first item.
-    const viewItem = page
-      .getByRole("button", { name: /view item|ver ítem|ver item/i })
-      .first();
-    await expect(viewItem).toBeVisible({ timeout: 15000 });
-    await viewItem.click();
+    const firstResult = page.locator('ul[aria-label] li a[href*="/items/"]').first();
+    await expect(firstResult).toBeVisible({ timeout: 15000 });
+    await firstResult.click();
 
     // On the item detail, open "Add to collection".
     await page

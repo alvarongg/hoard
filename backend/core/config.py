@@ -27,6 +27,17 @@ class Settings(BaseSettings):
     # On-demand price lookup (PriceCharting). Never runs in bulk/scheduled.
     PRICE_LOOKUP_ENABLED: bool = True
     PRICE_LOOKUP_ALLOWED_HOSTS: str = "pricecharting.com,www.pricecharting.com"
+    # Offline catalog images (mirror to UPLOAD_DIR/catalog as WebP).
+    IMAGE_MIRROR_AUTOSTART: bool = True
+    IMAGE_MIRROR_WORKERS: int = 4
+    IMAGE_MIRROR_DELAY_SECONDS: float = 0.2
+    IMAGE_MIRROR_MAX_ATTEMPTS: int = 3
+    # Never let the mirror leave less than this much free disk.
+    IMAGE_MIRROR_MIN_FREE_GB: float = 5.0
+    # Rough size of one mirrored image, used to check space before a full run.
+    IMAGE_MIRROR_EST_BYTES: int = 80_000
+    # Allow private/loopback source hosts (tests / lab only; SSRF guard otherwise).
+    IMAGE_MIRROR_ALLOW_PRIVATE: bool = False
     SEARCH_SIMILARITY_THRESHOLD: float = 0.3
     # First-run admin. If ADMIN_PASSWORD is empty a random one is generated and
     # written to BACKUP_DIR/initial_admin_password.txt (mode 0600).

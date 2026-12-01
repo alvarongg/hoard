@@ -31,7 +31,7 @@ CURATED_DIR = Path(__file__).resolve().parent / "hardware"
 CATALOG_VERSION = "1.0.0"
 # The importer on main only accepts "1.0" (v2 is a strict superset and unknown keys are
 # ignored). Switch to "2.0" once CatalogImportService.SUPPORTED_VERSIONS includes it.
-SCHEMA_VERSION = "1.0"
+SCHEMA_VERSION = "2.0"
 _DENY_IMG = re.compile(r"shirt|logo|controller|gamepad|cartridge|\bdisc\b|screenshot|cover|box ?art|"
                        r"manual|memory ?card|adapter|stick|mouse|cable|remote|battery|motherboard|board|pcb|"
                        r"\bchip|mod\b|poster|\bads?\b|advert|museum|exhibit|display|stand\b|"
@@ -653,9 +653,10 @@ def main() -> None:
         content = b._dump(doc)
         fname = f"hw-{pid}.v1.json"
         (b.CATALOGS_DIR / fname).write_text(content, encoding="utf-8")
-        cfg = {"name": doc["catalog"]["name"], "description": doc["catalog"]["description"],
+        cfg = {"id": f"hw-{pid}", "name": doc["catalog"]["name"],
+               "description": doc["catalog"]["description"],
                "version": doc["catalog"]["version"], "file": fname}
-        b._update_manifest(f"hw-{pid}", cfg, len(doc["items"]), content)
+        b._update_manifest(cfg, len(doc["items"]), content)
         print(json.dumps({"id": f"hw-{pid}", **st}, ensure_ascii=False))
 
 

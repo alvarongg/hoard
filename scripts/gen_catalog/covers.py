@@ -9,7 +9,10 @@ loads the image directly. Titles with no safe match are left ``None``
 from __future__ import annotations
 
 import json
+import os
 import re
+import subprocess
+import time
 import unicodedata
 import urllib.request
 from pathlib import Path
@@ -104,6 +107,60 @@ def pick(index: dict, title: str, region: str | None) -> str | None:
     return candidates[0][0]
 
 
+def _gh_get(url: str) -> dict:
+    """GET a GitHub API URL (authenticated when a token is available)."""
+    headers = {"User-Agent": "hoard-catalog-generator/1.0", "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        try:
+            token = subprocess.run(  # noqa: S603, S607
+                ["gh", "auth", "token"], capture_output=True, text=True, timeout=20, check=False
+            ).stdout.strip()
+        except (OSError, subprocess.SubprocessError):
+            token = ""
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    last: Exception | None = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers=headers)  # noqa: S310
+            with urllib.request.urlopen(req, timeout=180) as resp:  # noqa: S310
+                return json.loads(resp.read())
+        except Exception as exc:  # noqa: BLE001 - retry on any transient failure
+            last = exc
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"GitHub API failed for {url}: {last}")
+
+
+def _tree_names(repo: str) -> dict[str, list[str]]:
+    """File names per kind folder; falls back to one request per folder when the
+    recursive tree is truncated or unavailable (very large repos)."""
+    names: dict[str, list[str]] = {}
+    try:
+        tree = _gh_get(TREE.format(repo=repo))
+        if tree.get("truncated"):
+            raise RuntimeError("truncated")
+        for kind in KINDS:
+            prefix = kind + "/"
+            names[kind] = sorted(
+                e["path"][len(prefix):] for e in tree.get("tree", []) if e["path"].startswith(prefix)
+            )
+        return names
+    except RuntimeError:
+        pass
+    root = _gh_get(f"https://api.github.com/repos/libretro-thumbnails/{repo}/git/trees/master")
+    shas = {e["path"]: e["sha"] for e in root.get("tree", [])}
+    for kind in KINDS:
+        if kind not in shas:
+            names[kind] = []
+            continue
+        sub = _gh_get(f"https://api.github.com/repos/libretro-thumbnails/{repo}/git/trees/{shas[kind]}")
+        if sub.get("truncated"):
+            raise RuntimeError(f"{repo}/{kind} listing truncated")
+        names[kind] = sorted(e["path"] for e in sub.get("tree", []) if e["type"] == "blob")
+    return names
+
+
 def fetch_names(
     repo: str, cache_dir: Path, *, use_network: bool = True
 ) -> dict[str, list[str]]:
@@ -115,17 +172,7 @@ def fetch_names(
             return data
     if not use_network:
         raise FileNotFoundError(f"no covers cache for {repo}")
-    req = urllib.request.Request(  # noqa: S310
-        TREE.format(repo=repo), headers={"User-Agent": "hoard-catalog-generator/1.0"}
-    )
-    with urllib.request.urlopen(req, timeout=120) as resp:  # noqa: S310
-        tree = json.loads(resp.read())
-    names: dict[str, list[str]] = {}
-    for kind in KINDS:
-        prefix = kind + "/"
-        names[kind] = sorted(
-            e["path"][len(prefix):] for e in tree.get("tree", []) if e["path"].startswith(prefix)
-        )
+    names = _tree_names(repo)
     cache_dir.mkdir(parents=True, exist_ok=True)
     cache.write_text(json.dumps(names), encoding="utf-8")
     return names

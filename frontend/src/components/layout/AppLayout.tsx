@@ -19,7 +19,7 @@ export function AppLayout() {
         <OfflineBanner />
         <OperationQueuedAnnouncer />
         <header className="border-b border-border bg-surface shadow-sm">
-          <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+          <div className="mx-auto flex max-w-[120rem] items-center justify-between px-4 py-3">
             <div className="flex items-center gap-6">
               <NavLink to="/" className="text-xl font-bold text-accent">
                 H.O.A.R.D.
@@ -45,7 +45,7 @@ export function AppLayout() {
             </div>
           </div>
         </header>
-        <main id="main-content" className="mx-auto max-w-7xl px-4 py-6" tabIndex={-1}>
+        <main id="main-content" className="mx-auto max-w-[120rem] px-4 py-6 sm:px-6 lg:px-8" tabIndex={-1}>
           <Outlet />
         </main>
       </div>

@@ -4,20 +4,34 @@ from __future__ import annotations
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, UploadFile
 
-from api.dependencies import get_catalog_service, get_csv_import_service
+from api.auth import require_admin
+from api.dependencies import (
+    get_catalog_search_service,
+    get_catalog_service,
+    get_csv_import_service,
+)
 from api.schemas.catalog import (
+    IMAGE_TYPES,
     CatalogCreate,
     CatalogItemCreate,
+    CatalogItemImagesUpdate,
     CatalogItemResponse,
     CatalogItemUpdate,
     CatalogResponse,
     CatalogUpdate,
 )
 from api.schemas.csv_import import BatchImportResult
+from api.services.catalog_search_service import CatalogSearchService
 from api.services.catalog_service import CatalogService
 from api.services.csv_import_service import CsvImportService
 
 router = APIRouter(prefix="/catalogs", tags=["catalogs"])
+
+#: Writes on the catalog library are admin-only; reads stay open to any user.
+_ADMIN = [Depends(require_admin)]
+
+#: Max photos per upload request / max size is enforced per file in the service.
+MAX_PHOTOS_PER_REQUEST = 20
 
 #: MIME types accepted for CSV uploads (browsers and Excel differ).
 ALLOWED_CSV_TYPES = frozenset(
@@ -40,7 +54,7 @@ async def list_catalogs(
     return await service.list_catalogs(skip=skip, limit=limit)
 
 
-@router.post("", response_model=CatalogResponse, status_code=201)
+@router.post("", response_model=CatalogResponse, status_code=201, dependencies=_ADMIN)
 async def create_catalog(
     data: CatalogCreate,
     service: CatalogService = Depends(get_catalog_service),
@@ -58,7 +72,7 @@ async def get_catalog(
     return await service.get_catalog(catalog_id)
 
 
-@router.put("/{catalog_id}", response_model=CatalogResponse)
+@router.put("/{catalog_id}", response_model=CatalogResponse, dependencies=_ADMIN)
 async def update_catalog(
     catalog_id: str,
     data: CatalogUpdate,
@@ -68,7 +82,9 @@ async def update_catalog(
     return await service.update_catalog(catalog_id, data)
 
 
-@router.delete("/{catalog_id}", status_code=204, response_class=Response)
+@router.delete(
+    "/{catalog_id}", status_code=204, response_class=Response, dependencies=_ADMIN
+)
 async def delete_catalog(
     catalog_id: str,
     service: CatalogService = Depends(get_catalog_service),
@@ -90,13 +106,15 @@ async def list_catalog_items(
     service: CatalogService = Depends(get_catalog_service),
 ) -> list[CatalogItemResponse]:
     """List items for a catalog with pagination."""
-    return await service.list_items(catalog_id, skip=skip, limit=limit)
+    items = await service.list_items(catalog_id, skip=skip, limit=limit)
+    return await service.present(items)
 
 
 @router.post(
     "/{catalog_id}/items",
     response_model=CatalogItemResponse,
     status_code=201,
+    dependencies=_ADMIN,
 )
 async def create_catalog_item(
     catalog_id: str,
@@ -104,7 +122,8 @@ async def create_catalog_item(
     service: CatalogService = Depends(get_catalog_service),
 ) -> CatalogItemResponse:
     """Create a new item in a catalog."""
-    return await service.create_item(catalog_id, data)
+    item = await service.create_item(catalog_id, data)
+    return (await service.present([item]))[0]
 
 
 def _validate_csv_content_type(file: UploadFile) -> None:
@@ -141,7 +160,9 @@ def _validate_csv_size(content: bytes, filename: str) -> None:
         )
 
 
-@router.post("/{catalog_id}/import-csv", response_model=BatchImportResult)
+@router.post(
+    "/{catalog_id}/import-csv", response_model=BatchImportResult, dependencies=_ADMIN
+)
 async def import_catalog_items_csv(
     catalog_id: str,
     file: UploadFile,
@@ -172,7 +193,8 @@ async def search_catalog_items(
     service: CatalogService = Depends(get_catalog_service),
 ) -> list[CatalogItemResponse]:
     """Search catalog items by title."""
-    return await service.search_items(q, skip=skip, limit=limit)
+    items = await service.search_items(q, skip=skip, limit=limit)
+    return await service.present(items)
 
 
 @catalog_items_router.get("/{item_id}", response_model=CatalogItemResponse)
@@ -181,21 +203,24 @@ async def get_catalog_item(
     service: CatalogService = Depends(get_catalog_service),
 ) -> CatalogItemResponse:
     """Get a single catalog item by id."""
-    return await service.get_item(item_id)
+    return (await service.present([await service.get_item(item_id)]))[0]
 
 
-@catalog_items_router.put("/{item_id}", response_model=CatalogItemResponse)
+@catalog_items_router.put(
+    "/{item_id}", response_model=CatalogItemResponse, dependencies=_ADMIN
+)
 async def update_catalog_item(
     item_id: str,
     data: CatalogItemUpdate,
     service: CatalogService = Depends(get_catalog_service),
 ) -> CatalogItemResponse:
-    """Update a catalog item."""
-    return await service.update_item(item_id, data)
+    """Update a catalog item (admin). Edited fields survive re-imports."""
+    item = await service.update_item(item_id, data)
+    return (await service.present([item]))[0]
 
 
 @catalog_items_router.delete(
-    "/{item_id}", status_code=204, response_class=Response
+    "/{item_id}", status_code=204, response_class=Response, dependencies=_ADMIN
 )
 async def delete_catalog_item(
     item_id: str,
@@ -203,3 +228,59 @@ async def delete_catalog_item(
 ) -> None:
     """Delete a catalog item."""
     await service.delete_item(item_id)
+
+
+@catalog_items_router.get("/{item_id}/variants")
+async def list_catalog_item_variants(
+    item_id: str,
+    service: CatalogSearchService = Depends(get_catalog_search_service),
+) -> list[dict]:
+    """Every edition sharing ``related_items_group`` with this item."""
+    return await service.variants(item_id)
+
+
+@catalog_items_router.get("/{item_id}/components")
+async def get_catalog_item_components(
+    item_id: str,
+    service: CatalogService = Depends(get_catalog_service),
+) -> dict:
+    """Effective component template: item > catalog > sub-category > kind default."""
+    return await service.effective_components(item_id)
+
+
+@catalog_items_router.post(
+    "/{item_id}/photos",
+    response_model=CatalogItemResponse,
+    status_code=201,
+    dependencies=_ADMIN,
+)
+async def upload_catalog_item_photos(
+    item_id: str,
+    files: list[UploadFile],
+    image_type: str = Query("photo", alias="type"),
+    service: CatalogService = Depends(get_catalog_service),
+) -> CatalogItemResponse:
+    """Upload one or many photos (admin). Stored offline as WebP."""
+    if image_type not in IMAGE_TYPES:
+        raise HTTPException(status_code=422, detail=f"Unknown image type '{image_type}'")
+    if not files or len(files) > MAX_PHOTOS_PER_REQUEST:
+        raise HTTPException(
+            status_code=422,
+            detail=f"Send between 1 and {MAX_PHOTOS_PER_REQUEST} files",
+        )
+    blobs = [await f.read() for f in files]
+    item = await service.add_photos(item_id, blobs, image_type)
+    return (await service.present([item]))[0]
+
+
+@catalog_items_router.put(
+    "/{item_id}/images", response_model=CatalogItemResponse, dependencies=_ADMIN
+)
+async def replace_catalog_item_images(
+    item_id: str,
+    data: CatalogItemImagesUpdate,
+    service: CatalogService = Depends(get_catalog_service),
+) -> CatalogItemResponse:
+    """Reorder, delete, set primary (first) and retype photos (admin)."""
+    item = await service.replace_images(item_id, data.images)
+    return (await service.present([item]))[0]

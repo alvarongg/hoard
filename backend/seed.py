@@ -11,6 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
 from sqlalchemy.orm import sessionmaker
 
 from core.config import get_settings
+from core.reference_data import PLATFORMS, slugify
 
 logger = logging.getLogger(__name__)
 
@@ -20,14 +21,8 @@ SEED_DATA: dict[str, dict[str, str | list[dict[str, str]]]] = {
         "description": "Consolas, juegos y accesorios de videojuegos",
         "icon": "🎮",
         "subcategories": [
-            {"name": "Famicom", "slug": "famicom", "description": "Nintendo Famicom / NES"},
-            {"name": "Super Famicom", "slug": "super-famicom", "description": "Super Famicom / SNES"},
-            {"name": "Nintendo 64", "slug": "nintendo-64", "description": "Nintendo 64"},
-            {"name": "GameCube", "slug": "gamecube", "description": "Nintendo GameCube"},
-            {"name": "PlayStation", "slug": "playstation", "description": "Sony PlayStation"},
-            {"name": "PlayStation 2", "slug": "playstation-2", "description": "Sony PlayStation 2"},
-            {"name": "Sega Genesis", "slug": "sega-genesis", "description": "Sega Genesis / Mega Drive"},
-            {"name": "Game Boy", "slug": "game-boy", "description": "Nintendo Game Boy / Color / Advance"},
+            {"name": name, "slug": slugify(name), "description": f"{name}"}
+            for name in PLATFORMS
         ],
     },
     "Música": {

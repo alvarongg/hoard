@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from sqlalchemy import (
+    Boolean,
     DateTime,
     ForeignKey,
     Integer,
@@ -12,6 +13,7 @@ from sqlalchemy import (
     Text,
     UniqueConstraint,
     func,
+    true,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -41,6 +43,12 @@ class StandardComponent(UUIDMixin, Base):
         String(50), nullable=False,
     )
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
+    # Format v2 template metadata (nullable: legacy rows only have a name).
+    key: Mapped[str | None] = mapped_column(String(50), nullable=True)
+    name_en: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    is_default: Mapped[bool] = mapped_column(
+        Boolean, default=True, server_default=true(), nullable=False,
+    )
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(
         DateTime, server_default=func.now(), nullable=False,

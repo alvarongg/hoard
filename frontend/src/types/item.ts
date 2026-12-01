@@ -1,3 +1,5 @@
+import type { CatalogImage } from "./catalogSearch";
+
 export type ItemCondition =
   | "mint"
   | "near_mint"
@@ -92,7 +94,11 @@ export interface CatalogItem {
   variation: string | null;
   variationDetails: string | null;
   relatedItemsGroup: string | null;
-  images: Record<string, unknown> | null;
+  images: CatalogImage[] | null;
+  coverLocalUrl?: string | null;
+  releaseYear?: number | null;
+  country?: string | null;
+  components?: Record<string, unknown>[] | null;
   createdAt: string;
   updatedAt: string;
 }

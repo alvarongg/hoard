@@ -1,0 +1,359 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "disc",
+        "name_en": "Disc",
+        "name_es": "Disco",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "case",
+        "name_en": "Case",
+        "name_es": "Estuche",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Todas las ediciones físicas de 64DD",
+    "id": "n64dd",
+    "kind": "videogame",
+    "media": "disc",
+    "name": "Nintendo 64DD",
+    "platform": "64DD",
+    "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
+    "source_type": "no-intro",
+    "source_url": "https://github.com/libretro/libretro-database",
+    "system": "n64dd",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "64DD"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/F-Zero%20X%20-%20Expansion%20Kit%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "78295A68",
+        "image_match": "exact",
+        "no_intro_name": "F-Zero X - Expansion Kit (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:78295A68",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/F-Zero%20X%20-%20Expansion%20Kit%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/F-Zero%20X%20-%20Expansion%20Kit%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/F-Zero%20X%20-%20Expansion%20Kit%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "1b1b42ba-65e4-59bc-b440-dff6a8e718be",
+      "release_year": null,
+      "title": "F-Zero X: Expansion Kit",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Kyojin%20no%20Doshin%201%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "14ACD221",
+        "image_match": "exact",
+        "no_intro_name": "Kyojin no Doshin 1 (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:14ACD221",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Kyojin%20no%20Doshin%201%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "806fd732-fc2e-5fc4-a536-7c4c289f9d38",
+      "release_year": null,
+      "title": "Kyojin no Doshin 1",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Communication%20Kit%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3BF36EDA",
+        "image_match": "exact",
+        "no_intro_name": "Mario Artist - Communication Kit (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:3BF36EDA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Communication%20Kit%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/Mario%20Artist%20-%20Communication%20Kit%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/Mario%20Artist%20-%20Communication%20Kit%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "d6137f85-6dac-5fb0-8d03-976b9b5efc15",
+      "release_year": null,
+      "title": "Mario Artist: Communication Kit",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Paint%20Studio%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "B732C3AD",
+        "image_match": "exact",
+        "no_intro_name": "Mario Artist - Paint Studio (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:B732C3AD",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Paint%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/Mario%20Artist%20-%20Paint%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/Mario%20Artist%20-%20Paint%20Studio%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3d803001-9e9a-523f-9653-bb1e4b42cd1f",
+      "release_year": null,
+      "title": "Mario Artist: Paint Studio",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Polygon%20Studio%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "AC304109",
+        "image_match": "exact",
+        "no_intro_name": "Mario Artist - Polygon Studio (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:AC304109",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Polygon%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/Mario%20Artist%20-%20Polygon%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/Mario%20Artist%20-%20Polygon%20Studio%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9eb0fec9-c3f3-5718-b614-c1d4895d759d",
+      "release_year": null,
+      "title": "Mario Artist: Polygon Studio",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Talent%20Studio%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "649BBCB1",
+        "image_match": "exact",
+        "no_intro_name": "Mario Artist - Talent Studio (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:649BBCB1",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/Mario%20Artist%20-%20Talent%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/Mario%20Artist%20-%20Talent%20Studio%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/Mario%20Artist%20-%20Talent%20Studio%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ae54bb95-1f43-53e8-8db5-6781c0c9ce27",
+      "release_year": null,
+      "title": "Mario Artist: Talent Studio",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/SimCity%2064%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "163456CA",
+        "image_match": "exact",
+        "no_intro_name": "SimCity 64 (Japan)",
+        "platform": "64DD",
+        "regions": [
+          "JP"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": null,
+      "external_id": "nointro:n64dd:163456CA",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Boxarts/SimCity%2064%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Titles/SimCity%2064%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64DD/master/Named_Snaps/SimCity%2064%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6d53ca84-5cef-5e09-acb0-929aeeaa76b8",
+      "release_year": null,
+      "title": "SimCity 64",
+      "variation": null
+    }
+  ],
+  "schema_version": "2.0"
+}
