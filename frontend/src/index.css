@@ -103,3 +103,24 @@ html.dark {
   transition-duration: 0.01ms !important;
   scroll-behavior: auto !important;
 }
+/* Printable QR label sheets (A4). */
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    max-width: none;
+    padding: 0;
+  }
+
+  .label-cell {
+    border-color: #999;
+  }
+}

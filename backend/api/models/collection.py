@@ -129,6 +129,13 @@ class CollectionItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
         String(100), nullable=True,
     )
 
+    # Structured location (tree); ``storage_location`` stays as free text.
+    location_id: Mapped[str | None] = mapped_column(
+        DBUUID(),
+        ForeignKey("locations.id", ondelete="SET NULL"),
+        nullable=True,
+    )
+
     # Origin (ISO 3166-1 alpha-2 country where the item was made/sold)
     country_of_origin: Mapped[str | None] = mapped_column(
         String(2), nullable=True,

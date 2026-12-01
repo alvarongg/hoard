@@ -39,6 +39,11 @@ import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { TrashPage } from "./pages/TrashPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
+import { LocationsPage } from "./pages/LocationsPage";
+import { LabelsPage } from "./pages/LabelsPage";
+import { LandingPage } from "./pages/LandingPage";
+import { AuditsPage } from "./pages/AuditsPage";
+import { AuditPage } from "./pages/AuditPage";
 import { LoginPage } from "./pages/LoginPage";
 import { LoansPage } from "./pages/LoansPage";
 import { MaintenancePage } from "./pages/MaintenancePage";
@@ -106,6 +111,13 @@ export const appRoutes: RouteObject[] = [
       { path: "settings/catalog-import", element: <CatalogImportPage /> },
       { path: "settings/backups", element: <BackupsPage /> },
       { path: "settings/:tab", element: <SettingsPage /> },
+      { path: "locations", element: <LocationsPage /> },
+      { path: "locations/:locationId", element: <LocationsPage /> },
+      { path: "labels", element: <LabelsPage /> },
+      { path: "audits", element: <AuditsPage /> },
+      { path: "audits/:auditId", element: <AuditPage /> },
+      { path: "l/:id", element: <LandingPage kind="location" /> },
+      { path: "i/:id", element: <LandingPage kind="item" /> },
     ],
   },
     ],

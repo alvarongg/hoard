@@ -204,6 +204,7 @@ class CollectionItemUpdate(BaseModel):
         description="Where the item is stored",
     )
     supplier_id: str | None = Field(None, description="Supplier UUID")
+    location_id: str | None = Field(None, description="Location tree node UUID")
     is_authentic: bool | None = Field(
         None, description="Legacy flag (False = not original)"
     )
@@ -257,6 +258,7 @@ class CollectionItemResponse(BaseModel):
     purchase_date: date | None = Field(None, description="Purchase date")
     acquisition_type: str | None = Field(None, description="Acquisition type")
     storage_location: str | None = Field(None, description="Storage location")
+    location_id: StrUUID | None = Field(None, description="Location tree node UUID")
     supplier_id: StrUUID | None = Field(None, description="Supplier UUID")
     is_authentic: bool = Field(True, description="Whether authentic")
     authenticity: str = Field("original", description="original | repro | bootleg")

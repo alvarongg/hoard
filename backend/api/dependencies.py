@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
 from api.services.audit_service import AuditService
+from api.services.inventory_audit_service import InventoryAuditService
 from api.services.backup_service import BackupService
 from api.services.catalog_image_service import CatalogImageService
 from api.services.catalog_import_service import CatalogImportService
@@ -33,6 +34,8 @@ from api.services.item_parts_service import ItemPartsService
 from api.services.item_relation_service import ItemRelationService
 from api.services.json_import_service import JsonImportService
 from api.services.loan_service import LoanService
+from api.services.label_service import LabelService
+from api.services.location_service import LocationService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
 from api.services.part_type_service import PartTypeService
@@ -302,11 +305,24 @@ def get_loan_service(
 def get_trash_service(db: AsyncSession = Depends(get_db)) -> TrashService:
     """Provide a TrashService instance."""
     return TrashService(db)
+def get_location_service(db: AsyncSession = Depends(get_db)) -> LocationService:
+    """Provide a LocationService instance."""
+    return LocationService(db)
+
+
+def get_label_service(db: AsyncSession = Depends(get_db)) -> LabelService:
+    """Provide a LabelService instance."""
+    return LabelService(db)
 
 
 def get_audit_service(db: AsyncSession = Depends(get_db)) -> AuditService:
     """Provide an AuditService instance."""
     return AuditService(db)
+
+
+def get_inventory_audit_service(db: AsyncSession = Depends(get_db)) -> InventoryAuditService:
+    """Provide an InventoryAuditService (location audits)."""
+    return InventoryAuditService(db)
 
 
 def get_field_schema_service(db: AsyncSession = Depends(get_db)) -> FieldSchemaService:

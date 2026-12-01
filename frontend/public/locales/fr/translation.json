@@ -57,7 +57,8 @@
     "myItems": "Mes objets",
     "loans": "Prêts",
     "maintenance": "Entretien",
-    "trash": "Corbeille"
+    "trash": "Corbeille",
+    "locations": "Emplacements"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -1777,5 +1778,110 @@
       "invalid": "Saisissez un nombre entre 0 et 3650.",
       "saved": "Enregistré."
     }
+  },
+  "locations": {
+    "title": "Emplacements",
+    "treeLabel": "Arbre des emplacements",
+    "itemsCount_one": "{{count}} objet",
+    "itemsCount_other": "{{count}} objets",
+    "name": "Nom",
+    "kind": "Type (maison, pièce, boîte...)",
+    "kinds": {
+      "house": "maison",
+      "room": "pièce",
+      "furniture": "meuble",
+      "shelf": "étagère",
+      "box": "boîte"
+    },
+    "itemsTable": "Objets dans cet emplacement",
+    "selectAll": "Sélectionner tous les objets",
+    "select": "Sélectionner {{title}}",
+    "item": "Objet",
+    "condition": "État",
+    "where": "Emplacement",
+    "batchActions": "Actions sur les objets sélectionnés",
+    "selectedCount_one": "{{count}} sélectionné",
+    "selectedCount_other": "{{count}} sélectionnés",
+    "moveTo": "Déplacer vers",
+    "noLocation": "Sans emplacement",
+    "moveSelected": "Déplacer la sélection",
+    "breadcrumbs": "Fil d'Ariane",
+    "root": "Tous les emplacements",
+    "addChild": "Ajouter un sous-emplacement",
+    "create": "Créer",
+    "deleteConfirm": "Supprimer « {{name}} » ? Ses objets et sous-emplacements remontent au parent.",
+    "whatIsHere": "Ce qui se trouve ici",
+    "includeDescendants_one": "Inclure les sous-emplacements ({{count}} objet au total)",
+    "includeDescendants_other": "Inclure les sous-emplacements ({{count}} objets au total)",
+    "emptyHere": "Rien ici pour l'instant",
+    "emptyHereHint": "Affectez des objets depuis la liste « Non affectés ».",
+    "unassigned": "Objets sans emplacement",
+    "unassignedHint": "Objets sans emplacement. Sélectionnez-les et déplacez-les vers un emplacement.",
+    "filterItems": "Filtrer par titre",
+    "noUnassigned": "Tous les objets ont un emplacement",
+    "addRoot": "Nouvel emplacement",
+    "emptyTree": "Aucun emplacement. Créez le premier (par exemple, votre maison).",
+    "pickOne": "Choisissez un emplacement",
+    "pickOneHint": "Sélectionnez-en un dans l'arbre pour voir son contenu."
+  },
+  "labels": {
+    "title": "Étiquettes QR",
+    "sheet": "Planche d'étiquettes imprimable",
+    "qrFor": "Code QR de {{title}}",
+    "kind": {
+      "location": "Emplacement",
+      "item": "Objet"
+    },
+    "printSelected": "Imprimer les étiquettes de la sélection",
+    "printLocation": "Imprimer l'étiquette de l'emplacement",
+    "nothing": "Aucune étiquette sélectionnée",
+    "nothingHint": "Choisissez un emplacement ou des objets depuis la page Emplacements.",
+    "size": "Taille d'étiquette",
+    "sizes": {
+      "small": "Petite (38 mm)",
+      "medium": "Moyenne (63 mm)",
+      "large": "Grande (95 mm)"
+    },
+    "print": "Imprimer",
+    "hint": "Imprimez sur papier A4 à l'échelle 100 %. Les QR sont générés sur ce serveur, sans internet.",
+    "download": "Télécharger {{format}} de {{title}}",
+    "opening": "Ouverture...",
+    "notFound": "Cette étiquette pointe vers un élément qui n'existe plus."
+  },
+  "audit": {
+    "start": "Démarrer l'inventaire",
+    "listTitle": "Inventaires",
+    "none": "Aucun inventaire pour l'instant",
+    "noneHint": "Démarrez-en un depuis un emplacement.",
+    "title": "Inventaire : {{path}}",
+    "backToLocation": "Retour à l'emplacement",
+    "summary": "Attendus {{expected}}, trouvés {{found}}, manquants {{missing}}, en trop {{surplus}}.",
+    "summaryShort": "{{found}} trouvés, {{missing}} manquants, {{surplus}} en trop",
+    "status": {
+      "pending": "À vérifier",
+      "found": "Trouvés",
+      "missing": "Manquants",
+      "surplus": "En trop (listés ailleurs)"
+    },
+    "sessionStatus": {
+      "open": "Ouvert",
+      "closed": "Clôturé"
+    },
+    "cameFrom": "était dans : {{path}}",
+    "markFound": "Trouvé",
+    "markMissing": "Manquant",
+    "undo": "Annuler",
+    "markFoundLabel": "Marquer {{title}} comme trouvé",
+    "markMissingLabel": "Marquer {{title}} comme manquant",
+    "undoLabel": "Annuler le marquage de {{title}}",
+    "codeLabel": "Code scanné ou lien de l'objet",
+    "codePlaceholder": "Collez ou saisissez un code d'étiquette puis Entrée",
+    "addCode": "Ajouter",
+    "scanFailed": "Ce code n'est pas une étiquette d'objet valide ou l'objet n'existe pas.",
+    "close": "Clôturer l'inventaire",
+    "unassignMissing": "Retirer aussi l'emplacement des manquants",
+    "apply": "Appliquer les corrections",
+    "applied": "Corrections appliquées : {{moved}} objets en trop déplacés ici, {{unassigned}} manquants sans emplacement.",
+    "alreadyApplied": "Les corrections de cet inventaire ont déjà été appliquées."
   }
 }

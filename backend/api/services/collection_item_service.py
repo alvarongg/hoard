@@ -263,6 +263,11 @@ class CollectionItemService:
             update_data["improve_parts"] = [dict(p) for p in update_data["improve_parts"]]
         if purchase_source:
             await self._apply_source(update_data, purchase_source)
+        if update_data.get("location_id"):
+            from api.models.location import Location
+
+            if await self._db.get(Location, update_data["location_id"]) is None:
+                raise NotFoundError(f"Location {update_data['location_id']} not found")
         new_catalog_id = update_data.pop("catalog_item_id", None)
         if new_catalog_id and new_catalog_id != item.catalog_item_id:
             await self._validate_edition(item, new_catalog_id)

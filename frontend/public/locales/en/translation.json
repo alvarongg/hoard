@@ -57,7 +57,8 @@
     "myItems": "My items",
     "loans": "Loans",
     "maintenance": "Maintenance",
-    "trash": "Trash"
+    "trash": "Trash",
+    "locations": "Locations"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -1777,5 +1778,110 @@
       "invalid": "Enter a number between 0 and 3650.",
       "saved": "Saved."
     }
+  },
+  "locations": {
+    "title": "Locations",
+    "treeLabel": "Location tree",
+    "itemsCount_one": "{{count}} item",
+    "itemsCount_other": "{{count}} items",
+    "name": "Name",
+    "kind": "Type (house, room, box...)",
+    "kinds": {
+      "house": "house",
+      "room": "room",
+      "furniture": "furniture",
+      "shelf": "shelf",
+      "box": "box"
+    },
+    "itemsTable": "Items in this location",
+    "selectAll": "Select all items",
+    "select": "Select {{title}}",
+    "item": "Item",
+    "condition": "Condition",
+    "where": "Location",
+    "batchActions": "Actions on selected items",
+    "selectedCount_one": "{{count}} selected",
+    "selectedCount_other": "{{count}} selected",
+    "moveTo": "Move to",
+    "noLocation": "No location",
+    "moveSelected": "Move selected",
+    "breadcrumbs": "Breadcrumbs",
+    "root": "All locations",
+    "addChild": "Add sub-location",
+    "create": "Create",
+    "deleteConfirm": "Delete \"{{name}}\"? Its items and sub-locations move up to the parent.",
+    "whatIsHere": "What is here",
+    "includeDescendants_one": "Include sub-locations ({{count}} item in total)",
+    "includeDescendants_other": "Include sub-locations ({{count}} items in total)",
+    "emptyHere": "Nothing here yet",
+    "emptyHereHint": "Assign items from the \"Unassigned\" list.",
+    "unassigned": "Unassigned items",
+    "unassignedHint": "Items that have no location yet. Select them and move them into a location.",
+    "filterItems": "Filter by title",
+    "noUnassigned": "Every item has a location",
+    "addRoot": "New location",
+    "emptyTree": "No locations yet. Create your first one (for example, your house).",
+    "pickOne": "Pick a location",
+    "pickOneHint": "Select one from the tree to see what is in it."
+  },
+  "labels": {
+    "title": "QR labels",
+    "sheet": "Printable label sheet",
+    "qrFor": "QR code for {{title}}",
+    "kind": {
+      "location": "Location",
+      "item": "Item"
+    },
+    "printSelected": "Print labels for selected",
+    "printLocation": "Print location label",
+    "nothing": "No labels selected",
+    "nothingHint": "Choose a location or items from the Locations page.",
+    "size": "Label size",
+    "sizes": {
+      "small": "Small (38 mm)",
+      "medium": "Medium (63 mm)",
+      "large": "Large (95 mm)"
+    },
+    "print": "Print",
+    "hint": "Print on A4 paper at 100% scale. The QR codes are generated on this server and need no internet.",
+    "download": "Download {{format}} of {{title}}",
+    "opening": "Opening...",
+    "notFound": "This label points to something that no longer exists."
+  },
+  "audit": {
+    "start": "Start audit",
+    "listTitle": "Audits",
+    "none": "No audits yet",
+    "noneHint": "Start one from a location.",
+    "title": "Audit: {{path}}",
+    "backToLocation": "Back to the location",
+    "summary": "Expected {{expected}}, found {{found}}, missing {{missing}}, surplus {{surplus}}.",
+    "summaryShort": "{{found}} found, {{missing}} missing, {{surplus}} surplus",
+    "status": {
+      "pending": "To check",
+      "found": "Found",
+      "missing": "Missing",
+      "surplus": "Surplus (listed elsewhere)"
+    },
+    "sessionStatus": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "cameFrom": "was in: {{path}}",
+    "markFound": "Found",
+    "markMissing": "Missing",
+    "undo": "Undo",
+    "markFoundLabel": "Mark {{title}} as found",
+    "markMissingLabel": "Mark {{title}} as missing",
+    "undoLabel": "Undo the mark on {{title}}",
+    "codeLabel": "Scanned code or item link",
+    "codePlaceholder": "Paste or type a label code and press Enter",
+    "addCode": "Add",
+    "scanFailed": "That code is not a valid item label or the item does not exist.",
+    "close": "Close audit",
+    "unassignMissing": "Also clear the location of missing items",
+    "apply": "Apply corrections",
+    "applied": "Corrections applied: {{moved}} surplus moved here, {{unassigned}} missing unassigned.",
+    "alreadyApplied": "The corrections of this audit were already applied."
   }
 }

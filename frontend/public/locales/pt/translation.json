@@ -57,7 +57,8 @@
     "myItems": "Meus itens",
     "loans": "Empréstimos",
     "maintenance": "Manutenção",
-    "trash": "Lixeira"
+    "trash": "Lixeira",
+    "locations": "Locais"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",
@@ -1777,5 +1778,110 @@
       "invalid": "Informe um número entre 0 e 3650.",
       "saved": "Salvo."
     }
+  },
+  "locations": {
+    "title": "Locais",
+    "treeLabel": "Árvore de locais",
+    "itemsCount_one": "{{count}} item",
+    "itemsCount_other": "{{count}} itens",
+    "name": "Nome",
+    "kind": "Tipo (casa, quarto, caixa...)",
+    "kinds": {
+      "house": "casa",
+      "room": "quarto",
+      "furniture": "móvel",
+      "shelf": "prateleira",
+      "box": "caixa"
+    },
+    "itemsTable": "Itens neste local",
+    "selectAll": "Selecionar todos os itens",
+    "select": "Selecionar {{title}}",
+    "item": "Item",
+    "condition": "Condição",
+    "where": "Local",
+    "batchActions": "Ações nos itens selecionados",
+    "selectedCount_one": "{{count}} selecionado",
+    "selectedCount_other": "{{count}} selecionados",
+    "moveTo": "Mover para",
+    "noLocation": "Sem local",
+    "moveSelected": "Mover selecionados",
+    "breadcrumbs": "Caminho do local",
+    "root": "Todos os locais",
+    "addChild": "Adicionar sublocal",
+    "create": "Criar",
+    "deleteConfirm": "Excluir \"{{name}}\"? Seus itens e sublocais sobem para o local pai.",
+    "whatIsHere": "O que há aqui",
+    "includeDescendants_one": "Incluir sublocais ({{count}} item no total)",
+    "includeDescendants_other": "Incluir sublocais ({{count}} itens no total)",
+    "emptyHere": "Ainda não há nada aqui",
+    "emptyHereHint": "Atribua itens pela lista \"Sem local\".",
+    "unassigned": "Itens sem local",
+    "unassignedHint": "Itens que ainda não têm local. Selecione-os e mova para um local.",
+    "filterItems": "Filtrar por título",
+    "noUnassigned": "Todos os itens têm local",
+    "addRoot": "Novo local",
+    "emptyTree": "Ainda não há locais. Crie o primeiro (por exemplo, sua casa).",
+    "pickOne": "Escolha um local",
+    "pickOneHint": "Selecione um na árvore para ver o que ele contém."
+  },
+  "labels": {
+    "title": "Etiquetas QR",
+    "sheet": "Folha de etiquetas imprimível",
+    "qrFor": "Código QR de {{title}}",
+    "kind": {
+      "location": "Local",
+      "item": "Item"
+    },
+    "printSelected": "Imprimir etiquetas da seleção",
+    "printLocation": "Imprimir etiqueta do local",
+    "nothing": "Nenhuma etiqueta selecionada",
+    "nothingHint": "Escolha um local ou itens na página de Locais.",
+    "size": "Tamanho da etiqueta",
+    "sizes": {
+      "small": "Pequena (38 mm)",
+      "medium": "Média (63 mm)",
+      "large": "Grande (95 mm)"
+    },
+    "print": "Imprimir",
+    "hint": "Imprima em papel A4 em escala de 100%. Os QR são gerados neste servidor e não precisam de internet.",
+    "download": "Baixar {{format}} de {{title}}",
+    "opening": "Abrindo...",
+    "notFound": "Esta etiqueta aponta para algo que não existe mais."
+  },
+  "audit": {
+    "start": "Iniciar auditoria",
+    "listTitle": "Auditorias",
+    "none": "Ainda não há auditorias",
+    "noneHint": "Inicie uma a partir de um local.",
+    "title": "Auditoria: {{path}}",
+    "backToLocation": "Voltar ao local",
+    "summary": "Esperados {{expected}}, encontrados {{found}}, faltantes {{missing}}, sobrando {{surplus}}.",
+    "summaryShort": "{{found}} encontrados, {{missing}} faltantes, {{surplus}} sobrando",
+    "status": {
+      "pending": "A verificar",
+      "found": "Encontrados",
+      "missing": "Faltantes",
+      "surplus": "Sobrando (constam em outro local)"
+    },
+    "sessionStatus": {
+      "open": "Aberta",
+      "closed": "Fechada"
+    },
+    "cameFrom": "estava em: {{path}}",
+    "markFound": "Encontrado",
+    "markMissing": "Falta",
+    "undo": "Desfazer",
+    "markFoundLabel": "Marcar {{title}} como encontrado",
+    "markMissingLabel": "Marcar {{title}} como faltante",
+    "undoLabel": "Desfazer a marcação de {{title}}",
+    "codeLabel": "Código escaneado ou link do item",
+    "codePlaceholder": "Cole ou digite um código de etiqueta e pressione Enter",
+    "addCode": "Adicionar",
+    "scanFailed": "Esse código não é uma etiqueta de item válida ou o item não existe.",
+    "close": "Fechar auditoria",
+    "unassignMissing": "Remover também o local dos faltantes",
+    "apply": "Aplicar correções",
+    "applied": "Correções aplicadas: {{moved}} itens sobrando movidos para cá, {{unassigned}} faltantes sem local.",
+    "alreadyApplied": "As correções desta auditoria já foram aplicadas."
   }
 }

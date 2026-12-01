@@ -42,6 +42,9 @@ class Settings(BaseSettings):
     IMAGE_MIRROR_ALLOW_PRIVATE: bool = False
     # Document attachments (invoice, manual, grading certificate) per item.
     ATTACHMENT_MAX_MB: int = 20
+    # Base URL encoded in QR labels (e.g. http://192.168.0.9:8085). When empty the
+    # URL of the incoming request is used. Labels always point to /l/<id> or /i/<id>.
+    PUBLIC_BASE_URL: str = ""
     SEARCH_SIMILARITY_THRESHOLD: float = 0.3
     # First-run admin. If ADMIN_PASSWORD is empty a random one is generated and
     # written to BACKUP_DIR/initial_admin_password.txt (mode 0600).
