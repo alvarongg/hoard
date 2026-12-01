@@ -265,6 +265,9 @@ class CollectionItemResponse(BaseModel):
         False, description="Acquired from a wishlist entry"
     )
     supplier_name: str | None = None
+    sub_category_id: StrUUID | None = Field(
+        None, description="Sub-category of the catalog item (selects the custom fields)"
+    )
     authenticity_notes: str | None = Field(None, description="Authenticity notes")
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")

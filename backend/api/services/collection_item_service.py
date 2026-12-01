@@ -190,6 +190,8 @@ class CollectionItemService:
             item.primary_image_path = primary.get(item.id)  # type: ignore[attr-defined]
             item.from_wishlist = item.id in acquired  # type: ignore[attr-defined]
             item.supplier_name = sup_names.get(item.supplier_id or "")  # type: ignore[attr-defined]
+            catalog = item.catalog_item.catalog if item.catalog_item else None
+            item.sub_category_id = catalog.sub_category_id if catalog else None  # type: ignore[attr-defined]
 
     # ------------------------------------------------------------------
     # Writes

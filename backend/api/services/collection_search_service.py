@@ -344,7 +344,6 @@ class CollectionSearchService:
                         for cid in sorted(members[r.id], key=lambda x: names.get(x, ""))
                     ],
                     "title": r.title_override or ci.title,
-                    "tags": list(r.tags or []),
                     "edition": r.variant_description or ci.version_name or ci.variation,
                     "catalog_id": c.id,
                     "catalog_name": c.name,
