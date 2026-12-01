@@ -21,6 +21,7 @@ from api.schemas.wishlist import (
     WishlistItemDetail,
     WishlistItemUpdate,
 )
+from api.services.audit_service import AuditService, snapshot
 from api.services.collection_item_service import CollectionItemService
 from api.services.trash_service import TrashService
 from core.dialect import supports_views
@@ -272,6 +273,7 @@ class WishlistService:
             ValidationError: If urgency is not one of the allowed values.
         """
         item = await self.get(wishlist_item_id)
+        before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
 
         if "urgency" in update_data and update_data["urgency"] is not None:
@@ -282,6 +284,9 @@ class WishlistService:
         for field, value in update_data.items():
             setattr(item, field, value)
 
+        AuditService(self._db).record_changes(
+            "wishlist_item", item.id, before, snapshot(item), item.catalog_item.title
+        )
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)

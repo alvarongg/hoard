@@ -16,6 +16,7 @@ from api.schemas.catalog import (
     CatalogItemUpdate,
     CatalogUpdate,
 )
+from api.services.audit_service import AuditService, snapshot
 from api.services.catalog_image_service import CatalogImageService, is_local_url
 from api.services.catalog_import_service import EDITED_FIELDS_KEY
 from api.services.catalog_search_service import invalidate_cache
@@ -185,6 +186,7 @@ class CatalogService:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_item(item_id)
+        before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
         old_cf = dict(item.custom_fields or {})
         edited = set(old_cf.get(EDITED_FIELDS_KEY) or [])
@@ -211,6 +213,9 @@ class CatalogService:
         if new_cf is not None or edited:
             item.custom_fields = final_cf
 
+        AuditService(self._db).record_changes(
+            "catalog_item", item.id, before, snapshot(item), item.title
+        )
         await self._db.commit()
         await self._db.refresh(item)
         invalidate_cache()

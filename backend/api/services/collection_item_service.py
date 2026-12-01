@@ -20,6 +20,7 @@ from api.models.image import ItemImage
 from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
+from api.services.audit_service import AuditService, snapshot
 from api.services.item_parts_service import ItemPartsService
 from api.services.trash_service import TrashService
 from core.exceptions import NotFoundError, ValidationError
@@ -228,6 +229,9 @@ class CollectionItemService:
         parts = ItemPartsService(self._db)
         rows = await parts.ensure_parts(item, data.parts)
         await parts._refresh_summary(item, rows)  # noqa: SLF001
+        AuditService(self._db).record_event(
+            "collection_item", item.id, "created", catalog_item.title
+        )
         await self._db.commit()
         return await self.get_by_id(item.id)
 
@@ -244,6 +248,7 @@ class CollectionItemService:
                 same ``related_items_group``.
         """
         item = await self.get_by_id(item_id)
+        before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
         purchase_source = update_data.pop("purchase_source", None)
         sync_authenticity(update_data)
@@ -261,6 +266,9 @@ class CollectionItemService:
 
         await self._db.flush()
         await ItemPartsService(self._db).refresh(item)
+        AuditService(self._db).record_changes(
+            "collection_item", item.id, before, snapshot(item), item.title_override
+        )
         await self._db.commit()
         return await self.get_by_id(item.id)
 

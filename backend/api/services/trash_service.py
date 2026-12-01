@@ -12,6 +12,7 @@ from api.models.app_setting import AppSetting
 from api.models.catalog import Catalog, CatalogItem
 from api.models.collection import CollectionItem
 from api.models.wishlist import WishlistItem
+from api.services.audit_service import AuditService
 from core.exceptions import NotFoundError, ValidationError
 from core.soft_delete import INCLUDE_DELETED
 
@@ -56,6 +57,9 @@ class TrashService:
             await self._guard_catalog_item(entity)  # type: ignore[arg-type]
             await self._bump_catalog_total(entity.catalog_id, -1)  # type: ignore[attr-defined]
         entity.deleted_at = utcnow()  # type: ignore[attr-defined]
+        AuditService(self._db).record_event(
+            entity_type, entity.id, "deleted", await self._label(entity_type, entity)  # type: ignore[attr-defined]
+        )
 
     async def _guard_catalog_item(self, item: CatalogItem) -> None:
         in_use = (
@@ -161,12 +165,16 @@ class TrashService:
             await self._bump_catalog_total(row.catalog_id, 1)  # type: ignore[attr-defined]
         label = await self._label(entity_type, row)
         row.deleted_at = None  # type: ignore[attr-defined]
+        AuditService(self._db).record_event(entity_type, entity_id, "restored", label)
         await self._db.commit()
         return TrashEntry(entity_type, entity_id, label, utcnow())
 
     async def purge(self, entity_type: str, entity_id: str) -> None:
         """Delete one trashed row for good."""
         row = await self._trashed(entity_type, entity_id)
+        AuditService(self._db).record_event(
+            entity_type, entity_id, "purged", await self._label(entity_type, row)
+        )
         await self._db.delete(row)
         await self._db.commit()
 

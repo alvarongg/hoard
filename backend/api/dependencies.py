@@ -6,6 +6,7 @@ from fastapi import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
+from api.services.audit_service import AuditService
 from api.services.backup_service import BackupService
 from api.services.catalog_image_service import CatalogImageService
 from api.services.catalog_import_service import CatalogImportService
@@ -277,3 +278,8 @@ def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService
 def get_trash_service(db: AsyncSession = Depends(get_db)) -> TrashService:
     """Provide a TrashService instance."""
     return TrashService(db)
+
+
+def get_audit_service(db: AsyncSession = Depends(get_db)) -> AuditService:
+    """Provide an AuditService instance."""
+    return AuditService(db)

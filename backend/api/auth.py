@@ -9,6 +9,7 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.user import ApiToken, User
+from core.audit_context import Actor, set_actor
 from core.config import get_settings
 from core.database import get_async_session
 from core.security import (
@@ -69,6 +70,7 @@ async def get_current_user(
 
     if user is None or not user.is_active:
         raise _unauthorized()
+    set_actor(Actor(user_id=user.id, username=user.username))
     return user
 
 

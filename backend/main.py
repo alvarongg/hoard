@@ -11,6 +11,7 @@ from fastapi.staticfiles import StaticFiles
 
 from api.auth import get_current_user, require_admin
 from api.routes.accessories import router as accessories_router
+from api.routes.audit import router as audit_router
 from api.routes.auth import public_router as auth_public_router
 from api.routes.auth import router as auth_router
 from api.routes.backups import router as backups_router
@@ -217,6 +218,7 @@ app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
 app.include_router(trash_router, prefix="/api", dependencies=_AUTH)
+app.include_router(audit_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")
