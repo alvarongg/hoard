@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 from decimal import Decimal
 
 from sqlalchemy import select
@@ -21,6 +22,16 @@ from core.exceptions import ValidationError
 
 MAX_FILE_SIZE = 10 * 1024 * 1024  # 10 MB
 SUPPORTED_VERSIONS = frozenset({"1.0"})
+
+
+def _parse_date(value: object) -> date | None:
+    """ISO date string -> date; anything else (missing/invalid) -> None."""
+    if not isinstance(value, str):
+        return None
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        return None
 
 
 class JsonImportService:
@@ -206,6 +217,11 @@ class JsonImportService:
                     condition=item.get("condition", "good"),
                     is_complete=item.get("is_complete", False),
                     purchase_price=Decimal(str(pp)) if pp is not None else None,
+                    serial_number=item.get("serial_number"),
+                    lot_number=item.get("lot_number"),
+                    region=item.get("region"),
+                    purchase_date=_parse_date(item.get("purchase_date")),
+                    warranty_expires_on=_parse_date(item.get("warranty_expires_on")),
                 )
                 actions.append({"op": "create_item", "obj": new_item})
                 changes.append(

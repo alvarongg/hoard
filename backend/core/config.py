@@ -40,6 +40,8 @@ class Settings(BaseSettings):
     IMAGE_MIRROR_EST_BYTES: int = 80_000
     # Allow private/loopback source hosts (tests / lab only; SSRF guard otherwise).
     IMAGE_MIRROR_ALLOW_PRIVATE: bool = False
+    # Document attachments (invoice, manual, grading certificate) per item.
+    ATTACHMENT_MAX_MB: int = 20
     SEARCH_SIMILARITY_THRESHOLD: float = 0.3
     # First-run admin. If ADMIN_PASSWORD is empty a random one is generated and
     # written to BACKUP_DIR/initial_admin_password.txt (mode 0600).

@@ -192,6 +192,15 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
     #: Denormalised parts summary ``{"code", "held": [...], "missing": [...]}``.
     parts_summary: Mapped[dict | None] = mapped_column(JSON, nullable=True)
 
+    # First-class identification fields (serial / lot / region of this copy).
+    serial_number: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    lot_number: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    #: Region of this copy (PAL, NTSC-U, NTSC-J...); falls back to the catalog's.
+    region: Mapped[str | None] = mapped_column(String(50), nullable=True)
+
+    # Warranty (``purchase_date`` is the start; this is the expiry).
+    warranty_expires_on: Mapped[str | None] = mapped_column(Date, nullable=True)
+
     # Custom / tags / sale
     custom_fields: Mapped[dict] = mapped_column(JSON, nullable=False, default=dict)
     tags: Mapped[list | None] = mapped_column(StringArray, nullable=True)

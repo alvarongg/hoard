@@ -7,7 +7,6 @@ from pathlib import Path
 
 from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
 
 from api.auth import get_current_user, require_admin
 from api.routes.accessories import router as accessories_router
@@ -46,10 +45,12 @@ from api.routes.export import router as export_router
 from api.routes.fx import router as fx_router
 from api.routes.images import images_router, item_images_router
 from api.routes.import_data import router as import_router
+from api.routes.item_attachments import attachments_router, item_attachments_router
 from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.item_relations import relations_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
@@ -78,6 +79,7 @@ from core.exceptions import (
     ToolUnavailableError,
     ValidationError,
 )
+from core.static import PublicUploadFiles
 
 settings = get_settings()
 
@@ -215,6 +217,9 @@ app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_attachments_router, prefix="/api", dependencies=_AUTH)
+app.include_router(attachments_router, prefix="/api", dependencies=_AUTH)
+app.include_router(relations_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")
@@ -226,4 +231,4 @@ async def health() -> dict[str, str]:
 # Serve uploaded images via StaticFiles (Nginx handles this in production)
 _upload_path = Path(settings.UPLOAD_DIR)
 if _upload_path.is_dir():
-    app.mount("/uploads", StaticFiles(directory=str(_upload_path)), name="uploads")
+    app.mount("/uploads", PublicUploadFiles(directory=str(_upload_path)), name="uploads")

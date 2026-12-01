@@ -25,6 +25,11 @@ class CollectionItemExport(BaseModel):
     condition: str
     is_complete: bool
     purchase_price: str | None = None
+    serial_number: str | None = None
+    lot_number: str | None = None
+    region: str | None = None
+    purchase_date: str | None = None
+    warranty_expires_on: str | None = None
     components: list[dict[str, Any]] = Field(default_factory=list)
 
 
