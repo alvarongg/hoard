@@ -142,6 +142,9 @@ class CollectionResponse(CollectionBase):
     sub_category_ids: list[str] = Field(
         default_factory=list, description="Sub-categories linked to the collection"
     )
+    main_category_id: str | None = Field(
+        None, description="Category shared by the collection's sub-categories"
+    )
     auto_assigned_catalog_ids: list[str] = Field(
         default_factory=list,
         description="Catalogs linked automatically by the last create/update",

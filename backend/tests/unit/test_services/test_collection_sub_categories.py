@@ -80,6 +80,10 @@ class TestCreate:
         }
         assert collection.restricted_to_sub_category_id == collection.sub_categories[0].id
 
+    async def test_create_exposes_shared_main_category_id(self, service, world):
+        collection = await service.create(_create(world, "famicom", "fds"))
+        assert collection.main_category_id == str(world["subs"]["famicom"].main_category_id)
+
     async def test_create_with_legacy_single_id_still_works(self, service, world):
         data = CollectionCreate(
             name="Legacy",

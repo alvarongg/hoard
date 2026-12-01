@@ -88,6 +88,13 @@ class Collection(UUIDMixin, TimestampMixin, Base):
         """Ids of every sub-category linked to the collection."""
         return [str(sub.id) for sub in self.sub_categories]
 
+    @property
+    def main_category_id(self) -> str | None:
+        """Category shared by the sub-categories (None when there are none)."""
+        if not self.sub_categories:
+            return None
+        return str(self.sub_categories[0].main_category_id)
+
     def __repr__(self) -> str:
         return f"<Collection(id={self.id!r}, name={self.name!r})>"
 
