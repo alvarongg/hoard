@@ -207,3 +207,21 @@ class TestBackfill:
                 )
             ).scalar_one()
         assert (updated, again, value) == (1, 0, "4902370500085")
+
+
+class TestAutoAssociation:
+    async def test_proposed_item_links_its_catalog_to_the_collection(
+        self, client: AsyncClient
+    ) -> None:
+        collection_id, catalog_id, item_id = await _seed()
+        resp = await client.post(
+            f"/api/collections/{collection_id}/items/quick",
+            json={
+                "catalog_id": catalog_id, "title": "Super Mario Bros",
+                "catalog_item_id": item_id,
+                "collection_item": {"catalog_item_id": "x", "condition": "good"},
+            },
+        )
+        assert resp.status_code == 201
+        linked = await client.get(f"/api/collections/{collection_id}/catalogs")
+        assert [c["id"] for c in linked.json()] == [catalog_id]

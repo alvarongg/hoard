@@ -39,6 +39,7 @@ import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
 import { LoginPage } from "./pages/LoginPage";
+import { ScanPage } from "./pages/ScanPage";
 import { RequireAuth } from "./components/auth/RequireAuth";
 import { AuthProvider } from "./hooks/useAuth";
 import { FxProvider } from "./hooks/useFx";
@@ -99,6 +100,7 @@ export const appRoutes: RouteObject[] = [
       { path: "settings/catalog-import", element: <CatalogImportPage /> },
       { path: "settings/backups", element: <BackupsPage /> },
       { path: "settings/:tab", element: <SettingsPage /> },
+      { path: "scan", element: <ScanPage /> },
     ],
   },
     ],

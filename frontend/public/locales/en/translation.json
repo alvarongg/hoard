@@ -54,7 +54,8 @@
     "backups": "Backups",
     "settings": "Settings",
     "pending": "Pending",
-    "myItems": "My items"
+    "myItems": "My items",
+    "scan": "Scan"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -1542,5 +1543,70 @@
     "backupReady": "Backup downloaded: {{file}}. Keep it before continuing.",
     "backupAgain": "Download again",
     "backupFirst": "The delete button is enabled once you download the backup."
+  },
+  "scanner": {
+    "pageTitle": "Scan and capture",
+    "pageHelp": "Add items with the camera: barcode, cover text or batch photos.",
+    "collection": "Collection",
+    "collectionPlaceholder": "Choose a collection",
+    "pickCollection": "Choose a collection to start.",
+    "modes": "Mode",
+    "mode": {
+      "barcode": "Barcode",
+      "ocr": "Cover photo (OCR)",
+      "batch": "Batch capture"
+    },
+    "open": "Open scanner",
+    "title": "Scan code",
+    "preview": "Camera preview",
+    "aim": "Point the camera at the barcode or QR code.",
+    "manualOnly": "Type the code by hand.",
+    "manualLabel": "Manual code (EAN/UPC/ISBN)",
+    "manualUse": "Use code",
+    "torchOn": "Turn flashlight on",
+    "torchOff": "Turn flashlight off",
+    "secureContextHint": "The camera only works over HTTPS or localhost. Serve HOARD behind nginx with TLS or use manual entry.",
+    "error": {
+      "insecure": "The camera needs a secure connection (HTTPS or localhost).",
+      "unsupported": "This browser cannot use the camera.",
+      "denied": "Camera permission denied. Enable it in the browser.",
+      "notFound": "No camera found.",
+      "unknown": "Could not open the camera."
+    },
+    "invalidCode": "The code “{{code}}” is not valid.",
+    "scanned": "Code read: {{code}}",
+    "lookupError": "Could not query the catalog.",
+    "ocrQuery": "Text read: {{query}}",
+    "added": "Added: {{title}}",
+    "matches": "Matches in your catalog",
+    "noMatches": "No local matches. You can create the item below.",
+    "owned": "You own {{count}}",
+    "add": "Add",
+    "addMatch": "Add {{title}}",
+    "condition": "Condition",
+    "newItem": "New item",
+    "titleLabel": "Title",
+    "catalog": "Catalog",
+    "catalogPlaceholder": "Choose a catalog",
+    "noCatalogs": "This collection has no linked catalogs.",
+    "createAndAdd": "Create and add",
+    "addError": "Could not add the item.",
+    "ocrUnavailable": "Local OCR is not installed (files missing in /ocr). See the user guide.",
+    "ocrRead": "Read text",
+    "ocrEmpty": "No text detected. Try more light.",
+    "ocrError": "Text reading failed."
+  },
+  "capture": {
+    "shoot": "Take photo",
+    "taken": "{{count}} photos queued",
+    "assigned": "Photo assigned.",
+    "assignError": "Could not upload the photo.",
+    "queue": "Queued photos ({{count}})",
+    "empty": "No photos queued.",
+    "photoAlt": "Photo {{number}}",
+    "assignTo": "Assign to item",
+    "pickItem": "Choose an item",
+    "assign": "Assign",
+    "discard": "Discard"
   }
 }

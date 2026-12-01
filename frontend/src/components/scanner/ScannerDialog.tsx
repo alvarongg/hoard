@@ -3,7 +3,6 @@ import { useTranslation } from "react-i18next";
 
 import { createBarcodeReader, type BarcodeReader } from "../../lib/barcodeReader";
 import {
-  CameraError,
   openCamera,
   setTorch,
   stopStream,
@@ -15,6 +14,18 @@ import { Input } from "../ui/Input";
 import { Modal } from "../ui/Modal";
 
 const SCAN_INTERVAL_MS = 250;
+const CAMERA_ERROR_KINDS: CameraErrorKind[] = [
+  "insecure",
+  "unsupported",
+  "denied",
+  "notFound",
+  "unknown",
+];
+
+function errorKind(caught: unknown): CameraErrorKind {
+  const kind = (caught as { kind?: CameraErrorKind } | null)?.kind;
+  return kind && CAMERA_ERROR_KINDS.includes(kind) ? kind : "unknown";
+}
 
 interface ScannerViewProps {
   /** Called once with the raw text of the first code read (or typed). */
@@ -71,7 +82,7 @@ export function ScannerView({ onScan }: ScannerViewProps) {
         }, SCAN_INTERVAL_MS);
       } catch (caught) {
         if (!cancelled) {
-          setError(caught instanceof CameraError ? caught.kind : "unknown");
+          setError(errorKind(caught));
         }
       }
     }

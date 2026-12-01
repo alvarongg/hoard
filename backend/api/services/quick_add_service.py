@@ -168,7 +168,10 @@ class QuickAddService:
         link = await self._db.get(
             CollectionCatalog, (collection_id, data.catalog_id)
         )
-        if link is None:
+        if link is None and data.catalog_item_id is not None:
+            # A catalog item proposed by /lookup: link its catalog on the fly.
+            self._db.add(CollectionCatalog(collection_id=collection_id, catalog_id=catalog.id))
+        elif link is None:
             raise ValidationError(
                 "El catálogo no está asociado a la colección; "
                 "asocialo o creá uno rápido primero"

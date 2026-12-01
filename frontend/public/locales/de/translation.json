@@ -54,7 +54,8 @@
     "backups": "Sicherungen",
     "settings": "Einstellungen",
     "pending": "Ausstehend",
-    "myItems": "Meine Objekte"
+    "myItems": "Meine Objekte",
+    "scan": "Scannen"
   },
   "home": {
     "welcome": "Willkommen bei H.O.A.R.D.",
@@ -1542,5 +1543,70 @@
     "backupReady": "Backup heruntergeladen: {{file}}. Bewahre es auf, bevor du fortfährst.",
     "backupAgain": "Erneut herunterladen",
     "backupFirst": "Der Löschen-Button wird aktiv, sobald du das Backup heruntergeladen hast."
+  },
+  "scanner": {
+    "pageTitle": "Scannen und erfassen",
+    "pageHelp": "Objekte per Kamera hinzufügen: Barcode, Covertext oder Serienfotos.",
+    "collection": "Sammlung",
+    "collectionPlaceholder": "Sammlung wählen",
+    "pickCollection": "Wähle zuerst eine Sammlung.",
+    "modes": "Modus",
+    "mode": {
+      "barcode": "Barcode",
+      "ocr": "Coverfoto (OCR)",
+      "batch": "Serienaufnahme"
+    },
+    "open": "Scanner öffnen",
+    "title": "Code scannen",
+    "preview": "Kameravorschau",
+    "aim": "Richte die Kamera auf den Barcode oder QR-Code.",
+    "manualOnly": "Gib den Code von Hand ein.",
+    "manualLabel": "Code manuell (EAN/UPC/ISBN)",
+    "manualUse": "Code verwenden",
+    "torchOn": "Taschenlampe an",
+    "torchOff": "Taschenlampe aus",
+    "secureContextHint": "Die Kamera funktioniert nur über HTTPS oder localhost. Betreibe HOARD hinter nginx mit TLS oder nutze die manuelle Eingabe.",
+    "error": {
+      "insecure": "Die Kamera benötigt eine sichere Verbindung (HTTPS oder localhost).",
+      "unsupported": "Dieser Browser kann die Kamera nicht verwenden.",
+      "denied": "Kamerazugriff verweigert. Aktiviere ihn im Browser.",
+      "notFound": "Keine Kamera gefunden.",
+      "unknown": "Die Kamera konnte nicht geöffnet werden."
+    },
+    "invalidCode": "Der Code „{{code}}“ ist ungültig.",
+    "scanned": "Code gelesen: {{code}}",
+    "lookupError": "Katalog konnte nicht abgefragt werden.",
+    "ocrQuery": "Gelesener Text: {{query}}",
+    "added": "Hinzugefügt: {{title}}",
+    "matches": "Treffer in deinem Katalog",
+    "noMatches": "Keine lokalen Treffer. Du kannst das Objekt unten anlegen.",
+    "owned": "Du besitzt {{count}}",
+    "add": "Hinzufügen",
+    "addMatch": "{{title}} hinzufügen",
+    "condition": "Zustand",
+    "newItem": "Neues Objekt",
+    "titleLabel": "Titel",
+    "catalog": "Katalog",
+    "catalogPlaceholder": "Katalog wählen",
+    "noCatalogs": "Diese Sammlung hat keine verknüpften Kataloge.",
+    "createAndAdd": "Anlegen und hinzufügen",
+    "addError": "Objekt konnte nicht hinzugefügt werden.",
+    "ocrUnavailable": "Lokale OCR ist nicht installiert (Dateien in /ocr fehlen). Siehe Benutzerhandbuch.",
+    "ocrRead": "Text lesen",
+    "ocrEmpty": "Kein Text erkannt. Mehr Licht versuchen.",
+    "ocrError": "Textlesen fehlgeschlagen."
+  },
+  "capture": {
+    "shoot": "Foto aufnehmen",
+    "taken": "{{count}} Fotos in der Warteschlange",
+    "assigned": "Foto zugeordnet.",
+    "assignError": "Foto konnte nicht hochgeladen werden.",
+    "queue": "Fotos in der Warteschlange ({{count}})",
+    "empty": "Keine Fotos in der Warteschlange.",
+    "photoAlt": "Foto {{number}}",
+    "assignTo": "Objekt zuordnen",
+    "pickItem": "Objekt wählen",
+    "assign": "Zuordnen",
+    "discard": "Verwerfen"
   }
 }
