@@ -2,7 +2,7 @@
 
 from collections.abc import AsyncGenerator
 
-from fastapi import Depends
+from fastapi import Depends, Query
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
@@ -23,8 +23,10 @@ from api.services.collection_item_service import CollectionItemService
 from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
 from api.services.csv_import_service import CsvImportService
+from api.services.currency_adapter import CurrencyConverter
 from api.services.export_service import ExportService
 from api.services.image_service import ImageService
+from api.services.insurance_report_service import InsuranceReportService
 from api.services.item_component_service import ItemComponentService
 from api.services.item_parts_service import ItemPartsService
 from api.services.json_import_service import JsonImportService
@@ -35,6 +37,7 @@ from api.services.pending_service import PendingService
 from api.services.price_history_service import PriceHistoryService
 from api.services.pricecharting_service import PriceChartingService
 from api.services.quick_add_service import QuickAddService
+from api.services.roi_service import RoiService
 from api.services.search_service import SearchService
 from api.services.stats_service import StatsService
 from api.services.supplier_service import SupplierService
@@ -271,3 +274,28 @@ def get_item_parts_service(
 def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
     """Provide a PartTypeService instance."""
     return PartTypeService(db)
+
+
+def get_report_converter(
+    db: AsyncSession = Depends(get_db),
+    currency: str = Query("USD", pattern=r"^(USD|ARS)$"),
+) -> CurrencyConverter:
+    """Provide the FX adapter targeting the requested report currency."""
+    return CurrencyConverter(db, currency)
+
+
+def get_roi_service(
+    db: AsyncSession = Depends(get_db),
+    converter: CurrencyConverter = Depends(get_report_converter),
+) -> RoiService:
+    """Provide a RoiService instance."""
+    return RoiService(db, converter)
+
+
+def get_insurance_report_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+    converter: CurrencyConverter = Depends(get_report_converter),
+) -> InsuranceReportService:
+    """Provide an InsuranceReportService instance."""
+    return InsuranceReportService(db, settings.UPLOAD_DIR, converter)
