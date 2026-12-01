@@ -246,7 +246,11 @@ class Crawler:
                 plats = parse_brand(body.decode("utf-8", "ignore"))
                 bp.write_text(json.dumps({"brand": b, "platforms": plats}), encoding="utf-8")
                 self.log(f"brand {b}: {len(plats)} platforms")
-            for plat in plats:
+            from scripts.gen_catalog.consolevariations_build import PLATFORM_MAP
+
+            keep = [p for p in plats if p in PLATFORM_MAP]  # unmapped platforms are never built
+            self.log(f"brand {b}: crawling {len(keep)}/{len(plats)} mapped platforms")
+            for plat in keep:
                 slugs |= self._discover_platform(plat, b)
         return slugs
 
