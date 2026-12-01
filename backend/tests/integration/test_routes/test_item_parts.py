@@ -445,3 +445,22 @@ async def test_goals_badges_and_filters(client: AsyncClient) -> None:
     assert ids(r) == {incomplete["id"]}
     off = await client.put(f"/api/items/{incomplete['id']}", json={"to_complete": False})
     assert off.json()["to_complete"] is False
+
+
+async def test_catalog_search_limited_to_collection_catalogs(client: AsyncClient) -> None:
+    cid = await _collection(client, "Limited")
+    # no linked catalog and no restriction: everything is searchable
+    everything = (await client.get(
+        "/api/catalog-search/items", params={"collection_id": cid}
+    )).json()
+    assert everything["total"] == 6
+    tetris = await _catalog_item(client, "tetris", region="NA")
+    await _add(client, cid, tetris["id"])  # links the Game Boy catalog
+    scoped = (await client.get(
+        "/api/catalog-search/items", params={"collection_id": cid}
+    )).json()
+    assert scoped["total"] == 4 and {i["kind"] for i in scoped["items"]} == {"videogame"}
+    missing = await client.get(
+        "/api/catalog-search/items", params={"collection_id": "00000000-0000-0000-0000-0000000000aa"}
+    )
+    assert missing.status_code == 404

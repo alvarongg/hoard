@@ -3,9 +3,13 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends, Query
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import require_admin
-from api.dependencies import get_catalog_image_service, get_catalog_search_service
+from api.dependencies import get_catalog_image_service, get_catalog_search_service, get_db
+from api.models.catalog import Catalog
+from api.models.collection import Collection, CollectionCatalog
 from api.services.catalog_image_service import CatalogImageService, mirror_runner
 from api.services.catalog_search_service import (
     DEFAULT_FACETS,
@@ -16,6 +20,7 @@ from api.services.catalog_search_service import (
 )
 from core.config import get_settings
 from core.database import async_session_factory
+from core.exceptions import NotFoundError
 
 router = APIRouter(prefix="/catalog-search", tags=["catalog-search"])
 images_router = APIRouter(
@@ -27,10 +32,44 @@ images_router = APIRouter(
 _ALL_FACETS = (*FACETS, "year", "unlicensed")
 
 
+async def _collection_catalog_ids(db: AsyncSession, collection_id: str) -> tuple[str, ...]:
+    """Catalogs a collection draws from; falls back to its sub-category's catalogs."""
+    linked = tuple(
+        (
+            await db.execute(
+                select(CollectionCatalog.catalog_id).where(
+                    CollectionCatalog.collection_id == collection_id
+                )
+            )
+        ).scalars()
+    )
+    if linked:
+        return linked
+    collection = await db.get(Collection, collection_id)
+    if collection is None:
+        raise NotFoundError(f"Collection '{collection_id}' not found")
+    if collection.restricted_to_sub_category_id:
+        return tuple(
+            (
+                await db.execute(
+                    select(Catalog.id).where(
+                        Catalog.sub_category_id == collection.restricted_to_sub_category_id
+                    )
+                )
+            ).scalars()
+        )
+    return ()
+
+
 @router.get("/items")
 async def search_items(
     q: str = Query("", max_length=200),
     catalog_id: str | None = None,
+    collection_id: str | None = Query(
+        None,
+        description="Only catalogs linked to this collection (or, when it has none, "
+        "those of its restricted sub-category)",
+    ),
     kind: list[str] = Query(default_factory=list),
     brand: list[str] = Query(default_factory=list),
     region: list[str] = Query(default_factory=list),
@@ -54,12 +93,15 @@ async def search_items(
     ),
     with_facets: bool = True,
     service: CatalogSearchService = Depends(get_catalog_search_service),
+    db: AsyncSession = Depends(get_db),
 ) -> dict:
     """Search items across all catalogs (or one, with ``catalog_id``)."""
+    catalog_ids = await _collection_catalog_ids(db, collection_id) if collection_id else ()
     wanted = tuple(f for f in (facets or "").split(",") if f in _ALL_FACETS)
     params = SearchParams(
         q=q.strip(),
         catalog_id=catalog_id,
+        catalog_ids=catalog_ids,
         year_min=year_min,
         year_max=year_max,
         unlicensed=unlicensed,

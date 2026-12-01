@@ -56,6 +56,8 @@ DEFAULT_FACETS = ("kind", "brand", "region", "country")
 class SearchParams:
     q: str = ""
     catalog_id: str | None = None
+    #: Restrict to any of these catalogs (e.g. those linked to a collection).
+    catalog_ids: tuple[str, ...] = ()
     year_min: int | None = None
     year_max: int | None = None
     unlicensed: bool | None = None
@@ -67,7 +69,8 @@ class SearchParams:
 
     def cache_key(self) -> tuple:
         return (
-            self.q, self.catalog_id, self.year_min, self.year_max, self.unlicensed,
+            self.q, self.catalog_id, self.catalog_ids, self.year_min, self.year_max,
+            self.unlicensed,
             tuple(sorted((k, tuple(sorted(v))) for k, v in self.filters.items() if v)),
             tuple(sorted(self.facets)),
         )
@@ -110,6 +113,8 @@ def build_conditions(p: SearchParams, exclude: set[str] | None = None) -> list:
     conds: list = []
     if p.catalog_id:
         conds.append(CatalogItem.catalog_id == p.catalog_id)
+    if p.catalog_ids:
+        conds.append(CatalogItem.catalog_id.in_(p.catalog_ids))
     for token in p.q.split()[:6]:
         conds.append(CatalogItem.title.ilike(f"%{_like_escape(token)}%", escape="\\"))
     for name, values in p.filters.items():
