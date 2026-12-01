@@ -184,3 +184,47 @@ class TestImportType:
     def test_unknown_or_missing_type_uses_fallback(self) -> None:
         assert importable_collection_type("weird", fallback="mixed", has_restriction=False) == "mixed"
         assert importable_collection_type(None, fallback="mixed", has_restriction=False) == "mixed"
+
+
+class TestQuickAddOnSingleCategory:
+    async def test_quick_catalog_is_filed_under_the_collection_sub_category(
+        self, db_session: AsyncSession, subs: dict[str, SubCategory]
+    ) -> None:
+        from api.schemas.quick_add import CatalogQuickAdd
+        from api.services.quick_add_service import QuickAddService
+
+        collection = await CollectionService(db_session).create(
+            _create(sub_category_ids=[str(subs["nes"].id)])
+        )
+        catalog = await QuickAddService(db_session).quick_add_catalog(
+            collection.id, CatalogQuickAdd(name="Mis rarezas", tematica="Rarezas")
+        )
+        assert str(catalog.sub_category_id) == str(subs["nes"].id)
+
+    async def test_quick_item_from_foreign_catalog_raises_validation_error(
+        self, db_session: AsyncSession, subs: dict[str, SubCategory]
+    ) -> None:
+        from api.models.collection import CollectionCatalog
+        from api.schemas.collection_item import CollectionItemCreate
+        from api.schemas.quick_add import CatalogItemQuickAdd
+        from api.services.quick_add_service import QuickAddService
+
+        collection = await CollectionService(db_session).create(
+            _create(sub_category_ids=[str(subs["nes"].id)])
+        )
+        stray = Catalog(sub_category_id=subs["snes"].id, name="SNES")
+        db_session.add(stray)
+        await db_session.flush()
+        db_session.add(CollectionCatalog(collection_id=collection.id, catalog_id=stray.id))
+        await db_session.commit()
+        with pytest.raises(ValidationError, match="sub-categoría"):
+            await QuickAddService(db_session).quick_add_catalog_item_and_collection_item(
+                collection.id,
+                CatalogItemQuickAdd(
+                    catalog_id=stray.id,
+                    title="X",
+                    collection_item=CollectionItemCreate(
+                        catalog_item_id="ignored", condition="good"
+                    ),
+                ),
+            )

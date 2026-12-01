@@ -72,6 +72,20 @@ class QuickAddService:
     # Catalog
     # ------------------------------------------------------------------
 
+    async def _quick_catalog_sub_category(
+        self, collection: Collection, tematica: str
+    ) -> SubCategory:
+        """A single_category collection files the catalog under its own sub-category.
+
+        Otherwise the new catalog would sit in a generic sub-category whose items
+        the collection rejects (422) when the collector tries to add them.
+        """
+        if collection.collection_type == "single_category":
+            sub = await self._db.get(SubCategory, collection.restricted_to_sub_category_id)
+            if sub is not None:
+                return sub
+        return await self._resolve_quick_sub_category(tematica)
+
     async def _resolve_quick_sub_category(self, tematica: str) -> SubCategory:
         """Find or create a sub-category for the given theme."""
         main = (
@@ -113,7 +127,7 @@ class QuickAddService:
         if collection is None:
             raise NotFoundError(f"Collection '{collection_id}' not found")
 
-        sub = await self._resolve_quick_sub_category(data.tematica)
+        sub = await self._quick_catalog_sub_category(collection, data.tematica)
         # Enforce catalog name uniqueness within the sub-category.
         existing = (
             await self._db.execute(
@@ -177,13 +191,20 @@ class QuickAddService:
                 "asocialo o creá uno rápido primero"
             )
 
-        catalog_item = await self._resolve_catalog_item(catalog, data)
-
         from api.models.collection import CollectionItemMembership
         from api.services.collection_item_service import (
             CollectionItemService,
             sync_authenticity,
         )
+        from api.services.collection_sub_category_service import allowed_sub_category_ids
+
+        if collection.collection_type == "single_category" and str(
+            catalog.sub_category_id
+        ) not in allowed_sub_category_ids(collection):
+            raise ValidationError(
+                "El item no pertenece a la sub-categoría de esta colección"
+            )
+        catalog_item = await self._resolve_catalog_item(catalog, data)
         from api.services.item_parts_service import ItemPartsService
 
         src = data.collection_item
