@@ -55,6 +55,13 @@ CONSOLE_COMPONENTS = [
     {"key": "accessories", "name_es": "Accesorios", "name_en": "Accessories", "role": "accessory", "default": False},
 ]
 
+ACCESSORY_COMPONENTS = [
+    {"key": "accessory", "name_es": "Accesorio", "name_en": "Accessory", "role": "primary", "default": True},
+    {"key": "box", "name_es": "Caja", "name_en": "Box", "role": "packaging", "default": True},
+    {"key": "manual", "name_es": "Manual", "name_en": "Manual", "role": "documentation", "default": True},
+    {"key": "inserts", "name_es": "Insertos", "name_en": "Inserts", "role": "insert", "default": True},
+]
+
 # id -> config. ``articles``: English Wikipedia titles scanned for tables, lists
 # and model codes. ``code_re``: model-number pattern of the platform.
 PLATFORMS: dict[str, dict] = {
@@ -229,6 +236,14 @@ def _norm(s: str | None) -> str:
         return ""
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def _norm_words(s: str | None) -> str:
+    """Lowercase ASCII with every non-alphanumeric run turned into one space."""
+    if not s:
+        return ""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
 def code_region(code: str | None, cfg: dict) -> str | None:
@@ -552,14 +567,17 @@ def attach_images(pid: str, items: list[dict], offline: bool = False) -> int:
 # ---------------------------------------------------------------------- output
 
 
-def finalize(pid: str, cfg: dict, items: list[dict]) -> dict:
+def finalize(pid: str, cfg: dict, items: list[dict], *, kind: str = "console", cv: bool = False,
+             version: str | None = None) -> dict:
+    """Build the catalog envelope. ``kind`` console -> ``hw-<id>``, accessory -> ``acc-<id>``."""
+    prefix = "hw" if kind == "console" else "acc"
     out_items, used = [], set()
     for it in sorted(items, key=lambda i: (i["_group"], i["title"])):
         group = it.pop("_group")
         cf = it["custom_fields"]
         parts = (_norm(group), _norm(cf.get("model_number")), _norm(it.get("region")),
                  _norm(cf.get("color")), _norm(cf.get("edition")), _norm(cf.get("bundle")))
-        base = f"hw:{pid}:" + "-".join(x for x in parts if x)
+        base = it.get("_external_id") or f"{prefix}:{pid}:" + "-".join(x for x in parts if x)
         ext, n = base, 1
         while ext in used:
             n += 1
@@ -572,38 +590,53 @@ def finalize(pid: str, cfg: dict, items: list[dict]) -> dict:
             "manufacturer": it["manufacturer"], "brand": it["brand"],
             "release_date": it.get("release_date"), "release_year": it.get("release_year"),
             "variation": it.get("variation"), "variation_details": it.get("variation_details"),
-            "related_items_group": str(uuid.uuid5(_NS, f"hw:{pid}:{group}")),
+            "related_items_group": str(uuid.uuid5(_NS, f"{prefix}:{pid}:{group}")),
             "cover_image_url": it.get("cover_image_url"),
             "images": it.get("images", []),
             "custom_fields": cf,
         }
+        for k in ("rarity", "production_run", "is_prototype", "is_limited_edition", "is_promotional"):
+            if it.get(k) not in (None, False):
+                row[k] = it[k]
         out_items.append(row)
+    hw = kind == "console"
     catalog = {
-        "id": f"hw-{pid}", "system": f"hw-{pid}", "name": f"{cfg['name']} (hardware)",
-        "version": CATALOG_VERSION,
-        "description": f"Consolas y variantes de {cfg['name']}: modelos, regiones, colores y ediciones especiales",
-        "kind": "console", "brand": cfg["brand"], "platform": cfg["name"], "media": None,
-        "components": CONSOLE_COMPONENTS,
-        "source_type": "wikipedia+curated",
-        "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-        "source_url": "https://en.wikipedia.org/",
+        "id": f"{prefix}-{pid}", "system": f"{prefix}-{pid}",
+        "name": f"{cfg['name']} ({'hardware' if hw else 'accesorios'})",
+        "version": version or CATALOG_VERSION,
+        "description": (f"Consolas y variantes de {cfg['name']}: modelos, regiones, colores y ediciones especiales"
+                        if hw else f"Mandos y accesorios de {cfg['name']}: variantes, regiones y ediciones"),
+        "kind": kind, "brand": cfg["brand"], "platform": cfg["name"], "media": None,
+        "components": CONSOLE_COMPONENTS if hw else ACCESSORY_COMPONENTS,
+        "source_type": "consolevariations+wikipedia+curated" if cv else "wikipedia+curated",
+        "source_name": ("consolevariations.com (autorizado) + Wikipedia (en) + curated; images: "
+                        "consolevariations.com / Wikimedia Commons") if cv
+        else "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+        "source_url": "https://consolevariations.com/" if cv else "https://en.wikipedia.org/",
         "target_sub_category": {"category": "Videojuegos", "sub_category": cfg["sub"]},
     }
+    if cv:
+        catalog["attribution"] = "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha."
     return {"schema_version": SCHEMA_VERSION, "entity_type": "catalog", "catalog": catalog, "items": out_items}
 
 
-def build_platform(pid: str, *, images: bool = True, offline: bool = False) -> tuple[dict, dict]:
+def collect_items(pid: str, *, images: bool = True, offline: bool = False) -> tuple[list[dict], dict]:
+    """Curated + Wikipedia items (pre-finalize) and stats for one platform."""
     cfg = PLATFORMS[pid]
     cur = curated_items(pid, cfg, load_curated(pid))
     arts = fetch_articles(cfg, offline)
     wi = wiki_items(pid, cfg, wiki_records(pid, cfg, arts))
     items, verified = merge_items(cur, wi)
     n_img = attach_images(pid, items, offline) if images else 0
-    doc = finalize(pid, cfg, items)
-    stats = {"items": len(doc["items"]), "curated": len(cur),
-             "wikipedia": len(items) - len(cur), "verified": verified, "with_image": n_img,
-             "articles": sorted(arts)}
-    return doc, stats
+    stats = {"curated": len(cur), "wikipedia": len(items) - len(cur), "verified": verified,
+             "with_image": n_img, "articles": sorted(arts)}
+    return items, stats
+
+
+def build_platform(pid: str, *, images: bool = True, offline: bool = False) -> tuple[dict, dict]:
+    items, stats = collect_items(pid, images=images, offline=offline)
+    doc = finalize(pid, PLATFORMS[pid], items)
+    return doc, {"items": len(doc["items"]), **stats}
 
 
 def main() -> None:
