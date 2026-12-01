@@ -122,7 +122,8 @@ backup `pre-wipe` generado en el momento y descargado por el admin antes de borr
 
 - **Qué incluye**: un `.tar.gz` por backup (`hoard-backup-<fecha>-<id>.tar.gz`) con `database.dump` (`pg_dump -Fc`), `manifest.json` (con checksums) y `config.json` (solo `schema_version`; nunca `SECRET_KEY` ni `DATABASE_URL`). **No incluye las fotos** del volumen `uploads` ni el `.env`: copialos aparte.
 - **Programación**: Configuración → Datos → Backups. Frecuencia diaria, semanal (defecto) o mensual; retención de 1 a 365 (defecto 7); la retención solo se aplica si el backup nuevo salió bien.
-- **Restaurar**: botón Restaurar (verifica estructura y checksum antes). Hacelo con la app sin uso.
+- **Dónde quedan**: en el volumen Docker persistente `backups` montado en `/app/backups` (sobrevive a rebuilds). Si tu `docker-compose.yml` local es anterior, agregá `- backups:/app/backups` al servicio `backend` y `backups:` en `volumes:`.
+- **Restaurar**: botón Restaurar (verifica estructura y checksum antes). Hacelo con la app sin uso. El cliente de la imagen (pg 17) es más nuevo que el servidor (Postgres 14): el único error que se tolera es `SET transaction_timeout`, que el servidor 14 no conoce y no afecta los datos; cualquier otro error de `pg_restore` devuelve 500 con el detalle.
 - **Backup manual de la base** (útil antes de un deploy): `docker exec hoard_db pg_dump -U hoard hoard > backups/pre-<cambio>-$(date +%Y%m%d-%H%M%S).sql`.
 - Requiere `pg_dump` en la imagen del backend (el `Dockerfile` instala `postgresql-client`).
 
