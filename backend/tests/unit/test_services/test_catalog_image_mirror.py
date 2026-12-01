@@ -345,3 +345,138 @@ async def test_manual_upload_is_stored_and_counted(factory, tmp_path: Path) -> N
 def test_settings_defaults() -> None:
     s = get_settings()
     assert s.IMAGE_MIRROR_ALLOW_PRIVATE is False
+
+
+# -- R1: rate limits, reasons, automatic retries --------------------------
+
+
+async def test_429_is_retried_later_not_failed_and_honours_retry_after(
+    factory, tmp_path: Path
+) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    calls = {"n": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        return httpx.Response(429, headers={"Retry-After": "900"})
+
+    runner = await _run(factory, tmp_path, handler)
+    assert calls["n"] == 1  # rate limited: not hammered inside the same run
+    assert runner.state["failed"] == 0 and runner.state["retry_later"] == 1
+    async with factory() as s:
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        assert row.status == "pending" and row.error_kind == "rate_limited"
+        assert row.retry_at is not None
+        waited = (row.retry_at - cis.datetime.now(cis.UTC).replace(tzinfo=None)).total_seconds()
+        assert 800 < waited <= 905  # Retry-After wins over the 120 s base backoff
+        stats = await CatalogImageService(s, str(tmp_path)).stats()
+        assert stats["retrying"] == 1 and stats["reasons"]["pending"]["rate_limited"] == 1
+        assert await CatalogImageService(s, str(tmp_path)).has_due_pending() is False
+        # once the wait is over it is due again and succeeds
+        row.retry_at = cis.datetime.now(cis.UTC).replace(tzinfo=None) - cis.timedelta(seconds=1)
+        await s.commit()
+        assert await CatalogImageService(s, str(tmp_path)).has_due_pending() is True
+    runner = await _run(
+        factory, tmp_path, lambda r: httpx.Response(200, content=png_bytes())
+    )
+    assert runner.state["succeeded"] == 1
+
+
+async def test_transient_gives_up_after_max_retries(factory, tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setenv("IMAGE_MIRROR_RETRY_MAX", "2")
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    handler = lambda r: httpx.Response(429)  # noqa: E731
+    await _run(factory, tmp_path, handler)
+    async with factory() as s:
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        row.retry_at = None
+        await s.commit()
+    await _run(factory, tmp_path, handler)
+    async with factory() as s:
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        assert row.status == "failed" and row.error_kind == "rate_limited"
+
+
+async def test_old_429_failures_are_requeued(factory, tmp_path: Path) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    async with factory() as s:
+        await CatalogImageService(s, str(tmp_path)).enqueue()
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        row.status, row.error = "failed", "_TransientError: HTTP 429"
+        await s.commit()
+        assert await CatalogImageService(s, str(tmp_path)).requeue_transient_failures() == 1
+        await s.refresh(row)
+        assert row.status == "pending"
+
+
+@pytest.mark.parametrize(
+    ("body", "kind"),
+    [
+        (b"<!DOCTYPE html><html><body>nope</body></html>", "html"),
+        (b"version https://git-lfs.github.com/spec/v1\noid sha256:abc\nsize 1\n", "lfs_pointer"),
+        (b"../Named_Boxarts/Foo.txt", "symlink"),
+        (b"not an image at all, but long enough " * 40, "not_image"),
+    ],
+)
+async def test_invalid_bodies_get_a_clear_reason(factory, tmp_path: Path, body, kind) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    await _run(factory, tmp_path, lambda r: httpx.Response(200, content=body))
+    async with factory() as s:
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        assert row.status == "failed" and row.error_kind == kind and row.error
+
+
+async def test_svg_is_skipped_not_failed(factory, tmp_path: Path) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    svg = b'<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"></svg>'
+    runner = await _run(factory, tmp_path, lambda r: httpx.Response(200, content=svg))
+    assert runner.state["failed"] == 0 and runner.state["missing"] == 1
+    async with factory() as s:
+        row = (await s.execute(select(CatalogImage))).scalars().one()
+        assert row.status == "missing" and row.error_kind == "svg"
+
+
+async def test_host_limiter_paces_and_pauses() -> None:
+    lim = cis.HostLimiter()
+    waits: list[float] = []
+
+    async def fake_sleep(s: float) -> None:
+        waits.append(s)
+
+    real = cis.asyncio.sleep
+    cis.asyncio.sleep = fake_sleep
+    try:
+        for _ in range(3):
+            await lim.acquire(4.0)
+        assert waits[0] == pytest.approx(0.25, abs=0.05)
+        assert waits[1] == pytest.approx(0.5, abs=0.05)
+        lim.penalize(30)
+        await lim.acquire(4.0)
+        assert waits[-1] > 29
+    finally:
+        cis.asyncio.sleep = real
+
+
+def test_retry_after_parsing_and_backoff() -> None:
+    assert cis.parse_retry_after("120") == 120
+    assert cis.parse_retry_after("999999") == cis.MAX_RETRY_AFTER
+    assert cis.parse_retry_after("garbage") is None
+    assert cis.parse_retry_after(None) is None
+    assert cis.backoff_seconds(1, 120) == 120
+    assert cis.backoff_seconds(3, 120) == 480
+    assert cis.backoff_seconds(30, 120) == cis.MAX_BACKOFF_SECONDS
+    assert cis.backoff_seconds(1, 120, retry_after=900) == 900
+
+
+async def test_new_urls_after_reimport_are_picked_up(factory, tmp_path: Path) -> None:
+    await _load(factory, items=[{"external_id": "x", "title": "X", "cover_image_url": URL}])
+    await _run(factory, tmp_path, lambda r: httpx.Response(200, content=png_bytes()))
+    new_url = "https://img.example.test/new.png"
+    await _load(
+        factory,
+        items=[{"external_id": "x", "title": "X", "cover_image_url": URL,
+                "images": [{"url": URL, "type": "box_front"},
+                           {"url": new_url, "type": "box_back"}]}],
+    )
+    async with factory() as s:
+        assert await CatalogImageService(s, str(tmp_path)).enqueue() == 1

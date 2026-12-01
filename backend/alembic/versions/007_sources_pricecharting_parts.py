@@ -42,6 +42,8 @@ def upgrade() -> None:
     _add("price_observations", sa.Column("extra_texts", json_t))
     _add("price_observations", sa.Column("extra_prices", json_t))
     _add("price_observations", sa.Column("resolved_url", sa.String(2000)))
+    _add("price_observations", sa.Column("structured_price_text", sa.String(200)))
+    _add("price_observations", sa.Column("picked_price_text", sa.String(200)))
     if not sa.inspect(op.get_bind()).has_table("part_types"):
         op.create_table(
             "part_types",
@@ -59,7 +61,9 @@ def upgrade() -> None:
 
 def downgrade() -> None:
     op.drop_table("part_types")
-    for col in ("resolved_url", "extra_prices", "extra_texts"):
+    for col in (
+        "picked_price_text", "structured_price_text", "resolved_url", "extra_prices", "extra_texts"
+    ):
         op.drop_column("price_observations", col)
     op.drop_column("price_watches", "source")
     for col in ("retry_at", "error_kind"):

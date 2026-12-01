@@ -12,7 +12,7 @@ from api.dependencies import (
     get_maintenance_service,
     get_ownership_service,
     get_pending_service,
-    get_price_lookup_service,
+    get_pricecharting_service,
     get_quick_add_service,
 )
 from api.schemas.catalog import CatalogResponse
@@ -23,7 +23,6 @@ from api.schemas.maintenance import (
     MaintenanceUpdate,
 )
 from api.schemas.pending import PendingResolve, PendingResponse
-from api.schemas.price_history import PriceHistoryResponse
 from api.schemas.quick_add import (
     CatalogItemQuickAdd,
     CatalogQuickAdd,
@@ -34,7 +33,7 @@ from api.services.collection_catalog_service import CollectionCatalogService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
 from api.services.pending_service import PendingService
-from api.services.price_lookup_service import PriceLookupService
+from api.services.pricecharting_service import PriceChartingService
 from api.services.quick_add_service import QuickAddService
 
 # Collection <-> catalog association + quick-adds live under /collections.
@@ -144,10 +143,6 @@ async def quick_add_supplier(
 # ---------------------------------------------------------------------------
 
 
-class PriceLookupRequest(BaseModel):
-    url: str
-
-
 @catalog_items_router.get("/{catalog_item_id}/ownership")
 async def get_ownership(
     catalog_item_id: str,
@@ -156,16 +151,13 @@ async def get_ownership(
     return await service.for_catalog_item(catalog_item_id)
 
 
-@catalog_items_router.post(
-    "/{catalog_item_id}/price-lookup",
-    response_model=list[PriceHistoryResponse],
-)
-async def price_lookup(
+@catalog_items_router.get("/{catalog_item_id}/global-price")
+async def get_global_price(
     catalog_item_id: str,
-    body: PriceLookupRequest,
-    service: PriceLookupService = Depends(get_price_lookup_service),
-) -> list[PriceHistoryResponse]:
-    return await service.lookup(catalog_item_id, body.url)
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    """PriceCharting link, tracking state, latest values and history (no server fetch)."""
+    return await service.global_price(catalog_item_id)
 
 
 # ---------------------------------------------------------------------------

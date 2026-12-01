@@ -24,14 +24,16 @@ class Settings(BaseSettings):
     CATALOG_LIBRARY_URL: str = ""
     # SSRF guard: only these hosts may be fetched for the remote library.
     CATALOG_LIBRARY_ALLOWED_HOSTS: str = "raw.githubusercontent.com"
-    # On-demand price lookup (PriceCharting). Never runs in bulk/scheduled.
-    PRICE_LOOKUP_ENABLED: bool = True
-    PRICE_LOOKUP_ALLOWED_HOSTS: str = "pricecharting.com,www.pricecharting.com"
     # Offline catalog images (mirror to UPLOAD_DIR/catalog as WebP).
     IMAGE_MIRROR_AUTOSTART: bool = True
     IMAGE_MIRROR_WORKERS: int = 4
     IMAGE_MIRROR_DELAY_SECONDS: float = 0.2
     IMAGE_MIRROR_MAX_ATTEMPTS: int = 3
+    # Politeness per source host (raw.githubusercontent.com rate-limits hard).
+    IMAGE_MIRROR_HOST_RPS: float = 4.0
+    # Rate limits / server errors are retried later by themselves, with backoff.
+    IMAGE_MIRROR_RETRY_MAX: int = 8
+    IMAGE_MIRROR_RETRY_BASE_SECONDS: int = 120
     # Never let the mirror leave less than this much free disk.
     IMAGE_MIRROR_MIN_FREE_GB: float = 5.0
     # Rough size of one mirrored image, used to check space before a full run.
@@ -55,15 +57,6 @@ class Settings(BaseSettings):
         return [
             h.strip()
             for h in self.CATALOG_LIBRARY_ALLOWED_HOSTS.split(",")
-            if h.strip()
-        ]
-
-    @cached_property
-    def price_lookup_allowed_hosts_list(self) -> list[str]:
-        """Parse PRICE_LOOKUP_ALLOWED_HOSTS into a list of hostnames."""
-        return [
-            h.strip()
-            for h in self.PRICE_LOOKUP_ALLOWED_HOSTS.split(",")
             if h.strip()
         ]
 

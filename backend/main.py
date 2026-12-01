@@ -96,6 +96,20 @@ async def _fx_loop() -> None:
         await asyncio.sleep(6 * 3600)
 
 
+async def _mirror_retry_loop() -> None:
+    """Re-run the image mirror for rate-limited / transient failures that are due."""
+    from api.services.catalog_image_service import retry_due_images
+
+    while True:
+        await asyncio.sleep(300)
+        try:
+            await retry_due_images()
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            logging.getLogger(__name__).warning("mirror retry loop failed", exc_info=True)
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Create missing tables and the first admin before serving requests."""
@@ -108,14 +122,22 @@ async def lifespan(_app: FastAPI):
     async with async_session_factory() as session:
         await ensure_admin(session)
         await ensure_reference_data(session)
+        try:
+            from api.services.pricecharting_service import PriceChartingService
+
+            await PriceChartingService(session).backfill()
+        except Exception:  # never block startup on the tracking backfill
+            logging.getLogger(__name__).warning("PriceCharting backfill failed", exc_info=True)
     task = asyncio.create_task(_fx_loop())
     # Resume a half-done image mirror (pending rows survive restarts).
     resume = asyncio.create_task(kick_mirror())
+    retry_loop = asyncio.create_task(_mirror_retry_loop())
     try:
         yield
     finally:
         mirror_runner.stop()
         resume.cancel()
+        retry_loop.cancel()
         task.cancel()
 
 

@@ -66,6 +66,9 @@ class PriceObservation(Base, UUIDMixin):
     name_text: Mapped[str | None] = mapped_column(String(500), nullable=True)
     price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
     stock_text: Mapped[str | None] = mapped_column(String(300), nullable=True)
+    # Diagnostics sent by the extension (schema.org value / heuristically picked text).
+    structured_price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    picked_price_text: Mapped[str | None] = mapped_column(String(200), nullable=True)
     price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
     currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
     in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
