@@ -9,7 +9,7 @@ from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
-from sqlalchemy import Text, cast, delete, exists, func, select
+from sqlalchemy import and_, delete, exists, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
@@ -768,25 +768,23 @@ class DashboardService:
     async def _flagged_catalog_items(
         self, key: str, limit: int
     ) -> tuple[int, list[dict[str, Any]]]:
+        """Catalog items whose ``custom_fields[key]`` is set (edited fields, unverified)."""
+        flag = CatalogItem.custom_fields[key].as_string()
+        cond = and_(flag.is_not(None), flag.not_in(["[]", "false", "null", "0", ""]))
+        count = (
+            await self._db.execute(select(func.count(CatalogItem.id)).where(cond))
+        ).scalar_one()
         rows = (
             await self._db.execute(
-                select(
-                    CatalogItem.id,
-                    CatalogItem.title,
-                    CatalogItem.catalog_id,
-                    CatalogItem.custom_fields,
-                    Catalog.name,
-                )
+                select(CatalogItem.id, CatalogItem.title, CatalogItem.catalog_id, Catalog.name)
                 .join(Catalog, Catalog.id == CatalogItem.catalog_id)
-                .where(cast(CatalogItem.custom_fields, Text).like(f'%"{key}"%'))
+                .where(cond)
+                .order_by(CatalogItem.updated_at.desc())
+                .limit(limit)
             )
         ).all()
-        hits = [
-            {"id": i, "title": t, "catalog_id": c, "catalog_name": n}
-            for i, t, c, cf, n in rows
-            if isinstance(cf, dict) and cf.get(key)
-        ]
-        return len(hits), hits[:limit]
+        hits = [{"id": i, "title": t, "catalog_id": c, "catalog_name": n} for i, t, c, n in rows]
+        return count, hits
 
     # -- everything -------------------------------------------------------------------------
 

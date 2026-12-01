@@ -68,7 +68,8 @@ async def seed() -> AsyncGenerator[Seed, None]:
             id=_id(), catalog_id=cat2.id, title="Super Mario Bros", region="PAL", release_year=1985
         )
         zelda = CatalogItem(
-            id=_id(), catalog_id=cat2.id, title="Zelda", region="NTSC-U", release_year=1987
+            id=_id(), catalog_id=cat2.id, title="Zelda", region="NTSC-U", release_year=1987,
+            custom_fields={"unverified": True, "edited_fields": ["title"]},
         )
         wish_only = CatalogItem(id=_id(), catalog_id=cat.id, title="Metroid II", release_year=1991)
         mario_other = CatalogItem(
@@ -329,4 +330,18 @@ async def test_activity_value_history_and_quality(client: AsyncClient, seed: See
     assert hist[0]["paid_usd"] == pytest.approx(50.0)  # first day: only Tetris
     q = (await client.get("/api/dashboard/quality")).json()
     assert q["no_photo_count"] == 2
-    assert q["unverified_count"] == 0  # admin sees the count
+    assert q["unverified_count"] == 1  # admin sees the count
+    assert q["unverified"][0]["title"] == "Zelda"
+    assert q["edited_catalog_count"] == 1
+
+
+async def test_quality_hides_unverified_from_non_admins(client: AsyncClient) -> None:
+    from api.auth import get_current_user
+    from api.models.user import User
+
+    member = User(id=_id(), username="member", password_hash="x", role="user", is_active=True)
+    app.dependency_overrides[get_current_user] = lambda: member
+    q = (await client.get("/api/dashboard/quality")).json()
+    assert q["unverified_count"] is None and q["unverified"] == []
+    full = (await client.get("/api/dashboard")).json()
+    assert full["quality"]["unverified_count"] is None
