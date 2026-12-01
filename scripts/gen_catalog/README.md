@@ -1,9 +1,9 @@
 # Generadores de catálogos de videojuegos (offline)
 
-Generan `catalogs/<id>.v1.json` en **formato v2** (ver
-`hoard-specs/CATALOG_FORMAT_V2.md`: `schema_version "2.0"`, `kind`, `brand`,
-`platform`, `media`, `components`, `release_year`, `images[]`). Corren **local o
-en Unraid**; la app nunca consulta las fuentes en runtime.
+Generan `catalogs/<id>.v1.json` en **formato v2/v2.1** (ver
+[`docs/specs/CATALOG_FORMAT.md`](../../docs/specs/CATALOG_FORMAT.md): `schema_version "2.0"`, `kind`, `brand`,
+`platform`, `media`, `components`, `release_year`, `images[]`, `sources`, `external_links`). Corren **local o
+en Unraid**; la app nunca consulta las fuentes en runtime. Guía general: [`docs/CATALOGS.md`](../../docs/CATALOGS.md).
 
 ## Uso
 
@@ -80,8 +80,9 @@ Satellaview, UMD Video/Music. Los sin licencia (`Unl`) se incluyen con
    nombre exacto del DAT (`metadat/<fuente>/<nombre>.dat`) y el repo de thumbnails.
 2. Para Wikipedia: entrada con `wiki_page`, páginas en `wikipedia.PAGES` y un parser
    de filas en `wikipedia.ROW_PARSERS`.
-3. `python3 -m scripts.gen_catalog.build --system <id>` y probar la importación:
-   `cd backend && PYTHONPATH=. python ../../hoard-import-probe.py ../catalogs/<id>.v1.json`.
+3. `python3 -m scripts.gen_catalog.build --system <id>` y probar la importación con el
+   `CatalogImportService` del backend (por ejemplo cargando el archivo desde Configuración →
+   Catálogos → Importar catálogo en un stack de prueba, o con un script propio que llame al servicio).
 4. Agregar/ajustar tests en `backend/tests/unit/test_services/test_catalog_*.py`.
 
 ## Actualización mensual (`monthly_update.sh`)
