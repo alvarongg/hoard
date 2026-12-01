@@ -12,11 +12,13 @@ from sqlalchemy import (
     Integer,
     String,
     Text,
+    event,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
 
 from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
+from core.text_search import build_search_text
 
 if TYPE_CHECKING:
     from api.models.collection import Collection
@@ -136,6 +138,10 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
         server_onupdate=FetchedValue(),
     )
 
+    # Accent-folded lowercase title/subtitle/alternate titles (see core.text_search);
+    # kept in sync by the mapper listeners below and indexed on PostgreSQL.
+    search_text: Mapped[str | None] = mapped_column(Text, nullable=True)
+
     # Relationships
     catalog: Mapped[Catalog] = relationship(back_populates="items")
     price_history: Mapped[list[CatalogPriceHistory]] = relationship(
@@ -146,3 +152,13 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
 
     def __repr__(self) -> str:
         return f"<CatalogItem(id={self.id!r}, title={self.title!r})>"
+
+
+def _refresh_search_text(_mapper: object, _connection: object, target: CatalogItem) -> None:
+    target.search_text = build_search_text(
+        target.title, target.subtitle, target.alternate_titles or []
+    )
+
+
+event.listen(CatalogItem, "before_insert", _refresh_search_text)
+event.listen(CatalogItem, "before_update", _refresh_search_text)

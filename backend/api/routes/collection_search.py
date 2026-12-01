@@ -41,7 +41,7 @@ async def search_my_items(
     acquired_from: date | None = None,
     acquired_to: date | None = None,
     has_photos: bool | None = None,
-    sort: str = Query("recent"),
+    sort: str | None = Query(None, description="relevance (default with q) or recent"),
     page: int = Query(1, ge=1),
     page_size: int = Query(24, ge=1, le=MAX_PAGE_SIZE),
     db: AsyncSession = Depends(get_db),
@@ -68,7 +68,7 @@ async def search_my_items(
         acquired_from=acquired_from,
         acquired_to=acquired_to,
         has_photos=has_photos,
-        sort=sort,
+        sort=sort or ("relevance" if (q or "").strip() else "recent"),
         page=page,
         page_size=page_size,
     )

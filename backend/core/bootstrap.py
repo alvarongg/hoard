@@ -14,6 +14,7 @@ from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
 from api.models import Base  # noqa: F401  (imports every model)
 from api.models.user import User
 from core.config import get_settings
+from core.search_setup import ensure_search_support
 from core.security import hash_password
 
 logger = logging.getLogger(__name__)
@@ -115,6 +116,7 @@ def _add_missing_columns(sync_conn: Connection) -> None:
     if is_pg:
         for stmt in PG_INDEXES:
             sync_conn.execute(text(stmt))
+    ensure_search_support(sync_conn)
     if insp.has_table("collection_items") and insp.has_table("collection_item_memberships"):
         for stmt in BACKFILLS:
             sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})
