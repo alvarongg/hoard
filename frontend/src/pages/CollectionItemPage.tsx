@@ -2,7 +2,10 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useParams } from "react-router-dom";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { CustomFieldsEditor } from "../components/items/CustomFieldsEditor";
 import { ItemBadges } from "../components/items/ItemBadges";
+import { ItemHistory } from "../components/items/ItemHistory";
+import { TagsEditor } from "../components/items/TagsEditor";
 import { ItemPhotoManager } from "../components/items/ItemPhotoManager";
 import { PartsEditor } from "../components/items/PartsEditor";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "../components/items/PurchaseSourceSelect";
@@ -15,6 +18,8 @@ import { Select } from "../components/ui/Select";
 import { useCollection } from "../hooks/useCollection";
 import { useCollectionItem } from "../hooks/useCollectionItems";
 import { useCollections } from "../hooks/useCollections";
+import { useFieldSchemas } from "../hooks/useFieldSchemas";
+import { cleanValues, type CustomValues } from "../lib/customFields";
 import { CONDITIONS, CONDITION_KEYS, partName } from "../lib/parts";
 import { uploadUrl } from "../services/imagesApi";
 import type { Authenticity, ImprovePart, ItemCondition, PartInput } from "../types/item";
@@ -45,6 +50,9 @@ export function CollectionItemPage() {
   const [target, setTarget] = useState("");
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
+  const [tags, setTags] = useState<string[]>([]);
+  const [custom, setCustom] = useState<CustomValues>({});
+  const fieldSchemas = useFieldSchemas(data?.subCategoryId);
 
   useEffect(() => {
     if (!data) return;
@@ -57,6 +65,8 @@ export function CollectionItemPage() {
     setToComplete(Boolean(data.toComplete));
     setToImprove(Boolean(data.toImprove));
     setImprove(data.improveParts ?? []);
+    setTags(data.tags ?? []);
+    setCustom(data.customFields ?? {});
   }, [data]);
 
   useEffect(() => {
@@ -110,6 +120,8 @@ export function CollectionItemPage() {
         toComplete,
         toImprove,
         improveParts: toImprove ? improve : [],
+        tags,
+        customFields: cleanValues(custom),
         ...(source.supplierId ? { supplierId: source.supplierId } : {}),
         ...(source.purchaseSource ? { purchaseSource: source.purchaseSource } : {}),
         ...(source.acquisitionSource ? { acquisitionSource: source.acquisitionSource } : {}),
@@ -177,6 +189,26 @@ export function CollectionItemPage() {
           </p>
         )}
       </section>
+
+      <section aria-labelledby="item-tags" className="mt-6 rounded-lg border border-gray-200 p-4">
+        <h2 id="item-tags" className="text-lg font-semibold">
+          {t("tags.title")}
+        </h2>
+        <div className="mt-3">
+          <TagsEditor tags={tags} onChange={setTags} />
+        </div>
+      </section>
+
+      {(fieldSchemas.data ?? []).length > 0 && (
+        <section aria-labelledby="item-custom" className="mt-6 rounded-lg border border-gray-200 p-4">
+          <h2 id="item-custom" className="text-lg font-semibold">
+            {t("customFields.title")}
+          </h2>
+          <div className="mt-3">
+            <CustomFieldsEditor fields={fieldSchemas.data ?? []} values={custom} onChange={setCustom} />
+          </div>
+        </section>
+      )}
 
       <section aria-labelledby="item-goals" className="mt-6 rounded-lg border border-gray-200 p-4">
         <h2 id="item-goals" className="text-lg font-semibold">
@@ -327,6 +359,15 @@ export function CollectionItemPage() {
               {t("itemPage.deleteCopy")}
             </Button>
           )}
+        </div>
+      </section>
+
+      <section aria-labelledby="item-history" className="mt-6 rounded-lg border border-gray-200 p-4">
+        <h2 id="item-history" className="text-lg font-semibold">
+          {t("history.title")}
+        </h2>
+        <div className="mt-3">
+          <ItemHistory itemId={itemId} />
         </div>
       </section>
     </main>
