@@ -767,7 +767,9 @@
       "data": "Données",
       "extension": "Extension",
       "fx": "Taux de change"
-    }
+    },
+    "reduceMotion": "Réduire les animations",
+    "reduceMotionHint": "Désactive la plupart des animations. Respecte aussi le réglage du système."
   },
   "catalogLibrary": {
     "title": "Catalogues officiels",

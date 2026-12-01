@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { FadeIn } from "../motion";
 
 interface EmptyStateProps {
   title?: string;
@@ -10,7 +11,7 @@ export function EmptyState({ title, description, action }: EmptyStateProps) {
   const { t } = useTranslation();
 
   return (
-    <div className="flex flex-col items-center justify-center py-12 text-center">
+    <FadeIn className="flex flex-col items-center justify-center py-12 text-center">
       <p className="text-lg font-medium text-gray-900">
         {title ?? t("ui.emptyTitle")}
       </p>
@@ -18,6 +19,6 @@ export function EmptyState({ title, description, action }: EmptyStateProps) {
         {description ?? t("ui.emptyDescription")}
       </p>
       {action && <div className="mt-4">{action}</div>}
-    </div>
+    </FadeIn>
   );
 }
