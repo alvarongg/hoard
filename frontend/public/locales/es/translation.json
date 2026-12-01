@@ -536,7 +536,17 @@
       "invalidFrequency": "Frecuencia inválida",
       "invalidRetention": "Retención inválida"
     },
-    "saveFailed": "No se pudo guardar"
+    "saveFailed": "No se pudo guardar",
+    "api": {
+      "itemOutsideSubCategories": "Este ítem es de una sub-categoría que la colección no incluye. Agregá esa sub-categoría a la colección (Sub-categorías) o elegí otro ítem.",
+      "catalogOutsideSubCategories": "Ese catálogo es de una sub-categoría que la colección no incluye. Agregá la sub-categoría primero.",
+      "subCategoryNotFound": "La sub-categoría elegida ya no existe. Recargá la página y elegí otra.",
+      "subCategoriesSameCategory": "Todas las sub-categorías tienen que ser de la misma categoría.",
+      "subCategoryRequired": "Elegí al menos una sub-categoría.",
+      "duplicateName": "Ya existe una colección activa con ese nombre.",
+      "server": "El servidor no pudo completar la operación. Probá de nuevo; si sigue pasando, revisá los logs.",
+      "validationFields": "Revisá estos campos: {{fields}}"
+    }
   },
   "search": {
     "title": "Buscar Catálogo",

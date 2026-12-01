@@ -1,7 +1,8 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
+import { ApiError } from "../../services/api";
 import { CollectionForm } from "./CollectionForm";
 import type { MainCategory, SubCategory } from "../../types/category";
 import type { Catalog } from "../../types/catalog";
@@ -230,6 +231,62 @@ describe("CollectionForm", () => {
 
     await user.click(screen.getByRole("button", { name: "Cancel" }));
     expect(onCancel).toHaveBeenCalledOnce();
+  });
+
+  it("does not send sub-categories chosen before switching to multi_category", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Zelda");
+    await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+    await user.selectOptions(screen.getByLabelText("Type"), "multi_category");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).toHaveBeenCalledWith(
+      expect.objectContaining({
+        collectionType: "multi_category",
+        restrictedToSubCategoryId: "",
+        subCategoryIds: [],
+      }),
+    );
+  });
+
+  it("submits a mixed collection with only a name", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Varios");
+    await user.selectOptions(screen.getByLabelText("Type"), "mixed");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).toHaveBeenCalledWith(
+      expect.objectContaining({ name: "Varios", collectionType: "mixed", subCategoryIds: [] }),
+    );
+  });
+
+  it("keeps the initial sub-categories on the first render", () => {
+    render(
+      <CollectionForm {...defaultProps} initialData={{ subCategoryIds: ["sub-2"] }} />,
+    );
+    expect(screen.getByRole("checkbox", { name: "PlayStation" })).toBeChecked();
+  });
+
+  it("shows a backend sub-category error under the sub-categories", () => {
+    const error = new ApiError(422, "", "Sub-category 'sub-9' does not exist");
+    render(<CollectionForm {...defaultProps} submitError={error} />);
+    expect(
+      within(screen.getByRole("group", { name: "Sub-categories" })).getByRole("alert"),
+    ).toHaveTextContent("errors.api.subCategoryNotFound");
+  });
+
+  it("shows a server failure as a general alert", async () => {
+    const error = new ApiError(500, "Internal Server Error", "Internal Server Error");
+    const { container } = render(<CollectionForm {...defaultProps} submitError={error} />);
+    expect(screen.getByRole("alert")).toHaveTextContent("errors.api.server");
+    expect(await axe(container)).toHaveNoViolations();
   });
 
   it("has no accessibility violations", async () => {

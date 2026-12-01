@@ -132,7 +132,8 @@ export const appRoutes: RouteObject[] = [
   },
 ];
 
-const router = createBrowserRouter(appRoutes);
+// Opt in to the React Router v7 behaviours now (silences the upgrade warnings).
+const router = createBrowserRouter(appRoutes, { future: { v7_relativeSplatPath: true } });
 
 const persister = createIdbPersister();
 
@@ -179,7 +180,7 @@ export function App() {
         <AuthProvider>
           <FxProvider>
             <Suspense fallback={<div role="status">Loading...</div>}>
-              <RouterProvider router={router} />
+              <RouterProvider router={router} future={{ v7_startTransition: true }} />
             </Suspense>
           </FxProvider>
         </AuthProvider>

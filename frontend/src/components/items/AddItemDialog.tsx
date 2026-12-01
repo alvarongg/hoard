@@ -30,6 +30,7 @@ import { useCatalog } from "../../hooks/useCatalog";
 import { useFieldSchemas } from "../../hooks/useFieldSchemas";
 import { cleanValues, type CustomValues } from "../../lib/customFields";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "./PurchaseSourceSelect";
+import { describeApiError } from "../../lib/apiErrors";
 
 interface AddItemDialogProps {
   collectionId: string;
@@ -232,7 +233,7 @@ function ItemFormStep({
     }
     addItem.mutate(body, {
       onSuccess: onDone,
-      onError: (err) => setError(err.message || t("addItem.error")),
+      onError: (err) => setError(describeApiError(err, t, t("addItem.error"))),
     });
   };
 
