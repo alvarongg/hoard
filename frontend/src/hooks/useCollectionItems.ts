@@ -58,6 +58,8 @@ export function useCollectionItem(itemId: string | undefined) {
   const refresh = () => {
     qc.invalidateQueries({ queryKey: ["items", id] });
     qc.invalidateQueries({ queryKey: ["collections"] });
+    qc.invalidateQueries({ queryKey: ["audit"] });
+    qc.invalidateQueries({ queryKey: ["tags"] });
   };
 
   const item = useQuery<CollectionItem, Error>({

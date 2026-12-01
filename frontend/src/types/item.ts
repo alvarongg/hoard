@@ -109,6 +109,8 @@ export interface CollectionItem {
   countryOfOrigin: string | null;
   conditionNotes: string | null;
   customFields: Record<string, unknown> | null;
+  tags?: string[] | null;
+  subCategoryId?: string | null;
   catalogTitle: string | null;
   catalogName: string | null;
   catalogCoverImageUrl?: string | null;
@@ -141,6 +143,7 @@ export interface CollectionItemCreate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  tags?: string[];
 }
 
 export interface CollectionItemUpdate {
@@ -166,6 +169,7 @@ export interface CollectionItemUpdate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  tags?: string[];
 }
 
 export interface CatalogItem {
