@@ -6,6 +6,7 @@ import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItem } from "../hooks/useCatalogItem";
 import { useAuth } from "../hooks/useAuth";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { UnassignedImages } from "../components/catalog/UnassignedImages";
 import { PhotoEditor } from "../components/catalog/PhotoEditor";
 import { PhotoGallery } from "../components/catalog/PhotoGallery";
 import { RegionalVariantsSection } from "../components/catalog/RegionalVariantsSection";
@@ -179,6 +180,8 @@ export function CatalogItemDetailPage() {
       {item.description && <p>{item.description}</p>}
 
       <GlobalPriceCard catalogItemId={item.id} />
+
+      <UnassignedImages itemId={item.id} images={item.images ?? []} canEdit={isAdmin} />
 
       <PriceChartingUrlEditor kind="catalog" targetId={item.id} />
 

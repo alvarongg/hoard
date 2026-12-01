@@ -121,3 +121,11 @@ npm run build && npm run lint && npm test
 Estructura: `src/background` (service worker, cliente, planificador, runner),
 `src/content` (modo selección), `src/shared` (selectores, extractor, sugerencias),
 `src/popup`, `src/options`, `test/` (vitest + jsdom).
+
+## Capturar imágenes (v0.3.0)
+
+Popup → **Capturar imagen** o clic derecho sobre una imagen → **Enviar a HOARD…**. Se elige un ítem de la wishlist (buscador + filtro por colección) y una o varias imágenes de la página; la extensión las descarga con tu navegador y las sube a `POST /api/extension/wishlist/{id}/images` (multipart). El backend las guarda como `unassigned` en el catálogo del ítem.
+
+Descarga: `data:` se decodifica local; `http(s)` con fetch del service worker (cookies + permiso opcional de sitios); si falla, fetch/canvas dentro de la página; `blob:` siempre desde la página. Limitación: el service worker no puede fijar el `Referer` de la página, así que hotlink-protection estricta puede fallar.
+
+Permiso nuevo: `contextMenus`. Hay que **recargar/reinstalar la extensión**.

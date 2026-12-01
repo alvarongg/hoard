@@ -55,6 +55,8 @@ export interface CatalogSearchCard {
   coverUrl: string | null;
   coverLocalUrl: string | null;
   imageCount: number;
+  /** Pictures waiting to be classified (brought by the extension). */
+  pendingImages?: number;
   relatedItemsGroup: string | null;
   isCurrent?: boolean;
   variantKey?: string | null;
@@ -86,6 +88,12 @@ export interface CatalogImage {
   license?: string | null;
   manual: boolean;
   localUrl: string | null;
+  /** Pictures brought from the web by the extension. */
+  originUrl?: string | null;
+  thumbUrl?: string | null;
+  width?: number | null;
+  height?: number | null;
+  addedAt?: string | null;
 }
 
 /** Data provenance entry (catalog format v2.1). */
@@ -111,8 +119,12 @@ export const IMAGE_TYPES = [
   "screenshot",
   "console",
   "photo",
+  "insert",
   "other",
 ] as const;
+
+/** Type of a picture whose part has not been chosen yet. */
+export const UNASSIGNED_IMAGE_TYPE = "unassigned";
 
 export interface MirrorStatus {
   total: number;

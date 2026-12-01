@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useCatalogPhotos } from "../../hooks/useCatalogSearch";
+import { mergeImages, splitImages } from "../../lib/catalogImages";
 import { IMAGE_TYPES, type CatalogImage } from "../../types/catalogSearch";
 import type { ImageInput } from "../../services/catalogSearchApi";
 import { Button } from "../ui/Button";
@@ -20,7 +21,8 @@ const toInput = (img: CatalogImage): ImageInput => ({
 });
 
 /** Admin-only photo manager: upload (file or camera), reorder, primary, type, delete. */
-export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
+export function PhotoEditor({ itemId, images: allImages }: PhotoEditorProps) {
+  const { classified: images, unassigned } = splitImages(allImages);
   const { t } = useTranslation();
   const { upload, replace } = useCatalogPhotos(itemId);
   const [uploadType, setUploadType] = useState("photo");
@@ -31,7 +33,7 @@ export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
 
   const apply = (next: CatalogImage[]) => {
     setError(null);
-    replace.mutate(next.map(toInput), {
+    replace.mutate(mergeImages(next, unassigned).map(toInput), {
       onSuccess: () => setMessage(t("catalogUx.photos.saved")),
       onError: () => setError(t("catalogUx.photos.error")),
     });

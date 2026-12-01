@@ -75,6 +75,9 @@ export function CatalogResultGrid({
                   {item.country && !item.variantCount && (
                     <Badge label={item.country} tone="neutral" />
                   )}
+                  {(item.pendingImages ?? 0) > 0 && (
+                    <Badge label={t("wishlist.pendingImages", { count: item.pendingImages })} tone="warning" />
+                  )}
                   {item.releaseYear && (
                     <Badge label={String(item.releaseYear)} tone="neutral" />
                   )}

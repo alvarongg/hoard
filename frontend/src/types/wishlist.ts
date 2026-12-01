@@ -21,6 +21,9 @@ export interface WishlistItem {
   id: string;
   catalogTitle?: string | null;
   catalogCoverImageUrl?: string | null;
+  /** Catalog holding the item (for links) and pictures still to classify. */
+  catalogId?: string | null;
+  pendingImages?: number;
   collectionId: string;
   /** Every collection this single entry is sought for (primary first). */
   collectionIds?: string[];

@@ -226,6 +226,7 @@ class WishlistService:
                 "ownership": getattr(item, "ownership", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
                 "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
+                "catalog_id": getattr(item.catalog_item, "catalog_id", None),
                 "pending_images": count_unassigned(getattr(item.catalog_item, "images", None)),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,

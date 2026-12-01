@@ -460,7 +460,9 @@
     },
     "collections": {
       "label": "Coleções de destino"
-    }
+    },
+    "pendingImages_one": "{{count}} imagem para classificar",
+    "pendingImages_other": "{{count}} imagens para classificar"
   },
   "errors": {
     "generic": "Algo deu errado",
@@ -1092,7 +1094,9 @@
       "screenshot": "Captura",
       "console": "Console",
       "photo": "Foto",
-      "other": "Outro"
+      "other": "Outro",
+      "insert": "Encarte",
+      "unassigned": "Sem classificação"
     },
     "breadcrumb": "Trilha de navegação",
     "backToResults": "Voltar aos resultados",
@@ -1224,6 +1228,23 @@
         "coverImageUrl": "Capa",
         "pricechartingUrl": "PriceCharting"
       }
+    },
+    "unassigned": {
+      "title": "Imagens sem classificação",
+      "hint": "Imagens trazidas da web com a extensão do navegador. Escolha qual parte cada uma mostra.",
+      "badge_one": "{{count}} pendente",
+      "badge_other": "{{count}} pendentes",
+      "assign": "Que parte é?",
+      "choose": "Escolher parte…",
+      "makeCover": "Usar como capa",
+      "moveUp": "Subir",
+      "moveDown": "Descer",
+      "remove": "Excluir",
+      "saved": "Alterações salvas",
+      "error": "Não foi possível salvar a alteração",
+      "readOnly": "Um administrador precisa classificar estas imagens.",
+      "pageSource": "Página web",
+      "imageSource": "Imagem original"
     }
   },
   "parts": {
