@@ -60,6 +60,14 @@ FACETS: dict[str, tuple[object, str | None]] = {
 }
 DEFAULT_FACETS = ("kind", "brand", "region", "country")
 
+#: Group identity: the variant key, or the item itself when it has none yet.
+_GROUP_KEY = func.coalesce(CatalogItem.variant_key, cast(CatalogItem.id, String))
+_REGION_ORDER = case(
+    (CatalogItem.region == "NA", 0), (CatalogItem.region == "PAL", 1),
+    (CatalogItem.region == "JP", 2), else_=3,
+)
+MAX_VARIANTS_LISTED = 12
+
 _HAS_PHOTO = or_(
     func.coalesce(CatalogItem.cover_image_url, "") != "",
     func.coalesce(cast(CatalogItem.images, String), "null").not_in(["null", "[]"]),
@@ -94,6 +102,11 @@ class SearchParams:
     #: Set by the service on PostgreSQL with pg_trgm when the search turned fuzzy.
     trigram: bool = False
     filters: dict[str, list[str]] = field(default_factory=dict)
+    #: One result per variant group (same product across regions/languages).
+    group_variants: bool = False
+    #: Preferred region / language for the representative of each group.
+    prefer_region: str | None = None
+    prefer_language: str | None = None
     sort: str = "title"
     skip: int = 0
     limit: int = 48
@@ -104,7 +117,7 @@ class SearchParams:
             self.q, self.catalog_id, self.catalog_ids, self.year_min, self.year_max,
             self.unlicensed, self.has_photo, self.price_min, self.price_max,
             tuple(sorted((k, tuple(sorted(v))) for k, v in self.filters.items() if v)),
-            tuple(sorted(self.facets)),
+            tuple(sorted(self.facets)), self.group_variants,
         )
 
 
@@ -219,6 +232,20 @@ def _relevance(p: SearchParams, dialect: Dialect) -> list:
     return [*order, CatalogItem.title, CatalogItem.id]
 
 
+def _representative_order(p: SearchParams) -> list:
+    """Which variant stands for its group: user preference, then NA > PAL > JP."""
+    order: list = []
+    if p.prefer_region:
+        order.append(case((func.upper(CatalogItem.region) == p.prefer_region.upper(), 0),
+                          else_=1))
+    if p.prefer_language:
+        order.append(case(
+            (_LANG_NORM.ilike(f"%{escape_like(p.prefer_language)}%", escape="\\"), 0),
+            else_=1,
+        ))
+    return [*order, _REGION_ORDER, CatalogItem.id]
+
+
 def _order(sort: str) -> list:
     if sort == "year_desc":
         return [CatalogItem.release_year.desc().nulls_last(), CatalogItem.title, CatalogItem.id]
@@ -311,15 +338,25 @@ class CatalogSearchService:
             CatalogItem.region, CatalogItem.country, CatalogItem.language,
             CatalogItem.variation, CatalogItem.release_year,
             CatalogItem.cover_image_url, CatalogItem.images,
-            CatalogItem.related_items_group,
+            CatalogItem.related_items_group, CatalogItem.variant_key,
         )
         conds = build_conditions(p)
         order = (
             _relevance(p, current_dialect(self._db)) if p.sort == "relevance" else _order(p.sort)
         )
-        stmt = _base(*cols).where(*conds).order_by(*order).offset(p.skip).limit(p.limit)
+        stmt = _base(*cols).where(*conds)
+        if p.group_variants:
+            ranked = (
+                _base(CatalogItem.id.label("rid"), func.row_number().over(
+                    partition_by=_GROUP_KEY, order_by=_representative_order(p)).label("rn"))
+                .where(*conds).subquery()
+            )
+            stmt = _base(*cols).join(ranked, ranked.c.rid == CatalogItem.id).where(ranked.c.rn == 1)
+        stmt = stmt.order_by(*order).offset(p.skip).limit(p.limit)
         rows = (await self._db.execute(stmt)).all()
         items = [self._card(r) for r in rows]
+        if p.group_variants:
+            await self._attach_variants(items)
         await self._attach_local(items)
         self._highlights(p, items)
 
@@ -327,17 +364,39 @@ class CatalogSearchService:
         if with_facets:
             extras = await self._totals_and_facets(p)
         else:
-            extras = {"total": await self._count(conds)}
+            extras = {"total": await self._count(conds, p.group_variants)}
         return {
             "items": items, **extras, "skip": p.skip, "limit": p.limit,
             "fuzzy": fuzzy,
             "did_you_mean": items[0]["title"] if fuzzy and items else None,
         }
 
-    async def _count(self, conds: list) -> int:
-        return (
-            await self._db.execute(_base(func.count()).where(*conds))
-        ).scalar_one()
+    async def _count(self, conds: list, grouped: bool = False) -> int:
+        n = func.count(_GROUP_KEY.distinct()) if grouped else func.count()
+        return (await self._db.execute(_base(n).where(*conds))).scalar_one()
+
+    async def _attach_variants(self, cards: list[dict]) -> None:
+        """Add ``variant_count`` and a summary of every sibling (one query)."""
+        keys = {c["variant_key"] for c in cards if c["variant_key"]}
+        siblings: dict[str, list[dict]] = {}
+        if keys:
+            rows = (
+                await self._db.execute(
+                    select(CatalogItem.id, CatalogItem.variant_key, CatalogItem.region,
+                           CatalogItem.country, CatalogItem.language)
+                    .where(CatalogItem.variant_key.in_(keys))
+                    .order_by(_REGION_ORDER, CatalogItem.region, CatalogItem.id)
+                )
+            ).all()
+            for r in rows:
+                siblings.setdefault(r.variant_key, []).append(
+                    {"id": r.id, "region": r.region, "country": r.country,
+                     "language": r.language}
+                )
+        for c in cards:
+            group = siblings.get(c["variant_key"], [])
+            c["variant_count"] = max(len(group), 1)
+            c["variants"] = group[:MAX_VARIANTS_LISTED]
 
     async def _totals_and_facets(self, p: SearchParams) -> dict:
         key = p.cache_key()
@@ -345,7 +404,9 @@ class CatalogSearchService:
         now = time.monotonic()
         if hit and now - hit[0] < CACHE_TTL_SECONDS:
             return hit[1]
-        out: dict = {"total": await self._count(build_conditions(p)), "facets": {}}
+        out: dict = {
+            "total": await self._count(build_conditions(p), p.group_variants), "facets": {},
+        }
         for name in p.facets:
             if name == "year":
                 out["year_range"] = await self._year_range(p)
@@ -363,7 +424,7 @@ class CatalogSearchService:
     async def _facet(self, p: SearchParams, name: str) -> list[dict]:
         expr, sep = FACETS[name]
         conds = build_conditions(p, {name})
-        n = func.count()
+        n = func.count(_GROUP_KEY.distinct()) if p.group_variants else func.count()
         stmt = (
             _base(expr, n)  # type: ignore[arg-type]
             .where(*conds, expr.is_not(None))  # type: ignore[attr-defined]
@@ -416,6 +477,9 @@ class CatalogSearchService:
             "cover_local_url": None,
             "image_count": len(images) or (1 if r.cover_image_url else 0),
             "related_items_group": r.related_items_group,
+            "variant_key": getattr(r, "variant_key", None),
+            "variant_count": 1,
+            "variants": [],
         }
 
     async def _attach_local(self, cards: list[dict]) -> None:
@@ -431,6 +495,10 @@ class CatalogSearchService:
                 c["cover_local_url"] = mapping.get(url)
 
     # ------------------------------------------------------------------
+
+    async def regional_variants(self, item_id: str) -> dict:
+        """Region/language variants of one product (same ``variant_key``)."""
+        return await regional_variants(self._db, item_id)
 
     async def variants(self, item_id: str) -> list[dict]:
         """Every item sharing ``related_items_group`` with ``item_id``."""
@@ -462,6 +530,35 @@ class CatalogSearchService:
         for c in cards:
             c["is_current"] = c["id"] == item_id
         return cards
+
+
+COMPARE_FIELDS = (
+    "region", "country", "language", "release_date", "barcode", "sku", "publisher",
+    "cover_image_url", "pricecharting_url",
+)
+
+
+async def regional_variants(db: AsyncSession, item_id: str) -> dict:
+    """Region/language variants of ``item_id`` (same ``variant_key``) with differences."""
+    item = await db.get(CatalogItem, item_id)
+    if item is None:
+        raise NotFoundError(f"Catalog item '{item_id}' not found")
+    if not item.variant_key:
+        return {"variants": [], "differing_fields": []}
+    rows = (
+        await db.execute(
+            select(CatalogItem).where(CatalogItem.variant_key == item.variant_key)
+            .order_by(_REGION_ORDER, CatalogItem.region, CatalogItem.id).limit(200)
+        )
+    ).scalars().all()
+    variants = [
+        {"id": r.id, "is_current": r.id == item_id, "title": r.title,
+         **{f: (str(getattr(r, f)) if f == "release_date" and getattr(r, f) else getattr(r, f))
+            for f in COMPARE_FIELDS}}
+        for r in rows
+    ]
+    differing = [f for f in COMPARE_FIELDS if len({v[f] for v in variants}) > 1]
+    return {"variants": variants, "differing_fields": differing}
 
 
 __all__ = ["CatalogSearchService", "SearchParams", "build_conditions", "invalidate_cache"]
