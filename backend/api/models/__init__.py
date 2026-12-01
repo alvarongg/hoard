@@ -13,6 +13,7 @@ from api.models.collection import (
     CollectionItem,
     CollectionItemMembership,
 )
+from api.models.dashboard import DismissedAlert
 from api.models.fx import FxRate
 from api.models.image import ItemImage
 from api.models.maintenance import MaintenanceSchedule
@@ -40,6 +41,7 @@ __all__ = [
     "CollectionCatalog",
     "CollectionItem",
     "CollectionItemMembership",
+    "DismissedAlert",
     "FxRate",
     "ItemAccessory",
     "ItemComponent",

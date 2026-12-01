@@ -29,6 +29,8 @@ import { SuppliersPage } from "./pages/SuppliersPage";
 import { WishlistPage } from "./pages/WishlistPage";
 import { WishlistDetailPage } from "./pages/WishlistDetailPage";
 import { SearchPage } from "./pages/SearchPage";
+import { MyItemsSearchPage } from "./pages/MyItemsSearchPage";
+import { DashboardWidgetPage } from "./pages/DashboardWidgetPage";
 import { StatsPage } from "./pages/StatsPage";
 import { AccessoriesPage } from "./pages/AccessoriesPage";
 import { ExportPage } from "./pages/ExportPage";
@@ -86,6 +88,8 @@ export const appRoutes: RouteObject[] = [
       { path: "wishlist", element: <WishlistPage /> },
       { path: "wishlist/:id", element: <WishlistDetailPage /> },
       { path: "search", element: <SearchPage /> },
+      { path: "my-items", element: <MyItemsSearchPage /> },
+      { path: "dashboard/:widget", element: <DashboardWidgetPage /> },
       { path: "stats", element: <StatsPage /> },
       { path: "pending", element: <PendingPage /> },
       { path: "accessories", element: <AccessoriesPage /> },

@@ -53,7 +53,8 @@
     "import": "Importer",
     "backups": "Sauvegardes",
     "settings": "Paramètres",
-    "pending": "En attente"
+    "pending": "En attente",
+    "myItems": "Mes objets"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -1354,5 +1355,167 @@
     "rename": "Renommer",
     "renameOf": "Renommer {{part}}",
     "deleteOf": "Supprimer {{part}}"
+  },
+  "dashboard": {
+    "seeAll": "Tout voir",
+    "fullPage": "Détail du tableau de bord",
+    "summary": {
+      "title": "Résumé",
+      "items": "Objets",
+      "collections": "Collections",
+      "paid": "Payé",
+      "value": "Valeur estimée",
+      "gain": "Plus-value latente",
+      "paidUnknown": "{{count}} sans prix d'achat",
+      "sources": "Valeur : {{pc}} PriceCharting, {{obs}} observé, {{paid}} = prix payé",
+      "goals": "Progression des objectifs",
+      "noGoal": "{{count}} objets",
+      "completion": "Progression de {{name}}"
+    },
+    "wishlist": {
+      "title": "Liste de souhaits",
+      "count": "Souhaités",
+      "budget": "Budget",
+      "underTarget": "Sous l'objectif",
+      "offers": "Offres sous votre prix max",
+      "noOffers": "Aucune offre sous l'objectif pour l'instant.",
+      "closest": "Les plus proches de l'objectif",
+      "recent": "Ajoutés récemment",
+      "otherEdition": "Vous possédez une autre édition",
+      "stock": "en stock",
+      "noStock": "rupture",
+      "target": "max {{value}}"
+    },
+    "scans": {
+      "title": "Dernières lectures",
+      "errors": "Lectures en erreur",
+      "attention": "Action requise",
+      "error": "Erreur",
+      "empty": "Aucune lecture de l'extension pour l'instant.",
+      "backInStock": "de retour en stock",
+      "outOfStock": "en rupture",
+      "next": "Prochaine vérification : {{title}}, {{when}}",
+      "noNext": "Aucune vérification planifiée."
+    },
+    "movers": {
+      "title": "Mouvements de prix",
+      "period": "Période",
+      "days": "{{count}} jours",
+      "wishlist": "Liste de souhaits",
+      "owned": "Ma collection (valeur)",
+      "drops": "Plus fortes baisses",
+      "rises": "Plus fortes hausses",
+      "none": "Aucun mouvement sur cette période.",
+      "spark": "De {{from}} à {{to}}"
+    },
+    "alerts": {
+      "title": "Alertes",
+      "empty": "Aucune alerte en attente.",
+      "restore": "Restaurer les alertes écartées",
+      "dismiss": "Écarter",
+      "dismissOne": "Écarter l'alerte de {{title}}",
+      "underTarget": "{{title}} : {{price}} chez {{shop}} (objectif {{target}})",
+      "backInStock": "{{title}} est de retour en stock chez {{shop}}",
+      "newLow": "{{title}} : nouveau minimum {{price}} chez {{shop}}",
+      "failing": "{{title}} : {{shop}} a échoué {{count}} fois de suite",
+      "kind": {
+        "under_target": "Sous l'objectif",
+        "back_in_stock": "De retour",
+        "new_low": "Nouveau minimum",
+        "watch_failing": "Lecture en échec"
+      }
+    },
+    "activity": {
+      "title": "Activité récente",
+      "empty": "Aucune activité pour l'instant.",
+      "kind": {
+        "added": "Ajouté",
+        "updated": "Mis à jour",
+        "wishlist_acquired": "Acquis"
+      }
+    },
+    "valueChart": {
+      "title": "Valeur de la collection dans le temps",
+      "summary": "Payé {{paid}}, valeur estimée {{value}}",
+      "paid": "Payé cumulé",
+      "value": "Valeur estimée",
+      "date": "Date",
+      "currency": "Devise",
+      "empty": "Aucun objet à afficher pour l'instant."
+    },
+    "quality": {
+      "title": "Qualité des données",
+      "noPhoto": "Objets sans photo",
+      "edited": "Objets de catalogue modifiés",
+      "unverified": "Lignes matériel non vérifiées"
+    }
+  },
+  "mySearch": {
+    "title": "Rechercher dans ma collection",
+    "header": "Rechercher mes objets",
+    "headerPlaceholder": "Mes objets…",
+    "filters": "Filtres",
+    "clear": "Effacer ({{count}})",
+    "goals": "État",
+    "photos": "Photos",
+    "any": "Toutes",
+    "withPhotos": "Avec photos",
+    "withoutPhotos": "Sans photos",
+    "facet": {
+      "collection": "Collection",
+      "kind": "Type",
+      "platform": "Plateforme",
+      "region": "Région",
+      "condition": "État",
+      "parts": "Parties",
+      "authenticity": "Authenticité",
+      "source": "Lieu d'achat"
+    },
+    "ranges": "Plages",
+    "yearMin": "Année de",
+    "yearMax": "Année à",
+    "paidMin": "Payé de (USD)",
+    "paidMax": "Payé jusqu'à (USD)",
+    "valueMin": "Valeur de (USD)",
+    "valueMax": "Valeur jusqu'à (USD)",
+    "acquiredFrom": "Acquis depuis",
+    "acquiredTo": "Acquis jusqu'à",
+    "results": "Résultats",
+    "query": "Texte",
+    "placeholder": "Titre, édition, notes ou étiquettes",
+    "sort": "Trier par",
+    "sorts": {
+      "recent": "Ajoutés récemment",
+      "title": "Titre",
+      "value": "Valeur",
+      "paid": "Payé",
+      "change": "Variation %",
+      "acquired": "Date d'acquisition"
+    },
+    "view": "Affichage",
+    "views": {
+      "grid": "Grille",
+      "list": "Liste"
+    },
+    "count": "{{count}} résultats",
+    "empty": "Aucun objet correspondant.",
+    "emptyHint": "Essayez de retirer un filtre.",
+    "pagination": "Pagination",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "page": "Page {{page}} sur {{pages}}",
+    "paid": "Payé",
+    "value": "Valeur",
+    "valueSource": {
+      "pricecharting": "PriceCharting",
+      "observed": "observé",
+      "paid": "= payé"
+    },
+    "acquired": "Acquis",
+    "addTo": "Ajouter à une autre collection…",
+    "addToLabel": "Collection cible pour {{title}}",
+    "addConfirm": "Ajouter {{title}} à la collection choisie",
+    "add": "Ajouter",
+    "inCollection": "Rechercher et filtrer dans cette collection"
   }
 }

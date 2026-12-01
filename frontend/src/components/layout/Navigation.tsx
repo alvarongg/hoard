@@ -36,6 +36,11 @@ export function Navigation() {
           </NavLink>
         </li>
         <li>
+          <NavLink to="/my-items" className={linkClass}>
+            {t("navigation.myItems")}
+          </NavLink>
+        </li>
+        <li>
           <NavLink to="/pending" className={linkClass}>
             {t("navigation.pending")}
           </NavLink>

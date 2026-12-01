@@ -85,6 +85,16 @@ PG_INDEXES: tuple[str, ...] = (
     "ON catalog_items ((custom_fields->>'genre'))",
     "CREATE INDEX IF NOT EXISTS ix_catalog_items_catalog_title "
     "ON catalog_items (catalog_id, title)",
+    # R2: collection search and dashboard.
+    "CREATE INDEX IF NOT EXISTS ix_memberships_item ON collection_item_memberships "
+    "(collection_item_id)",
+    "CREATE INDEX IF NOT EXISTS ix_collection_items_catalog ON collection_items (catalog_item_id)",
+    "CREATE INDEX IF NOT EXISTS ix_collection_items_created ON collection_items (created_at)",
+    "CREATE INDEX IF NOT EXISTS ix_item_images_item ON item_images (collection_item_id)",
+    "CREATE INDEX IF NOT EXISTS ix_price_obs_watch_time ON price_observations "
+    "(watch_id, observed_at)",
+    "CREATE INDEX IF NOT EXISTS ix_price_history_item_cond ON catalog_price_history "
+    "(catalog_item_id, condition, price_date)",
 )
 
 
