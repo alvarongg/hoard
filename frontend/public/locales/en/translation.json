@@ -871,7 +871,9 @@
     "developer": "Developer",
     "variation": "Variant",
     "variationPlaceholder": "e.g. with game / keyboard / top-loader",
-    "variationDetails": "Variant details"
+    "variationDetails": "Variant details",
+    "pricechartingLink": "PriceCharting link",
+    "invalidUrl": "Must start with http:// or https://"
   },
   "auth": {
     "subtitle": "Sign in to your collection",
@@ -1095,7 +1097,28 @@
       "failures": "Failed ({{count}})",
       "loadError": "Could not read the status",
       "startError": "Could not start the download",
-      "missing": "No image at the source: {{missing}}"
+      "missing": "No image at the source: {{missing}}",
+      "retrying": "Automatic retry pending: {{count}}",
+      "reasonsTitle": "Reasons",
+      "status": {
+        "failed": "Failed",
+        "pending": "Pending",
+        "missing": "Skipped"
+      },
+      "reasons": {
+        "rate_limited": "rate limited (429)",
+        "server_error": "source server error",
+        "network": "network error",
+        "not_image": "not a valid image",
+        "html": "HTML response",
+        "lfs_pointer": "Git LFS pointer",
+        "symlink": "dangling symlink",
+        "svg": "SVG skipped",
+        "too_large": "file too large",
+        "blocked_host": "host not allowed",
+        "http_error": "HTTP error",
+        "not_found": "no image at the source"
+      }
     }
   },
   "parts": {
@@ -1175,7 +1198,10 @@
       "book": "Book",
       "dust_jacket": "Dust jacket",
       "extras": "Extras"
-    }
+    },
+    "choose": "Choose parts",
+    "chosenCount": "{{held}} of {{total}}",
+    "retired": "part removed from the catalog"
   },
   "addItem": {
     "title": "Add item",
@@ -1227,5 +1253,106 @@
     "deleteCopy": "Delete the copy",
     "deleteConfirm": "The copy is deleted from every collection. Sure?",
     "deleteYes": "Yes, delete"
+  },
+  "sources": {
+    "kinds": {
+      "data": "Data",
+      "image": "Images",
+      "metadata": "Metadata",
+      "price": "Price"
+    },
+    "sites": {
+      "pricecharting": "PriceCharting"
+    },
+    "itemTitle": "Sources of this item",
+    "catalogTitle": "Sources",
+    "attribution": "Data and images belong to their sources and are used under their licenses.",
+    "photoSource": "View at source",
+    "noPhotoHint": "No photo in the sources — upload one.",
+    "noPhotoAction": "Go to the photo editor"
+  },
+  "globalPrice": {
+    "title": "Global price (PriceCharting)",
+    "loadError": "Could not load the global price.",
+    "openLink": "View on PriceCharting",
+    "search": "Search on PriceCharting",
+    "verified": "verified link",
+    "unverified": "unverified link",
+    "notTracked": "The price is tracked once the item is added to a wishlist.",
+    "states": {
+      "pending": "Pending: the extension will read it from your browser.",
+      "verifying": "Verifying in the browser: PriceCharting asked for a check.",
+      "error": "Error: {{reason}}",
+      "ok": "Updated on {{date}}"
+    },
+    "unknownError": "unknown reason",
+    "condition": "Condition",
+    "price": "Price",
+    "chartTitle": "Global price history",
+    "conditions": {
+      "loose": "Loose",
+      "cib": "Complete (CIB)",
+      "new": "New / sealed",
+      "graded": "Graded",
+      "boxOnly": "Box only",
+      "manualOnly": "Manual only"
+    }
+  },
+  "partsEditor": {
+    "title": "Item parts",
+    "source": "List source: {{source}}",
+    "sources": {
+      "item": "this item",
+      "catalog": "catalog template",
+      "sub_category": "sub-category",
+      "kind_default": "default by kind"
+    },
+    "list": "Parts",
+    "primary": "Primary",
+    "primaryOf": "{{part}} is the primary part",
+    "default": "Normally included",
+    "defaultOf": "{{part}} is normally included",
+    "moveUp": "Move {{part}} up",
+    "moveDown": "Move {{part}} down",
+    "remove": "Remove {{part}}",
+    "addFromLibrary": "Add a part from the library",
+    "searchPlaceholder": "Search part…",
+    "add": "Add",
+    "newType": "Not there? Create a part type",
+    "newTypeName": "Name",
+    "role": "Role",
+    "roles": {
+      "primary": "Primary",
+      "packaging": "Packaging",
+      "documentation": "Documentation",
+      "insert": "Insert",
+      "accessory": "Accessory"
+    },
+    "createAndAdd": "Create and add",
+    "createError": "Could not create the part type.",
+    "needPrimary": "Mark exactly one part as primary.",
+    "saved": "Parts saved.",
+    "saveError": "Could not save the parts.",
+    "resetDone": "Template restored.",
+    "applyConfirm": "Apply these parts to every item of the catalog? Each item's own list is discarded.",
+    "appliedAll": "Parts applied to the whole catalog.",
+    "loadError": "Could not load the parts.",
+    "save": "Save parts",
+    "reset": "Reset to template",
+    "applyToCatalog": "Apply to the whole catalog"
+  },
+  "partTypes": {
+    "title": "Parts",
+    "description": "Library of part types (box, manual, warranty…) for item templates.",
+    "loadError": "Could not load the parts library.",
+    "name": "New type name",
+    "add": "Add type",
+    "filter": "Filter",
+    "createError": "Could not create it (does it exist already?).",
+    "deleteError": "Cannot delete: it is built-in or in use.",
+    "builtin": "built-in",
+    "rename": "Rename",
+    "renameOf": "Rename {{part}}",
+    "deleteOf": "Delete {{part}}"
   }
 }

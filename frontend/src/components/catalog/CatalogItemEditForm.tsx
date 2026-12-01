@@ -31,9 +31,27 @@ export function CatalogItemEditForm({
     item.variationDetails ?? "",
   );
 
+  const initialLink = item.externalLinks?.find((l) => l.site === "pricecharting")?.url ?? "";
+  const [pcLink, setPcLink] = useState(initialLink);
+  const linkInvalid = pcLink.trim() !== "" && !/^https?:\/\//i.test(pcLink.trim());
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (linkInvalid) return;
+    // Only send the links when they changed: a sent field is kept on re-import.
+    const linkChange: Partial<CatalogItemUpdate> =
+      pcLink.trim() === initialLink
+        ? {}
+        : {
+            externalLinks: [
+              ...(item.externalLinks ?? []).filter((l) => l.site !== "pricecharting"),
+              ...(pcLink.trim()
+                ? [{ site: "pricecharting", url: pcLink.trim(), verified: false }]
+                : []),
+            ],
+          };
     onSubmit({
+      ...linkChange,
       title: title.trim(),
       description: description.trim() || null,
       region: region.trim() || null,
@@ -93,8 +111,16 @@ export function CatalogItemEditForm({
         value={variationDetails}
         onChange={(e) => setVariationDetails(e.target.value)}
       />
+      <Input
+        label={t("catalogItemEdit.pricechartingLink")}
+        type="url"
+        placeholder="https://www.pricecharting.com/game/..."
+        value={pcLink}
+        error={linkInvalid ? t("catalogItemEdit.invalidUrl") : undefined}
+        onChange={(e) => setPcLink(e.target.value)}
+      />
       <div className="flex gap-2">
-        <Button type="submit" disabled={isLoading || !title.trim()}>
+        <Button type="submit" disabled={isLoading || !title.trim() || linkInvalid}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

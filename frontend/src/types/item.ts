@@ -1,4 +1,4 @@
-import type { CatalogImage } from "./catalogSearch";
+import type { CatalogImage, ExternalLink, SourceEntry } from "./catalogSearch";
 
 export type ItemCondition =
   | "sealed"
@@ -70,6 +70,8 @@ export interface ItemPart {
   isPresent: boolean;
   condition: ItemCondition | null;
   conditionNotes: string | null;
+  /** The catalog dropped this part after the copy was registered. */
+  retired?: boolean;
 }
 
 export interface ItemParts {
@@ -186,6 +188,8 @@ export interface CatalogItem {
   variationDetails: string | null;
   relatedItemsGroup: string | null;
   images: CatalogImage[] | null;
+  sources?: SourceEntry[] | null;
+  externalLinks?: ExternalLink[] | null;
   coverLocalUrl?: string | null;
   releaseYear?: number | null;
   country?: string | null;

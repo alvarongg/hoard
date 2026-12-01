@@ -80,7 +80,10 @@ describe("AddItemDialog", () => {
     expect(screen.getByLabelText("items.condition")).toBeInTheDocument();
     expect(screen.getByLabelText("parts.source.label")).toBeInTheDocument();
     expect(screen.getByLabelText("parts.authenticity.label")).toBeInTheDocument();
-    expect(screen.queryByText("parts.title")).not.toBeInTheDocument();
+    // the parts list is behind a collapsed "Elegir partes" expander in simple mode
+    const picker = await screen.findByTestId("parts-picker");
+    expect(picker).not.toHaveAttribute("open");
+    expect(screen.getByText("parts.choose")).toBeInTheDocument();
 
     await user.selectOptions(screen.getByLabelText("parts.authenticity.label"), "repro");
     await user.type(screen.getByLabelText("items.price"), "25");
@@ -90,6 +93,35 @@ describe("AddItemDialog", () => {
     expect(body.authenticity).toBe("repro");
     expect(body.purchase_price).toBe(25);
     expect(body).not.toHaveProperty("parts");
+  });
+
+  it("simple mode: one click opens the parts, each with its own state", async () => {
+    let body: Record<string, unknown> = {};
+    server.use(
+      http.post(`${API_URL}/collections/col-1/items`, async ({ request }) => {
+        body = (await request.json()) as Record<string, unknown>;
+        return HttpResponse.json({ id: "new", collection_id: "col-1" }, { status: 201 });
+      }),
+    );
+    const user = userEvent.setup();
+    renderDialog();
+    await user.click((await screen.findAllByRole("button", { name: /addItem.pick:/, hidden: true }))[0] as HTMLElement);
+    await user.click(await screen.findByText("parts.choose"));
+    expect(screen.getByTestId("parts-picker")).toHaveAttribute("open");
+    // prefilled from the defaults: cartridge + box present, manual not
+    expect(screen.getByLabelText("parts.names.box")).toBeChecked();
+    expect(screen.getByLabelText("parts.names.manual")).not.toBeChecked();
+
+    await user.click(screen.getByLabelText("parts.names.box")); // box absent
+    await user.click(screen.getByLabelText("parts.names.manual")); // manual present
+    await user.selectOptions(screen.getByLabelText("parts.conditionOf:parts.names.manual"), "fair");
+    await user.click(screen.getByRole("button", { name: "addItem.submit", hidden: true }));
+
+    await waitFor(() => expect(body.parts).toBeDefined());
+    const parts = body.parts as { key: string; is_present: boolean; condition?: string }[];
+    expect(parts.find((p) => p.key === "box")?.is_present).toBe(false);
+    expect(parts.find((p) => p.key === "manual")).toMatchObject({ is_present: true, condition: "fair" });
+    expect(parts.find((p) => p.key === "cartridge")).toMatchObject({ is_present: true, condition: "good" });
   });
 
   it("advanced mode: every template part with presence and condition", async () => {

@@ -1,3 +1,5 @@
+import type { SourceEntry } from "./catalogSearch";
+
 export interface Catalog {
   id: string;
   subCategoryId: string;
@@ -10,6 +12,7 @@ export interface Catalog {
   brand?: string | null;
   platform?: string | null;
   media?: string | null;
+  sources?: SourceEntry[] | null;
   createdAt: string;
   updatedAt: string;
 }

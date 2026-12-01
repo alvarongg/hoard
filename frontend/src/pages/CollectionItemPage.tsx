@@ -92,6 +92,7 @@ export function CollectionItemPage() {
     nameEs: p.nameEs,
     nameEn: p.nameEn,
     role: p.role,
+    retired: p.retired,
   }));
   const collections = all.data ?? [];
   const holding = collections.filter((c) => (data.collectionIds ?? []).includes(c.id));

@@ -16,17 +16,6 @@ export function useOwnership(catalogItemId: string | undefined) {
   });
 }
 
-export function usePriceLookup(catalogItemId: string) {
-  const qc = useQueryClient();
-  return useMutation({
-    mutationFn: (url: string) =>
-      collectorWorkflowApi.priceLookup(catalogItemId, url),
-    onSuccess: () => {
-      void qc.invalidateQueries({ queryKey: ["priceHistory", catalogItemId] });
-    },
-  });
-}
-
 export function useQuickAddSupplier() {
   const qc = useQueryClient();
   return useMutation({
