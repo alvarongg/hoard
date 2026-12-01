@@ -19,11 +19,13 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
+from api.models.collection import CollectionItem
 from api.models.price_history import CatalogPriceHistory
 from api.models.price_watch import PriceObservation, PriceWatch
 from api.models.wishlist import WishlistItem
 from api.services.catalog_search_service import invalidate_cache
 from api.services.price_parse import domain_of
+from api.services.pricecharting_url import normalize_pricecharting_url
 from core.exceptions import NotFoundError
 from core.offline import is_offline
 
@@ -80,13 +82,126 @@ class PriceChartingService:
 
     # -- watch life cycle ------------------------------------------------
 
-    async def _watch_url(self, item: CatalogItem) -> str:
+    async def _platform(self, item: CatalogItem) -> str | None:
+        catalog = await self._db.get(Catalog, item.catalog_id)
+        return (catalog.platform if catalog else None) or None
+
+    @staticmethod
+    def _effective(
+        item: CatalogItem,
+        wishlist_item: WishlistItem | None = None,
+        collection_item: CollectionItem | None = None,
+    ) -> tuple[str | None, str | None]:
+        """URL and origin by precedence: collection > wishlist > catalog."""
+        if collection_item is not None and collection_item.pricecharting_url:
+            return collection_item.pricecharting_url, "collection"
+        if wishlist_item is not None and wishlist_item.pricecharting_url:
+            return wishlist_item.pricecharting_url, "wishlist"
+        if item.pricecharting_url:
+            return item.pricecharting_url, "catalog_manual"
         link = item_link(item)
         if link and is_pricecharting_url(link["url"]):
-            return link["url"]
-        catalog = await self._db.get(Catalog, item.catalog_id)
-        platform = (catalog.platform if catalog else None) or None
-        return search_url(item.title, platform)
+            return link["url"], "catalog"
+        return None, None
+
+    async def _watch_url(
+        self, item: CatalogItem, wishlist_item: WishlistItem | None = None
+    ) -> str:
+        url, _ = self._effective(item, wishlist_item)
+        return url or search_url(item.title, await self._platform(item))
+
+    # -- manual URL override ---------------------------------------------
+
+    async def _load_target(
+        self, kind: str, target_id: str
+    ) -> tuple[Any, CatalogItem, WishlistItem | None, CollectionItem | None]:
+        if kind == "catalog":
+            item = await self._db.get(CatalogItem, target_id)
+            holder: Any = item
+            wishlist_item = collection_item = None
+        elif kind == "wishlist":
+            wishlist_item = await self._db.get(WishlistItem, target_id)
+            holder = wishlist_item
+            item = await self._db.get(CatalogItem, wishlist_item.catalog_item_id) \
+                if wishlist_item else None
+            collection_item = None
+        else:
+            collection_item = await self._db.get(CollectionItem, target_id)
+            holder = collection_item
+            item = await self._db.get(CatalogItem, collection_item.catalog_item_id) \
+                if collection_item else None
+            wishlist_item = None
+        if holder is None or item is None:
+            raise NotFoundError(f"{kind} item '{target_id}' not found")
+        return holder, item, wishlist_item, collection_item
+
+    async def target_state(self, kind: str, target_id: str) -> dict[str, Any]:
+        """Effective URL, origin, search URL and what the extension last read."""
+        holder, item, wi, ci = await self._load_target(kind, target_id)
+        url, origin = self._effective(item, wi, ci)
+        out: dict[str, Any] = {
+            "kind": kind,
+            "target_id": target_id,
+            "own_url": holder.pricecharting_url,
+            "catalog_url": self._effective(item)[0],
+            "url": url,
+            "origin": origin,
+            "search_url": search_url(item.title, await self._platform(item)),
+            "page_name": None,
+            "state": "none",
+        }
+        watch = await self._find_watch(wi.id) if wi is not None else None
+        if watch is not None:
+            out["page_name"] = watch.last_name
+            out["state"] = (
+                "pending" if watch.last_checked_at is None
+                or (watch.url_changed_at and watch.last_checked_at < watch.url_changed_at)
+                else ("verifying" if _VERIFY_MARK in (watch.last_error or "").lower()
+                      else "error" if watch.last_status == "error" else "ok")
+            )
+        return out
+
+    async def set_url(self, kind: str, target_id: str, raw: str | None) -> dict[str, Any]:
+        """Set (or clear) the manual URL of a catalog / wishlist / collection item."""
+        url = normalize_pricecharting_url(raw)
+        holder, item, wi, _ = await self._load_target(kind, target_id)
+        holder.pricecharting_url = url
+        if kind == "catalog":
+            invalidate_cache()
+        await self._db.flush()
+        await self._refresh_watches(kind, item, wi)
+        await self._db.commit()
+        return await self.target_state(kind, target_id)
+
+    async def _refresh_watches(
+        self, kind: str, item: CatalogItem, wi: WishlistItem | None
+    ) -> None:
+        """Point the affected watches at the new URL and ask for a fresh reading."""
+        if kind == "collection":
+            return
+        if kind == "wishlist" and wi is not None:
+            entries = [wi]
+        else:
+            entries = list(
+                (await self._db.execute(
+                    select(WishlistItem).where(WishlistItem.catalog_item_id == item.id)
+                )).scalars()
+            )
+        for entry in entries:
+            watch = await self._find_watch(entry.id)
+            if watch is None:
+                continue
+            url = await self._watch_url(item, entry)
+            if url == watch.url:
+                continue
+            watch.url = url
+            watch.domain = domain_of(url)
+            watch.url_changed_at = _now()
+            watch.check_requested_at = _now()
+            watch.last_checked_at = None
+            watch.last_status = None
+            watch.last_error = None
+            watch.last_name = None
 
     async def _find_watch(self, wishlist_item_id: str) -> PriceWatch | None:
         return (
@@ -103,7 +218,7 @@ class PriceChartingService:
         item = await self._db.get(CatalogItem, wishlist_item.catalog_item_id)
         if item is None:
             raise NotFoundError("Catalog item not found")
-        url = await self._watch_url(item)
+        url = await self._watch_url(item, wishlist_item)
         watch = await self._find_watch(wishlist_item.id)
         if watch is None:
             watch = PriceWatch(
@@ -168,7 +283,8 @@ class PriceChartingService:
         if item is None:
             return
         resolved = obs.resolved_url
-        if resolved and is_pricecharting_url(resolved):
+        manual = bool(wi.pricecharting_url or item.pricecharting_url)
+        if resolved and is_pricecharting_url(resolved) and not manual:
             link = item_link(item)
             if link is None or link.get("url") != resolved or not link.get("verified"):
                 links = [
@@ -246,7 +362,11 @@ class PriceChartingService:
         out: dict[str, Any] = {
             "catalog_item_id": catalog_item_id,
             "link": link,
-            "search_url": search_url(item.title),
+            "search_url": search_url(item.title, await self._platform(item)),
+            "url": self._effective(item)[0],
+            "origin": self._effective(item)[1],
+            "page_name": None,
+            "url_changed_at": None,
             "in_wishlist": bool(wanted),
             "watch_id": watch.id if watch else None,
             "watch_enabled": bool(watch and watch.enabled),
@@ -269,11 +389,17 @@ class PriceChartingService:
                 out["state"] = "ok"
         elif watch is not None:
             out["last_checked_at"] = watch.last_checked_at
+        cutoff = watch.url_changed_at if watch is not None else None
         if watch is not None:
+            out["page_name"] = watch.last_name
+            out["url_changed_at"] = cutoff
+            conds = [PriceObservation.watch_id == watch.id, PriceObservation.ok.is_(True)]
+            if cutoff is not None:
+                conds.append(PriceObservation.observed_at >= cutoff)
             obs = (
                 await self._db.execute(
                     select(PriceObservation)
-                    .where(PriceObservation.watch_id == watch.id, PriceObservation.ok.is_(True))
+                    .where(*conds)
                     .order_by(PriceObservation.observed_at.desc())
                     .limit(1)
                 )
@@ -302,7 +428,15 @@ class PriceChartingService:
             )
         ).scalars().all()
         out["history"] = [
-            {"date": h.price_date, "condition": h.condition, "price": float(h.price)}
+            {
+                "date": h.price_date,
+                "condition": h.condition,
+                "price": float(h.price),
+                "previous_url": bool(
+                    watch is not None and h.source_url and h.source_url != watch.url
+                    and cutoff is not None and h.price_date < cutoff.date()
+                ),
+            }
             for h in hist
         ]
         return out

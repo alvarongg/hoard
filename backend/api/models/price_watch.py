@@ -31,6 +31,8 @@ class PriceWatch(Base, UUIDMixin, TimestampMixin):
     source: Mapped[str | None] = mapped_column(String(30), nullable=True, index=True)
     currency_hint: Mapped[str | None] = mapped_column(String(3), nullable=True)
     check_requested_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    # Set when the user changes the product page: readings before it belong to another page.
+    url_changed_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 
     last_checked_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
     last_status: Mapped[str | None] = mapped_column(String(10), nullable=True)

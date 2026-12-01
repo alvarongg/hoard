@@ -125,6 +125,8 @@ class CatalogItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     # Provenance and price-tracking links (format v2.1).
     sources: Mapped[list | None] = mapped_column(JSON, nullable=True)
     external_links: Mapped[list | None] = mapped_column(JSON, nullable=True)
+    # Manual PriceCharting page (overrides the imported link); syntax-validated only.
+    pricecharting_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
     production_run: Mapped[int | None] = mapped_column(Integer, nullable=True)
     is_limited_edition: Mapped[bool] = mapped_column(Boolean, default=False)
     is_promotional: Mapped[bool] = mapped_column(Boolean, default=False)
