@@ -33,7 +33,8 @@ async def timed(label, coro):
 
 
 async def main() -> None:
-    if os.path.exists(DB):
+    reuse = os.path.exists(DB) and os.environ.get("REUSE")
+    if os.path.exists(DB) and not reuse:
         os.remove(DB)
     engine = create_async_engine(f"sqlite+aiosqlite:///{DB}")
     async with engine.begin() as conn:
@@ -41,7 +42,7 @@ async def main() -> None:
     factory = async_sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)
     async with factory() as s:
         t = time.perf_counter()
-        for path in sorted(glob.glob(os.path.join(ROOT, "*.v1.json"))):
+        for path in [] if reuse else sorted(glob.glob(os.path.join(ROOT, "*.v1.json"))):
             if os.path.basename(path).startswith(SKIP) or "manifest" in path:
                 continue
             await CatalogImportService(s).execute(open(path, "rb").read(), is_official=True, max_size=64 * 1024 * 1024)
@@ -61,6 +62,15 @@ async def main() -> None:
             p = SearchParams(group_variants=grouped, filters={"region": ["JP"]}, limit=48)
             r = await timed(f"search grouped={grouped} region=JP", svc.search(p))
             print("   total", r["total"])
+        for grouped in (False, True):
+            for q in ("", "mario"):
+                invalidate_cache()
+                p = SearchParams(q=q, group_variants=grouped, limit=48,
+                                 sort="relevance" if q else "title")
+                await timed(f"NO-FACETS grouped={grouped} q={q!r}",
+                            svc.search(p, with_facets=False))
+        if reuse:
+            return
         # backfill timing
         await s.execute(update(CatalogItem).values(variant_key=None))
         await s.commit()
