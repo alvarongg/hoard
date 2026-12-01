@@ -16,6 +16,8 @@ from api.routes.auth import router as auth_router
 from api.routes.backups import router as backups_router
 from api.routes.catalog_library import import_router as catalog_import_router
 from api.routes.catalog_library import router as catalog_library_router
+from api.routes.catalog_search import images_router as catalog_images_router
+from api.routes.catalog_search import router as catalog_search_router
 from api.routes.catalogs import catalog_items_router
 from api.routes.catalogs import router as catalogs_router
 from api.routes.categories import router as categories_router
@@ -96,16 +98,23 @@ async def _fx_loop() -> None:
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Create missing tables and the first admin before serving requests."""
+    from api.services.catalog_image_service import kick_mirror, mirror_runner
     from core.bootstrap import ensure_admin, ensure_schema
     from core.database import async_session_factory, engine
+    from core.reference_data import ensure_reference_data
 
     await ensure_schema(engine)
     async with async_session_factory() as session:
         await ensure_admin(session)
+        await ensure_reference_data(session)
     task = asyncio.create_task(_fx_loop())
+    # Resume a half-done image mirror (pending rows survive restarts).
+    resume = asyncio.create_task(kick_mirror())
     try:
         yield
     finally:
+        mirror_runner.stop()
+        resume.cancel()
         task.cancel()
 
 
@@ -145,6 +154,8 @@ app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalogs_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalog_search_router, prefix="/api", dependencies=_AUTH)
+app.include_router(catalog_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collections_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(item_images_router, prefix="/api", dependencies=_AUTH)

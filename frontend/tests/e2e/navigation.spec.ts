@@ -198,7 +198,7 @@ test.describe('Keyboard Navigation', () => {
 
     await switchLanguage(page, 'EN');
 
-    const searchInput = page.getByRole('textbox', { name: /search items/i });
+    const searchInput = page.getByRole('searchbox', { name: /search/i });
     await searchInput.focus();
     await expect(searchInput).toBeFocused();
 

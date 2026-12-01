@@ -4,6 +4,7 @@ from api.models.accessory import AccessoryStock, ItemAccessory, ItemComponent
 from api.models.app_setting import AppSetting
 from api.models.base import Base, TimestampMixin, UUIDMixin
 from api.models.catalog import Catalog, CatalogItem
+from api.models.catalog_image import CatalogImage
 from api.models.category import MainCategory, SubCategory
 from api.models.category_field_schema import CategoryFieldSchema
 from api.models.collection import (
@@ -29,6 +30,7 @@ __all__ = [
     "AppSetting",
     "Base",
     "Catalog",
+    "CatalogImage",
     "CatalogItem",
     "CatalogPriceHistory",
     "CategoryFieldSchema",

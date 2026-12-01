@@ -57,19 +57,14 @@ async function createMultiCategoryCollection(page: Page): Promise<string> {
   return name;
 }
 
-/** Open the first catalog and drill into the first item's detail page ("View item"). */
+/** Open the first item of the global catalog search and land on its detail page. */
 async function openFirstCatalogItemDetail(page: Page): Promise<void> {
   await page.goto("/catalogs", { timeout: NAV_TIMEOUT });
 
-  const catalogLink = page.locator('a[href^="/catalogs/"]').first();
-  await expect(catalogLink).toBeVisible({ timeout: NAV_TIMEOUT });
-  await catalogLink.click();
-
-  await expect(page).toHaveURL(/\/catalogs\/[^/]+$/, { timeout: NAV_TIMEOUT });
-
-  const viewItem = page.getByRole("button", { name: "View item" }).first();
-  await expect(viewItem).toBeVisible({ timeout: NAV_TIMEOUT });
-  await viewItem.click();
+  // Global search page: open the first item of the photo grid.
+  const firstResult = page.locator('ul[aria-label] li a[href*="/items/"]').first();
+  await expect(firstResult).toBeVisible({ timeout: NAV_TIMEOUT });
+  await firstResult.click();
 
   await expect(page).toHaveURL(/\/catalogs\/[^/]+\/items\/[^/]+$/, {
     timeout: NAV_TIMEOUT,

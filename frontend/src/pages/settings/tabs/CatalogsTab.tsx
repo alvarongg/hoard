@@ -3,9 +3,13 @@ import { useTranslation } from "react-i18next";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
 import { OfficialCatalogList } from "../../../components/catalog/OfficialCatalogList";
 import { CatalogStructureGraph } from "../CatalogStructureGraph";
+import { MirrorCard } from "../../../components/catalog/MirrorCard";
+import { useAuth } from "../../../hooks/useAuth";
 
 export function CatalogsTab() {
   const { t } = useTranslation();
+  const { user } = useAuth();
+  const isAdmin = user?.role === "admin" || user === null; // user null: isolated render
   return (
     <div className="space-y-4">
       <Card>
@@ -26,6 +30,17 @@ export function CatalogsTab() {
           <p className="mt-3 text-xs text-content-muted">{t("catalogLibrary.generateNote")}</p>
         </CardContent>
       </Card>
+      {isAdmin && (
+        <Card>
+          <CardHeader>
+            <CardTitle>{t("catalogUx.mirror.title")}</CardTitle>
+            <CardDescription>{t("catalogUx.mirror.description")}</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <MirrorCard />
+          </CardContent>
+        </Card>
+      )}
       <Card>
         <CardHeader>
           <CardTitle>{t("settings.structure")}</CardTitle>

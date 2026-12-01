@@ -1,19 +1,23 @@
 import { useState } from "react";
-import { ItemCover } from "../components/ui/ItemCover";
 import { useTranslation } from "react-i18next";
-import { useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 
+import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItem } from "../hooks/useCatalogItem";
+import { useAuth } from "../hooks/useAuth";
+import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { PhotoEditor } from "../components/catalog/PhotoEditor";
+import { PhotoGallery } from "../components/catalog/PhotoGallery";
+import { VariantsSection } from "../components/catalog/VariantsSection";
+import { PriceHistorySection } from "../components/priceHistory/PriceHistorySection";
 import { useCollections } from "../hooks/useCollections";
 import { useOwnership, usePriceLookup } from "../hooks/useCollectorWorkflow";
 import { useUpdateCatalogItem } from "../hooks/useUpdateCatalogItem";
-import { usePriceHistory } from "../hooks/usePriceHistory";
 import { useWishlist } from "../hooks/useWishlist";
 import { collectionItemsApi } from "../services/collectionItemsApi";
 import { AddToCollectionForm } from "../components/collector/AddToCollectionForm";
 import type { AddToCollectionResult } from "../components/collector/AddToCollectionForm";
 import { CatalogItemEditForm } from "../components/catalog/CatalogItemEditForm";
-import { PriceHistoryTable } from "../components/priceHistory/PriceHistoryTable";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
@@ -27,8 +31,15 @@ export function CatalogItemDetailPage() {
   const { t } = useTranslation();
   const { itemId } = useParams<{ catalogId: string; itemId: string }>();
   const { data: item, isLoading, isError } = useCatalogItem(itemId);
+  const catalog = useCatalog(item?.catalogId ?? "");
+  const location = useLocation();
+  const navigate = useNavigate();
+  const { user } = useAuth();
+  const isAdmin = user?.role === "admin" || user === null; // user null: isolated render
+  // List URL (with its search, filters and page) we came from, if any.
+  const from = (location.state as { from?: string } | null)?.from;
+  const listUrl = from ?? (item ? `/catalogs/${item.catalogId}` : "/catalogs");
   const { data: ownership } = useOwnership(itemId);
-  const priceHistory = usePriceHistory(itemId);
   const priceLookup = usePriceLookup(itemId as string);
   const { data: collections = [] } = useCollections();
   const wishlist = useWishlist();
@@ -72,8 +83,25 @@ export function CatalogItemDetailPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="flex flex-wrap items-start gap-4">
-        <ItemCover src={item.coverImageUrl} title={item.title} size="lg" />
+      <div className="flex flex-wrap items-center gap-3">
+        <Button variant="secondary" type="button" onClick={() => navigate(listUrl)}>
+          ← {t("catalogUx.backToResults")}
+        </Button>
+        <Breadcrumb
+          items={[
+            { label: t("navigation.catalogs"), to: "/catalogs" },
+            { label: catalog.data?.name ?? "…", to: `/catalogs/${item.catalogId}` },
+            { label: item.title },
+          ]}
+        />
+      </div>
+      <div className="flex flex-wrap items-start gap-6">
+        <PhotoGallery
+          images={item.images ?? []}
+          coverUrl={item.coverImageUrl}
+          coverLocalUrl={item.coverLocalUrl}
+          title={item.title}
+        />
         <div>
         <h1 className="text-2xl font-bold">{item.title}</h1>
         {item.subtitle && <p className="text-gray-600">{item.subtitle}</p>}
@@ -83,6 +111,12 @@ export function CatalogItemDetailPage() {
             <Badge label={item.manufacturer} tone="neutral" />
           )}
           {item.publisher && <Badge label={item.publisher} tone="neutral" />}
+          {item.releaseYear && <Badge label={String(item.releaseYear)} tone="neutral" />}
+          {item.country && <Badge label={item.country} tone="neutral" />}
+          {Array.isArray(item.customFields?.editedFields) &&
+            (item.customFields.editedFields as string[]).length > 0 && (
+              <Badge label={t("catalogUx.edited")} tone="warning" />
+            )}
         </div>
         </div>
       </div>
@@ -113,9 +147,11 @@ export function CatalogItemDetailPage() {
         <Button variant="secondary" onClick={() => setShowWishlist(true)}>
           {t("collector.actions.addToWishlist")}
         </Button>
-        <Button variant="secondary" onClick={() => setShowEdit(true)}>
-          {t("catalogItemEdit.edit")}
-        </Button>
+        {isAdmin && (
+          <Button variant="secondary" onClick={() => setShowEdit(true)}>
+            {t("catalogItemEdit.edit")}
+          </Button>
+        )}
       </div>
 
       {item.variation && (
@@ -154,8 +190,19 @@ export function CatalogItemDetailPage() {
             {t("collector.price.error")}
           </p>
         )}
-        <PriceHistoryTable entries={priceHistory.data ?? []} />
       </Card>
+
+      <VariantsSection itemId={item.id} />
+
+      {isAdmin && <PhotoEditor itemId={item.id} images={item.images ?? []} />}
+
+      <PriceHistorySection catalogItemId={item.id} />
+
+      <p className="text-sm">
+        <Link to={listUrl} className="text-accent hover:underline">
+          ← {t("catalogUx.backToResults")}
+        </Link>
+      </p>
 
       <Modal
         isOpen={showAdd}

@@ -9,6 +9,7 @@ from sqlalchemy.orm import sessionmaker
 
 from api.models.base import Base
 from api.models.category import MainCategory, SubCategory
+from core.reference_data import PLATFORMS
 from seed import SEED_DATA, _is_postgres, seed_database
 
 
@@ -49,7 +50,7 @@ class TestSeedData:
 
     def test_total_subcategories_count(self) -> None:
         total = sum(len(d["subcategories"]) for d in SEED_DATA.values())
-        assert total == 20
+        assert total == 20 - 8 + len(PLATFORMS)
 
 
 class TestIsPostgres:

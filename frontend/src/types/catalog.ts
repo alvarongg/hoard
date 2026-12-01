@@ -5,6 +5,11 @@ export interface Catalog {
   description: string | null;
   totalItems: number;
   isActive: boolean;
+  isOfficial?: boolean;
+  kind?: string | null;
+  brand?: string | null;
+  platform?: string | null;
+  media?: string | null;
   createdAt: string;
   updatedAt: string;
 }
