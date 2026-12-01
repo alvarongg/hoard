@@ -367,7 +367,8 @@
       "searchNotes": "Search Notes",
       "status": "Status",
       "active": "Active",
-      "inactive": "Inactive"
+      "inactive": "Inactive",
+      "collections": "Collections I am looking for it in"
     },
     "filters": {
       "priority": "Priority",
@@ -375,7 +376,8 @@
       "status": "Status",
       "activeOnly": "Active only",
       "inactiveOnly": "Inactive only",
-      "includeAcquired": "Include acquired items"
+      "includeAcquired": "Include acquired items",
+      "collection": "Collection"
     },
     "acquire": {
       "title": "Mark as Acquired",
@@ -443,6 +445,9 @@
     },
     "goals": {
       "title": "Copies to complete or improve"
+    },
+    "collections": {
+      "label": "Target collections"
     }
   },
   "errors": {
@@ -514,7 +519,8 @@
       "toolUnavailable": "PostgreSQL client unavailable",
       "invalidFrequency": "Invalid frequency",
       "invalidRetention": "Invalid retention"
-    }
+    },
+    "saveFailed": "Could not save"
   },
   "search": {
     "title": "Search Catalog",
@@ -2130,5 +2136,16 @@
       "catalog": "Source: catalog",
       "none": "No URL: search is used"
     }
+  },
+  "collectionWishlist": {
+    "title": "Collection wishlist",
+    "badge": "Wishlist",
+    "show": "Show wishlist ({{count}})",
+    "add": "Add to wishlist",
+    "addTitle": "Add to this collection's wishlist",
+    "search": "Search the collection's catalogs",
+    "choose": "Catalog item",
+    "noMatches": "No results",
+    "submit": "Add"
   }
 }

@@ -81,10 +81,12 @@ export const collectorWorkflowApi = {
     wishlistItemId: string,
     collectionItem: CollectionItemCreate,
     removeFromWishlist: boolean,
+    collectionId?: string,
   ): Promise<unknown> =>
     fetchApi<unknown>(`/wishlist/${wishlistItemId}/acquire-and-add`, {
       method: "POST",
       body: JSON.stringify({
+        collection_id: collectionId,
         collection_item: toSnakeCase(collectionItem),
         remove_from_wishlist: removeFromWishlist,
       }),

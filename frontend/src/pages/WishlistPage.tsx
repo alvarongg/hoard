@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 import { useWishlist } from "../hooks/useWishlist";
+import { useCollections } from "../hooks/useCollections";
 import { WishlistCard } from "../components/wishlist/WishlistCard";
 import { GoalCopies } from "../components/wishlist/GoalCopies";
 import { WishlistFilters } from "../components/wishlist/WishlistFilters";
@@ -30,6 +31,8 @@ export function WishlistPage() {
   const [urgency, setUrgency] = useState<Urgency | undefined>();
   const [isActive, setIsActive] = useState<boolean | undefined>();
   const [includeAcquired, setIncludeAcquired] = useState(false);
+  const [collectionId, setCollectionId] = useState<string | undefined>();
+  const { data: collections = [] } = useCollections();
 
   // Modal state
   const [isFormOpen, setIsFormOpen] = useState(false);
@@ -44,6 +47,7 @@ export function WishlistPage() {
     remove,
     acquireExisting,
   } = useWishlist({
+    collectionId,
     priority,
     urgency,
     isActive,
@@ -95,6 +99,7 @@ export function WishlistPage() {
     setUrgency(undefined);
     setIsActive(undefined);
     setIncludeAcquired(false);
+    setCollectionId(undefined);
   };
 
   const editingItemData = editingItem ? items?.find((i) => i.id === editingItem) : null;
@@ -116,6 +121,9 @@ export function WishlistPage() {
         urgency={urgency}
         isActive={isActive}
         includeAcquired={includeAcquired}
+        collectionId={collectionId}
+        collections={collections}
+        onCollectionChange={setCollectionId}
         onPriorityChange={setPriority}
         onUrgencyChange={setUrgency}
         onIsActiveChange={setIsActive}

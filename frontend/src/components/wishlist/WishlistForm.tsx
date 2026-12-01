@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { WishlistItem, WishlistItemCreate, WishlistItemUpdate, Priority, Urgency } from "../../types/wishlist";
 import { Input } from "../ui/Input";
+import { useCollections } from "../../hooks/useCollections";
 
 interface WishlistFormProps {
   item?: WishlistItem | null;
@@ -22,6 +23,8 @@ interface WishlistFormProps {
 export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFormProps) {
   const { t } = useTranslation();
   const isEditing = !!item;
+  const { data: allCollections = [] } = useCollections();
+  const [collectionIds, setCollectionIds] = useState<string[]>(item?.collectionIds ?? []);
 
   const [formData, setFormData] = useState({
     desiredCondition: item?.desiredCondition ?? "",
@@ -88,12 +91,42 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
       searchNotes: formData.searchNotes || null,
       isActive: formData.isActive === "true",
     };
+    if (isEditing && collectionIds.length > 0) data.collectionIds = collectionIds;
 
     onSubmit(data);
   };
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
+      {isEditing && allCollections.length > 1 && (
+        <fieldset className="rounded-md border border-gray-300 p-3">
+          <legend className="px-1 text-sm font-medium text-gray-700">
+            {t("wishlist.form.collections")}
+          </legend>
+          <ul className="grid gap-1 sm:grid-cols-2">
+            {allCollections.map((c) => {
+              const checked = collectionIds.includes(c.id);
+              return (
+                <li key={c.id}>
+                  <label className="flex items-center gap-2 text-sm">
+                    <input
+                      type="checkbox"
+                      checked={checked}
+                      disabled={checked && collectionIds.length === 1}
+                      onChange={(e) =>
+                        setCollectionIds((prev) =>
+                          e.target.checked ? [...prev, c.id] : prev.filter((x) => x !== c.id),
+                        )
+                      }
+                    />
+                    {c.name}
+                  </label>
+                </li>
+              );
+            })}
+          </ul>
+        </fieldset>
+      )}
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="priority" className="block text-sm font-medium text-gray-700">

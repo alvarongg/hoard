@@ -6,6 +6,9 @@ interface WishlistFiltersProps {
   urgency: Urgency | undefined;
   isActive: boolean | undefined;
   includeAcquired: boolean;
+  collectionId?: string;
+  collections?: { id: string; name: string }[];
+  onCollectionChange?: (collectionId: string | undefined) => void;
   onPriorityChange: (priority: number | undefined) => void;
   onUrgencyChange: (urgency: Urgency | undefined) => void;
   onIsActiveChange: (isActive: boolean | undefined) => void;
@@ -26,6 +29,9 @@ export function WishlistFilters({
   urgency,
   isActive,
   includeAcquired,
+  collectionId,
+  collections = [],
+  onCollectionChange,
   onPriorityChange,
   onUrgencyChange,
   onIsActiveChange,
@@ -34,11 +40,32 @@ export function WishlistFilters({
 }: WishlistFiltersProps) {
   const { t } = useTranslation();
 
-  const hasFilters = priority !== undefined || urgency !== undefined || isActive !== undefined || includeAcquired;
+  const hasFilters = priority !== undefined || urgency !== undefined || isActive !== undefined || includeAcquired || collectionId !== undefined;
 
   return (
     <div className="rounded-lg border border-gray-200 bg-white p-4">
       <div className="flex flex-wrap items-end gap-4">
+        {onCollectionChange && (
+          <div>
+            <label htmlFor="filter-collection" className="block text-sm font-medium text-gray-700">
+              {t("wishlist.filters.collection")}
+            </label>
+            <select
+              id="filter-collection"
+              value={collectionId ?? ""}
+              onChange={(e) => onCollectionChange(e.target.value || undefined)}
+              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            >
+              <option value="">{t("common.all")}</option>
+              {collections.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.name}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+
         <div>
           <label htmlFor="filter-priority" className="block text-sm font-medium text-gray-700">
             {t("wishlist.filters.priority")}

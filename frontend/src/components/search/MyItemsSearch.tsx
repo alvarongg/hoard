@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -35,6 +35,8 @@ import type { ItemCondition, PartsSummaryCode } from "../../types/item";
 interface Props {
   /** Scope the search to one collection (embedded in its page; state stays local). */
   collectionId?: string;
+  /** Extra block rendered in the results column (e.g. wishlist cards); gets the search text. */
+  renderExtra?: (query: string) => ReactNode;
 }
 
 const RANGE_LABEL: Record<RangeKey, string> = {
@@ -66,7 +68,7 @@ function useSearchState(scoped: boolean): [MyItemsState, (next: MyItemsState) =>
   return [urlState, (next) => setSp(toParams(next), { replace: true })];
 }
 
-export function MyItemsSearch({ collectionId }: Props) {
+export function MyItemsSearch({ collectionId, renderExtra }: Props) {
   const { t, i18n } = useTranslation();
   const [state, setState] = useSearchState(Boolean(collectionId));
   const [qDraft, setQDraft] = useState(state.q);
@@ -319,6 +321,8 @@ export function MyItemsSearch({ collectionId }: Props) {
         >
           {data ? t("mySearch.count", { count: data.total }) : ""}
         </p>
+
+        {renderExtra?.(state.q)}
 
         {query.isLoading && <LoadingSpinner />}
         {query.error && !data && (
