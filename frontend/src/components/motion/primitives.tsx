@@ -8,6 +8,7 @@ import {
   useTransform,
   type HTMLMotionProps,
 } from "framer-motion";
+import { useMotionPreference } from "./MotionProvider";
 import {
   DURATION,
   HOVER_LIFT_PX,
@@ -94,7 +95,9 @@ export function AnimatedNumber({
   format?: (n: number) => string;
   className?: string;
 }) {
-  const reduce = useReducedMotion();
+  const osReduce = useReducedMotion();
+  const { reduceMotion } = useMotionPreference();
+  const reduce = osReduce || reduceMotion;
   const motionValue = useMotionValue(reduce ? value : 0);
   const text = useTransform(motionValue, format);
 
