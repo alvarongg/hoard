@@ -54,7 +54,8 @@
     "backups": "Copias",
     "settings": "Configuración",
     "pending": "Pendientes",
-    "myItems": "Mis ítems"
+    "myItems": "Mis ítems",
+    "locations": "Ubicaciones"
   },
   "home": {
     "welcome": "Bienvenido a H.O.A.R.D.",
@@ -1542,5 +1543,110 @@
     "backupReady": "Backup descargado: {{file}}. Guardalo antes de continuar.",
     "backupAgain": "Descargar de nuevo",
     "backupFirst": "El botón para borrar se habilita cuando descargues el backup."
+  },
+  "locations": {
+    "title": "Ubicaciones",
+    "treeLabel": "Árbol de ubicaciones",
+    "itemsCount_one": "{{count}} ítem",
+    "itemsCount_other": "{{count}} ítems",
+    "name": "Nombre",
+    "kind": "Tipo (casa, habitación, caja...)",
+    "kinds": {
+      "house": "casa",
+      "room": "habitación",
+      "furniture": "mueble",
+      "shelf": "estante",
+      "box": "caja"
+    },
+    "itemsTable": "Ítems en esta ubicación",
+    "selectAll": "Seleccionar todos los ítems",
+    "select": "Seleccionar {{title}}",
+    "item": "Ítem",
+    "condition": "Condición",
+    "where": "Ubicación",
+    "batchActions": "Acciones sobre los ítems seleccionados",
+    "selectedCount_one": "{{count}} seleccionado",
+    "selectedCount_other": "{{count}} seleccionados",
+    "moveTo": "Mover a",
+    "noLocation": "Sin ubicación",
+    "moveSelected": "Mover seleccionados",
+    "breadcrumbs": "Ruta de ubicación",
+    "root": "Todas las ubicaciones",
+    "addChild": "Agregar sububicación",
+    "create": "Crear",
+    "deleteConfirm": "¿Eliminar \"{{name}}\"? Sus ítems y sububicaciones pasan a la ubicación superior.",
+    "whatIsHere": "Qué hay aquí",
+    "includeDescendants_one": "Incluir sububicaciones ({{count}} ítem en total)",
+    "includeDescendants_other": "Incluir sububicaciones ({{count}} ítems en total)",
+    "emptyHere": "Todavía no hay nada aquí",
+    "emptyHereHint": "Asigná ítems desde la lista \"Sin asignar\".",
+    "unassigned": "Ítems sin ubicación",
+    "unassignedHint": "Ítems que todavía no tienen ubicación. Seleccionalos y movelos a una ubicación.",
+    "filterItems": "Filtrar por título",
+    "noUnassigned": "Todos los ítems tienen ubicación",
+    "addRoot": "Nueva ubicación",
+    "emptyTree": "Todavía no hay ubicaciones. Creá la primera (por ejemplo, tu casa).",
+    "pickOne": "Elegí una ubicación",
+    "pickOneHint": "Seleccioná una del árbol para ver qué contiene."
+  },
+  "labels": {
+    "title": "Etiquetas QR",
+    "sheet": "Hoja de etiquetas imprimible",
+    "qrFor": "Código QR de {{title}}",
+    "kind": {
+      "location": "Ubicación",
+      "item": "Ítem"
+    },
+    "printSelected": "Imprimir etiquetas de la selección",
+    "printLocation": "Imprimir etiqueta de la ubicación",
+    "nothing": "No hay etiquetas seleccionadas",
+    "nothingHint": "Elegí una ubicación o ítems desde la página de Ubicaciones.",
+    "size": "Tamaño de etiqueta",
+    "sizes": {
+      "small": "Chica (38 mm)",
+      "medium": "Mediana (63 mm)",
+      "large": "Grande (95 mm)"
+    },
+    "print": "Imprimir",
+    "hint": "Imprimí en papel A4 al 100 % de escala. Los QR se generan en este servidor y no necesitan internet.",
+    "download": "Descargar {{format}} de {{title}}",
+    "opening": "Abriendo...",
+    "notFound": "Esta etiqueta apunta a algo que ya no existe."
+  },
+  "audit": {
+    "start": "Iniciar auditoría",
+    "listTitle": "Auditorías",
+    "none": "Todavía no hay auditorías",
+    "noneHint": "Iniciá una desde una ubicación.",
+    "title": "Auditoría: {{path}}",
+    "backToLocation": "Volver a la ubicación",
+    "summary": "Esperados {{expected}}, encontrados {{found}}, faltantes {{missing}}, sobrantes {{surplus}}.",
+    "summaryShort": "{{found}} encontrados, {{missing}} faltantes, {{surplus}} sobrantes",
+    "status": {
+      "pending": "Por revisar",
+      "found": "Encontrados",
+      "missing": "Faltantes",
+      "surplus": "Sobrantes (figuran en otra ubicación)"
+    },
+    "sessionStatus": {
+      "open": "Abierta",
+      "closed": "Cerrada"
+    },
+    "cameFrom": "estaba en: {{path}}",
+    "markFound": "Encontrado",
+    "markMissing": "Falta",
+    "undo": "Deshacer",
+    "markFoundLabel": "Marcar {{title}} como encontrado",
+    "markMissingLabel": "Marcar {{title}} como faltante",
+    "undoLabel": "Deshacer la marca de {{title}}",
+    "codeLabel": "Código escaneado o enlace del ítem",
+    "codePlaceholder": "Pegá o escribí un código de etiqueta y presioná Enter",
+    "addCode": "Agregar",
+    "scanFailed": "Ese código no es una etiqueta de ítem válida o el ítem no existe.",
+    "close": "Cerrar auditoría",
+    "unassignMissing": "Quitar también la ubicación de los faltantes",
+    "apply": "Aplicar correcciones",
+    "applied": "Correcciones aplicadas: {{moved}} sobrantes movidos aquí, {{unassigned}} faltantes sin ubicación.",
+    "alreadyApplied": "Las correcciones de esta auditoría ya se aplicaron."
   }
 }

@@ -54,7 +54,8 @@
     "backups": "Sicherungen",
     "settings": "Einstellungen",
     "pending": "Ausstehend",
-    "myItems": "Meine Objekte"
+    "myItems": "Meine Objekte",
+    "locations": "Standorte"
   },
   "home": {
     "welcome": "Willkommen bei H.O.A.R.D.",
@@ -1542,5 +1543,110 @@
     "backupReady": "Backup heruntergeladen: {{file}}. Bewahre es auf, bevor du fortfährst.",
     "backupAgain": "Erneut herunterladen",
     "backupFirst": "Der Löschen-Button wird aktiv, sobald du das Backup heruntergeladen hast."
+  },
+  "locations": {
+    "title": "Standorte",
+    "treeLabel": "Standortbaum",
+    "itemsCount_one": "{{count}} Objekt",
+    "itemsCount_other": "{{count}} Objekte",
+    "name": "Name",
+    "kind": "Typ (Haus, Raum, Kiste...)",
+    "kinds": {
+      "house": "Haus",
+      "room": "Raum",
+      "furniture": "Möbel",
+      "shelf": "Regal",
+      "box": "Kiste"
+    },
+    "itemsTable": "Objekte an diesem Standort",
+    "selectAll": "Alle Objekte auswählen",
+    "select": "{{title}} auswählen",
+    "item": "Objekt",
+    "condition": "Zustand",
+    "where": "Standort",
+    "batchActions": "Aktionen für ausgewählte Objekte",
+    "selectedCount_one": "{{count}} ausgewählt",
+    "selectedCount_other": "{{count}} ausgewählt",
+    "moveTo": "Verschieben nach",
+    "noLocation": "Kein Standort",
+    "moveSelected": "Auswahl verschieben",
+    "breadcrumbs": "Brotkrümelnavigation",
+    "root": "Alle Standorte",
+    "addChild": "Unterstandort hinzufügen",
+    "create": "Erstellen",
+    "deleteConfirm": "\"{{name}}\" löschen? Objekte und Unterstandorte rücken zum übergeordneten Standort auf.",
+    "whatIsHere": "Was hier ist",
+    "includeDescendants_one": "Unterstandorte einbeziehen ({{count}} Objekt insgesamt)",
+    "includeDescendants_other": "Unterstandorte einbeziehen ({{count}} Objekte insgesamt)",
+    "emptyHere": "Noch nichts hier",
+    "emptyHereHint": "Weise Objekte aus der Liste „Nicht zugewiesen“ zu.",
+    "unassigned": "Nicht zugewiesene Objekte",
+    "unassignedHint": "Objekte ohne Standort. Auswählen und an einen Standort verschieben.",
+    "filterItems": "Nach Titel filtern",
+    "noUnassigned": "Alle Objekte haben einen Standort",
+    "addRoot": "Neuer Standort",
+    "emptyTree": "Noch keine Standorte. Lege den ersten an (z. B. dein Haus).",
+    "pickOne": "Wähle einen Standort",
+    "pickOneHint": "Wähle einen Standort im Baum, um den Inhalt zu sehen."
+  },
+  "labels": {
+    "title": "QR-Etiketten",
+    "sheet": "Druckbare Etikettenseite",
+    "qrFor": "QR-Code für {{title}}",
+    "kind": {
+      "location": "Standort",
+      "item": "Objekt"
+    },
+    "printSelected": "Etiketten der Auswahl drucken",
+    "printLocation": "Standortetikett drucken",
+    "nothing": "Keine Etiketten ausgewählt",
+    "nothingHint": "Wähle auf der Standortseite einen Standort oder Objekte aus.",
+    "size": "Etikettengröße",
+    "sizes": {
+      "small": "Klein (38 mm)",
+      "medium": "Mittel (63 mm)",
+      "large": "Groß (95 mm)"
+    },
+    "print": "Drucken",
+    "hint": "Auf A4 mit 100 % Skalierung drucken. Die QR-Codes werden auf diesem Server erzeugt, ohne Internet.",
+    "download": "{{format}} von {{title}} herunterladen",
+    "opening": "Wird geöffnet...",
+    "notFound": "Dieses Etikett verweist auf etwas, das nicht mehr existiert."
+  },
+  "audit": {
+    "start": "Inventur starten",
+    "listTitle": "Inventuren",
+    "none": "Noch keine Inventuren",
+    "noneHint": "Starte eine von einem Standort aus.",
+    "title": "Inventur: {{path}}",
+    "backToLocation": "Zurück zum Standort",
+    "summary": "Erwartet {{expected}}, gefunden {{found}}, fehlend {{missing}}, überzählig {{surplus}}.",
+    "summaryShort": "{{found}} gefunden, {{missing}} fehlend, {{surplus}} überzählig",
+    "status": {
+      "pending": "Zu prüfen",
+      "found": "Gefunden",
+      "missing": "Fehlend",
+      "surplus": "Überzählig (anderswo geführt)"
+    },
+    "sessionStatus": {
+      "open": "Offen",
+      "closed": "Abgeschlossen"
+    },
+    "cameFrom": "war in: {{path}}",
+    "markFound": "Gefunden",
+    "markMissing": "Fehlt",
+    "undo": "Rückgängig",
+    "markFoundLabel": "{{title}} als gefunden markieren",
+    "markMissingLabel": "{{title}} als fehlend markieren",
+    "undoLabel": "Markierung von {{title}} rückgängig machen",
+    "codeLabel": "Gescannter Code oder Objekt-Link",
+    "codePlaceholder": "Etikettencode einfügen oder eingeben und Enter drücken",
+    "addCode": "Hinzufügen",
+    "scanFailed": "Dieser Code ist kein gültiges Objektetikett oder das Objekt existiert nicht.",
+    "close": "Inventur abschließen",
+    "unassignMissing": "Standort fehlender Objekte ebenfalls entfernen",
+    "apply": "Korrekturen anwenden",
+    "applied": "Korrekturen angewendet: {{moved}} überzählige hierher verschoben, {{unassigned}} fehlende ohne Standort.",
+    "alreadyApplied": "Die Korrekturen dieser Inventur wurden bereits angewendet."
   }
 }
