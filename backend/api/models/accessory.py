@@ -112,6 +112,9 @@ class ItemComponent(UUIDMixin, TimestampMixin, Base):
     component_type: Mapped[str | None] = mapped_column(
         String(50), nullable=True,
     )
+    #: Template key (``cartridge``, ``box``...) and role (primary, packaging...).
+    component_key: Mapped[str | None] = mapped_column(String(50), nullable=True)
+    role: Mapped[str | None] = mapped_column(String(30), nullable=True)
     is_present: Mapped[bool] = mapped_column(Boolean, default=True)
     condition: Mapped[str | None] = mapped_column(String(50), nullable=True)
     condition_notes: Mapped[str | None] = mapped_column(Text, nullable=True)

@@ -28,6 +28,8 @@ class ItemImage(UUIDMixin, Base):
     height: Mapped[int | None] = mapped_column(Integer, nullable=True)
     image_type: Mapped[str | None] = mapped_column(String(50), nullable=True)
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
+    #: Part of the item this photo shows (template key) or None for "general".
+    component_key: Mapped[str | None] = mapped_column(String(50), nullable=True)
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
     is_primary: Mapped[bool] = mapped_column(Boolean, default=False)
     uploaded_at: Mapped[datetime] = mapped_column(

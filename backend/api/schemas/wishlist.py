@@ -199,6 +199,31 @@ class WishlistItemUpdate(BaseModel):
         return value
 
 
+class WishlistOwnership(BaseModel):
+    """Whether the user already owns this catalog item (or another edition)."""
+
+    state: str = Field(
+        "none",
+        description="owned (same catalog item) | edition (same group) | none",
+    )
+    collection_item_id: str | None = Field(
+        None, description="Owned copy (same item) or the other-edition copy"
+    )
+    in_collection: bool = Field(
+        False, description="The owned copy already belongs to the wishlist's collection"
+    )
+    edition_label: str | None = Field(
+        None, description="Region / variation of the other edition owned"
+    )
+    edition_catalog_item_id: str | None = None
+
+
+class WishlistAcquireExisting(BaseModel):
+    """Add an already-owned copy to the wishlist's collection."""
+
+    collection_item_id: StrUUID
+
+
 class WishlistItemResponse(WishlistItemBase):
     """Schema returned when reading a wishlist item."""
 
@@ -213,6 +238,9 @@ class WishlistItemResponse(WishlistItemBase):
     catalog_title: str | None = Field(None, description="Title of the catalog item")
     catalog_cover_image_url: str | None = Field(
         None, description="Cover image URL of the catalog item"
+    )
+    ownership: WishlistOwnership | None = Field(
+        None, description="Ownership of this item / other editions"
     )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")

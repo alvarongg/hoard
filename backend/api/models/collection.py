@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import datetime
 from typing import TYPE_CHECKING
 
 from sqlalchemy import (
@@ -13,6 +14,11 @@ from sqlalchemy import (
     Numeric,
     String,
     Text,
+    and_,
+    exists,
+    false,
+    func,
+    or_,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
@@ -100,8 +106,12 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
         String(200), nullable=True,
     )
 
-    # Authenticity
+    # Authenticity (original | repro | bootleg). ``is_authentic`` is kept in
+    # sync for compatibility: it is True only for ``original``.
     is_authentic: Mapped[bool] = mapped_column(Boolean, default=True)
+    authenticity: Mapped[str] = mapped_column(
+        String(20), default="original", server_default="original", nullable=False,
+    )
     authenticity_notes: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     # Storage
@@ -167,6 +177,21 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
         String(200), nullable=True,
     )
 
+    # Free-text purchase source (when no supplier applies, e.g. "Otro")
+    acquisition_source: Mapped[str | None] = mapped_column(String(200), nullable=True)
+
+    # Goals: shown as "Incompleto" / "A mejorar" badges in every collection.
+    to_complete: Mapped[bool] = mapped_column(
+        Boolean, default=False, server_default=false(), nullable=False,
+    )
+    to_improve: Mapped[bool] = mapped_column(
+        Boolean, default=False, server_default=false(), nullable=False,
+    )
+    #: ``[{"key": "box", "target_condition": "good" | null}]``
+    improve_parts: Mapped[list | None] = mapped_column(JSON, nullable=True)
+    #: Denormalised parts summary ``{"code", "held": [...], "missing": [...]}``.
+    parts_summary: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+
     # Custom / tags / sale
     custom_fields: Mapped[dict] = mapped_column(JSON, nullable=False, default=dict)
     tags: Mapped[list | None] = mapped_column(StringArray, nullable=True)
@@ -176,6 +201,10 @@ class CollectionItem(UUIDMixin, TimestampMixin, Base):
     )
 
     # Relationships
+    memberships: Mapped[list[CollectionItemMembership]] = relationship(
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+    )
     collection: Mapped[Collection] = relationship(back_populates="items")
     catalog_item: Mapped[CatalogItem] = relationship()
     supplier: Mapped[Supplier | None] = relationship(back_populates="collection_items")
@@ -226,3 +255,46 @@ class CollectionCatalog(TimestampMixin, Base):
             f"<CollectionCatalog(collection_id={self.collection_id!r}, "
             f"catalog_id={self.catalog_id!r})>"
         )
+
+
+class CollectionItemMembership(Base):
+    """One physical copy can belong to several collections (N:M).
+
+    ``CollectionItem.collection_id`` stays as the copy's "home" collection and
+    is also a membership.
+    """
+
+    __tablename__ = "collection_item_memberships"
+
+    collection_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("collections.id", ondelete="CASCADE"),
+        primary_key=True,
+    )
+    collection_item_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("collection_items.id", ondelete="CASCADE"),
+        primary_key=True,
+    )
+    added_at: Mapped[datetime] = mapped_column(
+        DateTime, server_default=func.now(), nullable=False,
+    )
+
+    def __repr__(self) -> str:
+        return (
+            f"<CollectionItemMembership(collection_id={self.collection_id!r}, "
+            f"collection_item_id={self.collection_item_id!r})>"
+        )
+
+
+def membership_filter(collection_id: str):
+    """SQL condition: the copy is held by ``collection_id`` (home or membership)."""
+    return or_(
+        CollectionItem.collection_id == collection_id,
+        exists().where(
+            and_(
+                CollectionItemMembership.collection_item_id == CollectionItem.id,
+                CollectionItemMembership.collection_id == collection_id,
+            )
+        ),
+    )

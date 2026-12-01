@@ -34,6 +34,31 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("standard_components", "name_en", "VARCHAR(100)", "VARCHAR(100)"),
     ("standard_components", "is_default", "BOOLEAN NOT NULL DEFAULT TRUE",
      "BOOLEAN NOT NULL DEFAULT 1"),
+    # Stage 2/3: parts, authenticity, goals, photo tagging.
+    ("collection_items", "authenticity", "VARCHAR(20) NOT NULL DEFAULT 'original'",
+     "VARCHAR(20) NOT NULL DEFAULT 'original'"),
+    ("collection_items", "acquisition_source", "VARCHAR(200)", "VARCHAR(200)"),
+    ("collection_items", "to_complete", "BOOLEAN NOT NULL DEFAULT FALSE",
+     "BOOLEAN NOT NULL DEFAULT 0"),
+    ("collection_items", "to_improve", "BOOLEAN NOT NULL DEFAULT FALSE",
+     "BOOLEAN NOT NULL DEFAULT 0"),
+    ("collection_items", "improve_parts", "JSONB", "JSON"),
+    ("collection_items", "parts_summary", "JSONB", "JSON"),
+    ("item_components", "component_key", "VARCHAR(50)", "VARCHAR(50)"),
+    ("item_components", "role", "VARCHAR(30)", "VARCHAR(30)"),
+    ("item_images", "component_key", "VARCHAR(50)", "VARCHAR(50)"),
+)
+
+#: Idempotent data backfills run after the columns/tables exist (both dialects).
+BACKFILLS: tuple[str, ...] = (
+    # is_authentic=false used to mean "bootleg".
+    "UPDATE collection_items SET authenticity = 'bootleg' "
+    "WHERE is_authentic = :f AND authenticity = 'original'",
+    # Every copy is a member of its home collection.
+    "INSERT INTO collection_item_memberships (collection_id, collection_item_id, added_at) "
+    "SELECT ci.collection_id, ci.id, CURRENT_TIMESTAMP FROM collection_items ci "
+    "WHERE NOT EXISTS (SELECT 1 FROM collection_item_memberships m "
+    "WHERE m.collection_id = ci.collection_id AND m.collection_item_id = ci.id)",
 )
 
 #: Indexes that back the faceted catalog search (PostgreSQL only; ``IF NOT EXISTS``).
@@ -68,6 +93,9 @@ def _add_missing_columns(sync_conn: Connection) -> None:
     if is_pg:
         for stmt in PG_INDEXES:
             sync_conn.execute(text(stmt))
+    if insp.has_table("collection_items") and insp.has_table("collection_item_memberships"):
+        for stmt in BACKFILLS:
+            sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})
 
 
 async def ensure_schema(engine: AsyncEngine) -> None:

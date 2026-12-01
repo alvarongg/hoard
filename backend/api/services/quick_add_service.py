@@ -179,7 +179,21 @@ class QuickAddService:
         await self._db.flush()
         catalog.total_items = (catalog.total_items or 0) + 1
 
-        ci_payload = data.collection_item.model_dump()
+        from api.models.collection import CollectionItemMembership
+        from api.services.collection_item_service import (
+            CollectionItemService,
+            sync_authenticity,
+        )
+        from api.services.item_parts_service import ItemPartsService
+
+        src = data.collection_item
+        ci_payload = src.model_dump(exclude={"purchase_source", "parts"})
+        sync_authenticity(ci_payload)
+        if ci_payload.get("improve_parts") is not None:
+            ci_payload["improve_parts"] = [dict(p) for p in ci_payload["improve_parts"]]
+        await CollectionItemService(self._db)._apply_source(  # noqa: SLF001
+            ci_payload, src.purchase_source
+        )
         ci_payload["catalog_item_id"] = catalog_item.id
         if ci_payload.get("custom_fields") is None:
             ci_payload.pop("custom_fields", None)
@@ -187,6 +201,15 @@ class QuickAddService:
             collection_id=collection_id, **ci_payload
         )
         self._db.add(collection_item)
+        await self._db.flush()
+        self._db.add(
+            CollectionItemMembership(
+                collection_id=collection_id, collection_item_id=collection_item.id
+            )
+        )
+        parts = ItemPartsService(self._db)
+        rows = await parts.ensure_parts(collection_item, src.parts)
+        await parts._refresh_summary(collection_item, rows)  # noqa: SLF001
 
         await self._pending.open(
             "catalog_item",
