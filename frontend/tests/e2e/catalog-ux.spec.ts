@@ -132,8 +132,10 @@ test.describe('Navigation back to the list', () => {
     const catalogs = (await (await request.get('/api/catalogs?limit=200')).json()) as Array<{
       id: string;
       total_items: number;
+      platform?: string | null;
     }>;
-    const big = catalogs.find((c) => c.total_items > 100);
+    // Book catalogs have no platform/region facets: pick one that does.
+    const big = catalogs.find((c) => c.total_items > 100 && c.platform);
     test.skip(!big, 'needs a catalog with more than one page');
     await page.goto(`/catalogs/${big!.id}`);
     await expect(page.getByTestId('facet-platform').or(page.getByTestId('facet-region')).first()).toBeVisible();
