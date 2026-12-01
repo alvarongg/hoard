@@ -70,7 +70,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
     );
   }
 
-  const link = data.link?.url ?? null;
+  const link = data.url ?? data.link?.url ?? null;
   const values = GLOBAL_PRICE_KEYS.filter((k) => data.latest?.prices?.[k] != null);
   const day = data.latest?.observedAt?.slice(0, 10);
 

@@ -2110,5 +2110,25 @@
       "acquired": "Erworben",
       "recent": "Zuletzt hinzugefügt"
     }
+  },
+  "pricechartingUrl": {
+    "title": "PriceCharting-Seite",
+    "field": "PriceCharting-URL",
+    "save": "URL speichern",
+    "reset": "Zurücksetzen",
+    "open": "Auf PriceCharting öffnen",
+    "search": "Auf PriceCharting suchen",
+    "pageName": "Von der Erweiterung gelesene Seite: {{name}}",
+    "mismatch": "Der Seitenname passt nicht zu diesem Eintrag. Prüfe, ob es das richtige Produkt ist.",
+    "rereadPending": "URL aktualisiert: Die Erweiterung liest die Preise erneut in deinem Browser.",
+    "loadError": "Die PriceCharting-URL konnte nicht geladen werden.",
+    "invalid": "Ungültige URL: Sie muss https://www.pricecharting.com/game/… oder /console/… sein",
+    "origin": {
+      "collection": "Quelle: manuell (dieses Exemplar)",
+      "wishlist": "Quelle: manuell (Wunschliste)",
+      "catalog_manual": "Quelle: manuell (Katalog)",
+      "catalog": "Quelle: Katalog",
+      "none": "Keine URL: Suche wird verwendet"
+    }
   }
 }

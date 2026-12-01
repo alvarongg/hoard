@@ -13,6 +13,7 @@ import { PriceHistorySection } from "../components/priceHistory/PriceHistorySect
 import { useCollections } from "../hooks/useCollections";
 import { useOwnership } from "../hooks/useCollectorWorkflow";
 import { GlobalPriceCard } from "../components/priceHistory/GlobalPriceCard";
+import { PriceChartingUrlEditor } from "../components/priceHistory/PriceChartingUrlEditor";
 import { ItemSources } from "../components/catalog/ItemSources";
 import { CatalogItemPartsEditor } from "../components/catalog/CatalogItemPartsEditor";
 import { useUpdateCatalogItem } from "../hooks/useUpdateCatalogItem";
@@ -177,6 +178,8 @@ export function CatalogItemDetailPage() {
       {item.description && <p>{item.description}</p>}
 
       <GlobalPriceCard catalogItemId={item.id} />
+
+      <PriceChartingUrlEditor kind="catalog" targetId={item.id} />
 
       <ItemSources item={item} />
 

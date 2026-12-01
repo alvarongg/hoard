@@ -2110,5 +2110,25 @@
       "acquired": "Acquired",
       "recent": "Recently added"
     }
+  },
+  "pricechartingUrl": {
+    "title": "PriceCharting page",
+    "field": "PriceCharting URL",
+    "save": "Save URL",
+    "reset": "Reset",
+    "open": "Open on PriceCharting",
+    "search": "Search on PriceCharting",
+    "pageName": "Page read by the extension: {{name}}",
+    "mismatch": "The page name does not match this item. Check it is the right product.",
+    "rereadPending": "URL updated: the extension will read the prices again from your browser.",
+    "loadError": "Could not load the PriceCharting URL.",
+    "invalid": "Invalid URL: it must be https://www.pricecharting.com/game/… or /console/…",
+    "origin": {
+      "collection": "Source: manual (this copy)",
+      "wishlist": "Source: manual (wishlist)",
+      "catalog_manual": "Source: manual (catalog)",
+      "catalog": "Source: catalog",
+      "none": "No URL: search is used"
+    }
   }
 }

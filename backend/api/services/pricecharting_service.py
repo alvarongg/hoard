@@ -10,6 +10,8 @@ read model for the UI card.
 
 from __future__ import annotations
 
+import re
+import unicodedata
 import urllib.parse
 from datetime import UTC, date, datetime
 from decimal import Decimal
@@ -50,6 +52,7 @@ PRESET_SELECTORS: dict[str, Any] = {
 }
 
 _VERIFY_MARK = "verificación"
+NAME_MATCH_MIN_RATIO = 0.5
 
 
 def search_url(title: str, platform: str | None = None) -> str:
@@ -70,6 +73,20 @@ def item_link(item: CatalogItem) -> dict | None:
         if isinstance(link, dict) and link.get("site") == SITE and link.get("url"):
             return link
     return None
+
+
+def _tokens(text: str) -> set[str]:
+    folded = unicodedata.normalize("NFKD", text.lower())
+    folded = "".join(c for c in folded if not unicodedata.combining(c))
+    return {t for t in re.findall(r"[a-z0-9]+", folded) if len(t) > 2}
+
+
+def name_mismatch(title: str, page_name: str | None) -> bool:
+    """True when the product page read by the extension does not look like the item."""
+    wanted, got = _tokens(title), _tokens(page_name or "")
+    if not wanted or not got:
+        return False
+    return len(wanted & got) / len(wanted) < NAME_MATCH_MIN_RATIO
 
 
 def _now() -> datetime:
@@ -148,11 +165,13 @@ class PriceChartingService:
             "origin": origin,
             "search_url": search_url(item.title, await self._platform(item)),
             "page_name": None,
+            "name_mismatch": False,
             "state": "none",
         }
         watch = await self._find_watch(wi.id) if wi is not None else None
         if watch is not None:
             out["page_name"] = watch.last_name
+            out["name_mismatch"] = name_mismatch(item.title, watch.last_name)
             out["state"] = (
                 "pending" if watch.last_checked_at is None
                 or (watch.url_changed_at and watch.last_checked_at < watch.url_changed_at)
@@ -366,6 +385,7 @@ class PriceChartingService:
             "url": self._effective(item)[0],
             "origin": self._effective(item)[1],
             "page_name": None,
+            "name_mismatch": False,
             "url_changed_at": None,
             "in_wishlist": bool(wanted),
             "watch_id": watch.id if watch else None,
@@ -392,6 +412,7 @@ class PriceChartingService:
         cutoff = watch.url_changed_at if watch is not None else None
         if watch is not None:
             out["page_name"] = watch.last_name
+            out["name_mismatch"] = name_mismatch(item.title, watch.last_name)
             out["url_changed_at"] = cutoff
             conds = [PriceObservation.watch_id == watch.id, PriceObservation.ok.is_(True)]
             if cutoff is not None:
