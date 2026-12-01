@@ -1,0 +1,1418 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "cartridge",
+        "name_en": "Cartridge",
+        "name_es": "Cartucho",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": false,
+        "key": "tray",
+        "name_en": "Tray / inner protector",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "spine_card",
+        "name_en": "Spine card / obi",
+        "name_es": "Spine card / obi",
+        "role": "insert"
+      },
+      {
+        "default": false,
+        "key": "protective_sleeve",
+        "name_en": "Protective sleeve / bag",
+        "name_es": "Funda / bolsa",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "registration_card",
+        "name_en": "Registration card",
+        "name_es": "Tarjeta de registro / garantía",
+        "role": "insert"
+      }
+    ],
+    "description": "Todas las ediciones físicas de Virtual Boy",
+    "id": "vb",
+    "kind": "videogame",
+    "media": "cartridge",
+    "name": "Nintendo Virtual Boy",
+    "platform": "Virtual Boy",
+    "source_name": "No-Intro DAT (libretro-database) + libretro-thumbnails",
+    "source_type": "no-intro",
+    "source_url": "https://github.com/libretro/libretro-database",
+    "system": "vb",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Virtual Boy"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/3-D%20Tetris%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "BB71B522",
+        "franchise": "Tetris",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "3-D Tetris (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 3,
+        "release_year": 1996,
+        "serial": "VUE-VPBE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "T&E Soft",
+      "external_id": "nointro:vb:BB71B522",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/3-D%20Tetris%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/3-D%20Tetris%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/3-D%20Tetris%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "14f9c009-7ccf-5c17-a396-621cb123b0ae",
+      "release_year": 1996,
+      "title": "3-D Tetris",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "C9710A36",
+        "genre": "Pinball",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Galactic Pinball (Japan, USA) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Intelligent Systems",
+      "external_id": "nointro:vb:C9710A36",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Galactic%20Pinball%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Nintendo",
+      "region": "JP/NA",
+      "related_items_group": "90f3fea9-86db-5cec-8909-9900ecc0a117",
+      "release_year": null,
+      "title": "Galactic Pinball",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Golf%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "2199AF41",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Golf (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 11,
+        "release_year": 1995,
+        "serial": "VUE-VVGE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Technical Engineering Support",
+      "external_id": "nointro:vb:2199AF41",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Golf%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Golf%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Golf%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "417096d0-3168-5b33-b2fc-8048a7e9a9af",
+      "release_year": 1995,
+      "title": "Golf",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Innsmouth%20no%20Yakata%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "83CB6A00",
+        "genre": "Lightgun Shooter",
+        "image_match": "exact",
+        "no_intro_name": "Innsmouth no Yakata (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1995,
+        "serial": "VUE-VIMJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Betop",
+      "external_id": "nointro:vb:83CB6A00",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Innsmouth%20no%20Yakata%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "I'Max",
+      "region": "JP",
+      "related_items_group": "19fda748-00a4-55f6-a46b-a4c03d79a5e5",
+      "release_year": 1995,
+      "title": "Innsmouth no Yakata",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "A44DE03C",
+        "genre": "Adventure",
+        "image_match": "exact",
+        "no_intro_name": "Jack Bros. (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 10,
+        "release_year": 1995,
+        "serial": "VUE-VJBE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atlus",
+      "external_id": "nointro:vb:A44DE03C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Jack%20Bros.%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Jack%20Bros.%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Atlus",
+      "region": "NA",
+      "related_items_group": "bbd6db6f-42e3-58ac-ac00-2a968b3a2929",
+      "release_year": 1995,
+      "title": "Jack Bros.",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "CAB61E8B",
+        "genre": "Adventure",
+        "image_match": "exact",
+        "no_intro_name": "Jack Bros. no Meiro de Hiihoo! (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1995,
+        "serial": "VUE-VJBJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Atlus",
+      "external_id": "nointro:vb:CAB61E8B",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Jack%20Bros.%20no%20Meiro%20de%20Hiihoo%21%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Atlus",
+      "region": "JP",
+      "related_items_group": "4fce2efd-ba86-5fcf-8648-50c0628f6452",
+      "release_year": 1995,
+      "title": "Jack Bros. no Meiro de Hiihoo!",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "A47DE78C",
+        "genre": "Platform",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Mario Clash (Japan, USA) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nintendo",
+      "external_id": "nointro:vb:A47DE78C",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Mario%20Clash%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Nintendo",
+      "region": "JP/NA",
+      "related_items_group": "cb2861f6-cfb8-5fb2-9cb4-e3feea8ba254",
+      "release_year": null,
+      "title": "Mario Clash",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "7CE7460D",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Mario's Tennis (Japan, USA) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nintendo",
+      "external_id": "nointro:vb:7CE7460D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Mario%27s%20Tennis%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Nintendo",
+      "region": "JP/NA",
+      "related_items_group": "384c99cb-769b-5ea3-95a1-9e21290a631b",
+      "release_year": null,
+      "title": "Mario's Tennis",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Nester%27s%20Funky%20Bowling%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "DF4D56B4",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Nester's Funky Bowling (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 2,
+        "release_year": 1996,
+        "serial": "VUE-VNFE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Saffire Corporation",
+      "external_id": "nointro:vb:DF4D56B4",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Nester%27s%20Funky%20Bowling%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "0ae34bd0-2987-54ff-9c61-20ac1a60223b",
+      "release_year": 1996,
+      "title": "Nester's Funky Bowling",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Panic%20Bomber%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "19BB2DFB",
+        "franchise": "Bomberman",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Panic Bomber (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VH2E-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson",
+      "external_id": "nointro:vb:19BB2DFB",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Panic%20Bomber%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Panic%20Bomber%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Panic%20Bomber%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "10950441-fad6-5928-bd17-40506befff68",
+      "release_year": 1995,
+      "title": "Panic Bomber",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "7E85C45D",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Red Alarm (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1995,
+        "serial": "VUE-VREJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Technical Engineering Support",
+      "external_id": "nointro:vb:7E85C45D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Red%20Alarm%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Red%20Alarm%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "JP",
+      "related_items_group": "aa822992-e7c8-5007-b3a6-3782a3f0875e",
+      "release_year": 1995,
+      "title": "Red Alarm",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "AA10A7B4",
+        "genre": "Simulation",
+        "image_match": "exact",
+        "no_intro_name": "Red Alarm (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "VUE-VREE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Technical Engineering Support",
+      "external_id": "nointro:vb:AA10A7B4",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Red%20Alarm%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Red%20Alarm%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Red%20Alarm%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "aa822992-e7c8-5007-b3a6-3782a3f0875e",
+      "release_year": 1995,
+      "title": "Red Alarm",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "44788197",
+        "franchise": "SD Gundam",
+        "genre": "Strategy",
+        "image_match": "exact",
+        "no_intro_name": "SD Gundam - Dimension War (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VSDJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Bandai Namco",
+      "external_id": "nointro:vb:44788197",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/SD%20Gundam%20-%20Dimension%20War%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Bandai Namco",
+      "region": "JP",
+      "related_items_group": "73b57e57-f247-57c8-a61e-ab101793d95c",
+      "release_year": 1995,
+      "title": "SD Gundam: Dimension War",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "FA44402D",
+        "franchise": "Space Invaders",
+        "genre": "Compilation",
+        "image_match": "exact",
+        "no_intro_name": "Space Invaders - Virtual Collection (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VSPJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Taito",
+      "external_id": "nointro:vb:FA44402D",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Space%20Invaders%20-%20Virtual%20Collection%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Taito",
+      "region": "JP",
+      "related_items_group": "acbb26ce-8335-56d0-a5c9-0f9ea9b49865",
+      "release_year": 1995,
+      "title": "Space Invaders: Virtual Collection",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Squash%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "60895693",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Space Squash (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 9,
+        "release_year": 1995,
+        "serial": "VUE-VSSJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Tomcat System",
+      "external_id": "nointro:vb:60895693",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Space%20Squash%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Space%20Squash%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Space%20Squash%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Coconuts Japan",
+      "region": "JP",
+      "related_items_group": "0549c96b-cee9-56d3-8485-6cab44e843b9",
+      "release_year": 1995,
+      "title": "Space Squash",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/T_E%20Virtual%20Golf%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "6BA07915",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "T&E Virtual Golf (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1995,
+        "serial": "VUE-VVGJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Technical Engineering Support",
+      "external_id": "nointro:vb:6BA07915",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/T_E%20Virtual%20Golf%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "JP",
+      "related_items_group": "da899cd4-734a-5a10-8692-58682a048798",
+      "release_year": 1995,
+      "title": "T&E Virtual Golf",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "36103000",
+        "genre": "Sports",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Teleroboxer (Japan, USA) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nintendo",
+      "external_id": "nointro:vb:36103000",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Teleroboxer%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Nintendo",
+      "region": "JP/NA",
+      "related_items_group": "c15c3851-5057-5eb2-a359-276a92d1bc4b",
+      "release_year": null,
+      "title": "Teleroboxer",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Tobidase%21%20Panibon%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "40498F5E",
+        "franchise": "Bomberman",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Tobidase! Panibon (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 7,
+        "release_year": 1995,
+        "serial": "VUE-VH2J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson",
+      "external_id": "nointro:vb:40498F5E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Tobidase%21%20Panibon%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Tobidase%21%20Panibon%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Tobidase%21%20Panibon%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "JP",
+      "related_items_group": "cac8d333-e994-5861-8fb7-456aa5762573",
+      "release_year": 1995,
+      "title": "Tobidase! Panibon",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/V-Tetris%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "3CCB67AE",
+        "franchise": "Tetris",
+        "genre": "Puzzle",
+        "image_match": "same_game",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "V-Tetris (Japan) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1995,
+        "serial": "VUE-VTRJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Locomotive Corporation",
+      "external_id": "nointro:vb:3CCB67AE",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/V-Tetris%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/V-Tetris%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/V-Tetris%20%28Japan%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Bullet Proof Software",
+      "region": "JP",
+      "related_items_group": "26bef37f-957b-5d7d-9299-c88b90f30057",
+      "release_year": 1995,
+      "title": "V-Tetris",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9E9B8B92",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Vertical Force (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1995,
+        "serial": "VUE-VH3J-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson",
+      "external_id": "nointro:vb:9E9B8B92",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Vertical%20Force%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Vertical%20Force%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "JP",
+      "related_items_group": "a5d71f02-e8a6-5b27-b916-28ba01980f80",
+      "release_year": 1995,
+      "title": "Vertical Force",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "4C32BA5E",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Vertical Force (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VH3E-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Hudson",
+      "external_id": "nointro:vb:4C32BA5E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Vertical%20Force%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Vertical%20Force%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Vertical%20Force%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Nintendo",
+      "region": "NA",
+      "related_items_group": "a5d71f02-e8a6-5b27-b916-28ba01980f80",
+      "release_year": 1995,
+      "title": "Vertical Force",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Bowling%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "20688279",
+        "genre": "Sports",
+        "image_match": "same_game",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Virtual Bowling (Japan) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VVBJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Athena",
+      "external_id": "nointro:vb:20688279",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Bowling%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Bowling%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Bowling%20%28Japan%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Athena",
+      "region": "JP",
+      "related_items_group": "cd5bc56d-4f08-5d32-a6f5-1f4710441b68",
+      "release_year": 1995,
+      "title": "Virtual Bowling",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan",
+          "USA"
+        ],
+        "crc32": "133E9372",
+        "genre": "Platform",
+        "image_match": "exact",
+        "languages": [
+          "En"
+        ],
+        "no_intro_name": "Virtual Boy Wario Land (Japan, USA) (En)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nintendo",
+      "external_id": "nointro:vb:133E9372",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Boy%20Wario%20Land%20%28Japan%2C%20USA%29%20%28En%29.png"
+        }
+      ],
+      "language": "En",
+      "publisher": "Nintendo",
+      "region": "JP/NA",
+      "related_items_group": "568d1a9c-9888-568f-98a2-55ca882a9c83",
+      "release_year": null,
+      "title": "Virtual Boy Wario Land",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Fishing%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "526CC969",
+        "genre": "Hunting and Fishing",
+        "image_match": "exact",
+        "no_intro_name": "Virtual Fishing (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 10,
+        "release_year": 1995,
+        "serial": "VUE-VVFJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Locomotive Corporation",
+      "external_id": "nointro:vb:526CC969",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Fishing%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Fishing%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Fishing%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Pack In Video",
+      "region": "JP",
+      "related_items_group": "72036cee-fa85-5fa1-849e-0f1a9f611fed",
+      "release_year": 1995,
+      "title": "Virtual Fishing",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Lab%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "8989FE0A",
+        "genre": "Puzzle",
+        "image_match": "exact",
+        "no_intro_name": "Virtual Lab (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 12,
+        "release_year": 1995,
+        "serial": "VUE-VJVJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Nacoty",
+      "external_id": "nointro:vb:8989FE0A",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Lab%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Lab%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Lab%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "J-Wing",
+      "region": "JP",
+      "related_items_group": "d67decc7-369c-57cc-91b5-cecca24d1c8c",
+      "release_year": 1995,
+      "title": "Virtual Lab",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20League%20Baseball%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "736B40D6",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Virtual League Baseball (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_month": 9,
+        "release_year": 1995,
+        "serial": "VUE-VVPE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Kemco",
+      "external_id": "nointro:vb:736B40D6",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20League%20Baseball%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20League%20Baseball%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20League%20Baseball%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Kemco",
+      "region": "NA",
+      "related_items_group": "4ca89b0c-d007-576b-8a23-18a9159b279a",
+      "release_year": 1995,
+      "title": "Virtual League Baseball",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png",
+      "custom_fields": {
+        "countries": [
+          "Japan"
+        ],
+        "crc32": "9BA8BB5E",
+        "genre": "Sports",
+        "image_match": "exact",
+        "no_intro_name": "Virtual Pro Yakyuu '95 (Japan)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_month": 8,
+        "release_year": 1995,
+        "serial": "VUE-VVPJ-JPN",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Kemco",
+      "external_id": "nointro:vb:9BA8BB5E",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Virtual%20Pro%20Yakyuu%20%2795%20%28Japan%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Kemco",
+      "region": "JP",
+      "related_items_group": "5749919b-4e42-589f-9a00-6aa86c1647ec",
+      "release_year": 1995,
+      "title": "Virtual Pro Yakyuu '95",
+      "variation": null
+    },
+    {
+      "cover_image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Waterworld%20%28USA%29.png",
+      "custom_fields": {
+        "countries": [
+          "USA"
+        ],
+        "crc32": "82A95E51",
+        "genre": "Shoot'em Up",
+        "image_match": "exact",
+        "no_intro_name": "Waterworld (USA)",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "serial": "VUE-VWEE-USA",
+        "source": "No-Intro via libretro-database",
+        "unlicensed": false
+      },
+      "developer": "Ocean",
+      "external_id": "nointro:vb:82A95E51",
+      "images": [
+        {
+          "source": "libretro-thumbnails",
+          "type": "box_front",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Waterworld%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "title_screen",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Titles/Waterworld%20%28USA%29.png"
+        },
+        {
+          "source": "libretro-thumbnails",
+          "type": "screenshot",
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Snaps/Waterworld%20%28USA%29.png"
+        }
+      ],
+      "language": null,
+      "publisher": "Ocean",
+      "region": "NA",
+      "related_items_group": "74ff1e57-2941-5ba2-91ef-23a2aad70363",
+      "release_year": 1995,
+      "title": "Waterworld",
+      "variation": null
+    }
+  ],
+  "schema_version": "2.0"
+}

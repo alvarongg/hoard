@@ -33,7 +33,9 @@ _GROUP_NS = uuid.UUID("6f1d9a52-6a57-4f4a-9a3d-6c1e2b7f0a10")
 _EXCLUDE = re.compile(
     r"^(beta|proto|prototype|sample|demo|kiosk|debug|hack|pirate|aftermarket|homebrew|"
     r"program|test program|competition cart|virtual console|switch online|"
-    r"[^)]*collection|[^)]*classic mini|[^)]*nintendo power|e-reader)\b",
+    r"[^)]*collection|[^)]*classic mini|[^)]*nintendo power|e-reader|"
+    r"preview|pre-release|sampler|trial|bios|digital|psn|eshop|download play|"
+    r"umd video|umd music|satellaview|dsiware|wiiware|wii shop)\b",
     re.IGNORECASE,
 )
 _REGION_TAG = {
@@ -67,17 +69,24 @@ def fetch_text(url: str, cache: Path, *, use_network: bool) -> str:
     return text
 
 
-def fetch_dats(system: str, cache_dir: Path, *, use_network: bool) -> dict[str, str]:
+def fetch_dats(
+    system: str, cache_dir: Path, *, use_network: bool, source: str = "no-intro"
+) -> dict[str, str]:
+    """Fetch the main DAT (``no-intro`` or ``redump``) plus metadata DATs.
+
+    The main DAT is always returned under the ``"no-intro"`` key (historic name).
+    """
     out = {}
-    for field in ("no-intro", *META_FIELDS):
+    for field in (source, *META_FIELDS):
         url = DB_RAW.format(field=field, system=quote(system))
         cache = cache_dir / "libretro-database" / field / f"{system}.dat"
         try:
-            out[field] = fetch_text(url, cache, use_network=use_network)
+            text = fetch_text(url, cache, use_network=use_network)
         except Exception:  # metadata files are optional
-            if field == "no-intro":
+            if field == source:
                 raise
-            out[field] = ""
+            text = ""
+        out["no-intro" if field == source else field] = text
     return out
 
 
@@ -217,7 +226,107 @@ def image_for(
     return None, None
 
 
-# ----------------------------- items -----------------------------
+_KIND_TYPE = {"Named_Boxarts": "box_front", "Named_Titles": "title_screen", "Named_Snaps": "screenshot"}
+IMAGE_SOURCE = "libretro-thumbnails"
+
+
+def images_for(
+    names: list[str], head: str, region: str | None, repo: str,
+    files: dict[str, set[str]], indexes: dict[str, dict],
+) -> tuple[list[dict], str | None]:
+    """Every image of the exact release (best kind first), else the same game's.
+
+    ``names`` are the No-Intro/Redump names to try (several discs of one edition).
+    Returns ``(images, match)`` with ``match`` in ``exact`` | ``same_game`` | None.
+    """
+    out: list[dict] = []
+    for kind in covers.KINDS:
+        for name in names:
+            wanted = thumb_name(name)
+            if wanted in files.get(kind, set()):
+                out.append({"url": covers.RAW.format(repo=repo, kind=kind, name=quote(wanted)),
+                            "type": _KIND_TYPE[kind], "source": IMAGE_SOURCE})
+                break
+    if out:
+        return out, "exact"
+    picked_region = {"NA": "NA", "PAL": "PAL", "JP": "JP", "BR": "BR"}.get(region or "")
+    for kind in covers.KINDS:
+        other = covers.pick(indexes[kind], head, picked_region)
+        if other:
+            out.append({"url": covers.RAW.format(repo=repo, kind=kind, name=quote(other)),
+                        "type": _KIND_TYPE[kind], "source": IMAGE_SOURCE})
+    return out, ("same_game" if out else None)
+
+
+class ThumbIndex:
+    """File sets and title indexes of one libretro-thumbnails repo."""
+
+    def __init__(self, repo: str, cache_dir: Path, *, use_network: bool) -> None:
+        self.repo = repo
+        names = covers.fetch_names(repo, cache_dir, use_network=use_network)
+        self.files = {kind: set(names.get(kind, [])) for kind in covers.KINDS}
+        self.indexes = {kind: covers.build_index(names.get(kind, [])) for kind in covers.KINDS}
+
+    def images(self, names: list[str], head: str, region: str | None) -> tuple[list[dict], str | None]:
+        return images_for(names, head, region, self.repo, self.files, self.indexes)
+
+
+def release_flags(game: dict, name: str) -> tuple[str, list[str], dict, bool] | None:
+    """Parse a DAT game block: ``(head, tags, info, unlicensed)`` or None if excluded."""
+    rom = game.get("rom") if isinstance(game.get("rom"), dict) else {}
+    head, tags = split_name(name)
+    # Some flags (Aftermarket, Homebrew, Pirate, Unl) appear only on the ROM file name.
+    _rom_head, rom_tags = split_name(str(rom.get("name", "")).rsplit(".", 1)[0])
+    if not is_collectible([*tags, *rom_tags]):
+        return None
+    info = classify_tags(tags)
+    info["unlicensed"] = info["unlicensed"] or any(t.lower() == "unl" for t in rom_tags)
+    return head, tags, info, info["unlicensed"]
+
+
+def make_item(
+    *, prefix: str, system_id: str, platform_label: str, name: str, head: str, info: dict,
+    crc: str, meta: dict[str, str], images: list[dict], match: str | None,
+    source_label: str, name_key: str, extra_custom: dict | None = None, serial: str | None = None,
+) -> dict:
+    region = "/".join(info["regions"]) or None  # e.g. "NA/PAL" for (USA, Europe)
+    year = int(meta["releaseyear"]) if meta.get("releaseyear", "").isdigit() else None
+    custom = {
+        "platform": platform_label,
+        name_key: name,
+        "regions": info["regions"],
+        "countries": info["countries"],
+        "languages": info["languages"],
+        "crc32": crc or None,
+        "serial": meta.get("serial") or serial,
+        "genre": meta.get("genre"),
+        "franchise": meta.get("franchise"),
+        "release_year": year,
+        "release_month": int(meta["releasemonth"]) if meta.get("releasemonth", "").isdigit() else None,
+        "unlicensed": info["unlicensed"],
+        "image_match": match,
+        "source": source_label,
+        **(extra_custom or {}),
+    }
+    return {
+        "external_id": f"{prefix}:{system_id}:{crc or covers.normalize_title(name)}",
+        "title": display_title(head),
+        "region": region,
+        "language": ",".join(info["languages"]) or None,
+        "developer": meta.get("developer"),
+        "publisher": meta.get("publisher"),
+        "variation": ", ".join(info["variation"]) or None,
+        "release_year": year,
+        "related_items_group": group_id(system_id, head),
+        "cover_image_url": images[0]["url"] if images else None,
+        "images": images,
+        "custom_fields": {k: v for k, v in custom.items() if v not in (None, [], "")},
+    }
+
+
+def clean_meta(meta: dict[str, dict[str, str]], crc: str) -> dict[str, str]:
+    m = {k: v for k, v in meta.get(crc, {}).items() if _clean(v)}
+    return {k: _clean(v) for k, v in m.items()}
 
 
 def build_items(
@@ -229,64 +338,38 @@ def build_items(
     cache_dir: Path,
     use_network: bool,
     report: list[str],
+    thumbs: ThumbIndex | None = None,
 ) -> list[dict]:
     dats = fetch_dats(dat_system, cache_dir, use_network=use_network)
     meta = metadata_by_crc(dats)
-    names = covers.fetch_names(thumbs_repo, cache_dir, use_network=use_network)
-    files = {kind: set(names.get(kind, [])) for kind in covers.KINDS}
-    indexes = {kind: covers.build_index(names.get(kind, [])) for kind in covers.KINDS}
+    thumbs = thumbs or ThumbIndex(thumbs_repo, cache_dir, use_network=use_network)
 
     items: list[dict] = []
+    seen: set[str] = set()
     for game in parse_dat(dats["no-intro"]):
         name = str(game.get("name", "")).strip()
         if not name:
             continue
         rom = game.get("rom") if isinstance(game.get("rom"), dict) else {}
-        head, tags = split_name(name)
-        # Some flags (Aftermarket, Homebrew, Pirate, Unl) appear only on the ROM file name.
-        _rom_head, rom_tags = split_name(str(rom.get("name", "")).rsplit(".", 1)[0])
-        if not is_collectible([*tags, *rom_tags]):
+        parsed = release_flags(game, name)
+        if parsed is None:
             report.append(f"skip (not a retail release): {name}")
             continue
-        info = classify_tags(tags)
-        info["unlicensed"] = info["unlicensed"] or any(t.lower() == "unl" for t in rom_tags)
-        region = "/".join(info["regions"]) or None  # e.g. "NA/PAL" for (USA, Europe)
+        head, _tags, info, _unl = parsed
         crc = str(rom.get("crc", "")).upper()
-        m = {k: v for k, v in meta.get(crc, {}).items() if _clean(v)}
-        m = {k: _clean(v) for k, v in m.items()}
-        url, match = image_for(name, head, region, thumbs_repo, files, indexes)
-        if not url:
+        key = crc or name
+        if key in seen:  # identical dump listed twice
+            continue
+        seen.add(key)
+        region = "/".join(info["regions"]) or None
+        images, match = thumbs.images([name], head, region)
+        if not images:
             report.append(f"no image: {name}")
-        custom = {
-            "platform": platform_label,
-            "no_intro_name": name,
-            "regions": info["regions"],
-            "countries": info["countries"],
-            "crc32": crc or None,
-            "serial": m.get("serial"),
-            "genre": m.get("genre"),
-            "franchise": m.get("franchise"),
-            "release_year": int(m["releaseyear"]) if m.get("releaseyear", "").isdigit() else None,
-            "release_month": int(m["releasemonth"]) if m.get("releasemonth", "").isdigit() else None,
-            "unlicensed": info["unlicensed"],
-            "image_match": match,
-            "source": "No-Intro via libretro-database",
-        }
-        variation = ", ".join(info["variation"]) or None
-        items.append(
-            {
-                "external_id": f"nointro:{system_id}:{crc or covers.normalize_title(name)}",
-                "title": display_title(head),
-                "region": region,
-                "language": ",".join(info["languages"]) or None,
-                "developer": m.get("developer"),
-                "publisher": m.get("publisher"),
-                "variation": variation,
-                "related_items_group": group_id(system_id, head),
-                "cover_image_url": url,
-                "custom_fields": {k: v for k, v in custom.items() if v not in (None, [], "")},
-            }
-        )
+        items.append(make_item(
+            prefix="nointro", system_id=system_id, platform_label=platform_label, name=name,
+            head=head, info=info, crc=crc, meta=clean_meta(meta, crc), images=images, match=match,
+            source_label="No-Intro via libretro-database", name_key="no_intro_name",
+        ))
     return items
 
 
