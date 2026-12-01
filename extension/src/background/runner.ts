@@ -1,6 +1,7 @@
 // Ciclo de revisión con dependencias inyectadas (testeable sin Chrome).
 import type { ApiResult, ObservationBody, PageReading, ReadLogEntry, Watch } from "@/types";
 import {
+  CHALLENGE_BACKOFF_MS,
   detectLoginWall,
   type FailureMap,
   pickNext,
@@ -13,6 +14,8 @@ import {
 export interface RunnerState {
   failures: FailureMap;
   lastByDomain: Record<string, number>;
+  /** Dominios en espera por un desafío anti-bot (ms epoch). */
+  domainUntil?: Record<string, number>;
 }
 
 export interface RunnerDeps {
@@ -41,14 +44,32 @@ export interface CycleSummary {
 
 export const PRICE_NOT_FOUND = "selector de precio no encontrado";
 export const LOGIN_REQUIRED = "requiere iniciar sesión";
+export const CHALLENGE = "requiere verificación del navegador";
+
+const STOCK_BY_HINT = { in: "In stock", out: "Out of stock" } as const;
 
 /** Convierte la lectura en el cuerpo de la observación (la extensión no interpreta precios). */
 export function toObservation(watch: Watch, r: PageReading): ObservationBody {
+  if (r.challenge && !r.priceFound) return { ok: false, error: CHALLENGE };
   const wall = detectLoginWall(watch.url, r.finalUrl, r.hasPassword, r.priceFound);
   if (wall) return { ok: false, error: LOGIN_REQUIRED };
   if (!r.priceFound) return { ok: false, error: PRICE_NOT_FOUND };
-  const body: ObservationBody = { ok: true, name_text: r.nameText, price_text: r.priceText };
-  if (r.stockText) body.stock_text = r.stockText;
+
+  // Datos estructurados primero; si la página ofrece varios precios distintos
+  // (variantes) no se pueden asociar a la variante vigilada y manda el elemento marcado.
+  const st = r.structured && !r.structured.ambiguous && watch.selectors.adapter !== "pricecharting" ? r.structured : null;
+  const structuredText = st?.price ? `${st.currency ? `${st.currency} ` : ""}${st.price}` : "";
+  const body: ObservationBody = { ok: true, name_text: r.nameText };
+  const priceText = (structuredText || r.priceText).slice(0, 200);
+  if (priceText) body.price_text = priceText;
+  if (structuredText) body.structured_price_text = structuredText.slice(0, 200);
+  if (r.priceText) body.picked_price_text = r.priceText.slice(0, 200);
+
+  const hint = !st?.availability && !r.stockText && r.stockHint ? STOCK_BY_HINT[r.stockHint] : "";
+  const stock = [st?.availability, r.stockText, hint].filter(Boolean).join(" | ").slice(0, 300);
+  if (stock) body.stock_text = stock;
+  if (r.extraTexts && Object.keys(r.extraTexts).length) body.extra_texts = r.extraTexts;
+  if (r.resolvedUrl) body.resolved_url = r.resolvedUrl;
   return body;
 }
 
@@ -72,6 +93,10 @@ export async function runCycle(deps: RunnerDeps): Promise<CycleSummary> {
     if (!next) break;
     if (next.waitMs > 0) await deps.sleep(next.waitMs);
     queue.splice(queue.indexOf(next.watch), 1);
+    if ((state.domainUntil?.[next.watch.domain] ?? 0) > deps.now()) {
+      summary.deferred++;
+      continue;
+    }
     await processOne(deps, state, next.watch, summary);
     await deps.saveState(state);
     if (queue.length) await deps.sleep(randomPauseMs(deps.random()));
@@ -79,7 +104,7 @@ export async function runCycle(deps: RunnerDeps): Promise<CycleSummary> {
   return summary;
 }
 
-async function processOne(deps: RunnerDeps, state: RunnerState, watch: Watch, summary: CycleSummary): Promise<void> {
+async function processOne(deps: RunnerDeps, state: RunnerState, watch: Watch, summary: CycleSummary): Promise<ObservationBody> {
   let body: ObservationBody;
   try {
     body = toObservation(watch, await deps.readPage(watch));
@@ -88,19 +113,39 @@ async function processOne(deps: RunnerDeps, state: RunnerState, watch: Watch, su
   }
   state.lastByDomain[watch.domain] = deps.now();
   summary.processed++;
+  if (body.error === CHALLENGE) {
+    state.domainUntil = { ...(state.domainUntil ?? {}), [watch.domain]: deps.now() + CHALLENGE_BACKOFF_MS };
+  }
   if (body.ok) {
     summary.ok++;
     state.failures = recordSuccess(state.failures, watch.id);
   } else {
     summary.failed++;
-    state.failures = recordFailure(state.failures, watch.id, deps.now(), { immediate: body.error === LOGIN_REQUIRED });
+    state.failures = recordFailure(state.failures, watch.id, deps.now(), {
+      immediate: body.error === LOGIN_REQUIRED || body.error === CHALLENGE,
+      ...(body.error === CHALLENGE ? { backoffMs: CHALLENGE_BACKOFF_MS } : {}),
+    });
   }
-  await deps.client.observation(watch.id, body);
+  const sent = await deps.client.observation(watch.id, body);
   await deps.log({
     at: new Date(deps.now()).toISOString(),
     domain: watch.domain,
     ok: body.ok,
     price: body.price_text ?? "",
-    error: body.error ?? "",
+    error: body.error ?? (sent.ok ? "" : `no se pudo informar al backend (${sent.error})`),
   });
+  return body;
+}
+
+/** "Revisar ahora" de un solo watch: ignora `due`, backoff y pausa. */
+export async function checkOne(deps: RunnerDeps, watchId: string): Promise<{ ok: boolean; error?: string; price?: string }> {
+  const listed = await deps.client.watches();
+  if (!listed.ok) return { ok: false, error: `backend: ${listed.error}` };
+  const watch = listed.data.find((w) => w.id === watchId);
+  if (!watch) return { ok: false, error: "watch no encontrado" };
+  const state = await deps.loadState();
+  const summary: CycleSummary = { processed: 0, ok: 0, failed: 0, deferred: 0 };
+  const body = await processOne(deps, state, watch, summary);
+  await deps.saveState(state);
+  return body.ok ? { ok: true, price: body.price_text } : { ok: false, error: body.error };
 }

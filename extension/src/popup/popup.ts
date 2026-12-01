@@ -1,6 +1,6 @@
 // Popup: estado, alta de watches y confirmación del alta pendiente.
 import { describeApiError } from "@/background/client";
-import type { ApiResult, PendingWatch, PingResponse, WishlistOption } from "@/types";
+import type { ApiResult, PendingWatch, PingResponse, Watch, WishlistOption } from "@/types";
 
 const SEARCH_DEBOUNCE_MS = 250;
 const INTERVAL_OPTIONS: [number, string][] = [[60, "Cada hora"], [180, "Cada 3 h"], [360, "Cada 6 h"], [720, "Cada 12 h"], [1440, "Cada día"]];
@@ -112,12 +112,61 @@ async function renderPending(): Promise<void> {
   box.append(h, iv, cur, save, drop);
 }
 
+function describeLast(w: Watch): string {
+  if (w.last_status === "error" || (w.last_error && w.last_status !== "ok")) return `Error: ${w.last_error ?? "desconocido"}`;
+  if (!w.last_checked_at) return "Sin revisar todavía";
+  const price = w.last_price ? `${w.last_price} ${w.last_currency ?? ""}`.trim() : "sin precio";
+  const stock = w.last_in_stock === null ? "" : w.last_in_stock ? " · en stock" : " · sin stock";
+  return `${price}${stock} · ${new Date(w.last_checked_at).toLocaleString("es-AR")}`;
+}
+
+async function renderWatches(): Promise<void> {
+  const box = $("watchlist");
+  const res = await send<ApiResult<Watch[]>>({ type: "watches" });
+  box.replaceChildren();
+  if (!res.ok) return;
+  for (const w of res.data.filter((x) => x.enabled)) {
+    const row = document.createElement("div");
+    row.className = "watch";
+    const title = document.createElement("b");
+    title.textContent = w.item_title;
+    const info = document.createElement("div");
+    info.textContent = `${w.domain} — ${describeLast(w)}`;
+    if (w.last_error) info.className = "err";
+    row.append(title, info);
+    const origin = `${new URL(w.url).origin}/*`;
+    if (!(await chrome.permissions.contains({ origins: [origin] }))) {
+      const allow = document.createElement("button");
+      allow.type = "button";
+      allow.textContent = "Permitir sitio";
+      allow.addEventListener("click", async () => {
+        if (await chrome.permissions.request({ origins: [origin] })) await renderWatches();
+        else say("Sin permiso para ese sitio no se puede revisar.", true);
+      });
+      row.append(allow);
+    }
+    const now = document.createElement("button");
+    now.type = "button";
+    now.textContent = "Revisar ahora";
+    now.addEventListener("click", async () => {
+      now.disabled = true;
+      say(`Revisando ${w.domain}…`);
+      const r = await send<{ ok: boolean; error?: string; price?: string }>({ type: "checkOne", id: w.id });
+      say(r.ok ? `${w.domain}: ${r.price ?? "ok"}` : `${w.domain}: ${r.error ?? "error"}`, !r.ok);
+      await renderWatches();
+    });
+    row.append(now);
+    box.append(row);
+  }
+}
+
 $("watch").addEventListener("click", () => void openPicker());
 $("options").addEventListener("click", () => void chrome.runtime.openOptionsPage());
 $("check").addEventListener("click", async () => {
   say("Revisando…");
   const r = await send<{ processed?: number; ok?: number; failed?: number; skipped?: string }>({ type: "checkNow" });
   say(r.skipped ? `No se revisó (${r.skipped}).` : `Revisadas ${r.processed}: ${r.ok} ok, ${r.failed} con error.`);
+  await renderWatches();
 });
 $("pause").addEventListener("click", async () => {
   const paused = $("pause").getAttribute("aria-pressed") !== "true";
@@ -127,3 +176,4 @@ $("pause").addEventListener("click", async () => {
 
 void refreshStatus();
 void renderPending();
+void renderWatches();

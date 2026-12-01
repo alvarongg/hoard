@@ -1,4 +1,4 @@
-// Empaqueta dist/ en hoard-pricewatch-extension.zip usando el `zip` del sistema.
+// Empaqueta dist/ en hoard-price-watch.zip usando el `zip` del sistema.
 // (Sin dependencia de npm; si `zip` no está, lo avisa pero no falla: el
 // entregable sigue siendo dist/.)
 import { execFileSync } from "node:child_process";
@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const dist = join(root, "dist");
-const out = join(root, "hoard-pricewatch-extension.zip");
+const out = join(root, "hoard-price-watch.zip");
 
 if (!existsSync(dist)) {
   console.error("[zip] falta dist/. Corré `npm run build` primero.");
