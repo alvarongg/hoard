@@ -31,4 +31,4 @@ def test_upgrade_then_downgrade_creates_and_drops_table_and_is_idempotent() -> N
             assert {"rate_date", "base", "quote", "rate", "source"} <= cols
             module.downgrade()
             assert not sa.inspect(conn).has_table("fx_manual_rates")
-    assert (module.revision, module.down_revision) == ("014_fx_prices", "008")
+    assert (module.revision, module.down_revision) == ("014_fx_prices", "013_barcodes")
