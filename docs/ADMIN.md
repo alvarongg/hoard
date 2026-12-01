@@ -15,6 +15,7 @@ Las lee `docker-compose.yml` desde un archivo `.env` junto a él (plantilla: [`.
 | `SECRET_KEY` | `change-this…` | Firma las cookies de sesión. Usá una cadena larga y aleatoria (`openssl rand -hex 32`). Cambiarla cierra todas las sesiones. |
 | `CORS_ORIGINS` | `http://localhost,http://localhost:3000` | Orígenes permitidos, separados por coma. Agregá el origen público si accedés por otro host/puerto. |
 | `UPLOAD_DIR` | `/app/uploads` | Fotos subidas y espejo de fotos de catálogo (volumen `uploads`). |
+| `ATTACHMENT_MAX_MB` | `20` | Tamaño máximo de cada documento adjunto a un ítem (PDF/imagen). Se guardan en `UPLOAD_DIR/_private`, que ni la API estática ni Nginx sirven. |
 | `BACKUP_DIR` | `/app/backups` | Dónde se guardan los backups y `initial_admin_password.txt`. |
 | `VITE_API_URL` | `/api` | Base de la API para el frontend. |
 
