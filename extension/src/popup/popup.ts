@@ -1,6 +1,7 @@
 // Popup: estado, alta de watches y confirmación del alta pendiente.
 import { describeApiError } from "@/background/client";
 import { describeWatch, originOf } from "@/shared/watchStatus";
+import { buildEditPanel } from "./editPanel";
 import type { Diagnosis } from "@/background/sw";
 import type { ApiResult, PendingWatch, PingResponse, ReadLogEntry, Watch, WishlistOption } from "@/types";
 
@@ -203,7 +204,10 @@ async function renderWatches(): Promise<void> {
     title.append(badge);
     const info = document.createElement("div");
     const price = w.last_price ? `${w.last_price} ${w.last_currency ?? ""}`.trim() : "sin precio";
-    info.textContent = `${w.domain} — ${price} · ${view.lastText} · ${view.nextText}`;
+    const stock = w.last_stock_status && w.last_stock_status !== "unknown"
+      ? ` · stock: ${w.last_stock_status}${w.last_stock_quantity != null ? ` (${w.last_stock_quantity})` : ""}`
+      : "";
+    info.textContent = `${w.label || w.domain} — ${price}${stock} · ${view.lastText} · ${view.nextText}`;
     row.append(title, info);
     if (view.reason) {
       const why = document.createElement("div");
@@ -234,6 +238,23 @@ async function renderWatches(): Promise<void> {
       await renderAll();
     });
     row.append(now);
+    const edit = document.createElement("button");
+    edit.type = "button";
+    edit.textContent = "Editar";
+    edit.setAttribute("aria-expanded", "false");
+    let panel: HTMLElement | null = null;
+    edit.addEventListener("click", () => {
+      if (panel) {
+        panel.remove();
+        panel = null;
+        edit.setAttribute("aria-expanded", "false");
+        return;
+      }
+      panel = buildEditPanel(w, { send, say, refresh: renderAll });
+      row.append(panel);
+      edit.setAttribute("aria-expanded", "true");
+    });
+    row.append(edit);
     box.append(row);
   }
   if (!box.children.length) box.textContent = "No hay páginas vigiladas todavía.";

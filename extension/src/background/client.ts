@@ -5,8 +5,10 @@ import type {
   ApiResult,
   ObservationBody,
   PingResponse,
+  PreviewResponse,
   Watch,
   WatchCreate,
+  WatchPatch,
   WishlistOption,
 } from "@/types";
 
@@ -71,6 +73,20 @@ export class HoardClient {
 
   createWatch(body: WatchCreate): Promise<ApiResult<Watch>> {
     return this.post("/extension/watches", body);
+  }
+
+  /** Edita un watch existente; si cambia qué significa una lectura, el backend pide releer ya. */
+  updateWatch(watchId: string, patch: WatchPatch): Promise<ApiResult<Watch>> {
+    return this.request(`/extension/watches/${encodeURIComponent(watchId)}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(patch),
+    });
+  }
+
+  /** Cómo interpreta la app un precio/stock leído (no guarda nada). */
+  preview(body: object): Promise<ApiResult<PreviewResponse>> {
+    return this.post("/extension/preview", body);
   }
 
   observation(watchId: string, body: ObservationBody): Promise<ApiResult<unknown>> {

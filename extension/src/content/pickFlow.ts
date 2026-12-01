@@ -10,22 +10,28 @@ export const STEP_PROMPTS: Record<FieldName, string> = {
 };
 
 export interface PickFlow {
+  /** Modo "elegir elemento" de UN campo de un watch existente (sin recorrer los 3 pasos). */
+  single?: FieldName;
   stepIndex: number;
   selectors: Selectors;
   /** Elemento marcado, pendiente de confirmar. */
   candidate: FieldSelector | null;
 }
 
-export function initialFlow(): PickFlow {
-  return { stepIndex: 0, selectors: {}, candidate: null };
+export function initialFlow(single?: FieldName): PickFlow {
+  return { ...(single ? { single } : {}), stepIndex: 0, selectors: {}, candidate: null };
+}
+
+function stepsOf(flow: PickFlow): readonly FieldName[] {
+  return flow.single ? [flow.single] : STEPS;
 }
 
 export function currentStep(flow: PickFlow): FieldName | null {
-  return STEPS[flow.stepIndex] ?? null;
+  return stepsOf(flow)[flow.stepIndex] ?? null;
 }
 
 export function isDone(flow: PickFlow): boolean {
-  return flow.stepIndex >= STEPS.length;
+  return flow.stepIndex >= stepsOf(flow).length;
 }
 
 export function capture(flow: PickFlow, sel: FieldSelector): PickFlow {
@@ -41,12 +47,12 @@ export function retry(flow: PickFlow): PickFlow {
 export function confirm(flow: PickFlow): PickFlow {
   const step = currentStep(flow);
   if (!step || !flow.candidate) return flow;
-  return { stepIndex: flow.stepIndex + 1, selectors: { ...flow.selectors, [step]: flow.candidate }, candidate: null };
+  return { ...flow, stepIndex: flow.stepIndex + 1, selectors: { ...flow.selectors, [step]: flow.candidate }, candidate: null };
 }
 
 /** Solo el stock se puede omitir ("esta web no tiene stock"). */
 export function canSkip(flow: PickFlow): boolean {
-  return currentStep(flow) === "stock";
+  return !flow.single && currentStep(flow) === "stock";
 }
 
 export function skip(flow: PickFlow): PickFlow {
