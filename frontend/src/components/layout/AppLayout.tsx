@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { Outlet, NavLink, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Navigation } from "./Navigation";
@@ -9,12 +10,17 @@ import { SyncStatusPanel } from "../offline/SyncStatusPanel";
 import { OperationQueuedAnnouncer } from "../offline/OperationQueuedAnnouncer";
 import { AnnouncementProvider } from "../../hooks/useAnnouncement";
 import { PageTransition } from "../motion";
+import { normalizeRouteKey } from "../../lib/routeKey";
+import { useRouteChangeEffects } from "../../hooks/useRouteChangeEffects";
 import { useAuth } from "../../hooks/useAuth";
 
 export function AppLayout() {
   const { t } = useTranslation();
   const { user, logout } = useAuth();
   const { pathname } = useLocation();
+  const routeKey = normalizeRouteKey(pathname);
+  const mainRef = useRef<HTMLElement>(null);
+  useRouteChangeEffects(routeKey, mainRef);
 
   return (
     <AnnouncementProvider>
@@ -36,7 +42,10 @@ export function AppLayout() {
               <SyncStatusPanel />
               {user && (
                 <div className="flex items-center gap-2 text-sm">
-                  <NavLink to="/settings/account" className="text-content-muted hover:text-content">
+                  <NavLink
+                    to="/settings/account"
+                    className="text-content-muted hover:text-content"
+                  >
                     {user.displayName ?? user.username}
                   </NavLink>
                   <button
@@ -51,8 +60,13 @@ export function AppLayout() {
             </div>
           </div>
         </header>
-        <main id="main-content" className="mx-auto max-w-[120rem] px-4 py-6 sm:px-6 lg:px-8" tabIndex={-1}>
-          <PageTransition routeKey={pathname}>
+        <main
+          ref={mainRef}
+          id="main-content"
+          className="mx-auto max-w-[120rem] px-4 py-6 outline-none sm:px-6 lg:px-8"
+          tabIndex={-1}
+        >
+          <PageTransition routeKey={routeKey}>
             <Outlet />
           </PageTransition>
         </main>
