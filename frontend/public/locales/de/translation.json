@@ -2026,5 +2026,27 @@
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: greift auf das Internet zu. Standardmäßig aus.",
     "offlineMode": "Der Server läuft im Offline-Modus (OFFLINE_MODE): Online-Quellen sind gesperrt."
+  },
+  "roi": {
+    "title": "Gewinn und Verlust (ROI)",
+    "currency": "Währung",
+    "exportCsv": "CSV exportieren",
+    "exportFailed": "Export fehlgeschlagen",
+    "cost": "Kosten",
+    "realized": "Realisiert",
+    "unrealized": "Nicht realisiert",
+    "totalPnl": "Gesamt-G&V",
+    "chartTitle": "Realisiert vs. nicht realisiert je Sammlung",
+    "chartDescription": "Durch Verkäufe realisiertes Ergebnis gegenüber der nicht realisierten Bewertung gehaltener Objekte",
+    "incomplete": "{{count}} Objekte ausgeschlossen: ein Betrag konnte nicht umgerechnet werden (Wechselkurs fehlt)"
+  },
+  "insurance": {
+    "title": "Versicherungsbericht",
+    "description": "Druckbares Inventar mit Fotos, Seriennummer, Zustand und geschätztem Wert.",
+    "collection": "Sammlung",
+    "selectCollection": "Sammlung auswählen",
+    "downloadPdf": "PDF herunterladen",
+    "printable": "Druckversion",
+    "failed": "Bericht konnte nicht erstellt werden"
   }
 }

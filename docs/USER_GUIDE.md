@@ -287,3 +287,26 @@ Los catálogos importados por CSV pueden traer columnas `barcode`, `ean`, `upc` 
 ### La cámara exige un contexto seguro
 
 Los navegadores solo dejan usar la cámara en **HTTPS o `localhost`**. En un homelab accedido por `http://192.168.x.x` la cámara queda bloqueada (la app lo avisa y deja el ingreso manual). Soluciones: publicar HOARD con TLS en nginx (certificado propio o de una CA interna instalada en el móvil; ver `nginx/conf.d/`), por ejemplo un `server { listen 443 ssl; ssl_certificate ...; ssl_certificate_key ...; location / { proxy_pass http://frontend; } location /api/ { proxy_pass http://backend; } }`; o, solo en Chrome para pruebas, marcar el origen en `chrome://flags/#unsafely-treat-insecure-origin-as-secure`.
+## ROI y ganancias reales (Estadísticas)
+
+En Estadísticas, la sección **Ganancias y pérdidas (ROI)** calcula por ítem, colección,
+categoría y total:
+
+- **Costo** = compra + envío + impuestos + comisiones (transacciones de compra/canje). Si un
+  ítem no tiene transacciones de compra se usa su precio de compra.
+- **Realizado**: ítems con venta; resultado = venta menos gastos del vendedor, menos costo.
+- **No realizado**: ítems en mano; valor actual (valor de mercado del ítem o último precio
+  del catálogo) menos costo.
+- ROI % = resultado / costo. Elegí la moneda del informe (USD o ARS); se convierte con las
+  cotizaciones guardadas, sin internet. Los ítems con un monto sin cotización se excluyen y
+  se avisa cuántos.
+- **Exportar CSV** descarga una fila por ítem más una fila TOTAL.
+
+## Informe de seguro (Estadísticas)
+
+Elegí una colección y la moneda, y descargá el **PDF** (foto en miniatura, serie, condición,
+valor estimado, total, fecha y moneda) o abrí la **versión imprimible** (HTML) para imprimir
+desde el navegador. El valor usa el valor asegurado del ítem, si no el de mercado, si no el
+último precio del catálogo. Todo se genera localmente en el servidor, sin servicios externos.
+Por API: `GET /api/reports/insurance?collection_id=…&format=pdf|html&currency=USD|ARS`
+(también acepta `item_ids` para una selección).

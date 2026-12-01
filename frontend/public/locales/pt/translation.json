@@ -2026,5 +2026,27 @@
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Opcional: acessa a internet. Desligada por padrão.",
     "offlineMode": "O servidor está em modo offline (OFFLINE_MODE): as fontes online estão bloqueadas."
+  },
+  "roi": {
+    "title": "Lucros e perdas (ROI)",
+    "currency": "Moeda",
+    "exportCsv": "Exportar CSV",
+    "exportFailed": "Falha ao exportar",
+    "cost": "Custo",
+    "realized": "Realizado",
+    "unrealized": "Não realizado",
+    "totalPnl": "P&L total",
+    "chartTitle": "Realizado vs não realizado por coleção",
+    "chartDescription": "Resultado já realizado por vendas versus a avaliação não realizada dos itens mantidos",
+    "incomplete": "{{count}} itens excluídos: um valor não pôde ser convertido (falta taxa de câmbio)"
+  },
+  "insurance": {
+    "title": "Relatório de seguro",
+    "description": "Inventário imprimível com fotos, série, condição e valor estimado.",
+    "collection": "Coleção",
+    "selectCollection": "Selecione uma coleção",
+    "downloadPdf": "Baixar PDF",
+    "printable": "Versão imprimível",
+    "failed": "Não foi possível gerar o relatório"
   }
 }

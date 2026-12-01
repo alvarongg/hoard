@@ -1,0 +1,33 @@
+import { useTranslation } from "react-i18next";
+import { Table, type TableColumn } from "../ui/Table";
+import { EmptyState } from "../ui/EmptyState";
+import type { GroupPnl } from "../../types/roi";
+
+interface RoiGroupTableProps {
+  caption: string;
+  groupHeader: string;
+  rows: GroupPnl[];
+}
+
+export function RoiGroupTable({ caption, groupHeader, rows }: RoiGroupTableProps) {
+  const { t } = useTranslation();
+  if (rows.length === 0) return <EmptyState title={t("stats.empty")} />;
+
+  const pct = (v: string | null) => (v === null ? t("stats.roiUnavailable") : `${v}%`);
+  const columns: TableColumn<GroupPnl>[] = [
+    { key: "groupName", header: groupHeader, accessor: (r) => r.groupName },
+    { key: "cost", header: t("roi.cost"), accessor: (r) => r.cost },
+    { key: "currentValue", header: t("stats.totalValue"), accessor: (r) => r.currentValue },
+    { key: "realizedPnl", header: t("roi.realized"), accessor: (r) => r.realizedPnl },
+    { key: "unrealizedPnl", header: t("roi.unrealized"), accessor: (r) => r.unrealizedPnl },
+    { key: "roiPercentage", header: t("stats.roi"), accessor: (r) => pct(r.roiPercentage) },
+  ];
+  return (
+    <Table
+      caption={caption}
+      columns={columns}
+      rows={rows}
+      getRowKey={(r) => r.groupId ?? r.groupName}
+    />
+  );
+}

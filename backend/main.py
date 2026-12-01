@@ -66,6 +66,7 @@ from api.routes.price_history import router as price_history_router
 from api.routes.price_import import router as price_import_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
+from api.routes.reports import router as reports_router
 from api.routes.search import router as search_router
 from api.routes.sightings import router as sightings_router
 from api.routes.smart_lists import router as smart_lists_router
@@ -217,6 +218,7 @@ app.include_router(price_history_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(transactions_router, prefix="/api", dependencies=_AUTH)
 app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
+app.include_router(reports_router, prefix="/api", dependencies=_AUTH)
 app.include_router(dashboard_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)

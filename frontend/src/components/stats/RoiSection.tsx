@@ -1,0 +1,116 @@
+import { lazy, Suspense, useState } from "react";
+import { useTranslation } from "react-i18next";
+import { Button } from "../ui/Button";
+import { Select } from "../ui/Select";
+import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { ErrorMessage } from "../ui/ErrorMessage";
+import { MetricCard } from "./MetricCard";
+import { RoiGroupTable } from "./RoiGroupTable";
+import { ChartContainer } from "../charts/ChartContainer";
+import { useRoiReport, useRoiCsvDownload } from "../../hooks/useRoiReport";
+import type { ChartSeries } from "../../types/chart";
+import type { GroupPnl, ReportCurrency } from "../../types/roi";
+
+const RechartsPnl = lazy(() => import("../charts/RechartsPnl"));
+
+const CURRENCY_OPTIONS = [
+  { value: "USD", label: "USD" },
+  { value: "ARS", label: "ARS" },
+];
+
+function pnlSeries(groups: GroupPnl[], realized: string, unrealized: string): ChartSeries[] {
+  return [
+    {
+      key: "realized",
+      label: realized,
+      marker: "square",
+      points: groups.map((g) => ({ label: g.groupName, value: Number(g.realizedPnl) })),
+    },
+    {
+      key: "unrealized",
+      label: unrealized,
+      marker: "circle",
+      points: groups.map((g) => ({ label: g.groupName, value: Number(g.unrealizedPnl) })),
+    },
+  ];
+}
+
+export function RoiSection() {
+  const { t } = useTranslation();
+  const [currency, setCurrency] = useState<ReportCurrency>("USD");
+  const report = useRoiReport(currency);
+  const csv = useRoiCsvDownload();
+  const data = report.data;
+  const pct = (v: string | null | undefined) =>
+    v == null ? t("stats.roiUnavailable") : `${v}%`;
+
+  const series = data ? pnlSeries(data.byCollection, t("roi.realized"), t("roi.unrealized")) : [];
+  const chartData = (data?.byCollection ?? []).map((g) => ({
+    label: g.groupName,
+    realized: Number(g.realizedPnl),
+    unrealized: Number(g.unrealizedPnl),
+  }));
+
+  return (
+    <section aria-label={t("roi.title")} className="mt-8">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <h2 className="text-lg font-semibold text-gray-900 dark:text-white">{t("roi.title")}</h2>
+        <div className="flex items-end gap-3">
+          <Select
+            label={t("roi.currency")}
+            options={CURRENCY_OPTIONS}
+            value={currency}
+            onChange={(e) => setCurrency(e.target.value as ReportCurrency)}
+          />
+          <Button variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
+            {t("roi.exportCsv")}
+          </Button>
+        </div>
+      </div>
+      {report.isLoading && <LoadingSpinner />}
+      {report.isError && (
+        <ErrorMessage message={t("errors.loadFailed")} onRetry={() => report.refetch()} />
+      )}
+      {csv.isError && <p role="alert" className="mt-2 text-sm text-red-600">{t("roi.exportFailed")}</p>}
+      {data && (
+        <>
+          {data.incompleteItems > 0 && (
+            <p role="status" className="mt-2 text-sm text-amber-700">
+              {t("roi.incomplete", { count: data.incompleteItems })}
+            </p>
+          )}
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
+            <MetricCard label={t("roi.cost")} value={`${data.total.cost} ${data.currency}`} />
+            <MetricCard label={t("roi.realized")} value={`${data.total.realizedPnl} ${data.currency}`}
+              hint={pct(data.total.realizedRoiPercentage)} />
+            <MetricCard label={t("roi.unrealized")} value={`${data.total.unrealizedPnl} ${data.currency}`}
+              hint={pct(data.total.unrealizedRoiPercentage)} />
+            <MetricCard label={t("roi.totalPnl")} value={`${data.total.totalPnl} ${data.currency}`} />
+            <MetricCard label={t("stats.roi")} value={pct(data.total.roiPercentage)} />
+          </div>
+          <div className="mt-4 grid gap-4 xl:grid-cols-2">
+            <ChartContainer
+              title={t("roi.chartTitle")}
+              description={t("roi.chartDescription")}
+              data={series}
+            >
+              <Suspense fallback={null}>
+                <RechartsPnl
+                  data={chartData}
+                  realizedLabel={t("roi.realized")}
+                  unrealizedLabel={t("roi.unrealized")}
+                />
+              </Suspense>
+            </ChartContainer>
+            <div className="space-y-4">
+              <RoiGroupTable caption={t("stats.byCollection")} groupHeader={t("stats.byCollection")}
+                rows={data.byCollection} />
+              <RoiGroupTable caption={t("stats.byCategory")} groupHeader={t("stats.byCategory")}
+                rows={data.byCategory} />
+            </div>
+          </div>
+        </>
+      )}
+    </section>
+  );
+}

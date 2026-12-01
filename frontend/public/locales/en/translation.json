@@ -2026,5 +2026,27 @@
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: reaches the internet. Off by default.",
     "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked."
+  },
+  "roi": {
+    "title": "Profit & loss (ROI)",
+    "currency": "Currency",
+    "exportCsv": "Export CSV",
+    "exportFailed": "Export failed",
+    "cost": "Cost",
+    "realized": "Realized",
+    "unrealized": "Unrealized",
+    "totalPnl": "Total P&L",
+    "chartTitle": "Realized vs unrealized by collection",
+    "chartDescription": "Profit or loss already realized by sales versus the unrealized valuation of items held",
+    "incomplete": "{{count}} items excluded: an amount could not be converted (missing exchange rate)"
+  },
+  "insurance": {
+    "title": "Insurance report",
+    "description": "Printable inventory with photos, serial number, condition and estimated value.",
+    "collection": "Collection",
+    "selectCollection": "Select a collection",
+    "downloadPdf": "Download PDF",
+    "printable": "Printable version",
+    "failed": "Could not generate the report"
   }
 }
