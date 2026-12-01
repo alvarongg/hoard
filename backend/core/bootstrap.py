@@ -103,11 +103,20 @@ BACKFILLS: tuple[str, ...] = (
 )
 
 #: Every wishlist entry is linked to its primary collection (N:M link table).
-WISHLIST_LINK_BACKFILL = (
+WISHLIST_LINK_BACKFILL: str = (
     "INSERT INTO wishlist_item_collections (wishlist_item_id, collection_id) "
     "SELECT w.id, w.collection_id FROM wishlist_items w "
     "WHERE NOT EXISTS (SELECT 1 FROM wishlist_item_collections l "
     "WHERE l.wishlist_item_id = w.id AND l.collection_id = w.collection_id)"
+)
+
+#: Every single_category collection links its legacy sub-category (W3-B).
+SUB_CATEGORY_BACKFILL: str = (
+    "INSERT INTO collection_sub_categories (collection_id, sub_category_id) "
+    "SELECT c.id, c.restricted_to_sub_category_id FROM collections c "
+    "WHERE c.restricted_to_sub_category_id IS NOT NULL "
+    "AND NOT EXISTS (SELECT 1 FROM collection_sub_categories s "
+    "WHERE s.collection_id = c.id AND s.sub_category_id = c.restricted_to_sub_category_id)"
 )
 
 #: Indexes that back the faceted catalog search (PostgreSQL only; ``IF NOT EXISTS``).
@@ -171,6 +180,8 @@ def _add_missing_columns(sync_conn: Connection) -> None:
             sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})
     if insp.has_table("wishlist_items") and insp.has_table("wishlist_item_collections"):
         sync_conn.execute(text(WISHLIST_LINK_BACKFILL))
+    if insp.has_table("collections") and insp.has_table("collection_sub_categories"):
+        sync_conn.execute(text(SUB_CATEGORY_BACKFILL))
 
 
 async def ensure_schema(engine: AsyncEngine) -> None:

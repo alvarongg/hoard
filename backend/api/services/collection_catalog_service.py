@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog
 from api.models.collection import Collection, CollectionCatalog
+from api.services.collection_sub_category_service import allowed_sub_category_ids
 from core.exceptions import NotFoundError
 
 
@@ -94,13 +95,12 @@ async def resolve_catalog_ids(db: AsyncSession, collection_id: str) -> tuple[str
     collection = await db.get(Collection, collection_id)
     if collection is None:
         raise NotFoundError(f"Collection '{collection_id}' not found")
-    if collection.restricted_to_sub_category_id:
+    sub_ids = allowed_sub_category_ids(collection)
+    if sub_ids:
         return tuple(
             (
                 await db.execute(
-                    select(Catalog.id).where(
-                        Catalog.sub_category_id == collection.restricted_to_sub_category_id
-                    )
+                    select(Catalog.id).where(Catalog.sub_category_id.in_(sub_ids))
                 )
             ).scalars()
         )

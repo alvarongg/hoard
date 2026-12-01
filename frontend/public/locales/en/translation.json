@@ -95,7 +95,13 @@
       "subCategory": "Sub-category",
       "subCategoryRequired": "Sub-category is required for single category collections",
       "mainCategory": "Main Category",
-      "selectMainCategory": "Select main category"
+      "selectMainCategory": "Select main category",
+      "subCategories": "Sub-categories",
+      "subCategoriesHint": "Pick several from the same category, for example Famicom and Famicom Disk System.",
+      "autoCatalogsTitle": "Catalogs that will be assigned automatically",
+      "autoCatalogsNone": "There are no catalogs for these sub-categories yet.",
+      "removeSubCategoryWarning_one": "You are removing {{count}} sub-category. Items already added are kept.",
+      "removeSubCategoryWarning_other": "You are removing {{count}} sub-categories. Items already added are kept."
     },
     "stats": {
       "title": "Collection Statistics",
@@ -130,7 +136,13 @@
     "announceCreated": "{{name}} created",
     "announceCreateError": "Failed to create",
     "announceDeleted": "Deleted",
-    "announceDeleteError": "Failed to delete"
+    "announceDeleteError": "Failed to delete",
+    "manageSubCategories": "Sub-categories",
+    "manageSubCategoriesLabel": "Manage sub-categories and catalogs of {{name}}",
+    "manageSubCategoriesTitle": "Sub-categories and catalogs: {{name}}",
+    "announceSubCategoriesSaved": "Sub-categories saved. Catalogs assigned: {{catalogs}}. Items kept outside the sub-categories: {{items}}.",
+    "announceSubCategoriesError": "Could not save the sub-categories",
+    "subCategoriesSavedSummary": "Saved. Catalogs assigned automatically: {{catalogs}}. Items still in the collection although their sub-category was removed: {{items}}."
   },
   "catalogs": {
     "title": "Catalogs",

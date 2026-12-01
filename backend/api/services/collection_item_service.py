@@ -21,6 +21,7 @@ from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.audit_service import AuditService, snapshot
+from api.services.collection_sub_category_service import allowed_sub_category_ids
 from api.services.field_schema_service import FieldSchemaService
 from api.services.item_parts_service import ItemPartsService
 from api.services.trash_service import TrashService
@@ -468,7 +469,9 @@ class CollectionItemService:
         if collection.collection_type != "single_category":
             return
 
-        if catalog_item.catalog.sub_category_id != collection.restricted_to_sub_category_id:
+        if str(catalog_item.catalog.sub_category_id) not in allowed_sub_category_ids(
+            collection
+        ):
             raise ValidationError(
                 "El item no pertenece a la sub-categoría de esta colección"
             )

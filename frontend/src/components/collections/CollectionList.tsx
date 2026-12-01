@@ -11,6 +11,7 @@ interface CollectionListProps {
   error: Error | null;
   onEdit: (id: string) => void;
   onDelete: (id: string) => void;
+  onManageSubCategories?: (id: string) => void;
 }
 
 export function CollectionList({
@@ -19,6 +20,7 @@ export function CollectionList({
   error,
   onEdit,
   onDelete,
+  onManageSubCategories,
 }: CollectionListProps) {
   const { t } = useTranslation();
 
@@ -46,6 +48,7 @@ export function CollectionList({
           collection={collection}
           onEdit={onEdit}
           onDelete={onDelete}
+          onManageSubCategories={onManageSubCategories}
         />
       ))}
     </div>

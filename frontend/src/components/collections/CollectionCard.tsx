@@ -6,6 +6,8 @@ interface CollectionCardProps {
   collection: Collection;
   onEdit: (id: string) => void;
   onDelete: (id: string) => void;
+  /** Opens the sub-categories / catalogs editor (single_category only). */
+  onManageSubCategories?: (id: string) => void;
 }
 
 const TYPE_KEYS: Record<CollectionType, string> = {
@@ -18,6 +20,7 @@ export function CollectionCard({
   collection,
   onEdit,
   onDelete,
+  onManageSubCategories,
 }: CollectionCardProps) {
   const { t } = useTranslation();
   const headingId = `collection-${collection.id}`;
@@ -55,6 +58,15 @@ export function CollectionCard({
         >
           {t("common.edit")}
         </button>
+        {onManageSubCategories && collection.collectionType === "single_category" && (
+          <button
+            onClick={() => onManageSubCategories(collection.id)}
+            aria-label={t("collections.manageSubCategoriesLabel", { name: collection.name })}
+            className="rounded-md bg-gray-200 px-3 py-1 text-sm text-gray-800 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
+          >
+            {t("collections.manageSubCategories")}
+          </button>
+        )}
         <button
           onClick={() => onDelete(collection.id)}
           aria-label={t("collections.deleteLabel", { name: collection.name })}
