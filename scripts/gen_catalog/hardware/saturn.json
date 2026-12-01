@@ -1,0 +1,12 @@
+{"ref": "https://en.wikipedia.org/wiki/Sega_Saturn", "manufacturer": "Sega",
+ "rows": [
+  {"model": "Sega Saturn", "c": "HST-0001", "r": "JP", "y": 1994, "d": "1994-11-22", "col": "Gray", "ed": "Model 1"},
+  {"model": "Sega Saturn", "c": "MK-80000", "r": "NA", "y": 1995, "d": "1995-05-11", "col": "Gray", "ed": "Model 1"},
+  {"model": "Sega Saturn", "r": "PAL", "y": 1995, "d": "1995-07-08", "col": "Gray", "ed": "Model 1"},
+  {"model": "Sega Saturn", "c": "MK-80200", "r": "NA", "y": 1996, "col": "Gray", "ed": "Model 2"},
+  {"model": "Sega Saturn", "c": "HST-3220", "r": "JP", "y": 1996, "col": "White", "ed": "Model 2"},
+  {"model": "Sega Saturn", "c": "HST-3220", "r": "JP", "y": 1996, "col": "Gray", "ed": "Model 2"},
+  {"model": "Skeleton Saturn", "r": "JP", "y": 1996, "col": "Clear", "note": "Limited translucent Saturn"},
+  {"model": "Hi-Saturn", "r": "JP", "y": 1995, "mf": "Hitachi", "note": "Hitachi-licensed Saturn (MMP-1)"},
+  {"model": "V-Saturn", "c": "RG-JX1", "r": "JP", "y": 1995, "mf": "JVC", "note": "JVC-licensed Saturn"}
+ ]}

@@ -1,0 +1,369 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega SG-1000: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-sg1000",
+    "kind": "console",
+    "media": null,
+    "name": "Sega SG-1000 (hardware)",
+    "platform": "Sega SG-1000",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "hw-sg1000",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "SG-1000"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Tsukuda Original",
+        "platform": "Othello Multivision",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:othellomultivision-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Tsukuda Original",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0f3fa846-70a6-52cd-90f6-7fb4f3d6bf31",
+      "release_date": null,
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "Othello Multivision (JP)",
+      "variation": null,
+      "variation_details": "Licensed SG-1000 clone"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sega_SC-3000_wb.jpg/960px-Sega_SC-3000_wb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "model_number": "SC-3000",
+        "platform": "SC-3000",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "wikipedia_article": "SG-1000",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:sc3000-sc3000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega SC-3000 wb.jpg (CC BY 3.0, Bilby)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sega_SC-3000_wb.jpg/960px-Sega_SC-3000_wb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Yeno SC-3000.jpg (CC BY-SA 4.0, Darktrym)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Yeno_SC-3000.jpg/960px-Yeno_SC-3000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "509ff55a-31c8-5d55-a226-9c11547c266a",
+      "release_date": null,
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "SC-3000 SC-3000 (JP)",
+      "variation": null,
+      "variation_details": "Home computer sharing the SG-1000 library"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SC-3000H_computer.jpg/960px-SC-3000H_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "model_number": "SC-3000H",
+        "platform": "SC-3000H",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:sc3000h-sc3000h-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:SC-3000H computer.jpg (CC0, Matthew Paul Argall)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SC-3000H_computer.jpg/960px-SC-3000H_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:SEGA SC-3000H cropped.jpg (CC0, Matthew Paul Argall)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/SEGA_SC-3000H_cropped.jpg/960px-SEGA_SC-3000H_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4afaeced-88cb-5d91-a7fa-28d0d69beab5",
+      "release_date": null,
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "SC-3000H SC-3000H (JP)",
+      "variation": null,
+      "variation_details": "SC-3000 with rubber keyboard variant"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White/Red",
+        "manufacturer": "Sega",
+        "model_number": "SG-1000",
+        "platform": "SG-1000",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "wikipedia_article": "SG-1000",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:sg1000-sg1000-jp-whitered",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4b1ec5c1-fdf9-5d1a-9059-b3eedf9dc895",
+      "release_date": "1983-07-15",
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "SG-1000 SG-1000 White/Red (JP)",
+      "variation": "White/Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/26533/fLt8fZFIgVeUy839lNZUtVnIVkZ1cs-metaSU1HXzEwMTUuanBlZw==-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White, Black",
+          "Is Bundle": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dina-2-in-1",
+        "limited_edition": "Yes",
+        "manufacturer": "Sega",
+        "platform": "SG-1000 / Mark III",
+        "rarity_score": 72,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": "1986"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1986,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dina-2-in-1"
+      },
+      "developer": null,
+      "external_id": "cv:dina-2-in-1",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/26533/fLt8fZFIgVeUy839lNZUtVnIVkZ1cs-metaSU1HXzEwMTUuanBlZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26534/DQtITGZUA3jnymEUuiV3hYJmydNmJh-metaSU1HXzEwMTYuanBlZw==-.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "NA",
+      "related_items_group": "e831ddc5-304b-5e75-9972-d5997f1218b2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Bit Corporation SG-1000 console",
+      "variation": "Bit Corporation SG-1000",
+      "variation_details": "Rareza: Rare — 72/100. Bit Corporation SG-1000 console for the Sega SG X000 by Sega. Rare collectible (rarity score: 72/100). First released in 1986. View rarity info, release dates, and where to buy. Can play SG-X000 and Colecovision games. Released by Bit Corporation Only available through mail order"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White/Red",
+        "manufacturer": "Sega",
+        "model_number": "SG-1000 II",
+        "platform": "SG-1000 II",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1984,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:sg1000ii-sg1000ii-jp-whitered",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "33a98cb2-6796-524e-a50e-cb93b72abec8",
+      "release_date": null,
+      "release_year": 1984,
+      "subtitle": null,
+      "title": "SG-1000 II SG-1000 II White/Red (JP)",
+      "variation": "White/Red",
+      "variation_details": "Revision with detachable controllers"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "SG-1000 Mark III",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sg1000:sg1000markiii-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "277b95db-2a8b-5b9d-b7d7-0c645e016507",
+      "release_date": "1985-10-20",
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "SG-1000 Mark III (JP)",
+      "variation": null,
+      "variation_details": "Sega Mark III; Japanese predecessor of the Master System; also listed under hw-sms"
+    }
+  ],
+  "schema_version": "2.0"
+}

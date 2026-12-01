@@ -1,0 +1,383 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Saturn: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-saturn",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Saturn (hardware)",
+    "platform": "Sega Saturn",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-saturn",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Saturn"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Hitachi",
+        "platform": "Hi-Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:hisaturn-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Hitachi",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "bd46e421-6431-5c38-b777-7ceb15d22cc7",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Hi-Saturn (JP)",
+      "variation": null,
+      "variation_details": "Hitachi-licensed Saturn (MMP-1)"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "platform": "Sega Saturn",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-pal-gray-model1",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": "1995-07-08",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Sega Saturn Gray Model 1 (PAL)",
+      "variation": "Gray Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "model_number": "HST-0001",
+        "platform": "Sega Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-hst0001-jp-gray-model1",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": "1994-11-22",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Sega Saturn HST-0001 Gray Model 1 (JP)",
+      "variation": "Gray Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "model_number": "HST-3220",
+        "platform": "Sega Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-hst3220-jp-gray-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Sega Saturn HST-3220 Gray Model 2 (JP)",
+      "variation": "Gray Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "model_number": "HST-3220",
+        "platform": "Sega Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-hst3220-jp-white-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Sega Saturn HST-3220 White Model 2 (JP)",
+      "variation": "White Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 1",
+        "manufacturer": "Sega",
+        "model_number": "MK-80000",
+        "platform": "Sega Saturn",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-mk80000-na-gray-model1",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": "1995-05-11",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Sega Saturn MK-80000 Gray Model 1 (NA)",
+      "variation": "Gray Model 1",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 2",
+        "manufacturer": "Sega",
+        "model_number": "MK-80200",
+        "platform": "Sega Saturn",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:segasaturn-mk80200-na-gray-model2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Sega Saturn MK-80200 Gray Model 2 (NA)",
+      "variation": "Gray Model 2",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Clear",
+        "manufacturer": "Sega",
+        "platform": "Skeleton Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:skeletonsaturn-jp-clear",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fef0c3fd-bfdb-57c3-a162-06f4d5fb12b3",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Skeleton Saturn Clear (JP)",
+      "variation": "Clear",
+      "variation_details": "Limited translucent Saturn"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "JVC",
+        "model_number": "RG-JX1",
+        "platform": "V-Saturn",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:saturn:vsaturn-rgjx1-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "JVC",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "fd731f26-4505-5e46-8d73-6d7518604ab2",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "V-Saturn RG-JX1 (JP)",
+      "variation": null,
+      "variation_details": "JVC-licensed Saturn"
+    }
+  ],
+  "schema_version": "2.0"
+}

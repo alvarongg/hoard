@@ -1,0 +1,440 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Game Gear: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-gg",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Game Gear (hardware)",
+    "platform": "Sega Game Gear",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-gg",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Game Gear"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Majesco Game Gear",
+        "manufacturer": "Majesco",
+        "platform": "Game Gear",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-na-black-majescogamegear",
+      "images": [],
+      "language": null,
+      "manufacturer": "Majesco",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Gear Black Majesco Game Gear (NA)",
+      "variation": "Black Majesco Game Gear",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": "1990-10-06",
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Black (JP)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-na-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Black (NA)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-pal-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-world-blue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Blue (WORLD)",
+      "variation": "Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-world-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Red (WORLD)",
+      "variation": "Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "manufacturer": "Sega",
+        "model_number": "HGG-3210",
+        "platform": "Game Gear",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegear-hgg3210-world-yellow",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "33629a8e-9983-5fcf-bc5e-5fa4d04eb9c7",
+      "release_date": null,
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Game Gear HGG-3210 Yellow (WORLD)",
+      "variation": "Yellow",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "platform": "Game Gear Micro",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegearmicro-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f016417d-9750-5d16-a471-9e2f6a60c071",
+      "release_date": "2020-10-06",
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Game Gear Micro Black (JP)",
+      "variation": "Black",
+      "variation_details": "Dedicated console, 4 colours"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue",
+        "manufacturer": "Sega",
+        "platform": "Game Gear Micro",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegearmicro-jp-blue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f016417d-9750-5d16-a471-9e2f6a60c071",
+      "release_date": "2020-10-06",
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Game Gear Micro Blue (JP)",
+      "variation": "Blue",
+      "variation_details": "Dedicated console, 4 colours"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Sega",
+        "platform": "Game Gear Micro",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegearmicro-jp-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f016417d-9750-5d16-a471-9e2f6a60c071",
+      "release_date": "2020-10-06",
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Game Gear Micro Red (JP)",
+      "variation": "Red",
+      "variation_details": "Dedicated console, 4 colours"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "manufacturer": "Sega",
+        "platform": "Game Gear Micro",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2020,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gg:gamegearmicro-jp-yellow",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f016417d-9750-5d16-a471-9e2f6a60c071",
+      "release_date": "2020-10-06",
+      "release_year": 2020,
+      "subtitle": null,
+      "title": "Game Gear Micro Yellow (JP)",
+      "variation": "Yellow",
+      "variation_details": "Dedicated console, 4 colours"
+    }
+  ],
+  "schema_version": "2.0"
+}

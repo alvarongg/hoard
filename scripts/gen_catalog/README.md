@@ -104,8 +104,66 @@ El script no se agenda solo: el job mensual lo registra quien lo orquesta.
   los sistemas Redump: sólo `serial`. Quedan nulos, nunca inventados; el enriquecimiento
   con Wikipedia (opcional) no se hizo porque no es barato a esta escala.
 - Redump PS3/PSP/PS2 tienen muchos ítems sin imagen en libretro-thumbnails: se incluyen sin foto.
-- El importador del backend aún acepta sólo `schema_version "1.0"` y archivos ≤ 10 MB
-  (`nes`, `nds`, `psx` y `ps2` los superan): hay que ampliarlo del lado de `backend/api`.
+
+## Catálogos de hardware (`hw-*`)
+
+Un catálogo por plataforma con todas las consolas/portátiles y sus variantes
+(modelo, región, color, edición especial, bundle). `kind: console`, id `hw-<plataforma>`,
+misma `target_sub_category` que los juegos de la plataforma. Los modelos de una
+misma familia comparten `related_items_group` (UUID5 de `hw:<plataforma>:<modelo>`).
+
+```bash
+python3 -m scripts.gen_catalog.hardware --system all          # los 28 catálogos
+python3 -m scripts.gen_catalog.hardware --system hw-gameboy   # uno solo
+python3 -m scripts.gen_catalog.hardware --system all --no-images
+```
+
+Solo depende de `build.py` por `_dump` y `_update_manifest`. Las respuestas de la API se cachean en
+`scripts/gen_catalog/.cache/wiki/` (ignorado por git); sin red se regenera desde la caché.
+
+Fuentes, por prioridad de ítem:
+
+1. **Curado** `scripts/gen_catalog/hardware/<id>.json` (`source: curated`). Filas
+   `{"model", "c" (n.º de modelo o null), "r" (región), "col", "ed", "b" (bundle), "y" (año),
+   "d" (fecha completa), "mf", "note", "ref"}`; `ref` por archivo (o por fila). Solo productos
+   de retail reales; sin n.º de modelo seguro se deja `c` ausente. Los catálogos agrupan además los
+   complementos que no tienen id propio (`hw-nes` incluye Disk System, `hw-n64` el 64DD, `hw-genesis`
+   Mega-CD/32X, `hw-snes` Satellaview/Sufami Turbo, `hw-neogeo` Neo Geo CD).
+2. **Wikipedia** (`en.wikipedia.org`, API `action=parse&prop=wikitext`, UA propio, ≤1 req/s, `maxlag=5`,
+   backoff): tablas de modelos, viñetas en secciones de modelos/colores/ediciones y menciones de códigos
+   de modelo de los artículos de `PLATFORMS[<id>]["articles"]`. Un ítem de Wikipedia solo se crea para
+   un código no cubierto por el curado; si el curado ya lo tiene, se marca `wikipedia_verified`.
+3. **Imágenes**: solo Wikimedia Commons (licencias libres; licencia y autor en `images[].source`).
+   Una imagen se asocia si el título del archivo contiene el n.º de modelo (o el nombre del modelo y el
+   color) y no es logo/mando/captura/etc. (`title_matches`). Los ítems pueden quedar sin imagen.
+4. **consolevariations.com** (fuente primaria, ver abajo). Autorización del sitio comunicada por el usuario
+   el 2026-11-30; atribución y link a la ficha en cada ítem. El borrador de solicitud se conserva en
+   `hoard-specs/consolevariations-request.md` solo como registro.
+
+Los catálogos `hw-*` y `acc-*` usan `schema_version "2.0"` (`hardware.SCHEMA_VERSION`).
+
+### consolevariations.com (`consolevariations.py`, `consolevariations_build.py`)
+
+Autorización del sitio comunicada por el usuario el 2026-11-30; atribución y link a la ficha en cada ítem
+(`custom_fields.source_url`, `custom_fields.attribution`). `robots.txt`: `Crawl-delay: 10` y bots de IA
+bloqueados por nombre, por eso el crawler usa solo el UA `hoard-catalog-generator/1.0`, espera ≥ 10 s entre
+páginas HTML (≤ 1 req/s al CDN), hace backoff en 429/5xx y se detiene (exit 3) tras 3 × 403/captcha sin
+intentar evadirlo.
+
+```bash
+python3 -m scripts.gen_catalog.consolevariations crawl  --cache DIR [--brands nintendo,sega,sony,neo-geo]
+python3 -m scripts.gen_catalog.consolevariations status --cache DIR
+python3 -m scripts.gen_catalog.consolevariations build  --cache DIR      # sin red; reescribe hw-*/acc-*
+```
+
+El crawl tarda decenas de horas: correrlo desacoplado (contenedor en Unraid). Es reanudable: salta lo que
+ya está en `DIR/items/` salvo que el `lastmod` del sitemap sea más nuevo. Las fotos se guardan en
+`DIR/images/<slug>/<n>.webp` como respaldo; los catálogos conservan las URLs originales del CDN (la app las
+espeja). `build` mapea la plataforma (breadcrumb) a los ids del contrato (las desconocidas se omiten y se
+informan), consolas → `hw-<id>`, mandos/accesorios → `acc-<id>`; prototipos, devkits y kioscos se omiten.
+CV es la fuente primaria; las filas curadas/Wikipedia que casan (modelo + color/edición + región) lo enriquecen,
+las que no casan se conservan con `custom_fields.unverified = true` si ningún artículo de Wikipedia las
+confirma, y las ambiguas llevan `custom_fields.possible_duplicate_of`.
 
 ## Legado (Wikidata)
 

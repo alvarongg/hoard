@@ -1,0 +1,767 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sony PlayStation: variantes, regiones y ediciones",
+    "id": "acc-psx",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sony PlayStation (accesorios)",
+    "platform": "Sony PlayStation",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-psx",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PlayStation"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Yellow",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Black, Yellow",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-wu-tang-clan-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 62,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "release_dates": {
+          "Japan": "29 June 2000",
+          "United States": "30 November 1999"
+        },
+        "release_type": "Licensed",
+        "release_year": 1999,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wu-tang-clan-controller"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wu-tang-clan-controller",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "JP/NA",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": "1999-11-30",
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Activision Wu-Tang Clan Controller",
+      "variation": "Activision Wu-Tang Clan Controller",
+      "variation_details": "Rareza: Rare — 62/100. Activision Wu-Tang Clan Controller for the Sony PlayStation by Sony. Rare collectible (rarity score: 62/100). First released in 1999. View rarity info, release dates, and where to buy. It is a controller bundled with the special edition of the game \"Wu-Tang: Shaolin Style\". The controller is in the shape of the characteristic Wu-Tang \"W\" It features all of the buttons of the original PlayStation controller, but has neither the vibration capabilities nor the analog sticks of the DualShock Due to its unique shape it is very difficult to use, making it more of a collector's display piece than a functional control device"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Blue",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "alps-playstation-blue-interactive-gamepad",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 50,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/alps-playstation-blue-interactive-gamepad"
+      },
+      "developer": null,
+      "external_id": "cv:alps-playstation-blue-interactive-gamepad",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Alps PlayStation Blue Interactive Gamepad",
+      "variation": "Alps PlayStation Blue Interactive Gamepad",
+      "variation_details": "Rareza: Uncommon — 50/100. Alps PlayStation Blue Interactive Gamepad for the Sony PlayStation by Sony. Uncommon collectible (rarity score: 50/100). View rarity info, release dates, and where to buy. This is a controller made by Alps Electric, a company well known for making keyboard switches. It resembles the PS3 \"Boomerang\" controller prototype."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-playstation-arcade-stick",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 33,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-playstation-arcade-stick"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-playstation-arcade-stick",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Ascii PlayStation Arcade stick",
+      "variation": "Ascii PlayStation Arcade stick",
+      "variation_details": "Rareza: Common — 33/100. Ascii PlayStation Arcade stick for the Sony PlayStation by Sony. Common collectible (rarity score: 33/100). View rarity info, release dates, and where to buy. Arcade style joystick designed to sit on a flat surface Made by Asciiware"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Green",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Black, Green",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-playstation-beatmania-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 37,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "1 October 1998"
+        },
+        "release_type": "Licensed",
+        "release_year": 1998,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-playstation-beatmania-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-playstation-beatmania-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": "1998-10-01",
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Ascii PlayStation Beatmania Controller",
+      "variation": "Ascii PlayStation Beatmania Controller",
+      "variation_details": "Rareza: Common — 37/100. Ascii PlayStation Beatmania Controller for the Sony PlayStation by Sony. Common collectible (rarity score: 37/100). First released in 1998. View rarity info, release dates, and where to buy. Designed for Beatmania, a \"DJ simulation game\" made by Konami where players must hit keys and scratch a turntable at the right time to score points The controller itself was made by Ascii."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-playstation-biohazard-2-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-playstation-biohazard-2-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-playstation-biohazard-2-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Ascii PlayStation Biohazard 2 Controller",
+      "variation": "Ascii PlayStation Biohazard 2 Controller",
+      "variation_details": "Ascii PlayStation Biohazard 2 Controller for the Sony PlayStation by Sony. View rarity info, release dates, and where to buy. Created by Ascii"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-playstation-grip-one-handed-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 35,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "1997"
+        },
+        "release_type": "Licensed",
+        "release_year": 1997,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-playstation-grip-one-handed-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-playstation-grip-one-handed-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "PAL",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Ascii PlayStation Grip One Handed Controller",
+      "variation": "Ascii PlayStation Grip One Handed Controller",
+      "variation_details": "Rareza: Common — 35/100. Ascii PlayStation Grip One Handed Controller for the Sony PlayStation by Sony. Common collectible (rarity score: 35/100). First released in 1997. View rarity info, release dates, and where to buy. 3rd party controller made by Ascii Made be used 1 handed. Initially released to coincide with Final Fantasy 8"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Gold, Grey",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Color": "Gold, Grey",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-playstation-v-jump-golden-fishing-controller",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "1999"
+        },
+        "release_type": "Licensed",
+        "release_year": 1999,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-playstation-v-jump-golden-fishing-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-playstation-v-jump-golden-fishing-controller",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Ascii PlayStation V-Jump Golden Fishing Controller",
+      "variation": "Ascii PlayStation V-Jump Golden Fishing Controller",
+      "variation_details": "Rareza: Legendary — 100/100. Ascii PlayStation V-Jump Golden Fishing Controller for the Sony PlayStation by Sony. Legendary collectible (rarity score: 100/100). First released in 1999. View rarity info, release dates, and where to buy. A gold plated fishing controller for the PlayStation was made for a contest in the V-Jump manga magazine Deadline for the event was April 20th, 1999"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "asciiware-playstation-arcade-stick",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 43,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/asciiware-playstation-arcade-stick"
+      },
+      "developer": null,
+      "external_id": "cv:asciiware-playstation-arcade-stick",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Asciiware PlayStation Arcade Stick",
+      "variation": "Asciiware PlayStation Arcade Stick",
+      "variation_details": "Rareza: Uncommon — 43/100. Asciiware PlayStation Arcade Stick for the Sony PlayStation by Sony. Uncommon collectible (rarity score: 43/100). View rarity info, release dates, and where to buy. Arcade Stick made by Asciiware Has turbo switches for all the buttons"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "banpresto-playstation-kids-station",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 63,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🇯🇵": "Japan"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/banpresto-playstation-kids-station"
+      },
+      "developer": null,
+      "external_id": "cv:banpresto-playstation-kids-station",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Banpresto PlayStation Kids Station",
+      "variation": "Banpresto PlayStation Kids Station",
+      "variation_details": "Rareza: Rare — 63/100. Banpresto PlayStation Kids Station for the Sony PlayStation by Sony. Rare collectible (rarity score: 63/100). View rarity info, release dates, and where to buy. Appears to be a drawing \"controller\" for the PlayStation, PS One and PlayStation 2 consoles. Marketed for kids to use with drawing/coloring games. May have also been bundled with specially created games."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/7439/sony-playstation-treasure-planet-controller-1582276740-79.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Brown",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Brown",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "disney-playstation-treasure-planet-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 60,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "France": "2002"
+        },
+        "release_type": "Licensed",
+        "release_year": 2002,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/disney-playstation-treasure-planet-controller"
+      },
+      "developer": null,
+      "external_id": "cv:disney-playstation-treasure-planet-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7439/sony-playstation-treasure-planet-controller-1582276740-79.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7440/sony-playstation-treasure-planet-controller-back-1582276740-74.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "Disney PlayStation Treasure Planet Controller",
+      "variation": "Disney PlayStation Treasure Planet Controller",
+      "variation_details": "Rareza: Rare — 60/100. Disney PlayStation Treasure Planet Controller for the Sony PlayStation by Sony. Rare collectible (rarity score: 60/100). First released in 2002. View rarity info, release dates, and where to buy. Bundled with the French version of the game \"Treasure Planet\" and a special memory card"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/11165/tomb-raider-bundle-front-1591960401-97.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "eidos-playstation-tomb-raider-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-controller"
+      },
+      "developer": null,
+      "external_id": "cv:eidos-playstation-tomb-raider-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/11165/tomb-raider-bundle-front-1591960401-97.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Eidos PlayStation Tomb Raider Controller",
+      "variation": "Eidos PlayStation Tomb Raider Controller",
+      "variation_details": "Rareza: Uncommon — 52/100. Eidos PlayStation Tomb Raider Controller for the Sony PlayStation by Sony. Uncommon collectible (rarity score: 52/100). View rarity info, release dates, and where to buy. Bundle with a Playstation Controller, Playstation memory card and Tomb Raider."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/11166/tomb-raider-iii-bundle-front-1591960531-2.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "eidos-playstation-tomb-raider-iii-controller-bundle",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/eidos-playstation-tomb-raider-iii-controller-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:eidos-playstation-tomb-raider-iii-controller-bundle",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/11166/tomb-raider-iii-bundle-front-1591960531-2.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Eidos PlayStation Tomb Raider III Controller Bundle",
+      "variation": "Eidos PlayStation Tomb Raider III Controller Bundle",
+      "variation_details": "Rareza: Uncommon — 49/100. Eidos PlayStation Tomb Raider III Controller Bundle for the Sony PlayStation by Sony. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy. Bundle came with a controller and Tomb Raider III."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/5066/england-football-team-themed-playstation-controller-front-1558883962-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "White, Blue",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "england-football-team-playstation-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 63,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/england-football-team-playstation-controller"
+      },
+      "developer": null,
+      "external_id": "cv:england-football-team-playstation-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/5066/england-football-team-themed-playstation-controller-front-1558883962-1.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "England Football Team PlayStation Controller",
+      "variation": "England Football Team PlayStation Controller",
+      "variation_details": "Rareza: Rare — 63/100. England Football Team PlayStation Controller for the Sony PlayStation by Sony. Rare collectible (rarity score: 63/100). View rarity info, release dates, and where to buy. A controller made to be compatible with PS1 and PS2 with the logo of the England football team"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/29144/edCIHodBw3eD3IyEIENxhW3v1F2XJQ-metaSU1HXzgzNTcuSlBH-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "fission-fishing-controller-for-playstation",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation",
+        "rarity_score": 42,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/fission-fishing-controller-for-playstation"
+      },
+      "developer": null,
+      "external_id": "cv:fission-fishing-controller-for-playstation",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29144/edCIHodBw3eD3IyEIENxhW3v1F2XJQ-metaSU1HXzgzNTcuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29142/3yXrVT8yAcaiycauKfPBWwRfKnQPV0-metaSU1HXzgzNTguSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29143/8bc16eZ371HUoKPyiUbyLKcMl0Hvkn-metaSU1HXzgzNTkuSlBH-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "c0ea3b29-0318-5a51-a4ea-be5de3b32130",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "InterAct PlayStation Fission Fishing Controller",
+      "variation": "InterAct PlayStation Fission Fishing Controller",
+      "variation_details": "Rareza: Uncommon — 42/100. InterAct PlayStation Fission Fishing Controller for the Sony PlayStation by Sony. Uncommon collectible (rarity score: 42/100). View rarity info, release dates, and where to buy. Controller for fishing games. Has 1 analog stick, a LED display and a winding reel Has an 'authentic fishing rod design' Designed by InterAct"
+    }
+  ],
+  "schema_version": "2.0"
+}

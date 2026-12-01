@@ -1,0 +1,656 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Super Nintendo / Super Famicom: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-snes",
+    "kind": "console",
+    "media": null,
+    "name": "Super Nintendo / Super Famicom (hardware)",
+    "platform": "Super Nintendo / Super Famicom",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-snes",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "SNES"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nintendo_Classic_Mini_Super_Famicom_20210313.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-301",
+        "platform": "Nintendo Classic Mini: Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:nintendoclassicminisuperfamicom-clv301-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Classic Mini Super Famicom 20210313.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nintendo_Classic_Mini_Super_Famicom_20210313.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Classic Mini Super Famicom 20210314.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Nintendo_Classic_Mini_Super_Famicom_20210314.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "14a928e5-859d-536a-9b13-787ee6389aa2",
+      "release_date": "2017-10-05",
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Super Famicom CLV-301 (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nintendo_Classic_Mini_Super_Famicom_20210313.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Weekly Shonen Jump 50th Anniversary",
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-301",
+        "platform": "Nintendo Classic Mini: Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:nintendoclassicminisuperfamicom-clv301-jp-weeklyshonenjump50thanniversary",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Classic Mini Super Famicom 20210313.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nintendo_Classic_Mini_Super_Famicom_20210313.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Classic Mini Super Famicom 20210314.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Nintendo_Classic_Mini_Super_Famicom_20210314.jpg/960px-Nintendo_Classic_Mini_Super_Famicom_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "14a928e5-859d-536a-9b13-787ee6389aa2",
+      "release_date": null,
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Super Famicom CLV-301 Weekly Shonen Jump 50th Anniversary (JP)",
+      "variation": "Weekly Shonen Jump 50th Anniversary",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Satellaview_with_Super_Famicom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "platform": "Satellaview",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:satellaview-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Satellaview with Super Famicom.jpg (CC BY-SA 3.0, Muband)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Satellaview_with_Super_Famicom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sistema Satellaview.png (CC BY-SA 3.0, Translation: Wikidre \nEnglish-language translation by Vircum \nEnglish text edited into image by Master Thief Garrett \nEnglish-language correction by Thibbs \n\nOriginal image by Muband released under GFDL (Japanese version 1.1))",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Sistema_Satellaview.png/960px-Sistema_Satellaview.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "813d2350-0e68-5ab6-832b-920b23541e55",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Satellaview (JP)",
+      "variation": null,
+      "variation_details": "Satellite modem for Super Famicom (St.GIGA); also covers hw-satellaview"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sharp_14G-SF1_20200919.jpg/960px-Sharp_14G-SF1_20200919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sharp",
+        "model_number": "SF1",
+        "platform": "Sharp Super Famicom Naizou TV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:sharpsuperfamicomnaizoutv-sf1-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sharp 14G-SF1 20200919.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sharp_14G-SF1_20200919.jpg/960px-Sharp_14G-SF1_20200919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sharp 14G-SF1 20201017.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sharp_14G-SF1_20201017.jpg/960px-Sharp_14G-SF1_20201017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "554a0e0a-7a3b-5689-bcc3-62c8f2dd4777",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Sharp Super Famicom Naizou TV SF1 (JP)",
+      "variation": null,
+      "variation_details": "Sharp TV with built-in Super Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Bandai",
+        "platform": "Sufami Turbo",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:sufamiturbo-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Bandai",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "740d86f5-29b3-58bb-9551-52791095864e",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Sufami Turbo (JP)",
+      "variation": null,
+      "variation_details": "Cartridge adapter; also covers hw-sufami"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SHVC-001",
+        "platform": "Super Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:superfamicom-shvc001-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b53c5bb6-8043-56d5-9caf-3f21594176b6",
+      "release_date": "1990-11-21",
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Super Famicom SHVC-001 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SHVC-101",
+        "platform": "Super Famicom Jr.",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:superfamicomjr-shvc101-jp-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "3a6fcc1d-2e00-5617-9751-c341264f2072",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Super Famicom Jr. SHVC-101 Gray (JP)",
+      "variation": "Gray",
+      "variation_details": "Compact redesign"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Super_NES_Classic_Edition_top.jpg/960px-Super_NES_Classic_Edition_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-202",
+        "platform": "Super NES Classic Edition",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2017,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernesclassicedition-clv202-napal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Super NES Classic Edition top.jpg (CC BY 4.0, FreeMediaKid!)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Super_NES_Classic_Edition_top.jpg/960px-Super_NES_Classic_Edition_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Super NES Classic Edition set.jpg (CC BY 4.0, FreeMediaKid!)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Super_NES_Classic_Edition_set.jpg/960px-Super_NES_Classic_Edition_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "2e895d33-f081-5dc5-b128-b7bc8405fb4d",
+      "release_date": "2017-09-29",
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "Super NES Classic Edition CLV-202 (NA/PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Control Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-sns001-na-gray-controlset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": "1991-08-23",
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNS-001 Gray [Control Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Donkey Kong Country Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-sns001-na-gray-donkeykongcountryset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNS-001 Gray [Donkey Kong Country Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Killer Instinct Bundle",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-sns001-na-gray-killerinstinctbundle",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNS-001 Gray [Killer Instinct Bundle] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Super Mario All-Stars Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-sns001-na-gray-supermarioallstarsset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNS-001 Gray [Super Mario All-Stars Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Super Set (Super Mario World)",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-sns001-na-gray-supersetsupermarioworld",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNS-001 Gray [Super Set (Super Mario World)] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "SNSP-001",
+        "platform": "Super Nintendo Entertainment System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1992,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystem-snsp001-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "9a5034cf-e166-55bd-9e63-6120e4a5c807",
+      "release_date": null,
+      "release_year": 1992,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System SNSP-001 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 2 (SNS-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "SNS-101",
+        "platform": "Super Nintendo Entertainment System Mini",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "wikipedia_article": "Super Nintendo Entertainment System",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystemmini-sns101-na-gray-model2sns101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ccf2863d-0daa-50f2-ae7b-fa04e9d9a0e1",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System Mini SNS-101 Gray Model 2 (SNS-101) (NA)",
+      "variation": "Gray Model 2 (SNS-101)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Model 2 (SNSP-101)",
+        "manufacturer": "Nintendo",
+        "model_number": "SNSP-101",
+        "platform": "Super Nintendo Entertainment System Mini",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1997,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:snes:supernintendoentertainmentsystemmini-snsp101-pal-gray-model2snsp101",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ccf2863d-0daa-50f2-ae7b-fa04e9d9a0e1",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Super Nintendo Entertainment System Mini SNSP-101 Gray Model 2 (SNSP-101) (PAL)",
+      "variation": "Gray Model 2 (SNSP-101)",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

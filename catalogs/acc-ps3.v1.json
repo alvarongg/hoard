@@ -1,0 +1,208 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sony PlayStation 3: variantes, regiones y ediciones",
+    "id": "acc-ps3",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sony PlayStation 3 (accesorios)",
+    "platform": "Sony PlayStation 3",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-ps3",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PlayStation 3"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Red",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-playstation-3-tony-hawk-skateboard",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 3",
+        "rarity_score": 44,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-playstation-3-tony-hawk-skateboard"
+      },
+      "developer": null,
+      "external_id": "cv:activision-playstation-3-tony-hawk-skateboard",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision PlayStation 3 Tony Hawk Skateboard",
+      "variation": "Activision PlayStation 3 Tony Hawk Skateboard",
+      "variation_details": "Rareza: Uncommon — 44/100. Activision PlayStation 3 Tony Hawk Skateboard for the Sony PlayStation 3 by Sony. Uncommon collectible (rarity score: 44/100). View rarity info, release dates, and where to buy. Created by Activision"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/28238/jjKFDM2Gx1XlrnTkOlbmEd1mahBCae-metaNTg0XzFfbGFyZ2UuanBn-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "dualshock-3-resistance-2-bundle",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 3",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": "5 May 2010"
+        },
+        "release_type": "Official",
+        "release_year": 2010,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dualshock-3-resistance-2-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:dualshock-3-resistance-2-bundle",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/28238/jjKFDM2Gx1XlrnTkOlbmEd1mahBCae-metaNTg0XzFfbGFyZ2UuanBn-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
+      "release_date": "2010-05-05",
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "Sony PlayStation 3 Dualshock 3 Resistance 2 Bundle",
+      "variation": "PlayStation 3 Dualshock 3 Resistance 2 Bundle",
+      "variation_details": "Rareza: Uncommon — 49/100. Sony PlayStation 3 Dualshock 3 Resistance 2 Bundle for the Sony PlayStation 3 by Sony. Uncommon collectible (rarity score: 49/100). First released in 2010. View rarity info, release dates, and where to buy. It's a Resistance 2 and DualShock 3 Bundle. It comes with: Resistance 2 PS3 Dualshock 3 Controller"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/28239/65soAqPlYTeashaSPeiNhO87sHPuZf-metaN2Q4MmQ0N2EtYTZiOS00M2I1LWFlZTktN2NjZDM5Y2M3YWMzXzEuZGIxMjA2YjkwNDU5NGQwYmZkMDJlMTk3YTVkOTc3YWMuanBlZw==-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "dualshock-3-infamous-bundle",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 3",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": "5 May 2010"
+        },
+        "release_type": "Official",
+        "release_year": 2010,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dualshock-3-infamous-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:dualshock-3-infamous-bundle",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/28239/65soAqPlYTeashaSPeiNhO87sHPuZf-metaN2Q4MmQ0N2EtYTZiOS00M2I1LWFlZTktN2NjZDM5Y2M3YWMzXzEuZGIxMjA2YjkwNDU5NGQwYmZkMDJlMTk3YTVkOTc3YWMuanBlZw==-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
+      "release_date": "2010-05-05",
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "Sony PlayStation 3 Dualshock 3 inFAMOUS Bundle",
+      "variation": "PlayStation 3 Dualshock 3 inFAMOUS Bundle",
+      "variation_details": "Rareza: Uncommon — 49/100. Sony PlayStation 3 Dualshock 3 inFAMOUS Bundle for the Sony PlayStation 3 by Sony. Uncommon collectible (rarity score: 49/100). First released in 2010. View rarity info, release dates, and where to buy. It's a inFAMOUS and DualShock 3 Bundle. It comes with: inFAMOUS PS3 Dualshock 3 Controller"
+    }
+  ],
+  "schema_version": "2.0"
+}

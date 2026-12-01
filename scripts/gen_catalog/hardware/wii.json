@@ -1,0 +1,15 @@
+{"ref": "https://en.wikipedia.org/wiki/Wii", "manufacturer": "Nintendo",
+ "rows": [
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "JP", "y": 2006, "d": "2006-12-02"},
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "NA", "y": 2006, "d": "2006-11-19"},
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "PAL", "y": 2006, "d": "2006-12-08"},
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "KR", "y": 2008, "d": "2008-04-26"},
+  {"model": "Wii", "c": "RVL-001", "col": "Black", "r": "JP", "y": 2009, "ed": "Black"},
+  {"model": "Wii", "c": "RVL-001", "col": "Black", "r": "NA/PAL", "y": 2009, "ed": "Black"},
+  {"model": "Wii", "c": "RVL-001", "col": "Red", "r": "NA/PAL", "y": 2010, "ed": "Super Mario Bros. 25th Anniversary Edition"},
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "NA/PAL", "y": 2008, "b": "Mario Kart Wii Bundle (Wii Wheel)"},
+  {"model": "Wii", "c": "RVL-001", "col": "White", "r": "NA/PAL", "y": 2007, "b": "Wii Sports Bundle"},
+  {"model": "Wii Family Edition", "c": "RVL-101", "col": "Black", "r": "NA", "y": 2011},
+  {"model": "Wii Mini", "c": "RVL-201", "col": "Red/Black", "r": "NA", "y": 2013},
+  {"model": "Wii Mini", "c": "RVL-201", "col": "Red/Black", "r": "PAL", "y": 2013}
+ ]}

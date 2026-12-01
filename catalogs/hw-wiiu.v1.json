@@ -1,0 +1,427 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Wii U: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-wiiu",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Wii U (hardware)",
+    "platform": "Nintendo Wii U",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-wiiu",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Wii U"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Basic Set 8 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-010",
+        "platform": "Wii U",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup010-jp-white-basicset8gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-010 White Basic Set 8 GB (JP)",
+      "variation": "White Basic Set 8 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Basic Set 8 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-010",
+        "platform": "Wii U",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup010-na-white-basicset8gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-010 White Basic Set 8 GB (NA)",
+      "variation": "White Basic Set 8 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Basic Set 8 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-010",
+        "platform": "Wii U",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup010-pal-white-basicset8gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-010 White Basic Set 8 GB (PAL)",
+      "variation": "White Basic Set 8 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Deluxe Set 32 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-jp-black-deluxeset32gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black Deluxe Set 32 GB (JP)",
+      "variation": "Black Deluxe Set 32 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Deluxe Set 32 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-na-black-deluxeset32gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black Deluxe Set 32 GB (NA)",
+      "variation": "Black Deluxe Set 32 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Deluxe Set 32 GB",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-pal-black-deluxeset32gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black Deluxe Set 32 GB (PAL)",
+      "variation": "Black Deluxe Set 32 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "The Legend of Zelda: The Wind Waker HD Limited Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-napal-black-thelegendofzeldathewindwakerhdlimitededition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black The Legend of Zelda: The Wind Waker HD Limited Edition (NA/PAL)",
+      "variation": "Black The Legend of Zelda: The Wind Waker HD Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Mario Kart 8 Deluxe Set",
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-napal-black-mariokart8deluxeset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black [Mario Kart 8 Deluxe Set] (NA/PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Splatoon Set",
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2015,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-napal-black-splatoonset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2015,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black [Splatoon Set] (NA/PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Super Mario Maker Premium Pack",
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "WUP-101",
+        "platform": "Wii U",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2015,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:wiiu:wiiu-wup101-napal-black-supermariomakerpremiumpack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
+      "release_date": null,
+      "release_year": 2015,
+      "subtitle": null,
+      "title": "Wii U WUP-101 Black [Super Mario Maker Premium Pack] (NA/PAL)",
+      "variation": "Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

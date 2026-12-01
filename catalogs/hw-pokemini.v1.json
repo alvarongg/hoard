@@ -1,0 +1,196 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Pokémon mini: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-pokemini",
+    "kind": "console",
+    "media": null,
+    "name": "Pokémon mini (hardware)",
+    "platform": "Pokémon mini",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-pokemini",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Pokémon mini"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Icy Blue",
+        "manufacturer": "Nintendo",
+        "model_number": "MIN-001",
+        "platform": "Pokémon mini",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pokemini:pokemonmini-min001-world-icyblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Pokémon mini MIN-001 Icy Blue (WORLD)",
+      "variation": "Icy Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Smokey Purple",
+        "manufacturer": "Nintendo",
+        "model_number": "MIN-001",
+        "platform": "Pokémon mini",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pokemini:pokemonmini-min001-world-smokeypurple",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Pokémon mini MIN-001 Smokey Purple (WORLD)",
+      "variation": "Smokey Purple",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Wasabi Green",
+        "manufacturer": "Nintendo",
+        "model_number": "MIN-001",
+        "platform": "Pokémon mini",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pokemini:pokemonmini-min001-world-wasabigreen",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Pokémon mini MIN-001 Wasabi Green (WORLD)",
+      "variation": "Wasabi Green",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

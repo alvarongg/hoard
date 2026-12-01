@@ -1,0 +1,211 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo DS: variantes, regiones y ediciones",
+    "id": "acc-nds",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo DS (accesorios)",
+    "platform": "Nintendo DS",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-nds",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo DS"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Black",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "agatsuma-nintendo-ds-tv-tuner",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo DS",
+        "rarity_score": 65,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "29 April 2006"
+        },
+        "release_type": "Licensed",
+        "release_year": 2006,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/agatsuma-nintendo-ds-tv-tuner"
+      },
+      "developer": null,
+      "external_id": "cv:agatsuma-nintendo-ds-tv-tuner",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "JP",
+      "related_items_group": "25d68f18-2c36-549c-87ed-4d6ff3bc9839",
+      "release_date": "2006-04-29",
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "Agatsuma Nintendo DS TV Tuner",
+      "variation": "Agatsuma DS TV Tuner",
+      "variation_details": "Rareza: Rare — 65/100. Agatsuma Nintendo DS TV Tuner for the Nintendo DS by Nintendo. Rare collectible (rarity score: 65/100). First released in 2006. View rarity info, release dates, and where to buy. This TV Tuner work also on GBA and GBA SP. The included A/V cables also allow you to use these devices to watch DVDs, or even play another console through the handheld’s screens. This peripheral can use six AA batteries to receive \"terrestrial analog broadcasting\" for about 4 hours."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/18516/crayola-4-pack-styluses-front-1633643944-21.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Yellow, Green, Blue, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Yellow, Green, Blue, Red",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "crayola-4-pack-styluses",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo DS",
+        "rarity_score": 56,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/crayola-4-pack-styluses"
+      },
+      "developer": null,
+      "external_id": "cv:crayola-4-pack-styluses",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/18516/crayola-4-pack-styluses-front-1633643944-21.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "25d68f18-2c36-549c-87ed-4d6ff3bc9839",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Crayola 4-Pack Styluses",
+      "variation": "Crayola 4-Pack Styluses",
+      "variation_details": "Rareza: Uncommon — 56/100. Crayola 4-Pack Styluses for the Nintendo DS by Nintendo. Uncommon collectible (rarity score: 56/100). View rarity info, release dates, and where to buy. Crayola Crayon styluses for the Nintendo DS"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/19524/crayola-ds-lite-skin-stylus-3-pack-front-1641427566-73.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "crayola-ds-lite-skin-stylus-3-pack",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo DS Lite",
+        "rarity_score": 54,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "Canada": "",
+          "United States": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/crayola-ds-lite-skin-stylus-3-pack"
+      },
+      "developer": null,
+      "external_id": "cv:crayola-ds-lite-skin-stylus-3-pack",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19524/crayola-ds-lite-skin-stylus-3-pack-front-1641427566-73.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "218e638d-bdf2-5222-a2f4-08a7494ad2f6",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Crayola DS Lite Skin + Stylus 3-Pack",
+      "variation": "Crayola DS Lite Skin + Stylus 3-Pack",
+      "variation_details": "Rareza: Uncommon — 54/100. Crayola DS Lite Skin + Stylus 3-Pack for the Nintendo DS Lite by Nintendo. Uncommon collectible (rarity score: 54/100). View rarity info, release dates, and where to buy. Contained three styluses that looked like Crayola Crayons for use on the DS Lite and DSi systems. There was also a special skin that would fit the DS Lite as a bonus."
+    }
+  ],
+  "schema_version": "2.0"
+}

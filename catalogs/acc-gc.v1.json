@@ -1,0 +1,202 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo GameCube: variantes, regiones y ediciones",
+    "id": "acc-gc",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo GameCube (accesorios)",
+    "platform": "Nintendo GameCube",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-gc",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "GameCube"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Store Exclusive",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "atplay-gamecube-controller",
+        "limited_edition": "Store Exclusive",
+        "manufacturer": "Nintendo",
+        "platform": "GameCube",
+        "rarity_score": 28,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": "2016"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 2016,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/atplay-gamecube-controller"
+      },
+      "developer": null,
+      "external_id": "cv:atplay-gamecube-controller",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "WORLD",
+      "related_items_group": "299a3a08-b9dc-5c07-ad8d-c7df7c752d8e",
+      "release_date": null,
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "@play Gamecube Controller",
+      "variation": "@play Controller",
+      "variation_details": "Rareza: Common — 28/100. @play Gamecube Controller for the Gamecube by Nintendo. Common collectible (rarity score: 28/100). First released in 2016. View rarity info, release dates, and where to buy. It is an unlicensed GameCube controller sold for Wii and Gamecube from 2016 from GameStop"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Purple",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White, Purple",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-gamecube-keyboard-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "GameCube",
+        "rarity_score": 53,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "12 September 2002"
+        },
+        "release_type": "Licensed",
+        "release_year": 2002,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-gamecube-keyboard-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-gamecube-keyboard-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "299a3a08-b9dc-5c07-ad8d-c7df7c752d8e",
+      "release_date": "2002-09-12",
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "ASCII GameCube Keyboard Controller",
+      "variation": "ASCII Keyboard Controller",
+      "variation_details": "Rareza: Uncommon — 53/100. ASCII GameCube Keyboard Controller for the Gamecube by Nintendo. Uncommon collectible (rarity score: 53/100). First released in 2002. View rarity info, release dates, and where to buy. GC controller produced by ASCII. It features an entire keyboard for online communication purposes. Mainly used for the game Phantasy Star Online. Beige front and Indigo back Comes with two plugs - one for the controller and one for the keyboard Model is ASC-1901PO"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "2002-fifa-world-cup-starter-kit",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "GameCube",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌍": "Europe"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/2002-fifa-world-cup-starter-kit"
+      },
+      "developer": null,
+      "external_id": "cv:2002-fifa-world-cup-starter-kit",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "299a3a08-b9dc-5c07-ad8d-c7df7c752d8e",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Thrustmaster Gamecube 2002 FIFA World Cup Starter Kit Controller",
+      "variation": "Thrustmaster 2002 FIFA World Cup Starter Kit Controller",
+      "variation_details": "Rareza: Uncommon — 49/100. Thrustmaster Gamecube 2002 FIFA World Cup Starter Kit Controller for the Gamecube by Nintendo. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy. Bundle containing a controller and memory card made by Thrustmaster."
+    }
+  ],
+  "schema_version": "2.0"
+}

@@ -1,0 +1,97 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sega Saturn: variantes, regiones y ediciones",
+    "id": "acc-saturn",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sega Saturn (accesorios)",
+    "platform": "Sega Saturn",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-saturn",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Saturn"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "ae-arcade-new-all-in-one-cartridge",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Saturn",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ae-arcade-new-all-in-one-cartridge"
+      },
+      "developer": null,
+      "external_id": "cv:ae-arcade-new-all-in-one-cartridge",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "f45e1616-52a1-5b09-af92-c2db160ec469",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Sega Saturn AE Arcade All-in-one Cartridge",
+      "variation": "Saturn AE Arcade All-in-one Cartridge",
+      "variation_details": "Rareza: Uncommon — 49/100. Sega Saturn AE Arcade All-in-one Cartridge for the Sega Saturn by Sega. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy."
+    }
+  ],
+  "schema_version": "2.0"
+}

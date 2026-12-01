@@ -1,0 +1,509 @@
+{
+  "catalog": {
+    "brand": "SNK",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de SNK Neo Geo AES / MVS / CD: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-neogeo",
+    "kind": "console",
+    "media": null,
+    "name": "SNK Neo Geo AES / MVS / CD (hardware)",
+    "platform": "SNK Neo Geo AES / MVS / CD",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-neogeo",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Neo Geo"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "SNK",
+        "platform": "Neo Geo AES",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeoaes-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-Console-Set.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Neo-Geo-AES-Console-Set.jpg/960px-Neo-Geo-AES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "c78bf15f-af7c-560f-b99f-e0b8e7628e3e",
+      "release_date": "1991-08-22",
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Neo Geo AES (NA)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "SNK",
+        "platform": "Neo Geo AES",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeoaes-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-Console-Set.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Neo-Geo-AES-Console-Set.jpg/960px-Neo-Geo-AES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "c78bf15f-af7c-560f-b99f-e0b8e7628e3e",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Neo Geo AES (PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Rental",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo AES",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeoaes-jp-rental",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-Console-Set.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Neo-Geo-AES-Console-Set.jpg/960px-Neo-Geo-AES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c78bf15f-af7c-560f-b99f-e0b8e7628e3e",
+      "release_date": "1990-04-26",
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Neo Geo AES Rental (JP)",
+      "variation": "Rental",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Retail",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo AES",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1991,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeoaes-jp-retail",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neo-Geo-AES-FL.jpg/960px-Neo-Geo-AES-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-AES-Console-Set.jpg (CC BY-SA 3.0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Neo-Geo-AES-Console-Set.jpg/960px-Neo-Geo-AES-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "c78bf15f-af7c-560f-b99f-e0b8e7628e3e",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Neo Geo AES Retail (JP)",
+      "variation": "Retail",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Front-loading",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo CD",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeocd-jp-frontloading",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-BR.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Neo-Geo-CD-TL-BR.jpg/960px-Neo-Geo-CD-TL-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b52aae0f-bec6-5b08-93d8-0de427d5385f",
+      "release_date": "1994-09-09",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Neo Geo CD Front-loading (JP)",
+      "variation": "Front-loading",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Front-loading",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo CD",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeocd-na-frontloading",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-BR.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Neo-Geo-CD-TL-BR.jpg/960px-Neo-Geo-CD-TL-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "b52aae0f-bec6-5b08-93d8-0de427d5385f",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Neo Geo CD Front-loading (NA)",
+      "variation": "Front-loading",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Top-loading (CD-T)",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo CD",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeocd-jp-toploadingcdt",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-FL.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Neo-Geo-CD-TL-FL.png/960px-Neo-Geo-CD-TL-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CD-TL-BR.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Neo-Geo-CD-TL-BR.jpg/960px-Neo-Geo-CD-TL-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "b52aae0f-bec6-5b08-93d8-0de427d5385f",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Neo Geo CD Top-loading (CD-T) (JP)",
+      "variation": "Top-loading (CD-T)",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Neo-Geo-CDZ-FL.jpg/960px-Neo-Geo-CDZ-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "SNK",
+        "platform": "Neo Geo CDZ",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeocdz-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CDZ-FL.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Neo-Geo-CDZ-FL.jpg/960px-Neo-Geo-CDZ-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-CDZ-BR.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Neo-Geo-CDZ-BR.jpg/960px-Neo-Geo-CDZ-BR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "24cfd75c-6a04-5dcb-8680-e6d7afeeee91",
+      "release_date": "1996-12-20",
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Neo Geo CDZ (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Neo_Geo_Mini_20210313.jpg/960px-Neo_Geo_Mini_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Mini",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2018,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeomini-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo Geo Mini 20210313.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Neo_Geo_Mini_20210313.jpg/960px-Neo_Geo_Mini_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo Geo Mini, version international (cropped).jpg (CC BY-SA 4.0, JuliusMassius)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Neo_Geo_Mini%2C_version_international_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "474a91f5-24f6-5c59-850d-8634b21232fd",
+      "release_date": "2018-07-24",
+      "release_year": 2018,
+      "subtitle": null,
+      "title": "Neo Geo Mini (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Neo_Geo_Mini_20210313.jpg/960px-Neo_Geo_Mini_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "International",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Mini",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2018,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:neogeo:neogeomini-world-international",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo Geo Mini 20210313.jpg (CC BY-SA 4.0, Solomon203)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Neo_Geo_Mini_20210313.jpg/960px-Neo_Geo_Mini_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo Geo Mini, version international (cropped).jpg (CC BY-SA 4.0, JuliusMassius)",
+          "type": "console",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Neo_Geo_Mini%2C_version_international_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "474a91f5-24f6-5c59-850d-8634b21232fd",
+      "release_date": null,
+      "release_year": 2018,
+      "subtitle": null,
+      "title": "Neo Geo Mini International (WORLD)",
+      "variation": "International",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

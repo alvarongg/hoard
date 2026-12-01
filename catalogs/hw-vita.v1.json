@@ -1,0 +1,608 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sony PlayStation Vita: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-vita",
+    "kind": "console",
+    "media": null,
+    "name": "Sony PlayStation Vita (hardware)",
+    "platform": "Sony PlayStation Vita",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "hw-vita",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PS Vita"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "VTE-1000",
+        "platform": "PlayStation TV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "wikipedia_article": "PlayStation TV",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationtv-vte1000-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "2ce3532c-2d25-55c6-90dd-bca5908f1a18",
+      "release_date": "2013-11-14",
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "PlayStation TV VTE-1000 Black (JP)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "VTE-1001",
+        "platform": "PlayStation TV",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationtv-vte1001-na-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "2ce3532c-2d25-55c6-90dd-bca5908f1a18",
+      "release_date": "2014-10-14",
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "PlayStation TV VTE-1001 Black (NA)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "VTE-1016",
+        "platform": "PlayStation TV",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationtv-vte1016-pal-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "2ce3532c-2d25-55c6-90dd-bca5908f1a18",
+      "release_date": "2014-11-14",
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "PlayStation TV VTE-1016 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1000",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "wikipedia_article": "PlayStation Vita",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1000-jp-black-wifi",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2011-12-17",
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1000 Black Wi-Fi (JP)",
+      "variation": "Black Wi-Fi",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1001",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1001-na-black-wifi",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2012-02-22",
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1001 Black Wi-Fi (NA)",
+      "variation": "Black Wi-Fi",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1004",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1004-pal-black-wifi",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2012-02-22",
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1004 Black Wi-Fi (PAL)",
+      "variation": "Black Wi-Fi",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi + 3G",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1100",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1100-jp-black-wifi3g",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2011-12-17",
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1100 Black Wi-Fi + 3G (JP)",
+      "variation": "Black Wi-Fi + 3G",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi + 3G",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1101",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1101-na-black-wifi3g",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2012-02-22",
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1101 Black Wi-Fi + 3G (NA)",
+      "variation": "Black Wi-Fi + 3G",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Wi-Fi + 3G",
+        "manufacturer": "Sony",
+        "model_number": "PCH-1104",
+        "platform": "PlayStation Vita",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvita-pch1104-pal-black-wifi3g",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": "2012-02-22",
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation Vita PCH-1104 Black Wi-Fi + 3G (PAL)",
+      "variation": "Black Wi-Fi + 3G",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Exact": "100",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "NTSC-J",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "aape",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Sony",
+        "platform": "PlayStation Vita",
+        "rarity_score": 90,
+        "rarity_tier": "Epic",
+        "region_code": "NTSC-J",
+        "release_dates": {
+          "🇯🇵": "Japan"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/aape"
+      },
+      "developer": null,
+      "external_id": "cv:aape",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "production_run": 100,
+      "publisher": null,
+      "rarity": "Epic",
+      "region": null,
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Sony PS Vita AAPE Console",
+      "variation": "PS Vita AAPE",
+      "variation_details": "Rareza: Epic — 90/100. Sony PS Vita AAPE Console for the Sony PlayStation Vita by Sony. Epic collectible (rarity score: 90/100). View rarity info, release dates, and where to buy. It comes with a Black PS Vita 2006 Console, Shirt, Collectible Box, and some Aape branded screen cleaners. \"The promotion of Sony’s PlayStation 4 next-generation console continues in 2013, this time fittingly pairing with BAPE‘s next-generation imprint: AAPE by A Bathing Ape. Here we find the two parties collaborating to celebrate the PS4 with a range of custom shirts, accessories, and even a limited-release PlayStation VITA – all released just in time for the holiday. The shirts pay homage to the PS4 through graphics that combine BAPE’s hallmark camouflage into shapes taken from the console controller. Alongside the apparel, 100 pieces of a limited-production PlayStation VITA will be made available. Look for this special capsule to release first in Hong Kong at the AAPE by A Bathing Ape Store in Causeway Bay on December 14, then on December 17 at the Sony Computer Entertainment Store.\""
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "PCH-2000",
+        "platform": "PlayStation Vita Slim",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "wikipedia_article": "PlayStation Vita",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvitaslim-pch2000-jp-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - front view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - rear view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "830b3677-a91b-5518-8d9b-f267b1688c53",
+      "release_date": "2013-10-10",
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "PlayStation Vita Slim PCH-2000 Black (JP)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PlayStation_Vita_PCH-2000_white_20150101_face.jpg/960px-PlayStation_Vita_PCH-2000_white_20150101_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "White",
+        "manufacturer": "Sony",
+        "model_number": "PCH-2000",
+        "platform": "PlayStation Vita Slim",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "wikipedia_article": "PlayStation Vita",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvitaslim-pch2000-jp-white",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:PlayStation Vita PCH-2000 white 20150101 face.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/PlayStation_Vita_PCH-2000_white_20150101_face.jpg/960px-PlayStation_Vita_PCH-2000_white_20150101_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation Vita PCH-2000 white 20150101 rear.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PlayStation_Vita_PCH-2000_white_20150101_rear.jpg/960px-PlayStation_Vita_PCH-2000_white_20150101_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "830b3677-a91b-5518-8d9b-f267b1688c53",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "PlayStation Vita Slim PCH-2000 White (JP)",
+      "variation": "White",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "PCH-2001",
+        "platform": "PlayStation Vita Slim",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvitaslim-pch2001-na-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - front view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - rear view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "830b3677-a91b-5518-8d9b-f267b1688c53",
+      "release_date": "2014-05-06",
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "PlayStation Vita Slim PCH-2001 Black (NA)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sony",
+        "model_number": "PCH-2004",
+        "platform": "PlayStation Vita Slim",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2014,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vita:playstationvitaslim-pch2004-pal-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - front view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sony PlayStation Vita Slim PCH-2000 (black) - rear view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg/960px-Sony_PlayStation_Vita_Slim_PCH-2000_%28black%29_-_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "830b3677-a91b-5518-8d9b-f267b1688c53",
+      "release_date": "2014-02-07",
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "PlayStation Vita Slim PCH-2004 Black (PAL)",
+      "variation": "Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

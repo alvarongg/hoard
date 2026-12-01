@@ -1,0 +1,333 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Master System: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-sms",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Master System (hardware)",
+    "platform": "Sega Master System",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-sms",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Master System"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sega-Master-System-Set.png/960px-Sega-Master-System-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Master System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1987,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystem-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega-Master-System-Set.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sega-Master-System-Set.png/960px-Sega-Master-System-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega-Master-System-Set.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sega-Master-System-Set.jpg/960px-Sega-Master-System-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4e0b1753-7ed7-545e-8962-b6bb794fb0d0",
+      "release_date": null,
+      "release_year": 1987,
+      "subtitle": null,
+      "title": "Master System (JP)",
+      "variation": null,
+      "variation_details": "Mark III variant with built-in FM sound"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black/Red",
+        "manufacturer": "Sega",
+        "platform": "Master System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1987,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystem-pal-blackred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "4e0b1753-7ed7-545e-8962-b6bb794fb0d0",
+      "release_date": null,
+      "release_year": 1987,
+      "subtitle": null,
+      "title": "Master System Black/Red (PAL)",
+      "variation": "Black/Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black/Red",
+        "manufacturer": "Sega",
+        "model_number": "MK-2000",
+        "platform": "Master System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystem-mk2000-na-blackred",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4e0b1753-7ed7-545e-8962-b6bb794fb0d0",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Master System MK-2000 Black/Red (NA)",
+      "variation": "Black/Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_front_view.jpg/960px-Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sega",
+        "platform": "Master System II",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystemii-pal-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sega Master System II Power Base (black, with original control pad) - front view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_front_view.jpg/960px-Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Master System II Power Base (black, with original control pad) - rear view.jpg (CC BY-SA 4.0, ITEagle Europe - Sebastiaan Broekhoven)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_rear_view.jpg/960px-Sega_Master_System_II_Power_Base_%28black%2C_with_original_control_pad%29_-_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "6f8c7693-4f5e-50f0-ac16-99b6dd432bab",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Master System II Black (PAL)",
+      "variation": "Black",
+      "variation_details": "No card slot, cost-reduced"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Tec Toy",
+        "platform": "Master System III",
+        "regions": [
+          "BR"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystemiii-br",
+      "images": [],
+      "language": null,
+      "manufacturer": "Tec Toy",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "07c79c9b-94f5-5999-8f51-5f39a535678a",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Master System III (BR)",
+      "variation": null,
+      "variation_details": "Tec Toy Brazilian version"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Tec Toy",
+        "platform": "Master System III Compact",
+        "regions": [
+          "BR"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:mastersystemiiicompact-br",
+      "images": [],
+      "language": null,
+      "manufacturer": "Tec Toy",
+      "publisher": null,
+      "region": "BR",
+      "related_items_group": "93a5f227-0c93-5814-a5fa-ac0064c4a4ff",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Master System III Compact (BR)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White/Black",
+        "manufacturer": "Sega",
+        "platform": "Sega Mark III",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:sms:segamarkiii-jp-whiteblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "0daf6811-8f44-5281-8f12-8c1f9ddc0013",
+      "release_date": "1985-10-20",
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "Sega Mark III White/Black (JP)",
+      "variation": "White/Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

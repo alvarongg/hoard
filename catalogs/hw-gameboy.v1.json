@@ -1,0 +1,1608 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Game Boy / Game Boy Color: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-gameboy",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Game Boy / Game Boy Color (hardware)",
+    "platform": "Nintendo Game Boy / Game Boy Color",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "hw-gameboy",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Game Boy"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1995_Game_Boy_black_%28blank_screen%29.jpg/960px-1995_Game_Boy_black_%28blank_screen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-black-playitloud",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:1995 Game Boy black (blank screen).jpg (CC BY-SA 4.0, Morn)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1995_Game_Boy_black_%28blank_screen%29.jpg/960px-1995_Game_Boy_black_%28blank_screen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:1995 Game Boy black.jpg (CC BY-SA 3.0, Morn the Gorn)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1995_Game_Boy_black.jpg/960px-1995_Game_Boy_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Black Play It Loud! (NA/PAL)",
+      "variation": "Black Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Blue",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-blue-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Blue Play It Loud! (NA/PAL)",
+      "variation": "Blue Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clear-Gameboy-GameGenie-Back.png/960px-Clear-Gameboy-GameGenie-Back.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Clear",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-clear-playitloud",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Back.png (CC0, Nicolasfoster)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clear-Gameboy-GameGenie-Back.png/960px-Clear-Gameboy-GameGenie-Back.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Front.png (CC0, Nicolasfoster)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Clear-Gameboy-GameGenie-Front.png/960px-Clear-Gameboy-GameGenie-Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Clear Play It Loud! (NA/PAL)",
+      "variation": "Clear Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-na-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": "1989-07-31",
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Gray (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": "1990-09-28",
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Green",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-green-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Green Play It Loud! (NA/PAL)",
+      "variation": "Green Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "White",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-white-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 White Play It Loud! (NA/PAL)",
+      "variation": "White Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "edition": "Play It Loud!",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "possible_duplicate_of": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboy-dmg01-napal-yellow-playitloud",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Game Boy DMG-01 Yellow Play It Loud! (NA/PAL)",
+      "variation": "Yellow Play It Loud!",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-gebogebo-turbo-type-q-console/game-boy-gebogebo-turbo-type-q-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-gebogebo-turbo-type-q-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy",
+        "rarity_score": 56,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "2000"
+        },
+        "release_type": "Licensed",
+        "release_year": 2000,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-gebogebo-turbo-type-q-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-gebogebo-turbo-type-q-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-gebogebo-turbo-type-q-console/game-boy-gebogebo-turbo-type-q-console-1.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy GeboGebo Turbo Type Q Console",
+      "variation": "GeboGebo Turbo Type Q",
+      "variation_details": "Rareza: Uncommon — 56/100. Game Boy GeboGebo Turbo Type Q Console for the Game Boy by Nintendo. Uncommon collectible (rarity score: 56/100). First released in 2000. View rarity info, release dates, and where to buy. This DMG in a Gebogebo gang theme was shown in the Famitsu 64 magazine during a Gameboy design contest held within the magazine’s 17th issue in 2000 Not apparent if it was ever given away through a later issue"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-play-it-loud-gig-blue-alleyway-console-it/game-boy-play-it-loud-gig-blue-alleyway-console-it-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "curated_match": "curated",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Is Bundle": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-play-it-loud-gig-blue-alleyway-console-it",
+        "edition": "Play It Loud!",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "rarity_score": 63,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Italy": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-play-it-loud-gig-blue-alleyway-console-it"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-play-it-loud-gig-blue-alleyway-console-it/game-boy-play-it-loud-gig-blue-alleyway-console-it-1.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Play It Loud Gig Blue Alleyway Console [IT]",
+      "variation": "Play It Loud Gig Blue Alleyway",
+      "variation_details": "Rareza: Rare — 63/100. Game Boy Play It Loud Gig Blue Alleyway Console [IT] for the Game Boy by Nintendo. Rare collectible (rarity score: 63/100). View rarity info, release dates, and where to buy. Bundled with the game Alleyway Gig was the Nintendo's distributor in Italy"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/26937/ZelyCQ0U5JEszJhujp88Iarmp0E6rY-metaSU1HXzIwMjMwNjAzXzEwMzgzMy5qcGc=-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Green",
+        "curated_match": "curated",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Green",
+          "Is Bundle": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-doc-frog-jpn",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "model_number": "DMG-01",
+        "platform": "Game Boy",
+        "rarity_score": 36,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-doc-frog-jpn",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/26937/ZelyCQ0U5JEszJhujp88Iarmp0E6rY-metaSU1HXzIwMjMwNjAzXzEwMzgzMy5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26932/nEgsm3lxY6LGvQzo9f5OYnFRf8fnbA-metaSU1HXzIwMjMwNjAzXzEwMzUxMy5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26933/A7FYQ3ekzX1XfKVoyDLUnSUHRNDif1-metaSU1HXzIwMjMwNjAzXzEwMzUyNi5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26934/gxe8dyFcYcYoxi3ChapIHIGMyKhK4i-metaSU1HXzIwMjMwNjAzXzEwNDY1MC5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26935/bH7mxnbqHpCUgXuXqvN5WljkVc6Y4L-metaSU1HXzIwMjMwNjAzXzEwNDcwNi5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26936/jWfVSXJvZ4bqx9HZH0kxKgkIOtIIqj-metaSU1HXzIwMjMwNjAzXzEwMzQzNS5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26938/cLiS6zZ5R2ZxgCnf93xoBaQg5Oomzg-metaSU1HXzIwMjMwNjAzXzEwNTY0MC5qcGc=-.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Nintendo Game Boy Doc Frog (Green) Console [JP]",
+      "variation": "Doc Frog (Green)",
+      "variation_details": "Rareza: Common — 36/100. Nintendo Game Boy Doc Frog (Green) Console [JP] for the Game Boy by Nintendo. Common collectible (rarity score: 36/100). View rarity info, release dates, and where to buy. Console: DMG-01 Color: Doc Frog (or Green) Country: Japan"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29791/1NVaVaMH4aAwPpma8O5jnB4hIRgJZJ-metaSU1HXzIwMjMwOTEzXzA4NDY1MC5qcGc=-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Yellow",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Yellow",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-cleaning-kit",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-cleaning-kit",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29791/1NVaVaMH4aAwPpma8O5jnB4hIRgJZJ-metaSU1HXzIwMjMwOTEzXzA4NDY1MC5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29852/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185116.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29853/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185117.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29854/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185118.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29789/ZUgHQwrtBBPe7yg0iwbwLQExsdZPOA-metaSU1HXzIwMjMwOTEzXzA4MzUwOS5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29790/lZCwkPN2smA12SkH5rDbzq8ClB7bBA-metaSU1HXzIwMjMwOTEzXzA4NDYzMi5qcGc=-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Nintendo Game Boy Pikachu Cleaning Kit",
+      "variation": "Pikachu Cleaning Kit",
+      "variation_details": "Rareza: Uncommon — 52/100. Nintendo Game Boy Pikachu Cleaning Kit for the Game Boy by Nintendo. Uncommon collectible (rarity score: 52/100). View rarity info, release dates, and where to buy. Strange characters on the screen? The game freezes? The contacts of the Game Boy / game cartridges were susceptible to dirt. This cute Game Boy Cleaning Kit in Pikachu design is a little helper that gently cleans the contacts of the game cartridges and the Game Boy slot."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Sweepstake",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-atomic-purple-pikachu-movie-2000-console",
+        "limited_edition": "Sweepstake",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "2000"
+        },
+        "release_type": "Official",
+        "release_year": 2000,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-atomic-purple-pikachu-movie-2000-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-atomic-purple-pikachu-movie-2000-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-3.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy Color Atomic Purple Pikachu Movie 2000 Console",
+      "variation": "Atomic Purple Pikachu Movie 2000",
+      "variation_details": "Rareza: Legendary — 100/100. Game Boy Color Atomic Purple Pikachu Movie 2000 Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 100/100). First released in 2000. View rarity info, release dates, and where to buy. This Pikachu movie 2000 themed GBC in an Atomic purple color was a 1/1 given away in the Shogaku Yonensei magazine (小学四年生) issue May, 2000 from Shogakukan"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Berry",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-berry",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Berry (NA/PAL)",
+      "variation": "Berry",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Dandelion",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-dandelion",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Dandelion (NA/PAL)",
+      "variation": "Dandelion",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gold/Silver",
+        "edition": "Pokémon Gold/Silver Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2000,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-jp-goldsilver-pokemongoldsilveredition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Gold/Silver Pokémon Gold/Silver Edition (JP)",
+      "variation": "Gold/Silver Pokémon Gold/Silver Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Kiwi",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-kiwi",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Kiwi (NA/PAL)",
+      "variation": "Kiwi",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Teal",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-teal",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Teal (NA/PAL)",
+      "variation": "Teal",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow/Blue",
+        "edition": "Pokémon Special Edition (Pikachu)",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboycolor-cgb001-napal-yellowblue-pokemonspecialeditionpikachu",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Game Boy Color CGB-001 Yellow/Blue Pokémon Special Edition (Pikachu) (NA/PAL)",
+      "variation": "Yellow/Blue Pokémon Special Edition (Pikachu)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-clear-pikachu-movie-console/game-boy-color-clear-pikachu-movie-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Sweepstake",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-clear-pikachu-movie-console",
+        "limited_edition": "Sweepstake",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "1999"
+        },
+        "release_type": "Official",
+        "release_year": 1999,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-clear-pikachu-movie-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-clear-pikachu-movie-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-clear-pikachu-movie-console/game-boy-color-clear-pikachu-movie-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-clear-pikachu-movie-console/game-boy-color-clear-pikachu-movie-console-2.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Game Boy Color Clear Pikachu Movie Console",
+      "variation": "Clear Pikachu Movie",
+      "variation_details": "Rareza: Legendary — 100/100. Game Boy Color Clear Pikachu Movie Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 100/100). First released in 1999. View rarity info, release dates, and where to buy. This Clear Gameboy Color in a Pikachu movie theme was given away along side a Berry variant which was given away in various magazines (Shogaku Ichinensei , Terebi-kun etc.) as a 1/1 in Shogaku Ninensei (小学二年生) issue May 1999 by Shogakukan"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-mooneyes-hot-rod-console/game-boy-color-mooneyes-hot-rod-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Limited Edition": "Store Exclusive",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-mooneyes-hot-rod-console",
+        "limited_edition": "Store Exclusive",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 97,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-mooneyes-hot-rod-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-mooneyes-hot-rod-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-mooneyes-hot-rod-console/game-boy-color-mooneyes-hot-rod-console-1.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Color Mooneyes Hot-Rod Console",
+      "variation": "Mooneyes Hot-Rod",
+      "variation_details": "Rareza: Legendary — 97/100. Game Boy Color Mooneyes Hot-Rod Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 97/100). View rarity info, release dates, and where to buy. This Clear GBC was pinstriped and detailed by artist Hiro “Wildman” Ishii of Mooneyes Picture posted by owner Gameboycartel on Instagram More info needed"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Limited Edition": "Sweepstake",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-shogaku-yonensei-pokemon-stamp-console",
+        "limited_edition": "Sweepstake",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 98,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "2000"
+        },
+        "release_type": "Licensed",
+        "release_year": 2000,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-shogaku-yonensei-pokemon-stamp-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-shogaku-yonensei-pokemon-stamp-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-3.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy Color Shogaku Yonensei Pokémon Stamp Console",
+      "variation": "Shogaku Yonensei Pokémon Stamp",
+      "variation_details": "Rareza: Legendary — 98/100. Game Boy Color Shogaku Yonensei Pokémon Stamp Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 98/100). First released in 2000. View rarity info, release dates, and where to buy. Nintendo Game Boy Color given away through the May , 2000 issue of Shogaku Yonensei (小学四年生) magazine with a special lens/Pokémon stamp over the front cover"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-twisties-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 95,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-twisties-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-twisties-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-3.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": null,
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Color Twisties Console",
+      "variation": "Twisties",
+      "variation_details": "Rareza: Legendary — 95/100. Game Boy Color Twisties Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 95/100). View rarity info, release dates, and where to buy. Twisties cheese snack themed Atomic Purple Gameboy Color presumably from a sweepstakes/contest seen on a Malasyain marketplace The back notes it’s from Europe where the snacks are referred to a Fonzies Twisties are an Oceania/Aussia snack Currently investigating the source More info needed"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-color-v-jump-year-of-the-dragon-console/game-boy-color-v-jump-year-of-the-dragon-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-v-jump-year-of-the-dragon-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Color",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "2000"
+        },
+        "release_type": "Licensed",
+        "release_year": 2000,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-v-jump-year-of-the-dragon-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-v-jump-year-of-the-dragon-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-v-jump-year-of-the-dragon-console/game-boy-color-v-jump-year-of-the-dragon-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-color-v-jump-year-of-the-dragon-console/game-boy-color-v-jump-year-of-the-dragon-console-2.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": 2000,
+      "subtitle": null,
+      "title": "Game Boy Color V-Jump Year of the Dragon Console",
+      "variation": "V-Jump Year of the Dragon",
+      "variation_details": "Rareza: Legendary — 100/100. Game Boy Color V-Jump Year of the Dragon Console for the Game Boy Color by Nintendo. Legendary collectible (rarity score: 100/100). First released in 2000. View rarity info, release dates, and where to buy. This Gameboy Color in a Year of a Dragon theme was premiered in April, 2000 issue of V-Jump magazine where it showed off possibilities of how you could decorate your GBC by the G.B Revolution VJump magazine team Unknown if it was ever given away in a later issue More info needed"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/26659/RwVkgKNQhwl8SdmISMK15lkRlce3Kn-metaMjAyMzA2MzBfMTcwNDM1LmpwZw==-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Clear",
+        "curated_match": "curated",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Clear",
+          "Is Bundle": "No",
+          "Limited Edition": "Store Exclusive",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-color-employee-purchase-usa",
+        "limited_edition": "Store Exclusive",
+        "manufacturer": "Nintendo",
+        "model_number": "CGB-001",
+        "platform": "Game Boy Color",
+        "rarity_score": 79,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-color-employee-purchase-usa",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/26659/RwVkgKNQhwl8SdmISMK15lkRlce3Kn-metaMjAyMzA2MzBfMTcwNDM1LmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26660/mSp4jpOVE1jAqNQ078UZZw7Mu52LQw-metaMjAyMzA2MzBfMTcwNDQyLmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26661/8UiFbSsiYe445XRzhAgJofqrk5TbMJ-metaMjAyMzA2MzBfMTcwNDU2LmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26662/b2DgWjWPMn5FUKiMG2h5Hs5c99bjWV-metaMjAyMzA2MzBfMTcwNTA1LmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26663/cIlOWpAVRpaw5qHUfAv5ie5lceV5bW-metaMjAyMzA2MzBfMTcwNjAyLmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26664/z25fNS5gc11WVQopLl6Fypu01vjYJg-metaMjAyMzA2MzBfMTcwNjA3LmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26665/hRjBqXzegMW10FBWVnC0CVOTnvzk4A-metaMjAyMzA2MzBfMTcwNjI5LmpwZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26666/Uil3MHJuZaYEG6Xj3ZCwIuIatBNBfm-metaMjAyMzA2MzBfMTcwNjM2LmpwZw==-.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "NA",
+      "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Nintendo Game Boy Color Atomic Purple Employee purchase only Console [US]",
+      "variation": "Atomic Purple Employee purchase only",
+      "variation_details": "Rareza: Rare — 79/100. Nintendo Game Boy Color Atomic Purple Employee purchase only Console [US] for the Game Boy Color by Nintendo. Rare collectible (rarity score: 79/100). View rarity info, release dates, and where to buy. A Game Boy Color owned by certain Nintendo of America employees, to promote and sell the upcoming console in the USA. It has a sticker that says: \"Employee Purchase-NOA strictly prohibits resale of any product for profit\". The Box is different from the classic USA gbc box. It has some different details like the front box writings, that suggest that this could be a early print of the box, this is not confirmed tho. There also exists a Gameboy Camera that is also a employee purchase only"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gold",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-101",
+        "platform": "Game Boy Light",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboylight-mgb101-jp-gold",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Light MGB-101 Gold (JP)",
+      "variation": "Gold",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-101",
+        "platform": "Game Boy Light",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboylight-mgb101-jp-silver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
+      "release_date": null,
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Game Boy Light MGB-101 Silver (JP)",
+      "variation": "Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/22685/game-boy-pocket-for-china-only-front-1660545785-25.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Purple",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Purple",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "NTSC-C",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-pocket-atonic-purple-console-cn",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Pocket",
+        "rarity_score": 71,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-C",
+        "regions": [
+          "CN"
+        ],
+        "release_dates": {
+          "China": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-pocket-atonic-purple-console-cn",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/22685/game-boy-pocket-for-china-only-front-1660545785-25.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22686/game-boy-pocket-for-china-only-back-1660545786-81.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22687/game-boy-pocket-for-china-only-side-1660545792-4.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22688/game-boy-pocket-for-china-only-side-1660545793-69.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22689/game-boy-pocket-for-china-only-side-1660545797-70.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22690/game-boy-pocket-for-china-only-side-1660545798-44.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "CN",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Pocket Atonic Purple Console [CN]",
+      "variation": "Atonic Purple",
+      "variation_details": "Rareza: Rare — 71/100. Game Boy Pocket Atonic Purple Console [CN] for the Game Boy Pocket by Nintendo. Rare collectible (rarity score: 71/100). View rarity info, release dates, and where to buy. clear purple only for china pocket. Box variant only sold in china"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Game-Boy-Pocket-Black.jpg/960px-Game-Boy-Pocket-Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-black",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Game-Boy-Pocket-Black.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Game-Boy-Pocket-Black.jpg/960px-Game-Boy-Pocket-Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Black (WORLD)",
+      "variation": "Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Green",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-green",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Green (WORLD)",
+      "variation": "Green",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Red (WORLD)",
+      "variation": "Red",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Silver",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-silver",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Silver (WORLD)",
+      "variation": "Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Yellow",
+        "manufacturer": "Nintendo",
+        "model_number": "MGB-001",
+        "platform": "Game Boy Pocket",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 1996,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gameboy:gameboypocket-mgb001-world-yellow",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
+      "release_date": null,
+      "release_year": 1996,
+      "subtitle": null,
+      "title": "Game Boy Pocket MGB-001 Yellow (WORLD)",
+      "variation": "Yellow",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

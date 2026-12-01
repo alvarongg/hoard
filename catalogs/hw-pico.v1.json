@@ -1,0 +1,253 @@
+{
+  "catalog": {
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sega Pico: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-pico",
+    "kind": "console",
+    "media": null,
+    "name": "Sega Pico (hardware)",
+    "platform": "Sega Pico",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-pico",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Sega Pico"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sega Toys",
+        "platform": "Advanced Pico Beena",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2005,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pico:advancedpicobeena-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega Toys",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "41aefd0b-cdf2-5a0f-92d4-f5a89dda39d7",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Advanced Pico Beena (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Sega Pico",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pico:segapico-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
+      "release_date": "1994-08-01",
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Sega Pico (NA)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "platform": "Sega Pico",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1994,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pico:segapico-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Sega Pico (PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sega",
+        "model_number": "HPC-6000",
+        "platform": "Sega Pico",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:pico:segapico-hpc6000-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:SEGA Pico folded.png (CC BY-SA 4.0, Tagg the Wolf)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SEGA_Pico_folded.png/960px-SEGA_Pico_folded.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Sega Pico in Wrap (14558395586).jpg (CC BY-SA 2.0, vonguard from Oakland, Nmibia)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sega_Pico_in_Wrap_%2814558395586%29.jpg/960px-Sega_Pico_in_Wrap_%2814558395586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "6082978b-486e-5314-a66e-8cff390f96ab",
+      "release_date": "1993-06-26",
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Sega Pico HPC-6000 (JP)",
+      "variation": null,
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

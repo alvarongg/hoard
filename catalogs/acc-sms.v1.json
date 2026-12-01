@@ -1,0 +1,110 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sega Master System: variantes, regiones y ediciones",
+    "id": "acc-sms",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sega Master System (accesorios)",
+    "platform": "Sega Master System",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-sms",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Master System"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/14026/competition-pro-professional-control-pad-front-1600193379-98.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "competition-pro-master-system-professional-control-pad",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Master System",
+        "rarity_score": 43,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/competition-pro-master-system-professional-control-pad"
+      },
+      "developer": null,
+      "external_id": "cv:competition-pro-master-system-professional-control-pad",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/14026/competition-pro-professional-control-pad-front-1600193379-98.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "5deb74c7-aae3-5942-abb6-7a17ea422dc7",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Competition Pro Master System Professional Control Pad",
+      "variation": "Competition Pro Master System Professional Control Pad",
+      "variation_details": "Rareza: Uncommon — 43/100. Competition Pro Master System Professional Control Pad for the Sega Master System by Sega. Uncommon collectible (rarity score: 43/100). View rarity info, release dates, and where to buy. No description yet."
+    }
+  ],
+  "schema_version": "2.0"
+}

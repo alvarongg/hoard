@@ -1,0 +1,2298 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Entertainment System / Famicom: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-nes",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Entertainment System / Famicom (hardware)",
+    "platform": "Nintendo Entertainment System / Famicom",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "hw-nes",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "NES"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "bobmark-international-mt-777dx-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "PAL",
+        "release_dates": {
+          "🇧🇦": "BA",
+          "🇮🇩": "Indonesia",
+          "🇵🇱": "Poland"
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/bobmark-international-mt-777dx-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:bobmark-international-mt-777dx-famiclone-console",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "BobMark International MT-777DX Famiclone Console",
+      "variation": "BobMark International MT-777DX Famiclone",
+      "variation_details": "Rareza: Uncommon — 49/100. BobMark International MT-777DX Famiclone Console for the Famicom by Nintendo. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy. It was available in Poland, Indonesia, Bosnia-Herzegovina, and Yugoslavia It was sold from the early to mid-90s, but became popular from 1992 to 1993"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20767/famiclone-cce-top-game-vg-8000-br-front-1650663576-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, White, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Black, White, Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "cca-nes-top-game-vg-8000-famiclone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 67,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-J",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1989"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1989,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/cca-nes-top-game-vg-8000-famiclone"
+      },
+      "developer": null,
+      "external_id": "cv:cca-nes-top-game-vg-8000-famiclone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20767/famiclone-cce-top-game-vg-8000-br-front-1650663576-1.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "CCA NES Top Game VG 8000 Famiclone",
+      "variation": "CCA NES Top Game VG 8000 Famiclone",
+      "variation_details": "Rareza: Rare — 67/100. CCA NES Top Game VG 8000 Famiclone for the Famicom by Nintendo. Rare collectible (rarity score: 67/100). First released in 1989. View rarity info, release dates, and where to buy. Brazilian Famiclone Produced by CCE Supported Japanese Cartridges CCE released some pirated copies of some games and also multi-games cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13567/dendy-classic-2-front-1598384461-70.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-classic-2-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-classic-2-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-classic-2-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13567/dendy-classic-2-front-1598384461-70.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13561/dendy-classic-2-front-1598384451-38.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13562/dendy-classic-2-back-1598384451-61.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13563/dendy-classic-2-front-1598384455-52.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13564/dendy-classic-2-detail-1598384455-48.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13565/dendy-classic-2-detail-1598384457-28.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13566/dendy-classic-2-side-1598384459-66.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Classic 2 Famiclone Console",
+      "variation": "Dendy Classic 2 Famiclone",
+      "variation_details": "Rareza: Common — 38/100. Dendy Classic 2 Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. Unlicensed Russian Famiclone Bundled with two controllers"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13560/dendy-classic-front-1598384271-17.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Grey",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-classic-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 29,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-classic-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-classic-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13560/dendy-classic-front-1598384271-17.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13555/dendy-classic-back-1598384263-52.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13556/dendy-classic-detail-1598384263-89.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13557/dendy-classic-front-1598384266-8.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13558/dendy-classic-front-1598384267-62.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13559/dendy-classic-other-1598384270-35.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Classic Famiclone Console",
+      "variation": "Dendy Classic Famiclone",
+      "variation_details": "Rareza: Common — 29/100. Dendy Classic Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 29/100). View rarity info, release dates, and where to buy. Unlicensed Russian Famiclone console Comes with two controllers. Illegal in US and Europe."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7933/dendy-famiclone-front-1586006681-87.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": "1994"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1994,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/7933/dendy-famiclone-front-1586006681-87.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7936/dendy-famiclone-front-1586006705-60.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7937/dendy-famiclone-front-1586006712-43.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7934/dendy-famiclone-front-1586006690-99.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7935/dendy-famiclone-front-1586006693-54.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": 1994,
+      "subtitle": null,
+      "title": "Dendy Famiclone Console",
+      "variation": "Dendy Famiclone",
+      "variation_details": "Rareza: Uncommon — 52/100. Dendy Famiclone Console for the Famicom by Nintendo. Uncommon collectible (rarity score: 52/100). First released in 1994. View rarity info, release dates, and where to buy. Unlicensed Russian version of the famicom. It was released in 1991 by the Steepler company. Most of it's games are multicarts or rom hacks with just character sprites changed with Mario. Unlike the famicom, it has detachable controllers."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13541/dendy-junior-ii-side-1598383115-14.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-junior-ii-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-junior-ii-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-junior-ii-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13541/dendy-junior-ii-side-1598383115-14.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13536/dendy-junior-ii-other-1598383107-65.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13537/dendy-junior-ii-1598383107-24.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13538/dendy-junior-ii-detail-1598383110-70.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13539/dendy-junior-ii-back-1598383111-27.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13540/dendy-junior-ii-front-1598383114-38.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Junior II Famiclone Console",
+      "variation": "Dendy Junior II Famiclone",
+      "variation_details": "Rareza: Common — 38/100. Dendy Junior II Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. Unlicensed Russian Famiclone released by Steepler in 1992 Has a circle D-Pad on the detachable joysticks Some units were bundled with a multicart. Illegal in US and Europe."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13548/dendy-junior-iip-back-1598383495-9.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-junior-iip-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 39,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-junior-iip-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-junior-iip-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13548/dendy-junior-iip-back-1598383495-9.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13542/dendy-junior-iip-detail-1598383485-83.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13543/dendy-junior-iip-detail-1598383485-45.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13544/dendy-junior-iip-detail-1598383488-7.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13545/dendy-junior-iip-back-1598383489-39.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13546/dendy-junior-iip-front-1598383491-9.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13547/dendy-junior-iip-front-1598383492-39.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Junior IIP Famiclone Console",
+      "variation": "Dendy Junior IIP Famiclone",
+      "variation_details": "Rareza: Common — 39/100. Dendy Junior IIP Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 39/100). View rarity info, release dates, and where to buy. Unlicensed Russian Famiclone that came bundled with a light gun Some units were also bundled with a multicart"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13549/dendy-junior-ivp-front-1598383761-57.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-junior-ivp-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-junior-ivp-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-junior-ivp-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13549/dendy-junior-ivp-front-1598383761-57.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13550/dendy-junior-ivp-detail-1598383761-12.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13551/dendy-junior-ivp-other-1598383764-24.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13552/dendy-junior-ivp-other-1598383765-39.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13553/dendy-junior-ivp-front-1598383767-76.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/13554/dendy-junior-ivp-back-1598383768-45.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Junior IVP Famiclone Console",
+      "variation": "Dendy Junior IVP Famiclone",
+      "variation_details": "Rareza: Common — 38/100. Dendy Junior IVP Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. Unlicensed Russian Famiclone in a black color Came bundled with a light gun"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20770/famiclone-dynavision-2-br-front-1650666875-31.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Red, Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White, Red, Blue",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dynacom-dynavision-2-famiclone-br",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 67,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-J",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1989"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1989,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dynacom-dynavision-2-famiclone-br"
+      },
+      "developer": null,
+      "external_id": "cv:dynacom-dynavision-2-famiclone-br",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20770/famiclone-dynavision-2-br-front-1650666875-31.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Dynacom Dynavision 2 Famiclone [BR]",
+      "variation": "Dynacom Dynavision 2 Famiclone",
+      "variation_details": "Rareza: Rare — 67/100. Dynacom Dynavision 2 Famiclone [BR] for the Famicom by Nintendo. Rare collectible (rarity score: 67/100). First released in 1989. View rarity info, release dates, and where to buy. Brazilian Famicom clone Produced by Dynacom Supported Japanese cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29765/7jY158SG7tB0mq0b0yqEDAkhsCBMgs-metaRFNDMDQxMzEuSlBH-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Pink",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Pink",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "fc-compatible-player-famiclone-pink-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/fc-compatible-player-famiclone-pink-console"
+      },
+      "developer": null,
+      "external_id": "cv:fc-compatible-player-famiclone-pink-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29765/7jY158SG7tB0mq0b0yqEDAkhsCBMgs-metaRFNDMDQxMzEuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29766/DQJfIyENeecVxWWDgqNhE1OuxFJ2xR-metaRFNDMDQxMzIuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29767/QnW4eSbRQAul3Xn6w4CBnCyShVLN8R-metaRFNDMDQxMzMuSlBH-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "FC Compatible Player Famiclone Pink Console",
+      "variation": "FC Compatible Player Famiclone Pink",
+      "variation_details": "Rareza: Common — 38/100. FC Compatible Player Famiclone Pink Console for the Famicom by Nintendo. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. Doesn't have original Famicom hardware 60 game cartridge is included Can play original Famicom cartridges This one seems to be a \"Special color\" Powered with USB or 3 AAA batteries Found in Japan"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29761/NFzOo3W3ZNYVyx9MqoeJhHA96pDY0Q-metaRFNDMDQxMjcuSlBH-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Red, White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "fc-home-88-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 25,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/fc-home-88-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:fc-home-88-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29761/NFzOo3W3ZNYVyx9MqoeJhHA96pDY0Q-metaRFNDMDQxMjcuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29762/sOFenjbF794e3cL6pH0Ke6PjdXNIBj-metaRFNDMDQxMjguSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29763/QNm0zhi6hi7iUsaowZVzFjvbloHrWe-metaRFNDMDQxMjkuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29764/NbUoupdzcgFzp86tGcWXRTa5P4mfIw-metaRFNDMDQxMzAuSlBH-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "WORLD",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "FC Home 88 Famiclone Console",
+      "variation": "FC Home 88 Famiclone",
+      "variation_details": "Rareza: Common — 25/100. FC Home 88 Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 25/100). View rarity info, release dates, and where to buy. Doesn't have original Famicom hardware 88 Games built-in but most of them are romhacks Can play original Famicom cartridges Included : 2 controllers, PSU and video / audio ( mono ) cables This one was found in Japan, but this console can be found worldwide because of sites like Aliexpress"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29768/zYGdMpCU0wcZle6C4RVmKn09Z9BxxL-metaRFNDMDQxMzQuSlBH-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "fami-comfort-famiclone-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 32,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/fami-comfort-famiclone-console"
+      },
+      "developer": null,
+      "external_id": "cv:fami-comfort-famiclone-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29768/zYGdMpCU0wcZle6C4RVmKn09Z9BxxL-metaRFNDMDQxMzQuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/33141/fami-comfort-famiclone-console-detail-closeup2024-06-01-195345.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/33142/fami-comfort-famiclone-console-box-art2024-06-01-195409.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29769/XgBp7taxI1K8YX1pWSUuf4Z3u2htum-metaRFNDMDQxMzUuSlBH-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "WORLD",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Fami Comfort Famiclone Console",
+      "variation": "Fami Comfort Famiclone",
+      "variation_details": "Rareza: Common — 32/100. Fami Comfort Famiclone Console for the Famicom by Nintendo. Common collectible (rarity score: 32/100). View rarity info, release dates, and where to buy. Doesn't have original Famicom hardware 30 Games built-in. Can play original Famicom cartidges. Sega Genesis / Mega Drive 2 shape. Can be found world wide."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/24125/ken-boy-1670749643-100.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "famiclone-ken-boy-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 37,
+        "rarity_tier": "Common",
+        "region_code": "PAL",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": "",
+          "Ukraine": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/famiclone-ken-boy-console"
+      },
+      "developer": null,
+      "external_id": "cv:famiclone-ken-boy-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/24125/ken-boy-1670749643-100.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24126/ken-boy-1670749643-88.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24127/ken-boy-other-1670749647-87.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24362/ken-boy-side-1671825155-86.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24363/ken-boy-front-1671825155-38.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "RU",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Famiclone Ken Boy Console",
+      "variation": "Famiclone Ken Boy",
+      "variation_details": "Rareza: Common — 37/100. Famiclone Ken Boy Console for the Famicom by Nintendo. Common collectible (rarity score: 37/100). View rarity info, release dates, and where to buy. Made for CIS Market Portable version of Famicom/Dendy/Nes Made by Kenga"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/31803/famiclone-tv-game-9000-console2024-03-20-101614.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "famiclone-tv-game-9000-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/famiclone-tv-game-9000-console"
+      },
+      "developer": null,
+      "external_id": "cv:famiclone-tv-game-9000-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/31803/famiclone-tv-game-9000-console2024-03-20-101614.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23266/tv-game-9000-aros-front-1665317436-4.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Famiclone TV-GAME 9000 Console",
+      "variation": "Famiclone TV-GAME 9000",
+      "variation_details": "Rareza: Uncommon — 52/100. Famiclone TV-GAME 9000 Console for the Famicom by Nintendo. Uncommon collectible (rarity score: 52/100). View rarity info, release dates, and where to buy. More informated neded"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/13869/famicom-clone-tw-front-1599503729-99.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "famicom-clone-console-tw",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 66,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-J",
+        "regions": [
+          "TW"
+        ],
+        "release_dates": {
+          "Taiwan": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/famicom-clone-console-tw"
+      },
+      "developer": null,
+      "external_id": "cv:famicom-clone-console-tw",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13869/famicom-clone-tw-front-1599503729-99.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "TW",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Famicom Clone Console [TW]",
+      "variation": "Clone",
+      "variation_details": "Rareza: Rare — 66/100. Famicom Clone Console [TW] for the Famicom by Nintendo. Rare collectible (rarity score: 66/100). View rarity info, release dates, and where to buy. During the release of the original Nintendo Famicom in Taiwan, there was a lot of competition from high quality clones that sold for around half price. This was the most famous and well sold one, even outselling the original Famicom."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29759/2mK1jjD5Gc3qYdQ4BnW6IRzgWGHBM8-metaRFNDMDQxMjUuSlBH-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Gold, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Gold, Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-computer-famiclone-gold-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Famicom",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-computer-famiclone-gold-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-computer-famiclone-gold-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29759/2mK1jjD5Gc3qYdQ4BnW6IRzgWGHBM8-metaRFNDMDQxMjUuSlBH-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29760/sFb4uSIdGNBmdA5VUF4gB5ws9moTPw-metaRFNDMDQxMjYuSlBH-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP",
+      "related_items_group": "391256f8-e0c9-568c-8b47-a3531db89500",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Computer Famiclone Gold Console",
+      "variation": "Game Computer Famiclone Gold",
+      "variation_details": "Rareza: Common — 38/100. Game Computer Famiclone Gold Console for the Famicom by Nintendo. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. Doesn't have original Famicom hardware. 33 games included but most of them are romhacks. Can play original Famicom cartridges. Found in Japan"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red/White",
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-001",
+        "platform": "Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputer-hvc001-jp-redwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "8848bf94-faad-5df8-b079-b5d382fda518",
+      "release_date": "1983-07-15",
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "Family Computer HVC-001 Red/White (JP)",
+      "variation": "Red/White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray/White",
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-101",
+        "platform": "Family Computer AV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputerav-hvc101-jp-graywhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "293c55d3-ed13-566c-93b5-428ea37bc620",
+      "release_date": "1993-12-01",
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Family Computer AV HVC-101 Gray/White (JP)",
+      "variation": "Gray/White",
+      "variation_details": "Top-loading AV Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg/960px-Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "HVC-022",
+        "platform": "Family Computer Disk System",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:familycomputerdisksystem-hvc022-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Family Computer Disk System for sale used in Kanagawa 2022 Aug 14 06PM.jpeg (CC BY 4.0, Nesnad)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg/960px-Family_Computer_Disk_System_for_sale_used_in_Kanagawa_2022_Aug_14_06PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "5a375d4f-9d32-542c-aa8e-fdadb7570786",
+      "release_date": "1986-02-21",
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Family Computer Disk System HVC-022 (JP)",
+      "variation": null,
+      "variation_details": "Disk Drive (Famicom Disk System); also covers hw-fds"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20768/nes-clone-cce-top-game-vg-9000-br-front-1650665337-75.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Blue, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Black, Blue, White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "cce-nes-top-game-vg-9000-famiclone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 67,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1990"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1990,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/cce-nes-top-game-vg-9000-famiclone"
+      },
+      "developer": null,
+      "external_id": "cv:cce-nes-top-game-vg-9000-famiclone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20768/nes-clone-cce-top-game-vg-9000-br-front-1650665337-75.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "CCE NES Top Game VG 9000 Famiclone",
+      "variation": "CCE Top Game VG 9000 Famiclone",
+      "variation_details": "Rareza: Rare — 67/100. CCE NES Top Game VG 9000 Famiclone for the NES by Nintendo. Rare collectible (rarity score: 67/100). First released in 1990. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by CCE Supported both American and Japanese cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20867/nes-clone-cce-turbo-game-vg-9000t-br-front-1651088407-6.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Blue, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Black, Blue, White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "cce-nes-turbo-game-vg-9000t-famiclone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 64,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1991"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1991,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/cce-nes-turbo-game-vg-9000t-famiclone"
+      },
+      "developer": null,
+      "external_id": "cv:cce-nes-turbo-game-vg-9000t-famiclone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20867/nes-clone-cce-turbo-game-vg-9000t-br-front-1651088407-6.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24206/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974818-16.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24207/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974818-82.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24208/nes-clone-cce-turbo-game-vg-9000t-br-front-1670974821-95.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "CCE NES Turbo Game VG 9000T Famiclone",
+      "variation": "CCE Turbo Game VG 9000T Famiclone",
+      "variation_details": "Rareza: Rare — 64/100. CCE NES Turbo Game VG 9000T Famiclone for the NES by Nintendo. Rare collectible (rarity score: 64/100). First released in 1991. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by CCE Supported both American and Japanese cartridges Also called VG 9000T PAL-M color system"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/21192/bit-system-1652581941-78.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Grey, Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White, Grey, Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dismac-bit-system",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 54,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1989"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1989,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dismac-bit-system"
+      },
+      "developer": null,
+      "external_id": "cv:dismac-bit-system",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/21192/bit-system-1652581941-78.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21193/bit-system-1652581941-77.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21194/bit-system-1652581947-5.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24197/bit-system-other-1670974146-22.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24198/bit-system-front-1670974146-54.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24199/bit-system-front-1670974149-56.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24200/bit-system-front-1670974150-33.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Dismac Bit System",
+      "variation": "Dismac Bit System",
+      "variation_details": "Rareza: Uncommon — 54/100. Dismac Bit System for the NES by Nintendo. Uncommon collectible (rarity score: 54/100). First released in 1989. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by Dismac Compatible with American cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/31357/2JaiRIgB9Kz8bHyD3OuRxQ53vmmTFH-metaaW1hZ2VzICgxKS5qcGVn-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dynacom-daynavision-4-radical-nes-clone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 66,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-C",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1 May 1995"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1995,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dynacom-daynavision-4-radical-nes-clone"
+      },
+      "developer": null,
+      "external_id": "cv:dynacom-daynavision-4-radical-nes-clone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/31357/2JaiRIgB9Kz8bHyD3OuRxQ53vmmTFH-metaaW1hZ2VzICgxKS5qcGVn-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": "1995-05-01",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Dynacom / Daynavision 4 Radical Console",
+      "variation": "Dynacom / Daynavision 4 Radical",
+      "variation_details": "Rareza: Rare — 66/100. Dynacom / Daynavision 4 Radical Console for the NES by Nintendo. Rare collectible (rarity score: 66/100). First released in 1995. View rarity info, release dates, and where to buy. Brazilian clone of the NES, manufactured at the time by Dynacom, compatible with Japanese and American cartridges. Compatible with Japanese and American cartridges."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20772/nes-clone-dynavision-action-br-front-1650667272-97.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Black, Blue",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dynacom-nes-dynavision-3-action-clone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 66,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1991"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1991,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-3-action-clone"
+      },
+      "developer": null,
+      "external_id": "cv:dynacom-nes-dynavision-3-action-clone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20772/nes-clone-dynavision-action-br-front-1650667272-97.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Dynacom NES  Dynavision 3 Action Clone",
+      "variation": "Dynacom Dynavision 3 Action Clone",
+      "variation_details": "Rareza: Rare — 66/100. Dynacom NES  Dynavision 3 Action Clone for the NES by Nintendo. Rare collectible (rarity score: 66/100). First released in 1991. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by Dynacom Supported Japanese and American cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20771/nes-clone-dynavision-radical-br-front-1650667194-5.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Black, Blue",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dynacom-nes-dynavision-radical-3-clone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 66,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1991"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1991,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dynacom-nes-dynavision-radical-3-clone"
+      },
+      "developer": null,
+      "external_id": "cv:dynacom-nes-dynavision-radical-3-clone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20771/nes-clone-dynavision-radical-br-front-1650667194-5.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1991,
+      "subtitle": null,
+      "title": "Dynacom NES Dynavision Radical 3 Clone",
+      "variation": "Dynacom Dynavision Radical 3 Clone",
+      "variation_details": "Rareza: Rare — 66/100. Dynacom NES Dynavision Radical 3 Clone for the NES by Nintendo. Rare collectible (rarity score: 66/100). First released in 1991. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by Dynacom Supported Japanese and American cartridges"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/20773/nes-clone-handy-vision-br-front-1650667667-83.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey, Yellow, Blue, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Grey, Yellow, Blue, Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dynacom-nes-handy-vision-clone",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "NES",
+        "rarity_score": 67,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "BR"
+        ],
+        "release_dates": {
+          "Brazil": "1993"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1993,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dynacom-nes-handy-vision-clone"
+      },
+      "developer": null,
+      "external_id": "cv:dynacom-nes-handy-vision-clone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/20773/nes-clone-handy-vision-br-front-1650667667-83.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "BR",
+      "related_items_group": "be6036e4-bf73-5793-be21-7df1e19ab791",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Dynacom NES Handy Vision Clone",
+      "variation": "Dynacom Handy Vision Clone",
+      "variation_details": "Rareza: Rare — 67/100. Dynacom NES Handy Vision Clone for the NES by Nintendo. Rare collectible (rarity score: 67/100). First released in 1993. View rarity info, release dates, and where to buy. Brazilian NES clone Produced by Dynacom It was technically portable, but it didn't have a screen. Instead it transmitted images wireless trough RF to any compatible TV"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-101",
+        "platform": "Nintendo Classic Mini: Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
+      "release_date": "2016-11-10",
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Family Computer CLV-101 (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Weekly Shonen Jump 50th Anniversary",
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-101",
+        "platform": "Nintendo Classic Mini: Family Computer",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicminifamilycomputer-clv101-jp-weeklyshonenjump50thanniversary",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20170617.jpg (CC BY 2.0, MiNe)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_CLV-101_20170617.jpg/960px-Nintendo_CLV-101_20170617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo CLV-101 20161110.jpg (CC BY-SA 2.0, Toshiyuki IMAI)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo_CLV-101_20161110.jpg/960px-Nintendo_CLV-101_20161110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "026644d5-643f-50b7-8917-22691c968919",
+      "release_date": null,
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Family Computer CLV-101 Weekly Shonen Jump 50th Anniversary (JP)",
+      "variation": "Weekly Shonen Jump 50th Anniversary",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "edition": "NES Classic Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "CLV-001",
+        "platform": "Nintendo Classic Mini: Nintendo Entertainment System",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_year": 2016,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoclassicmininintendoentertainmentsystem-clv001-napal-nesclassicedition",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA/PAL",
+      "related_items_group": "c7ed8b01-1b65-504a-b324-b4dec17cc7f1",
+      "release_date": "2016-11-11",
+      "release_year": 2016,
+      "subtitle": null,
+      "title": "Nintendo Classic Mini: Nintendo Entertainment System CLV-001 NES Classic Edition (NA/PAL)",
+      "variation": "NES Classic Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-pal-gray",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray (PAL)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Control Deck",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-controldeck",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray Control Deck (NA)",
+      "variation": "Gray Control Deck",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Action Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1988,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-actionset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1988,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Action Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Challenge Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1990,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-challengeset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1990,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Challenge Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Deluxe Set (R.O.B.)",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1985,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-deluxesetrob",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1985,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Deluxe Set (R.O.B.)] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Power Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-powerset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Power Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Sports Set",
+        "color": "Gray",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-001",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes001-na-gray-sportsset",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-001 Gray [Sports Set] (NA)",
+      "variation": "Gray",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Top-loader",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-101",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "wikipedia_article": "Nintendo Entertainment System",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes101-na-gray-toploader",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-101 Gray Top-loader (NA)",
+      "variation": "Gray Top-loader",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Gray",
+        "edition": "Top-loader",
+        "manufacturer": "Nintendo",
+        "model_number": "NES-101",
+        "platform": "Nintendo Entertainment System",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 1993,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "wikipedia_article": "Nintendo Entertainment System",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:nintendoentertainmentsystem-nes101-pal-gray-toploader",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "190a0837-4050-5762-abcc-8e03062362dd",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Nintendo Entertainment System NES-101 Gray Top-loader (PAL)",
+      "variation": "Gray Top-loader",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sharp",
+        "model_number": "C1",
+        "platform": "Sharp Famicom TV",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1983,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpfamicomtv-c1-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "7b41621d-8f14-5e34-b110-6ad245c209cd",
+      "release_date": null,
+      "release_year": 1983,
+      "subtitle": null,
+      "title": "Sharp Famicom TV C1 (JP)",
+      "variation": null,
+      "variation_details": "My Computer TV C1 with built-in Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sharp",
+        "model_number": "AN-510",
+        "platform": "Sharp Famicom Titler",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpfamicomtitler-an510-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "354427dc-cda8-5c11-ab23-a27c81f87eb3",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Sharp Famicom Titler AN-510 Black (JP)",
+      "variation": "Black",
+      "variation_details": "Video-production Famicom"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "manufacturer": "Sharp",
+        "model_number": "C1",
+        "platform": "Sharp Nintendo Television",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1989,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharpnintendotelevision-c1-na",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "d7730ff9-c20e-52f0-9fdc-772d42323dfb",
+      "release_date": null,
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "Sharp Nintendo Television C1 (NA)",
+      "variation": null,
+      "variation_details": "TV with built-in NES"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "manufacturer": "Sharp",
+        "model_number": "AN-500B",
+        "platform": "Sharp Twin Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharptwinfamicom-an500b-jp-black",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Sharp Twin Famicom AN-500B Black (JP)",
+      "variation": "Black",
+      "variation_details": "Famicom + Disk System in one unit"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red",
+        "manufacturer": "Sharp",
+        "model_number": "AN-500R",
+        "platform": "Sharp Twin Famicom",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1986,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:nes:sharptwinfamicom-an500r-jp-red",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sharp",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4fea144a-90db-5064-b5e1-32ddc0ca02c2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Sharp Twin Famicom AN-500R Red (JP)",
+      "variation": "Red",
+      "variation_details": "Famicom + Disk System in one unit"
+    }
+  ],
+  "schema_version": "2.0"
+}

@@ -1,0 +1,411 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sega Mega Drive / Genesis (+ Mega-CD, 32X): variantes, regiones y ediciones",
+    "id": "acc-genesis",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sega Mega Drive / Genesis (+ Mega-CD, 32X) (accesorios)",
+    "platform": "Sega Mega Drive / Genesis (+ Mega-CD, 32X)",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-genesis",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Genesis"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://consolevariations.b-cdn.net/asciiware-mega-drive-md-6-asciipad/asciiware-mega-drive-md-6-asciipad-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "asciiware-mega-drive-md-6-asciipad",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 35,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "1993"
+        },
+        "release_type": "Licensed",
+        "release_year": 1993,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/asciiware-mega-drive-md-6-asciipad"
+      },
+      "developer": null,
+      "external_id": "cv:asciiware-mega-drive-md-6-asciipad",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/asciiware-mega-drive-md-6-asciipad/asciiware-mega-drive-md-6-asciipad-1.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "PAL",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "ASCIIware Mega Drive MD-6 ASCIIPad",
+      "variation": "ASCIIware Mega Drive MD-6 ASCIIPad",
+      "variation_details": "Rareza: Common — 35/100. ASCIIware Mega Drive MD-6 ASCIIPad for the Sega Genesis Mega Drive by Sega. Common collectible (rarity score: 35/100). First released in 1993. View rarity info, release dates, and where to buy. Manufactured by ASCII/ASCIIware, the asciiPad MD-6 is a licensed six-button controller for the Sega Mega Drive, released in 1993. Its SNES-style layout places A, B, X and Y on the face, while C and Z are positioned as shoulder buttons. It includes independent turbo and auto-fire controls, along with a slow-motion function. In North America, the controller was marketed as the asciiPad SG-6."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Grey, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White, Grey, Red",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "amstrad-mega-pc-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 69,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": "1993"
+        },
+        "release_type": "Licensed",
+        "release_year": 1993,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/amstrad-mega-pc-controller"
+      },
+      "developer": null,
+      "external_id": "cv:amstrad-mega-pc-controller",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Amstrad Mega PC Controller",
+      "variation": "Amstrad Mega PC Controller",
+      "variation_details": "Rareza: Rare — 69/100. Amstrad Mega PC Controller for the Sega Genesis Mega Drive by Sega. Rare collectible (rarity score: 69/100). First released in 1993. View rarity info, release dates, and where to buy. Controller bundled with the Amstrad Mega PC"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/24417/sega-genesis-game-genie-side-1672017930-35.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "codemasters-genesis-game-genie",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 27,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/codemasters-genesis-game-genie"
+      },
+      "developer": null,
+      "external_id": "cv:codemasters-genesis-game-genie",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24417/sega-genesis-game-genie-side-1672017930-35.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24418/sega-genesis-game-genie-front-1672017934-36.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24419/sega-genesis-game-genie-front-1672018000-93.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "WORLD",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Codemasters Genesis Game Genie",
+      "variation": "Codemasters Genesis Game Genie",
+      "variation_details": "Rareza: Common — 27/100. Codemasters Genesis Game Genie for the Sega Genesis Mega Drive by Sega. Common collectible (rarity score: 27/100). View rarity info, release dates, and where to buy. Unlike other Game Genie versions, this one was licensed."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/17170/competition-pro-professional-control-pad-series-2-front-1621016641-6.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "competition-pro-megadrive-control-pad-series-2",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 44,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/competition-pro-megadrive-control-pad-series-2"
+      },
+      "developer": null,
+      "external_id": "cv:competition-pro-megadrive-control-pad-series-2",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17170/competition-pro-professional-control-pad-series-2-front-1621016641-6.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Competition Pro MegaDrive Control Pad Series 2",
+      "variation": "Competition Pro MegaDrive Control Pad Series 2",
+      "variation_details": "Rareza: Uncommon — 44/100. Competition Pro MegaDrive Control Pad Series 2 for the Sega Genesis Mega Drive by Sega. Uncommon collectible (rarity score: 44/100). View rarity info, release dates, and where to buy. No description yet."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/23537/dempa-micomsoft-xe-1ap-1667071969-13.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "dempa-micomsoft-mega-drive-xe-1ap-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dempa-micomsoft-mega-drive-xe-1ap-controller"
+      },
+      "developer": null,
+      "external_id": "cv:dempa-micomsoft-mega-drive-xe-1ap-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23537/dempa-micomsoft-xe-1ap-1667071969-13.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23538/dempa-micomsoft-xe-1ap-1667071969-64.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23539/dempa-micomsoft-xe-1ap-back-1667071973-5.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dempa Micomsoft Mega Drive XE-1AP Controller",
+      "variation": "Dempa Micomsoft Mega Drive XE-1AP Controller",
+      "variation_details": "Rareza: Uncommon — 52/100. Dempa Micomsoft Mega Drive XE-1AP Controller for the Sega Genesis Mega Drive by Sega. Uncommon collectible (rarity score: 52/100). View rarity info, release dates, and where to buy. Had an analogue thumbstick and and analogue slider Also had four shoulder buttons, six face buttons, and 4 sliders Dual grips Was compatible with the Mega Drive, along with several Japanese computers and consoles like the MSX, Fujitsu/Marty FM Towns Sharp 68000, and the PC Engine"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/24818/super-magic-drive-1673956857-20.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "front-fareast-super-magic-drive",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 59,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-J",
+        "regions": [
+          "NA",
+          "PAL",
+          "TW"
+        ],
+        "release_dates": {
+          "Europe": "",
+          "Taiwan": "",
+          "United Kingdom": "",
+          "United States": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/front-fareast-super-magic-drive"
+      },
+      "developer": null,
+      "external_id": "cv:front-fareast-super-magic-drive",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24818/super-magic-drive-1673956857-20.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24819/super-magic-drive-1673956858-46.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24820/super-magic-drive-front-1673956861-2.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA/PAL/TW",
+      "related_items_group": "ec4e79cc-ac00-5041-a62b-d49eaa4feb6f",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Front Fareast Super Magic Drive",
+      "variation": "Front Fareast Super Magic Drive",
+      "variation_details": "Rareza: Uncommon — 59/100. Front Fareast Super Magic Drive for the Sega Genesis Mega Drive by Sega. Uncommon collectible (rarity score: 59/100). View rarity info, release dates, and where to buy. The Super Magic Drive, manufactured by Front Fareast Industrial Corporation of Taiwan, is a copier that dumps game cartridge info to four different types of floppy disks or to a PC directly via a parallel port. These files come in SMD format, which in turn can be used on an emulator. In addition, putting different floppy disks in the Super Magic Drive allows them to be playable on the Sega Mega Drive."
+    }
+  ],
+  "schema_version": "2.0"
+}

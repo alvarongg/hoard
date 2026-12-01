@@ -1,0 +1,13 @@
+{"ref": "https://en.wikipedia.org/wiki/Wii_U", "manufacturer": "Nintendo",
+ "rows": [
+  {"model": "Wii U", "c": "WUP-010", "col": "White", "r": "NA", "y": 2012, "ed": "Basic Set 8 GB"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "NA", "y": 2012, "ed": "Deluxe Set 32 GB"},
+  {"model": "Wii U", "c": "WUP-010", "col": "White", "r": "JP", "y": 2012, "ed": "Basic Set 8 GB"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "JP", "y": 2012, "ed": "Deluxe Set 32 GB"},
+  {"model": "Wii U", "c": "WUP-010", "col": "White", "r": "PAL", "y": 2012, "ed": "Basic Set 8 GB"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "PAL", "y": 2012, "ed": "Deluxe Set 32 GB"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "NA/PAL", "y": 2013, "ed": "The Legend of Zelda: The Wind Waker HD Limited Edition"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "NA/PAL", "y": 2014, "b": "Mario Kart 8 Deluxe Set"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "NA/PAL", "y": 2015, "b": "Splatoon Set"},
+  {"model": "Wii U", "c": "WUP-101", "col": "Black", "r": "NA/PAL", "y": 2015, "b": "Super Mario Maker Premium Pack"}
+ ]}

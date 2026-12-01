@@ -1,0 +1,16 @@
+{"ref": "https://en.wikipedia.org/wiki/PlayStation_Vita", "manufacturer": "Sony",
+ "rows": [
+  {"model": "PlayStation Vita", "c": "PCH-1000", "r": "JP", "y": 2011, "d": "2011-12-17", "col": "Black", "ed": "Wi-Fi"},
+  {"model": "PlayStation Vita", "c": "PCH-1100", "r": "JP", "y": 2011, "d": "2011-12-17", "col": "Black", "ed": "Wi-Fi + 3G"},
+  {"model": "PlayStation Vita", "c": "PCH-1001", "r": "NA", "y": 2012, "d": "2012-02-22", "col": "Black", "ed": "Wi-Fi"},
+  {"model": "PlayStation Vita", "c": "PCH-1101", "r": "NA", "y": 2012, "d": "2012-02-22", "col": "Black", "ed": "Wi-Fi + 3G"},
+  {"model": "PlayStation Vita", "c": "PCH-1004", "r": "PAL", "y": 2012, "d": "2012-02-22", "col": "Black", "ed": "Wi-Fi"},
+  {"model": "PlayStation Vita", "c": "PCH-1104", "r": "PAL", "y": 2012, "d": "2012-02-22", "col": "Black", "ed": "Wi-Fi + 3G"},
+  {"model": "PlayStation Vita Slim", "c": "PCH-2000", "r": "JP", "y": 2013, "d": "2013-10-10", "col": "Black"},
+  {"model": "PlayStation Vita Slim", "c": "PCH-2000", "r": "JP", "y": 2013, "col": "White"},
+  {"model": "PlayStation Vita Slim", "c": "PCH-2001", "r": "NA", "y": 2014, "d": "2014-05-06", "col": "Black"},
+  {"model": "PlayStation Vita Slim", "c": "PCH-2004", "r": "PAL", "y": 2014, "d": "2014-02-07", "col": "Black"},
+  {"model": "PlayStation TV", "c": "VTE-1000", "r": "JP", "y": 2013, "d": "2013-11-14", "col": "Black"},
+  {"model": "PlayStation TV", "c": "VTE-1001", "r": "NA", "y": 2014, "d": "2014-10-14", "col": "Black"},
+  {"model": "PlayStation TV", "c": "VTE-1016", "r": "PAL", "y": 2014, "d": "2014-11-14", "col": "Black"}
+ ]}

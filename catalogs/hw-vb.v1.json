@@ -1,0 +1,165 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Virtual Boy: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-vb",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Virtual Boy (hardware)",
+    "platform": "Nintendo Virtual Boy",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-vb",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Virtual Boy"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red/Black",
+        "manufacturer": "Nintendo",
+        "model_number": "VUE-001",
+        "platform": "Virtual Boy",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vb:virtualboy-vue001-jp-redblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4d8a25bf-dacf-5e2d-89ea-2c768bf5863e",
+      "release_date": "1995-07-21",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Virtual Boy VUE-001 Red/Black (JP)",
+      "variation": "Red/Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Red/Black",
+        "manufacturer": "Nintendo",
+        "model_number": "VUE-001",
+        "platform": "Virtual Boy",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1995,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:vb:virtualboy-vue001-na-redblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4d8a25bf-dacf-5e2d-89ea-2c768bf5863e",
+      "release_date": "1995-08-14",
+      "release_year": 1995,
+      "subtitle": null,
+      "title": "Virtual Boy VUE-001 Red/Black (NA)",
+      "variation": "Red/Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

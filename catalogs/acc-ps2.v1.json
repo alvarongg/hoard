@@ -1,0 +1,710 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sony PlayStation 2: variantes, regiones y ediciones",
+    "id": "acc-ps2",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sony PlayStation 2 (accesorios)",
+    "platform": "Sony PlayStation 2",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-ps2",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PlayStation 2"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black, White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-playstation-2-rock-band-eu",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 27,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "🌍": "Europe"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-eu"
+      },
+      "developer": null,
+      "external_id": "cv:activision-playstation-2-rock-band-eu",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "PAL",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision PlayStation 2 Rock Band [EU]",
+      "variation": "Activision PlayStation 2 Rock Band",
+      "variation_details": "Rareza: Common — 27/100. Activision PlayStation 2 Rock Band [EU] for the Sony PlayStation 2 by Sony. Common collectible (rarity score: 27/100). View rarity info, release dates, and where to buy. Rockband for the PS2"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black, White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-playstation-2-rock-band-jp",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 29,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "🇯🇵": "Japan"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-jp"
+      },
+      "developer": null,
+      "external_id": "cv:activision-playstation-2-rock-band-jp",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision PlayStation 2 Rock Band [JP]",
+      "variation": "Activision PlayStation 2 Rock Band",
+      "variation_details": "Rareza: Common — 29/100. Activision PlayStation 2 Rock Band [JP] for the Sony PlayStation 2 by Sony. Common collectible (rarity score: 29/100). View rarity info, release dates, and where to buy. Rockband for the PS2"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black, White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-playstation-2-rock-band-na",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 28,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "🇨🇦": "Canada",
+          "🇺🇸": "United States"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-playstation-2-rock-band-na"
+      },
+      "developer": null,
+      "external_id": "cv:activision-playstation-2-rock-band-na",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "NA",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision PlayStation 2 Rock Band [NA]",
+      "variation": "Activision PlayStation 2 Rock Band",
+      "variation_details": "Rareza: Common — 28/100. Activision PlayStation 2 Rock Band [NA] for the Sony PlayStation 2 by Sony. Common collectible (rarity score: 28/100). View rarity info, release dates, and where to buy. Rockband for the PS2"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "bigben-playstation-gunstation-2",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 46,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌍": "Europe"
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/bigben-playstation-gunstation-2"
+      },
+      "developer": null,
+      "external_id": "cv:bigben-playstation-gunstation-2",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "BigBen PlayStation Gunstation 2",
+      "variation": "BigBen PlayStation Gunstation 2",
+      "variation_details": "Rareza: Uncommon — 46/100. BigBen PlayStation Gunstation 2 for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 46/100). View rarity info, release dates, and where to buy. A light gun made by Bigben. Compatible with PlayStation 2 and PlayStation 1"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Blue, Teal, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Blue, Teal, White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "capcom-playstation-2-street-fighter-chun-li-edition-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 43,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": "2004"
+        },
+        "release_type": "Licensed",
+        "release_year": 2004,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/capcom-playstation-2-street-fighter-chun-li-edition-controller"
+      },
+      "developer": null,
+      "external_id": "cv:capcom-playstation-2-street-fighter-chun-li-edition-controller",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "Capcom PlayStation 2 Street Fighter Chun-Li Edition Controller",
+      "variation": "Capcom PlayStation 2 Street Fighter Chun-Li Edition Controller",
+      "variation_details": "Rareza: Uncommon — 43/100. Capcom PlayStation 2 Street Fighter Chun-Li Edition Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 43/100). First released in 2004. View rarity info, release dates, and where to buy. Celebrating Capcom's 15th Anniversary of Street Fighter, this Limited Edition Controller features an amazing N-imation lenticular hologram depicting Chun-Li in motion Artwork designed by UDON Comics"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/11429/street-fighter-ps2-controller-ryu-edition-front-1592315497-44.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Red, White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "capcom-playstation-street-fighter-ryu-edition-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 43,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/capcom-playstation-street-fighter-ryu-edition-controller"
+      },
+      "developer": null,
+      "external_id": "cv:capcom-playstation-street-fighter-ryu-edition-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/11429/street-fighter-ps2-controller-ryu-edition-front-1592315497-44.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29148/capcom-playstation-street-fighter-ryu-edition-controller-front-view2023-08-11-175122.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29149/capcom-playstation-street-fighter-ryu-edition-controller-back-view2023-08-11-175124.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29150/capcom-playstation-street-fighter-ryu-edition-controller-front-view2023-08-11-175142.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "WORLD",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Capcom Playstation Street Fighter Ryu Edition Controller",
+      "variation": "Capcom Playstation Street Fighter Ryu Edition Controller",
+      "variation_details": "Rareza: Uncommon — 43/100. Capcom Playstation Street Fighter Ryu Edition Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 43/100). View rarity info, release dates, and where to buy. Celebrating Capcom's 15th Anniversary of Street Fighter, this Limited Edition Controller features an amazing N-imation lenticular hologram depicting Ryu in motion Artwork designed by UDON Comics"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/11164/lara-croft-tomb-raider-front-1591960198-5.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "domina-lara-croft-tomb-raider-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 46,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/domina-lara-croft-tomb-raider-controller"
+      },
+      "developer": null,
+      "external_id": "cv:domina-lara-croft-tomb-raider-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/11164/lara-croft-tomb-raider-front-1591960198-5.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Domina Lara Croft Tomb Raider Controller",
+      "variation": "Domina Lara Croft Tomb Raider Controller",
+      "variation_details": "Rareza: Uncommon — 46/100. Domina Lara Croft Tomb Raider Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 46/100). View rarity info, release dates, and where to buy. No description yet."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/11167/tomb-raider-legend-hitman-eidos-controller-front-1591960681-91.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "eidos-playstation-2-tomb-raider-legend-hitman-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 47,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Australia": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/eidos-playstation-2-tomb-raider-legend-hitman-controller"
+      },
+      "developer": null,
+      "external_id": "cv:eidos-playstation-2-tomb-raider-legend-hitman-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/11167/tomb-raider-legend-hitman-eidos-controller-front-1591960681-91.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Eidos PlayStation 2 Tomb Raider Legend + Hitman Controller",
+      "variation": "Eidos PlayStation 2 Tomb Raider Legend + Hitman Controller",
+      "variation_details": "Rareza: Uncommon — 47/100. Eidos PlayStation 2 Tomb Raider Legend + Hitman Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 47/100). View rarity info, release dates, and where to buy. No description yet."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/29095/freak-playstation-2-series-berserker-controller-front-view2023-08-10-215112.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "freak-series-berserker-controller-for-ps2",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 48,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "North America": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/freak-series-berserker-controller-for-ps2"
+      },
+      "developer": null,
+      "external_id": "cv:freak-series-berserker-controller-for-ps2",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29095/freak-playstation-2-series-berserker-controller-front-view2023-08-10-215112.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29094/freak-playstation-2-series-berserker-controller-front-view2023-08-10-215110.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Freak Playstation 2 Series Berserker Controller",
+      "variation": "Freak Playstation 2 Series Berserker Controller",
+      "variation_details": "Rareza: Uncommon — 48/100. Freak Playstation 2 Series Berserker Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 48/100). View rarity info, release dates, and where to buy. This controller is part of Freak Series 1, which consists of Berserker (PS2), Fleshy (PS2) and Alien (XBOX)."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/29097/freak-playstation-2-series-fleshy-controller-front-view2023-08-10-215601.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "freak-series-fleshy-controller-for-ps2",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 48,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "North America": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/freak-series-fleshy-controller-for-ps2"
+      },
+      "developer": null,
+      "external_id": "cv:freak-series-fleshy-controller-for-ps2",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29097/freak-playstation-2-series-fleshy-controller-front-view2023-08-10-215601.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29096/freak-playstation-2-series-fleshy-controller-back-view2023-08-10-215559.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Freak Playstation 2 Series Fleshy Controller",
+      "variation": "Freak Playstation 2 Series Fleshy Controller",
+      "variation_details": "Rareza: Uncommon — 48/100. Freak Playstation 2 Series Fleshy Controller for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 48/100). View rarity info, release dates, and where to buy. This controller is part of Freak Series 1, which consists of Berserker (PS2), Fleshy (PS2) and Alien (XBOX)."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "16mb-memory-card-with-magicgate-ps2-sony-playstation-2-katana-games-accessories-inc",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 43,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/16mb-memory-card-with-magicgate-ps2-sony-playstation-2-katana-games-accessories-inc"
+      },
+      "developer": null,
+      "external_id": "cv:16mb-memory-card-with-magicgate-ps2-sony-playstation-2-katana-games-accessories-inc",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Katana Games PlayStation 2 16MB Memory card",
+      "variation": "Katana Games PlayStation 2 16MB Memory card",
+      "variation_details": "Rareza: Uncommon — 43/100. Katana Games PlayStation 2 16MB Memory card for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 43/100). View rarity info, release dates, and where to buy. 16MB MagicGate memory card for Playstation 2, Licensed by Sony to Katana Games Accessories Inc. Item# KT2M-1601 Made in China."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "20",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 95,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller"
+      },
+      "developer": null,
+      "external_id": "cv:capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-3.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-4.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-5.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-6.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-7.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller/capcom-playstation-2-biohazard-4-black-prototype-chainsaw-controller-8.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "production_run": 20,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": null,
+      "related_items_group": "30354e01-d4bd-58e3-899f-d9b3c33a6368",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "NubyTech PlayStation 2 Biohazard 4 Black Prototype Chainsaw Controller",
+      "variation": "NubyTech PlayStation 2 Biohazard 4 Black Prototype Chainsaw Controller",
+      "variation_details": "Rareza: Legendary — 95/100. NubyTech PlayStation 2 Biohazard 4 Black Prototype Chainsaw Controller for the Sony PlayStation 2 by Sony. Legendary collectible (rarity score: 95/100). View rarity info, release dates, and where to buy. Set in a rich black paint, than the traditional orange. No blood on the blade. 25 units were made of these controllers and were first exhibited at the NubyTech booth in Tokyo Game Show 2005 (September 16-18). After the -- show 15 pieces were destroyed. So only 10 controllers survived. Nubytech ran into licensing issues with both Capcom and Sony in Japan, and the project ultimately fell through. Which makes these remaining controllers extremely rare. 999XX serial numbers are prototypes. 000XX serial numbers are intended retail. Plaque mentions a XXXXX / 25,000 (intended production units) Also states the title of the plaque mentions BIOHAZARD than resident evil 4."
+    }
+  ],
+  "schema_version": "2.0"
+}

@@ -1,0 +1,375 @@
+{
+  "catalog": {
+    "brand": "SNK",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de SNK Neo Geo Pocket / Color: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-ngp",
+    "kind": "console",
+    "media": null,
+    "name": "SNK Neo Geo Pocket / Color (hardware)",
+    "platform": "SNK Neo Geo Pocket / Color",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-ngp",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Neo Geo Pocket"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Neo-Geo-Pocket-Anthra-Left.jpg/960px-Neo-Geo-Pocket-Anthra-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "edition": "Monochrome",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1998,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocket-jp-monochrome",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Neo-Geo-Pocket-Anthra-Left.jpg/960px-Neo-Geo-Pocket-Anthra-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Anthra-Left.png (CC0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Neo-Geo-Pocket-Anthra-Left.png/960px-Neo-Geo-Pocket-Anthra-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "9b2f2958-6462-56ba-9c14-a14d4dc2439e",
+      "release_date": "1998-10-28",
+      "release_year": 1998,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Monochrome (JP)",
+      "variation": "Monochrome",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Neo-Geo-Pocket-Color-Anthra-Left.png/960px-Neo-Geo-Pocket-Color-Anthra-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Anthra-Left.png (CC0, OliverGalvin)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Neo-Geo-Pocket-Color-Anthra-Left.png/960px-Neo-Geo-Pocket-Color-Anthra-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": "1999-03-16",
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Anthracite",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-anthracite",
+      "images": [],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Anthracite (NA)",
+      "variation": "Anthracite",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Neo-Geo-Pocket-Color-Blue-Left.png/960px-Neo-Geo-Pocket-Color-Blue-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "color": "Blue",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-blue",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.png (CC0, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Neo-Geo-Pocket-Color-Blue-Left.png/960px-Neo-Geo-Pocket-Color-Blue-Left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Neo-Geo-Pocket-Color-Blue-Left.jpg (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neo-Geo-Pocket-Color-Blue-Left.jpg/960px-Neo-Geo-Pocket-Color-Blue-Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Blue (NA)",
+      "variation": "Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Clear",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-clear",
+      "images": [],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Clear (NA)",
+      "variation": "Clear",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Ocean Blue",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-oceanblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Ocean Blue (NA)",
+      "variation": "Ocean Blue",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Platinum Silver",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-platinumsilver",
+      "images": [],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Platinum Silver (NA)",
+      "variation": "Platinum Silver",
+      "variation_details": null
+    },
+    {
+      "brand": "SNK",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Stone Blue",
+        "manufacturer": "SNK",
+        "platform": "Neo Geo Pocket Color",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 1999,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ngp:neogeopocketcolor-na-stoneblue",
+      "images": [],
+      "language": null,
+      "manufacturer": "SNK",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "496a7a2d-a260-57ad-8010-c82e2e2f43a3",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "Neo Geo Pocket Color Stone Blue (NA)",
+      "variation": "Stone Blue",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

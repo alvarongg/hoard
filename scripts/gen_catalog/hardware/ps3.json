@@ -1,0 +1,20 @@
+{"ref": "https://en.wikipedia.org/wiki/PlayStation_3_models", "manufacturer": "Sony",
+ "rows": [
+  {"model": "PlayStation 3", "c": "CECHA01", "r": "NA", "y": 2006, "d": "2006-11-17", "ed": "20 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "c": "CECHB01", "r": "NA", "y": 2006, "d": "2006-11-17", "ed": "60 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "c": "CECHA00", "r": "JP", "y": 2006, "d": "2006-11-11", "ed": "20 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "c": "CECHB00", "r": "JP", "y": 2006, "d": "2006-11-11", "ed": "60 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "r": "PAL", "y": 2007, "d": "2007-03-23", "ed": "60 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "c": "CECHE01", "r": "NA", "y": 2007, "ed": "80 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3", "c": "CECHG01", "r": "NA", "y": 2007, "ed": "40 GB", "col": "Piano Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-2000A", "r": "WORLD", "y": 2009, "d": "2009-09-01", "ed": "120 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-2000B", "r": "WORLD", "y": 2009, "ed": "250 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-2500A", "r": "WORLD", "y": 2010, "ed": "160 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-2500B", "r": "WORLD", "y": 2010, "ed": "320 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-3000A", "r": "WORLD", "y": 2011, "ed": "160 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Slim", "c": "CECH-3000B", "r": "WORLD", "y": 2011, "ed": "320 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Super Slim", "c": "CECH-4000A", "r": "WORLD", "y": 2012, "ed": "12 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Super Slim", "c": "CECH-4000B", "r": "WORLD", "y": 2012, "ed": "250 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Super Slim", "c": "CECH-4000C", "r": "WORLD", "y": 2012, "ed": "500 GB", "col": "Charcoal Black"},
+  {"model": "PlayStation 3 Super Slim", "c": "CECH-4200", "r": "WORLD", "y": 2013, "col": "Charcoal Black"}
+ ]}

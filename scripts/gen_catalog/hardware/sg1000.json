@@ -1,0 +1,9 @@
+{"ref": "https://en.wikipedia.org/wiki/SG-1000", "manufacturer": "Sega",
+ "rows": [
+  {"model": "SG-1000", "c": "SG-1000", "r": "JP", "y": 1983, "d": "1983-07-15", "col": "White/Red"},
+  {"model": "SG-1000 II", "c": "SG-1000 II", "r": "JP", "y": 1984, "col": "White/Red", "note": "Revision with detachable controllers"},
+  {"model": "SG-1000 Mark III", "r": "JP", "y": 1985, "d": "1985-10-20", "note": "Sega Mark III; Japanese predecessor of the Master System; also listed under hw-sms"},
+  {"model": "SC-3000", "c": "SC-3000", "r": "JP", "y": 1983, "note": "Home computer sharing the SG-1000 library"},
+  {"model": "SC-3000H", "c": "SC-3000H", "r": "JP", "y": 1983, "note": "SC-3000 with rubber keyboard variant"},
+  {"model": "Othello Multivision", "r": "JP", "y": 1983, "mf": "Tsukuda Original", "note": "Licensed SG-1000 clone"}
+ ]}

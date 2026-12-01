@@ -1,0 +1,688 @@
+{
+  "catalog": {
+    "brand": "Sony",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Sony PlayStation 3: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-ps3",
+    "kind": "console",
+    "media": null,
+    "name": "Sony PlayStation 3 (hardware)",
+    "platform": "Sony PlayStation 3",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-ps3",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "PlayStation 3"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sony-PlayStation-3-Eye.png/960px-Sony-PlayStation-3-Eye.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Sony",
+        "model_number": "CECH-4000",
+        "platform": "PlayStation 3",
+        "release_year": 2012,
+        "source": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "wikipedia_article": "PlayStation 3 models",
+        "wikipedia_section": "Super Slim model"
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cech4000",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Sony-PlayStation-3-Eye.png (Public domain, Evan-Amos)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sony-PlayStation-3-Eye.png/960px-Sony-PlayStation-3-Eye.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:PlayStation 3 hall at E3 20060510.jpg (CC BY-SA 2.0, Barry Mulling)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/PlayStation_3_hall_at_E3_20060510.jpg/960px-PlayStation_3_hall_at_E3_20060510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": null,
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation 3 CECH-4000",
+      "variation": null,
+      "variation_details": "In September 2012, Sony announced that a new slimmer PS3 redesign (CECH-4000) was due to be released in late 2012 and that it would be available with either a 250 GB or 500 GB hard drive."
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "20 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHA00",
+        "platform": "PlayStation 3",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cecha00-jp-pianoblack-20gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": "2006-11-11",
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHA00 Piano Black 20 GB (JP)",
+      "variation": "Piano Black 20 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "20 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHA01",
+        "platform": "PlayStation 3",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cecha01-na-pianoblack-20gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": "2006-11-17",
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHA01 Piano Black 20 GB (NA)",
+      "variation": "Piano Black 20 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "60 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHB00",
+        "platform": "PlayStation 3",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cechb00-jp-pianoblack-60gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": "2006-11-11",
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHB00 Piano Black 60 GB (JP)",
+      "variation": "Piano Black 60 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "60 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHB01",
+        "platform": "PlayStation 3",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2006,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cechb01-na-pianoblack-60gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": "2006-11-17",
+      "release_year": 2006,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHB01 Piano Black 60 GB (NA)",
+      "variation": "Piano Black 60 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "80 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHE01",
+        "platform": "PlayStation 3",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-ceche01-na-pianoblack-80gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHE01 Piano Black 80 GB (NA)",
+      "variation": "Piano Black 80 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "40 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECHG01",
+        "platform": "PlayStation 3",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-cechg01-na-pianoblack-40gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": null,
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation 3 CECHG01 Piano Black 40 GB (NA)",
+      "variation": "Piano Black 40 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Piano Black",
+        "edition": "60 GB",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 3",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2007,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3-pal-pianoblack-60gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f03594f4-555c-5805-9f29-8e3f95bfe189",
+      "release_date": "2007-03-23",
+      "release_year": 2007,
+      "subtitle": null,
+      "title": "PlayStation 3 Piano Black 60 GB (PAL)",
+      "variation": "Piano Black 60 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "120 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-2000A",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech2000a-world-charcoalblack-120gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": "2009-09-01",
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-2000A Charcoal Black 120 GB (WORLD)",
+      "variation": "Charcoal Black 120 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "250 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-2000B",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2009,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "wikipedia_article": "PlayStation 3 models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech2000b-world-charcoalblack-250gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": null,
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-2000B Charcoal Black 250 GB (WORLD)",
+      "variation": "Charcoal Black 250 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "160 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-2500A",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2010,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech2500a-world-charcoalblack-160gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": null,
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-2500A Charcoal Black 160 GB (WORLD)",
+      "variation": "Charcoal Black 160 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "320 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-2500B",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2010,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech2500b-world-charcoalblack-320gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": null,
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-2500B Charcoal Black 320 GB (WORLD)",
+      "variation": "Charcoal Black 320 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "160 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-3000A",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech3000a-world-charcoalblack-160gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-3000A Charcoal Black 160 GB (WORLD)",
+      "variation": "Charcoal Black 160 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "320 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-3000B",
+        "platform": "PlayStation 3 Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2011,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3slim-cech3000b-world-charcoalblack-320gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "b1a36221-6e1a-5c74-a4d3-b1d0b8fb85c8",
+      "release_date": null,
+      "release_year": 2011,
+      "subtitle": null,
+      "title": "PlayStation 3 Slim CECH-3000B Charcoal Black 320 GB (WORLD)",
+      "variation": "Charcoal Black 320 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "12 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-4000A",
+        "platform": "PlayStation 3 Super Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "wikipedia_article": "PlayStation 3 models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3superslim-cech4000a-world-charcoalblack-12gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation 3 Super Slim CECH-4000A Charcoal Black 12 GB (WORLD)",
+      "variation": "Charcoal Black 12 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "250 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-4000B",
+        "platform": "PlayStation 3 Super Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "wikipedia_article": "PlayStation 3 models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3superslim-cech4000b-world-charcoalblack-250gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation 3 Super Slim CECH-4000B Charcoal Black 250 GB (WORLD)",
+      "variation": "Charcoal Black 250 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "edition": "500 GB",
+        "manufacturer": "Sony",
+        "model_number": "CECH-4000C",
+        "platform": "PlayStation 3 Super Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2012,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3superslim-cech4000c-world-charcoalblack-500gb",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
+      "release_date": null,
+      "release_year": 2012,
+      "subtitle": null,
+      "title": "PlayStation 3 Super Slim CECH-4000C Charcoal Black 500 GB (WORLD)",
+      "variation": "Charcoal Black 500 GB",
+      "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Charcoal Black",
+        "manufacturer": "Sony",
+        "model_number": "CECH-4200",
+        "platform": "PlayStation 3 Super Slim",
+        "regions": [
+          "WORLD"
+        ],
+        "release_year": 2013,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "wikipedia_article": "PlayStation 3 models",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:ps3:playstation3superslim-cech4200-world-charcoalblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "region": "WORLD",
+      "related_items_group": "65ca5f57-5e5a-5726-862f-69315abfa2e5",
+      "release_date": null,
+      "release_year": 2013,
+      "subtitle": null,
+      "title": "PlayStation 3 Super Slim CECH-4200 Charcoal Black (WORLD)",
+      "variation": "Charcoal Black",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

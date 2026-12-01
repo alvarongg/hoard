@@ -1,0 +1,514 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo GameCube: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-gc",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo GameCube (hardware)",
+    "platform": "Nintendo GameCube",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-gc",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "GameCube"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-jp-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": "2001-09-14",
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Indigo (JP)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-na-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": "2001-11-18",
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Indigo (NA)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Indigo",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-pal-indigo",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": "2002-05-03",
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Indigo (PAL)",
+      "variation": "Indigo",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Jet Black",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-jp-jetblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Jet Black (JP)",
+      "variation": "Jet Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Jet Black",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2001,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-na-jetblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Jet Black (NA)",
+      "variation": "Jet Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Jet Black",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-pal-jetblack",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Jet Black (PAL)",
+      "variation": "Jet Black",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Orange",
+        "edition": "Orange (JP only)",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-jp-orange-orangejponly",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Orange Orange (JP only) (JP)",
+      "variation": "Orange Orange (JP only)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Pearl White",
+        "edition": "Pearl White",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-jp-pearlwhite-pearlwhite",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Pearl White Pearl White (JP)",
+      "variation": "Pearl White Pearl White",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Platinum",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-na-platinum",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Platinum (NA)",
+      "variation": "Platinum",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Platinum",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2002,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-pal-platinum",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2002,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Platinum (PAL)",
+      "variation": "Platinum",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Mario Kart Double Dash Bundle",
+        "color": "Platinum",
+        "edition": "Mario Kart: Double Dash!! Bundle (Mario Edition)",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-na-platinum-mariokartdoubledashbundlemarioedition-mariokartdoubledashbundle",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Platinum Mario Kart: Double Dash!! Bundle (Mario Edition) [Mario Kart Double Dash Bundle] (NA)",
+      "variation": "Platinum Mario Kart: Double Dash!! Bundle (Mario Edition)",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "bundle": "Wind Waker Bundle",
+        "color": "Platinum",
+        "edition": "The Legend of Zelda: The Wind Waker Limited Edition",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-001",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2003,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol001-na-platinum-thelegendofzeldathewindwakerlimitededition-windwakerbundle",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "GameCube DOL-001 Platinum The Legend of Zelda: The Wind Waker Limited Edition [Wind Waker Bundle] (NA)",
+      "variation": "Platinum The Legend of Zelda: The Wind Waker Limited Edition",
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "color": "Black",
+        "edition": "DOL-101 (no digital AV port)",
+        "manufacturer": "Nintendo",
+        "model_number": "DOL-101",
+        "platform": "GameCube",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2004,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "wikipedia_article": "GameCube",
+        "wikipedia_verified": true
+      },
+      "developer": null,
+      "external_id": "hw:gc:gamecube-dol101-na-black-dol101nodigitalavport",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "4db16b39-a3cf-5c3e-9731-448045235359",
+      "release_date": null,
+      "release_year": 2004,
+      "subtitle": null,
+      "title": "GameCube DOL-101 Black DOL-101 (no digital AV port) (NA)",
+      "variation": "Black DOL-101 (no digital AV port)",
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}

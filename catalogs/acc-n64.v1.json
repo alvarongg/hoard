@@ -1,0 +1,859 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo 64 / 64DD: variantes, regiones y ediciones",
+    "id": "acc-n64",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo 64 / 64DD (accesorios)",
+    "platform": "Nintendo 64 / 64DD",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-n64",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo 64"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Silver",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Silver",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-nintendo-64-pad-silver-black-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "1999"
+        },
+        "release_type": "Licensed",
+        "release_year": 1999,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-nintendo-64-pad-silver-black-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-nintendo-64-pad-silver-black-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": 1999,
+      "subtitle": null,
+      "title": "ASCII Nintendo 64 Pad Silver/Black Controller",
+      "variation": "ASCII 64 Pad Silver/Black Controller",
+      "variation_details": "Rareza: Uncommon — 52/100. ASCII Nintendo 64 Pad Silver/Black Controller for the Nintendo 64 by Nintendo. Uncommon collectible (rarity score: 52/100). First released in 1999. View rarity info, release dates, and where to buy. A turbo controller for the Nintendo 64 developed by the ASCII Corporation"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/21799/n64-comboy-controller-1655203990-31.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "comboy-nintendo-64-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 81,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "KR"
+        ],
+        "release_dates": {
+          "South Korea": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/comboy-nintendo-64-controller"
+      },
+      "developer": null,
+      "external_id": "cv:comboy-nintendo-64-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21799/n64-comboy-controller-1655203990-31.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21798/n64-comboy-controller-1655203990-92.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/510/n64-comboy-controller.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "KR",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Comboy Nintendo 64 Controller",
+      "variation": "Comboy 64 Controller",
+      "variation_details": "Rareza: Epic — 81/100. Comboy Nintendo 64 Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 81/100). View rarity info, release dates, and where to buy. This controller was only available in Korea. Nintendo had to sell through a different distributor \"Hyundai\" and rename their product for the Korean market to Nintendo Comboy. To this day it is not known if it was available separately, but since a red one was discovered it is highly likely. The Hyundai Comboy System was not easily available from outside of Korea and floats around on eBay for insane prices sometimes, although the real value is likely to be a lot lower. It is considered an official Nintendo item."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/21797/n64-comboy-red-controller-1655203625-83.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100 - 500",
+          "Color": "Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "comboy-nintendo-64-red-controller",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 88,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "KR"
+        ],
+        "release_dates": {
+          "South Korea": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/comboy-nintendo-64-red-controller"
+      },
+      "developer": null,
+      "external_id": "cv:comboy-nintendo-64-red-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21797/n64-comboy-red-controller-1655203625-83.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/27237/comboy-nintendo-64-red-controller-front-view2023-07-05-172854.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/27238/comboy-nintendo-64-red-controller-front-view2023-07-05-172856.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/27239/comboy-nintendo-64-red-controller-back-view2023-07-05-172858.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21796/n64-comboy-red-controller-1655203625-59.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/511/n64-comboy-red-controller.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "KR",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Comboy Nintendo 64 Red Controller",
+      "variation": "Comboy 64 Red Controller",
+      "variation_details": "Rareza: Epic — 88/100. Comboy Nintendo 64 Red Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 88/100). View rarity info, release dates, and where to buy. Release Regions: KOR This Controller was only discovered recently and only available in Korea Since this controller was not known to be released in a console bundle speculations have been spreading, that there has to be a packaging for it, but it has not been found yet At this point it is believed that only the grey and the red one were released in Korea, since red is considered a holy color there, but a blue one has been rumored, time will tell It is considered an official Nintendo item. “Hyundai Comboy 64” directly under Nintendo logo on controller front"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/15450/eon-super-64-hdmi-adaptor-1607845356-86.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "eon-nintendo-64-hdmi-adaptor",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 53,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "JP",
+          "NA"
+        ],
+        "release_dates": {
+          "Japan": "",
+          "United States": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/eon-nintendo-64-hdmi-adaptor"
+      },
+      "developer": null,
+      "external_id": "cv:eon-nintendo-64-hdmi-adaptor",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15450/eon-super-64-hdmi-adaptor-1607845356-86.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP/NA",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "EON Nintendo 64 HDMI Adaptor",
+      "variation": "EON 64 HDMI Adaptor",
+      "variation_details": "Rareza: Uncommon — 53/100. EON Nintendo 64 HDMI Adaptor for the Nintendo 64 by Nintendo. Uncommon collectible (rarity score: 53/100). View rarity info, release dates, and where to buy. HDMI adaptor for the Nintendo 64, includes a \"Slick mode\" which smooths out rough pixel edges giving the graphics a cleaner look."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/10203/eaxus-n64-controller-front-1590218288-3.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "eaxus-nintendo-64-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 46,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/eaxus-nintendo-64-controller"
+      },
+      "developer": null,
+      "external_id": "cv:eaxus-nintendo-64-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/10203/eaxus-n64-controller-front-1590218288-3.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Eaxus Nintendo 64  Controller",
+      "variation": "Eaxus 64 Controller",
+      "variation_details": "Rareza: Uncommon — 46/100. Eaxus Nintendo 64  Controller for the Nintendo 64 by Nintendo. Uncommon collectible (rarity score: 46/100). View rarity info, release dates, and where to buy. Created by Eaxus"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7674/foxdata-custom-n64-controller-desert-storm-1584767696-51.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Yellow",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Black, Yellow",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-desert-storm-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 72,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-desert-storm-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-desert-storm-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7674/foxdata-custom-n64-controller-desert-storm-1584767696-51.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64  Desert Storm Controller",
+      "variation": "Foxdata 64 Desert Storm Controller",
+      "variation_details": "Rareza: Rare — 72/100. Foxdata Nintendo 64  Desert Storm Controller for the Nintendo 64 by Nintendo. Rare collectible (rarity score: 72/100). View rarity info, release dates, and where to buy. Yellow controller with black. There are 4 in the set of foxdata controllers There are an extra set of 4 N64 controllers that were never released but some got in collectors' hands"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7673/foxdata-custom-controller-bronze-detail-1584734601-35.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Bronze, Chrome",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Color": "Bronze, Chrome",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-bronze-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 89,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-bronze-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-bronze-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7673/foxdata-custom-controller-bronze-detail-1584734601-35.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23712/foxdata-custom-controller-bronze-front-1668378092-39.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23713/foxdata-custom-controller-bronze-back-1668378129-31.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23714/foxdata-custom-controller-bronze-detail-1668378225-26.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Bronze Controller",
+      "variation": "Foxdata 64 Bronze Controller",
+      "variation_details": "Rareza: Epic — 89/100. Foxdata Nintendo 64 Bronze Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 89/100). View rarity info, release dates, and where to buy. An unreleased N64 bronze controller by the company Foxdata There is a small blog about it here"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7752/foxdata-custom-n64-controller-chrome-1585074338-3.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Chrome",
+        "cv_facts": {
+          "Amount Produced Exact": "15",
+          "Color": "Chrome",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-chrome-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 83,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-chrome-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7752/foxdata-custom-n64-controller-chrome-1585074338-3.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7753/foxdata-custom-n64-controller-chrome-other-1585074344-98.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 15,
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Chrome Controller",
+      "variation": "Foxdata 64 Chrome Controller",
+      "variation_details": "Rareza: Epic — 83/100. Foxdata Nintendo 64 Chrome Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 83/100). View rarity info, release dates, and where to buy. Chrome colored N64 Controller made by Foxdata It went unreleased along with other chrome colored controllers Also had an unreleased chrome console counterpart"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7754/foxdata-custom-n64-controller-electric-blue-1585074738-30.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Blue, Chrome",
+        "cv_facts": {
+          "Amount Produced Exact": "10",
+          "Color": "Blue, Chrome",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-electric-blue-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 87,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-electric-blue-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-electric-blue-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7754/foxdata-custom-n64-controller-electric-blue-1585074738-30.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23817/foxdata-custom-n64-controller-electric-blue-1669007873-30.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23818/foxdata-custom-n64-controller-electric-blue-1669007874-22.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7755/foxdata-custom-n64-controller-electric-blue-other-1585074741-43.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 10,
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Electric Blue Controller",
+      "variation": "Foxdata 64 Electric Blue Controller",
+      "variation_details": "Rareza: Epic — 87/100. Foxdata Nintendo 64 Electric Blue Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 87/100). View rarity info, release dates, and where to buy. Only 10 were made but were not widely released This N64 Controller is the rarest of the set Apparently you could buy the whole set for $400"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7744/foxdata-custom-n64-controller-gold-1585069986-52.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Gold, Chrome",
+        "cv_facts": {
+          "Amount Produced Exact": "15",
+          "Color": "Gold, Chrome",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-gold-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 83,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-gold-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-gold-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7744/foxdata-custom-n64-controller-gold-1585069986-52.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7745/foxdata-custom-n64-controller-gold-1585069986-24.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7746/foxdata-custom-n64-controller-gold-1585069991-34.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7747/foxdata-custom-n64-controller-gold-detail-1585069991-87.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 15,
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Gold Controller",
+      "variation": "Foxdata 64 Gold Controller",
+      "variation_details": "Rareza: Epic — 83/100. Foxdata Nintendo 64 Gold Controller for the Nintendo 64 by Nintendo. Epic collectible (rarity score: 83/100). View rarity info, release dates, and where to buy. Gold colored N64 controller made by the company Foxdata Didn't have a special box it just came in a black controller box that had a sticker saying \"gold\" to distinguish the colors. There is an article about this Here"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7672/fox-data-custom-leopard-controller-detail-1584734104-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Silver",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Black, Silver",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-leopard-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 72,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-leopard-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-leopard-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7672/fox-data-custom-leopard-controller-detail-1584734104-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/30112/foxdata-nintendo-64-leopard-controller2023-10-06-225513.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/30113/foxdata-nintendo-64-leopard-controller2023-10-06-225514.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Leopard Controller",
+      "variation": "Foxdata 64 Leopard Controller",
+      "variation_details": "Rareza: Rare — 72/100. Foxdata Nintendo 64 Leopard Controller for the Nintendo 64 by Nintendo. Rare collectible (rarity score: 72/100). View rarity info, release dates, and where to buy. A N64 controller variant by the company fox data Incredibly rare and part of the fox data set"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7739/foxdata-custom-n64-controller-rain-purple-front-1585019000-49.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Purple",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100 - 500",
+          "Color": "Purple",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-rain-purple-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 76,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-rain-purple-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-rain-purple-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7739/foxdata-custom-n64-controller-rain-purple-front-1585019000-49.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Rain Purple Controller",
+      "variation": "Foxdata 64 Rain Purple Controller",
+      "variation_details": "Rareza: Rare — 76/100. Foxdata Nintendo 64 Rain Purple Controller for the Nintendo 64 by Nintendo. Rare collectible (rarity score: 76/100). View rarity info, release dates, and where to buy. N64 Controller made by Foxdata 4 are in the set, but there are 4 more chrome ones that are unreleased"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7738/foxdata-custom-n64-controller-rain-red-front-1585018637-21.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "foxdata-nintendo-64-rain-red-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 73,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-rain-red-controller"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-rain-red-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7738/foxdata-custom-n64-controller-rain-red-front-1585018637-21.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "22d7a2a3-c52a-57c1-b5cc-07d2403f437b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Rain Red Controller",
+      "variation": "Foxdata 64 Rain Red Controller",
+      "variation_details": "Rareza: Rare — 73/100. Foxdata Nintendo 64 Rain Red Controller for the Nintendo 64 by Nintendo. Rare collectible (rarity score: 73/100). View rarity info, release dates, and where to buy. N64 Controller made by Foxdata There are 4 in the set and there are also 4 unreleased chrome-like controllers"
+    }
+  ],
+  "schema_version": "2.0"
+}

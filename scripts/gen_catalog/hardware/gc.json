@@ -1,0 +1,107 @@
+{
+"ref": "https://en.wikipedia.org/wiki/GameCube",
+"manufacturer": "Nintendo",
+"rows": [
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "JP",
+"col": "Indigo",
+"y": 2001,
+"d": "2001-09-14"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "JP",
+"col": "Jet Black",
+"y": 2001
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "JP",
+"col": "Orange",
+"y": 2002,
+"ed": "Orange (JP only)"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "NA",
+"col": "Indigo",
+"y": 2001,
+"d": "2001-11-18"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "NA",
+"col": "Jet Black",
+"y": 2001
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "NA",
+"col": "Platinum",
+"y": 2002
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "PAL",
+"col": "Indigo",
+"y": 2002,
+"d": "2002-05-03"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "PAL",
+"col": "Jet Black",
+"y": 2002
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "PAL",
+"col": "Platinum",
+"y": 2002
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "JP",
+"col": "Pearl White",
+"y": 2002,
+"ed": "Pearl White"
+},
+{
+"model": "GameCube",
+"c": "DOL-101",
+"r": "NA",
+"col": "Black",
+"y": 2004,
+"ed": "DOL-101 (no digital AV port)"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "NA",
+"col": "Platinum",
+"y": 2003,
+"ed": "The Legend of Zelda: The Wind Waker Limited Edition",
+"b": "Wind Waker Bundle"
+},
+{
+"model": "GameCube",
+"c": "DOL-001",
+"r": "NA",
+"col": "Platinum",
+"y": 2004,
+"ed": "Mario Kart: Double Dash!! Bundle (Mario Edition)",
+"b": "Mario Kart Double Dash Bundle"
+}
+]
+}

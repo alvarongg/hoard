@@ -1,0 +1,352 @@
+{
+  "catalog": {
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "console",
+        "name_en": "Console",
+        "name_es": "Consola",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      },
+      {
+        "default": true,
+        "key": "tray",
+        "name_en": "Tray",
+        "name_es": "Bandeja / protector interno",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "bags",
+        "name_en": "Bags",
+        "name_es": "Bolsas",
+        "role": "packaging"
+      },
+      {
+        "default": false,
+        "key": "warranty_card",
+        "name_en": "Warranty card",
+        "name_es": "Garantía",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "power_supply",
+        "name_en": "Power supply",
+        "name_es": "Fuente de alimentación",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "av_cable",
+        "name_en": "AV cable",
+        "name_es": "Cable AV",
+        "role": "accessory"
+      },
+      {
+        "default": true,
+        "key": "controllers",
+        "name_en": "Controllers",
+        "name_es": "Controles",
+        "role": "accessory"
+      },
+      {
+        "default": false,
+        "key": "accessories",
+        "name_en": "Accessories",
+        "name_es": "Accesorios",
+        "role": "accessory"
+      }
+    ],
+    "description": "Consolas y variantes de Nintendo Switch 2: modelos, regiones, colores y ediciones especiales",
+    "id": "hw-switch2",
+    "kind": "console",
+    "media": null,
+    "name": "Nintendo Switch 2 (hardware)",
+    "platform": "Nintendo Switch 2",
+    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
+    "source_type": "wikipedia+curated",
+    "source_url": "https://en.wikipedia.org/",
+    "system": "hw-switch2",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo Switch 2"
+    },
+    "version": "1.0.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-jp",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-na",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 (NA)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-pal",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 (PAL)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "bundle": "Mario Kart World Bundle",
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "JP"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-jp-mariokartworldbundle",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "JP",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (JP)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "bundle": "Mario Kart World Bundle",
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "NA"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-na-mariokartworldbundle",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "NA",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (NA)",
+      "variation": null,
+      "variation_details": null
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "custom_fields": {
+        "bundle": "Mario Kart World Bundle",
+        "manufacturer": "Nintendo",
+        "model_number": "BEE-001",
+        "platform": "Nintendo Switch 2",
+        "regions": [
+          "PAL"
+        ],
+        "release_year": 2025,
+        "source": "curated",
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
+      },
+      "developer": null,
+      "external_id": "hw:switch2:nintendoswitch2-bee001-pal-mariokartworldbundle",
+      "images": [
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Docking Console.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        },
+        {
+          "source": "Wikimedia Commons: File:Nintendo Switch 2 in Handheld Mode.jpg (CC BY-SA 4.0, Crisco 1492)",
+          "type": "console",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": "PAL",
+      "related_items_group": "f7d710fd-868a-57b4-9027-fbe8b11af798",
+      "release_date": "2025-06-05",
+      "release_year": 2025,
+      "subtitle": null,
+      "title": "Nintendo Switch 2 BEE-001 [Mario Kart World Bundle] (PAL)",
+      "variation": null,
+      "variation_details": null
+    }
+  ],
+  "schema_version": "2.0"
+}
