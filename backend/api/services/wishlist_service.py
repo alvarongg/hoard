@@ -27,6 +27,7 @@ from api.services.trash_service import TrashService
 from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
+from core.image_roles import count_unassigned
 
 VALID_URGENCY = frozenset({"low", "medium", "high", "critical"})
 VALID_DECISIONS = frozenset({"buy", "pass", "wait", "negotiate"})
@@ -225,6 +226,7 @@ class WishlistService:
                 "ownership": getattr(item, "ownership", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
                 "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
+                "pending_images": count_unassigned(getattr(item.catalog_item, "images", None)),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,
                 "price_aggregates": aggregates,

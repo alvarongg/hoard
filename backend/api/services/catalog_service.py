@@ -25,6 +25,10 @@ from api.services.trash_service import TrashService
 from core.config import get_settings
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
+#: Provenance fields of contributed pictures that an edit of the list must keep.
+KEPT_IMAGE_KEYS = ("origin_url", "sha256", "thumb_url", "width", "height",
+                   "added_at", "contributed_by")
+
 
 class CatalogService:
     """Handles CRUD operations and business rules for catalogs and catalog items."""
@@ -272,8 +276,9 @@ class CatalogService:
                 {"url": stored["url"], "type": image_type, "source": "manual", "manual": True}
             )
         item.images = images
-        if not item.cover_image_url and images:
-            item.cover_image_url = images[0]["url"]
+        classified = [i for i in images if i.get("type") != "unassigned"]
+        if not item.cover_image_url and classified:
+            item.cover_image_url = classified[0]["url"]
         await self._db.commit()
         await self._db.refresh(item)
         invalidate_cache()
@@ -297,13 +302,16 @@ class CatalogService:
             if prev is None and not is_local_url(img.url):
                 raise ValidationError(f"Unknown image url '{img.url}'")
             manual = bool((prev or {}).get("manual")) or img.manual or is_local_url(img.url)
-            entry = {"url": img.url, "type": img.type, "source": img.source
+            kept = {k: v for k, v in (prev or {}).items() if k in KEPT_IMAGE_KEYS}
+            entry = {**kept, "url": img.url, "type": img.type, "source": img.source
                      or (prev or {}).get("source"), "manual": manual,
                      "page_url": (prev or {}).get("page_url"),
                      "license": (prev or {}).get("license")}
             out.append({k: v for k, v in entry.items() if v is not None})
         item.images = out or None
-        item.cover_image_url = out[0]["url"] if out else None
+        # Unclassified pictures never become the cover by themselves.
+        classified = [i for i in out if i.get("type") != "unassigned"]
+        item.cover_image_url = classified[0]["url"] if classified else None
         cf = dict(item.custom_fields or {})
         cf[EDITED_FIELDS_KEY] = sorted(
             set(cf.get(EDITED_FIELDS_KEY) or []) | {"images", "cover_image_url"}

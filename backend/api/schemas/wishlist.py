@@ -10,6 +10,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 from api.schemas._loaded import loaded_attr
 from api.schemas._types import StrUUID
 from api.schemas.collection_item import CollectionItemCreate
+from core.image_roles import count_unassigned
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -263,6 +264,9 @@ class WishlistItemResponse(WishlistItemBase):
     ownership: WishlistOwnership | None = Field(
         None, description="Ownership of this item / other editions"
     )
+    pending_images: int = Field(
+        0, description="Pictures of the catalog item still waiting to be classified"
+    )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
@@ -275,7 +279,7 @@ class WishlistItemResponse(WishlistItemBase):
         if isinstance(data, dict):
             return data
         catalog_item = loaded_attr(data, "catalog_item")
-        derived = ("catalog_title", "catalog_cover_image_url")
+        derived = ("catalog_title", "catalog_cover_image_url", "pending_images")
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
@@ -285,6 +289,7 @@ class WishlistItemResponse(WishlistItemBase):
         fields["collections"] = list(getattr(data, "collections", None) or [])
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
+        fields["pending_images"] = count_unassigned(getattr(catalog_item, "images", None))
         return fields
 
 
