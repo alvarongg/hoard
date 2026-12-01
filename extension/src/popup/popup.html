@@ -17,12 +17,17 @@
       .err { color: #ff8a80; }
       .row { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
       section { margin-top: 10px; }
+      .watch { border-top: 1px solid #3a322b; padding: 6px 0; font-size: 12px; }
+      .watch b { font-size: 13px; }
+      .watch button { font-size: 12px; margin-top: 4px; margin-right: 4px; }
+      #watchlist { max-height: 220px; overflow: auto; }
     </style>
   </head>
   <body>
     <h1>HOARD Price Watch</h1>
     <div id="status" role="status" aria-live="polite" class="muted">Conectando…</div>
     <section id="pending" hidden></section>
+    <section id="watchlist" aria-label="Watches"></section>
     <section id="picker" hidden>
       <label for="q">Ítem de la wishlist</label>
       <input id="q" type="search" placeholder="Buscar…" autocomplete="off" />

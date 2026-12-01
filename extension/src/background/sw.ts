@@ -2,8 +2,9 @@
 import { defaultClient, describeApiError } from "./client";
 import { defaultExternalDeps, handleExternal } from "./external";
 import { pushLog } from "./readLog";
-import { runCycle, type CycleSummary, type RunnerState } from "./runner";
+import { checkOne, runCycle, type CycleSummary, type RunnerDeps, type RunnerState } from "./runner";
 import { readPageInTab } from "./tabReader";
+import { cleanWatchUrl } from "@/shared/adapters";
 import { getSettings, setSettings } from "@/shared/settings";
 import type { PendingWatch, Selectors, WatchCreate } from "@/types";
 
@@ -32,25 +33,48 @@ async function ensureAlarm(): Promise<void> {
   }
 }
 
+const deps: RunnerDeps = {
+  client,
+  readPage: readPageInTab,
+  sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
+  random: Math.random,
+  now: Date.now,
+  loadState,
+  saveState: (s) => chrome.storage.local.set({ [STATE_KEY]: s }),
+  isPaused: async () => (await getSettings()).paused,
+  log: pushLog,
+};
+
+/** MV3 mata el service worker tras ~30 s sin actividad: una llamada a la API lo mantiene vivo mientras revisa. */
+function keepAlive(): () => void {
+  const t = setInterval(() => void chrome.runtime.getPlatformInfo(), 20_000);
+  return () => clearInterval(t);
+}
+
 async function cycle(): Promise<CycleSummary | { skipped: "already_running" }> {
   if (running && Date.now() - runningSince < RUNNING_STALE_MS) return { skipped: "already_running" };
   running = true;
   runningSince = Date.now();
+  const stop = keepAlive();
   try {
-    const summary = await runCycle({
-      client,
-      readPage: readPageInTab,
-      sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
-      random: Math.random,
-      now: Date.now,
-      loadState,
-      saveState: (s) => chrome.storage.local.set({ [STATE_KEY]: s }),
-      isPaused: async () => (await getSettings()).paused,
-      log: pushLog,
-    });
+    const summary = await runCycle(deps);
     await chrome.storage.local.set({ [LAST_CYCLE_KEY]: { at: new Date().toISOString(), ...summary } });
     return summary;
   } finally {
+    stop();
+    running = false;
+  }
+}
+
+async function checkWatch(id: string): Promise<{ ok: boolean; error?: string; price?: string }> {
+  if (running && Date.now() - runningSince < RUNNING_STALE_MS) return { ok: false, error: "hay un ciclo en curso; probá en unos minutos" };
+  running = true;
+  runningSince = Date.now();
+  const stop = keepAlive();
+  try {
+    return await checkOne(deps, id);
+  } finally {
+    stop();
     running = false;
   }
 }
@@ -61,7 +85,8 @@ async function refreshBadge(): Promise<void> {
 }
 
 async function beginWatch(msg: { tabId: number; url: string; itemId: string; title: string }): Promise<{ ok: boolean; error?: string }> {
-  await chrome.storage.local.set({ [PICKING_KEY]: { itemId: msg.itemId, title: msg.title, url: msg.url, tabId: msg.tabId } });
+  // Se conservan los parámetros de variante (color, talle, sku…); se quitan tracking y fragmento.
+  await chrome.storage.local.set({ [PICKING_KEY]: { itemId: msg.itemId, title: msg.title, url: cleanWatchUrl(msg.url), tabId: msg.tabId } });
   try {
     await chrome.scripting.executeScript({ target: { tabId: msg.tabId }, files: ["content.js"] });
     await chrome.tabs.sendMessage(msg.tabId, { type: "startPick", title: msg.title });
@@ -110,6 +135,8 @@ type InternalMessage =
   | { type: "discardPending" }
   | { type: "savePending"; interval: number; currency: string | null }
   | { type: "checkNow" }
+  | { type: "watches" }
+  | { type: "checkOne"; id: string }
   | { type: "status" }
   | { type: "setPaused"; paused: boolean };
 
@@ -136,6 +163,10 @@ async function handleInternal(msg: InternalMessage): Promise<unknown> {
       return savePending(msg);
     case "checkNow":
       return cycle();
+    case "watches":
+      return client.watches();
+    case "checkOne":
+      return checkWatch(msg.id);
     case "status": {
       const s = await getSettings();
       const last = (await chrome.storage.local.get(LAST_CYCLE_KEY))[LAST_CYCLE_KEY] ?? null;

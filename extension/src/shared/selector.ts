@@ -134,13 +134,39 @@ export function readElementValue(el: Element, attr: FieldSelector["attr"]): stri
   return collapse(typeof inner === "string" ? inner : el.textContent);
 }
 
+/** Contenedor estable más cercano (id manual, microdata Product o <main>). */
+function stableScope(el: Element): Element | null {
+  const doc = el.ownerDocument;
+  let cur = el.parentElement;
+  while (cur && cur !== doc.body && cur !== doc.documentElement) {
+    if (isStableId(cur.id) || cur.matches('[itemtype*="Product" i], main, [role="main"]')) return cur;
+    cur = cur.parentElement;
+  }
+  return null;
+}
+
+/**
+ * CSS único acotado al contenedor estable más cercano: si el sitio duplica el
+ * bloque de precio en carruseles o variantes, el selector no salta a otro bloque.
+ */
+export function buildScopedCss(el: Element): string {
+  const base = buildCssSelector(el);
+  if (base.startsWith("#") || /^(html|body)\b/.test(base)) return base;
+  const scope = stableScope(el);
+  if (!scope) return base;
+  const scopeCss = scope.id && isStableId(scope.id) ? `#${escIdent(scope.id)}` : tagOf(scope) === "main" ? "main" : null;
+  if (!scopeCss) return base;
+  const scoped = `${scopeCss} ${base}`;
+  return isUnique(el.ownerDocument, scoped, el) ? scoped : base;
+}
+
 /** Construye el selector guardado para un elemento marcado por el usuario. */
 export function buildFieldSelector(el: Element): FieldSelector {
   const hasContent = el.hasAttribute("content") && (tagOf(el) === "meta" || el.hasAttribute("itemprop"));
   const textual = collapse(el.textContent);
   const attr: FieldSelector["attr"] = hasContent && (tagOf(el) === "meta" || !textual) ? "content" : null;
   return {
-    css: buildCssSelector(el),
+    css: buildScopedCss(el),
     xpath: buildXPath(el),
     sample: readElementValue(el, attr),
     attr,

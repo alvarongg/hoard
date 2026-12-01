@@ -7,6 +7,8 @@ export const DOMAIN_GAP_MS = 60_000;
 export const MAX_CONSECUTIVE_FAILURES = 3;
 export const CYCLE_PERIOD_MS = 15 * 60_000;
 export const BACKOFF_EXTRA_MS = 30 * 60_000;
+/** Espera tras un desafío anti-bot (nunca se intenta resolver): 3 h. */
+export const CHALLENGE_BACKOFF_MS = 3 * 60 * 60_000;
 export const PAUSE_MIN_MS = 5_000;
 export const PAUSE_MAX_MS = 15_000;
 
@@ -53,11 +55,12 @@ export function recordFailure(
   failures: FailureMap,
   id: string,
   now: number,
-  opts: { immediate?: boolean } = {},
+  opts: { immediate?: boolean; backoffMs?: number } = {},
 ): FailureMap {
   const count = opts.immediate ? MAX_CONSECUTIVE_FAILURES : (failures[id]?.count ?? 0) + 1;
   const blocked = count >= MAX_CONSECUTIVE_FAILURES;
-  return { ...failures, [id]: { count, until: blocked ? now + CYCLE_PERIOD_MS + BACKOFF_EXTRA_MS : 0 } };
+  const wait = opts.backoffMs ?? CYCLE_PERIOD_MS + BACKOFF_EXTRA_MS;
+  return { ...failures, [id]: { count, until: blocked ? now + wait : 0 } };
 }
 
 export function recordSuccess(failures: FailureMap, id: string): FailureMap {
@@ -71,7 +74,7 @@ export function randomPauseMs(rand: number): number {
   return Math.round(PAUSE_MIN_MS + rand * (PAUSE_MAX_MS - PAUSE_MIN_MS));
 }
 
-const LOGIN_URL = /login|signin|sign-in|captcha/i;
+const LOGIN_URL = /login|signin|sign-in|sign_in|captcha|\/ap\/signin|accounts?\./i;
 
 /** Heurística de página de login/captcha. null si no aplica. */
 export function detectLoginWall(requestedUrl: string, finalUrl: string, hasPassword: boolean, priceFound: boolean): string | null {

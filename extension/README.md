@@ -16,7 +16,7 @@ interpreta precios.
 cd extension
 npm install
 npm run build        # genera dist/
-npm run zip          # opcional: hoard-pricewatch-extension.zip (requiere `zip`)
+npm run zip          # opcional: hoard-price-watch.zip (requiere `zip`)
 ```
 
 1. Abrí `chrome://extensions`, activá **Modo desarrollador**.

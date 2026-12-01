@@ -7,7 +7,12 @@ export interface FieldSelector {
 }
 
 export type FieldName = "name" | "price" | "stock";
-export type Selectors = Partial<Record<FieldName, FieldSelector>>;
+export type Selectors = Partial<Record<FieldName, FieldSelector>> & {
+  /** Campos extra con nombre (p. ej. PriceCharting: loose/cib/new/graded/...). */
+  extra?: Record<string, FieldSelector>;
+  /** Adaptador de sitio (p. ej. "pricecharting"). */
+  adapter?: string;
+};
 
 export interface WishlistOption {
   id: string;
@@ -50,6 +55,13 @@ export interface ObservationBody {
   name_text?: string;
   price_text?: string;
   stock_text?: string;
+  /** Textos por clave (PriceCharting); el backend los interpreta. */
+  extra_texts?: Record<string, string>;
+  /** Página de producto a la que se llegó desde una búsqueda. */
+  resolved_url?: string;
+  /** Lecturas separadas (el backend hoy las ignora; sirven para diagnóstico). */
+  structured_price_text?: string;
+  picked_price_text?: string;
 }
 
 export interface PingResponse {
@@ -87,6 +99,31 @@ export interface PageReading {
   priceFound: boolean;
   hasPassword: boolean;
   finalUrl: string;
+  /** Datos estructurados (JSON-LD/microdata/meta) leídos en esta revisión. */
+  structured?: StructuredReading | null;
+  extraTexts?: Record<string, string>;
+  /** Señal de stock deducida del DOM: botones de compra, "agotado", etc. */
+  stockHint?: "in" | "out" | "";
+  /** Página de desafío anti-bot (Cloudflare, captcha...). Nunca se intenta resolver. */
+  challenge?: boolean;
+  /** En una búsqueda de PriceCharting: URL de la mejor coincidencia. */
+  searchHit?: string;
+  /** URL final del producto si se llegó desde una página de búsqueda. */
+  resolvedUrl?: string;
+  /** Aviso de variantes: la página ofrece varios precios distintos. */
+  multiPrice?: boolean;
+}
+
+export interface StructuredReading {
+  name: string;
+  /** Precio normalizado, p. ej. "1299.00". */
+  price: string;
+  currency: string;
+  /** Disponibilidad en palabras ("In stock", "Out of stock", ...). */
+  availability: string;
+  /** Varias ofertas con precios distintos: no se puede asociar a la variante. */
+  ambiguous: boolean;
+  source: string;
 }
 
 export interface ReadLogEntry {
