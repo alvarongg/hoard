@@ -1,4 +1,7 @@
 import { useId, useMemo, useState } from "react";
+import { motion } from "framer-motion";
+import { DURATION, EASE_OUT } from "../../lib/motion";
+import { useMotionAllowed } from "../../hooks/useMotionAllowed";
 import { useTranslation } from "react-i18next";
 import { extent, max, min } from "d3-array";
 import { scaleLinear, scaleTime } from "d3-scale";
@@ -59,6 +62,7 @@ function labelsWidth(labels: string[]): number {
  * the same data is exposed as a visually hidden table for assistive technology.
  */
 export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
+  const allowMotion = useMotionAllowed();
   const { t } = useTranslation();
   const titleId = useId();
   const [active, setActive] = useState<Hit | null>(null);
@@ -68,15 +72,26 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
     const all = series.flatMap((s) => s.points);
     if (all.length === 0) return null;
     const axisFor = (axis: "left" | "right") => {
-      const values = series.filter((s) => s.axis === axis).flatMap((s) => s.points.map((p) => p.y));
+      const values = series
+        .filter((s) => s.axis === axis)
+        .flatMap((s) => s.points.map((p) => p.y));
       if (values.length === 0) return null;
       const lo = min(values) as number;
       const hi = max(values) as number;
       const pad = (hi - lo || Math.abs(hi) || 1) * 0.1;
-      const scale = scaleLinear().domain([Math.max(0, lo - pad), hi + pad]).range([innerH, 0]).nice();
+      const scale = scaleLinear()
+        .domain([Math.max(0, lo - pad), hi + pad])
+        .range([innerH, 0])
+        .nice();
       const format = series.find((s) => s.axis === axis)?.format;
-      const ticks = scale.ticks(TICKS).map((value) => ({ value, label: format?.(value) ?? String(value) }));
-      return { scale, ticks, width: Math.max(MARGIN_MIN, labelsWidth(ticks.map((k) => k.label))) };
+      const ticks = scale
+        .ticks(TICKS)
+        .map((value) => ({ value, label: format?.(value) ?? String(value) }));
+      return {
+        scale,
+        ticks,
+        width: Math.max(MARGIN_MIN, labelsWidth(ticks.map((k) => k.label))),
+      };
     };
     const left = axisFor("left");
     const right = axisFor("right");
@@ -85,22 +100,32 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
     const innerW = W - ml - mr;
     const [x0, x1] = extent(all, (p) => p.x) as [Date, Date];
     const x = scaleTime()
-      .domain(x0.getTime() === x1.getTime() ? [new Date(+x0 - 864e5), new Date(+x1 + 864e5)] : [x0, x1])
+      .domain(
+        x0.getTime() === x1.getTime()
+          ? [new Date(+x0 - 864e5), new Date(+x1 + 864e5)]
+          : [x0, x1],
+      )
       .range([0, innerW]);
     return { x, left, right, ml, innerW };
   }, [series, innerH]);
 
   const hits = useMemo<Hit[]>(
-    () => series.flatMap((s, seriesIndex) => s.points.map((_, pointIndex) => ({ seriesIndex, pointIndex }))),
+    () =>
+      series.flatMap((s, seriesIndex) =>
+        s.points.map((_, pointIndex) => ({ seriesIndex, pointIndex })),
+      ),
     [series],
   );
 
   if (!model) return null;
   const { x, left, right, ml, innerW } = model;
-  const yOf = (axis: "left" | "right") => (axis === "left" ? left : right)?.scale;
+  const yOf = (axis: "left" | "right") =>
+    (axis === "left" ? left : right)?.scale;
 
   const activeSeries = active ? series[active.seriesIndex] : undefined;
-  const activePoint = active ? activeSeries?.points[active.pointIndex] : undefined;
+  const activePoint = active
+    ? activeSeries?.points[active.pointIndex]
+    : undefined;
   const tooltipLines =
     activeSeries && activePoint
       ? [
@@ -109,21 +134,40 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
           ...(activePoint.details ?? []),
         ]
       : [];
-  const activeY = activeSeries && activePoint ? yOf(activeSeries.axis)?.(activePoint.y) : undefined;
+  const activeY =
+    activeSeries && activePoint
+      ? yOf(activeSeries.axis)?.(activePoint.y)
+      : undefined;
   const px = activePoint ? ((ml + x(activePoint.x)) / W) * 100 : 0;
   const py = activeY !== undefined ? ((M_TOP + activeY) / height) * 100 : 0;
 
   const move = (delta: number): void => {
     if (hits.length === 0) return;
-    const current = active ? hits.findIndex((h) => h.seriesIndex === active.seriesIndex && h.pointIndex === active.pointIndex) : -1;
-    const next = current === -1 ? (delta > 0 ? 0 : hits.length - 1) : (current + delta + hits.length) % hits.length;
+    const current = active
+      ? hits.findIndex(
+          (h) =>
+            h.seriesIndex === active.seriesIndex &&
+            h.pointIndex === active.pointIndex,
+        )
+      : -1;
+    const next =
+      current === -1
+        ? delta > 0
+          ? 0
+          : hits.length - 1
+        : (current + delta + hits.length) % hits.length;
     setActive(hits[next] ?? null);
   };
 
   return (
     <figure className="w-full" onMouseLeave={() => setActive(null)}>
       <div className="relative">
-        <svg viewBox={`0 0 ${W} ${height}`} role="img" aria-labelledby={titleId} className="h-auto w-full overflow-visible">
+        <svg
+          viewBox={`0 0 ${W} ${height}`}
+          role="img"
+          aria-labelledby={titleId}
+          className="h-auto w-full overflow-visible"
+        >
           <title id={titleId}>{title}</title>
           <g transform={`translate(${ml},${M_TOP})`}>
             {(left ?? right)?.ticks.map((k) => (
@@ -138,17 +182,40 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
               />
             ))}
             {x.ticks(6).map((tick) => (
-              <text key={+tick} x={x(tick)} y={innerH + 18} textAnchor="middle" fontSize={10} fill="currentColor">
+              <text
+                key={+tick}
+                x={x(tick)}
+                y={innerH + 18}
+                textAnchor="middle"
+                fontSize={10}
+                fill="currentColor"
+              >
                 {fmtDate(tick)}
               </text>
             ))}
             {left?.ticks.map((k) => (
-              <text key={`l${k.value}`} x={-8} y={left.scale(k.value)} textAnchor="end" dominantBaseline="middle" fontSize={10} fill="currentColor">
+              <text
+                key={`l${k.value}`}
+                x={-8}
+                y={left.scale(k.value)}
+                textAnchor="end"
+                dominantBaseline="middle"
+                fontSize={10}
+                fill="currentColor"
+              >
                 {k.label}
               </text>
             ))}
             {right?.ticks.map((k) => (
-              <text key={`r${k.value}`} x={innerW + 8} y={right.scale(k.value)} textAnchor="start" dominantBaseline="middle" fontSize={10} fill="currentColor">
+              <text
+                key={`r${k.value}`}
+                x={innerW + 8}
+                y={right.scale(k.value)}
+                textAnchor="start"
+                dominantBaseline="middle"
+                fontSize={10}
+                fill="currentColor"
+              >
                 {k.label}
               </text>
             ))}
@@ -160,11 +227,26 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 .y((p) => y(p.y))(s.points);
               return (
                 <g key={s.key}>
-                  <path d={path ?? ""} fill="none" stroke={s.color} strokeWidth={2} />
+                  <motion.path
+                    d={path ?? ""}
+                    fill="none"
+                    stroke={s.color}
+                    strokeWidth={2}
+                    initial={allowMotion ? { pathLength: 0 } : false}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: DURATION.slow, ease: EASE_OUT }}
+                  />
                   {s.points.map((p, pointIndex) => {
-                    const isActive = active?.seriesIndex === seriesIndex && active.pointIndex === pointIndex;
+                    const isActive =
+                      active?.seriesIndex === seriesIndex &&
+                      active.pointIndex === pointIndex;
                     return (
-                      <g key={+p.x} onMouseEnter={() => setActive({ seriesIndex, pointIndex })}>
+                      <g
+                        key={+p.x}
+                        onMouseEnter={() =>
+                          setActive({ seriesIndex, pointIndex })
+                        }
+                      >
                         {/* The wide transparent stroke is the hover target. */}
                         <circle
                           cx={x(p.x)}
@@ -193,7 +275,10 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
             }}
           >
             {tooltipLines.map((line, i) => (
-              <div key={line + i} className={i === 0 ? "font-semibold" : undefined}>
+              <div
+                key={line + i}
+                className={i === 0 ? "font-semibold" : undefined}
+              >
                 {line}
               </div>
             ))}
@@ -201,19 +286,33 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
         )}
       </div>
       <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
-        <ul className="flex flex-wrap gap-3 text-xs text-content-muted" aria-hidden="true">
+        <ul
+          className="flex flex-wrap gap-3 text-xs text-content-muted"
+          aria-hidden="true"
+        >
           {series.map((s) => (
             <li key={s.key} className="flex items-center gap-1">
-              <span className="inline-block h-2 w-4 rounded" style={{ backgroundColor: s.color }} />
+              <span
+                className="inline-block h-2 w-4 rounded"
+                style={{ backgroundColor: s.color }}
+              />
               {s.label}
             </li>
           ))}
         </ul>
         <div className="flex items-center gap-1 text-xs">
-          <button type="button" className="rounded border border-border px-2 py-0.5" onClick={() => move(-1)}>
+          <button
+            type="button"
+            className="rounded border border-border px-2 py-0.5"
+            onClick={() => move(-1)}
+          >
             {t("charts.prevPoint")}
           </button>
-          <button type="button" className="rounded border border-border px-2 py-0.5" onClick={() => move(1)}>
+          <button
+            type="button"
+            className="rounded border border-border px-2 py-0.5"
+            onClick={() => move(1)}
+          >
             {t("charts.nextPoint")}
           </button>
         </div>
@@ -236,7 +335,11 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
             <tr key={+p.x}>
               <td>{fmtDate(p.x)}</td>
               {series.map((s) => (
-                <td key={s.key}>{s.points[i] ? (s.format?.(s.points[i].y) ?? s.points[i].y) : ""}</td>
+                <td key={s.key}>
+                  {s.points[i]
+                    ? (s.format?.(s.points[i].y) ?? s.points[i].y)
+                    : ""}
+                </td>
               ))}
             </tr>
           ))}

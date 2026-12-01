@@ -8,6 +8,9 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { useMotionAllowed } from "../../hooks/useMotionAllowed";
+
+const CHART_ANIMATION_MS = 500;
 
 export interface PnlBarDatum {
   label: string;
@@ -27,6 +30,7 @@ export default function RechartsPnl({
   realizedLabel,
   unrealizedLabel,
 }: RechartsPnlProps) {
+  const animate = useMotionAllowed();
   return (
     <ResponsiveContainer width="100%" height={280}>
       <BarChart data={data}>
@@ -35,8 +39,20 @@ export default function RechartsPnl({
         <YAxis />
         <Tooltip />
         <Legend />
-        <Bar dataKey="realized" name={realizedLabel} fill="#16a34a" isAnimationActive={false} />
-        <Bar dataKey="unrealized" name={unrealizedLabel} fill="#2563eb" isAnimationActive={false} />
+        <Bar
+          dataKey="realized"
+          name={realizedLabel}
+          fill="#16a34a"
+          isAnimationActive={animate}
+          animationDuration={CHART_ANIMATION_MS}
+        />
+        <Bar
+          dataKey="unrealized"
+          name={unrealizedLabel}
+          fill="#2563eb"
+          isAnimationActive={animate}
+          animationDuration={CHART_ANIMATION_MS}
+        />
       </BarChart>
     </ResponsiveContainer>
   );

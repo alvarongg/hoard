@@ -49,10 +49,7 @@ export function ChartContainer({
 
       {isLoading && <LoadingSpinner />}
       {error && (
-        <ErrorMessage
-          message={t("charts.loadError")}
-          onRetry={onRetry}
-        />
+        <ErrorMessage message={t("charts.loadError")} onRetry={onRetry} />
       )}
 
       {!isLoading && !error && isEmpty && (

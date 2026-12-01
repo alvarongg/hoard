@@ -137,7 +137,7 @@ export function Table<T>({
             rows.map((row, rowIndex) => {
               const rowKey = resolveRowKey(row, rowIndex);
               return (
-                <tr key={rowKey} className="hover:bg-gray-50">
+                <tr key={rowKey} className="transition-colors hover:bg-gray-50">
                   {columns.map((column) => {
                     const columnKey = String(column.key);
                     return (
