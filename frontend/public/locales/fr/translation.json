@@ -1517,5 +1517,22 @@
     "addConfirm": "Ajouter {{title}} à la collection choisie",
     "add": "Ajouter",
     "inCollection": "Rechercher et filtrer dans cette collection"
+  },
+  "wipe": {
+    "title": "Supprimer toute la collection",
+    "description": "Supprime toutes vos collections, exemplaires, pièces, photos, wishlist et suivis de prix. Catalogues, utilisateurs, fournisseurs et réglages sont conservés. Une sauvegarde de la base est faite avant.",
+    "start": "Supprimer toute la collection…",
+    "willDelete": "Seront supprimés {{collections}} collections, {{items}} exemplaires, {{wishlist}} éléments de wishlist et {{photos}} photos.",
+    "kept": "Catalogues, utilisateurs, fournisseurs et réglages ne sont pas modifiés.",
+    "typePhrase": "Tapez « {{phrase}} » pour confirmer",
+    "solveSum": "Combien font {{a}} + {{b}} ?",
+    "next": "Continuer",
+    "finalTitle": "Dernière confirmation",
+    "areYouSure": "Êtes-vous sûr ? {{items}} exemplaires et tout ce qui y est lié seront supprimés.",
+    "backupNote": "Une sauvegarde est d'abord créée dans Paramètres › Données › Sauvegardes ; si elle échoue, rien n'est supprimé.",
+    "noKeep": "Non, conserver",
+    "yesDelete": "Oui, tout supprimer",
+    "deleting": "Suppression…",
+    "done": "Terminé : {{items}} exemplaires et {{collections}} collections supprimés. Sauvegarde : {{backup}}"
   }
 }

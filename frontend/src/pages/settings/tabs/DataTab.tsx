@@ -1,6 +1,8 @@
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
+import { useAuth } from "../../../hooks/useAuth";
+import { WipeCollectionCard } from "../WipeCollectionCard";
 
 const LINKS = [
   { to: "/import", key: "navigation.import", hint: "settings.importHint" },
@@ -10,7 +12,9 @@ const LINKS = [
 
 export function DataTab() {
   const { t } = useTranslation();
+  const { user } = useAuth();
   return (
+    <div className="space-y-4">
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {LINKS.map((l) => (
         <Card key={l.to}>
@@ -25,6 +29,8 @@ export function DataTab() {
           <CardContent />
         </Card>
       ))}
+    </div>
+    {user?.role === "admin" && <WipeCollectionCard />}
     </div>
   );
 }

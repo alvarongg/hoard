@@ -23,6 +23,7 @@ from api.routes.catalogs import router as catalogs_router
 from api.routes.categories import router as categories_router
 from api.routes.categories import subcategories_router
 from api.routes.collection_search import router as collection_search_router
+from api.routes.collection_wipe import router as collection_wipe_router
 from api.routes.collections import items_router as collection_items_router
 from api.routes.collections import router as collections_router
 from api.routes.collector_workflow import (
@@ -205,6 +206,7 @@ app.include_router(catalog_import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(
     backups_router, prefix="/api", dependencies=[Depends(get_current_user), Depends(require_admin)]
 )
+app.include_router(collection_wipe_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_collections_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
