@@ -11,6 +11,33 @@ export interface FacetValue {
   count: number;
 }
 
+export interface VariantSummary {
+  id: string;
+  region: string | null;
+  country: string | null;
+  language: string | null;
+}
+
+export interface RegionalVariant {
+  id: string;
+  isCurrent: boolean;
+  title: string;
+  region: string | null;
+  country: string | null;
+  language: string | null;
+  releaseDate: string | null;
+  barcode: string | null;
+  sku: string | null;
+  publisher: string | null;
+  coverImageUrl: string | null;
+  pricechartingUrl: string | null;
+}
+
+export interface RegionalVariants {
+  variants: RegionalVariant[];
+  differingFields: string[];
+}
+
 export interface CatalogSearchCard {
   id: string;
   title: string;
@@ -30,6 +57,10 @@ export interface CatalogSearchCard {
   imageCount: number;
   relatedItemsGroup: string | null;
   isCurrent?: boolean;
+  variantKey?: string | null;
+  /** Items sharing this card's product across regions/languages (grouped search). */
+  variantCount?: number;
+  variants?: VariantSummary[];
   /** [start, end) ranges of the title that matched the query. */
   highlight?: { title: number[][]; subtitle: number[][] };
 }

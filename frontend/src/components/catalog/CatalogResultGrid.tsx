@@ -13,6 +13,27 @@ interface CatalogResultGridProps {
   showCatalog?: boolean;
 }
 
+/** "NA · PAL · JP" chips when the card stands for several regional variants. */
+function RegionChips({ item }: { item: CatalogSearchCard }) {
+  const { t } = useTranslation();
+  const regions = [
+    ...new Set((item.variants ?? []).map((v) => v.region).filter((r): r is string => !!r)),
+  ];
+  if ((item.variantCount ?? 1) <= 1 || regions.length === 0) {
+    return item.region ? <Badge label={item.region} tone="neutral" /> : null;
+  }
+  return (
+    <>
+      {regions.map((r) => (
+        <Badge key={r} label={r} tone={r === item.region ? "success" : "neutral"} />
+      ))}
+      <span className="sr-only">
+        {t("catalogUx.regional.count", { count: item.variantCount })}
+      </span>
+    </>
+  );
+}
+
 /** Responsive photo grid: more columns on wide (16:9) and landscape-tablet screens. */
 export function CatalogResultGrid({
   items,
@@ -50,8 +71,8 @@ export function CatalogResultGrid({
                   />
                 </span>
                 <span className="flex flex-wrap gap-1">
-                  {item.region && <Badge label={item.region} tone="neutral" />}
-                  {item.country && (
+                  <RegionChips item={item} />
+                  {item.country && !item.variantCount && (
                     <Badge label={item.country} tone="neutral" />
                   )}
                   {item.releaseYear && (

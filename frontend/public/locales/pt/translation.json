@@ -796,7 +796,14 @@
       "audit": "Registro de alterações"
     },
     "reduceMotion": "Reduzir animações",
-    "reduceMotionHint": "Desativa a maioria das animações. Também respeita a configuração do sistema."
+    "reduceMotionHint": "Desativa a maioria das animações. Também respeita a configuração do sistema.",
+    "variants": {
+      "title": "Variantes na busca",
+      "hint": "A mesma edição que só muda de região ou idioma aparece uma única vez.",
+      "group": "Agrupar variantes regionais/de idioma na busca",
+      "region": "Região preferida",
+      "language": "Idioma preferido"
+    }
   },
   "catalogLibrary": {
     "title": "Catálogos oficiais",
@@ -1197,7 +1204,27 @@
         "not_found": "sem imagem na origem"
       }
     },
-    "didYouMean": "Sem correspondências exatas. Mostrando resultados parecidos com: {{title}}"
+    "didYouMean": "Sem correspondências exatas. Mostrando resultados parecidos com: {{title}}",
+    "regional": {
+      "title": "Variantes por região e idioma",
+      "hint": "Esta edição existe em {{count}} variantes. Escolha a específica para adicioná-la à coleção ou à wishlist.",
+      "compare": "Comparação de variantes",
+      "variant": "Variante",
+      "current": "Atual",
+      "count_one": "{{count}} variante",
+      "count_other": "{{count}} variantes",
+      "fields": {
+        "region": "Região",
+        "country": "País",
+        "language": "Idioma",
+        "releaseDate": "Lançamento",
+        "barcode": "Código de barras",
+        "sku": "SKU",
+        "publisher": "Editora",
+        "coverImageUrl": "Capa",
+        "pricechartingUrl": "PriceCharting"
+      }
+    }
   },
   "parts": {
     "title": "Partes",

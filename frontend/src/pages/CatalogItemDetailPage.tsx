@@ -8,6 +8,7 @@ import { useAuth } from "../hooks/useAuth";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
 import { PhotoEditor } from "../components/catalog/PhotoEditor";
 import { PhotoGallery } from "../components/catalog/PhotoGallery";
+import { RegionalVariantsSection } from "../components/catalog/RegionalVariantsSection";
 import { VariantsSection } from "../components/catalog/VariantsSection";
 import { PriceHistorySection } from "../components/priceHistory/PriceHistorySection";
 import { useCollections } from "../hooks/useCollections";
@@ -182,6 +183,8 @@ export function CatalogItemDetailPage() {
       <PriceChartingUrlEditor kind="catalog" targetId={item.id} />
 
       <ItemSources item={item} />
+
+      <RegionalVariantsSection itemId={item.id} catalogId={item.catalogId} />
 
       <VariantsSection itemId={item.id} />
 

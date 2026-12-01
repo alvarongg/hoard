@@ -796,7 +796,14 @@
       "audit": "Änderungsprotokoll"
     },
     "reduceMotion": "Animationen reduzieren",
-    "reduceMotionHint": "Schaltet die meisten Animationen ab. Berücksichtigt auch die Systemeinstellung."
+    "reduceMotionHint": "Schaltet die meisten Animationen ab. Berücksichtigt auch die Systemeinstellung.",
+    "variants": {
+      "title": "Varianten in der Suche",
+      "hint": "Dieselbe Edition, die sich nur in Region oder Sprache unterscheidet, erscheint nur einmal.",
+      "group": "Regions-/Sprachvarianten in der Suche gruppieren",
+      "region": "Bevorzugte Region",
+      "language": "Bevorzugte Sprache"
+    }
   },
   "catalogLibrary": {
     "title": "Offizielle Kataloge",
@@ -1197,7 +1204,27 @@
         "not_found": "kein Bild an der Quelle"
       }
     },
-    "didYouMean": "Keine exakten Treffer. Ähnliche Ergebnisse zu: {{title}}"
+    "didYouMean": "Keine exakten Treffer. Ähnliche Ergebnisse zu: {{title}}",
+    "regional": {
+      "title": "Varianten nach Region und Sprache",
+      "hint": "Diese Edition gibt es in {{count}} Varianten. Wähle die konkrete Variante für Sammlung oder Wunschliste.",
+      "compare": "Variantenvergleich",
+      "variant": "Variante",
+      "current": "Aktuell",
+      "count_one": "{{count}} Variante",
+      "count_other": "{{count}} Varianten",
+      "fields": {
+        "region": "Region",
+        "country": "Land",
+        "language": "Sprache",
+        "releaseDate": "Erscheinung",
+        "barcode": "Barcode",
+        "sku": "SKU",
+        "publisher": "Verlag",
+        "coverImageUrl": "Cover",
+        "pricechartingUrl": "PriceCharting"
+      }
+    }
   },
   "parts": {
     "title": "Teile",

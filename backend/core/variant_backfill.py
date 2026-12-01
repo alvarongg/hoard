@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from sqlalchemy import bindparam, select, update
+from sqlalchemy import bindparam, inspect, select, update
 from sqlalchemy.engine import Connection
 
 from api.models.catalog import CatalogItem
@@ -10,10 +10,16 @@ from core.variant_key import item_variant_key
 
 BATCH_SIZE = 5000
 _T = CatalogItem.__table__
+_REQUIRED = frozenset(
+    {"id", "catalog_id", "title", "variation", "is_limited_edition", "custom_fields", "variant_key"}
+)
 
 
 def backfill_variant_keys(conn: Connection, batch_size: int = BATCH_SIZE) -> int:
     """Fill ``variant_key`` where NULL; returns the number of rows updated."""
+    present = {c["name"] for c in inspect(conn).get_columns(_T.name)}
+    if not _REQUIRED <= present:
+        return 0  # partially migrated legacy table: columns are added first, then re-run
     done = 0
     last_id = None
     while True:
