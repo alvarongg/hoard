@@ -142,7 +142,7 @@ def cv_item(it: dict, pid: str, label: str, kind: str, cfg: dict) -> dict:
         "regions": regions, "rarity_score": score, "rarity_tier": tier,
         "release_type": facts.get("Release Type"), "region_code": facts.get("Region Code"),
         "limited_edition": le, "release_dates": {d["country"]: d["date"] for d in it.get("release_dates", [])},
-        "release_year": y0, "manufacturer": it.get("brand"), "cv_facts": facts,
+        "release_year": y0, "manufacturer": it.get("brand"), "cv_facts": facts, "color": facts.get("Color"),
     }
     row = {
         "title": (it.get("name") or it["slug"])[:500], "subtitle": None,

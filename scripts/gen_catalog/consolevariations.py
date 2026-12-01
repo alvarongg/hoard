@@ -17,7 +17,7 @@ Cache layout (resumable, every step skips what is already on disk)::
     DIR/discover/brand-<brand>.json              platform slugs of the brand
     DIR/discover/platform-<slug>.json            collectible slugs of the platform
     DIR/items/<slug>.json                        parsed item page
-    DIR/images/<slug>/<n>.webp                   every photo of the item
+    DIR/images/<slug>/<n>.<ext>                   every photo of the item
     DIR/failed.json  DIR/crawl.log
 """
 
@@ -117,18 +117,30 @@ def parse_item(html: str, slug: str) -> dict:
         for li in re.findall(r"<li[^>]*>(.*?)</li>", rd.group(1), re.DOTALL):
             spans = [_txt(s) for s in re.findall(r"<span[^>]*>(.*?)</span>", li, re.DOTALL)]
             spans = [s for s in spans if s]
-            if len(spans) >= 3:  # flag emoji, country, date
-                dates.append({"country": spans[1], "date": spans[2]})
-            elif len(spans) == 2:
+            if spans and not any(ch.isalnum() for ch in spans[0]):  # leading flag emoji
+                spans = spans[1:]
+            if len(spans) >= 2:
                 dates.append({"country": spans[0], "date": spans[1]})
-    own = re.compile(r"https://consolevariations\.b-cdn\.net/" + re.escape(slug) + "/" + re.escape(slug)
-                     + r"-(\d+)\.webp(?!\?)")
-    imgs = {}
-    for m in own.finditer(html):
-        imgs[int(m.group(1))] = m.group(0)
-    first = prod.get("image")
-    if first and own.fullmatch(first):
-        imgs.setdefault(int(own.fullmatch(first).group(1)), first)
+            elif spans:
+                dates.append({"country": spans[0], "date": ""})
+    imgs: list[str] = []
+    gal = re.search(r"images:\s*(\[.*?\])\s*,\s*active", html, re.S)
+    if gal:  # Alpine gallery: every photo of the item, best first
+        try:
+            imgs = [g["url"] for g in json.loads(htmllib.unescape(gal.group(1))) if g.get("url")]
+        except ValueError:
+            imgs = []
+    if not imgs:  # older markup: numbered files on the item's own CDN folder, then the JSON-LD image
+        own = re.compile(r"https://consolevariations\.b-cdn\.net/" + re.escape(slug) + "/" + re.escape(slug)
+                         + r"-(\d+)\.webp(?!\?)")
+        found = {int(m.group(1)): m.group(0) for m in own.finditer(html)}
+        first = prod.get("image")
+        if first and own.fullmatch(first):
+            found.setdefault(int(own.fullmatch(first).group(1)), first)
+        imgs = [found[k] for k in sorted(found)]
+        if not imgs and prod.get("image"):
+            imgs = [prod["image"]]
+    imgs = list(dict.fromkeys(imgs))
     rs = props.get("Rarity Score")
     return {
         "slug": slug,
@@ -146,7 +158,7 @@ def parse_item(html: str, slug: str) -> dict:
         "facts": facts,
         "more_info": more,
         "release_dates": dates,
-        "images": [imgs[k] for k in sorted(imgs)],
+        "images": imgs,
     }
 
 
@@ -313,8 +325,9 @@ class Crawler:
     def download_images(self, slug: str, urls: list[str]) -> None:
         d = self.cache / "images" / slug
         for n, url in enumerate(urls, 1):
-            target = d / f"{n}.webp"
-            if target.is_file() and target.stat().st_size:
+            ext = re.search(r"\.(webp|jpe?g|png|gif)(?:\?|$)", url, re.I)
+            target = d / f"{n}.{ext.group(1).lower() if ext else 'webp'}"
+            if any(d.glob(f"{n}.*")):
                 continue
             status, body = self.fetch(url, image=True)
             if status == 200 and body:
@@ -351,7 +364,7 @@ def status(cache: Path) -> dict:
         disc |= set(json.loads(p.read_text())["items"])
     done = {p.stem for p in (cache / "items").glob("*.json")}
     failed = json.loads((cache / "failed.json").read_text()) if (cache / "failed.json").is_file() else {}
-    photos = sum(1 for _ in (cache / "images").glob("*/*.webp"))
+    photos = sum(1 for _ in (cache / "images").glob("*/*.*"))
     brands = {p.stem[6:] for p in (cache / "discover").glob("brand-*.json")}
     plats_total = sum(len(json.loads((cache / "discover" / f"brand-{b}.json").read_text())["platforms"])
                       for b in brands)

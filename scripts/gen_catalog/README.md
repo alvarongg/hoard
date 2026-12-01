@@ -94,10 +94,33 @@ Fuentes, por prioridad de ítem:
 3. **Imágenes**: solo Wikimedia Commons (licencias libres; licencia y autor en `images[].source`).
    Una imagen se asocia si el título del archivo contiene el n.º de modelo (o el nombre del modelo y el
    color) y no es logo/mando/captura/etc. (`title_matches`). Los ítems pueden quedar sin imagen.
-4. **consolevariations.com**: no se hace scraping. Borrador de solicitud en
-   `hoard-specs/consolevariations-request.md`. `merge_items` + `item_key` (`model_number`+`region`+`color`)
-   permiten fusionar luego un export autorizado; filas con otro `source` suman variantes nuevas.
+4. **consolevariations.com** (fuente primaria, ver abajo). Autorización del sitio comunicada por el usuario
+   el 2026-11-30; atribución y link a la ficha en cada ítem. El borrador de solicitud se conserva en
+   `hoard-specs/consolevariations-request.md` solo como registro.
 
 `schema_version` se emite como `"1.0"` hasta que `CatalogImportService.SUPPORTED_VERSIONS` acepte `"2.0"`
 (`hardware.SCHEMA_VERSION`). Los campos v2 (`release_year`, `images`, `kind`, `components`) ya van incluidos
 y el importador actual los ignora.
+
+### consolevariations.com (`consolevariations.py`, `consolevariations_build.py`)
+
+Autorización del sitio comunicada por el usuario el 2026-11-30; atribución y link a la ficha en cada ítem
+(`custom_fields.source_url`, `custom_fields.attribution`). `robots.txt`: `Crawl-delay: 10` y bots de IA
+bloqueados por nombre, por eso el crawler usa solo el UA `hoard-catalog-generator/1.0`, espera ≥ 10 s entre
+páginas HTML (≤ 1 req/s al CDN), hace backoff en 429/5xx y se detiene (exit 3) tras 3 × 403/captcha sin
+intentar evadirlo.
+
+```bash
+python3 -m scripts.gen_catalog.consolevariations crawl  --cache DIR [--brands nintendo,sega,sony,neo-geo]
+python3 -m scripts.gen_catalog.consolevariations status --cache DIR
+python3 -m scripts.gen_catalog.consolevariations build  --cache DIR      # sin red; reescribe hw-*/acc-*
+```
+
+El crawl tarda decenas de horas: correrlo desacoplado (contenedor en Unraid). Es reanudable: salta lo que
+ya está en `DIR/items/` salvo que el `lastmod` del sitemap sea más nuevo. Las fotos se guardan en
+`DIR/images/<slug>/<n>.webp` como respaldo; los catálogos conservan las URLs originales del CDN (la app las
+espeja). `build` mapea la plataforma (breadcrumb) a los ids del contrato (las desconocidas se omiten y se
+informan), consolas → `hw-<id>`, mandos/accesorios → `acc-<id>`; prototipos, devkits y kioscos se omiten.
+CV es la fuente primaria; las filas curadas/Wikipedia que casan (modelo + color/edición + región) lo enriquecen,
+las que no casan se conservan con `custom_fields.unverified = true` si ningún artículo de Wikipedia las
+confirma, y las ambiguas llevan `custom_fields.possible_duplicate_of`.

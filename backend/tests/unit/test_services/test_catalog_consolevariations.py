@@ -38,6 +38,17 @@ def test_parse_item_only_own_photos_in_order() -> None:
     assert all("/Partners/" not in u and "clear-pikachu" not in u for u in imgs)
 
 
+def test_parse_item_gallery_from_alpine_xdata_and_no_date() -> None:
+    ld = ('<script type="application/ld+json">{"@graph":[{"@type":"Product","name":"N","url":"u",'
+          '"image":"https://cdn.consolevariations.com/1/a.jpg","brand":{"name":"Nintendo"}}]}</script>')
+    gallery = ("<div x-data='{ images: [{\"url\":\"https://cdn.consolevariations.com/1/a.jpg\",\"alt\":\"A\"},"
+               "{\"url\":\"https://cdn.consolevariations.com/2/b.webp\",\"alt\":\"B\"}], active: 0, x: 1}'>")
+    dates = ('<h2> Release Dates</h2><ul><li><span>\U0001F1EF\U0001F1F5</span><span>Japan</span></li></ul>')
+    it = cv.parse_item(f"<html><head>{ld}</head><body>{gallery}{dates}</body></html>", "s")
+    assert it["images"] == ["https://cdn.consolevariations.com/1/a.jpg", "https://cdn.consolevariations.com/2/b.webp"]
+    assert it["release_dates"] == [{"country": "Japan", "date": ""}]
+
+
 def test_parse_item_without_product_raises() -> None:
     with pytest.raises(ValueError):
         cv.parse_item("<html><body>nothing</body></html>", "x")
