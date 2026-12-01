@@ -1,4 +1,5 @@
 // Service worker: dueño único del token, del ciclo periódico y del alta guiada.
+import { createCapture } from "./capture";
 import { defaultClient, describeApiError } from "./client";
 import { defaultExternalDeps, handleExternal } from "./external";
 import { loadLog, pushLog } from "./readLog";
@@ -33,6 +34,7 @@ export interface Diagnosis {
 }
 
 const client = defaultClient();
+const capture = createCapture({ fetchFn: (...a) => fetch(...a), fetchInPage: async () => ({ ok: false, error: "n/a" }), client });
 const version = chrome.runtime.getManifest().version;
 let running = false;
 let runningSince = 0;
@@ -246,6 +248,11 @@ async function handleInternal(msg: InternalMessage): Promise<unknown> {
 
 chrome.runtime.onMessage.addListener((msg: InternalMessage, sender, sendResponse) => {
   if (sender.id !== chrome.runtime.id || !msg || typeof msg.type !== "string") return false;
+  const captured = capture.handle(msg, sender.tab?.id ?? null);
+  if (captured) {
+    captured.then(sendResponse, (e) => sendResponse({ ok: false, error: String(e) }));
+    return true;
+  }
   handleInternal(msg).then(sendResponse, (e) => sendResponse({ ok: false, error: String(e) }));
   return true;
 });
@@ -257,6 +264,7 @@ chrome.runtime.onMessageExternal.addListener((msg, sender, sendResponse) => {
   return true;
 });
 
+capture.registerMenu();
 chrome.alarms.onAlarm.addListener((alarm) => {
   if (alarm.name === ALARM_NAME) void cycle();
 });

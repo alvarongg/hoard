@@ -72,6 +72,17 @@ async function openPicker(): Promise<void> {
   await run();
 }
 
+/** Abre el panel de captura de imágenes en la pestaña activa (pide el permiso de sitios una vez). */
+async function startCapture(): Promise<void> {
+  const tab = await activeTab();
+  if (!tab?.id || !tab.url || !/^https?:/.test(tab.url)) return say("Abrí una página http(s) para capturar imágenes.", true);
+  const origins = ["https://*/*", "http://*/*"];
+  if (!(await chrome.permissions.contains({ origins }))) await chrome.permissions.request({ origins }).catch(() => false);
+  const r = await send<{ ok: boolean; error?: string }>({ type: "beginCapture", tabId: tab.id });
+  if (!r.ok) return say(r.error ?? "No se pudo abrir el panel.", true);
+  window.close();
+}
+
 function select(id: string, options: [string | number, string][]): HTMLSelectElement {
   const s = document.createElement("select");
   s.id = id;
@@ -244,6 +255,7 @@ async function renderAll(): Promise<void> {
 }
 
 $("watch").addEventListener("click", () => void openPicker());
+$("capture").addEventListener("click", () => void startCapture());
 $("options").addEventListener("click", () => void chrome.runtime.openOptionsPage());
 $("check").addEventListener("click", async () => {
   say("Revisando…");

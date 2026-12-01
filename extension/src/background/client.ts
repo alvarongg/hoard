@@ -2,6 +2,9 @@
 import { getSettings, normalizeBackend } from "@/shared/settings";
 import type {
   ApiErrorKind,
+  CollectionOption,
+  ImageMeta,
+  ImageTarget,
   ApiResult,
   ObservationBody,
   PingResponse,
@@ -63,6 +66,25 @@ export class HoardClient {
 
   wishlist(q: string): Promise<ApiResult<WishlistOption[]>> {
     return this.request(`/extension/wishlist?q=${encodeURIComponent(q)}`);
+  }
+
+  imageTargets(q: string, collectionId: string): Promise<ApiResult<ImageTarget[]>> {
+    const params = new URLSearchParams({ q });
+    if (collectionId) params.set("collection_id", collectionId);
+    return this.request(`/extension/image-targets?${params}`);
+  }
+
+  imageCollections(): Promise<ApiResult<CollectionOption[]>> {
+    return this.request("/extension/image-collections");
+  }
+
+  /** Sube los bytes de una imagen al catálogo del ítem de wishlist (queda sin clasificar). */
+  uploadImage(itemId: string, blob: Blob, fileName: string, meta: ImageMeta): Promise<ApiResult<unknown>> {
+    const form = new FormData();
+    form.append("file", blob, fileName);
+    if (meta.originUrl) form.append("origin_url", meta.originUrl);
+    if (meta.pageUrl) form.append("page_url", meta.pageUrl);
+    return this.request(`/extension/wishlist/${encodeURIComponent(itemId)}/images`, { method: "POST", body: form });
   }
 
   watches(): Promise<ApiResult<Watch[]>> {

@@ -1,6 +1,6 @@
 {
   "name": "hoard-pricewatch-extension",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "HOARD Price Watch: extensión MV3 que vigila precios y stock de ítems de la wishlist de HOARD usando tu navegador y tus sesiones.",
   "private": true,
   "type": "module",
