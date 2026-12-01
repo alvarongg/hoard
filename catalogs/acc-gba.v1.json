@@ -1,0 +1,284 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo Game Boy Advance: variantes, regiones y ediciones",
+    "id": "acc-gba",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo Game Boy Advance (accesorios)",
+    "platform": "Nintendo Game Boy Advance",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-gba",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Game Boy Advance"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/17281/gameboy-advance-battery-pack-charger-set-front-1621978740-66.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Grey, Orange, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black, Grey, Orange, White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "game-boy-advance-battery-pack-charger-set",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance",
+        "rarity_score": 56,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "21 March 2001"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 2001,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-battery-pack-charger-set",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17281/gameboy-advance-battery-pack-charger-set-front-1621978740-66.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/32796/scan-of-nintendo-dream-giveaway-for-the-battery-pack2024-05-01-022536.png"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21504/gameboy-advance-battery-pack-charger-set-1653858336-51.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21505/gameboy-advance-battery-pack-charger-set-1653858337-36.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21506/gameboy-advance-battery-pack-charger-set-1653858345-35.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21507/gameboy-advance-battery-pack-charger-set-1653858347-28.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "JP",
+      "related_items_group": "19df6c6f-c958-5c8e-a6eb-c91f559b6cd7",
+      "release_date": "2001-03-21",
+      "release_year": 2001,
+      "subtitle": null,
+      "title": "Game Boy Advance Battery Pack Charger Set",
+      "variation": "Battery Pack Charger Set",
+      "variation_details": "Rareza: Uncommon — 56/100. Game Boy Advance Battery Pack Charger Set for the Game Boy Advance by Nintendo. Uncommon collectible (rarity score: 56/100). First released in 2001. View rarity info, release dates, and where to buy. Nintendo Gameboy Advance Battery Pack Charger Set made for sale in Japan only Originally sold for ¥3,500"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/22365/game-boy-advance-sp-wall-charger-1657577048-37.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "More than 1 million",
+          "Color": "Grey",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "game-boy-advance-sp-charger",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 20,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "28 March 2003",
+          "Japan": "14 February 2003",
+          "North America": "23 March 2003"
+        },
+        "release_type": "Official",
+        "release_year": 2003,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-charger"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-charger",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22365/game-boy-advance-sp-wall-charger-1657577048-37.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22366/game-boy-advance-sp-wall-charger-1657577048-48.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22367/game-boy-advance-sp-wall-charger-1657577053-66.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP/PAL",
+      "related_items_group": "08c3e9a8-1dc1-5600-8335-4efaf2fe308b",
+      "release_date": "2003-02-14",
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP Charger",
+      "variation": "Charger",
+      "variation_details": "Rareza: Common — 20/100. Game Boy Advance SP Charger for the Game Boy Advance SP by Nintendo. Common collectible (rarity score: 20/100). First released in 2003. View rarity info, release dates, and where to buy. Official charger for the GBA SP Made by Nintendo Shipped with GBA SP units Used a proprietary port"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/17373/gameboy-micro-speaker-grip-front-1623186120-100.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red, Silver",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Red, Silver",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "game-boy-micro-speaker-grip",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Micro",
+        "rarity_score": 73,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": "2005"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 2005,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-micro-speaker-grip",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17373/gameboy-micro-speaker-grip-front-1623186120-100.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/28073/game-boy-micro-speaker-grip2023-07-11-213915.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/28074/game-boy-micro-speaker-grip2023-07-11-213915.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17403/gameboy-micro-speaker-grip-1623636260-16.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19961/gameboy-micro-speaker-grip-1644558352-8.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19962/gameboy-micro-speaker-grip-1644558352-31.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "JP",
+      "related_items_group": "6d6a9892-aa3b-5869-862b-90107f4e184f",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Green House Game Boy Micro Speaker Grip",
+      "variation": "Green House Speaker Grip",
+      "variation_details": "Rareza: Rare — 73/100. Green House Game Boy Micro Speaker Grip for the Game Boy Micro by Nintendo. Rare collectible (rarity score: 73/100). First released in 2005. View rarity info, release dates, and where to buy. Gameboy Micro speaker grip made by Green House"
+    }
+  ],
+  "schema_version": "1.0"
+}

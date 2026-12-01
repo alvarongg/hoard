@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Sega",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Sega SG-1000 (hardware)",
     "platform": "Sega SG-1000",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-sg1000",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "SG-1000"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -109,7 +110,8 @@
         ],
         "release_year": 1983,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/SG-1000"
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sg1000:othellomultivision-jp",
@@ -180,7 +182,8 @@
         ],
         "release_year": 1983,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/SG-1000"
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sg1000:sc3000h-sc3000h-jp",
@@ -242,6 +245,67 @@
     },
     {
       "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/26533/fLt8fZFIgVeUy839lNZUtVnIVkZ1cs-metaSU1HXzEwMTUuanBlZw==-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White, Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White, Black",
+          "Is Bundle": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dina-2-in-1",
+        "limited_edition": "Yes",
+        "manufacturer": "Sega",
+        "platform": "SG-1000 / Mark III",
+        "rarity_score": 72,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": "1986"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1986,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dina-2-in-1"
+      },
+      "developer": null,
+      "external_id": "cv:dina-2-in-1",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/26533/fLt8fZFIgVeUy839lNZUtVnIVkZ1cs-metaSU1HXzEwMTUuanBlZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/26534/DQtITGZUA3jnymEUuiV3hYJmydNmJh-metaSU1HXzEwMTYuanBlZw==-.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "NA",
+      "related_items_group": "e831ddc5-304b-5e75-9972-d5997f1218b2",
+      "release_date": null,
+      "release_year": 1986,
+      "subtitle": null,
+      "title": "Bit Corporation SG-1000 console",
+      "variation": "Bit Corporation SG-1000",
+      "variation_details": "Rareza: Rare — 72/100. Bit Corporation SG-1000 console for the Sega SG X000 by Sega. Rare collectible (rarity score: 72/100). First released in 1986. View rarity info, release dates, and where to buy. Can play SG-X000 and Colecovision games. Released by Bit Corporation Only available through mail order"
+    },
+    {
+      "brand": "Sega",
       "cover_image_url": null,
       "custom_fields": {
         "color": "White/Red",
@@ -253,7 +317,8 @@
         ],
         "release_year": 1984,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/SG-1000"
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sg1000:sg1000ii-sg1000ii-jp-whitered",
@@ -281,7 +346,8 @@
         ],
         "release_year": 1985,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/SG-1000"
+        "source_url": "https://en.wikipedia.org/wiki/SG-1000",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sg1000:sg1000markiii-jp",

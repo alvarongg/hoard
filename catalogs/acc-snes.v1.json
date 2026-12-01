@@ -1,0 +1,594 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Super Nintendo / Super Famicom: variantes, regiones y ediciones",
+    "id": "acc-snes",
+    "kind": "accessory",
+    "media": null,
+    "name": "Super Nintendo / Super Famicom (accesorios)",
+    "platform": "Super Nintendo / Super Famicom",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-snes",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "SNES"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "8-bitdo-snes-mini-classic-purple-wireless-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "10 December 2017",
+          "🇨🇦": "Canada",
+          "🇺🇸": "United States"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 2017,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/8-bitdo-snes-mini-classic-purple-wireless-controller"
+      },
+      "developer": null,
+      "external_id": "cv:8-bitdo-snes-mini-classic-purple-wireless-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": "2017-12-10",
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "8 Bitdo  SNES Mini Classic Purple Wireless Controller",
+      "variation": "8 Bitdo Mini Classic Purple Wireless Controller",
+      "variation_details": "Rareza: Uncommon — 49/100. 8 Bitdo  SNES Mini Classic Purple Wireless Controller for the SNES by Nintendo. Uncommon collectible (rarity score: 49/100). First released in 2017. View rarity info, release dates, and where to buy. A wireless controller for the SNES Classic Edition. It is differed from its SFC Classic Edition by its purple buttons and the X and Y buttons being concave versus the convex X and Y buttons on the SFC version. It includes a wireless receiver compatible with Wii Remotes and the SNES, SFC and NES Classic Editions."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "8-bitdo-snes-mini-classic-wireless-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 59,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "10 December 2017",
+          "🇨🇦": "Canada",
+          "🇺🇸": "United States"
+        },
+        "release_type": "Licensed",
+        "release_year": 2017,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/8-bitdo-snes-mini-classic-wireless-controller"
+      },
+      "developer": null,
+      "external_id": "cv:8-bitdo-snes-mini-classic-wireless-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": "2017-12-10",
+      "release_year": 2017,
+      "subtitle": null,
+      "title": "8 Bitdo  SNES Mini Classic Wireless Controller",
+      "variation": "8 Bitdo Mini Classic Wireless Controller",
+      "variation_details": "Rareza: Uncommon — 59/100. 8 Bitdo  SNES Mini Classic Wireless Controller for the SNES by Nintendo. Uncommon collectible (rarity score: 59/100). First released in 2017. View rarity info, release dates, and where to buy. A wireless controller for the SFC Classic Edition. It is differed from its SNES Classic Edition counterpart by its red, yellow, blue, and green buttons and the X and Y buttons being convex versus the concave X and Y buttons on the SNES version. It includes a wireless receiver compatible with Wii Remotes and the SNES, SFC and NES Classic Editions."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unknown"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-snes-stick-super-l5-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 55,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-U/C",
+        "release_type": "Unknown",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-snes-stick-super-l5-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-snes-stick-super-l5-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "ASCII SNES Stick Super L5 Controller",
+      "variation": "ASCII Stick Super L5 Controller",
+      "variation_details": "Rareza: Uncommon — 55/100. ASCII SNES Stick Super L5 Controller for the SNES by Nintendo. Uncommon collectible (rarity score: 55/100). View rarity info, release dates, and where to buy. Designed for use with 1 hand"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "NTSC-J",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-super-famicom-fighter-stick",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 55,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-J",
+        "release_dates": {
+          "🇯🇵": "Japan"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-super-famicom-fighter-stick"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-super-famicom-fighter-stick",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "ASCII Super Famicom Fighter Stick",
+      "variation": "ASCII Super Famicom Fighter Stick",
+      "variation_details": "Rareza: Uncommon — 55/100. ASCII Super Famicom Fighter Stick for the SNES by Nintendo. Uncommon collectible (rarity score: 55/100). View rarity info, release dates, and where to buy. Arcade ASCII Fighter Stick from SNES and FAMICOM"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/acclaim-snes-dual-turbo-wireless-remote-system-controller/acclaim-snes-dual-turbo-wireless-remote-system-controller-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Is Bundle": "Yes",
+          "Limited Edition": "No",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "acclaim-snes-dual-turbo-wireless-remote-system-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 51,
+        "rarity_tier": "Uncommon",
+        "release_dates": {
+          "North America": "1993"
+        },
+        "release_type": "Licensed",
+        "release_year": 1993,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/acclaim-snes-dual-turbo-wireless-remote-system-controller"
+      },
+      "developer": null,
+      "external_id": "cv:acclaim-snes-dual-turbo-wireless-remote-system-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/acclaim-snes-dual-turbo-wireless-remote-system-controller/acclaim-snes-dual-turbo-wireless-remote-system-controller-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/acclaim-snes-dual-turbo-wireless-remote-system-controller/acclaim-snes-dual-turbo-wireless-remote-system-controller-2.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Acclaim SNES Dual Turbo Wireless Remote System Controller",
+      "variation": "Acclaim Dual Turbo Wireless Remote System Controller",
+      "variation_details": "Rareza: Uncommon — 51/100. Acclaim SNES Dual Turbo Wireless Remote System Controller for the SNES by Nintendo. Uncommon collectible (rarity score: 51/100). First released in 1993. View rarity info, release dates, and where to buy. Made by Acclaim Wireless controller via Infra red has turbo buttons"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "asciipad-snes-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 32,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/asciipad-snes-controller"
+      },
+      "developer": null,
+      "external_id": "cv:asciipad-snes-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "AsciiPad SNES Controller",
+      "variation": "AsciiPad Controller",
+      "variation_details": "Rareza: Common — 32/100. AsciiPad SNES Controller for the SNES by Nintendo. Common collectible (rarity score: 32/100). View rarity info, release dates, and where to buy. Created by Ascii Has turbo switches for every button known as the \" AsciiPad\""
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "asciiware-snes-super-advantage-controller-eu",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "🌍": "Europe"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/asciiware-snes-super-advantage-controller-eu"
+      },
+      "developer": null,
+      "external_id": "cv:asciiware-snes-super-advantage-controller-eu",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Asciiware SNES Super Advantage Controller [EU]",
+      "variation": "Asciiware Super Advantage Controller",
+      "variation_details": "Rareza: Uncommon — 49/100. Asciiware SNES Super Advantage Controller [EU] for the SNES by Nintendo. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy. The SNES Super Advantage is an arcade stick similar to the NES Advantage. It was made by Asciiware. It was made to simulate an arcade joystick. The Super Advantage has a slow button, an eight direction joystick, the turbo sliders, and speed sliders. Unlike the NES Advantage, the Super Advantage uses sliders instead of knobs, and also has new speed sliders, to speed up the turbo sliders."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "asciiware-snes-super-advantage-controller-us",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 53,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "🇺🇸": "United States"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/asciiware-snes-super-advantage-controller-us"
+      },
+      "developer": null,
+      "external_id": "cv:asciiware-snes-super-advantage-controller-us",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Asciiware SNES Super Advantage Controller [US]",
+      "variation": "Asciiware Super Advantage Controller",
+      "variation_details": "Rareza: Uncommon — 53/100. Asciiware SNES Super Advantage Controller [US] for the SNES by Nintendo. Uncommon collectible (rarity score: 53/100). View rarity info, release dates, and where to buy. The SNES Super Advantage is an arcade stick similar to the NES Advantage. It was made by Asciiware. It was made to simulate an arcade joystick. The Super Advantage has a slow button, an eight direction joystick, the turbo sliders, and speed sliders. Unlike the NES Advantage, the Super Advantage uses sliders instead of knobs, and also has new speed sliders, to speed up the turbo sliders."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/21864/snes-speed-pad-kor-1655512354-57.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "dahoon-electronics-snes-speed-pad-kor",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 69,
+        "rarity_tier": "Rare",
+        "region_code": "NTSC-J",
+        "regions": [
+          "KR"
+        ],
+        "release_dates": {
+          "South Korea": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dahoon-electronics-snes-speed-pad-kor"
+      },
+      "developer": null,
+      "external_id": "cv:dahoon-electronics-snes-speed-pad-kor",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21864/snes-speed-pad-kor-1655512354-57.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21865/snes-speed-pad-kor-1655512354-30.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21866/snes-speed-pad-kor-1655512359-37.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21867/snes-speed-pad-kor-1655512359-84.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21868/snes-speed-pad-kor-1655512363-39.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "KR",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dahoon Electronics SNES Speed Pad [KOR]",
+      "variation": "Dahoon Electronics Speed Pad",
+      "variation_details": "Rareza: Rare — 69/100. Dahoon Electronics SNES Speed Pad [KOR] for the SNES by Nintendo. Rare collectible (rarity score: 69/100). View rarity info, release dates, and where to buy. SNES Speed Pad made, and sold only in Korea Made by Dahoon Electronics"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/17030/four-more-multiplayer-adapter-front-1620200558-62.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Grey",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "doc-s-hi-tech-snes-four-more-multiplayer-adapter",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "SNES / Super Famicom",
+        "rarity_score": 62,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_dates": {
+          "Canada": "",
+          "Europe": "",
+          "Germany": "",
+          "United States": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/doc-s-hi-tech-snes-four-more-multiplayer-adapter"
+      },
+      "developer": null,
+      "external_id": "cv:doc-s-hi-tech-snes-four-more-multiplayer-adapter",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17030/four-more-multiplayer-adapter-front-1620200558-62.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17031/four-more-multiplayer-adapter-back-1620200558-99.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17032/four-more-multiplayer-adapter-side-1620200563-68.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17033/four-more-multiplayer-adapter-detail-1620200564-41.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "NA/PAL",
+      "related_items_group": "0aa09b61-523d-59a7-baa3-dfe85359dd9b",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Doc's Hi Tech SNES Four & More Multiplayer Adapter",
+      "variation": "Doc's Hi Tech Four & More Multiplayer Adapter",
+      "variation_details": "Rareza: Rare — 62/100. Doc's Hi Tech SNES Four & More Multiplayer Adapter for the SNES by Nintendo. Rare collectible (rarity score: 62/100). View rarity info, release dates, and where to buy. Up to 5 player multiplayer adapter. Made by \"Doc's Hi Tech\" from Canada, published by \"Vidis Electronic Vertrieb\" in Europe / Germany. No. 4356, Art Nr. 100.4070"
+    }
+  ],
+  "schema_version": "1.0"
+}

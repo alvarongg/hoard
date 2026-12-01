@@ -112,7 +112,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-jp-white-basicset8gb",
@@ -143,7 +144,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-na-white-basicset8gb",
@@ -174,7 +176,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-pal-white-basicset8gb",
@@ -205,7 +208,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-jp-black-deluxeset32gb",
@@ -236,7 +240,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-na-black-deluxeset32gb",
@@ -267,7 +272,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-pal-black-deluxeset32gb",
@@ -299,7 +305,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-thelegendofzeldathewindwakerhdlimitededition",
@@ -331,7 +338,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-mariokart8deluxeset",
@@ -363,7 +371,8 @@
         ],
         "release_year": 2015,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-splatoonset",
@@ -395,7 +404,8 @@
         ],
         "release_year": 2015,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Wii_U"
+        "source_url": "https://en.wikipedia.org/wiki/Wii_U",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-supermariomakerpremiumpack",

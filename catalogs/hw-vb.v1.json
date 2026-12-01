@@ -111,7 +111,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vb:virtualboy-vue001-jp-redblack",
@@ -141,7 +142,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+        "source_url": "https://en.wikipedia.org/wiki/Virtual_Boy",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vb:virtualboy-vue001-na-redblack",

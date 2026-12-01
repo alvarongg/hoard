@@ -109,7 +109,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeoaes-na",
@@ -148,7 +149,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeoaes-pal",
@@ -188,7 +190,8 @@
         ],
         "release_year": 1990,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeoaes-jp-rental",
@@ -228,7 +231,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeoaes-jp-retail",
@@ -268,7 +272,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeocd-jp-frontloading",
@@ -308,7 +313,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeocd-na-frontloading",
@@ -348,7 +354,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeocd-jp-toploadingcdt",
@@ -387,7 +394,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeocdz-jp",
@@ -426,7 +434,8 @@
         ],
         "release_year": 2018,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeomini-jp",
@@ -466,7 +475,8 @@
         ],
         "release_year": 2018,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:neogeo:neogeomini-world-international",

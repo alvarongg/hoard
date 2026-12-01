@@ -109,7 +109,8 @@
         ],
         "release_year": 1987,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystem-jp",
@@ -149,7 +150,8 @@
         ],
         "release_year": 1987,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystem-pal-blackred",
@@ -179,7 +181,8 @@
         ],
         "release_year": 1986,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystem-mk2000-na-blackred",
@@ -208,7 +211,8 @@
         ],
         "release_year": 1990,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystemii-pal-black",
@@ -247,7 +251,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystemiii-br",
@@ -275,7 +280,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:mastersystemiiicompact-br",
@@ -304,7 +310,8 @@
         ],
         "release_year": 1985,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Master_System"
+        "source_url": "https://en.wikipedia.org/wiki/Master_System",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:sms:segamarkiii-jp-whiteblack",

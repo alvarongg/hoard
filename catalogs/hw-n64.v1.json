@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Nintendo",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Nintendo 64 / 64DD (hardware)",
     "platform": "Nintendo 64 / 64DD",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-n64",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo 64"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -110,7 +111,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:64dd-nud001-jp",
@@ -140,6 +142,192 @@
     },
     {
       "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7675/foxdata-chrome-n64-console-detail-1584768427-58.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Chrome",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "Chrome",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "foxdata-nintendo-64-chrome-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 72,
+        "rarity_tier": "Rare",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": "May 1997"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1997,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-console"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-chrome-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/7675/foxdata-chrome-n64-console-detail-1584768427-58.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/31457/foxdata-nintendo-64-chrome-console2024-02-27-030421.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/31458/foxdata-nintendo-64-chrome-console2024-02-27-030829.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Chrome Console",
+      "variation": "Foxdata 64 Chrome",
+      "variation_details": "Rareza: Rare — 72/100. Foxdata Nintendo 64 Chrome Console for the Nintendo 64 by Nintendo. Rare collectible (rarity score: 72/100). First released in 1997. View rarity info, release dates, and where to buy. Chrome colored n64 console There was various magazines where you could submit your n64 to get painted this color A few sweepstakes happened to win one as well Made by Foxdata"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/7756/foxdata-custom-n64-console-mahogany-1585075156-58.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Brown",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Color": "Brown",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "foxdata-nintendo-64-mahogany-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-mahogany-console"
+      },
+      "developer": null,
+      "external_id": "cv:foxdata-nintendo-64-mahogany-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/7756/foxdata-custom-n64-console-mahogany-1585075156-58.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/31455/foxdata-nintendo-64-mahogany-console-front-view2024-02-27-023208.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/7757/foxdata-custom-n64-console-mahogany-back-1585075156-93.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "PAL",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Foxdata Nintendo 64 Mahogany Console",
+      "variation": "Foxdata 64 Mahogany",
+      "variation_details": "Rareza: Legendary — 100/100. Foxdata Nintendo 64 Mahogany Console for the Nintendo 64 by Nintendo. Legendary collectible (rarity score: 100/100). View rarity info, release dates, and where to buy. N64 Console was made by Foxdata Not released in stores Original article can be found here"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/devil-karstadt-console/devil-karstadt-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Limited Edition": "Sweepstake",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "devil-karstadt-console",
+        "limited_edition": "Sweepstake",
+        "manufacturer": "Nintendo",
+        "platform": "Nintendo 64",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Germany": "1997"
+        },
+        "release_type": "Unlicensed",
+        "release_year": 1997,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/devil-karstadt-console"
+      },
+      "developer": null,
+      "external_id": "cv:devil-karstadt-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/devil-karstadt-console/devil-karstadt-console-1.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "PAL",
+      "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
+      "release_date": null,
+      "release_year": 1997,
+      "subtitle": null,
+      "title": "Nintendo 64 Devil Karstadt Console",
+      "variation": "64 Devil Karstadt",
+      "variation_details": "Rareza: Legendary — 100/100. Nintendo 64 Devil Karstadt Console for the Nintendo 64 by Nintendo. Legendary collectible (rarity score: 100/100). First released in 1997. View rarity info, release dates, and where to buy. Karstadt was Nintendo’s flagship store in Hamburg Germany This airbrush variant was made for the Devil store in their mall for Christmas 1997"
+    },
+    {
+      "brand": "Nintendo",
       "cover_image_url": null,
       "custom_fields": {
         "color": "Blue/Yellow",
@@ -152,7 +340,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-blueyellow-pikachuedition",
@@ -183,7 +372,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-clearblue-clearblue",
@@ -220,7 +410,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-fireorange-funtasticseries",
@@ -251,7 +442,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-grapepurple-funtasticseries",
@@ -281,7 +473,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-br-gray",
@@ -311,7 +504,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-gray",
@@ -341,7 +535,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-gray",
@@ -371,7 +566,8 @@
         ],
         "release_year": 1997,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-pal-gray",
@@ -402,7 +598,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-iceblue-funtasticseries",
@@ -433,7 +630,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-junglegreen-funtasticseries",
@@ -470,7 +668,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-orange-daieihawks",
@@ -501,7 +700,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-smokeblack-funtasticseries",
@@ -532,7 +732,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_64",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-watermelonred-funtasticseries",

@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Sony",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Sony PlayStation Vita (hardware)",
     "platform": "Sony PlayStation Vita",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-vita",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PS Vita"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -143,7 +144,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationtv-vte1001-na-black",
@@ -173,7 +175,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationtv-vte1016-pal-black",
@@ -237,7 +240,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvita-pch1001-na-black-wifi",
@@ -268,7 +272,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvita-pch1004-pal-black-wifi",
@@ -299,7 +304,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvita-pch1100-jp-black-wifi3g",
@@ -330,7 +336,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvita-pch1101-na-black-wifi3g",
@@ -361,7 +368,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvita-pch1104-pal-black-wifi3g",
@@ -377,6 +385,53 @@
       "title": "PlayStation Vita PCH-1104 Black Wi-Fi + 3G (PAL)",
       "variation": "Black Wi-Fi + 3G",
       "variation_details": null
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Exact": "100",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "NTSC-J",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "aape",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Sony",
+        "platform": "PlayStation Vita",
+        "rarity_score": 90,
+        "rarity_tier": "Epic",
+        "region_code": "NTSC-J",
+        "release_dates": {
+          "🇯🇵": "Japan"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/aape"
+      },
+      "developer": null,
+      "external_id": "cv:aape",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "production_run": 100,
+      "publisher": null,
+      "rarity": "Epic",
+      "region": null,
+      "related_items_group": "ab868d7c-93fa-5763-bf79-679451362075",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Sony PS Vita AAPE Console",
+      "variation": "PS Vita AAPE",
+      "variation_details": "Rareza: Epic — 90/100. Sony PS Vita AAPE Console for the Sony PlayStation Vita by Sony. Epic collectible (rarity score: 90/100). View rarity info, release dates, and where to buy. It comes with a Black PS Vita 2006 Console, Shirt, Collectible Box, and some Aape branded screen cleaners. \"The promotion of Sony’s PlayStation 4 next-generation console continues in 2013, this time fittingly pairing with BAPE‘s next-generation imprint: AAPE by A Bathing Ape. Here we find the two parties collaborating to celebrate the PS4 with a range of custom shirts, accessories, and even a limited-release PlayStation VITA – all released just in time for the holiday. The shirts pay homage to the PS4 through graphics that combine BAPE’s hallmark camouflage into shapes taken from the console controller. Alongside the apparel, 100 pieces of a limited-production PlayStation VITA will be made available. Look for this special capsule to release first in Hong Kong at the AAPE by A Bathing Ape Store in Causeway Bay on December 14, then on December 17 at the Sony Computer Entertainment Store.\""
     },
     {
       "brand": "Sony",
@@ -477,7 +532,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvitaslim-pch2001-na-black",
@@ -518,7 +574,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:vita:playstationvitaslim-pch2004-pal-black",

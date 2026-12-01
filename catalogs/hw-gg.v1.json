@@ -111,7 +111,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-na-black-majescogamegear",
@@ -141,7 +142,8 @@
         ],
         "release_year": 1990,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-jp-black",
@@ -171,7 +173,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-na-black",
@@ -201,7 +204,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-pal-black",
@@ -231,7 +235,8 @@
         ],
         "release_year": 1992,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-world-blue",
@@ -261,7 +266,8 @@
         ],
         "release_year": 1992,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-world-red",
@@ -291,7 +297,8 @@
         ],
         "release_year": 1992,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegear-hgg3210-world-yellow",
@@ -320,7 +327,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegearmicro-jp-black",
@@ -349,7 +357,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegearmicro-jp-blue",
@@ -378,7 +387,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegearmicro-jp-red",
@@ -407,7 +417,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Gear"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Gear",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gg:gamegearmicro-jp-yellow",

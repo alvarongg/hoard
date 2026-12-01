@@ -416,7 +416,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napaljp-bluepastel-animalcrossingnewhorizonsedition",
@@ -448,7 +449,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napal-gray-improvedbatterymodel",
@@ -480,7 +482,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napal-neonblueneonred-improvedbatterymodel",
@@ -510,7 +513,8 @@
         ],
         "release_year": 2021,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-blue",
@@ -546,7 +550,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-coral",
@@ -576,7 +581,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray",
@@ -613,7 +619,8 @@
         ],
         "release_year": 2022,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-dialgapalkiaedition",
@@ -650,7 +657,8 @@
         ],
         "release_year": 2020,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-isabellesalohaedition",
@@ -687,7 +695,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-zacianandzamazentaedition",
@@ -723,7 +732,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-turquoise",
@@ -764,7 +774,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-yellow",
@@ -794,7 +805,8 @@
         ],
         "release_year": 2024,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-mariorededition",
@@ -825,7 +837,8 @@
         ],
         "release_year": 2021,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-neonblueneonred-neonjoycon",
@@ -855,7 +868,8 @@
         ],
         "release_year": 2022,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-pokemonscarletvioletedition",
@@ -885,7 +899,8 @@
         ],
         "release_year": 2022,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-splatoon3edition",
@@ -915,7 +930,8 @@
         ],
         "release_year": 2023,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-thelegendofzeldatearsofthekingdomedition",
@@ -946,7 +962,8 @@
         ],
         "release_year": 2021,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-white-whitejoycon",

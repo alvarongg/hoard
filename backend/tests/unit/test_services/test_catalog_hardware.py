@@ -177,10 +177,10 @@ def test_committed_catalogs_are_consistent() -> None:
         assert len(ids) == len(set(ids)), cid
         for i in doc["items"]:
             assert len(i["title"]) <= 500 and len(i["region"] or "") <= 50 and len(i["variation"] or "") <= 200
-            assert i["custom_fields"].get("source") in ("curated", "wikipedia")
+            assert i["custom_fields"].get("source") in ("curated", "wikipedia", "consolevariations.com")
             if i["images"]:
                 assert i["cover_image_url"] == i["images"][0]["url"]
-                assert "Wikimedia Commons" in i["images"][0]["source"]
+                assert i["images"][0]["source"].startswith(("Wikimedia Commons", "consolevariations.com"))
 
 
 def test_curated_data_never_invents_model_numbers_shape() -> None:

@@ -112,7 +112,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-candypink",
@@ -143,7 +144,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-electricblue",
@@ -174,7 +176,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-napal-graphiteblack",
@@ -204,7 +207,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-jp-titanium",
@@ -234,7 +238,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-na-titanium",
@@ -264,7 +269,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendods-ntr001-pal-titanium",
@@ -294,7 +300,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-coralpink",
@@ -324,7 +331,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-metallicred",
@@ -354,7 +362,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-onyxblack",
@@ -384,7 +393,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodslite-usg001-world-polarwhite",
@@ -420,7 +430,8 @@
         ],
         "release_year": 2008,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-matteblack",
@@ -450,7 +461,8 @@
         ],
         "release_year": 2008,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-mattewhite",
@@ -480,7 +492,8 @@
         ],
         "release_year": 2008,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsi-twl001-world-metallicblue",
@@ -510,7 +523,8 @@
         ],
         "release_year": 2009,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-bronze",
@@ -551,7 +565,8 @@
         ],
         "release_year": 2009,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-burgundy",
@@ -581,7 +596,8 @@
         ],
         "release_year": 2009,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:nds:nintendodsixl-utl001-world-winered",

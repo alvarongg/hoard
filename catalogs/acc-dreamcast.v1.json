@@ -1,0 +1,153 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Sega",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Sega Dreamcast: variantes, regiones y ediciones",
+    "id": "acc-dreamcast",
+    "kind": "accessory",
+    "media": null,
+    "name": "Sega Dreamcast (accesorios)",
+    "platform": "Sega Dreamcast",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-dreamcast",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Dreamcast"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 500 - 1k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "ascii-sega-dreamcast-pad-ft-controller",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Dreamcast",
+        "rarity_score": 64,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ascii-sega-dreamcast-pad-ft-controller"
+      },
+      "developer": null,
+      "external_id": "cv:ascii-sega-dreamcast-pad-ft-controller",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": null,
+      "related_items_group": "6b6b7e36-c049-54c6-a251-8cc368c2f64c",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "ASCII Sega Dreamcast Pad FT Controller",
+      "variation": "ASCII Dreamcast Pad FT Controller",
+      "variation_details": "Rareza: Rare — 64/100. ASCII Sega Dreamcast Pad FT Controller for the Sega Dreamcast by Sega. Rare collectible (rarity score: 64/100). View rarity info, release dates, and where to buy. This is a licensed controller for the Sega Dreamcast, from ASCII Corporation. The \"FT\" stands for: fighting Type"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/21778/dreamcast-dream-blaster-other-1655057500-87.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Blue, Grey, Orange",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Blue, Grey, Orange",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "dreamcast-dream-blaster-lightgun",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Dreamcast",
+        "rarity_score": 38,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Ireland": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dreamcast-dream-blaster-lightgun"
+      },
+      "developer": null,
+      "external_id": "cv:dreamcast-dream-blaster-lightgun",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/21778/dreamcast-dream-blaster-other-1655057500-87.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "PAL",
+      "related_items_group": "6b6b7e36-c049-54c6-a251-8cc368c2f64c",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dreamcast Dream Blaster Lightgun",
+      "variation": "Dreamcast Dream Blaster Lightgun",
+      "variation_details": "Rareza: Common — 38/100. Dreamcast Dream Blaster Lightgun for the Sega Dreamcast by Sega. Common collectible (rarity score: 38/100). View rarity info, release dates, and where to buy. 🇮🇪 Ireland"
+    }
+  ],
+  "schema_version": "1.0"
+}

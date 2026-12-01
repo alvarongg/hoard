@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Sony",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Sony PlayStation 2 (hardware)",
     "platform": "Sony PlayStation 2",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-ps2",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation 2"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -110,7 +111,8 @@
         ],
         "release_year": 2003,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:psx-desr5000-jp",
@@ -150,7 +152,8 @@
         ],
         "release_year": 2003,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:psx-desr7000-jp",
@@ -177,6 +180,116 @@
       "title": "PSX DESR-7000 (JP)",
       "variation": null,
       "variation_details": "PS2 + DVD recorder (250 GB)"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://consolevariations.b-cdn.net/film-dvd-xxx-primal-pack/film-dvd-xxx-primal-pack-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Limited Edition": "Yes",
+          "Region Code": "PAL",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "film-dvd-xxx-primal-pack",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 60,
+        "rarity_tier": "Rare",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Italy": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/film-dvd-xxx-primal-pack"
+      },
+      "developer": null,
+      "external_id": "cv:film-dvd-xxx-primal-pack",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/film-dvd-xxx-primal-pack/film-dvd-xxx-primal-pack-1.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Film DVD xXx + Primal Pack",
+      "variation": "Film DVD xXx + Primal Pack",
+      "variation_details": "Rareza: Rare — 60/100. Film DVD xXx + Primal Pack for the Sony PlayStation 2 by Sony. Rare collectible (rarity score: 60/100). View rarity info, release dates, and where to buy. PS2 Bundled with xXx and Primal"
+    },
+    {
+      "brand": "Sony",
+      "cover_image_url": "https://cdn.consolevariations.com/29099/freak-series-playstation-2-samurai-vs-ninja-controllers-front-view2023-08-10-215813.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unknown"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "freak-series-samurai-vs-ninja-controllers-for-ps2",
+        "limited_edition": "Yes",
+        "manufacturer": "Sony",
+        "platform": "PlayStation 2",
+        "rarity_score": 48,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": ""
+        },
+        "release_type": "Unknown",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/freak-series-samurai-vs-ninja-controllers-for-ps2"
+      },
+      "developer": null,
+      "external_id": "cv:freak-series-samurai-vs-ninja-controllers-for-ps2",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29099/freak-series-playstation-2-samurai-vs-ninja-controllers-front-view2023-08-10-215813.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29098/freak-series-playstation-2-samurai-vs-ninja-controllers-back-view2023-08-10-215811.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Sony",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Freak Series PlayStation 2 Samurai vs Ninja Controllers",
+      "variation": "Freak Series PlayStation 2 Samurai vs Ninja Controllers",
+      "variation_details": "Rareza: Uncommon — 48/100. Freak Series PlayStation 2 Samurai vs Ninja Controllers for the Sony PlayStation 2 by Sony. Uncommon collectible (rarity score: 48/100). View rarity info, release dates, and where to buy. These controllers are part of Freak Series 2, which consists of Samurai (PS2), Ninja (PS2) and Dragon (XBOX)."
     },
     {
       "brand": "Sony",
@@ -287,7 +400,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph30001-na-black",
@@ -317,7 +431,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph30004-pal-black",
@@ -389,7 +504,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph39001-na-black",
@@ -419,7 +535,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph39004-pal-black",
@@ -449,7 +566,8 @@
         ],
         "release_year": 2003,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph50001-na-black",
@@ -479,7 +597,8 @@
         ],
         "release_year": 2003,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph50004-pal-black",
@@ -509,7 +628,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-black",
@@ -539,7 +659,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-ceramicwhite",
@@ -569,7 +690,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-satinsilver",
@@ -599,7 +721,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70001-na-black",
@@ -629,7 +752,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_2_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70004-pal-black",

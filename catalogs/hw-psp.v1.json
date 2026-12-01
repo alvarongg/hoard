@@ -186,7 +186,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psp:pspstreet-pspe1000-pal-black",
@@ -280,7 +281,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1001-na-pianoblack",
@@ -310,7 +312,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psp:playstationportable-psp1004-pal-pianoblack",

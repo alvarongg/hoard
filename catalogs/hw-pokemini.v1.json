@@ -111,7 +111,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pokemini:pokemonmini-min001-world-icyblue",
@@ -141,7 +142,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pokemini:pokemonmini-min001-world-smokeypurple",
@@ -171,7 +173,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pokemini:pokemonmini-min001-world-wasabigreen",

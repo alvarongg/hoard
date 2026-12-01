@@ -110,7 +110,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-jp",
@@ -150,7 +151,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-na",
@@ -190,7 +192,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-pal",
@@ -231,7 +234,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-jp-mariokartworldbundle",
@@ -272,7 +276,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-na-mariokartworldbundle",
@@ -313,7 +318,8 @@
         ],
         "release_year": 2025,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:switch2:nintendoswitch2-bee001-pal-mariokartworldbundle",

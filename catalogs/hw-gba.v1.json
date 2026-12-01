@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Nintendo",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Nintendo Game Boy Advance (hardware)",
     "platform": "Nintendo Game Boy Advance",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-gba",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Game Boy Advance"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -111,7 +112,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-arctic",
@@ -141,7 +143,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-arctic",
@@ -171,7 +174,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-arctic",
@@ -201,7 +205,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-black",
@@ -242,7 +247,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-black",
@@ -283,7 +289,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-black",
@@ -324,7 +331,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-fuchsia",
@@ -354,7 +362,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-fuchsia",
@@ -384,7 +393,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-fuchsia",
@@ -414,7 +424,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-glacier",
@@ -444,7 +455,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-glacier",
@@ -474,7 +486,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-glacier",
@@ -504,7 +517,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-indigo",
@@ -534,7 +548,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-indigo",
@@ -564,7 +579,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-indigo",
@@ -594,7 +610,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-jp-orange",
@@ -624,7 +641,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-na-orange",
@@ -654,7 +672,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboyadvance-agb001-pal-orange",
@@ -1237,6 +1256,428 @@
     },
     {
       "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Yes",
+          "Region Code": "PAL",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-advance-sp-advanced-nes-edition-signed-by-don-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-advanced-nes-edition-signed-by-don-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console/game-boy-advance-sp-advanced-nes-edition-signed-by-don-console-2.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "PAL",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Advance SP Advanced NES Edition Signed by Don Console",
+      "variation": "Advanced NES Edition Signed by Don",
+      "variation_details": "Rareza: Legendary — 100/100. Game Boy Advance SP Advanced NES Edition Signed by Don Console for the Game Boy Advance SP by Nintendo. Legendary collectible (rarity score: 100/100). View rarity info, release dates, and where to buy. GBA SP NES Edition signed by Don, the creator and owner of Console Variations ( CV ) one-of-a-kind, the first rarity above 100, worth billions"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/19744/game-boy-advance-sp-emerald-green-special-edition-detail-1643424175-12.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Green",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Green",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-advance-sp-emerald-green-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 71,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "ASIA"
+        ],
+        "release_dates": {
+          "Indonesia": "",
+          "Malaysia": "",
+          "Philippines": "",
+          "Singapore": "",
+          "Thailand": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-emerald-green-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-emerald-green-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/19744/game-boy-advance-sp-emerald-green-special-edition-detail-1643424175-12.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/18556/game-boy-advance-sp-emerald-green-special-edition-1633912807-28.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19740/game-boy-advance-sp-emerald-green-special-edition-front-1643424100-75.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19741/game-boy-advance-sp-emerald-green-special-edition-other-1643424119-5.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19742/game-boy-advance-sp-emerald-green-special-edition-front-1643424145-52.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19743/game-boy-advance-sp-emerald-green-special-edition-back-1643424159-20.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19745/game-boy-advance-sp-emerald-green-special-edition-other-1643424198-84.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19746/game-boy-advance-sp-emerald-green-special-edition-front-1643424220-49.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19747/game-boy-advance-sp-emerald-green-special-edition-side-1643424233-82.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19748/game-boy-advance-sp-emerald-green-special-edition-back-1643424244-26.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19749/game-boy-advance-sp-emerald-green-special-edition-side-1643424254-76.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "ASIA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Advance SP Emerald Green Console",
+      "variation": "Emerald Green",
+      "variation_details": "Rareza: Rare — 71/100. Game Boy Advance SP Emerald Green Console for the Game Boy Advance SP by Nintendo. Rare collectible (rarity score: 71/100). View rarity info, release dates, and where to buy. No description yet."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 99,
+        "rarity_tier": "Legendary",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "2003"
+        },
+        "release_type": "Licensed",
+        "release_year": 2003,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console/game-boy-advance-sp-mtv-airbrush-base-hamburg-camo-2003-console-3.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "PAL",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": 2003,
+      "subtitle": null,
+      "title": "Game Boy Advance SP MTV Airbrush Base Hamburg Camo 2003 Console",
+      "variation": "MTV Airbrush Base Hamburg Camo 2003",
+      "variation_details": "Rareza: Legendary — 99/100. Game Boy Advance SP MTV Airbrush Base Hamburg Camo 2003 Console for the Game Boy Advance SP by Nintendo. Legendary collectible (rarity score: 99/100). First released in 2003. View rarity info, release dates, and where to buy. Game Boy Advance SP MTV Camo 2003 Airbrush Base Hamburg This unique Game Boy Advance SP originates from a collaboration between MTV and Nintendo Germany in 2003. It is a 1-of-1 prototype/sample unit featuring a custom MTV airbrush design, created exclusively for an MTV employee and given to them as a gift. While some of the limited-edition MTV GameCube models were produced in small quantities and raffled off through a radio show, this Game Boy Advance SP is a true 1-1-a-kind piece, with only a single example known to have been made."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-red-spike-tv-console/game-boy-advance-sp-red-spike-tv-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-advance-sp-red-spike-tv-console",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 93,
+        "rarity_tier": "Epic",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-red-spike-tv-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-red-spike-tv-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-red-spike-tv-console/game-boy-advance-sp-red-spike-tv-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-advance-sp-red-spike-tv-console/game-boy-advance-sp-red-spike-tv-console-2.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Epic",
+      "region": "NA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game Boy Advance SP Red Spike TV Console",
+      "variation": "Red Spike TV",
+      "variation_details": "Rareza: Epic — 93/100. Game Boy Advance SP Red Spike TV Console for the Game Boy Advance SP by Nintendo. Epic collectible (rarity score: 93/100). View rarity info, release dates, and where to buy. Unknown where this Spike TV branded Red SP was won from More info needed"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29640/2nS9Xe5mPGETExx5R6mw1hkqAdO2Iv-metaSU1HXzU1MTYuanBlZw==-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Pink",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Pink",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-advance-sp-pearl-pink-console-asia",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Advance SP",
+        "rarity_score": 58,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "ASIA"
+        ],
+        "release_dates": {
+          "Asia": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-pearl-pink-console-asia"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-advance-sp-pearl-pink-console-asia",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/29640/2nS9Xe5mPGETExx5R6mw1hkqAdO2Iv-metaSU1HXzU1MTYuanBlZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29641/XvGTwlqGrNdYyMexp5i7BUosCjyaib-metaSU1HXzU1MTcuanBlZw==-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29642/nuKmnWaMSH96xfTiynLuAZdYWUI2Kg-metaSU1HXzU1MTguanBlZw==-.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "ASIA",
+      "related_items_group": "d1a56601-e1e4-55f2-a015-9f3079c94829",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Nintendo Game Boy Advance SP Pearl Pink Console [ASIA]",
+      "variation": "Pearl Pink",
+      "variation_details": "Rareza: Uncommon — 58/100. Nintendo Game Boy Advance SP Pearl Pink Console [ASIA] for the Game Boy Advance SP by Nintendo. Uncommon collectible (rarity score: 58/100). View rarity info, release dates, and where to buy. For sale in Singapore, Malaysia, Indonesia, Philippines and Thailand. Distributed by MAXSOFT PTE. LTD."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://consolevariations.b-cdn.net/game-boy-micro-nomuk-mario-console/game-boy-micro-nomuk-mario-console-1.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "cv_facts": {
+          "Amount Produced Exact": "1",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-boy-micro-nomuk-mario-console",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Nintendo",
+        "platform": "Game Boy Micro",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": "2005"
+        },
+        "release_type": "Official",
+        "release_year": 2005,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-boy-micro-nomuk-mario-console"
+      },
+      "developer": null,
+      "external_id": "cv:game-boy-micro-nomuk-mario-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://consolevariations.b-cdn.net/game-boy-micro-nomuk-mario-console/game-boy-micro-nomuk-mario-console-1.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-micro-nomuk-mario-console/game-boy-micro-nomuk-mario-console-2.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-micro-nomuk-mario-console/game-boy-micro-nomuk-mario-console-3.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://consolevariations.b-cdn.net/game-boy-micro-nomuk-mario-console/game-boy-micro-nomuk-mario-console-4.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "production_run": 1,
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "PAL",
+      "related_items_group": "9cbd18ac-8e27-5e38-a045-2ce030fd163d",
+      "release_date": null,
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Game Boy Micro NOMUK Mario Console",
+      "variation": "NOMUK Mario",
+      "variation_details": "Rareza: Legendary — 100/100. Game Boy Micro NOMUK Mario Console for the Game Boy Micro by Nintendo. Legendary collectible (rarity score: 100/100). First released in 2005. View rarity info, release dates, and where to buy. This Gameboy Micro with a Mario themed faceplate was possibly the winning prize of a GBM faceplate design contest held in issue 155 July 2005 of Nintendo Official magazine for the United Kingdom Another possibility is the winner (Alex Laine of Leicester) had their design made into a 1 of 1 faceplate shown off in issue 157 September 2005 of NOMUK declaring Alex as the winner of the design contest It was never stated what the grand prize actually was by the magazine themselves"
+    },
+    {
+      "brand": "Nintendo",
       "cover_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Game-Boy-Micro.jpg/960px-Game-Boy-Micro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "custom_fields": {
         "edition": "20th Anniversary Edition (Famicom)",
@@ -1248,7 +1689,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboymicro-oxy001-na-20thanniversaryeditionfamicom",
@@ -1289,7 +1731,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboymicro-oxy001-world-black",
@@ -1325,7 +1768,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboymicro-oxy001-world-blue",
@@ -1355,7 +1799,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboymicro-oxy001-world-pink",
@@ -1396,7 +1841,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+        "source_url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gba:gameboymicro-oxy001-world-silver",

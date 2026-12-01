@@ -1,0 +1,1088 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo Wii: variantes, regiones y ediciones",
+    "id": "acc-wii",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo Wii (accesorios)",
+    "platform": "Nintendo Wii",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-wii",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Wii"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Red, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Black, Red, White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-tony-hawk-shred-birdhouse-skateboard",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 57,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-tony-hawk-shred-birdhouse-skateboard"
+      },
+      "developer": null,
+      "external_id": "cv:activision-tony-hawk-shred-birdhouse-skateboard",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Tony Hawk Shred Birdhouse Skateboard",
+      "variation": "Activision Tony Hawk Shred Birdhouse Skateboard",
+      "variation_details": "Rareza: Uncommon — 57/100. Activision Tony Hawk Shred Birdhouse Skateboard for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 57/100). View rarity info, release dates, and where to buy. Skateboard controller with sensors on the side. Bundled with Tony Hawk Shred and the USB receiver for the controller. This version is different from the standard black, red, and yellow board, and was exclusively available at Toys R Us."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black, Grey",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-wii-dj-hero-turntable-kit",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 45,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-dj-hero-turntable-kit"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-dj-hero-turntable-kit",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Wii DJ Hero Turntable Kit",
+      "variation": "Activision Wii DJ Hero Turntable Kit",
+      "variation_details": "Rareza: Uncommon — 45/100. Activision Wii DJ Hero Turntable Kit for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 45/100). View rarity info, release dates, and where to buy. DJ Hero Turntable Kit"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-wii-grave-digger-monster-jam-wheel",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 63,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": "9 November 2010"
+        },
+        "release_type": "Licensed",
+        "release_year": 2010,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-grave-digger-monster-jam-wheel"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-grave-digger-monster-jam-wheel",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "NA",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": "2010-11-09",
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "Activision Wii Grave Digger Monster Jam Wheel",
+      "variation": "Activision Wii Grave Digger Monster Jam Wheel",
+      "variation_details": "Rareza: Rare — 63/100. Activision Wii Grave Digger Monster Jam Wheel for the Nintendo Wii by Nintendo. Rare collectible (rarity score: 63/100). First released in 2010. View rarity info, release dates, and where to buy. A Wii Wheel Based on the Monster Jam monster truck Grave Digger featuring an original mold. It was released in a bundle with Monster Jam Path of Destruction for the Wii with 25 stickers to decorate it. A Wii remote is inserted inside of it in the same way as any other Wii Wheel."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Red",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-wii-guitar-hero-5-guitar",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 23,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-guitar-hero-5-guitar"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-guitar-hero-5-guitar",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Wii Guitar Hero 5 Guitar",
+      "variation": "Activision Wii Guitar Hero 5 Guitar",
+      "variation_details": "Rareza: Common — 23/100. Activision Wii Guitar Hero 5 Guitar for the Nintendo Wii by Nintendo. Common collectible (rarity score: 23/100). View rarity info, release dates, and where to buy. Bundled with Guitar Hero 5"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-wii-guitar-hero-sunburst-guitar",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 27,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌍": "Europe"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-guitar-hero-sunburst-guitar"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-guitar-hero-sunburst-guitar",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Wii Guitar Hero Sunburst guitar",
+      "variation": "Activision Wii Guitar Hero Sunburst guitar",
+      "variation_details": "Rareza: Common — 27/100. Activision Wii Guitar Hero Sunburst guitar for the Nintendo Wii by Nintendo. Common collectible (rarity score: 27/100). View rarity info, release dates, and where to buy. No description yet."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-wii-les-paul-guitar",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "region_code": "Region Free",
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-les-paul-guitar"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-les-paul-guitar",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Wii Les Paul Guitar",
+      "variation": "Activision Wii Les Paul Guitar",
+      "variation_details": "Activision Wii Les Paul Guitar for the Nintendo Wii by Nintendo. View rarity info, release dates, and where to buy. Bundled with Guitar Hero III: Legends of Rock"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-wii-rock-band-bundle",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 28,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_dates": {
+          "North America": "22 June 2008"
+        },
+        "release_type": "Licensed",
+        "release_year": 2008,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-rock-band-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-rock-band-bundle",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": "2008-06-22",
+      "release_year": 2008,
+      "subtitle": null,
+      "title": "Activision Wii Rock Band Bundle",
+      "variation": "Activision Wii Rock Band Bundle",
+      "variation_details": "Rareza: Common — 28/100. Activision Wii Rock Band Bundle for the Nintendo Wii by Nintendo. Common collectible (rarity score: 28/100). First released in 2008. View rarity info, release dates, and where to buy. Came with white drums and the Rock Band Bundle"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "activision-wii-skylanders-super-bundle",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 35,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "WORLD"
+        ],
+        "release_dates": {
+          "Worldwide": "27 November 2014"
+        },
+        "release_type": "Official",
+        "release_year": 2014,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-skylanders-super-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-skylanders-super-bundle",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "WORLD",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": "2014-11-27",
+      "release_year": 2014,
+      "subtitle": null,
+      "title": "Activision Wii Skylanders Super Bundle",
+      "variation": "Activision Wii Skylanders Super Bundle",
+      "variation_details": "Rareza: Common — 35/100. Activision Wii Skylanders Super Bundle for the Nintendo Wii by Nintendo. Common collectible (rarity score: 35/100). First released in 2014. View rarity info, release dates, and where to buy. On this bundle : the game Skylanders Trap Team + a lot of accessories."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 100k - 1 million",
+          "Color": "Black",
+          "Is Bundle": "Yes",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "activision-wii-warriors-of-rock-guitar",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 23,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/activision-wii-warriors-of-rock-guitar"
+      },
+      "developer": null,
+      "external_id": "cv:activision-wii-warriors-of-rock-guitar",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Activision Wii Warriors of Rock Guitar",
+      "variation": "Activision Wii Warriors of Rock Guitar",
+      "variation_details": "Rareza: Common — 23/100. Activision Wii Warriors of Rock Guitar for the Nintendo Wii by Nintendo. Common collectible (rarity score: 23/100). View rarity info, release dates, and where to buy. Bundled with Guitar Hero: Warriors of Rock"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "big-ben-wii-zapper",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 45,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌐": "Worldwide"
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/big-ben-wii-zapper"
+      },
+      "developer": null,
+      "external_id": "cv:big-ben-wii-zapper",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Big Ben Wii Zapper",
+      "variation": "Big Ben Wii Zapper",
+      "variation_details": "Rareza: Uncommon — 45/100. Big Ben Wii Zapper for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 45/100). View rarity info, release dates, and where to buy. Wii Zapper like accessory made by Big Ben."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Orange, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "Orange, Red",
+          "Is Bundle": "Yes",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "biif-remote-and-bunchuk-v2",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 62,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "release_dates": {
+          "🌎": "North America"
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/biif-remote-and-bunchuk-v2"
+      },
+      "developer": null,
+      "external_id": "cv:biif-remote-and-bunchuk-v2",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Biif Remote and Bunchuk v2 Controllers",
+      "variation": "Biif Remote and Bunchuk v2 Controllers",
+      "variation_details": "Rareza: Rare — 62/100. Biif Remote and Bunchuk v2 Controllers for the Nintendo Wii by Nintendo. Rare collectible (rarity score: 62/100). View rarity info, release dates, and where to buy. Merchandise 'BUNdle' created by YouTuber Poofesure. Depicts the character 'Beefboss' as shown in their YouTube lets plays. Comes in signed and unsigned variants."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Bronze, White, Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Bronze, White, Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 47,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Australia": "25 November 2010",
+          "Europe": "19 November 2010",
+          "United Kingdom": "29 October 2010"
+        },
+        "release_type": "Licensed",
+        "release_year": 2010,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote"
+      },
+      "developer": null,
+      "external_id": "cv:blue-ocean-wii-doctor-who-sonic-screwdriver-wiimote",
+      "images": [],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": "2010-10-29",
+      "release_year": 2010,
+      "subtitle": null,
+      "title": "Blue Ocean Wii Doctor Who Sonic Screwdriver Wiimote",
+      "variation": "Blue Ocean Wii Doctor Who Sonic Screwdriver Wiimote",
+      "variation_details": "Rareza: Uncommon — 47/100. Blue Ocean Wii Doctor Who Sonic Screwdriver Wiimote for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 47/100). First released in 2010. View rarity info, release dates, and where to buy. Third Party Wii remote developed by Blue Ocean Designed to resemble the Eleventh Doctor's Sonic Screwdriver as a tie-in accessory with the Wii game \"Doctor Who: Return to Earth\" Fully compatible with other Wii controller accessories, including the Wii Motion Plus accessory Has a rechargeable battery and came packaged with a USB Mini charging cable"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/15535/wii-bowling-ball-1609045127-81.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Blue",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Blue",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "cta-wii-bowling-ball",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 35,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/cta-wii-bowling-ball"
+      },
+      "developer": null,
+      "external_id": "cv:cta-wii-bowling-ball",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15535/wii-bowling-ball-1609045127-81.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15536/wii-bowling-ball-1609045127-37.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15537/wii-bowling-ball-1609045145-94.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15538/wii-bowling-ball-1609045149-59.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15539/wii-bowling-ball-other-1609045159-62.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "CTA Wii Bowling Ball",
+      "variation": "CTA Wii Bowling Ball",
+      "variation_details": "Rareza: Common — 35/100. CTA Wii Bowling Ball for the Nintendo Wii by Nintendo. Common collectible (rarity score: 35/100). View rarity info, release dates, and where to buy. You can stick a wii remote into it so you can actually feel like your rolling a bowling ball in Wii sports (note that it does have buttons, so you can play any game that doesnt require a nunchuck with it)"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/23598/cta-inflatable-go-kart-for-nintendo-wii-front-1667549940-26.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Green, Red, White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Green, Red, White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "cta-wii-inflatable-go-kart",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 46,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/cta-wii-inflatable-go-kart"
+      },
+      "developer": null,
+      "external_id": "cv:cta-wii-inflatable-go-kart",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/23598/cta-inflatable-go-kart-for-nintendo-wii-front-1667549940-26.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/36551/manual2025-04-06-051254.jpg"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "CTA Wii Inflatable Go-kart",
+      "variation": "CTA Wii Inflatable Go-kart",
+      "variation_details": "Rareza: Uncommon — 46/100. CTA Wii Inflatable Go-kart for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 46/100). View rarity info, release dates, and where to buy. Inflatable go Kart for Nintendo Wii Made by CTA On the steering wheel it has a holder for the Wii mote giving a kart-experience."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/15418/inflatable-racing-kart-front-1607200727-14.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "Red",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "crown-wii-inflatable-racing-kart",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 63,
+        "rarity_tier": "Rare",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/crown-wii-inflatable-racing-kart"
+      },
+      "developer": null,
+      "external_id": "cv:crown-wii-inflatable-racing-kart",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/15418/inflatable-racing-kart-front-1607200727-14.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/19822/inflatable-racing-kart-back-1643759280-5.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Crown Wii Inflatable Racing Kart",
+      "variation": "Crown Wii Inflatable Racing Kart",
+      "variation_details": "Rareza: Rare — 63/100. Crown Wii Inflatable Racing Kart for the Nintendo Wii by Nintendo. Rare collectible (rarity score: 63/100). View rarity info, release dates, and where to buy. Inflatable racing kart designed for Wii racing games. Came with an inflatable kart, a wheel to hold the Wii remote, an air pump and some decals. Also included was a repair kit should the kart puncture."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/22359/ea-sports-active-leg-strap-front-1657562952-77.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "ea-sports-wii-active-leg-strap",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 35,
+        "rarity_tier": "Common",
+        "region_code": "Region Free",
+        "regions": [
+          "JP",
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "21 May 2009",
+          "Japan": "6 August 2009",
+          "North America": "19 May 2009"
+        },
+        "release_type": "Licensed",
+        "release_year": 2009,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/ea-sports-wii-active-leg-strap"
+      },
+      "developer": null,
+      "external_id": "cv:ea-sports-wii-active-leg-strap",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22359/ea-sports-active-leg-strap-front-1657562952-77.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/22360/ea-sports-active-leg-strap-1657562952-43.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP/PAL",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": "2009-05-19",
+      "release_year": 2009,
+      "subtitle": null,
+      "title": "EA SPORTS Wii Active Leg Strap",
+      "variation": "EA SPORTS Wii Active Leg Strap",
+      "variation_details": "Rareza: Common — 35/100. EA SPORTS Wii Active Leg Strap for the Nintendo Wii by Nintendo. Common collectible (rarity score: 35/100). First released in 2009. View rarity info, release dates, and where to buy. Leg strap that comes with copies of EA Active for the Wii Around 60000 units were sold"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/24135/everlast-wii-fit-balance-board-platform-side-1670757471-88.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "everlast-wii-fit-balance-board-platform",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 51,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "Canada": "",
+          "United States": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/everlast-wii-fit-balance-board-platform"
+      },
+      "developer": null,
+      "external_id": "cv:everlast-wii-fit-balance-board-platform",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24135/everlast-wii-fit-balance-board-platform-side-1670757471-88.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Everlast Wii Fit Balance Board Platform",
+      "variation": "Everlast Wii Fit Balance Board Platform",
+      "variation_details": "Rareza: Uncommon — 51/100. Everlast Wii Fit Balance Board Platform for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 51/100). View rarity info, release dates, and where to buy. Fit Balance Board for the wii"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/24134/everlast-2lb-wiifit-dumbells-other-1670757220-83.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "White",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "Region Free",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "everlast-wiifit-2lb-dumbells",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 52,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "Canada": "",
+          "United States": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/everlast-wiifit-2lb-dumbells"
+      },
+      "developer": null,
+      "external_id": "cv:everlast-wiifit-2lb-dumbells",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24134/everlast-2lb-wiifit-dumbells-other-1670757220-83.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Everlast WiiFit 2lb Dumbells",
+      "variation": "Everlast WiiFit 2lb Dumbells",
+      "variation_details": "Rareza: Uncommon — 52/100. Everlast WiiFit 2lb Dumbells for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 52/100). View rarity info, release dates, and where to buy. 2lb (around 1 KG) dumbells for the Wii"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/18872/wii-my-first-mote-disney-princess-wii-remote-side-1637817671-59.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Pink, White, Purple",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Pink, White, Purple",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Unknown"
+        },
+        "cv_item_type": "controllers",
+        "cv_slug": "first-mote-wii-my-disney-princess-controller",
+        "limited_edition": "No",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 49,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "NA"
+        ],
+        "release_dates": {
+          "United States": ""
+        },
+        "release_type": "Unknown",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/first-mote-wii-my-disney-princess-controller"
+      },
+      "developer": null,
+      "external_id": "cv:first-mote-wii-my-disney-princess-controller",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/18872/wii-my-first-mote-disney-princess-wii-remote-side-1637817671-59.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/18873/wii-my-first-mote-disney-princess-wii-remote-front-1637817672-86.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "NA",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "First Mote Wii My Disney Princess Controller",
+      "variation": "First Mote Wii My Disney Princess Controller",
+      "variation_details": "Rareza: Uncommon — 49/100. First Mote Wii My Disney Princess Controller for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 49/100). View rarity info, release dates, and where to buy. Disney Princess Wii Remote, not licensed by Nintendo Comes with replaceable labels Shaped differently and more curvy and round than a normal WiiMote."
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/17949/dj-hero-turntable-renegade-edition-front-1626190439-96.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Unique Variation": "No",
+          "Limited Edition": "Yes",
+          "Region Code": "Region Free",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "accessories",
+        "cv_slug": "freestylegames-wii-dj-hero-turntable-renegade-edition",
+        "limited_edition": "Yes",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 53,
+        "rarity_tier": "Uncommon",
+        "region_code": "Region Free",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": ""
+        },
+        "release_type": "Licensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/freestylegames-wii-dj-hero-turntable-renegade-edition"
+      },
+      "developer": null,
+      "external_id": "cv:freestylegames-wii-dj-hero-turntable-renegade-edition",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17949/dj-hero-turntable-renegade-edition-front-1626190439-96.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17950/dj-hero-turntable-renegade-edition-front-1626190439-70.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/17951/dj-hero-turntable-renegade-edition-other-1626190442-96.webp"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "PAL",
+      "related_items_group": "689c39e8-2367-5736-b60d-a525afdb9bac",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "FreeStyleGames Wii DJ Hero Turntable Renegade Edition",
+      "variation": "FreeStyleGames Wii DJ Hero Turntable Renegade Edition",
+      "variation_details": "Rareza: Uncommon — 53/100. FreeStyleGames Wii DJ Hero Turntable Renegade Edition for the Nintendo Wii by Nintendo. Uncommon collectible (rarity score: 53/100). View rarity info, release dates, and where to buy. It's like the normal DJ Hero turntable but black with gold details like buttons, contained in a suitcase that can turn in a table for mixing and included also the table legs and two music CDs (The first is Jay-Z and the second is Eminem) It also got released for Xbox 360 and PS3"
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -109,7 +109,8 @@
         ],
         "release_year": 2005,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pico:advancedpicobeena-jp",
@@ -137,7 +138,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pico:segapico-na",
@@ -176,7 +178,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pico:segapico-pal",
@@ -216,7 +219,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Pico",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:pico:segapico-hpc6000-jp",

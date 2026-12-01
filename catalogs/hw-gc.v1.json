@@ -111,7 +111,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-indigo",
@@ -141,7 +142,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-indigo",
@@ -171,7 +173,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-indigo",
@@ -201,7 +204,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-jetblack",
@@ -231,7 +235,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-jetblack",
@@ -261,7 +266,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-jetblack",
@@ -292,7 +298,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-orange-orangejponly",
@@ -323,7 +330,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-jp-pearlwhite-pearlwhite",
@@ -353,7 +361,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum",
@@ -383,7 +392,8 @@
         ],
         "release_year": 2002,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-pal-platinum",
@@ -415,7 +425,8 @@
         ],
         "release_year": 2004,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum-mariokartdoubledashbundlemarioedition-mariokartdoubledashbundle",
@@ -447,7 +458,8 @@
         ],
         "release_year": 2003,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/GameCube"
+        "source_url": "https://en.wikipedia.org/wiki/GameCube",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:gc:gamecube-dol001-na-platinum-thelegendofzeldathewindwakerlimitededition-windwakerbundle",

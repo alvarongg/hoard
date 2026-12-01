@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Nintendo",
     "components": [
       {
@@ -86,18 +87,64 @@
     "media": null,
     "name": "Nintendo Wii (hardware)",
     "platform": "Nintendo Wii",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-wii",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Wii"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 5k - 10k",
+          "Color": "White",
+          "Is Bundle": "Yes",
+          "Limited Edition": "Store Exclusive",
+          "Region Code": "PAL",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "argos-wii-bundle",
+        "limited_edition": "Store Exclusive",
+        "manufacturer": "Nintendo",
+        "platform": "Wii",
+        "rarity_score": 65,
+        "rarity_tier": "Rare",
+        "region_code": "PAL",
+        "release_dates": {
+          "🇬🇧": "United Kingdom"
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/argos-wii-bundle"
+      },
+      "developer": null,
+      "external_id": "cv:argos-wii-bundle",
+      "images": [],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": null,
+      "related_items_group": "be7604f1-41b8-5fe0-bffd-9ae204905559",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Nintendo Wii Argos Bundle",
+      "variation": "Wii Argos Bundle",
+      "variation_details": "Rareza: Rare — 65/100. Nintendo Wii Argos Bundle for the Nintendo Wii by Nintendo. Rare collectible (rarity score: 65/100). View rarity info, release dates, and where to buy. Wii Fit bundle made by Argos, a catalogue retailer based in the UK. Pack includes the Wii Console, a copy of Wii Fit, and a third party rechargable battery for the Wii Fit Balance Board."
+    },
     {
       "brand": "Nintendo",
       "cover_image_url": null,

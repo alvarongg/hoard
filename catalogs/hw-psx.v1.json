@@ -111,7 +111,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:netyaroze-dtlh3000-jp-black",
@@ -141,7 +142,8 @@
         ],
         "release_year": 1997,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:netyaroze-dtlh3001-na-black",
@@ -171,7 +173,8 @@
         ],
         "release_year": 1997,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:netyaroze-dtlh3002-pal-black",
@@ -201,7 +204,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:psone-scph100-jp-white",
@@ -231,7 +235,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:psone-scph101-na-white",
@@ -261,7 +266,8 @@
         ],
         "release_year": 2000,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:psone-scph102-pal-white",
@@ -292,7 +298,8 @@
         ],
         "release_year": 2001,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:psx:psonecombo-scph131-na-white-lcdscreencombo",

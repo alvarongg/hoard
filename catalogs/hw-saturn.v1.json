@@ -109,7 +109,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:hisaturn-jp",
@@ -139,7 +140,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-pal-gray-model1",
@@ -170,7 +172,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst0001-jp-gray-model1",
@@ -201,7 +204,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst3220-jp-gray-model2",
@@ -232,7 +236,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst3220-jp-white-model2",
@@ -263,7 +268,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-mk80000-na-gray-model1",
@@ -294,7 +300,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-mk80200-na-gray-model2",
@@ -323,7 +330,8 @@
         ],
         "release_year": 1996,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:skeletonsaturn-jp-clear",
@@ -352,7 +360,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:saturn:vsaturn-rgjx1-jp",

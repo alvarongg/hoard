@@ -1,0 +1,232 @@
+{
+  "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
+    "brand": "Nintendo",
+    "components": [
+      {
+        "default": true,
+        "key": "accessory",
+        "name_en": "Accessory",
+        "name_es": "Accesorio",
+        "role": "primary"
+      },
+      {
+        "default": true,
+        "key": "box",
+        "name_en": "Box",
+        "name_es": "Caja",
+        "role": "packaging"
+      },
+      {
+        "default": true,
+        "key": "manual",
+        "name_en": "Manual",
+        "name_es": "Manual",
+        "role": "documentation"
+      },
+      {
+        "default": true,
+        "key": "inserts",
+        "name_en": "Inserts",
+        "name_es": "Insertos",
+        "role": "insert"
+      }
+    ],
+    "description": "Mandos y accesorios de Nintendo 3DS: variantes, regiones y ediciones",
+    "id": "acc-3ds",
+    "kind": "accessory",
+    "media": null,
+    "name": "Nintendo 3DS (accesorios)",
+    "platform": "Nintendo 3DS",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
+    "system": "acc-3ds",
+    "target_sub_category": {
+      "category": "Videojuegos",
+      "sub_category": "Nintendo 3DS"
+    },
+    "version": "1.1.0"
+  },
+  "entity_type": "catalog",
+  "items": [
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29490/9FpSFlhxX2BUraR99B4kc03Sr2kvot-metaMS5qcGc=-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Color": "Black",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unknown"
+        },
+        "cv_item_type": "faceplate",
+        "cv_slug": "coracora-smash-wii-u",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Nintendo",
+        "platform": "New Nintendo 3DS",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unknown",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/coracora-smash-wii-u"
+      },
+      "developer": null,
+      "external_id": "cv:coracora-smash-wii-u",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29490/9FpSFlhxX2BUraR99B4kc03Sr2kvot-metaMS5qcGc=-.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "New Nintendo 3DS Coracora Smash Wii U Faceplate",
+      "variation": "New 3DS Coracora Smash Wii U Faceplate",
+      "variation_details": "Rareza: Legendary — 100/100. New Nintendo 3DS Coracora Smash Wii U Faceplate for the New Nintendo 3DS by Nintendo. Legendary collectible (rarity score: 100/100). View rarity info, release dates, and where to buy. Jump Festa is scheduled for 2015 and a Super Smash Bros. tournament has been announced. Winners of the Super Smash Bros. tournament will receive one of two of these exclusive New 3DS cover plates!"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29482/EkRgs2fSHtPpEzsIUOr4udqO4vKEZF-metaMS5QTkc=-.png",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Color": "White",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "Region Free",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "faceplate",
+        "cv_slug": "czech-republic-design-winner",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Nintendo",
+        "platform": "New Nintendo 3DS",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "Region Free",
+        "release_dates": {
+          "Czech Republic": ""
+        },
+        "release_type": "Official",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/czech-republic-design-winner"
+      },
+      "developer": null,
+      "external_id": "cv:czech-republic-design-winner",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29482/EkRgs2fSHtPpEzsIUOr4udqO4vKEZF-metaMS5QTkc=-.png"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/35436/new-nintendo-3ds-czech-republic-design-winner-faceplate-front-view2025-01-03-162156.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/35437/new-nintendo-3ds-czech-republic-design-winner-faceplate-back-view2025-01-03-162157.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": null,
+      "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "New Nintendo 3DS Czech Republic Design Winner Faceplate",
+      "variation": "New 3DS Czech Republic Design Winner Faceplate",
+      "variation_details": "Rareza: Legendary — 100/100. New Nintendo 3DS Czech Republic Design Winner Faceplate for the New Nintendo 3DS by Nintendo. Legendary collectible (rarity score: 100/100). View rarity info, release dates, and where to buy. Nintendo(?) Created an event where countries could submit their own creation of a faceplate, Winners got their faceplate printed. more info need"
+    },
+    {
+      "brand": "Nintendo",
+      "cover_image_url": "https://cdn.consolevariations.com/29491/RtlEqiwHQE0WgPhXBTcksW005axpYM-metaMS5qcGc=-.jpg",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1 - 50",
+          "Color": "Black",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "Contest Prize",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unknown"
+        },
+        "cv_item_type": "faceplate",
+        "cv_slug": "game-party-japan-2-on-2-wii-u",
+        "limited_edition": "Contest Prize",
+        "manufacturer": "Nintendo",
+        "platform": "New Nintendo 3DS",
+        "rarity_score": 100,
+        "rarity_tier": "Legendary",
+        "region_code": "NTSC-J",
+        "regions": [
+          "JP"
+        ],
+        "release_dates": {
+          "Japan": ""
+        },
+        "release_type": "Unknown",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-party-japan-2-on-2-wii-u"
+      },
+      "developer": null,
+      "external_id": "cv:game-party-japan-2-on-2-wii-u",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/29491/RtlEqiwHQE0WgPhXBTcksW005axpYM-metaMS5qcGc=-.jpg"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/36189/new-nintendo-3ds-game-party-japan-2-on-2-wii-u-faceplates-detail-closeup2025-02-26-011239.jpg"
+        }
+      ],
+      "is_limited_edition": true,
+      "language": null,
+      "manufacturer": "Nintendo",
+      "publisher": null,
+      "rarity": "Legendary",
+      "region": "JP",
+      "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "New Nintendo 3DS Game Party Japan 2 on 2 Wii U Faceplates",
+      "variation": "New 3DS Game Party Japan 2 on 2 Wii U Faceplates",
+      "variation_details": "Rareza: Legendary — 100/100. New Nintendo 3DS Game Party Japan 2 on 2 Wii U Faceplates for the New Nintendo 3DS by Nintendo. Legendary collectible (rarity score: 100/100). View rarity info, release dates, and where to buy. Jump Festa is scheduled for 2015 and a Super Smash Bros. tournament has been announced. Winners of the Super Smash Bros. tournament will receive one of two of these exclusive New 3DS cover plates!"
+    }
+  ],
+  "schema_version": "1.0"
+}

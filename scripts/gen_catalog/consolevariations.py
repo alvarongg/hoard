@@ -124,7 +124,7 @@ def parse_item(html: str, slug: str) -> dict:
             elif spans:
                 dates.append({"country": spans[0], "date": ""})
     imgs: list[str] = []
-    gal = re.search(r"images:\s*(\[.*?\])\s*,\s*active", html, re.S)
+    gal = re.search(r"images:\s*(\[.*?\])\s*,\s*active", html, re.DOTALL)
     if gal:  # Alpine gallery: every photo of the item, best first
         try:
             imgs = [g["url"] for g in json.loads(htmllib.unescape(gal.group(1))) if g.get("url")]
@@ -325,7 +325,7 @@ class Crawler:
     def download_images(self, slug: str, urls: list[str]) -> None:
         d = self.cache / "images" / slug
         for n, url in enumerate(urls, 1):
-            ext = re.search(r"\.(webp|jpe?g|png|gif)(?:\?|$)", url, re.I)
+            ext = re.search(r"\.(webp|jpe?g|png|gif)(?:\?|$)", url, re.IGNORECASE)
             target = d / f"{n}.{ext.group(1).lower() if ext else 'webp'}"
             if any(d.glob(f"{n}.*")):
                 continue

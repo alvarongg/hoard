@@ -1,5 +1,6 @@
 {
   "catalog": {
+    "attribution": "Datos e imágenes: consolevariations.com (con permiso). Cada ítem enlaza a su ficha.",
     "brand": "Sega",
     "components": [
       {
@@ -86,15 +87,15 @@
     "media": null,
     "name": "Sega Mega Drive / Genesis (+ Mega-CD, 32X) (hardware)",
     "platform": "Sega Mega Drive / Genesis (+ Mega-CD, 32X)",
-    "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
-    "source_type": "wikipedia+curated",
-    "source_url": "https://en.wikipedia.org/",
+    "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
+    "source_type": "consolevariations+wikipedia+curated",
+    "source_url": "https://consolevariations.com/",
     "system": "hw-genesis",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Genesis"
     },
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -112,7 +113,8 @@
         ],
         "release_year": 1989,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesis-mk1601-na-black-model1",
@@ -154,7 +156,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesis-mk1631-na-black-model2",
@@ -195,7 +198,8 @@
         ],
         "release_year": 1998,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesis3-na-black-model3majesco",
@@ -224,7 +228,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesismini-napal",
@@ -264,7 +269,8 @@
         ],
         "release_year": 2022,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesismini2-napal",
@@ -293,7 +299,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:genesisnomad-mk6200-na",
@@ -334,7 +341,8 @@
         ],
         "release_year": 1988,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive-haa2510-jp-black",
@@ -365,7 +373,8 @@
         ],
         "release_year": 1990,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive-mk1601-pal-black-model1",
@@ -386,6 +395,271 @@
       "brand": "Sega",
       "cover_image_url": null,
       "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "atgames-mega-drive-mini-portable-console",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 36,
+        "rarity_tier": "Common",
+        "region_code": "PAL",
+        "regions": [
+          "NA",
+          "PAL"
+        ],
+        "release_dates": {
+          "Spain": "1990",
+          "United States": "14 August 1989"
+        },
+        "release_type": "Official",
+        "release_year": 1989,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/atgames-mega-drive-mini-portable-console"
+      },
+      "developer": null,
+      "external_id": "cv:atgames-mega-drive-mini-portable-console",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "NA/PAL",
+      "related_items_group": "928252da-b7b8-59e5-b649-f96ea0447d6e",
+      "release_date": "1989-08-14",
+      "release_year": 1989,
+      "subtitle": null,
+      "title": "ATGames Mega Drive Mini Portable Console",
+      "variation": "ATGames Mega Drive Mini Portable",
+      "variation_details": "Rareza: Common — 36/100. ATGames Mega Drive Mini Portable Console for the Sega Genesis Mega Drive by Sega. Common collectible (rarity score: 36/100). First released in 1989. View rarity info, release dates, and where to buy. Includes classic Mega Drive/Genesis games, as well as original ATGames games. You can insert a SD Card to add more Mega Drive/Genesis games, such as rom-hacks, for example."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "White",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 1k - 5k",
+          "Color": "White",
+          "Is Bundle": "No",
+          "Is Unique Variation": "Yes",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Licensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "amstrad-mega-pc",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 65,
+        "rarity_tier": "Rare",
+        "region_code": "PAL",
+        "regions": [
+          "PAL"
+        ],
+        "release_dates": {
+          "United Kingdom": "1993"
+        },
+        "release_type": "Licensed",
+        "release_year": 1993,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/amstrad-mega-pc"
+      },
+      "developer": null,
+      "external_id": "cv:amstrad-mega-pc",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Rare",
+      "region": "PAL",
+      "related_items_group": "928252da-b7b8-59e5-b649-f96ea0447d6e",
+      "release_date": null,
+      "release_year": 1993,
+      "subtitle": null,
+      "title": "Amstrad Mega PC",
+      "variation": "Amstrad Mega PC",
+      "variation_details": "Rareza: Rare — 65/100. Amstrad Mega PC for the Sega Genesis Mega Drive by Sega. Rare collectible (rarity score: 65/100). First released in 1993. View rarity info, release dates, and where to buy. Similar idea to the TeraDrive, the Mega PC is an Amstrad PC bundled with Mega Drive hardware. Came with unique Mega PC controller."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black, Red",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 50k - 100k",
+          "Color": "Black, Red",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-U/C",
+          "Release Type": "Official"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "arcade-legends-sega-mega-drive-volume-ii",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 36,
+        "rarity_tier": "Common",
+        "region_code": "NTSC-U/C",
+        "regions": [
+          "JP",
+          "NA",
+          "PAL"
+        ],
+        "release_dates": {
+          "Europe": "2005",
+          "Japan": "2 April 2005",
+          "United States": "2005"
+        },
+        "release_type": "Official",
+        "release_year": 2005,
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/arcade-legends-sega-mega-drive-volume-ii"
+      },
+      "developer": null,
+      "external_id": "cv:arcade-legends-sega-mega-drive-volume-ii",
+      "images": [],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Common",
+      "region": "JP/NA/PAL",
+      "related_items_group": "928252da-b7b8-59e5-b649-f96ea0447d6e",
+      "release_date": "2005-04-02",
+      "release_year": 2005,
+      "subtitle": null,
+      "title": "Arcade Legends Sega Mega Drive Volume II,",
+      "variation": "Arcade Legends Mega Drive Volume II,",
+      "variation_details": "Rareza: Common — 36/100. Arcade Legends Sega Mega Drive Volume II, for the Sega Genesis Mega Drive by Sega. Common collectible (rarity score: 36/100). First released in 2005. View rarity info, release dates, and where to buy. The Arcade Legends Sega Mega Drive Volume II, known as the Arcade Legends Sega Genesis Volume 2 or Play TV Legends Sega Genesis Volume 2 in North America and the Mega Drive Play TV 2 (メガドライブ プレイTV 2) in Japan, is a Sega Mega Drive \"console on a chip\" designed and manufactured by Sega Toys. In the West it was distributed by Radica."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/13486/dendy-pro-16-bit-console-front-1598207272-80.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Black",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Black",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "PAL",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "dendy-pro-16-bit-console",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 47,
+        "rarity_tier": "Uncommon",
+        "region_code": "PAL",
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/dendy-pro-16-bit-console"
+      },
+      "developer": null,
+      "external_id": "cv:dendy-pro-16-bit-console",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/13486/dendy-pro-16-bit-console-front-1598207272-80.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": null,
+      "related_items_group": "928252da-b7b8-59e5-b649-f96ea0447d6e",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Dendy Pro 16 Bit Console",
+      "variation": "Dendy Pro 16 Bit",
+      "variation_details": "Rareza: Uncommon — 47/100. Dendy Pro 16 Bit Console for the Sega Genesis Mega Drive by Sega. Uncommon collectible (rarity score: 47/100). View rarity info, release dates, and where to buy. Distributed by Steepler Picture source here"
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": "https://cdn.consolevariations.com/24810/game-vcd-1673941301-45.webp",
+      "custom_fields": {
+        "attribution": "Datos e imágenes: consolevariations.com (con permiso)",
+        "color": "Grey",
+        "cv_facts": {
+          "Amount Produced Estimate": "Between 10k - 50k",
+          "Color": "Grey",
+          "Is Bundle": "No",
+          "Is Unique Variation": "No",
+          "Limited Edition": "No",
+          "Region Code": "NTSC-J",
+          "Release Type": "Unlicensed"
+        },
+        "cv_item_type": "consoles",
+        "cv_slug": "game-vcd-sega-genesis-mega-drive-clone",
+        "limited_edition": "No",
+        "manufacturer": "Sega",
+        "platform": "Mega Drive / Genesis",
+        "rarity_score": 51,
+        "rarity_tier": "Uncommon",
+        "region_code": "NTSC-J",
+        "regions": [
+          "RU"
+        ],
+        "release_dates": {
+          "Russia": ""
+        },
+        "release_type": "Unlicensed",
+        "source": "consolevariations.com",
+        "source_url": "https://consolevariations.com/collectibles/game-vcd-sega-genesis-mega-drive-clone"
+      },
+      "developer": null,
+      "external_id": "cv:game-vcd-sega-genesis-mega-drive-clone",
+      "images": [
+        {
+          "source": "consolevariations.com",
+          "type": "console",
+          "url": "https://cdn.consolevariations.com/24810/game-vcd-1673941301-45.webp"
+        },
+        {
+          "source": "consolevariations.com",
+          "type": "photo",
+          "url": "https://cdn.consolevariations.com/24811/game-vcd-1673941301-18.webp"
+        }
+      ],
+      "language": null,
+      "manufacturer": "Sega",
+      "publisher": null,
+      "rarity": "Uncommon",
+      "region": "RU",
+      "related_items_group": "928252da-b7b8-59e5-b649-f96ea0447d6e",
+      "release_date": null,
+      "release_year": null,
+      "subtitle": null,
+      "title": "Game VCD Sega Genesis Mega Drive Clone",
+      "variation": "Game VCD Genesis Mega Drive Clone",
+      "variation_details": "Rareza: Uncommon — 51/100. Game VCD Sega Genesis Mega Drive Clone for the Sega Genesis Mega Drive by Sega. Uncommon collectible (rarity score: 51/100). View rarity info, release dates, and where to buy. Game VCD is a Sega Mega Drive clone distributed in Russia. It might have been based on TLV-K981G technology. According to producers, it enables playback of MPEG video discs, audio music discs. It also have built-in game function that allows to play special discs with over 500 Sega games. The system supports PAL and NTSC. Includes two 6-button BBG joysticks, mains adapter, antenna adapter, video and antenna cables, remote control and set of 10 discs."
+    },
+    {
+      "brand": "Sega",
+      "cover_image_url": null,
+      "custom_fields": {
         "color": "Black",
         "edition": "Model 2",
         "manufacturer": "Sega",
@@ -395,7 +669,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive2-jp-black-model2",
@@ -426,7 +701,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive2-mk1631-pal-black-model2",
@@ -454,7 +730,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive32x-jp",
@@ -488,7 +765,8 @@
         ],
         "release_year": 1995,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrive32x-pal",
@@ -522,7 +800,8 @@
         ],
         "release_year": 2019,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrivemini-jp",
@@ -556,7 +835,8 @@
         ],
         "release_year": 2022,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megadrivemini2-jp",
@@ -590,7 +870,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megajet-jp",
@@ -631,7 +912,8 @@
         ],
         "release_year": 1991,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megacd-haa2910-jp-model1",
@@ -671,7 +953,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megacd-pal-model1",
@@ -711,7 +994,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:megacd2-pal-model2",
@@ -750,7 +1034,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:multimega-pal",
@@ -785,7 +1070,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:sega32x-mk84000-na",
@@ -825,7 +1111,8 @@
         ],
         "release_year": 1992,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:segacd-na-model1",
@@ -865,7 +1152,8 @@
         ],
         "release_year": 1993,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:segacd2-na-model2",
@@ -893,7 +1181,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:segacdx-na",
@@ -932,7 +1221,8 @@
         ],
         "release_year": 1992,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:wondermega-jp",
@@ -960,7 +1250,8 @@
         ],
         "release_year": 1994,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+        "source_url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:genesis:xeye-na",

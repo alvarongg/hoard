@@ -110,7 +110,8 @@
         ],
         "release_year": 1998,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocket-jp-monochrome",
@@ -149,7 +150,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-jp",
@@ -189,7 +191,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-anthracite",
@@ -218,7 +221,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-blue",
@@ -258,7 +262,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-clear",
@@ -287,7 +292,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-oceanblue",
@@ -316,7 +322,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-platinumsilver",
@@ -345,7 +352,8 @@
         ],
         "release_year": 1999,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color"
+        "source_url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ngp:neogeopocketcolor-na-stoneblue",

@@ -111,7 +111,8 @@
         ],
         "release_year": 2017,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-blackturquoise",
@@ -141,7 +142,8 @@
         ],
         "release_year": 2017,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-pinkwhite",
@@ -171,7 +173,8 @@
         ],
         "release_year": 2017,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo2dsxl-jan001-world-whiteorange",
@@ -201,7 +204,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3ds-ktr001-world-black",
@@ -237,7 +241,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3ds-ktr001-world-white",
@@ -267,7 +272,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-world-black",
@@ -303,7 +309,8 @@
         ],
         "release_year": 2014,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-world-metallicblue",
@@ -333,7 +340,8 @@
         ],
         "release_year": 2015,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-na-samusedition",
@@ -374,7 +382,8 @@
         ],
         "release_year": 2015,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:newnintendo3dsxl-red001-na-thelegendofmajorasmaskedition",
@@ -416,7 +425,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackblue",
@@ -447,7 +457,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-blackred",
@@ -478,7 +489,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentblue",
@@ -509,7 +521,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo2ds-ftr001-napal-transparentred",
@@ -539,7 +552,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-aquablue",
@@ -575,7 +589,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-cobaltblue",
@@ -605,7 +620,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-cosmoblack",
@@ -646,7 +662,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-flamered",
@@ -676,7 +693,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-mistypink",
@@ -706,7 +724,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3ds-ctr001-world-pearlwhite",
@@ -736,7 +755,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-blueblack",
@@ -766,7 +786,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-na-newsupermariobros2limitededition",
@@ -807,7 +828,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-pinkwhite",
@@ -837,7 +859,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-redblack",
@@ -867,7 +890,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-world-silverblack",
@@ -904,7 +928,8 @@
         ],
         "release_year": 2013,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+        "source_url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:3ds:nintendo3dsxl-spr001-napal-thelegendofzeldaalinkbetweenworldslimitededition",

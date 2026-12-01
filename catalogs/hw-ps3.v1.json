@@ -151,7 +151,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cecha00-jp-pianoblack-20gb",
@@ -182,7 +183,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cecha01-na-pianoblack-20gb",
@@ -213,7 +215,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechb00-jp-pianoblack-60gb",
@@ -244,7 +247,8 @@
         ],
         "release_year": 2006,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechb01-na-pianoblack-60gb",
@@ -275,7 +279,8 @@
         ],
         "release_year": 2007,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-ceche01-na-pianoblack-80gb",
@@ -306,7 +311,8 @@
         ],
         "release_year": 2007,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-cechg01-na-pianoblack-40gb",
@@ -336,7 +342,8 @@
         ],
         "release_year": 2007,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3-pal-pianoblack-60gb",
@@ -367,7 +374,8 @@
         ],
         "release_year": 2009,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2000a-world-charcoalblack-120gb",
@@ -431,7 +439,8 @@
         ],
         "release_year": 2010,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2500a-world-charcoalblack-160gb",
@@ -462,7 +471,8 @@
         ],
         "release_year": 2010,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech2500b-world-charcoalblack-320gb",
@@ -493,7 +503,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech3000a-world-charcoalblack-160gb",
@@ -524,7 +535,8 @@
         ],
         "release_year": 2011,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3slim-cech3000b-world-charcoalblack-320gb",
@@ -621,7 +633,8 @@
         ],
         "release_year": 2012,
         "source": "curated",
-        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+        "source_url": "https://en.wikipedia.org/wiki/PlayStation_3_models",
+        "unverified": true
       },
       "developer": null,
       "external_id": "hw:ps3:playstation3superslim-cech4000c-world-charcoalblack-500gb",
