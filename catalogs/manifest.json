@@ -210,6 +210,17 @@
       "version": "1.2.0"
     },
     {
+      "checksum": "sha256:571879d789209c8a2e810a610a5395ecae72255c83e12e3b050acd7f40995206",
+      "description": "Ediciones de Editorial Minotauro de J.R.R. Tolkien y sobre Tolkien (España, Argentina, México y Colombia): cada ISBN/formato/año es una edición.",
+      "id": "books-minotauro-tolkien",
+      "item_count": 197,
+      "name": "Libros Minotauro: J.R.R. Tolkien",
+      "path": "books-minotauro-tolkien.v1.json",
+      "system": "books-minotauro-tolkien",
+      "updated_at": "2026-12-01T03:37:09Z",
+      "version": "1.0.0"
+    },
+    {
       "checksum": "sha256:cbb75276bc7bc655e1947133c1f150da631992f5ab8a4a10b1b6fd8dedabbe64",
       "description": "Todas las ediciones físicas de Dreamcast",
       "id": "dreamcast",
@@ -848,6 +859,6 @@
       "version": "1.0.0"
     }
   ],
-  "generated_at": "2026-12-01T03:16:24Z",
+  "generated_at": "2026-12-01T03:37:09Z",
   "schema_version": "1.0"
 }

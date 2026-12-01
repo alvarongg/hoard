@@ -169,3 +169,21 @@ confirma, y las ambiguas llevan `custom_fields.possible_duplicate_of`.
 
 `mapper.py`, `wikidata.py` y `covers.apply_covers` son el generador SPARQL anterior de NES y
 Genesis; ya no se usa desde `build.py` (NES/Genesis salen ahora de No-Intro).
+
+## Libros Minotauro (Tolkien)
+
+`python3 -m scripts.gen_catalog.books [--no-network]` builds
+`catalogs/books-minotauro-tolkien.v1.json` (kind `book`, sub-category
+Libros → Minotauro) and updates the manifest entry.
+
+- Sources: Open Library (search → works → editions, filtered to publisher
+  "Minotauro", ≤ 1 req/s) and Google Books (`inpublisher:minotauro`; skipped
+  when the daily quota is exhausted). Responses are cached under
+  `scripts/gen_catalog/.cache/books/`, so re-runs and `--no-network` are offline.
+- Merge by ISBN-13 (ISBN-10 converted); without ISBN by title+year+format.
+- Works (`related_items_group`) come from curated rules in
+  `scripts/gen_catalog/books/works.py`; unmatched titles fall back to a
+  title-based group (`other-*`).
+- The `books/` package takes the place of a `books.py` module; the code lives
+  in `books/catalog.py`, `collect.py`, `fetch.py`.
+- Tests: `backend/tests/unit/test_services/test_catalog_books.py` (no network).
