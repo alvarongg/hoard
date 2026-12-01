@@ -150,6 +150,14 @@ Los precios se guardan en la moneda original y se convierten a USD y ARS con la 
 | Movimiento mixto | Direcciones contrarias o sin patrón claro. |
 | Sin comparación / Pocos datos | Faltan lecturas con cotización (hacen falta al menos 2). |
 
+## Préstamos, mantenimiento y avisos
+
+- **Préstamos** (menú *Préstamos* y panel en la página de cada ejemplar): registrá a quién se lo prestaste, fecha, devolución esperada y contacto. Un ejemplar solo puede estar prestado una vez a la vez. La vista *Prestados ahora* ordena por devolución esperada y destaca los **vencidos** (con texto "N días vencido", no solo color); *Marcar devuelto* cierra el préstamo. El historial por ejemplar conserva todos los préstamos anteriores.
+- **Mantenimiento** (menú *Mantenimiento* y panel en cada ejemplar): programá tareas con fecha límite y, opcionalmente, un **intervalo en días**. Al marcar una tarea recurrente como hecha se crea sola la siguiente (fecha de hecho + intervalo). El planificador ofrece vista **lista** (pendientes, vencidos, hechos) y vista **calendario** mensual.
+- **Avisos** (campana del encabezado): lista préstamos vencidos o por vencer (3 días) y mantenimientos vencidos o próximos (14 días). Se calcula en el servidor al consultar (`GET /api/notifications`), sin servicios externos ni internet.
+- Para desarrolladores: `backend/core/events.py` es un bus de eventos interno (`loan.created`, `loan.returned`, `maintenance.created`, `maintenance.completed`) donde otros módulos pueden suscribirse con `subscribe()`; no envía nada fuera del servidor.
+- Migración: `010_loans_maintenance` (tabla `item_loans`, columna `maintenance_schedules.interval_days`); en producción también se aplica de forma idempotente al arrancar.
+
 ## Offline
 
 La aplicación es una PWA instalable (la actualización se ofrece con un aviso, no es automática). Sin conexión:

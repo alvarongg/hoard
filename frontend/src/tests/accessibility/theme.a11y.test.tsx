@@ -11,6 +11,10 @@ import { ThemeProvider } from "../../theme/ThemeProvider";
 expect.extend(toHaveNoViolations);
 
 // Mock i18n
+vi.mock("../../hooks/useNotifications", () => ({
+  useNotifications: () => ({ data: { items: [], count: 0, criticalCount: 0 } }),
+}));
+
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string) => key,
