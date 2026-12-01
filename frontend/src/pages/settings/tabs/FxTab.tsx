@@ -8,6 +8,7 @@ import { useAuth } from "../../../hooks/useAuth";
 import { fxApi } from "../../../services/fxApi";
 import { formatCurrency } from "../../../lib/money";
 import { FX_RATE_TYPES } from "../../../types/fx";
+import { FxManualCard } from "../FxManualCard";
 
 export function FxTab() {
   const { t } = useTranslation();
@@ -44,6 +45,7 @@ export function FxTab() {
 
   return (
     <div className="space-y-4">
+      <FxManualCard isAdmin={user?.role === "admin"} />
       <Card>
         <CardHeader>
           <CardTitle>{t("fx.title")}</CardTitle>
@@ -75,7 +77,9 @@ export function FxTab() {
               </tbody>
             </table>
           </div>
-          {user?.role === "admin" && (
+          {user?.role === "admin" &&
+            latest.data?.settings.onlineProvider !== "off" &&
+            !latest.data?.offline && (
             <Button variant="outline" size="sm" disabled={refresh.isPending} onClick={() => refresh.mutate()}>
               {refresh.isPending ? t("fx.refreshing") : t("fx.refresh")}
             </Button>

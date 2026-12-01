@@ -15,7 +15,7 @@ from api.models.collection import (
     CollectionItemMembership,
 )
 from api.models.dashboard import DismissedAlert
-from api.models.fx import FxRate
+from api.models.fx import FxManualRate, FxRate
 from api.models.image import ItemImage
 from api.models.item_attachment import ItemAttachment
 from api.models.item_relation import ItemRelation
@@ -51,6 +51,7 @@ __all__ = [
     "CollectionItem",
     "CollectionItemMembership",
     "DismissedAlert",
+    "FxManualRate",
     "FxRate",
     "ItemAccessory",
     "ItemAttachment",

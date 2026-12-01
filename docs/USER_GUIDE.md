@@ -145,7 +145,21 @@ Cada widget indica cuántos ítems usaron cada fuente.
 
 ## Dólar vs peso
 
-Los precios se guardan en la moneda original y se convierten a USD y ARS con la cotización **del día en que se registraron** (o la anterior más cercana). La cotización viene de dolarapi.com (valores actuales, cada 6 horas) y argentinadatos.com (historia: oficial, blue, bolsa/MEP y contado con liqui). Por defecto se usa el dólar **blue**, lado **venta**; se cambia en Configuración → General.
+Los precios se guardan en la moneda original y se convierten a USD y ARS con la cotización **del día en que se registraron** (o la anterior más cercana). La cotización se carga **a mano** (Configuración → Cotización: cualquier par de monedas, con fecha y fuente) o, si se activa, desde un proveedor online opcional (dolarapi.com y argentinadatos.com; viene apagado). Con `OFFLINE_MODE=true` el proveedor online queda bloqueado. Por defecto se usa el dólar **blue**, lado **venta**; se cambia en Configuración → General.
+
+**Cotizaciones manuales y moneda base.** En Configuración → Cotización cargás tasas del tipo «1 EUR = 1,08 USD» para cualquier moneda; las conversiones entre monedas sin tasa directa cruzan por USD. La **moneda base** define en qué moneda se expresan los totales. El valor de la colección usa estas tasas.
+
+## Importar precios desde un archivo
+
+Configuración → Datos → **Importar precios**: subí un CSV o JSON local, elegí qué columna es el precio y cómo identificar el ítem (id de catálogo, EAN/UPC/SKU/ISBN o nombre exacto), mirá la **vista previa** con los errores por fila (sin match, ambiguo, precio inválido) y confirmá. Los precios van al historial de precios; si ya existe el mismo (ítem, estado, fecha, fuente) se omite o se actualiza según elijas. Funciona sin internet.
+
+## Alertas de precio con fuente local
+
+Los precios importados o cargados a mano también disparan alertas en el centro de avisos de la página principal: si el último precio de un ítem de la wishlist está por debajo de su precio máximo, aparece «Bajo tu objetivo» sin necesitar la extensión.
+
+## Scraper opcional
+
+`docker compose --profile scraper up -d scraper` levanta un servicio aparte (apagado por defecto) que lee las páginas de los seguimientos vencidos. Solo visita los hosts de `SCRAPER_ALLOWED_HOSTS`, respeta robots.txt y espera `SCRAPER_MIN_INTERVAL_SECONDS` entre pedidos al mismo host. Lee precios de JSON-LD (schema.org) o meta tags.
 
 **Veredicto de un movimiento** (se compara el precio inicial y final en USD y en ARS; ±2 % cuenta como "sin cambio"):
 

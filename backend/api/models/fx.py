@@ -26,3 +26,24 @@ class FxRate(Base, UUIDMixin):
 
     def __repr__(self) -> str:
         return f"<FxRate({self.rate_type} {self.rate_date} sell={self.sell})>"
+
+
+class FxManualRate(Base, UUIDMixin):
+    """A hand-entered exchange rate: 1 ``base`` = ``rate`` ``quote`` on ``rate_date``."""
+
+    __tablename__ = "fx_manual_rates"
+    __table_args__ = (
+        UniqueConstraint("rate_date", "base", "quote", name="uq_fx_manual_date_pair"),
+    )
+
+    rate_date: Mapped[date] = mapped_column(Date, nullable=False, index=True)
+    base: Mapped[str] = mapped_column(String(3), nullable=False, index=True)
+    quote: Mapped[str] = mapped_column(String(3), nullable=False, index=True)
+    rate: Mapped[Decimal] = mapped_column(Numeric(18, 8), nullable=False)
+    source: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime, server_default=func.now(), nullable=False
+    )
+
+    def __repr__(self) -> str:
+        return f"<FxManualRate({self.base}/{self.quote} {self.rate_date} {self.rate})>"

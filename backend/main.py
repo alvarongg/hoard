@@ -63,6 +63,7 @@ from api.routes.locations import router as locations_router
 from api.routes.lookup import router as lookup_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
+from api.routes.price_import import router as price_import_router
 from api.routes.price_watches import ext_router as extension_router
 from api.routes.price_watches import router as price_watches_router
 from api.routes.search import router as search_router
@@ -105,9 +106,10 @@ async def _fx_loop() -> None:
         try:
             async with async_session_factory() as session:
                 svc = FxService(session)
-                if await svc.needs_backfill():
-                    await svc.backfill()
-                await svc.refresh_latest()
+                if await svc.online_enabled():  # opt-in provider, never in OFFLINE_MODE
+                    if await svc.needs_backfill():
+                        await svc.backfill()
+                    await svc.refresh_latest()
         except asyncio.CancelledError:
             raise
         except Exception:  # provider down: retry on the next cycle
@@ -212,6 +214,7 @@ app.include_router(item_components_collection_router, prefix="/api", dependencie
 app.include_router(item_components_router, prefix="/api", dependencies=_AUTH)
 app.include_router(search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_history_router, prefix="/api", dependencies=_AUTH)
+app.include_router(price_import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(transactions_router, prefix="/api", dependencies=_AUTH)
 app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
 app.include_router(dashboard_router, prefix="/api", dependencies=_AUTH)
