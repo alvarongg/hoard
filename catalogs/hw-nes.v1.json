@@ -25,7 +25,7 @@
         "role": "documentation"
       },
       {
-        "default": true,
+        "default": false,
         "key": "inserts",
         "name_en": "Inserts",
         "name_es": "Insertos",
@@ -95,7 +95,7 @@
       "category": "Videojuegos",
       "sub_category": "NES"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [

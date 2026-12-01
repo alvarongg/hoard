@@ -23,191 +23,191 @@
       "version": "1.0.0"
     },
     {
-      "checksum": "sha256:f0f78269a860591f60c9e00dbbd0587ceaf167aed44d3d6b14274dac0f1e30a9",
+      "checksum": "sha256:9763762a4280c32f61ba6dc03e9ee43e3f63653dddbaaa32afeb63c3fec579f8",
       "description": "Mandos y accesorios de Nintendo 3DS: variantes, regiones y ediciones",
       "id": "acc-3ds",
       "item_count": 3,
       "name": "Nintendo 3DS (accesorios)",
       "path": "acc-3ds.v1.json",
       "system": "acc-3ds",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:2575eb9da2855b4070b8cb02ab4896441ab2b731353a9ee863b1a870670ced4b",
+      "checksum": "sha256:736bf2be2c39836fe1cae78e040bd3f51ca7e8201c42c4ea8eab29e3ee6e3776",
       "description": "Mandos y accesorios de Sega Dreamcast: variantes, regiones y ediciones",
       "id": "acc-dreamcast",
       "item_count": 2,
       "name": "Sega Dreamcast (accesorios)",
       "path": "acc-dreamcast.v1.json",
       "system": "acc-dreamcast",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:56d3260830d2d72475ba70b560cf5310746c0d244a8ad6be1ba5c89069c680db",
+      "checksum": "sha256:6cb44f8dc96d5bf858d713935151f5c9062c309c39e0eea3e1658c570f668dbc",
       "description": "Mandos y accesorios de Nintendo Game Boy / Game Boy Color: variantes, regiones y ediciones",
       "id": "acc-gameboy",
       "item_count": 25,
       "name": "Nintendo Game Boy / Game Boy Color (accesorios)",
       "path": "acc-gameboy.v1.json",
       "system": "acc-gameboy",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:ce2bffea47b91f514ffddf36f829110e467d4f10b136bcb60db80a428c640105",
+      "checksum": "sha256:673c89bbb290a8e4df37c741f78cdc1dede9c378268ce4ea369dda36104d22a5",
       "description": "Mandos y accesorios de Nintendo Game Boy Advance: variantes, regiones y ediciones",
       "id": "acc-gba",
       "item_count": 3,
       "name": "Nintendo Game Boy Advance (accesorios)",
       "path": "acc-gba.v1.json",
       "system": "acc-gba",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:af9824bcaee62f537cf8702c2a0ef7bb53f60371261514684f2fe910f04a8421",
+      "checksum": "sha256:4faa7576c01c5c4c59b80770b3d2e66853de82c9d5caa591bbb0f67eb1ff2c42",
       "description": "Mandos y accesorios de Nintendo GameCube: variantes, regiones y ediciones",
       "id": "acc-gc",
       "item_count": 3,
       "name": "Nintendo GameCube (accesorios)",
       "path": "acc-gc.v1.json",
       "system": "acc-gc",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:9dc22961687484cd0c4a543824e26f87594d24eb2bc527489034825595b61421",
+      "checksum": "sha256:bf8e376b19e850b40cc63d1004c711cdd7503c5238e81c69c6592fcec05482bd",
       "description": "Mandos y accesorios de Sega Mega Drive / Genesis (+ Mega-CD, 32X): variantes, regiones y ediciones",
       "id": "acc-genesis",
       "item_count": 6,
       "name": "Sega Mega Drive / Genesis (+ Mega-CD, 32X) (accesorios)",
       "path": "acc-genesis.v1.json",
       "system": "acc-genesis",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:cd5dee2af5c34a282551efc9fca6b07925e670bdf990a238182bc9108845dc7d",
+      "checksum": "sha256:557e5ba253582e79d0b92d19983113742782e6424c2d99f01a64ca44e3d11811",
       "description": "Mandos y accesorios de Nintendo 64 / 64DD: variantes, regiones y ediciones",
       "id": "acc-n64",
       "item_count": 13,
       "name": "Nintendo 64 / 64DD (accesorios)",
       "path": "acc-n64.v1.json",
       "system": "acc-n64",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:ecb8c89e122385cf53ff1dcdc99f4d6545f2738e9a5ff35701eb4922b9a8e65f",
+      "checksum": "sha256:9792f280de1d76f71e7a3b69051ed606c316555101514c370c92b3a8a58fab42",
       "description": "Mandos y accesorios de Nintendo DS: variantes, regiones y ediciones",
       "id": "acc-nds",
       "item_count": 3,
       "name": "Nintendo DS (accesorios)",
       "path": "acc-nds.v1.json",
       "system": "acc-nds",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:3fdfe673fb6731492d876cd5a3552aa8d7c1f923b5349a049215c2b83eeed267",
+      "checksum": "sha256:4234120e94f73036362fb1ca0b6decfe7fe9ad5a4d80c4c9970717d4614f13bd",
       "description": "Mandos y accesorios de Nintendo Entertainment System / Famicom: variantes, regiones y ediciones",
       "id": "acc-nes",
       "item_count": 21,
       "name": "Nintendo Entertainment System / Famicom (accesorios)",
       "path": "acc-nes.v1.json",
       "system": "acc-nes",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:27dfab328c9aecd174f21ec6f745ba6e936a9ee8f3853810045c43bb2fc6c1a3",
+      "checksum": "sha256:1ab2047aa1d7e158aee1662ebd066aabbc6098f207fdbf4e4c18ea6dc5affb12",
       "description": "Mandos y accesorios de Sony PlayStation 2: variantes, regiones y ediciones",
       "id": "acc-ps2",
       "item_count": 12,
       "name": "Sony PlayStation 2 (accesorios)",
       "path": "acc-ps2.v1.json",
       "system": "acc-ps2",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:210a61a6e8cf9a23efd322789356b840ff9e610943a23099eba8261fd701611d",
+      "checksum": "sha256:ebef0181616306f7bc347ef068451bfd79a3c84189021b7afd36578d2b308b8a",
       "description": "Mandos y accesorios de Sony PlayStation 3: variantes, regiones y ediciones",
       "id": "acc-ps3",
       "item_count": 3,
       "name": "Sony PlayStation 3 (accesorios)",
       "path": "acc-ps3.v1.json",
       "system": "acc-ps3",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:3c24c0302ee14fc4702bb7eec429943b6ec52148c23ca8cbec30a2a49feabe66",
+      "checksum": "sha256:fe145c85d02c1cd9d18691174fb4b4c66426d3c17b6ec02038ff750d232fbc99",
       "description": "Mandos y accesorios de Sony PlayStation: variantes, regiones y ediciones",
       "id": "acc-psx",
       "item_count": 14,
       "name": "Sony PlayStation (accesorios)",
       "path": "acc-psx.v1.json",
       "system": "acc-psx",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:40f83984e5ab8241428f3b45bcf2232b556d56418018462bb587bdc7749cf4bf",
+      "checksum": "sha256:b94340cf9e23f4b97cba93746b1fd65d7f8e4f3558fb711c96bfebb63cee0145",
       "description": "Mandos y accesorios de Sega Saturn: variantes, regiones y ediciones",
       "id": "acc-saturn",
       "item_count": 1,
       "name": "Sega Saturn (accesorios)",
       "path": "acc-saturn.v1.json",
       "system": "acc-saturn",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:ca61c4100e5ed4adb057ae30dc15fec2ca77816b50fbfd74872ea803d0d469f5",
+      "checksum": "sha256:9b5e4e53b525cb18bfc51d8429d97fdfd6b026fa3fcf19722cc536ea95c7b17a",
       "description": "Mandos y accesorios de Sega Master System: variantes, regiones y ediciones",
       "id": "acc-sms",
       "item_count": 1,
       "name": "Sega Master System (accesorios)",
       "path": "acc-sms.v1.json",
       "system": "acc-sms",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:4d0aa93fa2d77b24d4afa9dcd65442566dc123788fe8ac8eeafb0b7bc0bd8fe3",
+      "checksum": "sha256:1253855b105cea494b325e64c8e239a919dad905505dd08c4c1610dc0e4a378a",
       "description": "Mandos y accesorios de Super Nintendo / Super Famicom: variantes, regiones y ediciones",
       "id": "acc-snes",
       "item_count": 10,
       "name": "Super Nintendo / Super Famicom (accesorios)",
       "path": "acc-snes.v1.json",
       "system": "acc-snes",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:8b345d8c084f48372a730805ae05fb615cc234a6ff0214e44b0d6446681523f0",
+      "checksum": "sha256:626ef1e8057ff3f62b5e9107cce4fc88cbd97b15e779e2e9b5b81e56a8c8517f",
       "description": "Mandos y accesorios de Nintendo Switch: variantes, regiones y ediciones",
       "id": "acc-switch",
       "item_count": 11,
       "name": "Nintendo Switch (accesorios)",
       "path": "acc-switch.v1.json",
       "system": "acc-switch",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:b2289764b491724c27fe403993e83a4859eb300a5c4122acd309c9f1790f1836",
+      "checksum": "sha256:9ec1907d75c924dea9a684af3fb7058dd7a08e9480b0472fb0c5ea9c39065cc1",
       "description": "Mandos y accesorios de Nintendo Wii: variantes, regiones y ediciones",
       "id": "acc-wii",
       "item_count": 20,
       "name": "Nintendo Wii (accesorios)",
       "path": "acc-wii.v1.json",
       "system": "acc-wii",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
       "checksum": "sha256:cbb75276bc7bc655e1947133c1f150da631992f5ab8a4a10b1b6fd8dedabbe64",
@@ -287,312 +287,312 @@
       "version": "1.0.0"
     },
     {
-      "checksum": "sha256:dba0ee514aadd2f2ba9b6837cac720864db1e2b01a909af81111889d916cda6d",
+      "checksum": "sha256:4b3e66fef753705a861d07d196c6e63eed9b0f24fb0415b5850afd5871b8a23d",
       "description": "Consolas y variantes de Nintendo 3DS: modelos, regiones, colores y ediciones especiales",
       "id": "hw-3ds",
       "item_count": 25,
       "name": "Nintendo 3DS (hardware)",
       "path": "hw-3ds.v1.json",
       "system": "hw-3ds",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:9f9453cd8cb6d5d00ad5256b43d7c32422defa82098ad9c18381823ca48bcb52",
+      "checksum": "sha256:882a62aaf9c2356d540eb5bdb11694d5ce8966df6a2110115a484062fe6e0818",
       "description": "Consolas y variantes de Sega Dreamcast: modelos, regiones, colores y ediciones especiales",
       "id": "hw-dreamcast",
       "item_count": 10,
       "name": "Sega Dreamcast (hardware)",
       "path": "hw-dreamcast.v1.json",
       "system": "hw-dreamcast",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:46ad5cd965b62e018f3b8b8ef3d2d8a600774c1585322dc206824170a756a877",
+      "checksum": "sha256:67a53ee436adb7cf1b00450f2b6bd35a1d50b3ba6ff5328e2fe1d7447870f8b4",
       "description": "Consolas y variantes de Nintendo Game Boy / Game Boy Color: modelos, regiones, colores y ediciones especiales",
       "id": "hw-gameboy",
       "item_count": 33,
       "name": "Nintendo Game Boy / Game Boy Color (hardware)",
       "path": "hw-gameboy.v1.json",
       "system": "hw-gameboy",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:9dd48b7018bc1c2ccc04cc4c22f00c3d2dd200be52a200ee99244154003cb60a",
+      "checksum": "sha256:4156c0da47a22a447d2785a48529a0ef8f2122f4b20d5330d6c1dcd94385143c",
       "description": "Consolas y variantes de Nintendo Game Boy Advance: modelos, regiones, colores y ediciones especiales",
       "id": "hw-gba",
       "item_count": 45,
       "name": "Nintendo Game Boy Advance (hardware)",
       "path": "hw-gba.v1.json",
       "system": "hw-gba",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:20640bc9b9e63431558a24afd94068fa8a42434c0f195e69966e46546bea0d99",
+      "checksum": "sha256:1cb2332eb11f1c97b31354f1c291520417adbc9834a5dd6a1b90400c8ed2c50f",
       "description": "Consolas y variantes de Nintendo GameCube: modelos, regiones, colores y ediciones especiales",
       "id": "hw-gc",
       "item_count": 13,
       "name": "Nintendo GameCube (hardware)",
       "path": "hw-gc.v1.json",
       "system": "hw-gc",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:82fadf92c4b438ed1fe1315279cd485f8eb75e2c2775ae152bb3c9725deab038",
+      "checksum": "sha256:21026664f2315901f726772847d195f43b68dd72f70ddcad40f876f10fb149c2",
       "description": "Consolas y variantes de Sega Mega Drive / Genesis (+ Mega-CD, 32X): modelos, regiones, colores y ediciones especiales",
       "id": "hw-genesis",
       "item_count": 30,
       "name": "Sega Mega Drive / Genesis (+ Mega-CD, 32X) (hardware)",
       "path": "hw-genesis.v1.json",
       "system": "hw-genesis",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:e391de524191553fe5506fba8f22439401008283831c3e4cf41ee43703824ef1",
+      "checksum": "sha256:ea03c9ab15bd77f671fa45b6a9cd87a9461147f4b933873206781095b3a7cc0b",
       "description": "Consolas y variantes de Sega Game Gear: modelos, regiones, colores y ediciones especiales",
       "id": "hw-gg",
       "item_count": 11,
       "name": "Sega Game Gear (hardware)",
       "path": "hw-gg.v1.json",
       "system": "hw-gg",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:3b0042be34e6e31998dc8295e504ec5503c9033804234bb1cc2c802eaa1ab94d",
+      "checksum": "sha256:7358a119543c27f26f520d8efd2bb14ada0f1c23fd527f80b164af16b9180977",
       "description": "Consolas y variantes de Nintendo 64 / 64DD: modelos, regiones, colores y ediciones especiales",
       "id": "hw-n64",
       "item_count": 17,
       "name": "Nintendo 64 / 64DD (hardware)",
       "path": "hw-n64.v1.json",
       "system": "hw-n64",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:2c238ba539484efdb977d1805bc0f23dacf9078893b7f0551492292466a8f42f",
+      "checksum": "sha256:b03ed3400535f6988b0d3b4559ea6928f543f0c07bcc0f39b6a7a7b8d4c81a2d",
       "description": "Consolas y variantes de Nintendo DS: modelos, regiones, colores y ediciones especiales",
       "id": "hw-nds",
       "item_count": 16,
       "name": "Nintendo DS (hardware)",
       "path": "hw-nds.v1.json",
       "system": "hw-nds",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:48df06fde95fdf4aef39dc58cc22c174681698b066a5642d26ac9b8e9203c877",
+      "checksum": "sha256:39343fa20a4f16773e178a8c3ff21d469a8ac6bb25e6143c66597a5a67948619",
       "description": "Consolas y variantes de SNK Neo Geo AES / MVS / CD: modelos, regiones, colores y ediciones especiales",
       "id": "hw-neogeo",
       "item_count": 10,
       "name": "SNK Neo Geo AES / MVS / CD (hardware)",
       "path": "hw-neogeo.v1.json",
       "system": "hw-neogeo",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:d9dca7567414cf1918fdff9a073d199470169209466fd9f0a684cd35f96a98dd",
+      "checksum": "sha256:b4a43a792f53c1eb9f10cb21aeeadbc454ba9d7a88142918bf3c4c241256cf53",
       "description": "Consolas y variantes de Nintendo Entertainment System / Famicom: modelos, regiones, colores y ediciones especiales",
       "id": "hw-nes",
       "item_count": 43,
       "name": "Nintendo Entertainment System / Famicom (hardware)",
       "path": "hw-nes.v1.json",
       "system": "hw-nes",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:f3fc7c9ee8ca04b0215deb245bcb61546b0065555bc23097003cf3ddeb66d4a4",
+      "checksum": "sha256:19d847a7fc4a96af6350e39f237b91238803870fd3ea2c80f56002eb011ff87e",
       "description": "Consolas y variantes de SNK Neo Geo Pocket / Color: modelos, regiones, colores y ediciones especiales",
       "id": "hw-ngp",
       "item_count": 8,
       "name": "SNK Neo Geo Pocket / Color (hardware)",
       "path": "hw-ngp.v1.json",
       "system": "hw-ngp",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:b45807b0c6bf34965b260bff2bd9df5149089351e893376335ce48140757e25e",
+      "checksum": "sha256:a994687361f6dd04ca108d1ce8275e260a1697155614a547dfffb587851ba6c8",
       "description": "Consolas y variantes de Sega Pico: modelos, regiones, colores y ediciones especiales",
       "id": "hw-pico",
       "item_count": 4,
       "name": "Sega Pico (hardware)",
       "path": "hw-pico.v1.json",
       "system": "hw-pico",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:4c74acc299efea45631e8d39379b35298baf014336a95d09eb52233e667c4855",
+      "checksum": "sha256:47fda3a0093d03d0df0f3c101282ec865cc7516e9b28851629f02c3b30339166",
       "description": "Consolas y variantes de Pokémon mini: modelos, regiones, colores y ediciones especiales",
       "id": "hw-pokemini",
       "item_count": 3,
       "name": "Pokémon mini (hardware)",
       "path": "hw-pokemini.v1.json",
       "system": "hw-pokemini",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:1b5f3aadc3147aec88a16156ee77a2b8fb40f40eef0a233dea16a2d0f02fe84c",
+      "checksum": "sha256:0ef848b3ee9b61d33a88a46da8283c1b92ddbc280be3ff18a0b139f708eff4c9",
       "description": "Consolas y variantes de Sony PlayStation 2: modelos, regiones, colores y ediciones especiales",
       "id": "hw-ps2",
       "item_count": 23,
       "name": "Sony PlayStation 2 (hardware)",
       "path": "hw-ps2.v1.json",
       "system": "hw-ps2",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:f955f2a6a6b83cdc1d269f55943e537f38771d3121073c150bc73107bb6c88aa",
+      "checksum": "sha256:1f0d9fbcf9eb685ea83add083e06ec788205ab994772d2a4b3411257e00fa3ae",
       "description": "Consolas y variantes de Sony PlayStation 3: modelos, regiones, colores y ediciones especiales",
       "id": "hw-ps3",
       "item_count": 18,
       "name": "Sony PlayStation 3 (hardware)",
       "path": "hw-ps3.v1.json",
       "system": "hw-ps3",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:7f41645f62618a1194efbc7137ce0f2785a2cf2cd23ca425033d8904f767240b",
+      "checksum": "sha256:c91e33419400bb30b98ac999ea2c9e5055c38718081715feda553feb8e864381",
       "description": "Consolas y variantes de Sony PSP: modelos, regiones, colores y ediciones especiales",
       "id": "hw-psp",
       "item_count": 20,
       "name": "Sony PSP (hardware)",
       "path": "hw-psp.v1.json",
       "system": "hw-psp",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:a9a73ed6d6e884a73a5ced929db08f0e5ff9559895d7cb5d6f87b8bec54c054f",
+      "checksum": "sha256:c9e20794a1ef16eedd67d7b02d7a60a4e86a5d29b3d70ea7c7071abb75520a93",
       "description": "Consolas y variantes de Sony PlayStation: modelos, regiones, colores y ediciones especiales",
       "id": "hw-psx",
       "item_count": 35,
       "name": "Sony PlayStation (hardware)",
       "path": "hw-psx.v1.json",
       "system": "hw-psx",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:62736a1354608d54a39746d50dd1414b62421eb19a88b6ed128c0319dc9cb4d8",
+      "checksum": "sha256:16eeaf0e46fd39fc3d6bb6ad6ef305db46bfce6eb21ed261f7a8a51b671aa1c5",
       "description": "Consolas y variantes de Sega Saturn: modelos, regiones, colores y ediciones especiales",
       "id": "hw-saturn",
       "item_count": 9,
       "name": "Sega Saturn (hardware)",
       "path": "hw-saturn.v1.json",
       "system": "hw-saturn",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:10895d0c2aacceed6b969be6cd7b06b129e7a8d0ad1a2f505fd56fe4ea81347a",
+      "checksum": "sha256:8adfe1a581e200e908b8dbda609c38bdfcae04b7c7a567f67b3ff9dd724cf551",
       "description": "Consolas y variantes de Sega SG-1000: modelos, regiones, colores y ediciones especiales",
       "id": "hw-sg1000",
       "item_count": 7,
       "name": "Sega SG-1000 (hardware)",
       "path": "hw-sg1000.v1.json",
       "system": "hw-sg1000",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:06a37bce7a6a36ca45b37a96a7326fecc4de3af0f69d7908f21e164af45545fd",
+      "checksum": "sha256:61ef6eaa9502857134b63e51873e314b0443553db3806c54334da33792be39e4",
       "description": "Consolas y variantes de Sega Master System: modelos, regiones, colores y ediciones especiales",
       "id": "hw-sms",
       "item_count": 7,
       "name": "Sega Master System (hardware)",
       "path": "hw-sms.v1.json",
       "system": "hw-sms",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:04941753a8ed22a58dc0741c047977e79e6665ed34f9663bd3a8dd2a41d71dc9",
+      "checksum": "sha256:aaa34149503f16c9d34e163747b3530f1856996c98d50047f19513f95ced5e40",
       "description": "Consolas y variantes de Super Nintendo / Super Famicom: modelos, regiones, colores y ediciones especiales",
       "id": "hw-snes",
       "item_count": 16,
       "name": "Super Nintendo / Super Famicom (hardware)",
       "path": "hw-snes.v1.json",
       "system": "hw-snes",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:9c43deacfc553c12510a07aaa02da0145ef5ec9f0c8b8e8d6cbe00a72df0aff2",
+      "checksum": "sha256:834cc2600d266b0a59bf0897de555a9ab61f36c2e3cdc6d34614452618cfcbbc",
       "description": "Consolas y variantes de Nintendo Switch: modelos, regiones, colores y ediciones especiales",
       "id": "hw-switch",
       "item_count": 26,
       "name": "Nintendo Switch (hardware)",
       "path": "hw-switch.v1.json",
       "system": "hw-switch",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:1da7dfc76af029d938726265ac49a8f479f6901ed386ea949d53a477fa0cfb92",
+      "checksum": "sha256:eec6ebb535f2435b1790b01203f5313b1ef6b73639e679c49a8d5333f40d4dbb",
       "description": "Consolas y variantes de Nintendo Switch 2: modelos, regiones, colores y ediciones especiales",
       "id": "hw-switch2",
       "item_count": 6,
       "name": "Nintendo Switch 2 (hardware)",
       "path": "hw-switch2.v1.json",
       "system": "hw-switch2",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:df91e64faf4c2cd8c16eb1ab92390987d94eca2105dc6f1d4dd66bf017268865",
+      "checksum": "sha256:3cad22d0adda1dbe0319bc867daa88f0c89d98f131fe50a34844218e3a327328",
       "description": "Consolas y variantes de Nintendo Virtual Boy: modelos, regiones, colores y ediciones especiales",
       "id": "hw-vb",
       "item_count": 2,
       "name": "Nintendo Virtual Boy (hardware)",
       "path": "hw-vb.v1.json",
       "system": "hw-vb",
-      "updated_at": "2026-12-01T02:39:27Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:23Z",
+      "version": "1.1.0"
     },
     {
-      "checksum": "sha256:781a3992c344a06a877cf8883b10dc760956cabf4f587bfe9ba276d8718b0757",
+      "checksum": "sha256:c07846a168cc2dd6ad047b8f356d7b8d9f14dd0d80041d2f32e1f96d28a9ec57",
       "description": "Consolas y variantes de Sony PlayStation Vita: modelos, regiones, colores y ediciones especiales",
       "id": "hw-vita",
       "item_count": 14,
       "name": "Sony PlayStation Vita (hardware)",
       "path": "hw-vita.v1.json",
       "system": "hw-vita",
-      "updated_at": "2026-12-01T02:39:29Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:24Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:70c1f23d2a96ebfef5aaddfc60509799b54f2a2709004342bf7165d1a0c4b402",
+      "checksum": "sha256:122483025828b59ea6240de3a538c977a4e7dd7a3d9a45c3beea24f6ff6b3aac",
       "description": "Consolas y variantes de Nintendo Wii: modelos, regiones, colores y ediciones especiales",
       "id": "hw-wii",
       "item_count": 13,
       "name": "Nintendo Wii (hardware)",
       "path": "hw-wii.v1.json",
       "system": "hw-wii",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.1.0"
+      "updated_at": "2026-12-01T03:16:24Z",
+      "version": "1.2.0"
     },
     {
-      "checksum": "sha256:5cc3f4da996fa837a1fdb5fb7a8bb32d29424e21852d14c2797895201887d0f8",
+      "checksum": "sha256:e0cb5deb717d7742f55531600c8ce323ac6a57338f52a47547dc5454dd06b907",
       "description": "Consolas y variantes de Nintendo Wii U: modelos, regiones, colores y ediciones especiales",
       "id": "hw-wiiu",
       "item_count": 10,
       "name": "Nintendo Wii U (hardware)",
       "path": "hw-wiiu.v1.json",
       "system": "hw-wiiu",
-      "updated_at": "2026-12-01T02:39:28Z",
-      "version": "1.0.0"
+      "updated_at": "2026-12-01T03:16:24Z",
+      "version": "1.1.0"
     },
     {
       "checksum": "sha256:fab4b56cf111af13a2178ba8a39782e00d21c0d4015a0ce4ea941f411ace9441",
@@ -848,6 +848,6 @@
       "version": "1.0.0"
     }
   ],
-  "generated_at": "2026-12-01T02:39:29Z",
+  "generated_at": "2026-12-01T03:16:24Z",
   "schema_version": "1.0"
 }
