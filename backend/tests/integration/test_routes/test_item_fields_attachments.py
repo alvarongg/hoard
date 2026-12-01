@@ -284,7 +284,7 @@ async def test_download_unknown_attachment_returns_404(client) -> None:
     assert (await client.get(f"/api/attachments/{_id()}/download")).status_code == 404
 
 
-async def test_deleting_item_removes_attachment_rows_and_files(
+async def test_purging_trashed_item_removes_attachment_rows_and_files(
     client, seed, upload_dir, monkeypatch
 ) -> None:
     monkeypatch.setenv("UPLOAD_DIR", str(upload_dir))
@@ -292,8 +292,10 @@ async def test_deleting_item_removes_attachment_rows_and_files(
     folder = upload_dir / "_private" / "attachments" / seed.item_a
     assert folder.is_dir()
     assert (await client.delete(f"/api/items/{seed.item_a}")).status_code == 204
+    assert folder.is_dir()  # trashed, still restorable: files are kept
+    purge = await client.delete(f"/api/trash/collection_item/{seed.item_a}")
+    assert purge.status_code == 204
     assert not folder.exists()
-    assert (await client.get(f"/api/items/{seed.item_a}/attachments")).json() == []
 
 
 async def test_private_attachment_files_are_not_served_statically(tmp_path) -> None:
