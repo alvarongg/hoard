@@ -98,6 +98,13 @@ Este estado también decide qué precio de PriceCharting se usa para valorar la 
 - **Incompleto / A mejorar**: marcas para objetivos. *Incompleto* ("quiero completarlo") y *A mejorar* (con las partes a mejorar y la condición objetivo de cada una) muestran insignias en las listas y filtran.
 - Cada copia admite historial de transacciones, mantenimiento programado (por ejemplo cambio de batería) y el valor se puede refrescar a pedido.
 
+### Identificación, garantía, documentos y relaciones
+
+- **Serie, lote y región**: cada ejemplar tiene número de serie, lote y región propios (PAL, NTSC-U, NTSC-J…). La región del ejemplar manda sobre la del catálogo en filtros y facetas. El buscador de "Mis ítems" encuentra por serie y lote. Se incluyen en la exportación JSON, en el CSV de la colección (`/api/export/collections/{id}?format=csv`) y en la importación JSON.
+- **Garantía**: la ficha tiene fecha de compra y vencimiento de la garantía, con un aviso de estado (vigente, por vencer, vencida). Las garantías que vencen en los próximos 30 días aparecen en las alertas del dashboard y llevan a la ficha.
+- **Documentos**: en la ficha, "Documentos" adjunta facturas, manuales o certificados de grading (PDF, JPEG, PNG o WebP). Se guardan en el disco del servidor, bajo `UPLOAD_DIR/_private`, y solo se descargan con la sesión iniciada. Hay vista previa, descarga y borrado. El tamaño máximo es `ATTACHMENT_MAX_MB` (20 MB por defecto) y se valida el contenido del archivo, no solo su extensión.
+- **Ítems relacionados**: "Ítems relacionados" vincula esta copia con otras que ya tenés (manual, caja, DLC, consola, accesorio o relacionado) y se ve desde ambas fichas. Las partes de una misma copia (caja y manual en el mismo paquete) siguen en "Partes y estados".
+
 ### Buscadores
 
 - **Buscador de colecciones** (`Mis ítems`, `/my-items`, y la caja del encabezado): texto (título, edición, notas o etiquetas), colección, tipo, plataforma, región, país, años, condición, partes, autenticidad, dónde se compró, rangos de pagado y valor en USD, fechas de adquisición, fotos (con/sin) y estado (incompleto, a mejorar). Orden por recientes, título, valor, pagado, variación % o fecha de adquisición; vista grilla o lista; desde cada resultado se puede agregar a otra colección.

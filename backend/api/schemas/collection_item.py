@@ -122,6 +122,12 @@ class CollectionItemBase(BaseModel):
         None,
         description="Free-text notes about the item's condition",
     )
+    serial_number: str | None = Field(None, max_length=100, description="Serial number")
+    lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
+    region: str | None = Field(
+        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    )
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
         None,
         description="Extra per-item fields (jsonb)",
@@ -213,6 +219,12 @@ class CollectionItemUpdate(BaseModel):
     condition_notes: str | None = Field(
         None, description="Free-text notes about the item's condition"
     )
+    serial_number: str | None = Field(None, max_length=100, description="Serial number")
+    lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
+    region: str | None = Field(
+        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    )
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
         None, description="Extra per-item fields (jsonb)"
     )
@@ -255,6 +267,10 @@ class CollectionItemResponse(BaseModel):
     authenticity_notes: str | None = Field(None, description="Authenticity notes")
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")
+    serial_number: str | None = Field(None, description="Serial number")
+    lot_number: str | None = Field(None, description="Production lot / batch")
+    region: str | None = Field(None, description="Region of this copy")
+    warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(None, description="Extra fields")
     catalog_title: str | None = Field(
         None, description="Resolved title of the linked catalog item"

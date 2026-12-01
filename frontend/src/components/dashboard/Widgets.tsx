@@ -376,6 +376,12 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
           target: money(a.target, a.targetCurrency),
           shop: a.shop,
         });
+      case "warranty_expiring":
+        return t("dashboard.alerts.warranty", {
+          title: a.title,
+          date: a.expiresOn,
+          count: a.daysLeft ?? 0,
+        });
       case "back_in_stock":
         return t("dashboard.alerts.backInStock", { title: a.title, shop: a.shop });
       case "new_low":
@@ -403,10 +409,17 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
           {rows.map((a) => (
             <li key={a.key} className="flex items-start justify-between gap-2 text-sm">
               <span>
-                <Badge variant={a.kind === "watch_failing" ? "warning" : a.kind === "back_in_stock" ? "secondary" : "success"}>
+                <Badge variant={a.kind === "watch_failing" || a.kind === "warranty_expiring" ? "warning" : a.kind === "back_in_stock" ? "secondary" : "success"}>
                   {t(`dashboard.alerts.kind.${a.kind}`)}
                 </Badge>{" "}
-                <Link to={`/wishlist/${a.wishlistItemId}`} className={link}>
+                <Link
+                  to={
+                    a.kind === "warranty_expiring"
+                      ? `/collections/${a.collectionId}/items/${a.itemId}`
+                      : `/wishlist/${a.wishlistItemId}`
+                  }
+                  className={link}
+                >
                   {text(a)}
                 </Link>
                 <span className="ml-2 text-xs text-content-muted">{when(a.at, i18n.language)}</span>

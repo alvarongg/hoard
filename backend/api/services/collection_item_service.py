@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from sqlalchemy import exists, or_, select
+from sqlalchemy import delete, exists, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -17,10 +17,13 @@ from api.models.collection import (
     membership_filter,
 )
 from api.models.image import ItemImage
+from api.models.item_attachment import ItemAttachment
 from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
+from api.services.item_attachment_service import remove_item_attachment_files
 from api.services.item_parts_service import ItemPartsService
+from core.config import get_settings
 from core.exceptions import NotFoundError, ValidationError
 
 #: purchase_source -> (supplier name, supplier type). Created on first use.
@@ -270,8 +273,12 @@ class CollectionItemService:
             NotFoundError: If the item does not exist.
         """
         item = await self.get_by_id(item_id)
+        await self._db.execute(
+            delete(ItemAttachment).where(ItemAttachment.collection_item_id == item_id)
+        )
         await self._db.delete(item)
         await self._db.commit()
+        remove_item_attachment_files(get_settings().UPLOAD_DIR, item_id)
 
     # ------------------------------------------------------------------
     # Memberships

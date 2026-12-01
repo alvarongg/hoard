@@ -107,6 +107,10 @@ export interface CollectionItem {
   supplierName?: string | null;
   authenticityNotes: string | null;
   countryOfOrigin: string | null;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
   conditionNotes: string | null;
   customFields: Record<string, unknown> | null;
   catalogTitle: string | null;
@@ -141,6 +145,10 @@ export interface CollectionItemCreate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
 }
 
 export interface CollectionItemUpdate {
@@ -157,7 +165,7 @@ export interface CollectionItemUpdate {
   notes?: string;
   purchasePrice?: number;
   purchaseCurrency?: string;
-  purchaseDate?: string;
+  purchaseDate?: string | null;
   acquisitionType?: AcquisitionType;
   storageLocation?: string;
   supplierId?: string | null;
@@ -166,6 +174,10 @@ export interface CollectionItemUpdate {
   countryOfOrigin?: string;
   conditionNotes?: string;
   customFields?: Record<string, unknown>;
+  serialNumber?: string | null;
+  lotNumber?: string | null;
+  region?: string | null;
+  warrantyExpiresOn?: string | null;
 }
 
 export interface CatalogItem {

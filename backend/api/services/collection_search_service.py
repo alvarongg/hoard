@@ -72,6 +72,7 @@ class SearchParams:
 
 
 _PURCHASE_SOURCE = func.coalesce(Supplier.name, CollectionItem.acquisition_source)
+_REGION = func.coalesce(CollectionItem.region, CatalogItem.region)
 _COUNTRY = func.coalesce(CollectionItem.country_of_origin, CatalogItem.country)
 _ACQUIRED = func.coalesce(CollectionItem.acquisition_date, CollectionItem.purchase_date)
 _DISPLAY_TITLE = func.coalesce(CollectionItem.title_override, CatalogItem.title)
@@ -104,6 +105,8 @@ def _conditions(p: SearchParams, exclude: str | None = None) -> list[Any]:
                     CatalogItem.variation.ilike(like, escape="\\"),
                     CollectionItem.variant_description.ilike(like, escape="\\"),
                     CollectionItem.notes.ilike(like, escape="\\"),
+                    CollectionItem.serial_number.ilike(like, escape="\\"),
+                    CollectionItem.lot_number.ilike(like, escape="\\"),
                     Catalog.name.ilike(like, escape="\\"),
                     cast(CollectionItem.tags, Text).ilike(like, escape="\\"),
                 )
@@ -115,7 +118,7 @@ def _conditions(p: SearchParams, exclude: str | None = None) -> list[Any]:
     if p.platforms and exclude != "platform":
         out.append(Catalog.platform.in_(p.platforms))
     if p.regions and exclude != "region":
-        out.append(CatalogItem.region.in_(p.regions))
+        out.append(_REGION.in_(p.regions))
     if p.countries:
         out.append(_COUNTRY.in_(p.countries))
     if p.year_min is not None:
@@ -326,7 +329,9 @@ class CollectionSearchService:
                     "catalog_name": c.name,
                     "kind": c.kind,
                     "platform": c.platform,
-                    "region": ci.region,
+                    "region": r.region or ci.region,
+                    "serial_number": r.serial_number,
+                    "lot_number": r.lot_number,
                     "country": r.country_of_origin or ci.country,
                     "year": ci.release_year,
                     "condition": r.condition,
@@ -358,7 +363,7 @@ class CollectionSearchService:
         exprs = {
             "kind": Catalog.kind,
             "platform": Catalog.platform,
-            "region": CatalogItem.region,
+            "region": _REGION,
             "condition": CollectionItem.condition,
             "parts": CollectionItem.parts_summary["code"].as_string(),
             "authenticity": CollectionItem.authenticity,

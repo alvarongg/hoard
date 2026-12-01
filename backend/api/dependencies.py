@@ -25,8 +25,10 @@ from api.services.collection_stats_service import CollectionStatsService
 from api.services.csv_import_service import CsvImportService
 from api.services.export_service import ExportService
 from api.services.image_service import ImageService
+from api.services.item_attachment_service import ItemAttachmentService
 from api.services.item_component_service import ItemComponentService
 from api.services.item_parts_service import ItemPartsService
+from api.services.item_relation_service import ItemRelationService
 from api.services.json_import_service import JsonImportService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
@@ -271,3 +273,18 @@ def get_item_parts_service(
 def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
     """Provide a PartTypeService instance."""
     return PartTypeService(db)
+
+
+def get_item_attachment_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> ItemAttachmentService:
+    """Provide an ItemAttachmentService (documents under ``UPLOAD_DIR/_private``)."""
+    return ItemAttachmentService(db, settings.UPLOAD_DIR, settings.ATTACHMENT_MAX_MB)
+
+
+def get_item_relation_service(
+    db: AsyncSession = Depends(get_db),
+) -> ItemRelationService:
+    """Provide an ItemRelationService instance."""
+    return ItemRelationService(db)

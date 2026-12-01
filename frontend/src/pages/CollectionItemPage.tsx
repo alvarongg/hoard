@@ -2,7 +2,10 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useParams } from "react-router-dom";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { ItemAttachments } from "../components/items/ItemAttachments";
 import { ItemBadges } from "../components/items/ItemBadges";
+import { ItemIdentityFields, type ItemIdentityValues } from "../components/items/ItemIdentityFields";
+import { ItemRelations } from "../components/items/ItemRelations";
 import { ItemPhotoManager } from "../components/items/ItemPhotoManager";
 import { PartsEditor } from "../components/items/PartsEditor";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "../components/items/PurchaseSourceSelect";
@@ -42,6 +45,13 @@ export function CollectionItemPage() {
   const [toImprove, setToImprove] = useState(false);
   const [improve, setImprove] = useState<ImprovePart[]>([]);
   const [partState, setPartState] = useState<PartInput[]>([]);
+  const [identity, setIdentity] = useState<ItemIdentityValues>({
+    serialNumber: "",
+    lotNumber: "",
+    region: "",
+    purchaseDate: "",
+    warrantyExpiresOn: "",
+  });
   const [target, setTarget] = useState("");
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -57,6 +67,13 @@ export function CollectionItemPage() {
     setToComplete(Boolean(data.toComplete));
     setToImprove(Boolean(data.toImprove));
     setImprove(data.improveParts ?? []);
+    setIdentity({
+      serialNumber: data.serialNumber ?? "",
+      lotNumber: data.lotNumber ?? "",
+      region: data.region ?? "",
+      purchaseDate: data.purchaseDate ?? "",
+      warrantyExpiresOn: data.warrantyExpiresOn ?? "",
+    });
   }, [data]);
 
   useEffect(() => {
@@ -107,6 +124,11 @@ export function CollectionItemPage() {
         storageLocation: storage || undefined,
         notes: notes || undefined,
         variantDescription: variant || null,
+        serialNumber: identity.serialNumber.trim() || null,
+        lotNumber: identity.lotNumber.trim() || null,
+        region: identity.region.trim() || null,
+        purchaseDate: identity.purchaseDate || null,
+        warrantyExpiresOn: identity.warrantyExpiresOn || null,
         toComplete,
         toImprove,
         improveParts: toImprove ? improve : [],
@@ -170,6 +192,9 @@ export function CollectionItemPage() {
           <div className="md:col-span-2">
             <PurchaseSourceSelect value={source} onChange={setSource} />
           </div>
+        </div>
+        <div className="mt-3">
+          <ItemIdentityFields values={identity} onChange={setIdentity} />
         </div>
         {data.supplierName && (
           <p className="mt-2 text-sm text-gray-600">
@@ -262,6 +287,11 @@ export function CollectionItemPage() {
           </>
         )}
       </section>
+
+      <div className="mt-6 grid gap-6 xl:grid-cols-2">
+        <ItemAttachments itemId={itemId} />
+        <ItemRelations itemId={itemId} />
+      </div>
 
       <div className="mt-6">
         <ItemPhotoManager itemId={itemId} partKeys={template.map((p) => p.key)} />

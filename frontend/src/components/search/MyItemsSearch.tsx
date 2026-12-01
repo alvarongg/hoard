@@ -347,7 +347,9 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
           </Link>
         </h3>
         <p className="truncate text-xs text-content-muted">
-          {[hit.catalogName, hit.edition, hit.region, hit.year].filter(Boolean).join(" · ")}
+          {[hit.catalogName, hit.edition, hit.region, hit.year, hit.serialNumber && `S/N ${hit.serialNumber}`]
+            .filter(Boolean)
+            .join(" · ")}
         </p>
         <div className="flex flex-wrap gap-1">
           <Badge variant="secondary">{t(CONDITION_KEYS[hit.condition as ItemCondition] ?? "", { defaultValue: hit.condition })}</Badge>

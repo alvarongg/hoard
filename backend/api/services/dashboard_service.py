@@ -20,6 +20,7 @@ from api.models.price_watch import PriceObservation, PriceWatch
 from api.models.wishlist import WishlistItem
 from api.services.fx_service import analyze_move
 from api.services.valuation_service import Valuation, acquired_on, as_date
+from api.services.warranty_alerts import warranty_alerts
 
 PERIODS = (7, 30, 90)
 SPARK_POINTS = 24
@@ -615,6 +616,7 @@ class DashboardService:
                         "at": tail[-1].at,
                     }
                 )
+        out.extend(await warranty_alerts(self._db, today))
         dismissed = {k for (k,) in (await self._db.execute(select(DismissedAlert.alert_key))).all()}
         visible = [a for a in out if include_dismissed or a["key"] not in dismissed]
         for a in visible:

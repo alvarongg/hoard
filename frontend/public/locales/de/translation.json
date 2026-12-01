@@ -1257,6 +1257,74 @@
     "deleteConfirm": "Das Exemplar wird aus allen Sammlungen gelöscht. Sicher?",
     "deleteYes": "Ja, löschen"
   },
+  "itemExtras": {
+    "identity": {
+      "serial": "Seriennummer",
+      "lot": "Charge",
+      "region": "Region",
+      "purchaseDate": "Kaufdatum",
+      "warrantyExpires": "Garantieende",
+      "warranty": {
+        "active": "Garantie gültig · noch {{count}} T",
+        "expiringSoon": "Garantie läuft bald ab · noch {{count}} T",
+        "expired": "Garantie vor {{count}} T abgelaufen"
+      }
+    },
+    "attachments": {
+      "title": "Dokumente",
+      "hint": "Rechnung, Handbuch oder Grading-Zertifikat (PDF oder Bild). Gespeichert auf diesem Server und nur nach Anmeldung sichtbar.",
+      "kind": "Dokumenttyp",
+      "kinds": {
+        "invoice": "Rechnung",
+        "manual": "Handbuch",
+        "certificate": "Grading-Zertifikat",
+        "other": "Sonstiges"
+      },
+      "titleField": "Titel (optional)",
+      "upload": "Dokument anhängen",
+      "badType": "Nur PDF-, JPEG-, PNG- oder WebP-Dateien werden akzeptiert",
+      "error": "Das Dokument konnte nicht gespeichert werden",
+      "empty": "Keine Dokumente angehängt",
+      "preview": "Vorschau",
+      "previewOf": "Vorschau von {{name}}",
+      "previewAlt": "Vorschau von {{name}}",
+      "download": "Herunterladen",
+      "downloadOf": "{{name}} herunterladen",
+      "delete": "Löschen",
+      "deleteOf": "{{name}} löschen",
+      "deleteYes": "Ja, löschen"
+    },
+    "relations": {
+      "title": "Verknüpfte Artikel",
+      "hint": "Verknüpfe dieses Exemplar mit anderen, die du besitzt: Handbuch, Verpackung, DLC, Konsole oder Zubehör.",
+      "empty": "Keine verknüpften Artikel",
+      "add": "Artikel verknüpfen",
+      "type": "Der verknüpfte Artikel ist …",
+      "search": "In deinen Artikeln suchen",
+      "noResults": "Keine Artikel gefunden",
+      "link": "Verknüpfen",
+      "linkOf": "{{name}} verknüpfen",
+      "unlink": "Trennen",
+      "unlinkOf": "{{name}} trennen",
+      "error": "Der Artikel konnte nicht verknüpft werden",
+      "outgoing": {
+        "manual": "Handbuch",
+        "box": "Verpackung",
+        "dlc": "DLC",
+        "console": "Konsole",
+        "accessory": "Zubehör",
+        "related": "Verwandt"
+      },
+      "incoming": {
+        "manual": "Handbuch von",
+        "box": "Verpackung von",
+        "dlc": "DLC von",
+        "console": "Konsole von",
+        "accessory": "Zubehör von",
+        "related": "Verwandt"
+      }
+    }
+  },
   "sources": {
     "kinds": {
       "data": "Daten",
@@ -1424,8 +1492,10 @@
         "under_target": "Unter Ziel",
         "back_in_stock": "Wieder da",
         "new_low": "Neues Tief",
-        "watch_failing": "Messung fehlerhaft"
-      }
+        "watch_failing": "Messung fehlerhaft",
+        "warranty_expiring": "Garantie läuft ab"
+      },
+      "warranty": "{{title}}: Garantie endet am {{date}} (noch {{count}} T)"
     },
     "activity": {
       "title": "Letzte Aktivität",
