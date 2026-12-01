@@ -54,7 +54,9 @@
     "backups": "Sauvegardes",
     "settings": "Paramètres",
     "pending": "En attente",
-    "myItems": "Mes objets"
+    "myItems": "Mes objets",
+    "loans": "Prêts",
+    "maintenance": "Entretien"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -1614,5 +1616,72 @@
     "backupReady": "Sauvegarde téléchargée : {{file}}. Conservez-la avant de continuer.",
     "backupAgain": "Télécharger à nouveau",
     "backupFirst": "Le bouton de suppression s'active une fois la sauvegarde téléchargée."
+  },
+  "notifications": {
+    "title": "Rappels",
+    "bell": "Rappels : {{count}}",
+    "empty": "Rien ne demande votre attention.",
+    "kind": {
+      "loan_overdue": "{{title}} est en retard de {{days}} jours (prêté à {{detail}})",
+      "loan_due_soon": "{{title}} doit revenir dans {{days}} jours (prêté à {{detail}})",
+      "maintenance_overdue": "{{title}} : {{detail}} est en retard de {{days}} jours",
+      "maintenance_due_soon": "{{title}} : {{detail}} à faire dans {{days}} jours"
+    }
+  },
+  "loans": {
+    "title": "Prêts",
+    "pageTitle": "Objets prêtés",
+    "filter": "Filtrer les prêts",
+    "filters": {
+      "active": "Prêtés actuellement",
+      "overdue": "En retard",
+      "returned": "Rendus"
+    },
+    "empty": "Aucun prêt ici.",
+    "item": "Objet",
+    "borrower": "Prêté à",
+    "contact": "Contact",
+    "expectedReturn": "Retour prévu",
+    "loanedAt": "Prêté le",
+    "status": "Statut",
+    "onLoan": "Prêté",
+    "returnedOn": "Rendu le {{date}}",
+    "overdueDays": "{{count}} jours de retard",
+    "lend": "Prêter",
+    "lendError": "Impossible de prêter cet objet. Il est peut-être déjà prêté.",
+    "lentTo": "Prêté à {{name}}",
+    "expectedOn": "retour avant le {{date}}",
+    "markReturned": "Marquer rendu",
+    "markReturnedFor": "Marquer {{title}} comme rendu",
+    "history": "Historique des prêts",
+    "historyEmpty": "Cet objet n'a jamais été prêté.",
+    "stillOut": "toujours dehors"
+  },
+  "maintenance": {
+    "title": "Entretien",
+    "pageTitle": "Planificateur d'entretien",
+    "view": "Affichage",
+    "filter": "Filtrer l'entretien",
+    "views": {
+      "list": "Liste",
+      "calendar": "Calendrier"
+    },
+    "states": {
+      "pending": "À faire",
+      "overdue": "En retard",
+      "done": "Faits"
+    },
+    "empty": "Aucun entretien ici.",
+    "type": "Type (ex. pile)",
+    "dueDate": "Date limite",
+    "intervalDays": "Répéter tous les (jours)",
+    "schedule": "Planifier",
+    "nonePending": "Aucun entretien en attente.",
+    "everyDays": "tous les {{count}} jours",
+    "overdue": "En retard",
+    "done": "Fait",
+    "markDone": "Marquer fait",
+    "markDoneFor": "Marquer l'entretien de {{title}} comme fait",
+    "history": "Historique d'entretien"
   }
 }

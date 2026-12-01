@@ -54,7 +54,9 @@
     "backups": "Backups",
     "settings": "Settings",
     "pending": "Pending",
-    "myItems": "My items"
+    "myItems": "My items",
+    "loans": "Loans",
+    "maintenance": "Maintenance"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -1614,5 +1616,72 @@
     "backupReady": "Backup downloaded: {{file}}. Keep it before continuing.",
     "backupAgain": "Download again",
     "backupFirst": "The delete button is enabled once you download the backup."
+  },
+  "notifications": {
+    "title": "Reminders",
+    "bell": "Reminders: {{count}}",
+    "empty": "Nothing needs your attention.",
+    "kind": {
+      "loan_overdue": "{{title}} is {{days}} days overdue (lent to {{detail}})",
+      "loan_due_soon": "{{title}} is due back in {{days}} days (lent to {{detail}})",
+      "maintenance_overdue": "{{title}}: {{detail}} is {{days}} days overdue",
+      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days"
+    }
+  },
+  "loans": {
+    "title": "Loans",
+    "pageTitle": "Lent items",
+    "filter": "Filter loans",
+    "filters": {
+      "active": "Lent now",
+      "overdue": "Overdue",
+      "returned": "Returned"
+    },
+    "empty": "No loans here.",
+    "item": "Item",
+    "borrower": "Lent to",
+    "contact": "Contact",
+    "expectedReturn": "Expected return",
+    "loanedAt": "Lent on",
+    "status": "Status",
+    "onLoan": "On loan",
+    "returnedOn": "Returned {{date}}",
+    "overdueDays": "{{count}} days overdue",
+    "lend": "Lend",
+    "lendError": "Could not lend this item. It may already be on loan.",
+    "lentTo": "Lent to {{name}}",
+    "expectedOn": "back by {{date}}",
+    "markReturned": "Mark returned",
+    "markReturnedFor": "Mark {{title}} as returned",
+    "history": "Loan history",
+    "historyEmpty": "This item has never been lent.",
+    "stillOut": "still out"
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "pageTitle": "Maintenance planner",
+    "view": "View",
+    "filter": "Filter maintenance",
+    "views": {
+      "list": "List",
+      "calendar": "Calendar"
+    },
+    "states": {
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "done": "Done"
+    },
+    "empty": "No maintenance here.",
+    "type": "Type (e.g. battery)",
+    "dueDate": "Due date",
+    "intervalDays": "Repeat every (days)",
+    "schedule": "Schedule",
+    "nonePending": "No pending maintenance.",
+    "everyDays": "every {{count}} days",
+    "overdue": "Overdue",
+    "done": "Done",
+    "markDone": "Mark done",
+    "markDoneFor": "Mark maintenance of {{title}} as done",
+    "history": "Maintenance history"
   }
 }

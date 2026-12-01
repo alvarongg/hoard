@@ -1,0 +1,108 @@
+import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { useNotifications } from "../../hooks/useNotifications";
+import type { NotificationItem } from "../../types/notification";
+
+const SEVERITY_DOT: Record<NotificationItem["severity"], string> = {
+  critical: "bg-red-600",
+  warning: "bg-yellow-500",
+  info: "bg-blue-500",
+};
+
+function itemLink(n: NotificationItem): string {
+  if (n.collectionId) return `/collections/${n.collectionId}/items/${n.collectionItemId}`;
+  return n.kind.startsWith("loan") ? "/loans" : "/maintenance";
+}
+
+/** Header bell: overdue loans and upcoming maintenance computed by the backend. */
+export function NotificationBell() {
+  const { t } = useTranslation();
+  const { data } = useNotifications();
+  const [open, setOpen] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const count = data?.count ?? 0;
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      buttonRef.current?.focus();
+    };
+    const onPointer = (event: MouseEvent) => {
+      if (rootRef.current && !rootRef.current.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("mousedown", onPointer);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("mousedown", onPointer);
+    };
+  }, [open]);
+
+  return (
+    <div ref={rootRef} className="relative">
+      <button
+        ref={buttonRef}
+        type="button"
+        aria-haspopup="true"
+        aria-expanded={open}
+        aria-controls="notification-panel"
+        aria-label={t("notifications.bell", { count })}
+        onClick={() => setOpen((value) => !value)}
+        className="rounded border border-border px-2 py-1 text-sm text-content hover:bg-surface-muted"
+      >
+        <span aria-hidden="true">🔔</span>
+        {count > 0 && (
+          <span
+            aria-hidden="true"
+            className="ml-1 rounded-full bg-red-600 px-1.5 text-xs font-semibold text-white"
+          >
+            {count}
+          </span>
+        )}
+      </button>
+      {open && (
+        <div
+          id="notification-panel"
+          role="region"
+          aria-label={t("notifications.title")}
+          className="absolute right-0 z-30 mt-2 w-96 max-w-[90vw] rounded-lg border border-border bg-surface p-3 shadow-lg"
+        >
+          <h2 className="mb-2 text-sm font-semibold">{t("notifications.title")}</h2>
+          {count === 0 ? (
+            <p className="text-sm text-content-muted">{t("notifications.empty")}</p>
+          ) : (
+            <ul className="flex max-h-96 flex-col gap-2 overflow-y-auto">
+              {data?.items.map((n) => (
+                <li key={n.key} className="flex items-start gap-2 text-sm">
+                  <span
+                    aria-hidden="true"
+                    className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${SEVERITY_DOT[n.severity]}`}
+                  />
+                  <Link to={itemLink(n)} onClick={() => setOpen(false)} className="hover:underline">
+                    {t(`notifications.kind.${n.kind}`, {
+                      title: n.itemTitle,
+                      detail: n.detail ?? "",
+                      days: Math.abs(n.days),
+                    })}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+          <div className="mt-3 flex gap-4 border-t border-border pt-2 text-sm">
+            <Link to="/loans" onClick={() => setOpen(false)} className="text-accent hover:underline">
+              {t("navigation.loans")}
+            </Link>
+            <Link to="/maintenance" onClick={() => setOpen(false)} className="text-accent hover:underline">
+              {t("navigation.maintenance")}
+            </Link>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

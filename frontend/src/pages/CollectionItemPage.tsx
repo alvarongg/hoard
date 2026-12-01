@@ -7,6 +7,8 @@ import { ItemBadges } from "../components/items/ItemBadges";
 import { ItemIdentityFields, type ItemIdentityValues } from "../components/items/ItemIdentityFields";
 import { ItemRelations } from "../components/items/ItemRelations";
 import { ItemPhotoManager } from "../components/items/ItemPhotoManager";
+import { LoanPanel } from "../components/loans/LoanPanel";
+import { MaintenancePanel } from "../components/maintenance/MaintenancePanel";
 import { PartsEditor } from "../components/items/PartsEditor";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "../components/items/PurchaseSourceSelect";
 import { Button } from "../components/ui/Button";
@@ -359,6 +361,9 @@ export function CollectionItemPage() {
           )}
         </div>
       </section>
+
+      <LoanPanel collectionItemId={itemId} />
+      <MaintenancePanel collectionItemId={itemId} />
     </main>
   );
 }

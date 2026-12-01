@@ -18,6 +18,7 @@ from api.models.fx import FxRate
 from api.models.image import ItemImage
 from api.models.item_attachment import ItemAttachment
 from api.models.item_relation import ItemRelation
+from api.models.loan import ItemLoan
 from api.models.maintenance import MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
@@ -50,6 +51,7 @@ __all__ = [
     "ItemComponent",
     "ItemImage",
     "ItemRelation",
+    "ItemLoan",
     "ItemTransaction",
     "MainCategory",
     "MaintenanceSchedule",

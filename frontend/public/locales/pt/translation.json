@@ -54,7 +54,9 @@
     "backups": "Backups",
     "settings": "Configurações",
     "pending": "Pendentes",
-    "myItems": "Meus itens"
+    "myItems": "Meus itens",
+    "loans": "Empréstimos",
+    "maintenance": "Manutenção"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",
@@ -1614,5 +1616,72 @@
     "backupReady": "Backup baixado: {{file}}. Guarde-o antes de continuar.",
     "backupAgain": "Baixar novamente",
     "backupFirst": "O botão para apagar é habilitado quando você baixar o backup."
+  },
+  "notifications": {
+    "title": "Avisos",
+    "bell": "Avisos: {{count}}",
+    "empty": "Nada precisa da sua atenção.",
+    "kind": {
+      "loan_overdue": "{{title}} está atrasado {{days}} dias (emprestado a {{detail}})",
+      "loan_due_soon": "{{title}} deve voltar em {{days}} dias (emprestado a {{detail}})",
+      "maintenance_overdue": "{{title}}: {{detail}} está atrasado {{days}} dias",
+      "maintenance_due_soon": "{{title}}: {{detail}} vence em {{days}} dias"
+    }
+  },
+  "loans": {
+    "title": "Empréstimos",
+    "pageTitle": "Itens emprestados",
+    "filter": "Filtrar empréstimos",
+    "filters": {
+      "active": "Emprestados agora",
+      "overdue": "Atrasados",
+      "returned": "Devolvidos"
+    },
+    "empty": "Nenhum empréstimo aqui.",
+    "item": "Item",
+    "borrower": "Emprestado a",
+    "contact": "Contato",
+    "expectedReturn": "Devolução prevista",
+    "loanedAt": "Emprestado em",
+    "status": "Estado",
+    "onLoan": "Emprestado",
+    "returnedOn": "Devolvido em {{date}}",
+    "overdueDays": "{{count}} dias de atraso",
+    "lend": "Emprestar",
+    "lendError": "Não foi possível emprestar este item. Talvez já esteja emprestado.",
+    "lentTo": "Emprestado a {{name}}",
+    "expectedOn": "devolver até {{date}}",
+    "markReturned": "Marcar devolvido",
+    "markReturnedFor": "Marcar {{title}} como devolvido",
+    "history": "Histórico de empréstimos",
+    "historyEmpty": "Este item nunca foi emprestado.",
+    "stillOut": "ainda fora"
+  },
+  "maintenance": {
+    "title": "Manutenção",
+    "pageTitle": "Planejador de manutenção",
+    "view": "Visualização",
+    "filter": "Filtrar manutenção",
+    "views": {
+      "list": "Lista",
+      "calendar": "Calendário"
+    },
+    "states": {
+      "pending": "Pendentes",
+      "overdue": "Atrasadas",
+      "done": "Feitas"
+    },
+    "empty": "Nenhuma manutenção aqui.",
+    "type": "Tipo (ex.: bateria)",
+    "dueDate": "Data limite",
+    "intervalDays": "Repetir a cada (dias)",
+    "schedule": "Agendar",
+    "nonePending": "Sem manutenção pendente.",
+    "everyDays": "a cada {{count}} dias",
+    "overdue": "Atrasada",
+    "done": "Feita",
+    "markDone": "Marcar feita",
+    "markDoneFor": "Marcar manutenção de {{title}} como feita",
+    "history": "Histórico de manutenção"
   }
 }

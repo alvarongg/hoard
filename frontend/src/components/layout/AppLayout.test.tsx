@@ -34,6 +34,10 @@ vi.mock("react-i18next", () => ({
   }),
 }));
 
+vi.mock("../../hooks/useNotifications", () => ({
+  useNotifications: () => ({ data: { items: [], count: 0, criticalCount: 0 } }),
+}));
+
 vi.mock("../../hooks/useReducedMotion", () => ({
   useReducedMotion: () => false,
 }));

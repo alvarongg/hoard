@@ -64,6 +64,7 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("collection_items", "lot_number", "VARCHAR(100)", "VARCHAR(100)"),
     ("collection_items", "region", "VARCHAR(50)", "VARCHAR(50)"),
     ("collection_items", "warranty_expires_on", "DATE", "DATE"),
+    ("maintenance_schedules", "interval_days", "INTEGER", "INTEGER"),
 )
 
 #: Idempotent data backfills run after the columns/tables exist (both dialects).

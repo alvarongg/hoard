@@ -54,7 +54,9 @@
     "backups": "Sicherungen",
     "settings": "Einstellungen",
     "pending": "Ausstehend",
-    "myItems": "Meine Objekte"
+    "myItems": "Meine Objekte",
+    "loans": "Verleih",
+    "maintenance": "Wartung"
   },
   "home": {
     "welcome": "Willkommen bei H.O.A.R.D.",
@@ -1614,5 +1616,72 @@
     "backupReady": "Backup heruntergeladen: {{file}}. Bewahre es auf, bevor du fortfährst.",
     "backupAgain": "Erneut herunterladen",
     "backupFirst": "Der Löschen-Button wird aktiv, sobald du das Backup heruntergeladen hast."
+  },
+  "notifications": {
+    "title": "Erinnerungen",
+    "bell": "Erinnerungen: {{count}}",
+    "empty": "Nichts erfordert Ihre Aufmerksamkeit.",
+    "kind": {
+      "loan_overdue": "{{title}} ist {{days}} Tage überfällig (verliehen an {{detail}})",
+      "loan_due_soon": "{{title}} kommt in {{days}} Tagen zurück (verliehen an {{detail}})",
+      "maintenance_overdue": "{{title}}: {{detail}} ist {{days}} Tage überfällig",
+      "maintenance_due_soon": "{{title}}: {{detail}} fällig in {{days}} Tagen"
+    }
+  },
+  "loans": {
+    "title": "Verleih",
+    "pageTitle": "Verliehene Objekte",
+    "filter": "Verleih filtern",
+    "filters": {
+      "active": "Aktuell verliehen",
+      "overdue": "Überfällig",
+      "returned": "Zurückgegeben"
+    },
+    "empty": "Hier gibt es keinen Verleih.",
+    "item": "Objekt",
+    "borrower": "Verliehen an",
+    "contact": "Kontakt",
+    "expectedReturn": "Erwartete Rückgabe",
+    "loanedAt": "Verliehen am",
+    "status": "Status",
+    "onLoan": "Verliehen",
+    "returnedOn": "Zurück am {{date}}",
+    "overdueDays": "{{count}} Tage überfällig",
+    "lend": "Verleihen",
+    "lendError": "Objekt konnte nicht verliehen werden. Möglicherweise ist es schon verliehen.",
+    "lentTo": "Verliehen an {{name}}",
+    "expectedOn": "zurück bis {{date}}",
+    "markReturned": "Als zurückgegeben markieren",
+    "markReturnedFor": "{{title}} als zurückgegeben markieren",
+    "history": "Verleihverlauf",
+    "historyEmpty": "Dieses Objekt wurde nie verliehen.",
+    "stillOut": "noch draußen"
+  },
+  "maintenance": {
+    "title": "Wartung",
+    "pageTitle": "Wartungsplaner",
+    "view": "Ansicht",
+    "filter": "Wartung filtern",
+    "views": {
+      "list": "Liste",
+      "calendar": "Kalender"
+    },
+    "states": {
+      "pending": "Offen",
+      "overdue": "Überfällig",
+      "done": "Erledigt"
+    },
+    "empty": "Hier gibt es keine Wartung.",
+    "type": "Art (z. B. Batterie)",
+    "dueDate": "Fälligkeitsdatum",
+    "intervalDays": "Wiederholen alle (Tage)",
+    "schedule": "Planen",
+    "nonePending": "Keine offene Wartung.",
+    "everyDays": "alle {{count}} Tage",
+    "overdue": "Überfällig",
+    "done": "Erledigt",
+    "markDone": "Als erledigt markieren",
+    "markDoneFor": "Wartung von {{title}} als erledigt markieren",
+    "history": "Wartungsverlauf"
   }
 }
