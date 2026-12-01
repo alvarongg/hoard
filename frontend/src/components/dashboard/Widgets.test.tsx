@@ -54,6 +54,30 @@ describe("dashboard widgets", () => {
     );
   });
 
+  it("links a warranty alert to the owned copy", () => {
+    const alerts = {
+      count: 1,
+      items: [
+        {
+          key: "warranty:i1:2026-12-11",
+          kind: "warranty_expiring" as const,
+          title: "Zelda OoT",
+          itemId: "i1",
+          collectionId: "c1",
+          expiresOn: "2026-12-11",
+          daysLeft: 10,
+          at: "2026-12-11T00:00:00",
+        },
+      ],
+    };
+    wrap(<AlertsWidget data={alerts} />);
+    expect(screen.getByRole("link", { name: "dashboard.alerts.warranty" })).toHaveAttribute(
+      "href",
+      "/collections/c1/items/i1",
+    );
+    expect(screen.getByText("dashboard.alerts.kind.warranty_expiring")).toBeInTheDocument();
+  });
+
   it("toggles the history chart between USD and ARS", async () => {
     const user = userEvent.setup();
     wrap(<ValueHistoryWidget data={dashboardFixture().valueHistory} />);

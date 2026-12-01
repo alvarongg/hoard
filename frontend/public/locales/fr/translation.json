@@ -1255,6 +1255,74 @@
     "deleteConfirm": "L'exemplaire sera supprimé de toutes les collections. Sûr ?",
     "deleteYes": "Oui, supprimer"
   },
+  "itemExtras": {
+    "identity": {
+      "serial": "Numéro de série",
+      "lot": "Lot",
+      "region": "Région",
+      "purchaseDate": "Date d'achat",
+      "warrantyExpires": "Fin de la garantie",
+      "warranty": {
+        "active": "Garantie valide · encore {{count}} j",
+        "expiringSoon": "Garantie bientôt expirée · encore {{count}} j",
+        "expired": "Garantie expirée depuis {{count}} j"
+      }
+    },
+    "attachments": {
+      "title": "Documents",
+      "hint": "Facture, manuel ou certificat de grading (PDF ou image). Stockés sur ce serveur et visibles seulement une fois connecté.",
+      "kind": "Type de document",
+      "kinds": {
+        "invoice": "Facture",
+        "manual": "Manuel",
+        "certificate": "Certificat de grading",
+        "other": "Autre"
+      },
+      "titleField": "Titre (facultatif)",
+      "upload": "Joindre un document",
+      "badType": "Seuls les fichiers PDF, JPEG, PNG ou WebP sont acceptés",
+      "error": "Le document n'a pas pu être enregistré",
+      "empty": "Aucun document joint",
+      "preview": "Aperçu",
+      "previewOf": "Aperçu de {{name}}",
+      "previewAlt": "Aperçu de {{name}}",
+      "download": "Télécharger",
+      "downloadOf": "Télécharger {{name}}",
+      "delete": "Supprimer",
+      "deleteOf": "Supprimer {{name}}",
+      "deleteYes": "Oui, supprimer"
+    },
+    "relations": {
+      "title": "Éléments liés",
+      "hint": "Liez cet exemplaire à d'autres que vous possédez : manuel, boîte, DLC, console ou accessoire.",
+      "empty": "Aucun élément lié",
+      "add": "Lier un élément",
+      "type": "L'élément lié est…",
+      "search": "Chercher dans vos éléments",
+      "noResults": "Aucun élément trouvé",
+      "link": "Lier",
+      "linkOf": "Lier {{name}}",
+      "unlink": "Délier",
+      "unlinkOf": "Délier {{name}}",
+      "error": "L'élément n'a pas pu être lié",
+      "outgoing": {
+        "manual": "Manuel",
+        "box": "Boîte",
+        "dlc": "DLC",
+        "console": "Console",
+        "accessory": "Accessoire",
+        "related": "Lié"
+      },
+      "incoming": {
+        "manual": "Manuel de",
+        "box": "Boîte de",
+        "dlc": "DLC de",
+        "console": "Console de",
+        "accessory": "Accessoire de",
+        "related": "Lié"
+      }
+    }
+  },
   "sources": {
     "kinds": {
       "data": "Données",
@@ -1422,8 +1490,10 @@
         "under_target": "Sous l'objectif",
         "back_in_stock": "De retour",
         "new_low": "Nouveau minimum",
-        "watch_failing": "Lecture en échec"
-      }
+        "watch_failing": "Lecture en échec",
+        "warranty_expiring": "Garantie bientôt expirée"
+      },
+      "warranty": "{{title}} : la garantie se termine le {{date}} (encore {{count}} j)"
     },
     "activity": {
       "title": "Activité récente",

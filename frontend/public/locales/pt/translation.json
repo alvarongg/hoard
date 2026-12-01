@@ -1255,6 +1255,74 @@
     "deleteConfirm": "A cópia será excluída de todas as coleções. Tem certeza?",
     "deleteYes": "Sim, excluir"
   },
+  "itemExtras": {
+    "identity": {
+      "serial": "Número de série",
+      "lot": "Lote",
+      "region": "Região",
+      "purchaseDate": "Data da compra",
+      "warrantyExpires": "Fim da garantia",
+      "warranty": {
+        "active": "Garantia válida · faltam {{count}} d",
+        "expiringSoon": "Garantia a vencer · faltam {{count}} d",
+        "expired": "Garantia vencida há {{count}} d"
+      }
+    },
+    "attachments": {
+      "title": "Documentos",
+      "hint": "Nota fiscal, manual ou certificado de grading (PDF ou imagem). Ficam neste servidor e só aparecem com a sessão iniciada.",
+      "kind": "Tipo de documento",
+      "kinds": {
+        "invoice": "Nota fiscal",
+        "manual": "Manual",
+        "certificate": "Certificado de grading",
+        "other": "Outro"
+      },
+      "titleField": "Título (opcional)",
+      "upload": "Anexar um documento",
+      "badType": "Só são aceitos arquivos PDF, JPEG, PNG ou WebP",
+      "error": "Não foi possível salvar o documento",
+      "empty": "Nenhum documento anexado",
+      "preview": "Pré-visualizar",
+      "previewOf": "Pré-visualizar {{name}}",
+      "previewAlt": "Pré-visualização de {{name}}",
+      "download": "Baixar",
+      "downloadOf": "Baixar {{name}}",
+      "delete": "Excluir",
+      "deleteOf": "Excluir {{name}}",
+      "deleteYes": "Sim, excluir"
+    },
+    "relations": {
+      "title": "Itens relacionados",
+      "hint": "Vincule esta cópia a outras que você tem: manual, caixa, DLC, console ou acessório.",
+      "empty": "Nenhum item relacionado",
+      "add": "Vincular um item",
+      "type": "O item vinculado é…",
+      "search": "Buscar entre seus itens",
+      "noResults": "Nenhum item encontrado",
+      "link": "Vincular",
+      "linkOf": "Vincular {{name}}",
+      "unlink": "Desvincular",
+      "unlinkOf": "Desvincular {{name}}",
+      "error": "Não foi possível vincular o item",
+      "outgoing": {
+        "manual": "Manual",
+        "box": "Caixa",
+        "dlc": "DLC",
+        "console": "Console",
+        "accessory": "Acessório",
+        "related": "Relacionado"
+      },
+      "incoming": {
+        "manual": "Manual de",
+        "box": "Caixa de",
+        "dlc": "DLC de",
+        "console": "Console de",
+        "accessory": "Acessório de",
+        "related": "Relacionado"
+      }
+    }
+  },
   "sources": {
     "kinds": {
       "data": "Dados",
@@ -1422,8 +1490,10 @@
         "under_target": "Abaixo da meta",
         "back_in_stock": "De volta",
         "new_low": "Novo mínimo",
-        "watch_failing": "Leitura falhando"
-      }
+        "watch_failing": "Leitura falhando",
+        "warranty_expiring": "Garantia a vencer"
+      },
+      "warranty": "{{title}}: a garantia termina em {{date}} (faltam {{count}} d)"
     },
     "activity": {
       "title": "Atividade recente",

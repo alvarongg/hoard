@@ -1255,6 +1255,74 @@
     "deleteConfirm": "The copy is deleted from every collection. Sure?",
     "deleteYes": "Yes, delete"
   },
+  "itemExtras": {
+    "identity": {
+      "serial": "Serial number",
+      "lot": "Lot / batch",
+      "region": "Region",
+      "purchaseDate": "Purchase date",
+      "warrantyExpires": "Warranty expires",
+      "warranty": {
+        "active": "Warranty active · {{count}} d left",
+        "expiringSoon": "Warranty ends soon · {{count}} d left",
+        "expired": "Warranty expired {{count}} d ago"
+      }
+    },
+    "attachments": {
+      "title": "Documents",
+      "hint": "Invoice, manual or grading certificate (PDF or image). Stored on this server and only visible when signed in.",
+      "kind": "Document type",
+      "kinds": {
+        "invoice": "Invoice",
+        "manual": "Manual",
+        "certificate": "Grading certificate",
+        "other": "Other"
+      },
+      "titleField": "Title (optional)",
+      "upload": "Attach a document",
+      "badType": "Only PDF, JPEG, PNG or WebP files are accepted",
+      "error": "The document could not be saved",
+      "empty": "No documents attached",
+      "preview": "Preview",
+      "previewOf": "Preview {{name}}",
+      "previewAlt": "Preview of {{name}}",
+      "download": "Download",
+      "downloadOf": "Download {{name}}",
+      "delete": "Delete",
+      "deleteOf": "Delete {{name}}",
+      "deleteYes": "Yes, delete"
+    },
+    "relations": {
+      "title": "Related items",
+      "hint": "Link this copy to other copies you own: manual, box, DLC, console or accessory.",
+      "empty": "No related items",
+      "add": "Link an item",
+      "type": "The linked item is a…",
+      "search": "Search your items",
+      "noResults": "No items found",
+      "link": "Link",
+      "linkOf": "Link {{name}}",
+      "unlink": "Unlink",
+      "unlinkOf": "Unlink {{name}}",
+      "error": "The item could not be linked",
+      "outgoing": {
+        "manual": "Manual",
+        "box": "Box",
+        "dlc": "DLC",
+        "console": "Console",
+        "accessory": "Accessory",
+        "related": "Related"
+      },
+      "incoming": {
+        "manual": "Manual of",
+        "box": "Box of",
+        "dlc": "DLC of",
+        "console": "Console of",
+        "accessory": "Accessory of",
+        "related": "Related"
+      }
+    }
+  },
   "sources": {
     "kinds": {
       "data": "Data",
@@ -1422,8 +1490,10 @@
         "under_target": "Under target",
         "back_in_stock": "Back in stock",
         "new_low": "New low",
-        "watch_failing": "Watch failing"
-      }
+        "watch_failing": "Watch failing",
+        "warranty_expiring": "Warranty expiring"
+      },
+      "warranty": "{{title}}: warranty ends on {{date}} ({{count}} d left)"
     },
     "activity": {
       "title": "Recent activity",
