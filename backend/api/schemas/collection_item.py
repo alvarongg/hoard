@@ -14,7 +14,44 @@ from api.schemas._types import StrUUID
 # CollectionItem schemas
 # ---------------------------------------------------------------------------
 
-VALID_CONDITIONS = Literal["mint", "near_mint", "excellent", "good", "fair", "poor"]
+VALID_CONDITIONS = Literal[
+    "sealed", "mint", "near_mint", "excellent", "good", "fair", "poor"
+]
+VALID_AUTHENTICITY = Literal["original", "repro", "bootleg"]
+#: Fixed "purchase source" options. The first five are marketplaces (a supplier
+#: is created on first use); the rest are stored as free text.
+PURCHASE_SOURCES = (
+    "mercadolibre", "ebay", "amazon", "zenmarket", "facebook_marketplace",
+    "physical_store", "fair", "gift", "other",
+)
+VALID_PURCHASE_SOURCES = Literal[
+    "mercadolibre", "ebay", "amazon", "zenmarket", "facebook_marketplace",
+    "physical_store", "fair", "gift", "other",
+]
+
+
+class ImprovePart(BaseModel):
+    """A part the owner wants to upgrade, with an optional target condition."""
+
+    key: str = Field(..., min_length=1, max_length=50)
+    target_condition: VALID_CONDITIONS | None = None
+
+
+class PartInput(BaseModel):
+    """State of one part of an owned copy (advanced mode)."""
+
+    key: str = Field(..., min_length=1, max_length=50)
+    is_present: bool = True
+    condition: VALID_CONDITIONS | None = None
+    condition_notes: str | None = None
+
+
+class PartsSummary(BaseModel):
+    """Computed completeness summary derived from the template roles."""
+
+    code: str
+    held: list[str] = Field(default_factory=list)
+    missing: list[str] = Field(default_factory=list)
 VALID_ACQUISITION_TYPES = Literal["purchase", "gift", "trade", "found", "inherited"]
 
 
@@ -64,9 +101,12 @@ class CollectionItemBase(BaseModel):
         None,
         description="UUID of the supplier the item was acquired from",
     )
-    is_authentic: bool = Field(
-        True,
-        description="Whether the item is authentic (False = bootleg)",
+    is_authentic: bool | None = Field(
+        None,
+        description="Legacy flag (False = not original); prefer ``authenticity``",
+    )
+    authenticity: VALID_AUTHENTICITY | None = Field(
+        None, description="original | repro | bootleg (default original)",
     )
     authenticity_notes: str | None = Field(
         None,
@@ -91,7 +131,21 @@ class CollectionItemBase(BaseModel):
 class CollectionItemCreate(CollectionItemBase):
     """Schema for adding an item to a collection."""
 
-    pass
+    purchase_source: VALID_PURCHASE_SOURCES | None = Field(
+        None, description="Fixed purchase-source option",
+    )
+    acquisition_source: str | None = Field(
+        None, max_length=200, description="Free-text source (used with 'other')",
+    )
+    variant_description: str | None = Field(None, max_length=200)
+    to_complete: bool = False
+    to_improve: bool = False
+    improve_parts: list[ImprovePart] | None = None
+    parts: list[PartInput] | None = Field(
+        None,
+        description="Advanced mode: explicit state per template part; "
+        "omitted = defaults from the effective template",
+    )
 
 
 class CollectionItemUpdate(BaseModel):
@@ -138,8 +192,18 @@ class CollectionItemUpdate(BaseModel):
     )
     supplier_id: str | None = Field(None, description="Supplier UUID")
     is_authentic: bool | None = Field(
-        None, description="Whether the item is authentic (False = bootleg)"
+        None, description="Legacy flag (False = not original)"
     )
+    authenticity: VALID_AUTHENTICITY | None = None
+    purchase_source: VALID_PURCHASE_SOURCES | None = None
+    acquisition_source: str | None = Field(None, max_length=200)
+    variant_description: str | None = Field(None, max_length=200)
+    catalog_item_id: str | None = Field(
+        None, description="Another edition of the same related_items_group",
+    )
+    to_complete: bool | None = None
+    to_improve: bool | None = None
+    improve_parts: list[ImprovePart] | None = None
     authenticity_notes: str | None = Field(
         None, description="Notes on authenticity / bootleg details"
     )
@@ -170,6 +234,24 @@ class CollectionItemResponse(BaseModel):
     storage_location: str | None = Field(None, description="Storage location")
     supplier_id: StrUUID | None = Field(None, description="Supplier UUID")
     is_authentic: bool = Field(True, description="Whether authentic")
+    authenticity: str = Field("original", description="original | repro | bootleg")
+    acquisition_source: str | None = Field(None, description="Free-text source")
+    variant_description: str | None = Field(None, description="Edition notes")
+    storage_position: str | None = None
+    to_complete: bool = Field(False, description="Show the 'Incompleto' badge")
+    to_improve: bool = Field(False, description="Show the 'A mejorar' badge")
+    improve_parts: list[ImprovePart] | None = None
+    parts_summary: PartsSummary | None = None
+    primary_image_path: str | None = Field(
+        None, description="Relative upload path of the primary owned photo"
+    )
+    collection_ids: list[str] = Field(
+        default_factory=list, description="Every collection holding this copy"
+    )
+    from_wishlist: bool = Field(
+        False, description="Acquired from a wishlist entry"
+    )
+    supplier_name: str | None = None
     authenticity_notes: str | None = Field(None, description="Authenticity notes")
     country_of_origin: str | None = Field(None, description="ISO-2 country")
     condition_notes: str | None = Field(None, description="Condition notes")

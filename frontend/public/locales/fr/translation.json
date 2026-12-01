@@ -222,7 +222,8 @@
       "language": "Langue",
       "region": "Région",
       "rarity": "Rareté"
-    }
+    },
+    "sealed": "Scellé"
   },
   "images": {
     "title": "Images",
@@ -427,7 +428,16 @@
     "announceCreated": "Article ajouté à la liste de souhaits",
     "announceCreateError": "Échec de la création",
     "announceDeleted": "Supprimé",
-    "announceDeleteError": "Échec de la suppression"
+    "announceDeleteError": "Échec de la suppression",
+    "ownership": {
+      "acquired": "Acquis",
+      "owned": "Vous possédez déjà cet exemplaire dans une autre collection.",
+      "addCopy": "Ajouter cet exemplaire à cette collection",
+      "edition": "Vous possédez l'édition {{edition}}"
+    },
+    "goals": {
+      "title": "Exemplaires à compléter ou améliorer"
+    }
   },
   "errors": {
     "generic": "Quelque chose s'est mal passé",
@@ -1087,5 +1097,135 @@
       "startError": "Impossible de lancer le téléchargement",
       "missing": "Sans image à la source : {{missing}}"
     }
+  },
+  "parts": {
+    "title": "Éléments",
+    "badges": "État de l'exemplaire",
+    "incomplete": "Incomplet",
+    "toImprove": "À améliorer",
+    "fromWishlist": "Acquis depuis la wishlist",
+    "nothing": "Aucun élément",
+    "only": "Seulement {{part}}",
+    "conditionOf": "État de {{part}}",
+    "notesOf": "Notes sur {{part}}",
+    "summary": {
+      "sealed": "Scellé",
+      "cib": "CIB (complet en boîte)",
+      "completeNoManual": "Complet sans notice",
+      "boxOnly": "Boîte seule",
+      "manualOnly": "Notice seule",
+      "loose": "Loose",
+      "custom": "Partiel"
+    },
+    "authenticity": {
+      "label": "Authenticité",
+      "original": "Original",
+      "repro": "Repro",
+      "bootleg": "Bootleg"
+    },
+    "filters": {
+      "title": "Filtres de la collection",
+      "any": "Toutes"
+    },
+    "source": {
+      "label": "Source d'achat",
+      "none": "Non précisée",
+      "suppliers": "Fournisseurs",
+      "fixed": "Options",
+      "physical_store": "Magasin physique",
+      "fair": "Salon / convention",
+      "gift": "Cadeau",
+      "other": "Autre",
+      "otherLabel": "Laquelle ?",
+      "quickAdd": "+ Ajouter un fournisseur",
+      "newSupplier": "Nom du fournisseur",
+      "nameRequired": "Le nom est obligatoire",
+      "addError": "Impossible de créer le fournisseur"
+    },
+    "names": {
+      "cartridge": "Cartouche",
+      "box": "Boîte",
+      "manual": "Notice",
+      "tray": "Calage / protection interne",
+      "inserts": "Inserts",
+      "spine_card": "Spine card / obi",
+      "protective_sleeve": "Pochette / sachet",
+      "registration_card": "Carte d'enregistrement / garantie",
+      "disc": "Disque",
+      "case": "Boîtier",
+      "game_key_card": "Game-Key Card",
+      "console": "Console",
+      "bags": "Sachets",
+      "warranty_card": "Garantie",
+      "power_supply": "Alimentation",
+      "av_cable": "Câble AV",
+      "controllers": "Manettes",
+      "accessories": "Accessoires",
+      "accessory": "Accessoire",
+      "record": "Disque vinyle",
+      "jacket": "Pochette",
+      "inner_sleeve": "Pochette intérieure",
+      "insert": "Insert",
+      "obi": "Obi",
+      "poster": "Poster",
+      "hype_sticker": "Sticker promotionnel",
+      "booklet": "Livret",
+      "back_inlay": "Dos de boîtier",
+      "slipcase": "Étui",
+      "book": "Livre",
+      "dust_jacket": "Jaquette",
+      "extras": "Extras"
+    }
+  },
+  "addItem": {
+    "title": "Ajouter un article",
+    "searchHint": "Cherchez dans les catalogues de la collection et choisissez votre édition.",
+    "results": "Résultats",
+    "pick": "Choisir {{title}}",
+    "formLabel": "Détails de l'article",
+    "change": "Changer d'article",
+    "advanced": "Mode avancé (éléments et état par élément)",
+    "currency": "Devise",
+    "edition": "Édition",
+    "country": "Pays (ISO-2)",
+    "purchaseDate": "Date d'achat",
+    "submit": "Ajouter à la collection",
+    "error": "Impossible d'ajouter l'article"
+  },
+  "photos": {
+    "title": "Photos",
+    "general": "Général",
+    "uploadTag": "Étiqueter les nouvelles photos comme",
+    "upload": "Envoyer des photos (fichier ou appareil photo)",
+    "hint": "Plusieurs possibles. JPEG, PNG ou WebP, jusqu'à 10 Mo.",
+    "error": "Une photo n'a pas pu être envoyée",
+    "empty": "Pas encore de photos personnelles",
+    "primary": "Principale",
+    "tagOf": "Élément de {{name}}",
+    "makePrimary": "Définir comme principale",
+    "moveUp": "Monter la photo",
+    "moveDown": "Descendre la photo",
+    "remove": "Supprimer la photo"
+  },
+  "itemPage": {
+    "saved": "Modifications enregistrées",
+    "partsSaved": "Éléments enregistrés",
+    "details": "Détails de l'exemplaire",
+    "edition": "Édition précise",
+    "goals": "Objectifs",
+    "markIncomplete": "Marquer comme incomplet (je veux le compléter)",
+    "markImprove": "Marquer comme à améliorer",
+    "improvePart": "Améliorer {{part}}",
+    "targetOf": "État cible de {{part}}",
+    "noTarget": "Sans cible",
+    "saveParts": "Enregistrer les éléments",
+    "collections": "Collections",
+    "removeFrom": "Retirer de {{name}}",
+    "remove": "Retirer",
+    "addTo": "Ajouter aussi à la collection",
+    "add": "Ajouter",
+    "deleteCopy": "Supprimer l'exemplaire",
+    "deleteConfirm": "L'exemplaire sera supprimé de toutes les collections. Sûr ?",
+    "deleteYes": "Oui, supprimer"
   }
 }

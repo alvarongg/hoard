@@ -11,6 +11,7 @@ from api.models.collection import (
     Collection,
     CollectionCatalog,
     CollectionItem,
+    CollectionItemMembership,
 )
 from api.models.fx import FxRate
 from api.models.image import ItemImage
@@ -37,6 +38,7 @@ __all__ = [
     "Collection",
     "CollectionCatalog",
     "CollectionItem",
+    "CollectionItemMembership",
     "FxRate",
     "ItemAccessory",
     "ItemComponent",

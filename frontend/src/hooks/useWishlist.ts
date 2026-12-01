@@ -40,7 +40,20 @@ export function useWishlist(filters?: WishlistFilters) {
       queryClient.invalidateQueries({ queryKey: WISHLIST_KEY }),
   });
 
-  return { ...query, create, update, remove };
+  const acquireExisting = useMutation<
+    WishlistItem,
+    Error,
+    { id: string; collectionItemId: string }
+  >({
+    mutationFn: ({ id, collectionItemId }) => wishlistApi.acquireExisting(id, collectionItemId),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: WISHLIST_KEY });
+      queryClient.invalidateQueries({ queryKey: ["collections"] });
+      queryClient.invalidateQueries({ queryKey: ["items"] });
+    },
+  });
+
+  return { ...query, create, update, remove, acquireExisting };
 }
 
 export function useWishlistItem(id: string | undefined) {

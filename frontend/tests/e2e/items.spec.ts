@@ -46,26 +46,22 @@ test.describe('Collection Items Flow', () => {
 
     await page.getByRole('button', { name: /add item/i }).click();
 
-    // The item form modal should be visible with condition and catalog item fields
-    await expect(page.getByText(/condition/i).first()).toBeVisible();
-    await expect(page.getByText(/catalog item/i).first()).toBeVisible();
+    // The search dialog lists catalog items with photos to pick from.
+    const dialog = page.getByRole('dialog');
+    await expect(dialog.getByRole('button', { name: /^(pick|elegir) /i }).first()).toBeVisible();
   });
 
-  test('add item form has required fields', async ({ page }) => {
+  test('picking an item shows the short form with condition and source', async ({ page }) => {
     await page.goto('/collections');
     await page.getByRole('button', { name: new RegExp(`edit ${collectionName}`, 'i') }).click();
 
     await page.getByRole('button', { name: /add item/i }).click();
+    const dialog = page.getByRole('dialog');
+    await dialog.getByRole('button', { name: /^(pick|elegir) /i }).first().click();
 
-    // Try to submit without filling required fields
-    await page.getByRole('button', { name: /save/i }).click();
-
-    // Should show validation errors
-    const catalogError = page.getByText(/catalog item is required/i);
-    const conditionError = page.getByText(/condition is required/i);
-
-    // At least one validation error should appear
-    await expect(catalogError.or(conditionError).first()).toBeVisible();
+    await expect(dialog.getByLabel(/^(condition|condición)$/i)).toBeVisible();
+    await expect(dialog.getByLabel(/purchase source|fuente de compra/i)).toBeVisible();
+    await expect(dialog.getByRole('button', { name: /add to collection|agregar a la colección/i })).toBeVisible();
   });
 
   test('add item modal can be cancelled', async ({ page }) => {
@@ -73,12 +69,11 @@ test.describe('Collection Items Flow', () => {
     await page.getByRole('button', { name: new RegExp(`edit ${collectionName}`, 'i') }).click();
 
     await page.getByRole('button', { name: /add item/i }).click();
-    await expect(page.getByText(/condition/i).first()).toBeVisible();
+    await expect(page.getByRole('dialog')).toBeVisible();
 
-    await page.getByRole('button', { name: /cancel/i }).click();
+    await page.getByRole('button', { name: /^(close|cerrar)$/i }).click();
 
-    // Modal should close
-    await expect(page.getByRole('button', { name: /save/i })).not.toBeVisible();
+    await expect(page.getByRole('dialog')).toHaveCount(0);
   });
 
   test('shows empty state when collection has no items', async ({ page }) => {

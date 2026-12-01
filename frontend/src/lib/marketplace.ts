@@ -63,3 +63,8 @@ export function detectMarketplace(url: string): MarketplaceInfo {
   const base = INFO[id];
   return { id, ...base, label: id === "other" ? host || url : base.label };
 }
+
+/** Tag colours of a known shop by id (purchase-source selector). */
+export function marketplaceById(id: MarketplaceId): MarketplaceInfo {
+  return { id, ...INFO[id] };
+}

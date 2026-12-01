@@ -26,6 +26,7 @@ from api.services.csv_import_service import CsvImportService
 from api.services.export_service import ExportService
 from api.services.image_service import ImageService
 from api.services.item_component_service import ItemComponentService
+from api.services.item_parts_service import ItemPartsService
 from api.services.json_import_service import JsonImportService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
@@ -264,3 +265,10 @@ def get_price_lookup_service(
     return PriceLookupService(
         db, client, enabled=settings.PRICE_LOOKUP_ENABLED
     )
+
+
+def get_item_parts_service(
+    db: AsyncSession = Depends(get_db),
+) -> ItemPartsService:
+    """Provide an ItemPartsService instance."""
+    return ItemPartsService(db)

@@ -8,10 +8,15 @@ Requirements: REQ-009
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, Response, UploadFile
+from fastapi import APIRouter, Depends, Query, Response, UploadFile
 
 from api.dependencies import get_image_service
-from api.schemas.image import ImageUploadResponse, ItemImageResponse
+from api.schemas.image import (
+    ImageOrder,
+    ImageUpdate,
+    ImageUploadResponse,
+    ItemImageResponse,
+)
 from api.services.image_service import ImageService
 
 # ------------------------------------------------------------------
@@ -29,10 +34,24 @@ item_images_router = APIRouter(prefix="/items", tags=["images"])
 async def upload_image(
     item_id: str,
     file: UploadFile,
+    component_key: str | None = Query(None, max_length=50),
     service: ImageService = Depends(get_image_service),
 ) -> ImageUploadResponse:
-    """Upload an image for a collection item."""
-    return await service.upload(item_id, file)
+    """Upload an image for a collection item, optionally tagged with a part."""
+    return await service.upload(item_id, file, component_key)
+
+
+@item_images_router.put(
+    "/{item_id}/images/order",
+    response_model=list[ItemImageResponse],
+)
+async def reorder_item_images(
+    item_id: str,
+    data: ImageOrder,
+    service: ImageService = Depends(get_image_service),
+) -> list[ItemImageResponse]:
+    """Set the display order of an item's photos."""
+    return await service.reorder(item_id, data.ids)
 
 
 @item_images_router.get(
@@ -63,3 +82,13 @@ async def delete_image(
 ) -> None:
     """Delete an image by id."""
     await service.delete(image_id)
+
+
+@images_router.patch("/{image_id}", response_model=ItemImageResponse)
+async def update_image(
+    image_id: str,
+    data: ImageUpdate,
+    service: ImageService = Depends(get_image_service),
+) -> ItemImageResponse:
+    """Tag a photo with a part, make it primary or edit its description."""
+    return await service.update(image_id, data)

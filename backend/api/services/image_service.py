@@ -14,7 +14,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.collection import CollectionItem
 from api.models.image import ItemImage
-from api.schemas.image import ALLOWED_IMAGE_TYPES, MAX_IMAGE_SIZE
+from api.schemas.image import ALLOWED_IMAGE_TYPES, MAX_IMAGE_SIZE, ImageUpdate
 from core.exceptions import FileValidationError, NotFoundError
 
 
@@ -26,7 +26,10 @@ class ImageService:
         self._upload_dir = upload_dir
 
     async def upload(
-        self, collection_item_id: str, file: UploadFile
+        self,
+        collection_item_id: str,
+        file: UploadFile,
+        component_key: str | None = None,
     ) -> ItemImage:
         """Upload an image for a collection item.
 
@@ -57,6 +60,8 @@ class ImageService:
             file_name=file.filename or "image",
             file_size=len(content),
             mime_type=file.content_type,
+            component_key=component_key or None,
+            sort_order=await self._next_sort_order(collection_item_id),
             is_primary=is_primary,
         )
         self._db.add(image)
@@ -71,9 +76,54 @@ class ImageService:
         result = await self._db.execute(
             select(ItemImage)
             .where(ItemImage.collection_item_id == collection_item_id)
-            .order_by(ItemImage.uploaded_at)
+            .order_by(ItemImage.sort_order, ItemImage.uploaded_at)
         )
         return list(result.scalars().all())
+
+    async def update(self, image_id: str, data: ImageUpdate) -> ItemImage:
+        """Tag a photo with a part, make it primary or edit its description.
+
+        Raises:
+            NotFoundError: If the image does not exist.
+        """
+        image = await self._db.get(ItemImage, image_id)
+        if image is None:
+            raise NotFoundError(f"Image '{image_id}' not found")
+        fields = data.model_dump(exclude_unset=True)
+        if fields.pop("is_primary", None):
+            await self._set_primary(image)
+        if "component_key" in fields:
+            image.component_key = fields["component_key"] or None
+        if "description" in fields:
+            image.description = fields["description"]
+        await self._db.commit()
+        await self._db.refresh(image)
+        return image
+
+    async def reorder(
+        self, collection_item_id: str, ids: list[str]
+    ) -> list[ItemImage]:
+        """Set the display order of an item's photos (unknown ids are ignored)."""
+        images = await self.list_by_item(collection_item_id)
+        by_id = {i.id: i for i in images}
+        order = [by_id[i] for i in ids if i in by_id]
+        order += [i for i in images if i.id not in set(ids)]
+        for pos, image in enumerate(order):
+            image.sort_order = pos
+        await self._db.commit()
+        return order
+
+    async def _set_primary(self, image: ItemImage) -> None:
+        for other in await self.list_by_item(image.collection_item_id):
+            other.is_primary = other.id == image.id
+
+    async def _next_sort_order(self, collection_item_id: str) -> int:
+        top = await self._db.scalar(
+            select(func.max(ItemImage.sort_order)).where(
+                ItemImage.collection_item_id == collection_item_id
+            )
+        )
+        return 0 if top is None else int(top) + 1
 
     async def delete(self, image_id: str) -> None:
         """Delete an image record and its file from disk.
@@ -87,7 +137,13 @@ class ImageService:
 
         self._delete_file_from_disk(image.file_path)
 
+        item_id, was_primary = image.collection_item_id, image.is_primary
         await self._db.delete(image)
+        await self._db.flush()
+        if was_primary:
+            rest = await self.list_by_item(item_id)
+            if rest:
+                rest[0].is_primary = True
         await self._db.commit()
 
     # ------------------------------------------------------------------

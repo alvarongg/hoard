@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends, Query, Response
+from pydantic import BaseModel
 
 from api.dependencies import (
     get_collection_item_service,
     get_collection_service,
     get_collection_stats_service,
+    get_item_parts_service,
 )
 from api.schemas.collection import (
     CollectionCreate,
@@ -20,10 +22,12 @@ from api.schemas.collection_item import (
     CollectionItemCreate,
     CollectionItemResponse,
     CollectionItemUpdate,
+    PartInput,
 )
 from api.services.collection_item_service import CollectionItemService
 from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
+from api.services.item_parts_service import ItemPartsService
 
 router = APIRouter(prefix="/collections", tags=["collections"])
 
@@ -118,11 +122,21 @@ async def list_collection_items(
     collection_id: str,
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=500),
+    to_complete: bool | None = Query(None, description="Only 'Incompleto' copies"),
+    to_improve: bool | None = Query(None, description="Only 'A mejorar' copies"),
+    from_wishlist: bool | None = Query(None, description="Acquired from the wishlist"),
+    authenticity: str | None = Query(None, pattern="^(original|repro|bootleg)$"),
     service: CollectionItemService = Depends(get_collection_item_service),
 ) -> list[CollectionItemResponse]:
-    """List items for a collection with pagination."""
+    """List the copies held by a collection with pagination and filters."""
     return await service.list_by_collection(
-        collection_id, skip=skip, limit=limit,
+        collection_id,
+        skip=skip,
+        limit=limit,
+        to_complete=to_complete,
+        to_improve=to_improve,
+        from_wishlist=from_wishlist,
+        authenticity=authenticity,
     )
 
 
@@ -145,6 +159,16 @@ async def add_collection_item(
 # ------------------------------------------------------------------
 
 items_router = APIRouter(prefix="/items", tags=["collection-items"])
+
+
+@items_router.get("", response_model=list[CollectionItemResponse])
+async def list_goal_items(
+    goals: bool = Query(True, description="Only copies to complete and/or improve"),
+    collection_id: str | None = Query(None),
+    service: CollectionItemService = Depends(get_collection_item_service),
+) -> list[CollectionItemResponse]:
+    """Copies flagged "Incompleto" / "A mejorar" across collections (wishlist view)."""
+    return await service.list_goals(collection_id)
 
 
 @items_router.get("/{item_id}", response_model=CollectionItemResponse)
@@ -173,3 +197,54 @@ async def delete_collection_item(
 ) -> None:
     """Delete a collection item."""
     await service.delete(item_id)
+
+
+class PartsUpdate(BaseModel):
+    """Body of ``PUT /items/{id}/parts`` (advanced mode)."""
+
+    parts: list[PartInput]
+
+
+@items_router.get("/{item_id}/parts")
+async def get_item_parts(
+    item_id: str,
+    service: ItemPartsService = Depends(get_item_parts_service),
+) -> dict:
+    """Effective template merged with the recorded state of each part."""
+    return await service.list_parts(item_id)
+
+
+@items_router.put("/{item_id}/parts")
+async def update_item_parts(
+    item_id: str,
+    data: PartsUpdate,
+    service: ItemPartsService = Depends(get_item_parts_service),
+) -> dict:
+    """Set presence, condition and notes per part (advanced mode)."""
+    return await service.update_parts(item_id, data.parts)
+
+
+@items_router.post(
+    "/{item_id}/collections/{target_collection_id}",
+    response_model=CollectionItemResponse,
+)
+async def add_item_to_collection(
+    item_id: str,
+    target_collection_id: str,
+    service: CollectionItemService = Depends(get_collection_item_service),
+) -> CollectionItemResponse:
+    """Make an existing copy also part of another collection."""
+    return await service.add_to_collection(item_id, target_collection_id)
+
+
+@items_router.delete(
+    "/{item_id}/collections/{target_collection_id}",
+    response_model=CollectionItemResponse,
+)
+async def remove_item_from_collection(
+    item_id: str,
+    target_collection_id: str,
+    service: CollectionItemService = Depends(get_collection_item_service),
+) -> CollectionItemResponse:
+    """Remove a copy from one collection (the copy itself is kept)."""
+    return await service.remove_from_collection(item_id, target_collection_id)

@@ -18,6 +18,7 @@ import {
 import { AppLayout } from "./components/layout/AppLayout";
 import { HomePage } from "./pages/HomePage";
 import { CollectionsPage } from "./pages/CollectionsPage";
+import { CollectionItemPage } from "./pages/CollectionItemPage";
 import { CollectionDetailPage } from "./pages/CollectionDetailPage";
 import { CatalogsPage } from "./pages/CatalogsPage";
 import { CatalogDetailPage } from "./pages/CatalogDetailPage";
@@ -70,6 +71,10 @@ export const appRoutes: RouteObject[] = [
       { index: true, element: <HomePage /> },
       { path: "collections", element: <CollectionsPage /> },
       { path: "collections/:id", element: <CollectionDetailPage /> },
+      {
+        path: "collections/:collectionId/items/:itemId",
+        element: <CollectionItemPage />,
+      },
       { path: "catalogs", element: <CatalogsPage /> },
       { path: "catalogs/manage", element: <CatalogManagementPage /> },
       { path: "catalogs/:id", element: <CatalogDetailPage /> },

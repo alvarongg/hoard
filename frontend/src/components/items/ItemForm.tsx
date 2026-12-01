@@ -32,6 +32,7 @@ const CONDITIONS: ItemCondition[] = [
 ];
 
 const CONDITION_LABELS: Record<ItemCondition, string> = {
+  sealed: "items.sealed",
   mint: "items.mint",
   near_mint: "items.nearMint",
   excellent: "items.excellent",

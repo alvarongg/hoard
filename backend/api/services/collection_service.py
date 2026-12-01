@@ -2,11 +2,11 @@
 
 from __future__ import annotations
 
-from sqlalchemy import func, select
+from sqlalchemy import delete, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.category import SubCategory
-from api.models.collection import Collection, CollectionItem
+from api.models.collection import Collection, CollectionItem, membership_filter
 from api.schemas.collection import CollectionCreate, CollectionUpdate
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 
@@ -103,6 +103,31 @@ class CollectionService:
             NotFoundError: If the collection does not exist.
         """
         collection = await self.get_by_id(collection_id)
+        # Copies shared with other collections survive: move their home.
+        from api.models.collection import CollectionItemMembership
+
+        shared = (
+            await self._db.execute(
+                select(CollectionItem).where(CollectionItem.collection_id == collection_id)
+            )
+        ).scalars().all()
+        for item in shared:
+            other = (
+                await self._db.execute(
+                    select(CollectionItemMembership.collection_id).where(
+                        CollectionItemMembership.collection_item_id == item.id,
+                        CollectionItemMembership.collection_id != collection_id,
+                    )
+                )
+            ).scalars().first()
+            if other is not None:
+                item.collection_id = other
+        await self._db.flush()
+        await self._db.execute(
+            delete(CollectionItemMembership).where(
+                CollectionItemMembership.collection_id == collection_id
+            )
+        )
         await self._db.delete(collection)
         await self._db.commit()
 
@@ -134,7 +159,7 @@ class CollectionService:
             .join(CatalogItem, CollectionItem.catalog_item_id == CatalogItem.id)
             .join(Catalog, CatalogItem.catalog_id == Catalog.id)
             .join(SubCategory, Catalog.sub_category_id == SubCategory.id)
-            .where(CollectionItem.collection_id == collection_id)
+            .where(membership_filter(collection_id))
             .group_by(SubCategory.main_category_id, SubCategory.id)
         )
 

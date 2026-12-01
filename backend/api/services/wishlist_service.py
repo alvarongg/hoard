@@ -9,7 +9,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
 from api.models.catalog import CatalogItem
-from api.models.collection import Collection, CollectionItem
+from api.models.collection import Collection, CollectionItem, membership_filter
 from api.models.wishlist import WishlistItem, WishlistSighting
 from api.schemas.wishlist import (
     PriceAggregates,
@@ -71,7 +71,94 @@ class WishlistService:
         )
 
         result = await self._db.execute(query)
-        return list(result.scalars().all())
+        items = list(result.scalars().all())
+        await self.decorate_ownership(items)
+        return items
+
+    async def ownership_for(self, collection_id: str, catalog_item_id: str) -> dict:
+        """Ownership of a catalog item relative to a collection.
+
+        ``owned``: a copy of this exact catalog item exists (``in_collection``
+        says whether it already belongs to ``collection_id``). ``edition``: no
+        copy of this item, but one of another edition of the same
+        ``related_items_group``.
+        """
+        copies = (
+            await self._db.execute(
+                select(CollectionItem)
+                .where(CollectionItem.catalog_item_id == catalog_item_id)
+                .order_by(CollectionItem.created_at)
+            )
+        ).scalars().all()
+        if copies:
+            held = (
+                await self._db.execute(
+                    select(CollectionItem.id).where(
+                        CollectionItem.catalog_item_id == catalog_item_id,
+                        membership_filter(collection_id),
+                    )
+                )
+            ).scalars().first()
+            return {
+                "state": "owned",
+                "collection_item_id": held or copies[0].id,
+                "in_collection": held is not None,
+            }
+        catalog_item = await self._db.get(CatalogItem, catalog_item_id)
+        group = getattr(catalog_item, "related_items_group", None)
+        if group:
+            row = (
+                await self._db.execute(
+                    select(CollectionItem.id, CatalogItem)
+                    .join(CatalogItem, CollectionItem.catalog_item_id == CatalogItem.id)
+                    .where(
+                        CatalogItem.related_items_group == group,
+                        CatalogItem.id != catalog_item_id,
+                    )
+                    .order_by(CollectionItem.created_at)
+                )
+            ).first()
+            if row is not None:
+                other = row[1]
+                label = " · ".join(
+                    x for x in (other.region, other.variation) if x
+                ) or other.title
+                return {
+                    "state": "edition",
+                    "collection_item_id": row[0],
+                    "in_collection": False,
+                    "edition_label": label,
+                    "edition_catalog_item_id": other.id,
+                }
+        return {"state": "none"}
+
+    async def decorate_ownership(self, items: list[WishlistItem]) -> None:
+        """Attach ``ownership`` to every wishlist item (read-only attribute)."""
+        for item in items:
+            item.ownership = await self.ownership_for(  # type: ignore[attr-defined]
+                item.collection_id, item.catalog_item_id
+            )
+
+    async def acquire_existing(
+        self, wishlist_item_id: str, collection_item_id: str
+    ) -> WishlistItem:
+        """One click: add an owned copy to this wishlist's collection.
+
+        Raises:
+            NotFoundError: If the wishlist item or copy does not exist.
+            ValidationError: If the copy is not of this catalog item.
+        """
+        item = await self.get(wishlist_item_id)
+        copy = await self._db.get(CollectionItem, collection_item_id)
+        if copy is None:
+            raise NotFoundError(f"Collection item '{collection_item_id}' not found")
+        if copy.catalog_item_id != item.catalog_item_id:
+            raise ValidationError("La copia no es de este ítem del catálogo")
+        await CollectionItemService(self._db).add_to_collection(
+            collection_item_id, item.collection_id
+        )
+        self._db.expire_all()
+        return await self.get(wishlist_item_id)
 
     async def get(self, wishlist_item_id: str) -> WishlistItem:
         """Return a single wishlist item by id.
@@ -88,6 +175,7 @@ class WishlistService:
         ).scalar_one_or_none()
         if item is None:
             raise NotFoundError(f"Wishlist item '{wishlist_item_id}' not found")
+        await self.decorate_ownership([item])
         return item
 
     async def get_with_price_aggregates(
@@ -122,6 +210,7 @@ class WishlistService:
                 "is_acquired": item.is_acquired,
                 "acquired_date": item.acquired_date,
                 "acquired_collection_item_id": item.acquired_collection_item_id,
+                "ownership": getattr(item, "ownership", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
                 "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
                 "created_at": item.created_at,
@@ -152,9 +241,23 @@ class WishlistService:
             raise ValidationError(f"urgency must be one of: {allowed}")
 
         item = WishlistItem(**data.model_dump())
+        # Already holding a copy in this collection: it is "Adquirido" at once.
+        held = (
+            await self._db.execute(
+                select(CollectionItem.id).where(
+                    CollectionItem.catalog_item_id == data.catalog_item_id,
+                    membership_filter(data.collection_id),
+                )
+            )
+        ).scalars().first()
+        if held is not None:
+            item.is_acquired = True
+            item.acquired_date = date.today()
+            item.acquired_collection_item_id = held
         self._db.add(item)
         await self._db.commit()
         await self._db.refresh(item)
+        await self.decorate_ownership([item])
         return item
 
     async def update(

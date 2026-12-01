@@ -112,11 +112,12 @@ export function facetsFor(state: SearchState, catalogId: string | undefined): st
 /** Query-string for the API. */
 export function toApiQuery(
   state: SearchState,
-  opts: { catalogId?: string; facets?: boolean } = {},
+  opts: { catalogId?: string; collectionId?: string; facets?: boolean } = {},
 ): string {
   const sp = new URLSearchParams();
   if (state.q) sp.set("q", state.q);
   if (opts.catalogId) sp.set("catalog_id", opts.catalogId);
+  if (opts.collectionId) sp.set("collection_id", opts.collectionId);
   for (const key of MULTI_KEYS) for (const v of state.multi[key]) sp.append(key, v);
   if (state.yearMin !== null) sp.set("year_min", String(state.yearMin));
   if (state.yearMax !== null) sp.set("year_max", String(state.yearMax));

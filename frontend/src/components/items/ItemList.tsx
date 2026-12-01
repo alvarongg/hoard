@@ -12,6 +12,7 @@ interface ItemListProps {
   /** Catalog items used to resolve titles for each collection item. */
   catalogItems?: CatalogItem[];
   onEdit?: (id: string) => void;
+  collectionId?: string;
 }
 
 export function ItemList({
@@ -20,6 +21,7 @@ export function ItemList({
   error,
   catalogItems = [],
   onEdit,
+  collectionId,
 }: ItemListProps) {
   const { t } = useTranslation();
   const byId = new Map(catalogItems.map((c) => [c.id, c]));
@@ -37,7 +39,7 @@ export function ItemList({
   }
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
       {items.map((item) => {
         const catalogItem = byId.get(item.catalogItemId);
         return (
@@ -46,6 +48,7 @@ export function ItemList({
             item={item}
             catalogTitle={catalogItem?.title}
             onEdit={onEdit}
+            collectionId={collectionId}
           />
         );
       })}

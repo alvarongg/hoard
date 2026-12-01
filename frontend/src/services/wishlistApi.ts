@@ -5,6 +5,7 @@ import type {
   WishlistItemUpdate,
   WishlistItemDetail,
   WishlistAcquire,
+  WishlistOwnership,
   Sighting,
   SightingCreate,
   SightingUpdate,
@@ -59,6 +60,18 @@ export const wishlistApi = {
     fetchApi<WishlistItem>(`/wishlist/${id}/acquire`, {
       method: "POST",
       body: JSON.stringify(toSnakeCase(data)),
+    }),
+
+  ownership: (collectionId: string, catalogItemId: string): Promise<WishlistOwnership> =>
+    fetchApi<WishlistOwnership>(
+      `/wishlist/ownership?collection_id=${encodeURIComponent(collectionId)}&catalog_item_id=${encodeURIComponent(catalogItemId)}`,
+    ),
+
+  /** One click: add an already-owned copy to this wishlist's collection. */
+  acquireExisting: (id: string, collectionItemId: string): Promise<WishlistItem> =>
+    fetchApi<WishlistItem>(`/wishlist/${id}/acquire-existing`, {
+      method: "POST",
+      body: JSON.stringify({ collection_item_id: collectionItemId }),
     }),
 
   // Sightings

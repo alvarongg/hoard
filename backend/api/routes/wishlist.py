@@ -11,10 +11,12 @@ from api.schemas.wishlist import (
     SightingResponse,
     WishlistAcquire,
     WishlistAcquireAndAdd,
+    WishlistAcquireExisting,
     WishlistItemCreate,
     WishlistItemDetail,
     WishlistItemResponse,
     WishlistItemUpdate,
+    WishlistOwnership,
 )
 from api.services.wishlist_service import WishlistService
 
@@ -58,6 +60,28 @@ async def create_wishlist_item(
 ) -> WishlistItemResponse:
     """Create a new wishlist item."""
     return await service.create(data)
+
+
+@router.get("/ownership", response_model=WishlistOwnership)
+async def wishlist_ownership(
+    collection_id: str = Query(...),
+    catalog_item_id: str = Query(...),
+    service: WishlistService = Depends(get_wishlist_service),
+) -> WishlistOwnership:
+    """Do I already own this item (or another edition) relative to a collection?"""
+    return WishlistOwnership(**await service.ownership_for(collection_id, catalog_item_id))
+
+
+@router.post(
+    "/{wishlist_item_id}/acquire-existing", response_model=WishlistItemResponse
+)
+async def acquire_existing_copy(
+    wishlist_item_id: str,
+    data: WishlistAcquireExisting,
+    service: WishlistService = Depends(get_wishlist_service),
+) -> WishlistItemResponse:
+    """Add an already-owned copy to this wishlist's collection and mark it acquired."""
+    return await service.acquire_existing(wishlist_item_id, data.collection_item_id)
 
 
 @router.get("/{wishlist_item_id}", response_model=WishlistItemDetail)

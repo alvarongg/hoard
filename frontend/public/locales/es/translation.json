@@ -222,7 +222,8 @@
       "language": "Idioma",
       "region": "Región",
       "rarity": "Rareza"
-    }
+    },
+    "sealed": "Sellado"
   },
   "images": {
     "title": "Imágenes",
@@ -427,7 +428,16 @@
     "announceCreated": "Ítem añadido a la lista de deseos",
     "announceCreateError": "No se pudo crear",
     "announceDeleted": "Eliminado",
-    "announceDeleteError": "No se pudo eliminar"
+    "announceDeleteError": "No se pudo eliminar",
+    "ownership": {
+      "acquired": "Adquirido",
+      "owned": "Ya tenés esta copia en otra colección.",
+      "addCopy": "Agregar esa copia a esta colección",
+      "edition": "Tenés la edición {{edition}}"
+    },
+    "goals": {
+      "title": "Copias a completar o mejorar"
+    }
   },
   "errors": {
     "generic": "Algo salió mal",
@@ -1087,5 +1097,135 @@
       "startError": "No se pudo iniciar la descarga",
       "missing": "Sin imagen en el origen: {{missing}}"
     }
+  },
+  "parts": {
+    "title": "Partes",
+    "badges": "Estado de la copia",
+    "incomplete": "Incompleto",
+    "toImprove": "A mejorar",
+    "fromWishlist": "Adquirido desde wishlist",
+    "nothing": "Sin partes",
+    "only": "Solo {{part}}",
+    "conditionOf": "Condición de {{part}}",
+    "notesOf": "Notas de {{part}}",
+    "summary": {
+      "sealed": "Sellado",
+      "cib": "CIB (completo en caja)",
+      "completeNoManual": "Completo sin manual",
+      "boxOnly": "Solo caja",
+      "manualOnly": "Solo manual",
+      "loose": "Suelto",
+      "custom": "Parcial"
+    },
+    "authenticity": {
+      "label": "Autenticidad",
+      "original": "Original",
+      "repro": "Repro",
+      "bootleg": "Bootleg"
+    },
+    "filters": {
+      "title": "Filtros de la colección",
+      "any": "Todas"
+    },
+    "source": {
+      "label": "Fuente de compra",
+      "none": "Sin especificar",
+      "suppliers": "Proveedores",
+      "fixed": "Opciones",
+      "physical_store": "Tienda física",
+      "fair": "Feria / convención",
+      "gift": "Regalo",
+      "other": "Otro",
+      "otherLabel": "¿Cuál?",
+      "quickAdd": "+ Agregar proveedor",
+      "newSupplier": "Nombre del proveedor",
+      "nameRequired": "El nombre es obligatorio",
+      "addError": "No se pudo crear el proveedor"
+    },
+    "names": {
+      "cartridge": "Cartucho",
+      "box": "Caja",
+      "manual": "Manual",
+      "tray": "Bandeja / protector interno",
+      "inserts": "Insertos",
+      "spine_card": "Spine card / obi",
+      "protective_sleeve": "Funda / bolsa",
+      "registration_card": "Tarjeta de registro / garantía",
+      "disc": "Disco",
+      "case": "Estuche",
+      "game_key_card": "Game-Key Card",
+      "console": "Consola",
+      "bags": "Bolsas",
+      "warranty_card": "Garantía",
+      "power_supply": "Fuente de alimentación",
+      "av_cable": "Cable AV",
+      "controllers": "Controles",
+      "accessories": "Accesorios",
+      "accessory": "Accesorio",
+      "record": "Disco de vinilo",
+      "jacket": "Tapa",
+      "inner_sleeve": "Funda interna",
+      "insert": "Inserto",
+      "obi": "Obi",
+      "poster": "Póster",
+      "hype_sticker": "Sticker promocional",
+      "booklet": "Librillo",
+      "back_inlay": "Contratapa",
+      "slipcase": "Slipcase",
+      "book": "Libro",
+      "dust_jacket": "Sobrecubierta",
+      "extras": "Extras"
+    }
+  },
+  "addItem": {
+    "title": "Agregar ítem",
+    "searchHint": "Buscá en los catálogos de la colección y elegí la edición que tenés.",
+    "results": "Resultados",
+    "pick": "Elegir {{title}}",
+    "formLabel": "Datos del ítem",
+    "change": "Cambiar ítem",
+    "advanced": "Modo avanzado (partes y condición por parte)",
+    "currency": "Moneda",
+    "edition": "Edición",
+    "country": "País (ISO-2)",
+    "purchaseDate": "Fecha de compra",
+    "submit": "Agregar a la colección",
+    "error": "No se pudo agregar el ítem"
+  },
+  "photos": {
+    "title": "Fotos",
+    "general": "General",
+    "uploadTag": "Etiquetar nuevas fotos como",
+    "upload": "Subir fotos (archivo o cámara)",
+    "hint": "Podés elegir varias. JPEG, PNG o WebP, hasta 10 MB.",
+    "error": "No se pudo subir alguna foto",
+    "empty": "Todavía no hay fotos propias",
+    "primary": "Principal",
+    "tagOf": "Parte de {{name}}",
+    "makePrimary": "Hacer principal",
+    "moveUp": "Subir foto",
+    "moveDown": "Bajar foto",
+    "remove": "Eliminar foto"
+  },
+  "itemPage": {
+    "saved": "Cambios guardados",
+    "partsSaved": "Partes guardadas",
+    "details": "Detalles de la copia",
+    "edition": "Edición específica",
+    "goals": "Objetivos",
+    "markIncomplete": "Marcar como incompleto (quiero completarlo)",
+    "markImprove": "Marcar como a mejorar",
+    "improvePart": "Mejorar {{part}}",
+    "targetOf": "Condición objetivo de {{part}}",
+    "noTarget": "Sin objetivo",
+    "saveParts": "Guardar partes",
+    "collections": "Colecciones",
+    "removeFrom": "Quitar de {{name}}",
+    "remove": "Quitar",
+    "addTo": "Agregar también a la colección",
+    "add": "Agregar",
+    "deleteCopy": "Eliminar la copia",
+    "deleteConfirm": "Se elimina la copia de todas las colecciones. ¿Seguro?",
+    "deleteYes": "Sí, eliminar"
   }
 }

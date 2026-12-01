@@ -222,7 +222,8 @@
       "language": "Sprache",
       "region": "Region",
       "rarity": "Seltenheit"
-    }
+    },
+    "sealed": "Versiegelt"
   },
   "images": {
     "title": "Bilder",
@@ -427,7 +428,16 @@
     "announceCreated": "Wunschlisten-Eintrag hinzugefügt",
     "announceCreateError": "Erstellen fehlgeschlagen",
     "announceDeleted": "Gelöscht",
-    "announceDeleteError": "Löschen fehlgeschlagen"
+    "announceDeleteError": "Löschen fehlgeschlagen",
+    "ownership": {
+      "acquired": "Erworben",
+      "owned": "Du besitzt dieses Exemplar bereits in einer anderen Sammlung.",
+      "addCopy": "Dieses Exemplar zu dieser Sammlung hinzufügen",
+      "edition": "Du besitzt die Edition {{edition}}"
+    },
+    "goals": {
+      "title": "Exemplare zum Vervollständigen oder Verbessern"
+    }
   },
   "errors": {
     "generic": "Etwas ist schiefgelaufen",
@@ -1087,5 +1097,135 @@
       "startError": "Download konnte nicht gestartet werden",
       "missing": "Kein Bild an der Quelle: {{missing}}"
     }
+  },
+  "parts": {
+    "title": "Teile",
+    "badges": "Status des Exemplars",
+    "incomplete": "Unvollständig",
+    "toImprove": "Zu verbessern",
+    "fromWishlist": "Von Wunschliste erworben",
+    "nothing": "Keine Teile",
+    "only": "Nur {{part}}",
+    "conditionOf": "Zustand: {{part}}",
+    "notesOf": "Notizen zu {{part}}",
+    "summary": {
+      "sealed": "Versiegelt",
+      "cib": "CIB (komplett in Box)",
+      "completeNoManual": "Komplett ohne Anleitung",
+      "boxOnly": "Nur Box",
+      "manualOnly": "Nur Anleitung",
+      "loose": "Lose",
+      "custom": "Teilweise"
+    },
+    "authenticity": {
+      "label": "Echtheit",
+      "original": "Original",
+      "repro": "Repro",
+      "bootleg": "Bootleg"
+    },
+    "filters": {
+      "title": "Sammlungsfilter",
+      "any": "Alle"
+    },
+    "source": {
+      "label": "Kaufquelle",
+      "none": "Nicht angegeben",
+      "suppliers": "Lieferanten",
+      "fixed": "Optionen",
+      "physical_store": "Ladengeschäft",
+      "fair": "Messe / Convention",
+      "gift": "Geschenk",
+      "other": "Andere",
+      "otherLabel": "Welche?",
+      "quickAdd": "+ Lieferant hinzufügen",
+      "newSupplier": "Name des Lieferanten",
+      "nameRequired": "Name ist erforderlich",
+      "addError": "Lieferant konnte nicht angelegt werden"
+    },
+    "names": {
+      "cartridge": "Modul",
+      "box": "Box",
+      "manual": "Anleitung",
+      "tray": "Einlage / Innenschutz",
+      "inserts": "Beilagen",
+      "spine_card": "Spine Card / Obi",
+      "protective_sleeve": "Schutzhülle / Beutel",
+      "registration_card": "Registrier- / Garantiekarte",
+      "disc": "Disc",
+      "case": "Hülle",
+      "game_key_card": "Game-Key Card",
+      "console": "Konsole",
+      "bags": "Beutel",
+      "warranty_card": "Garantiekarte",
+      "power_supply": "Netzteil",
+      "av_cable": "AV-Kabel",
+      "controllers": "Controller",
+      "accessories": "Zubehör",
+      "accessory": "Zubehör",
+      "record": "Schallplatte",
+      "jacket": "Cover",
+      "inner_sleeve": "Innenhülle",
+      "insert": "Beilage",
+      "obi": "Obi",
+      "poster": "Poster",
+      "hype_sticker": "Promo-Aufkleber",
+      "booklet": "Booklet",
+      "back_inlay": "Rückseite",
+      "slipcase": "Schuber",
+      "book": "Buch",
+      "dust_jacket": "Schutzumschlag",
+      "extras": "Extras"
+    }
+  },
+  "addItem": {
+    "title": "Artikel hinzufügen",
+    "searchHint": "Durchsuche die Kataloge der Sammlung und wähle deine Edition.",
+    "results": "Ergebnisse",
+    "pick": "{{title}} wählen",
+    "formLabel": "Artikeldaten",
+    "change": "Artikel ändern",
+    "advanced": "Erweiterter Modus (Teile und Zustand je Teil)",
+    "currency": "Währung",
+    "edition": "Edition",
+    "country": "Land (ISO-2)",
+    "purchaseDate": "Kaufdatum",
+    "submit": "Zur Sammlung hinzufügen",
+    "error": "Artikel konnte nicht hinzugefügt werden"
+  },
+  "photos": {
+    "title": "Fotos",
+    "general": "Allgemein",
+    "uploadTag": "Neue Fotos markieren als",
+    "upload": "Fotos hochladen (Datei oder Kamera)",
+    "hint": "Mehrfachauswahl möglich. JPEG, PNG oder WebP, bis 10 MB.",
+    "error": "Ein Foto konnte nicht hochgeladen werden",
+    "empty": "Noch keine eigenen Fotos",
+    "primary": "Hauptfoto",
+    "tagOf": "Teil auf {{name}}",
+    "makePrimary": "Als Hauptfoto",
+    "moveUp": "Foto nach oben",
+    "moveDown": "Foto nach unten",
+    "remove": "Foto löschen"
+  },
+  "itemPage": {
+    "saved": "Änderungen gespeichert",
+    "partsSaved": "Teile gespeichert",
+    "details": "Details zum Exemplar",
+    "edition": "Genaue Edition",
+    "goals": "Ziele",
+    "markIncomplete": "Als unvollständig markieren (ich will es vervollständigen)",
+    "markImprove": "Als zu verbessern markieren",
+    "improvePart": "{{part}} verbessern",
+    "targetOf": "Zielzustand für {{part}}",
+    "noTarget": "Kein Ziel",
+    "saveParts": "Teile speichern",
+    "collections": "Sammlungen",
+    "removeFrom": "Aus {{name}} entfernen",
+    "remove": "Entfernen",
+    "addTo": "Auch zur Sammlung hinzufügen",
+    "add": "Hinzufügen",
+    "deleteCopy": "Exemplar löschen",
+    "deleteConfirm": "Das Exemplar wird aus allen Sammlungen gelöscht. Sicher?",
+    "deleteYes": "Ja, löschen"
   }
 }
