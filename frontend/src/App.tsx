@@ -35,6 +35,7 @@ import { StatsPage } from "./pages/StatsPage";
 import { AccessoriesPage } from "./pages/AccessoriesPage";
 import { ExportPage } from "./pages/ExportPage";
 import { ImportPage } from "./pages/ImportPage";
+import { PriceImportPage } from "./pages/PriceImportPage";
 import { BackupsPage } from "./pages/BackupsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { CatalogImportPage } from "./pages/CatalogImportPage";
@@ -95,6 +96,7 @@ export const appRoutes: RouteObject[] = [
       { path: "accessories", element: <AccessoriesPage /> },
       { path: "export", element: <ExportPage /> },
       { path: "import", element: <ImportPage /> },
+      { path: "price-import", element: <PriceImportPage /> },
       { path: "settings", element: <SettingsPage /> },
       { path: "settings/catalog-import", element: <CatalogImportPage /> },
       { path: "settings/backups", element: <BackupsPage /> },
