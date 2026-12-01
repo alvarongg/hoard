@@ -41,12 +41,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy Color",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy_Color"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (gameboy)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/gameboy.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-gameboy",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Game Boy"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -80,6 +112,13 @@
       },
       "developer": null,
       "external_id": "cv:3logic-link-cable",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/3logic-game-boy-link-cable",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -89,6 +128,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/3logic-link-cable"
+        }
+      ],
       "subtitle": null,
       "title": "3Logic Game Boy Link Cable",
       "variation": "3Logic Link Cable",
@@ -127,6 +173,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-carry-all-dlx-eu",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/ascii-game-boy-carry-all-dlx-eu",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -136,6 +189,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-carry-all-dlx-eu"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII Game Boy Carry-All DLX [EU]",
       "variation": "ASCII Carry-All DLX",
@@ -171,6 +231,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-carry-all-portable",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/ascii-game-boy-carry-all-portable",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -180,6 +247,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-carry-all-portable"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII Game Boy Carry-All Portable",
       "variation": "ASCII Carry-All Portable",
@@ -215,6 +289,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-carry-all-soft-case-de",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/ascii-game-boy-carry-all-soft-case-de",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -224,6 +305,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-carry-all-soft-case-de"
+        }
+      ],
       "subtitle": null,
       "title": "ASCII Game Boy Carry-All Soft-Case [DE]",
       "variation": "ASCII Carry-All Soft-Case",
@@ -260,6 +348,13 @@
       },
       "developer": null,
       "external_id": "cv:asciiware-portable-carry-all",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/asciiware-portable-carry-all",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -269,6 +364,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/asciiware-portable-carry-all"
+        }
+      ],
       "subtitle": null,
       "title": "AsciiWare Portable Carry-All",
       "variation": "AsciiWare Portable Carry-All",
@@ -304,6 +406,13 @@
       },
       "developer": null,
       "external_id": "cv:beeshu-magnilight",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/beeshu-game-boy-magnilight",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -313,6 +422,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/beeshu-magnilight"
+        }
+      ],
       "subtitle": null,
       "title": "Beeshu Game Boy  MagniLight",
       "variation": "Beeshu MagniLight",
@@ -352,6 +468,13 @@
       },
       "developer": null,
       "external_id": "cv:beeshu-clear-view",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/beeshu-game-boy-clear-view",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -361,6 +484,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": 1992,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/beeshu-clear-view"
+        }
+      ],
       "subtitle": null,
       "title": "Beeshu Game Boy Clear View",
       "variation": "Beeshu Clear View",
@@ -396,6 +526,13 @@
       },
       "developer": null,
       "external_id": "cv:blaze-xploder-gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/blaze-game-boy-x-ploder",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -405,6 +542,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/blaze-xploder-gb"
+        }
+      ],
       "subtitle": null,
       "title": "Blaze Game Boy X-ploder",
       "variation": "Blaze X-ploder",
@@ -440,18 +584,28 @@
       },
       "developer": null,
       "external_id": "cv:datel-powerflash",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/dataflash-game-boy-datel-powerflash",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/datel-powerflash",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27520/rBUpQFJzzuDS9u4Pr7TLsfGa3wZPW4-metaSU1HXzIwMjMwNTEwXzExMTkzMS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/datel-powerflash",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27521/doJj4FJzIwk9T027jCUUoRh5ENlCMw-metaSU1HXzIwMjMwNTEwXzExMjEwOC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/datel-powerflash",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27522/bt3BbFaJ8MhQVrCnegfAUVjNDocbTB-metaSU1HXzIwMjMwNTEwXzExMjExOS5qcGc=-.jpg"
@@ -465,6 +619,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/datel-powerflash"
+        }
+      ],
       "subtitle": null,
       "title": "Dataflash Game Boy Datel PowerFlash",
       "variation": "Dataflash Datel PowerFlash",
@@ -503,6 +664,13 @@
       },
       "developer": null,
       "external_id": "cv:action-replay-pro-eu",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/datel-electronics-game-boy-action-replay-pro-eu",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -512,6 +680,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/action-replay-pro-eu"
+        }
+      ],
       "subtitle": null,
       "title": "Datel Electronics Game Boy Action Replay Pro [EU]",
       "variation": "Datel Electronics Action Replay Pro",
@@ -551,58 +726,76 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-solar-charger",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-solar-charger",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25740/game-boy-solar-charger-front-1682425884-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/24440/game-boy-solar-charger-front-1672061517-54.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25741/game-boy-solar-charger-front-1682425884-5.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25742/game-boy-solar-charger-detail-1682425891-26.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25743/game-boy-solar-charger-side-1682425892-86.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25744/game-boy-solar-charger-side-1682425897-100.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25745/game-boy-solar-charger-side-1682425898-66.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25746/game-boy-solar-charger-side-1682425904-23.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25747/game-boy-solar-charger-detail-1682425904-83.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25748/game-boy-solar-charger-detail-1682425910-81.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-solar-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/25749/game-boy-solar-charger-detail-1682425910-84.webp"
@@ -616,6 +809,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-solar-charger"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Solar Charger",
       "variation": "Solar Charger",
@@ -656,21 +856,25 @@
       "external_id": "cv:game-boy-top-boy-cn",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-top-boy-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27099/iNId6PHPZnjYS2raPxAOjBvoySf69u-metaSU1HXzIwMjMwNDI4XzE0MjgzNC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-top-boy-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27096/wggEe0QcathbKvYgg9MdVr6mWzHjti-metaSU1HXzIwMjMwNDI4XzE0MTUwMS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-top-boy-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27097/BHxyqBemL3T3SPjyvcsNQr4ycuvkef-metaSU1HXzIwMjMwNDI4XzE0MTcyNC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-top-boy-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27098/GkbU3llXjAp8XqlkO1fXtRGEBzYnIU-metaSU1HXzIwMjMwNDI4XzE0MjI0MC5qcGc=-.jpg"
@@ -684,6 +888,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-top-boy-cn"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Top Boy (CN)",
       "variation": "Top Boy (CN)",
@@ -722,48 +933,64 @@
       },
       "developer": null,
       "external_id": "cv:game-genie-us",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/nintendo-game-boy-game-genie-na",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26964/2Okg8nmypvZSGQZqbnRbnKUbuEw2zS-metaSU1HXzIwMjMwMjIyXzExMDcwMC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27578/detail-view2023-07-06-212009.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27580/detail-view2023-07-06-212011.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26965/IdWdNIXbmlm4v8VqNjDmZGGinKczIu-metaSU1HXzIwMjMwMjIyXzExMDcwOS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26966/Ntvs8qTzEPJokQlo0ZTNRiTGvSosaC-metaSU1HXzIwMjMwMjIyXzExMDgyNy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26967/uI34IJppvD38SWZFCl0V032hZSmgis-metaSU1HXzIwMjMwMjIyXzExMDg0NC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26962/4TnrclZzHR7UJpCdJPdbp2J2MTuv8F-metaSU1HXzIwMjMwMjIyXzEwNTIwNS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26963/vfnApnQ64XemAkKrkAARqeXuv9dmTr-metaSU1HXzIwMjMwMjIyXzExMDMzMC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-genie-us",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27579/detail-view2023-07-06-212010.jpg"
@@ -777,6 +1004,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-genie-us"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy  Game Genie [NA]",
       "variation": "Game Genie",
@@ -816,23 +1050,34 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-4-player-adapter-noe",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/nintendo-game-boy-4-player-adapter",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-noe",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27003/6fxm4YZvRUnSTPamJl2kWkZ0H9kd0L-metaSU1HXzIwMjIxMTIwXzA5MzY1MS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-noe",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27001/F5KHUIqatIY0kf3X2c88QkzffIknlp-metaSU1HXzIwMjIxMTIwXzA5MzE0MS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-noe",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27002/qC3VhFdNAvmbMZXP4Lv2Svs5SP8ejd-metaSU1HXzIwMjIxMTIwXzA5MzUwNy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-noe",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27004/9XjQQ6xzZtaNWQ55YfBtm2eh1ihlM7-metaSU1HXzIwMjIxMTIwXzEwNTkyMS5qcGc=-.jpg"
@@ -846,6 +1091,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-noe"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy 4-Player Adapter (NOE)",
       "variation": "4-Player Adapter (NOE)",
@@ -884,48 +1136,64 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-4-player-adapter-top-ranking-tennis-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/nintendo-game-boy-4-player-adapter-top-rankingtm-tennis-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27007/c5TUcnJ4wfTbW74We4VWDDo3fbchfy-metaSU1HXzIwMjMwNDIwXzA5NTU1OC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27587/nintendo-game-boy-4-player-adapter-top-ranking-tennis-bundle-side-view2023-07-06-212347.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27586/nintendo-game-boy-4-player-adapter-top-ranking-tennis-bundle-side-view2023-07-06-212313.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27588/nintendo-game-boy-4-player-adapter-top-ranking-tennis-bundle-side-view2023-07-06-212348.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27589/nintendo-game-boy-4-player-adapter-top-ranking-tennis-bundle-side-view2023-07-06-212349.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27006/rbYzEDgPW7aWTdng9mvRGyFQWeQ7ND-metaSU1HXzIwMjMwNDIwXzA5NTQwNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27585/detail-view2023-07-06-212254.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27583/detail-view2023-07-06-212252.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27584/detail-view2023-07-06-212253.jpg"
@@ -940,6 +1208,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-4-player-adapter-top-ranking-tennis-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy 4-Player Adapter + Top Ranking™ Tennis Bundle",
       "variation": "4-Player Adapter + Top Ranking™ Tennis Bundle",
@@ -979,18 +1254,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-ac-adapter-jpn",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/nintendo-game-boy-ac-adapter-jp",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-ac-adapter-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26969/XFLaFrRZuxpe1FviW9RYAXdJrvWbrB-metaSU1HXzIwMjMwNDEyXzE2MTM0NS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-ac-adapter-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26970/FPzJgsZlw5LS3MdRejPrpTWi4heTDe-metaSU1HXzIwMjMwNDEyXzE2MTM1Ny5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-ac-adapter-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26971/Al41VKDsKcYCxXFxdYa5dmi2X2hIVl-metaSU1HXzIwMjMwNDEyXzE2MTg0MS5qcGc=-.jpg"
@@ -1004,6 +1289,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-ac-adapter-jpn"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy AC Adapter [JP]",
       "variation": "AC Adapter",
@@ -1044,33 +1336,46 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-carrying-case-gb-10",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/nintendo-game-boy-carrying-case",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30179/3mjYb0DbAxeeVsaNF8bf0PVsgwXnjv-metaSU1HXzIwMjMxMDExXzA4NTYyNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30182/nintendo-game-boy-carrying-case-side-view2023-10-11-191005.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30183/nintendo-game-boy-carrying-case-side-view2023-10-11-191006.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30184/nintendo-game-boy-carrying-case-side-view2023-10-11-191007.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30180/SgHDrJ3mcKXVnJY3WVMxIp3wDJI1IJ-metaSU1HXzIwMjMxMDExXzA4NTcwOC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/30181/ajhuOwfjHkTdKSUhmy7Nw9V2D9yidB-metaSU1HXzIwMjMxMDExXzA4NTczMi5qcGc=-.jpg"
@@ -1084,6 +1389,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": 1992,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-carrying-case-gb-10"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Carrying Case",
       "variation": "Carrying Case",
@@ -1122,63 +1434,82 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-green-camera-ukv",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/nintendo-game-boy-green-camera-uk",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26959/QsgGuzXmdU3iUO2feanbhrum7HBlI9-metaSU1HXzIwMjIxMDMxXzEwMjM1MC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28145/nintendo-game-boy-green-camera-uk-side-view2023-07-12-170207.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28146/nintendo-game-boy-green-camera-uk-side-view2023-07-12-170208.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28147/nintendo-game-boy-green-camera-uk-side-view2023-07-12-170209.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28148/nintendo-game-boy-green-camera-uk-side-view2023-07-12-170249.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28149/nintendo-game-boy-green-camera-uk-back-view2023-07-12-170250.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28150/nintendo-game-boy-green-camera-uk-back-view2023-07-12-170251.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28151/detail-view2023-07-12-170335.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28152/nintendo-game-boy-green-camera-uk-back-view2023-07-12-170336.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28153/nintendo-game-boy-green-camera-uk-front-view2023-07-12-170337.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26960/TBpU5n5u36LysjTmhKHaD0eeQ7FA8N-metaSU1HXzIwMjIxMDMxXzEwMzA0OC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26961/7O3pcAiFgfUXUUMQ2t6HaJV52E9RNV-metaSU1HXzIwMjIxMDMxXzEwMzA1Mi5qcGc=-.jpg"
@@ -1192,6 +1523,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-green-camera-ukv"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Green Camera [UK]",
       "variation": "Green Camera",
@@ -1231,28 +1569,40 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-soft-case-jpn",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/nintendo-game-boy-soft-case",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26998/PESXSsTdNW9cklKmA6xGiI4tiOkuEe-metaSU1HXzIwMjMwNDE4XzE1NDYwNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/36592/nintendo-game-boy-soft-case-jpn-front-view2025-04-11-193348.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/36593/nintendo-game-boy-soft-case-jpn-back-view2025-04-11-193425.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26999/pFBrQqUJVpPAct88oW7rlqioOAalpt-metaSU1HXzIwMjMwNDE4XzE1NDYyNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27000/NHWFHiSPHSV3DGhfj10znQ89l6xBAO-metaSU1HXzIwMjMwNDE4XzE1NDYzMy5qcGc=-.jpg"
@@ -1267,6 +1617,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-soft-case-jpn"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Soft Case (JPN)",
       "variation": "Soft Case (JPN)",
@@ -1305,48 +1662,64 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-smart-boy",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/sssmart-game-boy-smart-boy",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27404/IPGUXU2Q9oTvcqyJauLeu4MQJIGc0i-metaSU1HXzIwMjIxMTI2XzEzMDExMi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27856/sssmart-game-boy-smart-boy-side-view2023-07-08-122224.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27857/sssmart-game-boy-smart-boy-side-view2023-07-08-122225.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27858/sssmart-game-boy-smart-boy-side-view2023-07-08-122226.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27859/sssmart-game-boy-smart-boy-side-view2023-07-08-122445.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27860/sssmart-game-boy-smart-boy-front-view2023-07-08-122446.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27861/sssmart-game-boy-smart-boy-back-view2023-07-08-122447.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27405/7Z64SYtnklePVJFSsq4ZeDur4d6zoe-metaSU1HXzIwMjIxMTI2XzEzMDEyMC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-smart-boy",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27406/TuG6YhRP4GLmL6rzPoMoE3t5GGYcnv-metaSU1HXzIwMjIxMTI2XzEzMDI1Ni5qcGc=-.jpg"
@@ -1360,6 +1733,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-smart-boy"
+        }
+      ],
       "subtitle": null,
       "title": "SSsmart Game Boy Smart Boy",
       "variation": "SSsmart Smart Boy",
@@ -1398,18 +1778,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-super-cobra-light-zoom",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/super-cobra-game-boy-light-zoom",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-super-cobra-light-zoom",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27407/IRSCW8IeFUHFRBpxdzKxDDWHGsX6IV-metaSU1HXzIwMjMwNDEyXzE1MzkyOC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-super-cobra-light-zoom",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27409/yYsVLmSQW7k9kQOLiOomuoJntPjdGC-metaSU1HXzIwMjMwNDEyXzE1NDYwNS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-super-cobra-light-zoom",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/27408/QClgcL9c4ASoUG0iQA2Xm6p5J8dcmE-metaSU1HXzIwMjMwNDEyXzE1NDA0NS5qcGc=-.jpg"
@@ -1423,6 +1813,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-super-cobra-light-zoom"
+        }
+      ],
       "subtitle": null,
       "title": "Super Cobra Game Boy Light Zoom",
       "variation": "Super Cobra Light Zoom",
@@ -1462,38 +1859,52 @@
       },
       "developer": null,
       "external_id": "cv:car-adapter-cable-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/takeru-co-game-boy-car-adapter-jp",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29872/GDhhfAgEoPqZ1FKcDvXD1SWXa9Tv62-metaSU1HXzIwMjMwOTE4XzE2MjUwNy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29906/takeru-co-game-boy-car-adapter-jp-front-view2023-09-20-194144.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29907/takeru-co-game-boy-car-adapter-jp-side-view2023-09-20-194145.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29908/takeru-co-game-boy-car-adapter-jp-side-view2023-09-20-194146.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29909/takeru-co-game-boy-car-adapter-jp-side-view2023-09-20-194147.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29873/Dg0lZWNSfa2PsBiIr86YkrNhV5N08B-metaSU1HXzIwMjMwOTE4XzE2MjUyNy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/car-adapter-cable-jp",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29874/IrdU5cYAZyAJsuRht6b3RLGeGOsJDH-metaSU1HXzIwMjMwOTE4XzE2MjU0OS5qcGc=-.jpg"
@@ -1507,6 +1918,13 @@
       "related_items_group": "aacdf658-4cf3-5721-b112-416ea90eb174",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/car-adapter-cable-jp"
+        }
+      ],
       "subtitle": null,
       "title": "Takeru Co Game Boy Car Adapter [JP]",
       "variation": "Takeru Co Car Adapter",
@@ -1540,23 +1958,34 @@
       },
       "developer": null,
       "external_id": "cv:ditech-nintendo-game-boy-aprilia-scooter-tuner",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/ditech-nintendo-game-boy-aprilia-scooter-tuner",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/ditech-nintendo-game-boy-aprilia-scooter-tuner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/16591/aprilia-ditech-scooter-tuner-front-1615924983-100.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/ditech-nintendo-game-boy-aprilia-scooter-tuner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/16592/aprilia-ditech-scooter-tuner-front-1615924982-85.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/ditech-nintendo-game-boy-aprilia-scooter-tuner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23671/aprilia-ditech-scooter-tuner-1668118207-44.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/ditech-nintendo-game-boy-aprilia-scooter-tuner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/23672/aprilia-ditech-scooter-tuner-1668118237-67.webp"
@@ -1570,6 +1999,13 @@
       "related_items_group": "901a62fd-8252-5e50-88e5-60f2dddcdaf8",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ditech-nintendo-game-boy-aprilia-scooter-tuner"
+        }
+      ],
       "subtitle": null,
       "title": "Ditech Nintendo Game Boy Aprilia Scooter Tuner",
       "variation": "Ditech Game Boy Aprilia Scooter Tuner",
@@ -1606,6 +2042,13 @@
       },
       "developer": null,
       "external_id": "cv:ascii-game-boy-pocket-turbofile-gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/ascii-game-boy-pocket-turbofile-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1615,6 +2058,13 @@
       "related_items_group": "c975b5c4-dd3a-5cfe-83ef-87e1ccda0ce4",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ascii-game-boy-pocket-turbofile-gb"
+        }
+      ],
       "subtitle": null,
       "title": "Ascii Game Boy Pocket Turbofile GB",
       "variation": "Ascii Turbofile GB",
@@ -1654,13 +2104,22 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-pocket-external-battery",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/game-boy-pocket-external-battery",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-external-battery",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/20415/game-boy-pocket-external-battery-1648196203-37.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-external-battery",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/20416/game-boy-pocket-external-battery-back-1648196203-89.webp"
@@ -1674,6 +2133,13 @@
       "related_items_group": "c975b5c4-dd3a-5cfe-83ef-87e1ccda0ce4",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-pocket-external-battery"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket External Battery",
       "variation": "External Battery",

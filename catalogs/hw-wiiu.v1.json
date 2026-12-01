@@ -89,12 +89,29 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Wii U",
+        "url": "https://en.wikipedia.org/wiki/Wii_U"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (wiiu)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/wiiu.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-wiiu",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Wii U"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -117,6 +134,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-jp-white-basicset8gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-wii-u/wii-u-wup-010-white-basic-set-8-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -125,6 +149,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-010 White Basic Set 8 GB (JP)",
       "variation": "White Basic Set 8 GB",
@@ -149,6 +180,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-na-white-basicset8gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-010-white-basic-set-8-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -157,6 +195,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-010 White Basic Set 8 GB (NA)",
       "variation": "White Basic Set 8 GB",
@@ -181,6 +226,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup010-pal-white-basicset8gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii-u/wii-u-wup-010-white-basic-set-8-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -189,6 +241,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-010 White Basic Set 8 GB (PAL)",
       "variation": "White Basic Set 8 GB",
@@ -213,6 +272,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-jp-black-deluxeset32gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-wii-u/wii-u-wup-101-black-deluxe-set-32-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -221,6 +287,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black Deluxe Set 32 GB (JP)",
       "variation": "Black Deluxe Set 32 GB",
@@ -245,6 +318,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-na-black-deluxeset32gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-101-black-deluxe-set-32-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -253,6 +333,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black Deluxe Set 32 GB (NA)",
       "variation": "Black Deluxe Set 32 GB",
@@ -277,6 +364,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-pal-black-deluxeset32gb",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-wii-u/wii-u-wup-101-black-deluxe-set-32-gb",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -285,6 +379,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2012,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black Deluxe Set 32 GB (PAL)",
       "variation": "Black Deluxe Set 32 GB",
@@ -310,6 +411,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-thelegendofzeldathewindwakerhdlimitededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-101-black-the-legend-of-zelda-the-wind-waker-hd-limited-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -318,6 +426,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2013,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black The Legend of Zelda: The Wind Waker HD Limited Edition (NA/PAL)",
       "variation": "Black The Legend of Zelda: The Wind Waker HD Limited Edition",
@@ -343,6 +458,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-mariokart8deluxeset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-101-black-mario-kart-8-deluxe-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -351,6 +473,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2014,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black [Mario Kart 8 Deluxe Set] (NA/PAL)",
       "variation": "Black",
@@ -376,6 +505,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-splatoonset",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-101-black-splatoon-set",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -384,6 +520,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2015,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black [Splatoon Set] (NA/PAL)",
       "variation": "Black",
@@ -409,6 +552,13 @@
       },
       "developer": null,
       "external_id": "hw:wiiu:wiiu-wup101-napal-black-supermariomakerpremiumpack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/wii-u/wii-u-wup-101-black-super-mario-maker-premium-pack",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -417,6 +567,13 @@
       "related_items_group": "b23e7845-4e77-5178-9b3b-30a9690d5dda",
       "release_date": null,
       "release_year": 2015,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Wii_U",
+          "url": "https://en.wikipedia.org/wiki/Wii_U"
+        }
+      ],
       "subtitle": null,
       "title": "Wii U WUP-101 Black [Super Mario Maker Premium Pack] (NA/PAL)",
       "variation": "Black",

@@ -90,12 +90,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 2 models",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 2",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (ps2)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/ps2.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-ps2",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation 2"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -116,13 +148,22 @@
       },
       "developer": null,
       "external_id": "hw:ps2:psx-desr5000-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/psx-desr-5000",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Console_psx.jpg",
           "source": "Wikimedia Commons: File:Console psx.jpg (Public domain, Moi)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Console_psx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000.png",
           "source": "Wikimedia Commons: File:PSX DESR 7000.png (CC BY 4.0, Viiticus)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PSX_DESR_7000.png/960px-PSX_DESR_7000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -135,6 +176,23 @@
       "related_items_group": "0ccd1d91-9ba0-5ef3-96e9-4f7f58cc59c6",
       "release_date": "2003-12-13",
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Console_psx.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Console_psx.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PSX_DESR_7000.png",
+          "url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000.png"
+        }
+      ],
       "subtitle": null,
       "title": "PSX DESR-5000 (JP)",
       "variation": null,
@@ -157,13 +215,22 @@
       },
       "developer": null,
       "external_id": "hw:ps2:psx-desr7000-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/psx-desr-7000",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000.png",
           "source": "Wikimedia Commons: File:PSX DESR 7000.png (CC BY 4.0, Viiticus)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PSX_DESR_7000.png/960px-PSX_DESR_7000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000_%28on_menu%29.png",
           "source": "Wikimedia Commons: File:PSX DESR 7000 (on menu).png (CC BY 4.0, Viiticus)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/PSX_DESR_7000_%28on_menu%29.png/960px-PSX_DESR_7000_%28on_menu%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -176,6 +243,23 @@
       "related_items_group": "0ccd1d91-9ba0-5ef3-96e9-4f7f58cc59c6",
       "release_date": null,
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PSX_DESR_7000.png",
+          "url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:PSX_DESR_7000_(on_menu).png",
+          "url": "https://commons.wikimedia.org/wiki/File:PSX_DESR_7000_%28on_menu%29.png"
+        }
+      ],
       "subtitle": null,
       "title": "PSX DESR-7000 (JP)",
       "variation": null,
@@ -212,8 +296,16 @@
       },
       "developer": null,
       "external_id": "cv:film-dvd-xxx-primal-pack",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/film-dvd-xxx-primal-pack",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/film-dvd-xxx-primal-pack",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/film-dvd-xxx-primal-pack/film-dvd-xxx-primal-pack-1.webp"
@@ -228,6 +320,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/film-dvd-xxx-primal-pack"
+        }
+      ],
       "subtitle": null,
       "title": "Film DVD xXx + Primal Pack",
       "variation": "Film DVD xXx + Primal Pack",
@@ -265,13 +364,22 @@
       },
       "developer": null,
       "external_id": "cv:freak-series-samurai-vs-ninja-controllers-for-ps2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/freak-series-playstation-2-samurai-vs-ninja-controllers",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-samurai-vs-ninja-controllers-for-ps2",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29099/freak-series-playstation-2-samurai-vs-ninja-controllers-front-view2023-08-10-215813.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/freak-series-samurai-vs-ninja-controllers-for-ps2",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29098/freak-series-playstation-2-samurai-vs-ninja-controllers-back-view2023-08-10-215811.jpg"
@@ -286,6 +394,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/freak-series-samurai-vs-ninja-controllers-for-ps2"
+        }
+      ],
       "subtitle": null,
       "title": "Freak Series PlayStation 2 Samurai vs Ninja Controllers",
       "variation": "Freak Series PlayStation 2 Samurai vs Ninja Controllers",
@@ -310,6 +425,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph10000-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-scph-10000-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -318,6 +440,18 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-10000 Black (JP)",
       "variation": "Black",
@@ -342,6 +476,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph15000-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-scph-15000-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -350,6 +491,18 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-15000 Black (JP)",
       "variation": "Black",
@@ -374,6 +527,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph18000-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-scph-18000-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -382,6 +542,18 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-18000 Black (JP)",
       "variation": "Black",
@@ -405,6 +577,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph30001-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-scph-30001-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -413,6 +592,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-30001 Black (NA)",
       "variation": "Black",
@@ -436,6 +622,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph30004-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/playstation-2-scph-30004-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -444,6 +637,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-30004 Black (PAL)",
       "variation": "Black",
@@ -467,13 +667,22 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph37000-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-scph-37000",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Playstation_2.jpg",
           "source": "Wikimedia Commons: File:Playstation 2.jpg (Public domain, unknown)",
           "type": "console",
           "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Playstation_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Tribes_Aerial_Assault_for_the_PlayStation_2_at_E3_2002.jpg",
           "source": "Wikimedia Commons: File:Tribes Aerial Assault for the PlayStation 2 at E3 2002.jpg (CC BY-SA 4.0, Guywelch2000)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tribes_Aerial_Assault_for_the_PlayStation_2_at_E3_2002.jpg/960px-Tribes_Aerial_Assault_for_the_PlayStation_2_at_E3_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -486,6 +695,23 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Playstation_2.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Playstation_2.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Tribes_Aerial_Assault_for_the_PlayStation_2_at_E3_2002.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Tribes_Aerial_Assault_for_the_PlayStation_2_at_E3_2002.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-37000 (JP)",
       "variation": null,
@@ -509,6 +735,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph39001-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-scph-39001-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -517,6 +750,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-39001 Black (NA)",
       "variation": "Black",
@@ -540,6 +780,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph39004-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/playstation-2-scph-39004-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -548,6 +795,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2002,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-39004 Black (PAL)",
       "variation": "Black",
@@ -571,6 +825,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph50001-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-scph-50001-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -579,6 +840,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-50001 Black (NA)",
       "variation": "Black",
@@ -602,6 +870,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2-scph50004-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/playstation-2-scph-50004-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -610,6 +885,13 @@
       "related_items_group": "e5456784-0cd7-50d4-a33f-bdaf8351a7b8",
       "release_date": null,
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 SCPH-50004 Black (PAL)",
       "variation": "Black",
@@ -633,6 +915,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-slim-scph-70000-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -641,6 +930,13 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-70000 Black (JP)",
       "variation": "Black",
@@ -664,6 +960,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-ceramicwhite",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-slim-scph-70000-ceramic-white",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -672,6 +975,13 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-70000 Ceramic White (JP)",
       "variation": "Ceramic White",
@@ -695,6 +1005,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70000-jp-satinsilver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-playstation-2/playstation-2-slim-scph-70000-satin-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -703,6 +1020,13 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-70000 Satin Silver (JP)",
       "variation": "Satin Silver",
@@ -726,6 +1050,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70001-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-slim-scph-70001-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -734,6 +1065,13 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-70001 Black (NA)",
       "variation": "Black",
@@ -757,6 +1095,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph70004-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/playstation-2-slim-scph-70004-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -765,6 +1110,13 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2004,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-70004 Black (PAL)",
       "variation": "Black",
@@ -789,6 +1141,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph90001-na-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-slim-scph-90001-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -797,6 +1156,18 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-90001 Black (NA)",
       "variation": "Black",
@@ -821,6 +1192,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph90001-na-silver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-2/playstation-2-slim-scph-90001-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -829,6 +1207,18 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-90001 Silver (NA)",
       "variation": "Silver",
@@ -853,6 +1243,13 @@
       },
       "developer": null,
       "external_id": "hw:ps2:playstation2slim-scph90002-pal-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-playstation-2/playstation-2-slim-scph-90002-black",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -861,6 +1258,18 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-90002 Black (PAL)",
       "variation": "Black",
@@ -893,6 +1302,18 @@
       "related_items_group": "36efb775-b103-54c8-864f-305df08e23b9",
       "release_date": null,
       "release_year": 2008,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: PlayStation_2_models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: PlayStation 2 models",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2_models"
+        }
+      ],
       "subtitle": null,
       "title": "PlayStation 2 Slim SCPH-90006 Black (ASIA)",
       "variation": "Black",

@@ -15,6 +15,7 @@ export interface CatalogItemUpdate {
   variationDetails?: string | null;
   relatedItemsGroup?: string | null;
   customFields?: Record<string, unknown>;
+  externalLinks?: { site: string; url: string; verified: boolean }[];
 }
 
 export function useUpdateCatalogItem(itemId: string) {

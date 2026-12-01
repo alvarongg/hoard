@@ -1,7 +1,6 @@
 import { fetchApi, toSnakeCase } from "./api";
 import type { Catalog } from "../types/catalog";
 import type { CollectionItem, CollectionItemCreate } from "../types/item";
-import type { PriceHistoryEntry } from "../types/priceHistory";
 import type { Supplier } from "../types/supplier";
 import type {
   CatalogQuickAdd,
@@ -16,13 +15,6 @@ export const collectorWorkflowApi = {
   // Ownership -------------------------------------------------------------
   ownership: (catalogItemId: string): Promise<Ownership> =>
     fetchApi<Ownership>(`/catalog-items/${catalogItemId}/ownership`),
-
-  // Price lookup (on-demand PriceCharting) --------------------------------
-  priceLookup: (catalogItemId: string, url: string): Promise<PriceHistoryEntry[]> =>
-    fetchApi<PriceHistoryEntry[]>(`/catalog-items/${catalogItemId}/price-lookup`, {
-      method: "POST",
-      body: JSON.stringify({ url }),
-    }),
 
   // Supplier quick-add ----------------------------------------------------
   quickAddSupplier: (data: SupplierQuickAdd): Promise<Supplier> =>

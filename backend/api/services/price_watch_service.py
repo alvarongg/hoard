@@ -89,6 +89,7 @@ class PriceWatchService:
             existing.interval_minutes = data.interval_minutes
             existing.enabled = True
             existing.currency_hint = data.currency_hint or existing.currency_hint
+            existing.source = data.source or existing.source
             watch = existing
         else:
             watch = PriceWatch(
@@ -98,6 +99,7 @@ class PriceWatchService:
                 selectors=data.selectors,
                 interval_minutes=data.interval_minutes,
                 currency_hint=data.currency_hint or default_currency_for(domain),
+                source=data.source,
                 created_by=user_id,
             )
             self._s.add(watch)
@@ -135,17 +137,35 @@ class PriceWatchService:
     async def record(self, watch_id: str, data: ObservationIn) -> PriceObservation:
         watch = await self.get(watch_id)
         now = _now()
+        is_pc = watch.source == "pricecharting"
+        extra_prices: dict[str, float | None] | None = None
+        price_text = data.price_text or data.structured_price_text or data.picked_price_text
+        if is_pc and data.ok and data.extra_texts:
+            extra_prices = {}
+            for key, text in data.extra_texts.items():
+                got = parse_price(text, "USD")
+                extra_prices[key] = float(got[0]) if got else None
+            if not price_text:
+                main_key = "cib" if extra_prices.get("cib") is not None else "loose"
+                if extra_prices.get(main_key) is not None:
+                    price_text = data.extra_texts[main_key]
         obs = PriceObservation(
             watch_id=watch.id,
             observed_at=now,
             ok=data.ok,
             error=data.error,
             name_text=data.name_text,
-            price_text=data.price_text,
+            price_text=price_text,
             stock_text=data.stock_text,
+            structured_price_text=data.structured_price_text,
+            picked_price_text=data.picked_price_text,
+            extra_texts=data.extra_texts,
+            extra_prices=extra_prices,
+            resolved_url=data.resolved_url,
         )
-        parsed = parse_price(data.price_text, watch.currency_hint) if data.ok else None
-        if data.ok and parsed is None and data.price_text is not None:
+        hint = "USD" if is_pc else watch.currency_hint
+        parsed = parse_price(price_text, hint) if data.ok else None
+        if data.ok and parsed is None and price_text is not None:
             obs.ok, obs.error = False, "Could not read a price from the selected text"
         if parsed:
             obs.price, obs.currency = parsed[0], parsed[1]
@@ -174,6 +194,10 @@ class PriceWatchService:
             watch.last_price = obs.price
             watch.last_currency = obs.currency
             watch.last_in_stock = obs.in_stock
+        if is_pc and obs.ok:
+            from api.services.pricecharting_service import PriceChartingService
+
+            await PriceChartingService(self._s).after_observation(watch, obs)
         await self._s.commit()
         await self._s.refresh(obs)
         return obs

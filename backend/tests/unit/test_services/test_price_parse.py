@@ -55,3 +55,21 @@ def test_domain_helpers() -> None:
     assert default_currency_for("amazon.com") == "USD"
     assert default_currency_for("zenmarket.jp") == "JPY"
     assert default_currency_for("unknown.example") is None
+
+
+@pytest.mark.parametrize(
+    ("text", "code"),
+    [
+        ("MXN $1,299.00", "MXN"), ("MX$ 500", "MXN"), ("CLP 12.990", "CLP"),
+        ("COP 85.000", "COP"), ("UYU 1.250,50", "UYU"), ("CAD 19.99", "CAD"),
+        ("C$ 19.99", "CAD"), ("AUD 24.50", "AUD"), ("A$24.50", "AUD"),
+    ],
+)
+def test_more_currencies_are_recognised(text: str, code: str) -> None:
+    got = parse_price(text, None)
+    assert got is not None and got[1] == code
+
+
+def test_words_do_not_trigger_currency_codes() -> None:
+    assert parse_price("copy 15", None) == (Decimal("15"), None)
+    assert parse_price("cada 15", None) == (Decimal("15"), None)

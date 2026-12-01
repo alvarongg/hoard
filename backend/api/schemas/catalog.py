@@ -8,6 +8,20 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from api.schemas._types import StrUUID
 
+
+class ExternalLink(BaseModel):
+    site: str = Field(..., min_length=1, max_length=30)
+    url: str = Field(..., min_length=1, max_length=2000)
+    verified: bool = False
+
+    @field_validator("url")
+    @classmethod
+    def _http_only(cls, v: str) -> str:
+        if not v.lower().startswith(("http://", "https://")):
+            raise ValueError("url must be http(s)")
+        return v
+
+
 # ---------------------------------------------------------------------------
 # Catalog schemas
 # ---------------------------------------------------------------------------
@@ -86,6 +100,9 @@ class CatalogResponse(CatalogBase):
         ..., description="UUID of the parent sub-category"
     )
     total_items: int = Field(0, description="Number of items in the catalog")
+    sources: list[dict] | None = Field(None, description="Data provenance (format v2.1)")
+    source_name: str | None = None
+    source_url: str | None = None
     is_official: bool = Field(False, description="Loaded from the official library")
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
@@ -279,6 +296,9 @@ class CatalogItemUpdate(BaseModel):
     release_year: int | None = Field(None, ge=1000, le=2200)
     country: str | None = Field(None, max_length=100)
     components: list[dict] | None = None
+    external_links: list[ExternalLink] | None = Field(
+        None, max_length=10, description="Admin-edited external links (kept on re-import)"
+    )
 
 
 class CatalogImageOut(BaseModel):
@@ -287,6 +307,8 @@ class CatalogImageOut(BaseModel):
     url: str
     type: str = "other"
     source: str | None = None
+    page_url: str | None = None
+    license: str | None = None
     manual: bool = False
     local_url: str | None = None
 
@@ -339,6 +361,8 @@ class CatalogItemResponse(CatalogItemBase):
     images: list[CatalogImageOut] | None = Field(
         None, description="Typed reference images, best first"
     )
+    sources: list[dict] | None = Field(None, description="Per-item provenance")
+    external_links: list[dict] | None = Field(None, description="External links (PriceCharting)")
     cover_local_url: str | None = Field(
         None, description="Offline copy of the cover (preferred by the UI)"
     )

@@ -89,12 +89,29 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega Saturn",
+        "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (saturn)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/saturn.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-saturn",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Saturn"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -114,6 +131,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:hisaturn-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/hi-saturn",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Hitachi",
@@ -122,6 +146,13 @@
       "related_items_group": "bd46e421-6431-5c38-b777-7ceb15d22cc7",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Hi-Saturn (JP)",
       "variation": null,
@@ -145,6 +176,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-pal-gray-model1",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-sega-saturn/sega-saturn-gray-model-1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -153,6 +191,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": "1995-07-08",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn Gray Model 1 (PAL)",
       "variation": "Gray Model 1",
@@ -177,6 +222,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst0001-jp-gray-model1",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/sega-saturn-hst-0001-gray-model-1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -185,6 +237,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": "1994-11-22",
       "release_year": 1994,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn HST-0001 Gray Model 1 (JP)",
       "variation": "Gray Model 1",
@@ -209,6 +268,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst3220-jp-gray-model2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/sega-saturn-hst-3220-gray-model-2",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -217,6 +283,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn HST-3220 Gray Model 2 (JP)",
       "variation": "Gray Model 2",
@@ -241,6 +314,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-hst3220-jp-white-model2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/sega-saturn-hst-3220-white-model-2",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -249,6 +329,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn HST-3220 White Model 2 (JP)",
       "variation": "White Model 2",
@@ -273,6 +360,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-mk80000-na-gray-model1",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-saturn/sega-saturn-mk-80000-gray-model-1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -281,6 +375,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": "1995-05-11",
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn MK-80000 Gray Model 1 (NA)",
       "variation": "Gray Model 1",
@@ -305,6 +406,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:segasaturn-mk80200-na-gray-model2",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-saturn/sega-saturn-mk-80200-gray-model-2",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -313,6 +421,13 @@
       "related_items_group": "cd2a9ca3-992c-5aac-8e8c-87ab8941935b",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn MK-80200 Gray Model 2 (NA)",
       "variation": "Gray Model 2",
@@ -335,6 +450,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:skeletonsaturn-jp-clear",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/skeleton-saturn-clear",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -343,6 +465,13 @@
       "related_items_group": "fef0c3fd-bfdb-57c3-a162-06f4d5fb12b3",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "Skeleton Saturn Clear (JP)",
       "variation": "Clear",
@@ -365,6 +494,13 @@
       },
       "developer": null,
       "external_id": "hw:saturn:vsaturn-rgjx1-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-sega-saturn/v-saturn-rg-jx1",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "JVC",
@@ -373,6 +509,13 @@
       "related_items_group": "fd731f26-4505-5e46-8d73-6d7518604ab2",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Sega_Saturn",
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+        }
+      ],
       "subtitle": null,
       "title": "V-Saturn RG-JX1 (JP)",
       "variation": null,

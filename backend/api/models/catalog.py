@@ -46,6 +46,8 @@ class Catalog(UUIDMixin, TimestampMixin, Base):
     platform: Mapped[str | None] = mapped_column(String(100), nullable=True)
     media: Mapped[str | None] = mapped_column(String(30), nullable=True)
     components: Mapped[list | None] = mapped_column(JSON, nullable=True)
+    # Provenance (format v2.1): [{"name", "url", "kind"}].
+    sources: Mapped[list | None] = mapped_column(JSON, nullable=True)
     is_official: Mapped[bool] = mapped_column(Boolean, default=False)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
     is_public: Mapped[bool] = mapped_column(Boolean, default=False)
@@ -116,6 +118,9 @@ class CatalogItem(UUIDMixin, TimestampMixin, Base):
     )
     components: Mapped[list | None] = mapped_column(JSON, nullable=True)
     rarity: Mapped[str | None] = mapped_column(String(50), nullable=True)
+    # Provenance and price-tracking links (format v2.1).
+    sources: Mapped[list | None] = mapped_column(JSON, nullable=True)
+    external_links: Mapped[list | None] = mapped_column(JSON, nullable=True)
     production_run: Mapped[int | None] = mapped_column(Integer, nullable=True)
     is_limited_edition: Mapped[bool] = mapped_column(Boolean, default=False)
     is_promotional: Mapped[bool] = mapped_column(Boolean, default=False)

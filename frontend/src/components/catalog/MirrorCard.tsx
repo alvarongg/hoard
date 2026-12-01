@@ -45,6 +45,23 @@ export function MirrorCard() {
         {t("catalogUx.mirror.counts", { pending: s.pending, failed: s.failed })}
         {running ? ` · ${t("catalogUx.mirror.running")}` : ""}
       </p>
+      {s.retrying > 0 && (
+        <p className="text-sm text-content-muted" data-testid="mirror-retrying">
+          {t("catalogUx.mirror.retrying", { count: s.retrying })}
+        </p>
+      )}
+      {Object.entries(s.reasons ?? {}).some(([, r]) => Object.keys(r).length > 0) && (
+        <ul className="text-sm text-content-muted" aria-label={t("catalogUx.mirror.reasonsTitle")}>
+          {Object.entries(s.reasons).flatMap(([status, kinds]) =>
+            Object.entries(kinds).map(([kind, n]) => (
+              <li key={`${status}-${kind}`}>
+                {t(`catalogUx.mirror.status.${status}`, { defaultValue: status })} ·{" "}
+                {t(`catalogUx.mirror.reasons.${kind}`, { defaultValue: kind })}: {n}
+              </li>
+            )),
+          )}
+        </ul>
+      )}
       {s.missing > 0 && (
         <p className="text-sm text-content-muted">
           {t("catalogUx.mirror.missing", { missing: s.missing })}
@@ -89,6 +106,7 @@ export function MirrorCard() {
             {(failures.data ?? []).map((f) => (
               <li key={f.url} className="break-all py-1">
                 <span className="font-mono">{f.url}</span>
+                {f.kind ? ` [${t(`catalogUx.mirror.reasons.${f.kind}`, { defaultValue: f.kind })}]` : ""}
                 {f.error ? ` — ${f.error}` : ""}
               </li>
             ))}

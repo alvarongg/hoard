@@ -41,12 +41,34 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Sega Saturn",
+        "url": "https://en.wikipedia.org/wiki/Sega_Saturn"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (saturn)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/saturn.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-saturn",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Saturn"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -78,6 +100,13 @@
       },
       "developer": null,
       "external_id": "cv:ae-arcade-new-all-in-one-cartridge",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/sega-saturn/sega-saturn-ae-arcade-all-in-one-cartridge",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sega",
@@ -87,6 +116,13 @@
       "related_items_group": "f45e1616-52a1-5b09-af92-c2db160ec469",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/ae-arcade-new-all-in-one-cartridge"
+        }
+      ],
       "subtitle": null,
       "title": "Sega Saturn AE Arcade All-in-one Cartridge",
       "variation": "Saturn AE Arcade All-in-one Cartridge",

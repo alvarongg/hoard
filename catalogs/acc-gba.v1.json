@@ -41,12 +41,49 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy Advance",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy Advance SP",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy Micro",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy_Micro"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (gba)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/gba.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-gba",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Game Boy Advance"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -85,33 +122,46 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-advance-battery-pack-charger-set",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-advance/game-boy-advance-battery-pack-charger-set",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17281/gameboy-advance-battery-pack-charger-set-front-1621978740-66.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/32796/scan-of-nintendo-dream-giveaway-for-the-battery-pack2024-05-01-022536.png"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21504/gameboy-advance-battery-pack-charger-set-1653858336-51.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21505/gameboy-advance-battery-pack-charger-set-1653858337-36.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21506/gameboy-advance-battery-pack-charger-set-1653858345-35.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/21507/gameboy-advance-battery-pack-charger-set-1653858347-28.webp"
@@ -125,6 +175,13 @@
       "related_items_group": "19df6c6f-c958-5c8e-a6eb-c91f559b6cd7",
       "release_date": "2001-03-21",
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-advance-battery-pack-charger-set"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Advance Battery Pack Charger Set",
       "variation": "Battery Pack Charger Set",
@@ -168,18 +225,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-advance-sp-charger",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy-advance/game-boy-advance-sp-charger",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22365/game-boy-advance-sp-wall-charger-1657577048-37.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22366/game-boy-advance-sp-wall-charger-1657577048-48.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-advance-sp-charger",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22367/game-boy-advance-sp-wall-charger-1657577053-66.webp"
@@ -193,6 +260,13 @@
       "related_items_group": "08c3e9a8-1dc1-5600-8335-4efaf2fe308b",
       "release_date": "2003-02-14",
       "release_year": 2003,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-advance-sp-charger"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Advance SP Charger",
       "variation": "Charger",
@@ -233,33 +307,46 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-micro-speaker-grip",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-advance/green-house-game-boy-micro-speaker-grip",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17373/gameboy-micro-speaker-grip-front-1623186120-100.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28073/game-boy-micro-speaker-grip2023-07-11-213915.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28074/game-boy-micro-speaker-grip2023-07-11-213915.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/17403/gameboy-micro-speaker-grip-1623636260-16.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/19961/gameboy-micro-speaker-grip-1644558352-8.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/19962/gameboy-micro-speaker-grip-1644558352-31.webp"
@@ -274,6 +361,13 @@
       "related_items_group": "6d6a9892-aa3b-5869-862b-90107f4e184f",
       "release_date": null,
       "release_year": 2005,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-micro-speaker-grip"
+        }
+      ],
       "subtitle": null,
       "title": "Green House Game Boy Micro Speaker Grip",
       "variation": "Green House Speaker Grip",

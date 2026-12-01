@@ -41,12 +41,54 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo 3DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo 2DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_2DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: New Nintendo 3DS",
+        "url": "https://en.wikipedia.org/wiki/New_Nintendo_3DS"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: New Nintendo 2DS XL",
+        "url": "https://en.wikipedia.org/wiki/New_Nintendo_2DS_XL"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (3ds)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/3ds.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-3ds",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo 3DS"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -84,8 +126,16 @@
       },
       "developer": null,
       "external_id": "cv:coracora-smash-wii-u",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-3ds/new-nintendo-3ds-coracora-smash-wii-u-faceplate",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/coracora-smash-wii-u",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29490/9FpSFlhxX2BUraR99B4kc03Sr2kvot-metaMS5qcGc=-.jpg"
@@ -100,6 +150,13 @@
       "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/coracora-smash-wii-u"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS Coracora Smash Wii U Faceplate",
       "variation": "New 3DS Coracora Smash Wii U Faceplate",
@@ -136,18 +193,28 @@
       },
       "developer": null,
       "external_id": "cv:czech-republic-design-winner",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-3ds/new-nintendo-3ds-czech-republic-design-winner-faceplate",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/czech-republic-design-winner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29482/EkRgs2fSHtPpEzsIUOr4udqO4vKEZF-metaMS5QTkc=-.png"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/czech-republic-design-winner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/35436/new-nintendo-3ds-czech-republic-design-winner-faceplate-front-view2025-01-03-162156.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/czech-republic-design-winner",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/35437/new-nintendo-3ds-czech-republic-design-winner-faceplate-back-view2025-01-03-162157.jpg"
@@ -162,6 +229,13 @@
       "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/czech-republic-design-winner"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS Czech Republic Design Winner Faceplate",
       "variation": "New 3DS Czech Republic Design Winner Faceplate",
@@ -201,13 +275,22 @@
       },
       "developer": null,
       "external_id": "cv:game-party-japan-2-on-2-wii-u",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-3ds/new-nintendo-3ds-game-party-japan-2-on-2-wii-u-faceplates",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-party-japan-2-on-2-wii-u",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29491/RtlEqiwHQE0WgPhXBTcksW005axpYM-metaMS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-party-japan-2-on-2-wii-u",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/36189/new-nintendo-3ds-game-party-japan-2-on-2-wii-u-faceplates-detail-closeup2025-02-26-011239.jpg"
@@ -222,6 +305,13 @@
       "related_items_group": "83320b3a-c30b-56b1-9655-4f87e28e15ee",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-party-japan-2-on-2-wii-u"
+        }
+      ],
       "subtitle": null,
       "title": "New Nintendo 3DS Game Party Japan 2 on 2 Wii U Faceplates",
       "variation": "New 3DS Game Party Japan 2 on 2 Wii U Faceplates",

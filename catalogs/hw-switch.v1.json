@@ -89,12 +89,44 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch Lite",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_Lite"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo Switch (OLED model)",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_(OLED_model)"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (switch)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/switch.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-switch",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo Switch"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -118,6 +150,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-jp-gray-grayjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-switch/nintendo-switch-hac-001-gray-gray-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -126,6 +165,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (JP)",
       "variation": "Gray Gray Joy-Con",
@@ -151,6 +202,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-na-gray-grayjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-gray-gray-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -159,6 +217,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (NA)",
       "variation": "Gray Gray Joy-Con",
@@ -184,6 +254,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-pal-gray-grayjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-switch/nintendo-switch-hac-001-gray-gray-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -192,6 +269,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Gray Gray Joy-Con (PAL)",
       "variation": "Gray Gray Joy-Con",
@@ -218,6 +307,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-napal-gray-mariokart8deluxebundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-gray-mario-kart-8-deluxe-bundle",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -226,6 +322,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Gray [Mario Kart 8 Deluxe Bundle] (NA/PAL)",
       "variation": "Gray",
@@ -251,6 +359,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-jp-neonblueneonred-neonjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-switch/nintendo-switch-hac-001-neon-blue-neon-red-neon-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -259,6 +374,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (JP)",
       "variation": "Neon Blue/Neon Red Neon Joy-Con",
@@ -284,6 +411,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-na-neonblueneonred-neonjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-neon-blue-neon-red-neon-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -292,6 +426,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (NA)",
       "variation": "Neon Blue/Neon Red Neon Joy-Con",
@@ -317,6 +463,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-pal-neonblueneonred-neonjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-switch/nintendo-switch-hac-001-neon-blue-neon-red-neon-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -325,6 +478,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2017,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Neon Blue/Neon Red Neon Joy-Con (PAL)",
       "variation": "Neon Blue/Neon Red Neon Joy-Con",
@@ -352,6 +517,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-napaljp-neonpikachueevee-pokemonletsgopikachueeveeedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-neon-pikachu-and-eevee-pokemon-lets-go-pikachu-eevee-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -360,6 +532,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2018,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Neon Pikachu & Eevee Pokémon: Let's Go, Pikachu! / Eevee! Edition (NA/PAL/JP)",
       "variation": "Neon Pikachu & Eevee Pokémon: Let's Go, Pikachu! / Eevee! Edition",
@@ -387,6 +571,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac001-napaljp-neonpinkneongreen-splatoon2edition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-neon-pink-neon-green-splatoon-2-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -395,6 +586,18 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2018,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "metadata",
+          "name": "Wikipedia: Nintendo Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001 Neon Pink/Neon Green Splatoon 2 Edition (NA/PAL/JP)",
       "variation": "Neon Pink/Neon Green Splatoon 2 Edition",
@@ -421,6 +624,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napaljp-bluepastel-animalcrossingnewhorizonsedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-01-blue-pastel-animal-crossing-new-horizons-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -429,6 +639,13 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2020,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001(-01) Blue/Pastel Animal Crossing: New Horizons Edition (NA/PAL/JP)",
       "variation": "Blue/Pastel Animal Crossing: New Horizons Edition",
@@ -454,6 +671,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napal-gray-improvedbatterymodel",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-01-gray-improved-battery-model",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -462,6 +686,13 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001(-01) Gray Improved battery model (NA/PAL)",
       "variation": "Gray Improved battery model",
@@ -487,6 +718,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitch-hac00101-napal-neonblueneonred-improvedbatterymodel",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-hac-001-01-neon-blue-neon-red-improved-battery-model",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -495,6 +733,13 @@
       "related_items_group": "c9bc2625-62ea-54b6-b2e2-e24a1ec8df75",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch HAC-001(-01) Neon Blue/Neon Red Improved battery model (NA/PAL)",
       "variation": "Neon Blue/Neon Red Improved battery model",
@@ -518,8 +763,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-blue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-blue",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_switch_lite_blue.jpg",
           "source": "Wikimedia Commons: File:Nintendo switch lite blue.jpg (CC BY-SA 4.0, GerdeeX)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nintendo_switch_lite_blue.jpg/960px-Nintendo_switch_lite_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -532,6 +785,18 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2021,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_switch_lite_blue.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_switch_lite_blue.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Blue (WORLD)",
       "variation": "Blue",
@@ -555,6 +820,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-coral",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-coral",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -563,6 +835,13 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2020,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Coral (WORLD)",
       "variation": "Coral",
@@ -586,8 +865,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-gray",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg",
           "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -600,6 +887,18 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_(Gray).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Gray (WORLD)",
       "variation": "Gray",
@@ -624,8 +923,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-dialgapalkiaedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-gray-dialga-and-palkia-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg",
           "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -638,6 +945,18 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2022,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_(Gray).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Gray Dialga & Palkia Edition (WORLD)",
       "variation": "Gray Dialga & Palkia Edition",
@@ -662,8 +981,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-isabellesalohaedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-gray-isabelles-aloha-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg",
           "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -676,6 +1003,18 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2020,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_(Gray).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Gray Isabelle's Aloha Edition (WORLD)",
       "variation": "Gray Isabelle's Aloha Edition",
@@ -700,8 +1039,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-gray-zacianandzamazentaedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-gray-zacian-and-zamazenta-edition",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg",
           "source": "Wikimedia Commons: File:Keagan Akers - Photo of Mildly Damaged Nintendo Switch Lite (Gray).jpg (CC BY-SA 4.0, Stupididiot72)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg/960px-Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -714,6 +1061,18 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_(Gray).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Keagan_Akers_-_Photo_of_Mildly_Damaged_Nintendo_Switch_Lite_%28Gray%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Gray Zacian and Zamazenta Edition (WORLD)",
       "variation": "Gray Zacian and Zamazenta Edition",
@@ -737,13 +1096,22 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-turquoise",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-turquoise",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch Lite (turquoise) - 3.jpg (CC BY-SA 4.0, KKPCW)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg/960px-Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch Lite (turquoise) - 2.jpg (CC BY-SA 4.0, KKPCW)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg/960px-Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -756,6 +1124,23 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_Lite_(turquoise)_-_3.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_%28turquoise%29_-_3.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_Lite_(turquoise)_-_2.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_%28turquoise%29_-_2.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Turquoise (WORLD)",
       "variation": "Turquoise",
@@ -779,6 +1164,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitchlite-hdh001-world-yellow",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-lite-hdh-001-yellow",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -787,6 +1179,13 @@
       "related_items_group": "1f1dc746-dfb1-56a5-9e93-e316bbd690dc",
       "release_date": null,
       "release_year": 2019,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch Lite HDH-001 Yellow (WORLD)",
       "variation": "Yellow",
@@ -810,6 +1209,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-mariorededition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-mario-red-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -818,6 +1224,13 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2024,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 Mario Red Edition (WORLD)",
       "variation": "Mario Red Edition",
@@ -842,6 +1255,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-neonblueneonred-neonjoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-neon-blue-neon-red-neon-joy-con",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -850,6 +1270,13 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2021,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 Neon Blue/Neon Red Neon Joy-Con (WORLD)",
       "variation": "Neon Blue/Neon Red Neon Joy-Con",
@@ -873,6 +1300,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-pokemonscarletvioletedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-pokemon-scarlet-and-violet-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -881,6 +1315,13 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2022,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 Pokémon Scarlet & Violet Edition (WORLD)",
       "variation": "Pokémon Scarlet & Violet Edition",
@@ -904,6 +1345,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-splatoon3edition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-splatoon-3-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -912,6 +1360,13 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2022,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 Splatoon 3 Edition (WORLD)",
       "variation": "Splatoon 3 Edition",
@@ -935,6 +1390,13 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-thelegendofzeldatearsofthekingdomedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-the-legend-of-zelda-tears-of-the-kingdom-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -943,6 +1405,13 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2023,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 The Legend of Zelda: Tears of the Kingdom Edition (WORLD)",
       "variation": "The Legend of Zelda: Tears of the Kingdom Edition",
@@ -967,8 +1436,16 @@
       },
       "developer": null,
       "external_id": "hw:switch:nintendoswitcholedmodel-heg001-world-white-whitejoycon",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-switch/nintendo-switch-oled-model-heg-001-white-white-joy-con",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED_model_%28white%29.jpg",
           "source": "Wikimedia Commons: File:Nintendo Switch OLED model (white).jpg (CC BY-SA 4.0, Evan0512)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nintendo_Switch_OLED_model_%28white%29.jpg/960px-Nintendo_Switch_OLED_model_%28white%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -981,6 +1458,18 @@
       "related_items_group": "30bdc262-e325-5f97-a2bd-6ba2cb2e5481",
       "release_date": null,
       "release_year": 2021,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_Switch",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_Switch_OLED_model_(white).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED_model_%28white%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Switch OLED Model HEG-001 White White Joy-Con (WORLD)",
       "variation": "White White Joy-Con",

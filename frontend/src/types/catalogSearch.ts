@@ -45,8 +45,24 @@ export interface CatalogImage {
   url: string;
   type: string;
   source?: string | null;
+  /** Human page of the image (GitHub blob / Commons file page). */
+  pageUrl?: string | null;
+  license?: string | null;
   manual: boolean;
   localUrl: string | null;
+}
+
+/** Data provenance entry (catalog format v2.1). */
+export interface SourceEntry {
+  name: string;
+  url?: string | null;
+  kind: "data" | "image" | "metadata" | string;
+}
+
+export interface ExternalLink {
+  site: string;
+  url: string;
+  verified: boolean;
 }
 
 export const IMAGE_TYPES = [
@@ -68,6 +84,10 @@ export interface MirrorStatus {
   pending: number;
   failed: number;
   missing: number;
+  /** Pending rows waiting for an automatic retry (rate limits, server errors). */
+  retrying: number;
+  /** status -> failure reason -> count. */
+  reasons: Record<string, Record<string, number>>;
   mirroredBytes: number;
   totalBytes: number;
   freeBytes: number;
@@ -78,6 +98,7 @@ export interface MirrorStatus {
     processed: number;
     succeeded: number;
     failed: number;
+    retryLater?: number;
     error: string | null;
   };
 }
@@ -86,6 +107,7 @@ export interface MirrorFailure {
   url: string;
   error: string | null;
   attempts: number;
+  kind?: string | null;
 }
 
 export interface ComponentTemplateEntry {

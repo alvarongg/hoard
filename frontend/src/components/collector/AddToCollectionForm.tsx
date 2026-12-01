@@ -1,9 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { useItemComponents } from "../../hooks/useCatalogSearch";
+import { PartsPicker } from "../items/PartsPicker";
 import { useCollections } from "../../hooks/useCollections";
 import { useSuppliers } from "../../hooks/useSuppliers";
-import type { CollectionItemCreate, ItemCondition } from "../../types/item";
+import type { CollectionItemCreate, ItemCondition, PartInput } from "../../types/item";
 import type { MaintenanceCreate } from "../../types/collectorWorkflow";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
@@ -64,6 +66,23 @@ export function AddToCollectionForm({
   const [maintenanceDue, setMaintenanceDue] = useState("");
   const [removeFromWishlist, setRemoveFromWishlist] = useState(true);
 
+  const template = useItemComponents(catalogItemId);
+  const templateParts = template.data?.components;
+  const [parts, setParts] = useState<PartInput[]>([]);
+  const [partsTouched, setPartsTouched] = useState(false);
+  useEffect(() => {
+    if (templateParts) {
+      setParts(
+        templateParts.map((p) => ({
+          key: p.key,
+          isPresent: p.default,
+          condition: p.default ? "good" : null,
+        })),
+      );
+      setPartsTouched(false);
+    }
+  }, [templateParts]);
+
   const canSubmit = Boolean(collectionId) && !isLoading;
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -74,6 +93,7 @@ export function AddToCollectionForm({
       condition,
       isAuthentic,
     };
+    if (partsTouched && parts.length > 0) data.parts = parts;
     if (countryOfOrigin.trim())
       data.countryOfOrigin = countryOfOrigin.trim().toUpperCase();
     if (purchasePrice.trim()) data.purchasePrice = Number(purchasePrice);
@@ -114,6 +134,23 @@ export function AddToCollectionForm({
           label: t(`items.${c === "near_mint" ? "nearMint" : c}`),
         }))}
       />
+
+      {templateParts && (
+        <PartsPicker
+          open={false}
+          template={templateParts.map((p) => ({
+            key: p.key,
+            nameEs: p.nameEs,
+            nameEn: p.nameEn,
+            role: p.role,
+          }))}
+          value={parts}
+          onChange={(next) => {
+            setParts(next);
+            setPartsTouched(true);
+          }}
+        />
+      )}
 
       <fieldset className="flex items-center gap-4">
         <legend className="text-sm font-medium">

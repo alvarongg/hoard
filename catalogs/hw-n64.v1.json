@@ -90,12 +90,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Nintendo 64",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: 64DD",
+        "url": "https://en.wikipedia.org/wiki/64DD"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (n64)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/n64.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-n64",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Nintendo 64"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -116,13 +148,22 @@
       },
       "developer": null,
       "external_id": "hw:n64:64dd-nud001-jp",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-64/64dd-nud-001",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:64DD-Attached.png",
           "source": "Wikimedia Commons: File:64DD-Attached.png (CC BY-SA 3.0, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/64DD-Attached.png/960px-64DD-Attached.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:64DD-Bare.jpg",
           "source": "Wikimedia Commons: File:64DD-Bare.jpg (CC BY-SA 3.0, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/64DD-Bare.jpg/960px-64DD-Bare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -135,6 +176,23 @@
       "related_items_group": "bf6e21ea-da1e-59e3-88c0-8f7f44b05ac9",
       "release_date": "1999-12-11",
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:64DD-Attached.png",
+          "url": "https://commons.wikimedia.org/wiki/File:64DD-Attached.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:64DD-Bare.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:64DD-Bare.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "64DD NUD-001 (JP)",
       "variation": null,
@@ -176,18 +234,28 @@
       },
       "developer": null,
       "external_id": "cv:foxdata-nintendo-64-chrome-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-64/foxdata-nintendo-64-chrome-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/7675/foxdata-chrome-n64-console-detail-1584768427-58.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/31457/foxdata-nintendo-64-chrome-console2024-02-27-030421.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/31458/foxdata-nintendo-64-chrome-console2024-02-27-030829.jpg"
@@ -201,6 +269,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1997,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-chrome-console"
+        }
+      ],
       "subtitle": null,
       "title": "Foxdata Nintendo 64 Chrome Console",
       "variation": "Foxdata 64 Chrome",
@@ -241,18 +316,28 @@
       },
       "developer": null,
       "external_id": "cv:foxdata-nintendo-64-mahogany-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-64/foxdata-nintendo-64-mahogany-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-mahogany-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/7756/foxdata-custom-n64-console-mahogany-1585075156-58.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-mahogany-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/31455/foxdata-nintendo-64-mahogany-console-front-view2024-02-27-023208.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-mahogany-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/7757/foxdata-custom-n64-console-mahogany-back-1585075156-93.webp"
@@ -268,6 +353,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/foxdata-nintendo-64-mahogany-console"
+        }
+      ],
       "subtitle": null,
       "title": "Foxdata Nintendo 64 Mahogany Console",
       "variation": "Foxdata 64 Mahogany",
@@ -305,8 +397,16 @@
       },
       "developer": null,
       "external_id": "cv:devil-karstadt-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-64/nintendo-64-devil-karstadt-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/devil-karstadt-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/devil-karstadt-console/devil-karstadt-console-1.webp"
@@ -321,6 +421,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1997,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/devil-karstadt-console"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 Devil Karstadt Console",
       "variation": "64 Devil Karstadt",
@@ -345,6 +452,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-blueyellow-pikachuedition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-blue-yellow-pikachu-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -353,6 +467,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Blue/Yellow Pikachu Edition (NA)",
       "variation": "Blue/Yellow Pikachu Edition",
@@ -377,8 +498,16 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-clearblue-clearblue",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-64/nintendo-64-nus-001-clear-blue-clear-blue",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_64_Clear_Blue_et_sa_manette.JPG",
           "source": "Wikimedia Commons: File:Nintendo 64 Clear Blue et sa manette.JPG (CC BY-SA 3.0, Aurélien POUZAT)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nintendo_64_Clear_Blue_et_sa_manette.JPG/960px-Nintendo_64_Clear_Blue_et_sa_manette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -391,6 +520,18 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Nintendo_64_Clear_Blue_et_sa_manette.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:Nintendo_64_Clear_Blue_et_sa_manette.JPG"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Clear Blue Clear Blue (JP)",
       "variation": "Clear Blue Clear Blue",
@@ -415,6 +556,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-fireorange-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-fire-orange-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -423,6 +571,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Fire Orange Funtastic Series (NA)",
       "variation": "Fire Orange Funtastic Series",
@@ -447,6 +602,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-grapepurple-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-grape-purple-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -455,6 +617,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Grape Purple Funtastic Series (NA)",
       "variation": "Grape Purple Funtastic Series",
@@ -486,6 +655,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Gray (BR)",
       "variation": "Gray",
@@ -509,6 +685,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-64/nintendo-64-nus-001-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -517,6 +700,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": "1996-06-23",
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Gray (JP)",
       "variation": "Gray",
@@ -540,6 +730,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -548,6 +745,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": "1996-09-29",
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Gray (NA)",
       "variation": "Gray",
@@ -571,6 +775,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-pal-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-nintendo-64/nintendo-64-nus-001-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -579,6 +790,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": "1997-03-01",
       "release_year": 1997,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Gray (PAL)",
       "variation": "Gray",
@@ -603,6 +821,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-iceblue-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-ice-blue-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -611,6 +836,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Ice Blue Funtastic Series (NA)",
       "variation": "Ice Blue Funtastic Series",
@@ -635,8 +867,16 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-junglegreen-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-jungle-green-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jungle_green_Nintendo_64_%2810448842084%29.jpg",
           "source": "Wikimedia Commons: File:Jungle green Nintendo 64 (10448842084).jpg (CC BY 2.0, Valentin Kozin from Saint-Petersburg, Russia)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jungle_green_Nintendo_64_%2810448842084%29.jpg/960px-Jungle_green_Nintendo_64_%2810448842084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -649,6 +889,18 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Jungle_green_Nintendo_64_(10448842084).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Jungle_green_Nintendo_64_%2810448842084%29.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Jungle Green Funtastic Series (NA)",
       "variation": "Jungle Green Funtastic Series",
@@ -673,6 +925,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-jp-orange-daieihawks",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-nintendo-64/nintendo-64-nus-001-orange-daiei-hawks",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -681,6 +940,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Orange Daiei Hawks (JP)",
       "variation": "Orange Daiei Hawks",
@@ -705,6 +971,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-smokeblack-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-smoke-black-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -713,6 +986,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Smoke Black Funtastic Series (NA)",
       "variation": "Smoke Black Funtastic Series",
@@ -737,6 +1017,13 @@
       },
       "developer": null,
       "external_id": "hw:n64:nintendo64-nus001-na-watermelonred-funtasticseries",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/nintendo-64/nintendo-64-nus-001-watermelon-red-funtastic-series",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -745,6 +1032,13 @@
       "related_items_group": "b4ad5619-3d39-50b5-9dd6-547623b3f8db",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Nintendo_64",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo 64 NUS-001 Watermelon Red Funtastic Series (NA)",
       "variation": "Watermelon Red Funtastic Series",

@@ -41,12 +41,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: PlayStation 3 models",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_3_models"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Timeline of PlayStation 3 SKUs",
+        "url": "https://en.wikipedia.org/wiki/Timeline_of_PlayStation_3_SKUs"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (ps3)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/ps3.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "acc-ps3",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "PlayStation 3"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -79,6 +111,13 @@
       },
       "developer": null,
       "external_id": "cv:activision-playstation-3-tony-hawk-skateboard",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/activision-playstation-3-tony-hawk-skateboard",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Sony",
@@ -88,6 +127,13 @@
       "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/activision-playstation-3-tony-hawk-skateboard"
+        }
+      ],
       "subtitle": null,
       "title": "Activision PlayStation 3 Tony Hawk Skateboard",
       "variation": "Activision PlayStation 3 Tony Hawk Skateboard",
@@ -128,8 +174,16 @@
       },
       "developer": null,
       "external_id": "cv:dualshock-3-resistance-2-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/sony-playstation-3-dualshock-3-resistance-2-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dualshock-3-resistance-2-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28238/jjKFDM2Gx1XlrnTkOlbmEd1mahBCae-metaNTg0XzFfbGFyZ2UuanBn-.jpg"
@@ -143,6 +197,13 @@
       "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
       "release_date": "2010-05-05",
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dualshock-3-resistance-2-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Sony PlayStation 3 Dualshock 3 Resistance 2 Bundle",
       "variation": "PlayStation 3 Dualshock 3 Resistance 2 Bundle",
@@ -183,8 +244,16 @@
       },
       "developer": null,
       "external_id": "cv:dualshock-3-infamous-bundle",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/playstation-3/sony-playstation-3-dualshock-3-infamous-bundle",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/dualshock-3-infamous-bundle",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/28239/65soAqPlYTeashaSPeiNhO87sHPuZf-metaN2Q4MmQ0N2EtYTZiOS00M2I1LWFlZTktN2NjZDM5Y2M3YWMzXzEuZGIxMjA2YjkwNDU5NGQwYmZkMDJlMTk3YTVkOTc3YWMuanBlZw==-.jpg"
@@ -198,6 +267,13 @@
       "related_items_group": "e459483d-10c1-50d4-a620-0d2e69656507",
       "release_date": "2010-05-05",
       "release_year": 2010,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/dualshock-3-infamous-bundle"
+        }
+      ],
       "subtitle": null,
       "title": "Sony PlayStation 3 Dualshock 3 inFAMOUS Bundle",
       "variation": "PlayStation 3 Dualshock 3 inFAMOUS Bundle",

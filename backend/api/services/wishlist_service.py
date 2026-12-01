@@ -257,6 +257,7 @@ class WishlistService:
         self._db.add(item)
         await self._db.commit()
         await self._db.refresh(item)
+        await self._sync_global_price(item)
         await self.decorate_ownership([item])
         return item
 
@@ -282,7 +283,15 @@ class WishlistService:
 
         await self._db.commit()
         await self._db.refresh(item)
+        await self._sync_global_price(item)
         return item
+
+    async def _sync_global_price(self, item: WishlistItem) -> None:
+        """Keep the PriceCharting watch in step with the entry (best effort)."""
+        from api.services.pricecharting_service import PriceChartingService
+
+        await PriceChartingService(self._db).sync_wishlist_item(item)
+        await self._db.commit()
 
     async def delete(self, wishlist_item_id: str) -> None:
         """Delete a wishlist item.
@@ -324,6 +333,7 @@ class WishlistService:
 
         await self._db.commit()
         await self._db.refresh(item)
+        await self._sync_global_price(item)
         return item
 
     async def acquire_and_create(
@@ -361,6 +371,7 @@ class WishlistService:
 
         await self._db.commit()
         await self._db.refresh(item)
+        await self._sync_global_price(item)
         return item
 
     # ------------------------------------------------------------------

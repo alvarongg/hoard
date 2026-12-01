@@ -871,7 +871,9 @@
     "developer": "Développeur",
     "variation": "Variante",
     "variationPlaceholder": "p.ex. avec jeu / clavier / top-loader",
-    "variationDetails": "Détails de la variante"
+    "variationDetails": "Détails de la variante",
+    "pricechartingLink": "Lien PriceCharting",
+    "invalidUrl": "Doit commencer par http:// ou https://"
   },
   "auth": {
     "subtitle": "Accédez à votre collection",
@@ -1095,7 +1097,28 @@
       "failures": "Échecs ({{count}})",
       "loadError": "Impossible de lire l'état",
       "startError": "Impossible de lancer le téléchargement",
-      "missing": "Sans image à la source : {{missing}}"
+      "missing": "Sans image à la source : {{missing}}",
+      "retrying": "Nouvelle tentative automatique en attente : {{count}}",
+      "reasonsTitle": "Motifs",
+      "status": {
+        "failed": "Échecs",
+        "pending": "En attente",
+        "missing": "Ignorées"
+      },
+      "reasons": {
+        "rate_limited": "limite de débit (429)",
+        "server_error": "erreur du serveur source",
+        "network": "erreur réseau",
+        "not_image": "image invalide",
+        "html": "réponse HTML",
+        "lfs_pointer": "pointeur Git LFS",
+        "symlink": "lien symbolique sans cible",
+        "svg": "SVG ignoré",
+        "too_large": "fichier trop volumineux",
+        "blocked_host": "hôte non autorisé",
+        "http_error": "erreur HTTP",
+        "not_found": "pas d'image à la source"
+      }
     }
   },
   "parts": {
@@ -1175,7 +1198,10 @@
       "book": "Livre",
       "dust_jacket": "Jaquette",
       "extras": "Extras"
-    }
+    },
+    "choose": "Choisir les parties",
+    "chosenCount": "{{held}} sur {{total}}",
+    "retired": "partie retirée du catalogue"
   },
   "addItem": {
     "title": "Ajouter un article",
@@ -1227,5 +1253,106 @@
     "deleteCopy": "Supprimer l'exemplaire",
     "deleteConfirm": "L'exemplaire sera supprimé de toutes les collections. Sûr ?",
     "deleteYes": "Oui, supprimer"
+  },
+  "sources": {
+    "kinds": {
+      "data": "Données",
+      "image": "Images",
+      "metadata": "Métadonnées",
+      "price": "Prix"
+    },
+    "sites": {
+      "pricecharting": "PriceCharting"
+    },
+    "itemTitle": "Sources de cet article",
+    "catalogTitle": "Sources",
+    "attribution": "Les données et images appartiennent à leurs sources et sont utilisées selon leurs licences.",
+    "photoSource": "Voir à la source",
+    "noPhotoHint": "Aucune photo dans les sources — téléversez-en une.",
+    "noPhotoAction": "Aller à l'éditeur de photos"
+  },
+  "globalPrice": {
+    "title": "Prix global (PriceCharting)",
+    "loadError": "Impossible de lire le prix global.",
+    "openLink": "Voir sur PriceCharting",
+    "search": "Chercher sur PriceCharting",
+    "verified": "lien vérifié",
+    "unverified": "lien non vérifié",
+    "notTracked": "Le prix est suivi dès que l'article est ajouté à une liste de souhaits.",
+    "states": {
+      "pending": "En attente : l'extension le lira depuis votre navigateur.",
+      "verifying": "Vérification dans le navigateur : PriceCharting a demandé un contrôle.",
+      "error": "Erreur : {{reason}}",
+      "ok": "Mis à jour le {{date}}"
+    },
+    "unknownError": "raison inconnue",
+    "condition": "État",
+    "price": "Prix",
+    "chartTitle": "Historique du prix global",
+    "conditions": {
+      "loose": "Seul",
+      "cib": "Complet (CIB)",
+      "new": "Neuf / scellé",
+      "graded": "Gradé",
+      "boxOnly": "Boîte seule",
+      "manualOnly": "Manuel seul"
+    }
+  },
+  "partsEditor": {
+    "title": "Parties de l'article",
+    "source": "Origine de la liste : {{source}}",
+    "sources": {
+      "item": "cet article",
+      "catalog": "modèle du catalogue",
+      "sub_category": "sous-catégorie",
+      "kind_default": "modèle par type"
+    },
+    "list": "Parties",
+    "primary": "Principale",
+    "primaryOf": "{{part}} est la partie principale",
+    "default": "Normalement incluse",
+    "defaultOf": "{{part}} est normalement incluse",
+    "moveUp": "Monter {{part}}",
+    "moveDown": "Descendre {{part}}",
+    "remove": "Retirer {{part}}",
+    "addFromLibrary": "Ajouter une partie de la bibliothèque",
+    "searchPlaceholder": "Chercher une partie…",
+    "add": "Ajouter",
+    "newType": "Absent ? Créer un type de partie",
+    "newTypeName": "Nom",
+    "role": "Rôle",
+    "roles": {
+      "primary": "Principale",
+      "packaging": "Emballage",
+      "documentation": "Documentation",
+      "insert": "Encart",
+      "accessory": "Accessoire"
+    },
+    "createAndAdd": "Créer et ajouter",
+    "createError": "Impossible de créer le type de partie.",
+    "needPrimary": "Marquez exactement une partie comme principale.",
+    "saved": "Parties enregistrées.",
+    "saveError": "Impossible d'enregistrer les parties.",
+    "resetDone": "Modèle rétabli.",
+    "applyConfirm": "Appliquer ces parties à tous les articles du catalogue ? Les listes propres à chaque article sont supprimées.",
+    "appliedAll": "Parties appliquées à tout le catalogue.",
+    "loadError": "Impossible de lire les parties.",
+    "save": "Enregistrer les parties",
+    "reset": "Rétablir le modèle",
+    "applyToCatalog": "Appliquer à tout le catalogue"
+  },
+  "partTypes": {
+    "title": "Parties",
+    "description": "Bibliothèque de types de parties (boîte, notice, garantie…) pour les modèles d'articles.",
+    "loadError": "Impossible de lire la bibliothèque de parties.",
+    "name": "Nom du nouveau type",
+    "add": "Ajouter le type",
+    "filter": "Filtrer",
+    "createError": "Création impossible (existe déjà ?).",
+    "deleteError": "Suppression impossible : intégré ou en cours d'utilisation.",
+    "builtin": "intégré",
+    "rename": "Renommer",
+    "renameOf": "Renommer {{part}}",
+    "deleteOf": "Supprimer {{part}}"
   }
 }

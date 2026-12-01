@@ -89,12 +89,29 @@
     "source_name": "Wikipedia (en) + curated hardware data; images from Wikimedia Commons",
     "source_type": "wikipedia+curated",
     "source_url": "https://en.wikipedia.org/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "Wikipedia: Pokémon Mini",
+        "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (pokemini)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/pokemini.json"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-pokemini",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Pokémon mini"
     },
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -124,6 +141,13 @@
       "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Pok%C3%A9mon_Mini",
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        }
+      ],
       "subtitle": null,
       "title": "Pokémon mini MIN-001 Icy Blue (WORLD)",
       "variation": "Icy Blue",
@@ -155,6 +179,13 @@
       "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Pok%C3%A9mon_Mini",
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        }
+      ],
       "subtitle": null,
       "title": "Pokémon mini MIN-001 Smokey Purple (WORLD)",
       "variation": "Smokey Purple",
@@ -186,6 +217,13 @@
       "related_items_group": "e30362ed-0a5a-577d-adb1-0eae3212a56c",
       "release_date": null,
       "release_year": 2001,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Pok%C3%A9mon_Mini",
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mini"
+        }
+      ],
       "subtitle": null,
       "title": "Pokémon mini MIN-001 Wasabi Green (WORLD)",
       "variation": "Wasabi Green",

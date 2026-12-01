@@ -6,6 +6,9 @@ import { Breadcrumb } from "../components/catalog/Breadcrumb";
 import { CatalogFilters } from "../components/catalog/CatalogFilters";
 import { CatalogResultGrid } from "../components/catalog/CatalogResultGrid";
 import { Pagination } from "../components/catalog/Pagination";
+import { SourcesList } from "../components/catalog/SourcesList";
+import type { Catalog } from "../types/catalog";
+import type { SourceEntry } from "../types/catalogSearch";
 import { SearchBar } from "../components/catalog/SearchBar";
 import { useUrlSearchState } from "../components/catalog/useUrlSearchState";
 import { PAGE_SIZE } from "../lib/catalogSearchState";
@@ -13,6 +16,13 @@ import { useScrollRestore } from "../lib/scrollRestore";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
+
+/** Catalog-level sources; falls back to the single legacy source fields. */
+function catalogSources(c: Catalog & { sourceName?: string | null; sourceUrl?: string | null }): SourceEntry[] {
+  if (c.sources && c.sources.length > 0) return c.sources;
+  if (c.sourceName) return [{ name: c.sourceName, url: c.sourceUrl ?? null, kind: "data" }];
+  return [];
+}
 
 export function CatalogDetailPage() {
   const { t } = useTranslation();
@@ -65,6 +75,14 @@ export function CatalogDetailPage() {
       {catalog.data.description && (
         <p className="mt-1 text-gray-600">{catalog.data.description}</p>
       )}
+      <div className="mt-3">
+        <SourcesList
+          title={t("sources.catalogTitle")}
+          sources={catalogSources(catalog.data)}
+          note={t("sources.attribution")}
+          testId="catalog-sources"
+        />
+      </div>
 
       <div className="mt-4">
         <SearchBar state={state} placeholder={t("catalogUx.searchInCatalog")} onChange={setState} />

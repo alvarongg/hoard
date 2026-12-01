@@ -15,10 +15,11 @@ import argparse
 import datetime as _dt
 import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from scripts.gen_catalog import nointro, platforms, redump, wikipedia
+from scripts.gen_catalog import nointro, platforms, redump, sources, wikiimages, wikipedia
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CATALOGS_DIR = REPO_ROOT / "catalogs"
@@ -57,6 +58,32 @@ def enforce_limits(items: list[dict], report: list[str]) -> None:
         item["cover_image_url"] = item["images"][0]["url"] if item["images"] else None
 
 
+def catalog_sources(cfg: dict[str, Any], items: list[dict]) -> list[dict]:
+    """Every source used to build the catalog file (format v2.1)."""
+    out: list[dict] = []
+    if cfg["source"] == "wikipedia":
+        out += [sources.src(f"Wikipedia: {p}", sources.wiki_url(p), "data") for p in wikipedia.PAGES[cfg["id"]]]
+        out.append(sources.src("Wikipedia (infobox images)", "https://en.wikipedia.org/", "image"))
+    else:
+        field = "redump" if cfg["source"] == "redump" else "no-intro"
+        for part in cfg["parts"]:
+            out.append(sources.dat_source(field, part["dat"], "data"))
+            for f in nointro.META_FIELDS:
+                cached = CACHE_DIR / "libretro-database" / f / f"{part['dat']}.dat"
+                if cached.is_file() and cached.stat().st_size > 0:
+                    out.append(sources.dat_source(f, part["dat"], "metadata"))
+        for repo in dict.fromkeys(p["thumbs"] for p in cfg["parts"]):
+            out.append(sources.src(f"libretro-thumbnails: {repo}", sources.THUMBS_REPO.format(repo=repo), "image"))
+    used = {i["custom_fields"].get("image_match") for i in items}
+    if "wikipedia" in used and cfg["source"] != "wikipedia":
+        out.append(sources.src("Wikipedia (infobox images)", "https://en.wikipedia.org/", "image"))
+    if "wikidata" in used:
+        out.append(sources.src("Wikidata (P18 / P3383 / P154 via Wikimedia Commons)",
+                               "https://www.wikidata.org/", "image"))
+    out.append(sources.src("PriceCharting (candidate links, unverified)", "https://www.pricecharting.com/", "metadata"))
+    return sources.dedupe(out)
+
+
 def envelope(cfg: dict[str, Any], items: list[dict]) -> dict:
     stype, sname, surl = platforms.BRAND_SOURCE[cfg["source"]]
     return {
@@ -77,6 +104,7 @@ def envelope(cfg: dict[str, Any], items: list[dict]) -> dict:
             "source_name": sname,
             "source_url": surl,
             "target_sub_category": {"category": "Videojuegos", "sub_category": cfg["sub_category"]},
+            "sources": catalog_sources(cfg, items),
         },
         "items": items,
     }
@@ -99,11 +127,14 @@ def collect_items(
 
 def build_platform(
     cid: str, *, use_network: bool = True, require_image: bool = False,
-    today: _dt.date | None = None,
+    today: _dt.date | None = None, use_photo_fallback: bool = True,
 ) -> dict:
     cfg = platforms.get_platform(cid)
     report: list[str] = []
     items = collect_items(cfg, use_network=use_network, report=report, today=today)
+    if use_photo_fallback:
+        fallback = wikiimages.apply(items, CACHE_DIR, use_network=use_network)
+        report.append(f"photo fallback: {fallback}")
     dropped = 0
     # Image-less rows are only dropped for DAT-based catalogs (Wikipedia ones may lack art).
     if require_image and cfg["source"] != "wikipedia":
@@ -128,6 +159,8 @@ def summarize(items: list[dict]) -> dict:
         "items": len(items),
         "with_image": sum(1 for i in items if i.get("images")),
         "exact_image": sum(1 for i in items if i["custom_fields"].get("image_match") == "exact"),
+        "by_match": dict(sorted(Counter(
+            i["custom_fields"].get("image_match") for i in items if i.get("images")).items(), key=str)),
         "groups": len({i["related_items_group"] for i in items}),
     }
 

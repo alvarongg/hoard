@@ -90,12 +90,44 @@
     "source_name": "consolevariations.com (autorizado) + Wikipedia (en) + curated; images: consolevariations.com / Wikimedia Commons",
     "source_type": "consolevariations+wikipedia+curated",
     "source_url": "https://consolevariations.com/",
+    "sources": [
+      {
+        "kind": "data",
+        "name": "consolevariations.com (con permiso)",
+        "url": "https://consolevariations.com/"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy"
+      },
+      {
+        "kind": "data",
+        "name": "Wikipedia: Game Boy Color",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy_Color"
+      },
+      {
+        "kind": "data",
+        "name": "Curated hardware data (gameboy)",
+        "url": "https://github.com/alvarongg/hoard/blob/main/scripts/gen_catalog/hardware/gameboy.json"
+      },
+      {
+        "kind": "image",
+        "name": "Wikimedia Commons (free licences)",
+        "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "kind": "metadata",
+        "name": "PriceCharting (candidate links, unverified)",
+        "url": "https://www.pricecharting.com/"
+      }
+    ],
     "system": "hw-gameboy",
     "target_sub_category": {
       "category": "Videojuegos",
       "sub_category": "Game Boy"
     },
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "entity_type": "catalog",
   "items": [
@@ -120,13 +152,22 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-black-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-black-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:1995_Game_Boy_black_%28blank_screen%29.jpg",
           "source": "Wikimedia Commons: File:1995 Game Boy black (blank screen).jpg (CC BY-SA 4.0, Morn)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1995_Game_Boy_black_%28blank_screen%29.jpg/960px-1995_Game_Boy_black_%28blank_screen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:1995_Game_Boy_black.jpg",
           "source": "Wikimedia Commons: File:1995 Game Boy black.jpg (CC BY-SA 3.0, Morn the Gorn)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1995_Game_Boy_black.jpg/960px-1995_Game_Boy_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -139,6 +180,23 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:1995_Game_Boy_black_(blank_screen).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:1995_Game_Boy_black_%28blank_screen%29.jpg"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:1995_Game_Boy_black.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:1995_Game_Boy_black.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Black Play It Loud! (NA/PAL)",
       "variation": "Black Play It Loud!",
@@ -165,6 +223,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-blue-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-blue-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -173,6 +238,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Blue Play It Loud! (NA/PAL)",
       "variation": "Blue Play It Loud!",
@@ -199,13 +271,22 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-clear-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-clear-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Clear-Gameboy-GameGenie-Back.png",
           "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Back.png (CC0, Nicolasfoster)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clear-Gameboy-GameGenie-Back.png/960px-Clear-Gameboy-GameGenie-Back.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         },
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Clear-Gameboy-GameGenie-Front.png",
           "source": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Front.png (CC0, Nicolasfoster)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Clear-Gameboy-GameGenie-Front.png/960px-Clear-Gameboy-GameGenie-Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -218,6 +299,23 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Back.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Clear-Gameboy-GameGenie-Back.png"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Clear-Gameboy-GameGenie-Front.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Clear-Gameboy-GameGenie-Front.png"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Clear Play It Loud! (NA/PAL)",
       "variation": "Clear Play It Loud!",
@@ -241,6 +339,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-na-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -249,6 +354,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": "1989-07-31",
       "release_year": 1989,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Gray (NA)",
       "variation": "Gray",
@@ -272,6 +384,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-pal-gray",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/game-boy-dmg-01-gray",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -280,6 +399,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": "1990-09-28",
       "release_year": 1990,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Gray (PAL)",
       "variation": "Gray",
@@ -306,6 +432,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-green-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-green-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -314,6 +447,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Green Play It Loud! (NA/PAL)",
       "variation": "Green Play It Loud!",
@@ -340,6 +480,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-white-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-white-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -348,6 +495,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 White Play It Loud! (NA/PAL)",
       "variation": "White Play It Loud!",
@@ -374,6 +528,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboy-dmg01-napal-yellow-playitloud",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-dmg-01-yellow-play-it-loud",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -382,6 +543,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 1995,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy DMG-01 Yellow Play It Loud! (NA/PAL)",
       "variation": "Yellow Play It Loud!",
@@ -419,8 +587,16 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-gebogebo-turbo-type-q-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/game-boy-gebogebo-turbo-type-q-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-gebogebo-turbo-type-q-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-gebogebo-turbo-type-q-console/game-boy-gebogebo-turbo-type-q-console-1.webp"
@@ -436,6 +612,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-gebogebo-turbo-type-q-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy GeboGebo Turbo Type Q Console",
       "variation": "GeboGebo Turbo Type Q",
@@ -477,8 +660,16 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-play-it-loud-gig-blue-alleyway-console-it",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/pal-gameboy/game-boy-play-it-loud-gig-blue-alleyway-console-it",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-play-it-loud-gig-blue-alleyway-console-it",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-play-it-loud-gig-blue-alleyway-console-it/game-boy-play-it-loud-gig-blue-alleyway-console-it-1.webp"
@@ -492,6 +683,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-play-it-loud-gig-blue-alleyway-console-it"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Play It Loud Gig Blue Alleyway Console [IT]",
       "variation": "Play It Loud Gig Blue Alleyway",
@@ -530,38 +728,52 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-doc-frog-jpn",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/nintendo-game-boy-doc-frog-green-console-jp",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/26937/ZelyCQ0U5JEszJhujp88Iarmp0E6rY-metaSU1HXzIwMjMwNjAzXzEwMzgzMy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26932/nEgsm3lxY6LGvQzo9f5OYnFRf8fnbA-metaSU1HXzIwMjMwNjAzXzEwMzUxMy5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26933/A7FYQ3ekzX1XfKVoyDLUnSUHRNDif1-metaSU1HXzIwMjMwNjAzXzEwMzUyNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26934/gxe8dyFcYcYoxi3ChapIHIGMyKhK4i-metaSU1HXzIwMjMwNjAzXzEwNDY1MC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26935/bH7mxnbqHpCUgXuXqvN5WljkVc6Y4L-metaSU1HXzIwMjMwNjAzXzEwNDcwNi5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26936/jWfVSXJvZ4bqx9HZH0kxKgkIOtIIqj-metaSU1HXzIwMjMwNjAzXzEwMzQzNS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26938/cLiS6zZ5R2ZxgCnf93xoBaQg5Oomzg-metaSU1HXzIwMjMwNjAzXzEwNTY0MC5qcGc=-.jpg"
@@ -576,6 +788,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-doc-frog-jpn"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Doc Frog (Green) Console [JP]",
       "variation": "Doc Frog (Green)",
@@ -616,33 +835,46 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-cleaning-kit",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/nintendo-game-boy-pikachu-cleaning-kit",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/29791/1NVaVaMH4aAwPpma8O5jnB4hIRgJZJ-metaSU1HXzIwMjMwOTEzXzA4NDY1MC5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29852/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185116.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29853/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185117.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29854/nintendo-game-boy-pikachu-cleaning-kit-side-view2023-09-15-185118.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29789/ZUgHQwrtBBPe7yg0iwbwLQExsdZPOA-metaSU1HXzIwMjMwOTEzXzA4MzUwOS5qcGc=-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/29790/lZCwkPN2smA12SkH5rDbzq8ClB7bBA-metaSU1HXzIwMjMwOTEzXzA4NDYzMi5qcGc=-.jpg"
@@ -656,6 +888,13 @@
       "related_items_group": "09609aaf-2da1-574d-a96c-531028347f7b",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-cleaning-kit"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Pikachu Cleaning Kit",
       "variation": "Pikachu Cleaning Kit",
@@ -693,18 +932,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-atomic-purple-pikachu-movie-2000-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-atomic-purple-pikachu-movie-2000-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-atomic-purple-pikachu-movie-2000-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-atomic-purple-pikachu-movie-2000-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-2.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-atomic-purple-pikachu-movie-2000-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-atomic-purple-pikachu-movie-2000-console/game-boy-color-atomic-purple-pikachu-movie-2000-console-3.webp"
@@ -720,6 +969,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-atomic-purple-pikachu-movie-2000-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color Atomic Purple Pikachu Movie 2000 Console",
       "variation": "Atomic Purple Pikachu Movie 2000",
@@ -744,6 +1000,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-napal-berry",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-cgb-001-berry",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -752,6 +1015,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Berry (NA/PAL)",
       "variation": "Berry",
@@ -776,6 +1046,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-napal-dandelion",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-cgb-001-dandelion",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -784,6 +1061,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Dandelion (NA/PAL)",
       "variation": "Dandelion",
@@ -808,6 +1092,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-jp-goldsilver-pokemongoldsilveredition",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-cgb-001-gold-silver-pokemon-gold-silver-edition",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -816,6 +1107,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Gold/Silver Pokémon Gold/Silver Edition (JP)",
       "variation": "Gold/Silver Pokémon Gold/Silver Edition",
@@ -840,6 +1138,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-napal-kiwi",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-cgb-001-kiwi",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -848,6 +1153,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Kiwi (NA/PAL)",
       "variation": "Kiwi",
@@ -872,6 +1184,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-napal-teal",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-cgb-001-teal",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -880,6 +1199,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Teal (NA/PAL)",
       "variation": "Teal",
@@ -905,6 +1231,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboycolor-cgb001-napal-yellowblue-pokemonspecialeditionpikachu",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-cgb-001-yellow-blue-pokemon-special-edition-pikachu",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -913,6 +1246,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color CGB-001 Yellow/Blue Pokémon Special Edition (Pikachu) (NA/PAL)",
       "variation": "Yellow/Blue Pokémon Special Edition (Pikachu)",
@@ -950,13 +1290,22 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-clear-pikachu-movie-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-clear-pikachu-movie-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-clear-pikachu-movie-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-clear-pikachu-movie-console/game-boy-color-clear-pikachu-movie-console-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-clear-pikachu-movie-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-clear-pikachu-movie-console/game-boy-color-clear-pikachu-movie-console-2.webp"
@@ -972,6 +1321,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 1999,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-clear-pikachu-movie-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color Clear Pikachu Movie Console",
       "variation": "Clear Pikachu Movie",
@@ -1008,8 +1364,16 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-mooneyes-hot-rod-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-mooneyes-hot-rod-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-mooneyes-hot-rod-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-mooneyes-hot-rod-console/game-boy-color-mooneyes-hot-rod-console-1.webp"
@@ -1024,6 +1388,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-mooneyes-hot-rod-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color Mooneyes Hot-Rod Console",
       "variation": "Mooneyes Hot-Rod",
@@ -1061,18 +1432,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-shogaku-yonensei-pokemon-stamp-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-shogaku-yonensei-pokemon-stamp-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-shogaku-yonensei-pokemon-stamp-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-shogaku-yonensei-pokemon-stamp-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-2.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-shogaku-yonensei-pokemon-stamp-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-shogaku-yonensei-pokemon-stamp-console/game-boy-color-shogaku-yonensei-pokemon-stamp-console-3.webp"
@@ -1087,6 +1468,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-shogaku-yonensei-pokemon-stamp-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color Shogaku Yonensei Pokémon Stamp Console",
       "variation": "Shogaku Yonensei Pokémon Stamp",
@@ -1117,18 +1505,28 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-twisties-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/game-boy-color-twisties-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-twisties-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-twisties-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-2.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-twisties-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-twisties-console/game-boy-color-twisties-console-3.webp"
@@ -1143,6 +1541,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-twisties-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color Twisties Console",
       "variation": "Twisties",
@@ -1180,13 +1585,22 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-v-jump-year-of-the-dragon-console",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy-color/game-boy-color-v-jump-year-of-the-dragon-console",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-v-jump-year-of-the-dragon-console",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-v-jump-year-of-the-dragon-console/game-boy-color-v-jump-year-of-the-dragon-console-1.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-v-jump-year-of-the-dragon-console",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://consolevariations.b-cdn.net/game-boy-color-v-jump-year-of-the-dragon-console/game-boy-color-v-jump-year-of-the-dragon-console-2.webp"
@@ -1202,6 +1616,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": 2000,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-v-jump-year-of-the-dragon-console"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Color V-Jump Year of the Dragon Console",
       "variation": "V-Jump Year of the Dragon",
@@ -1243,43 +1664,58 @@
       },
       "developer": null,
       "external_id": "cv:game-boy-color-employee-purchase-usa",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy-color/nintendo-game-boy-color-atomic-purple-employee-purchase-only-console-us",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/26659/RwVkgKNQhwl8SdmISMK15lkRlce3Kn-metaMjAyMzA2MzBfMTcwNDM1LmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26660/mSp4jpOVE1jAqNQ078UZZw7Mu52LQw-metaMjAyMzA2MzBfMTcwNDQyLmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26661/8UiFbSsiYe445XRzhAgJofqrk5TbMJ-metaMjAyMzA2MzBfMTcwNDU2LmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26662/b2DgWjWPMn5FUKiMG2h5Hs5c99bjWV-metaMjAyMzA2MzBfMTcwNTA1LmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26663/cIlOWpAVRpaw5qHUfAv5ie5lceV5bW-metaMjAyMzA2MzBfMTcwNjAyLmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26664/z25fNS5gc11WVQopLl6Fypu01vjYJg-metaMjAyMzA2MzBfMTcwNjA3LmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26665/hRjBqXzegMW10FBWVnC0CVOTnvzk4A-metaMjAyMzA2MzBfMTcwNjI5LmpwZw==-.jpg"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/26666/Uil3MHJuZaYEG6Xj3ZCwIuIatBNBfm-metaMjAyMzA2MzBfMTcwNjM2LmpwZw==-.jpg"
@@ -1294,6 +1730,13 @@
       "related_items_group": "6d4b950f-a987-5756-ad1f-6a3f0ad1549d",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-color-employee-purchase-usa"
+        }
+      ],
       "subtitle": null,
       "title": "Nintendo Game Boy Color Atomic Purple Employee purchase only Console [US]",
       "variation": "Atomic Purple Employee purchase only",
@@ -1317,6 +1760,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboylight-mgb101-jp-gold",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/game-boy-light-mgb-101-gold",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1325,6 +1775,13 @@
       "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Light MGB-101 Gold (JP)",
       "variation": "Gold",
@@ -1348,6 +1805,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboylight-mgb101-jp-silver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/jp-gameboy/game-boy-light-mgb-101-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1356,6 +1820,13 @@
       "related_items_group": "88defe6b-9c88-5321-8a3a-19f59d45da0a",
       "release_date": null,
       "release_year": 1998,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Light MGB-101 Silver (JP)",
       "variation": "Silver",
@@ -1398,31 +1869,37 @@
       "external_id": "cv:game-boy-pocket-atonic-purple-console-cn",
       "images": [
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "console",
           "url": "https://cdn.consolevariations.com/22685/game-boy-pocket-for-china-only-front-1660545785-25.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22686/game-boy-pocket-for-china-only-back-1660545786-81.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22687/game-boy-pocket-for-china-only-side-1660545792-4.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22688/game-boy-pocket-for-china-only-side-1660545793-69.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22689/game-boy-pocket-for-china-only-side-1660545797-70.webp"
         },
         {
+          "page_url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn",
           "source": "consolevariations.com",
           "type": "photo",
           "url": "https://cdn.consolevariations.com/22690/game-boy-pocket-for-china-only-side-1660545798-44.webp"
@@ -1437,6 +1914,13 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": null,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "consolevariations.com",
+          "url": "https://consolevariations.com/collectibles/game-boy-pocket-atonic-purple-console-cn"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket Atonic Purple Console [CN]",
       "variation": "Atonic Purple",
@@ -1460,8 +1944,16 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboypocket-mgb001-world-black",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-pocket-mgb-001-black",
+          "verified": false
+        }
+      ],
       "images": [
         {
+          "page_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-Pocket-Black.jpg",
           "source": "Wikimedia Commons: File:Game-Boy-Pocket-Black.jpg (Public domain, Evan-Amos)",
           "type": "console",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Game-Boy-Pocket-Black.jpg/960px-Game-Boy-Pocket-Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -1474,6 +1966,18 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        },
+        {
+          "kind": "image",
+          "name": "Wikimedia Commons: File:Game-Boy-Pocket-Black.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Game-Boy-Pocket-Black.jpg"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket MGB-001 Black (WORLD)",
       "variation": "Black",
@@ -1497,6 +2001,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboypocket-mgb001-world-green",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-pocket-mgb-001-green",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1505,6 +2016,13 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket MGB-001 Green (WORLD)",
       "variation": "Green",
@@ -1528,6 +2046,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboypocket-mgb001-world-red",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-pocket-mgb-001-red",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1536,6 +2061,13 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket MGB-001 Red (WORLD)",
       "variation": "Red",
@@ -1559,6 +2091,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboypocket-mgb001-world-silver",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-pocket-mgb-001-silver",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1567,6 +2106,13 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket MGB-001 Silver (WORLD)",
       "variation": "Silver",
@@ -1590,6 +2136,13 @@
       },
       "developer": null,
       "external_id": "hw:gameboy:gameboypocket-mgb001-world-yellow",
+      "external_links": [
+        {
+          "site": "pricecharting",
+          "url": "https://www.pricecharting.com/game/gameboy/game-boy-pocket-mgb-001-yellow",
+          "verified": false
+        }
+      ],
       "images": [],
       "language": null,
       "manufacturer": "Nintendo",
@@ -1598,6 +2151,13 @@
       "related_items_group": "f80f65fd-e9bd-5835-8c69-d02bedcb7622",
       "release_date": null,
       "release_year": 1996,
+      "sources": [
+        {
+          "kind": "data",
+          "name": "Wikipedia: Game_Boy",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
+        }
+      ],
       "subtitle": null,
       "title": "Game Boy Pocket MGB-001 Yellow (WORLD)",
       "variation": "Yellow",

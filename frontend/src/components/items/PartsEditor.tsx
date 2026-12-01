@@ -7,6 +7,8 @@ export interface PartTemplate {
   nameEs: string | null;
   nameEn?: string | null;
   role: string;
+  /** The catalog dropped this part after the copy was registered. */
+  retired?: boolean;
 }
 
 interface PartsEditorProps {
@@ -54,6 +56,11 @@ export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
                   }
                 />
                 {name}
+                {tpl.retired && (
+                  <span className="ml-2 text-xs font-normal text-amber-700">
+                    ({t("parts.retired")})
+                  </span>
+                )}
               </label>
               <div className="flex flex-col gap-1">
                 <label htmlFor={`${base}-cond`} className="text-xs text-gray-600">

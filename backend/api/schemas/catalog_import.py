@@ -28,12 +28,34 @@ class ComponentPayload(BaseModel):
     model_config = ConfigDict(extra="ignore")
 
 
+class SourcePayload(BaseModel):
+    """Provenance entry (format v2.1)."""
+
+    name: str
+    url: str | None = None
+    kind: str = "data"
+
+    model_config = ConfigDict(extra="ignore")
+
+
+class ExternalLinkPayload(BaseModel):
+    """External link, e.g. the PriceCharting page (format v2.1)."""
+
+    site: str
+    url: str
+    verified: bool = False
+
+    model_config = ConfigDict(extra="ignore")
+
+
 class ImagePayload(BaseModel):
     """A typed catalog image (format v2)."""
 
     url: str
     type: str = "other"
     source: str | None = None
+    page_url: str | None = None
+    license: str | None = None
 
     model_config = ConfigDict(extra="ignore")
 
@@ -54,6 +76,7 @@ class CatalogMeta(BaseModel):
     platform: str | None = None
     media: str | None = None
     components: list[ComponentPayload] | None = None
+    sources: list[SourcePayload] | None = None
     target_sub_category: CatalogTargetSubCategory
 
     model_config = ConfigDict(extra="ignore")
@@ -91,6 +114,8 @@ class CatalogItemPayload(BaseModel):
     country: str | None = None
     images: list[ImagePayload] | None = None
     components: list[ComponentPayload] | None = None
+    sources: list[SourcePayload] | None = None
+    external_links: list[ExternalLinkPayload] | None = None
     custom_fields: dict = Field(default_factory=dict)
 
     model_config = ConfigDict(extra="ignore")

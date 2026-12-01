@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../..
 import { OfficialCatalogList } from "../../../components/catalog/OfficialCatalogList";
 import { CatalogStructureGraph } from "../CatalogStructureGraph";
 import { MirrorCard } from "../../../components/catalog/MirrorCard";
+import { PartTypesCard } from "../../../components/catalog/PartTypesCard";
 import { useAuth } from "../../../hooks/useAuth";
 
 export function CatalogsTab() {
@@ -38,6 +39,17 @@ export function CatalogsTab() {
           </CardHeader>
           <CardContent>
             <MirrorCard />
+          </CardContent>
+        </Card>
+      )}
+      {isAdmin && (
+        <Card>
+          <CardHeader>
+            <CardTitle>{t("partTypes.title")}</CardTitle>
+            <CardDescription>{t("partTypes.description")}</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <PartTypesCard />
           </CardContent>
         </Card>
       )}

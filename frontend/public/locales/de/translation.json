@@ -871,7 +871,9 @@
     "developer": "Entwickler",
     "variation": "Variante",
     "variationPlaceholder": "z.B. mit Spiel / Tastatur / Top-Loader",
-    "variationDetails": "Variantendetails"
+    "variationDetails": "Variantendetails",
+    "pricechartingLink": "PriceCharting-Link",
+    "invalidUrl": "Muss mit http:// oder https:// beginnen"
   },
   "auth": {
     "subtitle": "Zugang zu deiner Sammlung",
@@ -1095,7 +1097,28 @@
       "failures": "Fehlgeschlagen ({{count}})",
       "loadError": "Status konnte nicht gelesen werden",
       "startError": "Download konnte nicht gestartet werden",
-      "missing": "Kein Bild an der Quelle: {{missing}}"
+      "missing": "Kein Bild an der Quelle: {{missing}}",
+      "retrying": "Automatische Wiederholung ausstehend: {{count}}",
+      "reasonsTitle": "Gründe",
+      "status": {
+        "failed": "Fehlgeschlagen",
+        "pending": "Ausstehend",
+        "missing": "Übersprungen"
+      },
+      "reasons": {
+        "rate_limited": "Ratenlimit (429)",
+        "server_error": "Fehler des Quellservers",
+        "network": "Netzwerkfehler",
+        "not_image": "kein gültiges Bild",
+        "html": "HTML-Antwort",
+        "lfs_pointer": "Git-LFS-Zeiger",
+        "symlink": "Symlink ohne Ziel",
+        "svg": "SVG übersprungen",
+        "too_large": "Datei zu groß",
+        "blocked_host": "Host nicht erlaubt",
+        "http_error": "HTTP-Fehler",
+        "not_found": "kein Bild an der Quelle"
+      }
     }
   },
   "parts": {
@@ -1175,7 +1198,10 @@
       "book": "Buch",
       "dust_jacket": "Schutzumschlag",
       "extras": "Extras"
-    }
+    },
+    "choose": "Teile auswählen",
+    "chosenCount": "{{held}} von {{total}}",
+    "retired": "Teil aus dem Katalog entfernt"
   },
   "addItem": {
     "title": "Artikel hinzufügen",
@@ -1227,5 +1253,106 @@
     "deleteCopy": "Exemplar löschen",
     "deleteConfirm": "Das Exemplar wird aus allen Sammlungen gelöscht. Sicher?",
     "deleteYes": "Ja, löschen"
+  },
+  "sources": {
+    "kinds": {
+      "data": "Daten",
+      "image": "Bilder",
+      "metadata": "Metadaten",
+      "price": "Preis"
+    },
+    "sites": {
+      "pricecharting": "PriceCharting"
+    },
+    "itemTitle": "Quellen dieses Eintrags",
+    "catalogTitle": "Quellen",
+    "attribution": "Daten und Bilder gehören ihren Quellen und werden gemäß deren Lizenzen verwendet.",
+    "photoSource": "Bei der Quelle ansehen",
+    "noPhotoHint": "Kein Foto in den Quellen — lade eines hoch.",
+    "noPhotoAction": "Zum Foto-Editor"
+  },
+  "globalPrice": {
+    "title": "Globaler Preis (PriceCharting)",
+    "loadError": "Der globale Preis konnte nicht geladen werden.",
+    "openLink": "Auf PriceCharting ansehen",
+    "search": "Auf PriceCharting suchen",
+    "verified": "Link geprüft",
+    "unverified": "Link ungeprüft",
+    "notTracked": "Der Preis wird verfolgt, sobald der Eintrag auf einer Wunschliste ist.",
+    "states": {
+      "pending": "Ausstehend: Die Erweiterung liest ihn in deinem Browser.",
+      "verifying": "Prüfung im Browser: PriceCharting verlangt eine Bestätigung.",
+      "error": "Fehler: {{reason}}",
+      "ok": "Aktualisiert am {{date}}"
+    },
+    "unknownError": "unbekannter Grund",
+    "condition": "Zustand",
+    "price": "Preis",
+    "chartTitle": "Verlauf des globalen Preises",
+    "conditions": {
+      "loose": "Lose",
+      "cib": "Komplett (CIB)",
+      "new": "Neu / versiegelt",
+      "graded": "Bewertet (Graded)",
+      "boxOnly": "Nur Box",
+      "manualOnly": "Nur Anleitung"
+    }
+  },
+  "partsEditor": {
+    "title": "Teile des Eintrags",
+    "source": "Quelle der Liste: {{source}}",
+    "sources": {
+      "item": "dieser Eintrag",
+      "catalog": "Katalogvorlage",
+      "sub_category": "Unterkategorie",
+      "kind_default": "Standard nach Art"
+    },
+    "list": "Teile",
+    "primary": "Hauptteil",
+    "primaryOf": "{{part}} ist das Hauptteil",
+    "default": "Normalerweise enthalten",
+    "defaultOf": "{{part}} ist normalerweise enthalten",
+    "moveUp": "{{part}} nach oben",
+    "moveDown": "{{part}} nach unten",
+    "remove": "{{part}} entfernen",
+    "addFromLibrary": "Teil aus der Bibliothek hinzufügen",
+    "searchPlaceholder": "Teil suchen…",
+    "add": "Hinzufügen",
+    "newType": "Nicht dabei? Teiltyp anlegen",
+    "newTypeName": "Name",
+    "role": "Rolle",
+    "roles": {
+      "primary": "Hauptteil",
+      "packaging": "Verpackung",
+      "documentation": "Dokumentation",
+      "insert": "Beilage",
+      "accessory": "Zubehör"
+    },
+    "createAndAdd": "Anlegen und hinzufügen",
+    "createError": "Teiltyp konnte nicht angelegt werden.",
+    "needPrimary": "Markiere genau ein Teil als Hauptteil.",
+    "saved": "Teile gespeichert.",
+    "saveError": "Teile konnten nicht gespeichert werden.",
+    "resetDone": "Vorlage wiederhergestellt.",
+    "applyConfirm": "Diese Teile auf alle Einträge des Katalogs anwenden? Die eigenen Listen der Einträge werden verworfen.",
+    "appliedAll": "Teile auf den ganzen Katalog angewendet.",
+    "loadError": "Teile konnten nicht geladen werden.",
+    "save": "Teile speichern",
+    "reset": "Auf Vorlage zurücksetzen",
+    "applyToCatalog": "Auf den ganzen Katalog anwenden"
+  },
+  "partTypes": {
+    "title": "Teile",
+    "description": "Bibliothek der Teiltypen (Box, Anleitung, Garantie…) für die Eintragsvorlagen.",
+    "loadError": "Die Teilebibliothek konnte nicht geladen werden.",
+    "name": "Name des neuen Typs",
+    "add": "Typ hinzufügen",
+    "filter": "Filtern",
+    "createError": "Anlegen nicht möglich (existiert bereits?).",
+    "deleteError": "Löschen nicht möglich: eingebaut oder in Benutzung.",
+    "builtin": "eingebaut",
+    "rename": "Umbenennen",
+    "renameOf": "{{part}} umbenennen",
+    "deleteOf": "{{part}} löschen"
   }
 }

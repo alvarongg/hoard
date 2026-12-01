@@ -236,5 +236,8 @@ async def ensure_reference_data(session: AsyncSession) -> dict[str, int]:
                     )
                 )
                 created["components"] += 1
+    from api.services.part_type_service import seed_builtin_part_types
+
+    await seed_builtin_part_types(session)
     await session.commit()
     return created
