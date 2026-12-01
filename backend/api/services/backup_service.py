@@ -28,13 +28,28 @@ SCHEMA_VERSION = "1.0"
 CONFIG_KEY = "backups.config"
 
 
+def libpq_url(database_url: str) -> str:
+    """SQLAlchemy URL -> libpq URL for pg_dump/pg_restore.
+
+    ``postgresql+asyncpg://u:p@h/db`` is not understood by the PostgreSQL client
+    tools; they need ``postgresql://u:p@h/db``.
+    """
+    scheme, sep, rest = database_url.partition("://")
+    if not sep:
+        return database_url
+    base = scheme.split("+", 1)[0]
+    if base in ("postgres", "postgresql"):
+        return f"postgresql://{rest}"
+    return database_url
+
+
 class BackupService:
     """Creates and manages database backup archives."""
 
     def __init__(self, db: AsyncSession, backup_dir: str, database_url: str) -> None:
         self._db = db
         self._dir = Path(backup_dir)
-        self._database_url = database_url
+        self._database_url = libpq_url(database_url)
 
     # ------------------------------------------------------------------
     # Create

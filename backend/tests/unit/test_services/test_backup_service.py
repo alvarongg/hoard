@@ -209,3 +209,12 @@ async def test_retention_keeps_min_n_created(service, monkeypatch, backup_dir):
 async def test_get_unknown_raises(service):
     with pytest.raises(NotFoundError):
         service.get_path("hoard-backup-does-not-exist.tar.gz")
+
+
+def test_libpq_url_drops_the_sqlalchemy_driver() -> None:
+    from api.services.backup_service import libpq_url
+
+    assert libpq_url("postgresql+asyncpg://u:p@db:5432/hoard") == "postgresql://u:p@db:5432/hoard"
+    assert libpq_url("postgresql://u:p@db/hoard") == "postgresql://u:p@db/hoard"
+    assert libpq_url("postgres+psycopg://u@h/d") == "postgresql://u@h/d"
+    assert libpq_url("sqlite+aiosqlite:///:memory:") == "sqlite+aiosqlite:///:memory:"
