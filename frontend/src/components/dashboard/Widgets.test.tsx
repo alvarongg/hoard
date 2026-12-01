@@ -71,7 +71,7 @@ describe("dashboard widgets", () => {
       ],
     };
     wrap(<AlertsWidget data={alerts} />);
-    expect(screen.getByRole("link", { name: "dashboard.alerts.warranty" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "dashboard.alerts.warranty:10" })).toHaveAttribute(
       "href",
       "/collections/c1/items/i1",
     );
