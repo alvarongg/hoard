@@ -1,4 +1,4 @@
-import { test, expect, type Page, type Locator } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 
 /**
  * Collector-workflow deep audit E2E suite for H.O.A.R.D.
@@ -69,27 +69,6 @@ async function openFirstCatalogItemDetail(page: Page): Promise<void> {
   await expect(page).toHaveURL(/\/catalogs\/[^/]+\/items\/[^/]+$/, {
     timeout: NAV_TIMEOUT,
   });
-}
-
-/** Pick the first non-placeholder option label from a select and select it. Returns the label. */
-async function selectFirstRealOption(select: Locator): Promise<string> {
-  const optionValues = await select.locator("option").evaluateAll((opts) =>
-    (opts as HTMLOptionElement[]).map((o) => ({
-      value: o.value,
-      label: o.textContent?.trim() ?? "",
-      disabled: o.disabled,
-    })),
-  );
-
-  const real = optionValues.find(
-    (o) => o.value !== "" && !o.disabled && o.label !== "",
-  );
-  if (!real) {
-    throw new Error("Select has no real (non-placeholder) option");
-  }
-
-  await select.selectOption(real.value);
-  return real.label;
 }
 
 test.describe("H.O.A.R.D. collector workflow — deep audit", () => {
@@ -198,12 +177,9 @@ test.describe("H.O.A.R.D. collector workflow — deep audit", () => {
     dialog = page.getByRole("dialog");
     await expect(dialog).toBeVisible({ timeout: NAV_TIMEOUT });
 
-    const catalogItemSelect = dialog.getByLabel("Catalog Item");
-    await expect(catalogItemSelect).toBeVisible({ timeout: NAV_TIMEOUT });
-
-    const optionCount = await catalogItemSelect.locator("option").count();
-    // More than 1 => a real option beyond the empty placeholder.
-    expect(optionCount).toBeGreaterThan(1);
+    const picks = dialog.getByRole("button", { name: /^(pick|elegir) /i });
+    await expect(picks.first()).toBeVisible({ timeout: NAV_TIMEOUT });
+    expect(await picks.count()).toBeGreaterThan(0);
   });
 
   test("adding an item via Add Item shows a human title, not a raw UUID", async ({
@@ -229,9 +205,9 @@ test.describe("H.O.A.R.D. collector workflow — deep audit", () => {
     dialog = page.getByRole("dialog");
     await expect(dialog).toBeVisible({ timeout: NAV_TIMEOUT });
 
-    await selectFirstRealOption(dialog.getByLabel("Catalog Item"));
-    await dialog.getByLabel("Condition").selectOption({ label: "Mint" });
-    await dialog.getByRole("button", { name: "Save" }).click();
+    await dialog.getByRole("button", { name: /^(pick|elegir) /i }).first().click({ timeout: NAV_TIMEOUT });
+    await dialog.getByLabel("Condition", { exact: true }).selectOption({ label: "Mint" });
+    await dialog.getByRole("button", { name: /add to collection/i }).click();
 
     await expect(dialog).toBeHidden({ timeout: NAV_TIMEOUT });
 
