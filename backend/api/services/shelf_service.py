@@ -14,6 +14,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.models.catalog import Catalog, CatalogItem
 from api.models.collection import CollectionItem, membership_filter
 from api.models.image import ItemImage
+from api.services.cover_resolver import apply_covers
 from core.text_search import escape_like, tokenize
 
 GROUPS = ("none", "location", "platform", "kind", "condition")
@@ -86,7 +87,7 @@ class ShelfService:
             CollectionItem.id, _TITLE.label("title"), Catalog.platform, Catalog.kind,
             CatalogItem.release_year, CollectionItem.condition,
             CollectionItem.storage_location, CatalogItem.cover_image_url,
-            _PHOTO.label("photo_path"),
+            _PHOTO.label("photo_path"), CatalogItem.images,
         ]
         if group is not None:
             cols.append(group.label("group"))
@@ -102,8 +103,10 @@ class ShelfService:
         total = (
             await self._db.execute(self._from(select(func.count(CollectionItem.id))).where(*conds))
         ).scalar_one()
+        items = [self._item(r, group is not None) for r in rows]
+        await apply_covers(self._db, items, {r[0]: (r[7], r[9]) for r in rows})
         return {
-            "items": [self._item(r, group is not None) for r in rows],
+            "items": items,
             "total": total, "skip": skip, "limit": limit,
             "group_by": group_by, "sort": sort,
             "groups": await self._groups(conds, group),
@@ -125,5 +128,5 @@ class ShelfService:
         return {
             "id": r[0], "title": r[1], "platform": r[2], "kind": r[3], "year": r[4],
             "condition": r[5], "location": r[6], "cover_url": r[7], "photo_path": r[8],
-            "group": r[9] if grouped else None,
+            "group": r[10] if grouped else None,
         }

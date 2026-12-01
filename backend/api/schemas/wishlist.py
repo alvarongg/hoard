@@ -10,6 +10,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 from api.schemas._loaded import loaded_attr
 from api.schemas._types import StrUUID
 from api.schemas.collection_item import CollectionItemCreate
+from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -258,7 +259,13 @@ class WishlistItemResponse(WishlistItemBase):
     )
     catalog_title: str | None = Field(None, description="Title of the catalog item")
     catalog_cover_image_url: str | None = Field(
-        None, description="Cover image URL of the catalog item"
+        None, description="Cover of the catalog item (offline copy when mirrored)"
+    )
+    catalog_cover_fallback_url: str | None = Field(
+        None, description="Remote original of a mirrored cover (retry on error)"
+    )
+    origin: ItemOrigin | None = Field(
+        None, description="Category, platform, region and year of the catalog item"
     )
     ownership: WishlistOwnership | None = Field(
         None, description="Ownership of this item / other editions"
@@ -275,7 +282,7 @@ class WishlistItemResponse(WishlistItemBase):
         if isinstance(data, dict):
             return data
         catalog_item = loaded_attr(data, "catalog_item")
-        derived = ("catalog_title", "catalog_cover_image_url")
+        derived = ("catalog_title", *DISPLAY_FIELDS)
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
@@ -284,7 +291,7 @@ class WishlistItemResponse(WishlistItemBase):
         fields["collection_ids"] = list(getattr(data, "collection_ids", None) or [])
         fields["collections"] = list(getattr(data, "collections", None) or [])
         fields["catalog_title"] = getattr(catalog_item, "title", None)
-        fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
+        fields.update(catalog_display_fields(data, catalog_item))
         return fields
 
 
