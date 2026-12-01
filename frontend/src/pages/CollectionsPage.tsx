@@ -11,6 +11,7 @@ import { useAnnouncement } from "../hooks/useAnnouncement";
 import { useCatalogs } from "../hooks/useCatalogs";
 import { CollectionSubCategoriesEditor } from "../components/collections/CollectionSubCategoriesEditor";
 import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
+import { describeApiError } from "../lib/apiErrors";
 
 export function CollectionsPage() {
   const { t } = useTranslation();
@@ -101,6 +102,7 @@ export function CollectionsPage() {
   function handleCloseModal() {
     setShowCreateModal(false);
     setSelectedMainCategoryId("");
+    create.reset();
   }
 
   return (
@@ -142,6 +144,7 @@ export function CollectionsPage() {
           onSubmit={handleCreate}
           onCancel={handleCloseModal}
           isLoading={create.isPending}
+          submitError={create.error}
         />
       </Modal>
 
@@ -160,7 +163,11 @@ export function CollectionsPage() {
               onSave={handleSaveSubCategories}
               onCancel={() => setManagedId(null)}
               isSaving={update.isPending}
-              error={update.isError ? t("collections.announceSubCategoriesError") : undefined}
+              error={
+                update.isError
+                  ? describeApiError(update.error, t, t("collections.announceSubCategoriesError"))
+                  : undefined
+              }
             />
             {update.data && update.data.id === managed.id && (
               <p role="status" className="text-sm text-gray-700">

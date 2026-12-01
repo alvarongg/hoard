@@ -149,6 +149,45 @@ describe("AddItemDialog", () => {
     expect(parts.find((p) => p.key === "manual")?.is_present).toBe(true);
   });
 
+  it("shows a translated message when the item is outside the collection's sub-categories (422)", async () => {
+    server.use(
+      http.post(`${API_URL}/collections/col-1/items`, () =>
+        HttpResponse.json(
+          { detail: "El item no pertenece a la sub-categoría de esta colección" },
+          { status: 422 },
+        ),
+      ),
+    );
+    const user = userEvent.setup();
+    const { onClose } = renderDialog();
+    await user.click((await screen.findAllByRole("button", { name: /addItem.pick:/, hidden: true }))[0] as HTMLElement);
+    await user.click(screen.getByRole("button", { name: "addItem.submit", hidden: true }));
+
+    expect(await screen.findByRole("alert", { hidden: true })).toHaveTextContent(
+      "errors.api.itemOutsideSubCategories",
+    );
+    expect(onClose).not.toHaveBeenCalled();
+  });
+
+  it("lists the invalid fields of a request-validation 422", async () => {
+    server.use(
+      http.post(`${API_URL}/collections/col-1/items`, () =>
+        HttpResponse.json(
+          { detail: [{ loc: ["body", "country_of_origin"], msg: "too short", type: "x" }] },
+          { status: 422 },
+        ),
+      ),
+    );
+    const user = userEvent.setup();
+    renderDialog();
+    await user.click((await screen.findAllByRole("button", { name: /addItem.pick:/, hidden: true }))[0] as HTMLElement);
+    await user.click(screen.getByRole("button", { name: "addItem.submit", hidden: true }));
+
+    expect(await screen.findByRole("alert", { hidden: true })).toHaveTextContent(
+      "errors.api.validationFields",
+    );
+  });
+
   it("has no accessibility violations in the form step", async () => {
     const user = userEvent.setup();
     const { container } = renderDialog();

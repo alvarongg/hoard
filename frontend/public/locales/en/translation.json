@@ -536,7 +536,17 @@
       "invalidFrequency": "Invalid frequency",
       "invalidRetention": "Invalid retention"
     },
-    "saveFailed": "Could not save"
+    "saveFailed": "Could not save",
+    "api": {
+      "itemOutsideSubCategories": "This item belongs to a sub-category the collection does not include. Add that sub-category to the collection (Sub-categories) or pick another item.",
+      "catalogOutsideSubCategories": "That catalog belongs to a sub-category the collection does not include. Add the sub-category first.",
+      "subCategoryNotFound": "The selected sub-category no longer exists. Reload the page and pick another one.",
+      "subCategoriesSameCategory": "All sub-categories must belong to the same category.",
+      "subCategoryRequired": "Pick at least one sub-category.",
+      "duplicateName": "An active collection with that name already exists.",
+      "server": "The server could not complete the operation. Try again; if it keeps happening, check the logs.",
+      "validationFields": "Check these fields: {{fields}}"
+    }
   },
   "search": {
     "title": "Search Catalog",

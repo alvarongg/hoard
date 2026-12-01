@@ -59,7 +59,7 @@ async def ids() -> AsyncGenerator[dict, None]:
         s.add(cat)
         await s.flush()
         item = CatalogItem(id=str(uuid4()), catalog_id=cat.id, title="Zelda II")
-        col = Collection(id=str(uuid4()), name="C", collection_type="single_category")
+        col = Collection(id=str(uuid4()), name="C", collection_type="mixed")
         s.add_all([item, col])
         await s.flush()
         wl = WishlistItem(id=str(uuid4()), collection_id=col.id, catalog_item_id=item.id)

@@ -1,5 +1,6 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { collectionFormErrors } from "../../lib/collectionFormErrors";
 import type { CollectionType } from "../../types/collection";
 import type { MainCategory, SubCategory } from "../../types/category";
 import { Input } from "../ui/Input";
@@ -28,6 +29,8 @@ interface CollectionFormProps {
   onSubmit: (data: CollectionFormData) => void;
   onCancel: () => void;
   isLoading: boolean;
+  /** Error returned by the last submit; shown next to the field it concerns. */
+  submitError?: unknown;
 }
 
 const COLLECTION_TYPE_OPTIONS: CollectionType[] = [
@@ -45,8 +48,10 @@ export function CollectionForm({
   onSubmit,
   onCancel,
   isLoading,
+  submitError,
 }: CollectionFormProps) {
   const { t } = useTranslation();
+  const serverErrors = collectionFormErrors(submitError, t);
 
   const [name, setName] = useState(initialData?.name ?? "");
   const [description, setDescription] = useState(
@@ -64,11 +69,10 @@ export function CollectionForm({
   );
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-  useEffect(() => {
-    setSubCategoryIds([]);
-  }, [mainCategoryId]);
-
+  // Sub-categories belong to one category: changing it clears the selection
+  // (done here, not in an effect, so initial values survive the first render).
   function handleMainCategoryChange(id: string) {
+    if (id !== mainCategoryId) setSubCategoryIds([]);
     setMainCategoryId(id);
     onMainCategoryChange(id);
   }
@@ -92,12 +96,15 @@ export function CollectionForm({
     event.preventDefault();
     if (!validate()) return;
 
+    // Only single-category collections are restricted; a selection made before
+    // switching type must not leak into multi-category or mixed ones.
+    const chosen = collectionType === "single_category" ? subCategoryIds : [];
     onSubmit({
       name: name.trim(),
       description: description.trim(),
       collectionType,
-      restrictedToSubCategoryId: subCategoryIds[0] ?? "",
-      subCategoryIds,
+      restrictedToSubCategoryId: chosen[0] ?? "",
+      subCategoryIds: chosen,
     });
   }
 
@@ -119,7 +126,7 @@ export function CollectionForm({
         label={t("collections.name")}
         value={name}
         onChange={(e) => setName(e.target.value)}
-        error={errors.name}
+        error={errors.name ?? serverErrors.name}
         required
       />
 
@@ -153,7 +160,7 @@ export function CollectionForm({
             options={subCategories}
             selectedIds={subCategoryIds}
             onChange={setSubCategoryIds}
-            error={errors.subCategory}
+            error={errors.subCategory ?? serverErrors.subCategory}
             disabled={!mainCategoryId}
           />
 
@@ -162,6 +169,12 @@ export function CollectionForm({
             selectedSubCategoryIds={subCategoryIds}
           />
         </>
+      )}
+
+      {serverErrors.general && (
+        <p role="alert" className="text-sm text-red-600">
+          {serverErrors.general}
+        </p>
       )}
 
       <div className="flex gap-2 pt-2">

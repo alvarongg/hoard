@@ -72,7 +72,7 @@ async def _seed_collection_item(session: AsyncSession) -> CollectionItem:
 
     collection = Collection(
         name="My N64",
-        collection_type="single_category",
+        collection_type="mixed",
         restricted_to_sub_category_id=sub.id,
     )
     session.add(collection)

@@ -1,6 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { useDuplicateCheck } from "../../hooks/useItemCopies";
+import { describeApiError } from "../../lib/apiErrors";
 import { CONDITION_KEYS } from "../../lib/parts";
 import { collectionItemsApi } from "../../services/collectionItemsApi";
 import type { CollectionItem } from "../../types/item";
@@ -68,7 +69,7 @@ export function DuplicateNotice({ collectionId, catalogItemId, onShared }: Dupli
           <p className="mt-2">{t("copies.orNewCopy")}</p>
           {share.error && (
             <p role="alert" className="mt-1 text-red-700">
-              {share.error.message}
+              {describeApiError(share.error, t, t("addItem.error"))}
             </p>
           )}
         </section>

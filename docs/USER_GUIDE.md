@@ -75,6 +75,9 @@ Una colección de *Categoría única* puede tener **varias subcategorías de la 
 - **Editar después.** En la tarjeta de la colección, el botón *Subcategorías* abre el editor. Al agregar subcategorías se vinculan los catálogos nuevos (sin duplicar los ya vinculados). Debajo del editor podés quitar o agregar catálogos a mano.
 - **Quitar una subcategoría** no borra ítems: los ya cargados siguen en la colección y el editor avisa cuántos quedaron fuera. Los catálogos ya vinculados tampoco se desvinculan solos.
 - Las colecciones existentes conservan su subcategoría actual (se migra automáticamente).
+- **Catálogos a mano.** En una colección de *Categoría única*, el selector de catálogos solo ofrece los de sus subcategorías; para usar otro catálogo (por ejemplo "Super Famicom" en una colección de "Famicom Disk System"), primero agregá esa subcategoría con el botón *Subcategorías*. Si una colección vieja tiene vinculado un catálogo de otra subcategoría, sus ítems no aparecen en *Agregar ítem* hasta que agregues la subcategoría.
+- **Catálogo rápido.** En una colección de *Categoría única*, el catálogo creado con *Nuevo* queda en la subcategoría de la colección, así sus ítems se pueden agregar.
+- **Errores.** Si algo no se puede guardar, el formulario dice por qué y en qué campo (por ejemplo "Este ítem es de una sub-categoría que la colección no incluye"), en el idioma elegido.
 
 ### Alta de un ejemplar
 

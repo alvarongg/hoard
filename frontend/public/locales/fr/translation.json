@@ -536,7 +536,17 @@
       "invalidFrequency": "Fréquence invalide",
       "invalidRetention": "Rétention invalide"
     },
-    "saveFailed": "Échec de l'enregistrement"
+    "saveFailed": "Échec de l'enregistrement",
+    "api": {
+      "itemOutsideSubCategories": "Cet objet appartient à une sous-catégorie que la collection n'inclut pas. Ajoutez cette sous-catégorie à la collection (Sous-catégories) ou choisissez un autre objet.",
+      "catalogOutsideSubCategories": "Ce catalogue appartient à une sous-catégorie que la collection n'inclut pas. Ajoutez d'abord la sous-catégorie.",
+      "subCategoryNotFound": "La sous-catégorie choisie n'existe plus. Rechargez la page et choisissez-en une autre.",
+      "subCategoriesSameCategory": "Toutes les sous-catégories doivent appartenir à la même catégorie.",
+      "subCategoryRequired": "Choisissez au moins une sous-catégorie.",
+      "duplicateName": "Une collection active porte déjà ce nom.",
+      "server": "Le serveur n'a pas pu terminer l'opération. Réessayez ; si cela continue, consultez les journaux.",
+      "validationFields": "Vérifiez ces champs : {{fields}}"
+    }
   },
   "search": {
     "title": "Rechercher dans le Catalogue",

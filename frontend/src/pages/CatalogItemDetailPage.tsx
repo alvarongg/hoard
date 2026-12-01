@@ -31,6 +31,7 @@ import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Modal } from "../components/ui/Modal";
 import { Select } from "../components/ui/Select";
+import { describeApiError } from "../lib/apiErrors";
 
 export function CatalogItemDetailPage() {
   const { t } = useTranslation();
@@ -73,8 +74,8 @@ export function CatalogItemDetailPage() {
         await collectorCreateMaintenance(created.id, result.maintenance);
       }
       setShowAdd(false);
-    } catch {
-      setAddError(t("collector.addToCollection.error"));
+    } catch (err) {
+      setAddError(describeApiError(err, t, t("collector.addToCollection.error")));
     }
   };
 
