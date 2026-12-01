@@ -1892,7 +1892,8 @@
     "unassignMissing": "Retirer aussi l'emplacement des manquants",
     "apply": "Appliquer les corrections",
     "applied": "Corrections appliquées : {{moved}} objets en trop déplacés ici, {{unassigned}} manquants sans emplacement.",
-    "alreadyApplied": "Les corrections de cet inventaire ont déjà été appliquées."
+    "alreadyApplied": "Les corrections de cet inventaire ont déjà été appliquées.",
+    "scanWithCamera": "Scanner avec la caméra"
   },
   "scanner": {
     "pageTitle": "Scanner et capturer",

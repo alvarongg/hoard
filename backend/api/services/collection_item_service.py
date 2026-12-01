@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from sqlalchemy import delete, exists, or_, select
+from sqlalchemy import exists, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -17,7 +17,6 @@ from api.models.collection import (
     membership_filter,
 )
 from api.models.image import ItemImage
-from api.models.item_attachment import ItemAttachment
 from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate

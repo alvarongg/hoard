@@ -1,7 +1,7 @@
 """location tree, item location and inventory audits
 
 Revision ID: 012_locations
-Revises: 008
+Revises: 011_tags_trash_audit
 Create Date: 2026-12-01
 
 Production applies the same changes idempotently from
@@ -46,12 +46,16 @@ def upgrade() -> None:
         op.create_index("ix_locations_parent_id", "locations", ["parent_id"])
     cols = {c["name"] for c in sa.inspect(bind).get_columns("collection_items")}
     if "location_id" not in cols:
-        op.add_column(
-            "collection_items",
-            sa.Column(
-                "location_id", _uuid(), sa.ForeignKey("locations.id", ondelete="SET NULL")
-            ),
-        )
+        with op.batch_alter_table("collection_items") as batch:  # SQLite-safe FK add
+            batch.add_column(
+                sa.Column(
+                    "location_id",
+                    _uuid(),
+                    sa.ForeignKey(
+                        "locations.id", ondelete="SET NULL", name="fk_collection_items_location"
+                    ),
+                )
+            )
         op.create_index("ix_collection_items_location", "collection_items", ["location_id"])
     if not _has_table("audit_sessions"):
         op.create_table(

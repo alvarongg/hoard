@@ -7,7 +7,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
 from api.services.audit_service import AuditService
-from api.services.inventory_audit_service import InventoryAuditService
 from api.services.backup_service import BackupService
 from api.services.catalog_image_service import CatalogImageService
 from api.services.catalog_import_service import CatalogImportService
@@ -29,14 +28,15 @@ from api.services.currency_adapter import CurrencyConverter
 from api.services.export_service import ExportService
 from api.services.field_schema_service import FieldSchemaService
 from api.services.image_service import ImageService
-from api.services.item_attachment_service import ItemAttachmentService
 from api.services.insurance_report_service import InsuranceReportService
+from api.services.inventory_audit_service import InventoryAuditService
+from api.services.item_attachment_service import ItemAttachmentService
 from api.services.item_component_service import ItemComponentService
 from api.services.item_parts_service import ItemPartsService
 from api.services.item_relation_service import ItemRelationService
 from api.services.json_import_service import JsonImportService
-from api.services.loan_service import LoanService
 from api.services.label_service import LabelService
+from api.services.loan_service import LoanService
 from api.services.location_service import LocationService
 from api.services.lookup_service import LookupService
 from api.services.maintenance_service import MaintenanceService

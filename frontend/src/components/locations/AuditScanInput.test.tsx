@@ -4,6 +4,10 @@ import { axe } from "jest-axe";
 import { describe, expect, it, vi } from "vitest";
 import { AuditScanInput } from "./AuditScanInput";
 
+vi.mock("../scanner/ScannerDialog", () => ({
+  ScannerDialog: ({ isOpen, onScan }: { isOpen: boolean; onScan: (code: string) => void }) =>
+    isOpen ? <button onClick={() => onScan(" http://x/i/9 ")}>fake-camera-read</button> : null,
+}));
 vi.mock("react-i18next", () => ({ useTranslation: () => ({ t: (k: string) => k }) }));
 
 describe("AuditScanInput", () => {
@@ -14,6 +18,15 @@ describe("AuditScanInput", () => {
     await userEvent.type(input, "http://x/i/1{Enter}");
     expect(onScan).toHaveBeenCalledWith("http://x/i/1");
     expect(input).toHaveValue("");
+  });
+
+  it("sends a camera-read code to the same onScan entry point", async () => {
+    const onScan = vi.fn().mockResolvedValue(undefined);
+    render(<AuditScanInput onScan={onScan} />);
+    await userEvent.click(screen.getByRole("button", { name: "audit.scanWithCamera" }));
+    await userEvent.click(screen.getByRole("button", { name: "fake-camera-read" }));
+    expect(onScan).toHaveBeenCalledWith("http://x/i/9");
+    expect(screen.queryByRole("button", { name: "fake-camera-read" })).not.toBeInTheDocument();
   });
 
   it("shows an alert when the scan fails", async () => {

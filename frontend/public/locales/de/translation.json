@@ -1892,7 +1892,8 @@
     "unassignMissing": "Standort fehlender Objekte ebenfalls entfernen",
     "apply": "Korrekturen anwenden",
     "applied": "Korrekturen angewendet: {{moved}} überzählige hierher verschoben, {{unassigned}} fehlende ohne Standort.",
-    "alreadyApplied": "Die Korrekturen dieser Inventur wurden bereits angewendet."
+    "alreadyApplied": "Die Korrekturen dieser Inventur wurden bereits angewendet.",
+    "scanWithCamera": "Mit Kamera scannen"
   },
   "scanner": {
     "pageTitle": "Scannen und erfassen",

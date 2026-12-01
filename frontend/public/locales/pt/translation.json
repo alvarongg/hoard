@@ -1892,7 +1892,8 @@
     "unassignMissing": "Remover também o local dos faltantes",
     "apply": "Aplicar correções",
     "applied": "Correções aplicadas: {{moved}} itens sobrando movidos para cá, {{unassigned}} faltantes sem local.",
-    "alreadyApplied": "As correções desta auditoria já foram aplicadas."
+    "alreadyApplied": "As correções desta auditoria já foram aplicadas.",
+    "scanWithCamera": "Escanear com a câmera"
   },
   "scanner": {
     "pageTitle": "Escanear e capturar",

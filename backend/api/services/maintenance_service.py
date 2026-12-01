@@ -135,9 +135,14 @@ class MaintenanceService:
         if state not in MAINTENANCE_STATES:
             raise ValidationError(f"state must be one of {', '.join(MAINTENANCE_STATES)}")
         today = date.today()
-        stmt = select(MaintenanceSchedule).options(
-            selectinload(MaintenanceSchedule.collection_item).selectinload(
-                CollectionItem.catalog_item
+        # The join keeps schedules of trashed items out (the soft-delete filter hides the item).
+        stmt = (
+            select(MaintenanceSchedule)
+            .join(CollectionItem, CollectionItem.id == MaintenanceSchedule.collection_item_id)
+            .options(
+                selectinload(MaintenanceSchedule.collection_item).selectinload(
+                    CollectionItem.catalog_item
+                )
             )
         )
         if state in ("pending", "overdue"):

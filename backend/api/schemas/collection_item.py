@@ -8,8 +8,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from api.schemas.smart_list import normalize_tags
 from api.schemas._types import Barcode, StrUUID
+from api.schemas.smart_list import normalize_tags
 
 # ---------------------------------------------------------------------------
 # CollectionItem schemas

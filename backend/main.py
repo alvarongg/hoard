@@ -55,13 +55,13 @@ from api.routes.item_components import (
 from api.routes.item_components import item_components_router
 from api.routes.item_relations import relations_router
 from api.routes.loans import router as loans_router
-from api.routes.maintenance_planner import router as maintenance_planner_router
-from api.routes.notifications import router as notifications_router
 from api.routes.locations import audits_router as audits_router
 from api.routes.locations import qr_router as qr_router
 from api.routes.locations import resolve_router as resolve_router
 from api.routes.locations import router as locations_router
 from api.routes.lookup import router as lookup_router
+from api.routes.maintenance_planner import router as maintenance_planner_router
+from api.routes.notifications import router as notifications_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
 from api.routes.price_import import router as price_import_router

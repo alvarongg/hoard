@@ -98,8 +98,13 @@ class LoanService:
         """List loans across items: ``active`` (on loan now), ``overdue``, ``returned``, ``all``."""
         if status not in LOAN_FILTERS:
             raise ValidationError(f"status must be one of {', '.join(LOAN_FILTERS)}")
-        stmt = select(ItemLoan).options(
-            selectinload(ItemLoan.collection_item).selectinload(CollectionItem.catalog_item)
+        # The join keeps loans of trashed items out (the soft-delete filter hides the item).
+        stmt = (
+            select(ItemLoan)
+            .join(CollectionItem, CollectionItem.id == ItemLoan.collection_item_id)
+            .options(
+                selectinload(ItemLoan.collection_item).selectinload(CollectionItem.catalog_item)
+            )
         )
         today = date.today()
         if status in ("active", "overdue"):

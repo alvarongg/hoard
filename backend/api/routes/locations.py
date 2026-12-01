@@ -33,6 +33,8 @@ from api.services.qr_service import qr_png, qr_svg
 from core.config import Settings, get_settings
 from core.exceptions import ValidationError
 
+_AUDIT_SERVICE = Depends(get_inventory_audit_service)
+
 router = APIRouter(prefix="/locations", tags=["locations"])
 qr_router = APIRouter(prefix="/qr", tags=["qr"])
 audits_router = APIRouter(prefix="/audits", tags=["audits"])
@@ -156,38 +158,38 @@ async def resolve_target(
 @audits_router.get("", response_model=list[AuditListItem])
 async def list_audits(
     location_id: str | None = Query(None),
-    service: InventoryAuditService = Depends(get_inventory_audit_service),
+    service: InventoryAuditService = _AUDIT_SERVICE,
 ):
     return await service.list(location_id)
 
 
 @audits_router.post("", response_model=AuditResponse, status_code=201)
-async def create_audit(data: AuditCreate, service: InventoryAuditService = Depends(get_inventory_audit_service)):
+async def create_audit(data: AuditCreate, service: InventoryAuditService = _AUDIT_SERVICE):
     return await service.create(data)
 
 
 @audits_router.get("/{audit_id}", response_model=AuditResponse)
-async def get_audit(audit_id: str, service: InventoryAuditService = Depends(get_inventory_audit_service)):
+async def get_audit(audit_id: str, service: InventoryAuditService = _AUDIT_SERVICE):
     return await service.get(audit_id)
 
 
 @audits_router.post("/{audit_id}/mark", response_model=AuditResponse)
 async def mark_item(
-    audit_id: str, data: AuditMark, service: InventoryAuditService = Depends(get_inventory_audit_service)
+    audit_id: str, data: AuditMark, service: InventoryAuditService = _AUDIT_SERVICE
 ):
     return await service.mark(audit_id, data.item_id, data.status)
 
 
 @audits_router.post("/{audit_id}/scan", response_model=AuditResponse)
 async def scan_code(
-    audit_id: str, data: AuditScan, service: InventoryAuditService = Depends(get_inventory_audit_service)
+    audit_id: str, data: AuditScan, service: InventoryAuditService = _AUDIT_SERVICE
 ):
     """Mark the item behind a scanned/typed code (label URL or item id) as found."""
     return await service.scan(audit_id, data.code)
 
 
 @audits_router.post("/{audit_id}/close", response_model=AuditResponse)
-async def close_audit(audit_id: str, service: InventoryAuditService = Depends(get_inventory_audit_service)):
+async def close_audit(audit_id: str, service: InventoryAuditService = _AUDIT_SERVICE):
     """Close the audit: items never seen become 'missing'."""
     return await service.close(audit_id)
 
@@ -196,12 +198,12 @@ async def close_audit(audit_id: str, service: InventoryAuditService = Depends(ge
 async def apply_audit(
     audit_id: str,
     data: AuditApply | None = None,
-    service: InventoryAuditService = Depends(get_inventory_audit_service),
+    service: InventoryAuditService = _AUDIT_SERVICE,
 ):
     """Apply corrections: surplus items move here; optionally unassign missing ones."""
     return await service.apply(audit_id, bool(data and data.unassign_missing))
 
 
 @audits_router.delete("/{audit_id}", status_code=204, response_class=Response)
-async def delete_audit(audit_id: str, service: InventoryAuditService = Depends(get_inventory_audit_service)) -> None:
+async def delete_audit(audit_id: str, service: InventoryAuditService = _AUDIT_SERVICE) -> None:
     await service.delete(audit_id)

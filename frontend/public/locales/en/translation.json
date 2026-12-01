@@ -1892,7 +1892,8 @@
     "unassignMissing": "Also clear the location of missing items",
     "apply": "Apply corrections",
     "applied": "Corrections applied: {{moved}} surplus moved here, {{unassigned}} missing unassigned.",
-    "alreadyApplied": "The corrections of this audit were already applied."
+    "alreadyApplied": "The corrections of this audit were already applied.",
+    "scanWithCamera": "Scan with camera"
   },
   "scanner": {
     "pageTitle": "Scan and capture",
