@@ -50,6 +50,9 @@ from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.loans import router as loans_router
+from api.routes.maintenance_planner import router as maintenance_planner_router
+from api.routes.notifications import router as notifications_router
 from api.routes.part_types import router as part_types_router
 from api.routes.price_history import router as price_history_router
 from api.routes.price_watches import ext_router as extension_router
@@ -215,6 +218,9 @@ app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_maintenance_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_pending_router, prefix="/api", dependencies=_AUTH)
+app.include_router(loans_router, prefix="/api", dependencies=_AUTH)
+app.include_router(maintenance_planner_router, prefix="/api", dependencies=_AUTH)
+app.include_router(notifications_router, prefix="/api", dependencies=_AUTH)
 
 
 @app.get("/health")

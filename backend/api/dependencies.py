@@ -28,6 +28,7 @@ from api.services.image_service import ImageService
 from api.services.item_component_service import ItemComponentService
 from api.services.item_parts_service import ItemPartsService
 from api.services.json_import_service import JsonImportService
+from api.services.loan_service import LoanService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
 from api.services.part_type_service import PartTypeService
@@ -271,3 +272,10 @@ def get_item_parts_service(
 def get_part_type_service(db: AsyncSession = Depends(get_db)) -> PartTypeService:
     """Provide a PartTypeService instance."""
     return PartTypeService(db)
+
+
+def get_loan_service(
+    db: AsyncSession = Depends(get_db),
+) -> LoanService:
+    """Provide a LoanService instance."""
+    return LoanService(db)

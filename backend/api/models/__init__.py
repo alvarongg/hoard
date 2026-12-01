@@ -16,6 +16,7 @@ from api.models.collection import (
 from api.models.dashboard import DismissedAlert
 from api.models.fx import FxRate
 from api.models.image import ItemImage
+from api.models.loan import ItemLoan
 from api.models.maintenance import MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
@@ -46,6 +47,7 @@ __all__ = [
     "ItemAccessory",
     "ItemComponent",
     "ItemImage",
+    "ItemLoan",
     "ItemTransaction",
     "MainCategory",
     "MaintenanceSchedule",

@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date
 from typing import TYPE_CHECKING
 
-from sqlalchemy import Boolean, Date, ForeignKey, String, Text
+from sqlalchemy import Boolean, Date, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
@@ -31,6 +31,7 @@ class MaintenanceSchedule(UUIDMixin, TimestampMixin, Base):
     maintenance_type: Mapped[str] = mapped_column(String(50), nullable=False)
     due_date: Mapped[date] = mapped_column(Date, nullable=False)
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    interval_days: Mapped[int | None] = mapped_column(Integer, nullable=True)
     is_done: Mapped[bool] = mapped_column(Boolean, default=False)
     done_date: Mapped[date | None] = mapped_column(Date, nullable=True)
     done_notes: Mapped[str | None] = mapped_column(Text, nullable=True)
