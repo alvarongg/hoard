@@ -26,6 +26,9 @@ export interface WishlistItem {
   /** Remote original of a mirrored cover, tried when the local copy fails. */
   catalogCoverFallbackUrl?: string | null;
   origin?: ItemOrigin | null;
+  /** Catalog holding the item (for links) and pictures still to classify. */
+  catalogId?: string | null;
+  pendingImages?: number;
   collectionId: string;
   /** Every collection this single entry is sought for (primary first). */
   collectionIds?: string[];

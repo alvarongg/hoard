@@ -11,6 +11,7 @@ from api.schemas._loaded import loaded_attr
 from api.schemas._types import StrUUID
 from api.schemas.collection_item import CollectionItemCreate
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
+from core.image_roles import count_unassigned
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -270,6 +271,10 @@ class WishlistItemResponse(WishlistItemBase):
     ownership: WishlistOwnership | None = Field(
         None, description="Ownership of this item / other editions"
     )
+    pending_images: int = Field(
+        0, description="Pictures of the catalog item still waiting to be classified"
+    )
+    catalog_id: StrUUID | None = Field(None, description="Catalog that holds the item")
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
@@ -282,7 +287,7 @@ class WishlistItemResponse(WishlistItemBase):
         if isinstance(data, dict):
             return data
         catalog_item = loaded_attr(data, "catalog_item")
-        derived = ("catalog_title", *DISPLAY_FIELDS)
+        derived = ("catalog_title", *DISPLAY_FIELDS, "pending_images", "catalog_id")
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
@@ -292,6 +297,8 @@ class WishlistItemResponse(WishlistItemBase):
         fields["collections"] = list(getattr(data, "collections", None) or [])
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         fields.update(catalog_display_fields(data, catalog_item))
+        fields["catalog_id"] = getattr(catalog_item, "catalog_id", None)
+        fields["pending_images"] = count_unassigned(getattr(catalog_item, "images", None))
         return fields
 
 

@@ -57,6 +57,10 @@ class TestCoverCandidates:
     def test_cover_candidates_without_cover_uses_box_front(self) -> None:
         assert cover_candidates(None, [{"url": BOX, "type": "box_front"}]) == [BOX]
 
+    def test_cover_candidates_with_unassigned_image_never_uses_it_as_cover(self) -> None:
+        images = [{"url": BOX, "type": "unassigned"}]
+        assert cover_candidates(None, images) == []
+
     def test_cover_candidates_with_nothing_returns_empty(self) -> None:
         assert cover_candidates(None, None) == []
 

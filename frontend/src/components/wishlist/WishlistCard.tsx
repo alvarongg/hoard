@@ -63,6 +63,11 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
           <div className="mt-2 flex flex-wrap gap-2">
             <PriorityBadge priority={item.priority} />
             <UrgencyBadge urgency={item.urgency} />
+            {(item.pendingImages ?? 0) > 0 && item.catalogId && (
+              <Link to={`/catalogs/${item.catalogId}/items/${item.catalogItemId}`}>
+                <Badge label={t("wishlist.pendingImages", { count: item.pendingImages })} tone="warning" />
+              </Link>
+            )}
             {!item.isActive && (
               <Badge label={t("wishlist.inactive")} tone="neutral" />
             )}

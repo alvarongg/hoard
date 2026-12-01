@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { splitImages } from "../../lib/catalogImages";
 import type { CatalogImage } from "../../types/catalogSearch";
 import { ItemCover } from "../ui/ItemCover";
 import { ExternalAnchor } from "./SourcesList";
@@ -12,8 +13,9 @@ interface PhotoGalleryProps {
 }
 
 /** Read-only gallery: big photo + typed thumbnails. Local (offline) copy first. */
-export function PhotoGallery({ images, coverUrl, coverLocalUrl, title }: PhotoGalleryProps) {
+export function PhotoGallery({ images: allImages, coverUrl, coverLocalUrl, title }: PhotoGalleryProps) {
   const { t } = useTranslation();
+  const images = splitImages(allImages).classified;
   const [index, setIndex] = useState(0);
   const current = images[index];
   const src = current ? (current.localUrl ?? current.url) : (coverLocalUrl ?? coverUrl);

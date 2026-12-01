@@ -23,6 +23,7 @@ from api.services.collection_catalog_service import CollectionCatalogService
 from api.services.collection_item_service import CollectionItemService
 from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
+from api.services.contributed_image_service import ContributedImageService
 from api.services.csv_import_service import CsvImportService
 from api.services.currency_adapter import CurrencyConverter
 from api.services.export_service import ExportService
@@ -358,3 +359,13 @@ def get_insurance_report_service(
 ) -> InsuranceReportService:
     """Provide an InsuranceReportService instance."""
     return InsuranceReportService(db, settings.UPLOAD_DIR, converter)
+
+
+def get_contributed_image_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> ContributedImageService:
+    """Provide the service that stores pictures uploaded by the extension."""
+    return ContributedImageService(
+        db, settings.UPLOAD_DIR, settings.EXTENSION_IMAGE_MAX_MB * 1024 * 1024
+    )

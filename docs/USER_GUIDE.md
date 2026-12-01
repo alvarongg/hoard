@@ -369,3 +369,18 @@ Cuando una misma edición (mismo título, plataforma, revisión y edición limit
 - **Filtros:** si filtrás por región (por ejemplo JP), el grupo aparece representado por su variante JP. Los conteos de las facetas cuentan grupos.
 - **Ajustes › General › Variantes en la búsqueda:** activar o desactivar la agrupación (activa por defecto) y elegir región e idioma preferidos para la variante que representa cada grupo. Se guardan en este navegador.
 - **Datos:** la clave de agrupación (`variant_key`) se calcula al importar o editar un ítem y se rellena sola al arrancar para los ítems existentes. Ese relleno corre **en segundo plano** (el servidor atiende mientras tanto; en Postgres con ~79.000 ítems tarda alrededor de un minuto): hasta que termina, los ítems sin clave aparecen sin agrupar, como en la búsqueda plana.
+
+## Llevar imágenes de una web al catálogo de un ítem (extensión)
+
+La extensión del navegador (v0.3.0) puede capturar imágenes de cualquier web y subirlas al catálogo de un ítem de **tu wishlist**. Llegan **sin clasificar**: después elegís a qué parte corresponde cada una.
+
+1. **Capturar**: en la página, popup de la extensión → **Capturar imagen**, o clic derecho sobre una imagen → **Enviar a HOARD…** (esa imagen queda preseleccionada).
+2. **Elegir el ítem**: buscador de la wishlist con filtro por colección. Se muestran los ítems con cuántas imágenes tienen pendientes.
+3. **Elegir imágenes**: el panel lista las imágenes detectadas (`<img>` con `srcset` y lazy-load, `background-image`, `og:image`, JSON-LD y enlaces directos a la imagen grande), las más grandes primero y con vista previa. Se pueden marcar varias; también con el modo **Elegir haciendo clic en la página**. Se usa siempre la mayor resolución disponible.
+4. **Enviar**: la extensión descarga la imagen desde tu navegador (con tus cookies) y sube los bytes a HOARD. El servidor no descarga la URL. Se guarda la URL de origen y la página como atribución. Una imagen repetida (mismo contenido) se rechaza como duplicada.
+
+Límites: JPEG, PNG, WebP, GIF o BMP reales (se valida el contenido, no la extensión), lado mínimo 48 px, máximo 16000 px, tamaño por archivo según `EXTENSION_IMAGE_MAX_MB` (15 por defecto). La imagen va al ítem exacto (la variante regional elegida), no al grupo.
+
+En la app: en la ficha del ítem de catálogo aparece **Imágenes sin clasificar** con un contador. Un administrador elige la parte (frente/dorso de caja, cartucho, disco, manual, inserto, etc.), puede reordenar, eliminar o usar una como **portada**. Las imágenes sin clasificar nunca se usan de portada. La wishlist y los resultados del catálogo muestran un aviso cuando un ítem tiene imágenes pendientes.
+
+**Permisos de la extensión (reinstalar):** la v0.3.0 agrega el permiso `contextMenus` (menú clic derecho). Chrome puede pedir aceptar el cambio de permisos: recargá la extensión en `chrome://extensions`. La primera captura pide además el permiso opcional de sitios (`http(s)://*/*`) para leer imágenes de CDNs; sin él solo se usa la descarga desde la propia página, que falla con imágenes protegidas por CORS.

@@ -30,6 +30,7 @@ from api.models.catalog import Catalog, CatalogItem
 from api.models.catalog_image import STATUS_DONE, STATUS_PENDING, CatalogImage
 from api.models.category import SubCategory
 from api.services.catalog_image_service import is_local_url, local_url_for, url_hash
+from core.image_roles import UNASSIGNED_TYPE
 
 logger = logging.getLogger(__name__)
 
@@ -48,7 +49,10 @@ class ResolvedCover:
 
 def cover_candidates(cover: str | None, images: Iterable | None) -> list[str]:
     """Candidate URLs in display order: cover, box_front images, other images."""
-    entries = [i for i in (images or []) if isinstance(i, dict) and i.get("url")]
+    entries = [
+        i for i in (images or [])
+        if isinstance(i, dict) and i.get("url") and i.get("type") != UNASSIGNED_TYPE
+    ]
     box = [i["url"] for i in entries if i.get("type") == BOX_FRONT]
     rest = [i["url"] for i in entries if i.get("type") != BOX_FRONT]
     ordered = ([cover] if cover else []) + box + rest

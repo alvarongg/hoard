@@ -25,6 +25,7 @@ from api.services.search_fuzzy import (
 )
 from core.dialect import Dialect, current_dialect
 from core.exceptions import NotFoundError
+from core.image_roles import UNASSIGNED_TYPE, count_unassigned
 from core.text_search import correct_tokens, escape_like, highlight_ranges, tokenize
 
 MAX_FACET_VALUES = 200
@@ -457,7 +458,9 @@ class CatalogSearchService:
 
     @staticmethod
     def _card(r) -> dict:
-        images = [i for i in (r.images or []) if isinstance(i, dict) and i.get("url")]
+        all_images = [i for i in (r.images or []) if isinstance(i, dict) and i.get("url")]
+        # Pictures still waiting to be classified are never shown as the card cover.
+        images = [i for i in all_images if i.get("type") != UNASSIGNED_TYPE]
         cover = (images[0]["url"] if images else None) or r.cover_image_url
         return {
             "id": r.id,
@@ -476,6 +479,7 @@ class CatalogSearchService:
             "cover_url": cover,
             "cover_local_url": None,
             "image_count": len(images) or (1 if r.cover_image_url else 0),
+            "pending_images": count_unassigned(all_images),
             "related_items_group": r.related_items_group,
             "variant_key": getattr(r, "variant_key", None),
             "variant_count": 1,

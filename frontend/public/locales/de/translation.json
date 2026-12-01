@@ -462,7 +462,9 @@
       "label": "Zielsammlungen"
     },
     "priorityBadge": "Priorität: {{value}}",
-    "urgencyBadge": "Dringlichkeit: {{value}}"
+    "urgencyBadge": "Dringlichkeit: {{value}}",
+    "pendingImages_one": "{{count}} Bild zuzuordnen",
+    "pendingImages_other": "{{count}} Bilder zuzuordnen"
   },
   "errors": {
     "generic": "Etwas ist schiefgelaufen",
@@ -1183,7 +1185,9 @@
       "screenshot": "Screenshot",
       "console": "Konsole",
       "photo": "Foto",
-      "other": "Sonstiges"
+      "other": "Sonstiges",
+      "insert": "Beileger",
+      "unassigned": "Nicht zugeordnet"
     },
     "breadcrumb": "Brotkrümelnavigation",
     "backToResults": "Zurück zu den Ergebnissen",
@@ -1315,6 +1319,23 @@
         "coverImageUrl": "Cover",
         "pricechartingUrl": "PriceCharting"
       }
+    },
+    "unassigned": {
+      "title": "Nicht zugeordnete Bilder",
+      "hint": "Mit der Browser-Erweiterung aus dem Web geholte Bilder. Wähle, welchen Teil jedes Bild zeigt.",
+      "badge_one": "{{count}} offen",
+      "badge_other": "{{count}} offen",
+      "assign": "Welcher Teil ist es?",
+      "choose": "Teil wählen…",
+      "makeCover": "Als Titelbild verwenden",
+      "moveUp": "Nach oben",
+      "moveDown": "Nach unten",
+      "remove": "Löschen",
+      "saved": "Änderungen gespeichert",
+      "error": "Die Änderung konnte nicht gespeichert werden",
+      "readOnly": "Ein Administrator muss diese Bilder zuordnen.",
+      "pageSource": "Webseite",
+      "imageSource": "Originalbild"
     }
   },
   "parts": {

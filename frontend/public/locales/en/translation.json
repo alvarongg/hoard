@@ -462,7 +462,9 @@
       "label": "Target collections"
     },
     "priorityBadge": "Priority: {{value}}",
-    "urgencyBadge": "Urgency: {{value}}"
+    "urgencyBadge": "Urgency: {{value}}",
+    "pendingImages_one": "{{count}} image to classify",
+    "pendingImages_other": "{{count}} images to classify"
   },
   "errors": {
     "generic": "Something went wrong",
@@ -1183,7 +1185,9 @@
       "screenshot": "Screenshot",
       "console": "Console",
       "photo": "Photo",
-      "other": "Other"
+      "other": "Other",
+      "insert": "Insert",
+      "unassigned": "Unclassified"
     },
     "breadcrumb": "Breadcrumb",
     "backToResults": "Back to results",
@@ -1315,6 +1319,23 @@
         "coverImageUrl": "Cover",
         "pricechartingUrl": "PriceCharting"
       }
+    },
+    "unassigned": {
+      "title": "Unclassified images",
+      "hint": "Pictures brought from the web with the browser extension. Choose which part each one shows.",
+      "badge_one": "{{count}} pending",
+      "badge_other": "{{count}} pending",
+      "assign": "Which part is it?",
+      "choose": "Choose part…",
+      "makeCover": "Use as cover",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Delete",
+      "saved": "Changes saved",
+      "error": "The change could not be saved",
+      "readOnly": "An administrator must classify these images.",
+      "pageSource": "Web page",
+      "imageSource": "Original image"
     }
   },
   "parts": {

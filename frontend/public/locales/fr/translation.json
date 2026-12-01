@@ -462,7 +462,9 @@
       "label": "Collections cibles"
     },
     "priorityBadge": "Priorité : {{value}}",
-    "urgencyBadge": "Urgence : {{value}}"
+    "urgencyBadge": "Urgence : {{value}}",
+    "pendingImages_one": "{{count}} image à classer",
+    "pendingImages_other": "{{count}} images à classer"
   },
   "errors": {
     "generic": "Quelque chose s'est mal passé",
@@ -1183,7 +1185,9 @@
       "screenshot": "Capture",
       "console": "Console",
       "photo": "Photo",
-      "other": "Autre"
+      "other": "Autre",
+      "insert": "Encart",
+      "unassigned": "Non classée"
     },
     "breadcrumb": "Fil d'Ariane",
     "backToResults": "Retour aux résultats",
@@ -1315,6 +1319,23 @@
         "coverImageUrl": "Jaquette",
         "pricechartingUrl": "PriceCharting"
       }
+    },
+    "unassigned": {
+      "title": "Images non classées",
+      "hint": "Images ramenées du web avec l'extension du navigateur. Choisissez la partie que montre chacune.",
+      "badge_one": "{{count}} en attente",
+      "badge_other": "{{count}} en attente",
+      "assign": "Quelle partie est-ce ?",
+      "choose": "Choisir la partie…",
+      "makeCover": "Utiliser comme couverture",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Supprimer",
+      "saved": "Modifications enregistrées",
+      "error": "La modification n'a pas pu être enregistrée",
+      "readOnly": "Un administrateur doit classer ces images.",
+      "pageSource": "Page web",
+      "imageSource": "Image d'origine"
     }
   },
   "parts": {

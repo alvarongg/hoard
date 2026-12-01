@@ -1,6 +1,7 @@
 // Content script de selección (se inyecta a pedido, no corre en todas las webs).
 // Overlay en Shadow DOM. Modo solo lectura: durante la selección se bloquean
 // los eventos de la página y nunca se hace clic ni se envía nada a la web.
+import { registerCapture } from "./captureEntry";
 import { buildFieldSelector } from "@/shared/selector";
 import { suggestFields, type Suggestions } from "@/shared/suggest";
 import type { FieldName } from "@/types";
@@ -193,6 +194,7 @@ function start(itemTitle: string, field?: FieldName): void {
 
 if (!window.__hoardPriceWatchLoaded) {
   window.__hoardPriceWatchLoaded = true;
+  registerCapture();
   chrome.runtime.onMessage.addListener((msg: { type?: string; title?: string; field?: FieldName }, sender) => {
     if (sender.id === chrome.runtime.id && msg?.type === "startPick") start(msg.title ?? "", msg.field);
   });

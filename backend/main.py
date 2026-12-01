@@ -43,6 +43,7 @@ from api.routes.collector_workflow import (
 )
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
+from api.routes.extension_images import router as extension_images_router
 from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
 from api.routes.gaps import router as gaps_router
@@ -203,6 +204,7 @@ app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
 app.include_router(part_types_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_watches_router, prefix="/api", dependencies=_AUTH)
 app.include_router(extension_router, prefix="/api", dependencies=_AUTH)
+app.include_router(extension_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(lookup_router, prefix="/api", dependencies=_AUTH)
 app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)

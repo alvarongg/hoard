@@ -187,3 +187,22 @@ export interface ReadLogEntry {
   price: string;
   error: string;
 }
+
+/** Ítem de la wishlist que puede recibir una imagen. */
+export interface ImageTarget {
+  id: string;
+  title: string;
+  pending_images: number;
+}
+
+export interface CollectionOption {
+  id: string;
+  name: string;
+}
+
+export interface ImageMeta {
+  /** URL de la imagen en la web de origen (atribución). */
+  originUrl: string;
+  /** Página donde se vio. */
+  pageUrl: string;
+}

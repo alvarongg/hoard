@@ -22,6 +22,7 @@ function makeChrome(store: Record<string, unknown>, opts: { alarm?: chrome.alarm
       onMessageExternal: ev("ext"),
       onInstalled: ev("installed"),
       onStartup: ev("startup"),
+      lastError: undefined,
     },
     storage: {
       local: {
@@ -35,6 +36,7 @@ function makeChrome(store: Record<string, unknown>, opts: { alarm?: chrome.alarm
     },
     alarms,
     action,
+    contextMenus: { create: vi.fn(), onClicked: ev("menu") },
     permissions: { contains: vi.fn(async () => opts.granted ?? true) },
     scripting: {},
     tabs: {},

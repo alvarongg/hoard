@@ -462,7 +462,9 @@
       "label": "Colecciones destino"
     },
     "priorityBadge": "Prioridad: {{value}}",
-    "urgencyBadge": "Urgencia: {{value}}"
+    "urgencyBadge": "Urgencia: {{value}}",
+    "pendingImages_one": "{{count}} imagen por clasificar",
+    "pendingImages_other": "{{count}} imágenes por clasificar"
   },
   "errors": {
     "generic": "Algo salió mal",
@@ -1183,7 +1185,9 @@
       "screenshot": "Captura",
       "console": "Consola",
       "photo": "Foto",
-      "other": "Otro"
+      "other": "Otro",
+      "insert": "Inserto",
+      "unassigned": "Sin clasificar"
     },
     "breadcrumb": "Ruta de navegación",
     "backToResults": "Volver a los resultados",
@@ -1315,6 +1319,23 @@
         "coverImageUrl": "Portada",
         "pricechartingUrl": "PriceCharting"
       }
+    },
+    "unassigned": {
+      "title": "Imágenes sin clasificar",
+      "hint": "Imágenes traídas de la web con la extensión del navegador. Elegí qué parte muestra cada una.",
+      "badge_one": "{{count}} pendiente",
+      "badge_other": "{{count}} pendientes",
+      "assign": "¿Qué parte es?",
+      "choose": "Elegir parte…",
+      "makeCover": "Usar como portada",
+      "moveUp": "Subir",
+      "moveDown": "Bajar",
+      "remove": "Eliminar",
+      "saved": "Cambios guardados",
+      "error": "No se pudo guardar el cambio",
+      "readOnly": "Un administrador tiene que clasificar estas imágenes.",
+      "pageSource": "Página web",
+      "imageSource": "Imagen original"
     }
   },
   "parts": {

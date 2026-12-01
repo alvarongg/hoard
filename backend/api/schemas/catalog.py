@@ -315,6 +315,12 @@ class CatalogImageOut(BaseModel):
     license: str | None = None
     manual: bool = False
     local_url: str | None = None
+    #: Pictures brought from the web by the extension (type ``unassigned`` until classified).
+    origin_url: str | None = None
+    thumb_url: str | None = None
+    width: int | None = None
+    height: int | None = None
+    added_at: str | None = None
 
 
 class CatalogImageIn(BaseModel):
@@ -329,7 +335,7 @@ class CatalogImageIn(BaseModel):
 IMAGE_TYPES = frozenset(
     {
         "box_front", "box_back", "cartridge", "disc", "manual", "title_screen",
-        "screenshot", "console", "photo", "other",
+        "screenshot", "console", "photo", "insert", "other", "unassigned",
     }
 )
 
