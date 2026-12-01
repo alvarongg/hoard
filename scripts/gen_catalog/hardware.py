@@ -45,7 +45,7 @@ CONSOLE_COMPONENTS = [
     {"key": "console", "name_es": "Consola", "name_en": "Console", "role": "primary", "default": True},
     {"key": "box", "name_es": "Caja", "name_en": "Box", "role": "packaging", "default": True},
     {"key": "manual", "name_es": "Manual", "name_en": "Manual", "role": "documentation", "default": True},
-    {"key": "inserts", "name_es": "Insertos", "name_en": "Inserts", "role": "insert", "default": True},
+    {"key": "inserts", "name_es": "Insertos", "name_en": "Inserts", "role": "insert", "default": False},
     {"key": "tray", "name_es": "Bandeja / protector interno", "name_en": "Tray", "role": "packaging", "default": True},
     {"key": "bags", "name_es": "Bolsas", "name_en": "Bags", "role": "packaging", "default": False},
     {"key": "warranty_card", "name_es": "Garantía", "name_en": "Warranty card", "role": "documentation", "default": False},
@@ -59,7 +59,7 @@ ACCESSORY_COMPONENTS = [
     {"key": "accessory", "name_es": "Accesorio", "name_en": "Accessory", "role": "primary", "default": True},
     {"key": "box", "name_es": "Caja", "name_en": "Box", "role": "packaging", "default": True},
     {"key": "manual", "name_es": "Manual", "name_en": "Manual", "role": "documentation", "default": True},
-    {"key": "inserts", "name_es": "Insertos", "name_en": "Inserts", "role": "insert", "default": True},
+    {"key": "inserts", "name_es": "Insertos", "name_en": "Inserts", "role": "insert", "default": False},
 ]
 
 # id -> config. ``articles``: English Wikipedia titles scanned for tables, lists
