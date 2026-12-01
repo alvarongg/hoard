@@ -46,9 +46,9 @@ curl -s -H "Authorization: Bearer $HOARD_TOKEN" http://localhost:8000/api/dashbo
 | `/api/auth` | login, logout, `me`, cambio de contraseña, tokens (`GET/POST /tokens`, `DELETE /tokens/{id}`) | login/logout públicos; el resto sesión/API (`me` también con token `extension`) |
 | `/api/users` | alta, listado, edición y baja de usuarios | **Admin** |
 | `/api/fx` | `latest`, `series`, `convert`, `settings` (GET/PUT), `refresh` | Sesión/API; `PUT /settings` y `POST /refresh` **Admin** |
-| `/api/backups` | listar, crear, descargar, restaurar, borrar y `config` | Sesión/API (**sin restricción de rol**; ver nota) |
+| `/api/backups` | listar, crear, descargar, restaurar, borrar y `config` | Sesión/API, solo admin |
 
-> Los endpoints de backups no exigen rol admin: cualquier usuario autenticado puede crear, descargar, restaurar o borrar backups. La pantalla está en Configuración → Datos.
+> Los endpoints de backups exigen rol admin. La pantalla está en Configuración → Datos.
 
 ### Catálogos
 

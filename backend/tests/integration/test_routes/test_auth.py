@@ -169,3 +169,9 @@ async def test_api_scope_token_has_full_access(client: AsyncClient) -> None:
     client.cookies.clear()
     r = await client.get("/api/collections", headers={"Authorization": f"Bearer {plain}"})
     assert r.status_code == 200
+
+
+async def test_backups_are_admin_only(client: AsyncClient) -> None:
+    await _login(client, "bob", "bobpass12")
+    assert (await client.get("/api/backups")).status_code == 403
+    assert (await client.post("/api/backups")).status_code == 403

@@ -9,7 +9,7 @@ from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
-from api.auth import get_current_user
+from api.auth import get_current_user, require_admin
 from api.routes.accessories import router as accessories_router
 from api.routes.auth import public_router as auth_public_router
 from api.routes.auth import router as auth_router
@@ -202,7 +202,9 @@ app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_library_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_import_router, prefix="/api", dependencies=_AUTH)
-app.include_router(backups_router, prefix="/api", dependencies=_AUTH)
+app.include_router(
+    backups_router, prefix="/api", dependencies=[Depends(get_current_user), Depends(require_admin)]
+)
 app.include_router(cw_collections_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_catalog_items_router, prefix="/api", dependencies=_AUTH)
 app.include_router(cw_suppliers_router, prefix="/api", dependencies=_AUTH)
