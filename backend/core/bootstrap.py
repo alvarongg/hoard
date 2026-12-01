@@ -102,6 +102,14 @@ BACKFILLS: tuple[str, ...] = (
     "WHERE m.collection_id = ci.collection_id AND m.collection_item_id = ci.id)",
 )
 
+#: Every wishlist entry is linked to its primary collection (N:M link table).
+WISHLIST_LINK_BACKFILL = (
+    "INSERT INTO wishlist_item_collections (wishlist_item_id, collection_id) "
+    "SELECT w.id, w.collection_id FROM wishlist_items w "
+    "WHERE NOT EXISTS (SELECT 1 FROM wishlist_item_collections l "
+    "WHERE l.wishlist_item_id = w.id AND l.collection_id = w.collection_id)"
+)
+
 #: Indexes that back the faceted catalog search (PostgreSQL only; ``IF NOT EXISTS``).
 PG_INDEXES: tuple[str, ...] = (
     "CREATE INDEX IF NOT EXISTS ix_catalogs_kind ON catalogs (kind)",
@@ -161,6 +169,8 @@ def _add_missing_columns(sync_conn: Connection) -> None:
     if insp.has_table("collection_items") and insp.has_table("collection_item_memberships"):
         for stmt in BACKFILLS:
             sync_conn.execute(text(stmt), {"f": False} if ":f" in stmt else {})
+    if insp.has_table("wishlist_items") and insp.has_table("wishlist_item_collections"):
+        sync_conn.execute(text(WISHLIST_LINK_BACKFILL))
 
 
 async def ensure_schema(engine: AsyncEngine) -> None:

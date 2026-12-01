@@ -30,7 +30,7 @@ from api.models.standard_component import StandardComponent
 from api.models.supplier import Supplier
 from api.models.transaction import ItemTransaction
 from api.models.user import ApiToken, User
-from api.models.wishlist import WishlistItem, WishlistSighting
+from api.models.wishlist import WishlistItem, WishlistItemCollection, WishlistSighting
 
 __all__ = [
     "AuditEntry",
@@ -74,6 +74,7 @@ __all__ = [
     "TimestampMixin",
     "UUIDMixin",
     "WishlistItem",
+    "WishlistItemCollection",
     "WishlistSighting",
 ]
 

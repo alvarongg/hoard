@@ -114,6 +114,10 @@ class WishlistItemCreate(WishlistItemBase):
         ...,
         description="UUID of the catalog item being wished for",
     )
+    collection_ids: list[StrUUID] | None = Field(
+        None,
+        description="Extra collections this entry is sought for (registered once)",
+    )
 
 
 class WishlistItemUpdate(BaseModel):
@@ -188,6 +192,10 @@ class WishlistItemUpdate(BaseModel):
         None,
         description="Whether this item is actively being sought",
     )
+    collection_ids: list[StrUUID] | None = Field(
+        None,
+        description="Replace the collections this entry is sought for (min. one)",
+    )
 
     @field_validator("urgency")
     @classmethod
@@ -218,6 +226,13 @@ class WishlistOwnership(BaseModel):
     edition_catalog_item_id: str | None = None
 
 
+class WishlistCollectionRef(BaseModel):
+    """A destination collection of a wishlist entry (chip)."""
+
+    id: StrUUID
+    name: str
+
+
 class WishlistAcquireExisting(BaseModel):
     """Add an already-owned copy to the wishlist's collection."""
 
@@ -234,6 +249,12 @@ class WishlistItemResponse(WishlistItemBase):
     acquired_date: date | None = Field(None, description="Date the item was acquired")
     acquired_collection_item_id: StrUUID | None = Field(
         None, description="UUID of the resulting collection item"
+    )
+    collection_ids: list[StrUUID] = Field(
+        default_factory=list, description="Every collection this entry is sought for"
+    )
+    collections: list[WishlistCollectionRef] = Field(
+        default_factory=list, description="Destination collections (id + name)"
     )
     catalog_title: str | None = Field(None, description="Title of the catalog item")
     catalog_cover_image_url: str | None = Field(
@@ -260,6 +281,8 @@ class WishlistItemResponse(WishlistItemBase):
             for c in cls.model_fields
             if c not in derived and hasattr(data, c)
         }
+        fields["collection_ids"] = list(getattr(data, "collection_ids", None) or [])
+        fields["collections"] = list(getattr(data, "collections", None) or [])
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
         return fields
@@ -319,6 +342,10 @@ class WishlistAcquireAndAdd(BaseModel):
 
     collection_item: CollectionItemCreate = Field(
         ..., description="Collection-item data to create"
+    )
+    collection_id: StrUUID | None = Field(
+        None,
+        description="Destination collection (one of the entry's); defaults to the primary",
     )
     remove_from_wishlist: bool = Field(
         False,

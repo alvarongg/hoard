@@ -7,6 +7,7 @@ import { Badge } from "../ui/Badge";
 import { PriorityBadge } from "./PriorityBadge";
 import { UrgencyBadge } from "./UrgencyBadge";
 import { OwnershipNotice } from "./OwnershipNotice";
+import { WishlistCollectionChips } from "./WishlistCollectionChips";
 
 interface WishlistCardProps {
   item: WishlistItem;
@@ -64,6 +65,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
           </div>
         </div>
       </div>
+
+      <WishlistCollectionChips collections={item.collections} />
 
       <OwnershipNotice item={item} onAddCopy={onAddOwnedCopy} busy={busy} />
 
