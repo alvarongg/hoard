@@ -22,6 +22,7 @@ from api.routes.catalogs import catalog_items_router
 from api.routes.catalogs import router as catalogs_router
 from api.routes.categories import router as categories_router
 from api.routes.categories import subcategories_router
+from api.routes.collection_search import router as collection_search_router
 from api.routes.collections import items_router as collection_items_router
 from api.routes.collections import router as collections_router
 from api.routes.collector_workflow import (
@@ -39,6 +40,7 @@ from api.routes.collector_workflow import (
 from api.routes.collector_workflow import (
     suppliers_router as cw_suppliers_router,
 )
+from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
 from api.routes.fx import router as fx_router
 from api.routes.images import images_router, item_images_router
@@ -193,6 +195,8 @@ app.include_router(search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_history_router, prefix="/api", dependencies=_AUTH)
 app.include_router(transactions_router, prefix="/api", dependencies=_AUTH)
 app.include_router(stats_router, prefix="/api", dependencies=_AUTH)
+app.include_router(dashboard_router, prefix="/api", dependencies=_AUTH)
+app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)

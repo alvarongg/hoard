@@ -53,7 +53,8 @@
     "import": "Import",
     "backups": "Backups",
     "settings": "Settings",
-    "pending": "Pending"
+    "pending": "Pending",
+    "myItems": "My items"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -1354,5 +1355,167 @@
     "rename": "Rename",
     "renameOf": "Rename {{part}}",
     "deleteOf": "Delete {{part}}"
+  },
+  "dashboard": {
+    "seeAll": "See all",
+    "fullPage": "Dashboard detail",
+    "summary": {
+      "title": "Summary",
+      "items": "Items owned",
+      "collections": "Collections",
+      "paid": "Paid",
+      "value": "Estimated value",
+      "gain": "Unrealized gain",
+      "paidUnknown": "{{count}} without purchase price",
+      "sources": "Value: {{pc}} PriceCharting, {{obs}} observed, {{paid}} = amount paid",
+      "goals": "Goal progress",
+      "noGoal": "{{count}} items",
+      "completion": "Progress of {{name}}"
+    },
+    "wishlist": {
+      "title": "Wishlist",
+      "count": "Wanted",
+      "budget": "Budget",
+      "underTarget": "Under target",
+      "offers": "Offers under your max price",
+      "noOffers": "No offer under target right now.",
+      "closest": "Closest to target",
+      "recent": "Recently added",
+      "otherEdition": "You own another edition",
+      "stock": "in stock",
+      "noStock": "out of stock",
+      "target": "max {{value}}"
+    },
+    "scans": {
+      "title": "Latest scans",
+      "errors": "Failed readings",
+      "attention": "Needs attention",
+      "error": "Error",
+      "empty": "No extension readings yet.",
+      "backInStock": "back in stock",
+      "outOfStock": "went out of stock",
+      "next": "Next check: {{title}}, {{when}}",
+      "noNext": "No checks scheduled."
+    },
+    "movers": {
+      "title": "Price movements",
+      "period": "Period",
+      "days": "{{count}} days",
+      "wishlist": "Wishlist",
+      "owned": "My collection (value)",
+      "drops": "Biggest drops",
+      "rises": "Biggest rises",
+      "none": "No movement in this period.",
+      "spark": "From {{from}} to {{to}}"
+    },
+    "alerts": {
+      "title": "Alerts",
+      "empty": "No pending alerts.",
+      "restore": "Restore dismissed",
+      "dismiss": "Dismiss",
+      "dismissOne": "Dismiss alert for {{title}}",
+      "underTarget": "{{title}}: {{price}} at {{shop}} (target {{target}})",
+      "backInStock": "{{title}} is back in stock at {{shop}}",
+      "newLow": "{{title}}: new low {{price}} at {{shop}}",
+      "failing": "{{title}}: {{shop}} failed {{count}} times in a row",
+      "kind": {
+        "under_target": "Under target",
+        "back_in_stock": "Back in stock",
+        "new_low": "New low",
+        "watch_failing": "Watch failing"
+      }
+    },
+    "activity": {
+      "title": "Recent activity",
+      "empty": "No activity yet.",
+      "kind": {
+        "added": "Added",
+        "updated": "Updated",
+        "wishlist_acquired": "Acquired"
+      }
+    },
+    "valueChart": {
+      "title": "Collection value over time",
+      "summary": "Paid {{paid}}, estimated value {{value}}",
+      "paid": "Cumulative paid",
+      "value": "Estimated value",
+      "date": "Date",
+      "currency": "Currency",
+      "empty": "No items to chart yet."
+    },
+    "quality": {
+      "title": "Data quality",
+      "noPhoto": "Items without photo",
+      "edited": "Edited catalog items",
+      "unverified": "Unverified hardware rows"
+    }
+  },
+  "mySearch": {
+    "title": "Search my collection",
+    "header": "Search my items",
+    "headerPlaceholder": "Search my items…",
+    "filters": "Filters",
+    "clear": "Clear ({{count}})",
+    "goals": "Status",
+    "photos": "Photos",
+    "any": "Any",
+    "withPhotos": "With photos",
+    "withoutPhotos": "Without photos",
+    "facet": {
+      "collection": "Collection",
+      "kind": "Type",
+      "platform": "Platform",
+      "region": "Region",
+      "condition": "Condition",
+      "parts": "Parts",
+      "authenticity": "Authenticity",
+      "source": "Purchase source"
+    },
+    "ranges": "Ranges",
+    "yearMin": "Year from",
+    "yearMax": "Year to",
+    "paidMin": "Paid from (USD)",
+    "paidMax": "Paid to (USD)",
+    "valueMin": "Value from (USD)",
+    "valueMax": "Value to (USD)",
+    "acquiredFrom": "Acquired from",
+    "acquiredTo": "Acquired to",
+    "results": "Results",
+    "query": "Text",
+    "placeholder": "Title, edition, notes or tags",
+    "sort": "Sort by",
+    "sorts": {
+      "recent": "Recently added",
+      "title": "Title",
+      "value": "Value",
+      "paid": "Paid",
+      "change": "Change %",
+      "acquired": "Acquired date"
+    },
+    "view": "View",
+    "views": {
+      "grid": "Grid",
+      "list": "List"
+    },
+    "count": "{{count}} results",
+    "empty": "No matching items.",
+    "emptyHint": "Try removing a filter.",
+    "pagination": "Pagination",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{page}} of {{pages}}",
+    "paid": "Paid",
+    "value": "Value",
+    "valueSource": {
+      "pricecharting": "PriceCharting",
+      "observed": "observed",
+      "paid": "= paid"
+    },
+    "acquired": "Acquired",
+    "addTo": "Add to another collection…",
+    "addToLabel": "Target collection for {{title}}",
+    "addConfirm": "Add {{title}} to the chosen collection",
+    "add": "Add",
+    "inCollection": "Search and filter in this collection"
   }
 }

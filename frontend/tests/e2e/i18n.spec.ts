@@ -47,8 +47,8 @@ test.describe('i18n Language Switching', () => {
     await switchLanguage(page, 'EN');
 
     await expect(page.getByRole('heading', { name: /welcome to h\.o\.a\.r\.d\./i })).toBeVisible();
-    await expect(page.getByText(/total collections/i)).toBeVisible();
-    await expect(page.getByText(/total catalogs/i)).toBeVisible();
+    await expect(page.getByTestId('widget-summary').getByRole('heading', { name: 'Summary' })).toBeVisible();
+    await expect(page.getByTestId('widget-wishlist').getByRole('heading', { name: 'Wishlist' })).toBeVisible();
   });
 
   test('switching to ES shows Spanish home page content', async ({ page }) => {
@@ -56,8 +56,8 @@ test.describe('i18n Language Switching', () => {
     await switchLanguage(page, 'ES');
 
     await expect(page.getByRole('heading', { name: /bienvenido a h\.o\.a\.r\.d\./i })).toBeVisible();
-    await expect(page.getByText(/total de colecciones/i)).toBeVisible();
-    await expect(page.getByText(/total de catálogos/i)).toBeVisible();
+    await expect(page.getByTestId('widget-summary').getByRole('heading', { name: 'Resumen' })).toBeVisible();
+    await expect(page.getByTestId('widget-wishlist').getByRole('heading', { name: 'Lista de deseos' })).toBeVisible();
   });
 
   test('language choice persists across pages', async ({ page }) => {

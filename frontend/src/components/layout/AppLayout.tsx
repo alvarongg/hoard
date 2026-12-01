@@ -1,6 +1,7 @@
 import { Outlet, NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Navigation } from "./Navigation";
+import { HeaderSearch } from "./HeaderSearch";
 import { SkipLink } from "../ui/SkipLink";
 import { OfflineBanner } from "../offline/OfflineBanner";
 import { SyncStatusPanel } from "../offline/SyncStatusPanel";
@@ -27,6 +28,7 @@ export function AppLayout() {
               <Navigation />
             </div>
             <div className="flex items-center gap-4">
+              <HeaderSearch />
               <SyncStatusPanel />
               {user && (
                 <div className="flex items-center gap-2 text-sm">

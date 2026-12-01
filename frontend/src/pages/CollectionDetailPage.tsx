@@ -6,6 +6,7 @@ import { useCollectionItems } from "../hooks/useCollectionItems";
 import { useCollectionCatalogItems } from "../hooks/useCollectionCatalogItems";
 import { ItemList } from "../components/items/ItemList";
 import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
+import { MyItemsSearch } from "../components/search/MyItemsSearch";
 import { AddItemDialog } from "../components/items/AddItemDialog";
 import { CollectionItemEditForm } from "../components/items/CollectionItemEditForm";
 import { TransactionList } from "../components/transactions/TransactionList";
@@ -27,6 +28,7 @@ export function CollectionDetailPage() {
   const items = useCollectionItems(id ?? "", filters);
   const { items: catalogItemsList } = useCollectionCatalogItems(id);
   const [showAddItemModal, setShowAddItemModal] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
   const [editItemId, setEditItemId] = useState<string | null>(null);
 
@@ -88,6 +90,20 @@ export function CollectionDetailPage() {
       <section aria-label={t("collector.collectionCatalogs.title")} className="mt-6">
         <CollectionCatalogsSection collectionId={id!} />
       </section>
+
+      <details
+        className="mt-6 rounded-lg border border-border p-3"
+        onToggle={(e) => setSearchOpen(e.currentTarget.open)}
+      >
+        <summary className="cursor-pointer text-base font-semibold">
+          {t("mySearch.inCollection")}
+        </summary>
+        {searchOpen && (
+          <div className="mt-4">
+            <MyItemsSearch collectionId={id} />
+          </div>
+        )}
+      </details>
 
       <section aria-label={t("collections.items")} className="mt-6">
         <h2 className="text-lg font-semibold text-gray-900">
