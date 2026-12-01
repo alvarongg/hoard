@@ -1517,5 +1517,22 @@
     "addConfirm": "Adicionar {{title}} à coleção escolhida",
     "add": "Adicionar",
     "inCollection": "Buscar e filtrar nesta coleção"
+  },
+  "wipe": {
+    "title": "Apagar toda a coleção",
+    "description": "Exclui todas as suas coleções, exemplares, partes, fotos, wishlist e monitoramentos de preço. Catálogos, usuários, fornecedores e configurações são mantidos. Antes é feito um backup do banco.",
+    "start": "Apagar toda a coleção…",
+    "willDelete": "Serão apagadas {{collections}} coleções, {{items}} exemplares, {{wishlist}} itens da wishlist e {{photos}} fotos.",
+    "kept": "Catálogos, usuários, fornecedores e configurações não são alterados.",
+    "typePhrase": "Digite \"{{phrase}}\" para confirmar",
+    "solveSum": "Quanto é {{a}} + {{b}}?",
+    "next": "Continuar",
+    "finalTitle": "Última confirmação",
+    "areYouSure": "Tem certeza? {{items}} exemplares e tudo o que estiver ligado a eles serão apagados.",
+    "backupNote": "Primeiro é criado um backup em Configuração › Dados › Backups; se não for possível, nada é apagado.",
+    "noKeep": "Não, manter",
+    "yesDelete": "Sim, apagar tudo",
+    "deleting": "Apagando…",
+    "done": "Pronto: {{items}} exemplares e {{collections}} coleções apagados. Backup: {{backup}}"
   }
 }

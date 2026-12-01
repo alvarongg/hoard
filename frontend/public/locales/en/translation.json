@@ -1517,5 +1517,22 @@
     "addConfirm": "Add {{title}} to the chosen collection",
     "add": "Add",
     "inCollection": "Search and filter in this collection"
+  },
+  "wipe": {
+    "title": "Delete the whole collection",
+    "description": "Deletes all your collections, copies, parts, photos, wishlist and price watches. Catalogs, users, suppliers and settings are kept. A database backup is made first.",
+    "start": "Delete the whole collection…",
+    "willDelete": "This will delete {{collections}} collections, {{items}} copies, {{wishlist}} wishlist items and {{photos}} photos.",
+    "kept": "Catalogs, users, suppliers and settings are not touched.",
+    "typePhrase": "Type \"{{phrase}}\" to confirm",
+    "solveSum": "What is {{a}} + {{b}}?",
+    "next": "Continue",
+    "finalTitle": "Final confirmation",
+    "areYouSure": "Are you sure? {{items}} copies and everything linked to them will be deleted.",
+    "backupNote": "A backup is created first in Settings › Data › Backups; if it cannot be created, nothing is deleted.",
+    "noKeep": "No, keep it",
+    "yesDelete": "Yes, delete everything",
+    "deleting": "Deleting…",
+    "done": "Done: {{items}} copies and {{collections}} collections deleted. Backup: {{backup}}"
   }
 }

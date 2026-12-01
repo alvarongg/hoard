@@ -1517,5 +1517,22 @@
     "addConfirm": "Agregar {{title}} a la colección elegida",
     "add": "Agregar",
     "inCollection": "Buscar y filtrar en esta colección"
+  },
+  "wipe": {
+    "title": "Borrar toda la colección",
+    "description": "Elimina todas tus colecciones, ejemplares, partes, fotos, wishlist y vigilancias de precio. Los catálogos, usuarios, proveedores y la configuración se conservan. Antes se hace un backup de la base.",
+    "start": "Borrar toda la colección…",
+    "willDelete": "Se van a borrar {{collections}} colecciones, {{items}} ejemplares, {{wishlist}} ítems de wishlist y {{photos}} fotos.",
+    "kept": "Los catálogos, usuarios, proveedores y la configuración no se tocan.",
+    "typePhrase": "Escribí \"{{phrase}}\" para confirmar",
+    "solveSum": "¿Cuánto es {{a}} + {{b}}?",
+    "next": "Continuar",
+    "finalTitle": "Última confirmación",
+    "areYouSure": "¿Seguro? Se van a borrar {{items}} ejemplares y todo lo asociado.",
+    "backupNote": "Primero se crea un backup en Configuración › Datos › Copias; si no se puede crear, no se borra nada.",
+    "noKeep": "No, conservar",
+    "yesDelete": "Sí, borrar todo",
+    "deleting": "Borrando…",
+    "done": "Listo: se borraron {{items}} ejemplares y {{collections}} colecciones. Backup: {{backup}}"
   }
 }

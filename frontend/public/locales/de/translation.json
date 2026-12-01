@@ -1517,5 +1517,22 @@
     "addConfirm": "{{title}} zur gewählten Sammlung hinzufügen",
     "add": "Hinzufügen",
     "inCollection": "In dieser Sammlung suchen und filtern"
+  },
+  "wipe": {
+    "title": "Gesamte Sammlung löschen",
+    "description": "Löscht alle Sammlungen, Exemplare, Teile, Fotos, Wunschliste und Preisbeobachtungen. Kataloge, Benutzer, Lieferanten und Einstellungen bleiben. Vorher wird ein Datenbank-Backup erstellt.",
+    "start": "Gesamte Sammlung löschen…",
+    "willDelete": "Gelöscht werden {{collections}} Sammlungen, {{items}} Exemplare, {{wishlist}} Wunschlisten-Einträge und {{photos}} Fotos.",
+    "kept": "Kataloge, Benutzer, Lieferanten und Einstellungen bleiben unverändert.",
+    "typePhrase": "Gib „{{phrase}}“ zur Bestätigung ein",
+    "solveSum": "Wie viel ist {{a}} + {{b}}?",
+    "next": "Weiter",
+    "finalTitle": "Letzte Bestätigung",
+    "areYouSure": "Bist du sicher? {{items}} Exemplare und alles Zugehörige werden gelöscht.",
+    "backupNote": "Zuerst wird ein Backup unter Einstellungen › Daten › Backups erstellt; schlägt es fehl, wird nichts gelöscht.",
+    "noKeep": "Nein, behalten",
+    "yesDelete": "Ja, alles löschen",
+    "deleting": "Lösche…",
+    "done": "Fertig: {{items}} Exemplare und {{collections}} Sammlungen gelöscht. Backup: {{backup}}"
   }
 }

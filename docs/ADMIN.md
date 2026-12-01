@@ -94,6 +94,13 @@ docker exec hoard_backend python -m tools.unify_categories         # simulacro
 docker exec hoard_backend python -m tools.unify_categories --yes   # aplica
 ```
 
+### Borrar toda la colección (UI)
+
+Configuración › Datos › "Borrar toda la colección" (solo admin): frase + suma + botón,
+backup `pre-wipe` previo obligatorio. API: `POST /api/admin/collection-wipe/challenge` y
+`POST /api/admin/collection-wipe` (`challenge_id`, `answer`, `phrase`). A diferencia de
+`tools/reset_data`, conserva los catálogos.
+
 ## Esquema y migraciones
 
 - **En producción el esquema no lo maneja Alembic**: en cada arranque `core/bootstrap.ensure_schema` ejecuta `create_all` (tablas faltantes), agrega con `ALTER TABLE … ADD COLUMN IF NOT EXISTS` las columnas nuevas (lista `NEW_COLUMNS`), crea los índices (`PG_INDEXES`) y corre los *backfills* idempotentes. Después `ensure_admin` y `ensure_reference_data` (categorías, plataformas, tipos de parte). `entrypoint.sh` además corre `seed.py` (categorías y subcategorías iniciales) y levanta `uvicorn --reload`.

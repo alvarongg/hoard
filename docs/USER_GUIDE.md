@@ -38,7 +38,7 @@ Módulo con siete pestañas (`/settings/<pestaña>`); **Usuarios** solo la ve el
 | **Mi cuenta** | Tu usuario y rol, cierre de sesión y cambio de contraseña. |
 | **Usuarios** (admin) | Alta, rol, activo, restablecer clave, eliminar. |
 | **Catálogos** | **Catálogos oficiales** (cargar desde la biblioteca del proyecto), crear catálogo, importar catálogo, **espejo de fotos** (progreso, iniciar/detener, reintentar fallidas), **biblioteca de tipos de parte** y la **estructura** categoría → subcategoría → catálogo. |
-| **Datos** | Accesos a Importar, Exportar y Backups. |
+| **Datos** | Accesos a Importar, Exportar y Backups. Solo admin: **Borrar toda la colección** (ver abajo). |
 | **Extensión** | Estado de la extensión (vinculada / instalada sin vincular / no detectada), descarga, creación y revocación de claves (`hoard_…`) y vinculación con un click. |
 | **Cotización** | Última cotización de cada tipo de dólar, botón **Actualizar cotizaciones** (admin) y gráfico del último año. |
 
@@ -177,3 +177,17 @@ La aplicación es una PWA instalable (la actualización se ofrece con un aviso, 
 - **Pendientes**: registros creados con datos faltantes (por ejemplo desde las altas rápidas de proveedor o catálogo) que podés completar cuando quieras; se cierran solos al completar todos los campos.
 - **Accesorios**: stock de protectores (cajas, fundas) con alerta de stock bajo y asignación a ítems.
 - **Estadísticas** (`/stats`): totales por colección y categoría, valoración, línea de tiempo y ROI.
+
+## Borrar toda la colección (Configuración › Datos, solo admin)
+
+Elimina todas las colecciones, ejemplares, partes, fotos propias, wishlist, vigilancias de
+precio y alertas. **No** toca catálogos, usuarios, proveedores, stock de accesorios ni la
+configuración. Pide tres confirmaciones, todas verificadas también por el servidor:
+
+1. Escribir la frase `BORRAR MI COLECCION`.
+2. Resolver una suma al azar (vence a los 5 minutos y sirve una sola vez).
+3. Confirmar con el botón "Sí, borrar todo".
+
+Antes de borrar se crea un backup de la base (aparece en Configuración › Datos › Copias,
+con trigger `pre-wipe`). Si el backup no se puede crear, no se borra nada. Para volver
+atrás, restaurá ese backup.
