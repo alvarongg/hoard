@@ -83,6 +83,7 @@ export interface CollectionItem {
   id: string;
   collectionId: string;
   catalogItemId: string;
+  barcode?: string | null;
   condition: ItemCondition;
   isComplete: boolean;
   notes: string | null;
@@ -119,6 +120,8 @@ export interface CollectionItem {
 export interface CollectionItemCreate {
   catalogItemId: string;
   condition: ItemCondition;
+  /** Scanned EAN/UPC/ISBN of this copy (canonicalized by the API). */
+  barcode?: string | null;
   isComplete?: boolean;
   notes?: string;
   purchasePrice?: number;

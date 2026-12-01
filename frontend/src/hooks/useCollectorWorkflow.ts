@@ -1,6 +1,9 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
-import { collectorWorkflowApi } from "../services/collectorWorkflowApi";
+import {
+  collectorWorkflowApi,
+  type QuickAddItemExtra,
+} from "../services/collectorWorkflowApi";
 import type { CollectionItemCreate } from "../types/item";
 import type {
   CatalogQuickAdd,
@@ -83,16 +86,19 @@ export function useQuickAddItem(collectionId: string) {
       catalogId,
       title,
       collectionItem,
+      extra,
     }: {
       catalogId: string;
       title: string;
       collectionItem: CollectionItemCreate;
+      extra?: QuickAddItemExtra;
     }) =>
       collectorWorkflowApi.quickAddItem(
         collectionId,
         catalogId,
         title,
         collectionItem,
+        extra,
       ),
     onSuccess: () => {
       void qc.invalidateQueries({

@@ -11,6 +11,12 @@ import type {
   SupplierQuickAdd,
 } from "../types/collectorWorkflow";
 
+/** Scanner flow: reuse a proposed catalog item and/or store the scanned code. */
+export interface QuickAddItemExtra {
+  catalogItemId?: string;
+  barcode?: string;
+}
+
 export const collectorWorkflowApi = {
   // Ownership -------------------------------------------------------------
   ownership: (catalogItemId: string): Promise<Ownership> =>
@@ -57,12 +63,15 @@ export const collectorWorkflowApi = {
     catalogId: string,
     title: string,
     collectionItem: CollectionItemCreate,
+    extra: QuickAddItemExtra = {},
   ): Promise<CollectionItem> =>
     fetchApi<CollectionItem>(`/collections/${collectionId}/items/quick`, {
       method: "POST",
       body: JSON.stringify({
         catalog_id: catalogId,
         title,
+        catalog_item_id: extra.catalogItemId,
+        barcode: extra.barcode,
         collection_item: toSnakeCase(collectionItem),
       }),
     }),
