@@ -2110,5 +2110,25 @@
       "acquired": "Aquisição",
       "recent": "Adicionados recentemente"
     }
+  },
+  "pricechartingUrl": {
+    "title": "Página do PriceCharting",
+    "field": "URL do PriceCharting",
+    "save": "Salvar URL",
+    "reset": "Restaurar",
+    "open": "Abrir no PriceCharting",
+    "search": "Buscar no PriceCharting",
+    "pageName": "Página lida pela extensão: {{name}}",
+    "mismatch": "O nome da página não corresponde a este item. Verifique se é o produto certo.",
+    "rereadPending": "URL atualizada: a extensão vai ler os preços de novo no seu navegador.",
+    "loadError": "Não foi possível ler a URL do PriceCharting.",
+    "invalid": "URL inválida: deve ser https://www.pricecharting.com/game/… ou /console/…",
+    "origin": {
+      "collection": "Origem: manual (este exemplar)",
+      "wishlist": "Origem: manual (lista de desejos)",
+      "catalog_manual": "Origem: manual (catálogo)",
+      "catalog": "Origem: catálogo",
+      "none": "Sem URL: usa-se a busca"
+    }
   }
 }

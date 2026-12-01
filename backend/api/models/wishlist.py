@@ -74,6 +74,7 @@ class WishlistItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
 
     # Notes
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    pricecharting_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
     search_notes: Mapped[str | None] = mapped_column(Text, nullable=True)
     tags: Mapped[list | None] = mapped_column(StringArray, nullable=True)
 

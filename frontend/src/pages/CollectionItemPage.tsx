@@ -1,3 +1,4 @@
+import { PriceChartingUrlEditor } from "../components/priceHistory/PriceChartingUrlEditor";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useParams } from "react-router-dom";
@@ -394,6 +395,7 @@ export function CollectionItemPage() {
         </div>
       </section>
 
+      <PriceChartingUrlEditor kind="collection" targetId={itemId} />
       <LoanPanel collectionItemId={itemId} />
       <MaintenancePanel collectionItemId={itemId} />
       <section aria-labelledby="item-history" className="mt-6 rounded-lg border border-gray-200 p-4">

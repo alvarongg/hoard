@@ -226,7 +226,8 @@ async def test_observation_stores_extras_history_and_link(client: AsyncClient) -
     )
     gp = (await client.get(f"/api/catalog-items/{item['id']}/global-price")).json()
     assert [h for h in gp["history"] if h["condition"] == "cib"] == [
-        {"date": date.today().isoformat(), "condition": "cib", "price": 31.0}
+        {"date": date.today().isoformat(), "condition": "cib", "price": 31.0,
+         "previous_url": False}
     ]
 
 

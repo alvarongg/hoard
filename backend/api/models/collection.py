@@ -100,6 +100,7 @@ class CollectionItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
     title_override: Mapped[str | None] = mapped_column(String(500), nullable=True)
     barcode: Mapped[str | None] = mapped_column(String(32), nullable=True, index=True)
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    pricecharting_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
 
     # Condition
     condition: Mapped[str] = mapped_column(String(50), nullable=False)

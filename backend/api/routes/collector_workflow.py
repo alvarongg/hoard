@@ -160,6 +160,62 @@ async def get_global_price(
     return await service.global_price(catalog_item_id)
 
 
+class PriceChartingUrlBody(BaseModel):
+    url: str | None = None  # None / blank resets to the inherited URL
+
+
+@catalog_items_router.get("/{catalog_item_id}/pricecharting")
+async def get_catalog_pricecharting(
+    catalog_item_id: str,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    return await service.target_state("catalog", catalog_item_id)
+
+
+@catalog_items_router.put("/{catalog_item_id}/pricecharting-url")
+async def set_catalog_pricecharting_url(
+    catalog_item_id: str,
+    body: PriceChartingUrlBody,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    """Correct the PriceCharting page of a catalog item/edition (syntax check only)."""
+    return await service.set_url("catalog", catalog_item_id, body.url)
+
+
+@maintenance_router.get("/collection-items/{item_id}/pricecharting")
+async def get_collection_pricecharting(
+    item_id: str,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    return await service.target_state("collection", item_id)
+
+
+@maintenance_router.put("/collection-items/{item_id}/pricecharting-url")
+async def set_collection_pricecharting_url(
+    item_id: str,
+    body: PriceChartingUrlBody,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    return await service.set_url("collection", item_id, body.url)
+
+
+@maintenance_router.get("/wishlist/{item_id}/pricecharting")
+async def get_wishlist_pricecharting(
+    item_id: str,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    return await service.target_state("wishlist", item_id)
+
+
+@maintenance_router.put("/wishlist/{item_id}/pricecharting-url")
+async def set_wishlist_pricecharting_url(
+    item_id: str,
+    body: PriceChartingUrlBody,
+    service: PriceChartingService = Depends(get_pricecharting_service),
+) -> dict:
+    return await service.set_url("wishlist", item_id, body.url)
+
+
 # ---------------------------------------------------------------------------
 # Maintenance
 # ---------------------------------------------------------------------------
