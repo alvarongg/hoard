@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { CONDITION_KEYS, SUMMARY_KEYS } from "../../lib/parts";
 import type { CollectionItem } from "../../types/item";
-import { AnimatedCollapse } from "../motion";
+import { AnimatedCollapse, PopOnChange } from "../motion";
 import { ItemCard } from "./ItemCard";
 
 interface ItemCopiesGroupProps {
@@ -14,7 +14,12 @@ interface ItemCopiesGroupProps {
 }
 
 /** One card for several copies of the same edition: "x2" badge and an expandable copy list. */
-export function ItemCopiesGroup({ items, catalogTitle, collectionId, onEdit }: ItemCopiesGroupProps) {
+export function ItemCopiesGroup({
+  items,
+  catalogTitle,
+  collectionId,
+  onEdit,
+}: ItemCopiesGroupProps) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [first] = items;
@@ -27,9 +32,14 @@ export function ItemCopiesGroup({ items, catalogTitle, collectionId, onEdit }: I
         className="absolute right-2 top-2 z-10 rounded-full bg-blue-700 px-2 py-0.5 text-xs font-bold text-white"
         aria-label={t("copies.countLabel", { count: items.length })}
       >
-        ×{items.length}
+        <PopOnChange trigger={items.length}>×{items.length}</PopOnChange>
       </span>
-      <ItemCard item={first} catalogTitle={catalogTitle} collectionId={collectionId} onEdit={onEdit} />
+      <ItemCard
+        item={first}
+        catalogTitle={catalogTitle}
+        collectionId={collectionId}
+        onEdit={onEdit}
+      />
       <button
         type="button"
         aria-expanded={open}
@@ -42,7 +52,10 @@ export function ItemCopiesGroup({ items, catalogTitle, collectionId, onEdit }: I
       <AnimatedCollapse open={open}>
         <ol id={listId} className="mt-2 flex flex-col gap-1 text-sm">
           {items.map((copy, index) => (
-            <li key={copy.id} className="flex flex-wrap items-center gap-2 rounded-md bg-gray-50 px-2 py-1">
+            <li
+              key={copy.id}
+              className="flex flex-wrap items-center gap-2 rounded-md bg-gray-50 px-2 py-1"
+            >
               {collectionId ? (
                 <Link
                   to={`/collections/${collectionId}/items/${copy.id}`}
@@ -51,10 +64,14 @@ export function ItemCopiesGroup({ items, catalogTitle, collectionId, onEdit }: I
                   {t("copies.copyN", { n: index + 1 })}
                 </Link>
               ) : (
-                <span className="font-medium">{t("copies.copyN", { n: index + 1 })}</span>
+                <span className="font-medium">
+                  {t("copies.copyN", { n: index + 1 })}
+                </span>
               )}
               <span>{t(CONDITION_KEYS[copy.condition])}</span>
-              {copy.partsSummary && <span>· {t(SUMMARY_KEYS[copy.partsSummary.code])}</span>}
+              {copy.partsSummary && (
+                <span>· {t(SUMMARY_KEYS[copy.partsSummary.code])}</span>
+              )}
             </li>
           ))}
         </ol>

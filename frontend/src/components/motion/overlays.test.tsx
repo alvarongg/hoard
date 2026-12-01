@@ -1,7 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { render, screen, waitFor } from "@testing-library/react";
 import { axe } from "jest-axe";
-import { MenuItem, MenuList, MotionProvider, PopoverPanel, TooltipSurface } from "./index";
+import {
+  MenuItem,
+  MenuList,
+  MotionProvider,
+  PopoverPanel,
+  TooltipSurface,
+} from "./index";
 import { REDUCE_MOTION_STORAGE_KEY } from "../../lib/motion";
 
 function Menu({ open }: { open: boolean }) {
@@ -23,7 +29,9 @@ describe("overlay motion", () => {
     const { rerender } = render(<Menu open />);
     expect(screen.getByRole("region", { name: "Panel" })).toBeInTheDocument();
     rerender(<Menu open={false} />);
-    await waitFor(() => expect(screen.queryByRole("region")).not.toBeInTheDocument());
+    await waitFor(() =>
+      expect(screen.queryByRole("region")).not.toBeInTheDocument(),
+    );
   });
 
   it("keeps content visible and accessible under reduced motion", async () => {
