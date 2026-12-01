@@ -16,6 +16,7 @@ from api.models.collection import (
 from api.models.dashboard import DismissedAlert
 from api.models.fx import FxRate
 from api.models.image import ItemImage
+from api.models.location import AuditEntry, AuditSession, Location
 from api.models.maintenance import MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
@@ -28,6 +29,9 @@ from api.models.user import ApiToken, User
 from api.models.wishlist import WishlistItem, WishlistSighting
 
 __all__ = [
+    "AuditEntry",
+    "AuditSession",
+    "Location",
     "AccessoryStock",
     "ApiToken",
     "AppSetting",

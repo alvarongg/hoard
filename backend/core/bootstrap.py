@@ -59,6 +59,9 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("price_observations", "resolved_url", "VARCHAR(2000)", "VARCHAR(2000)"),
     ("price_observations", "structured_price_text", "VARCHAR(200)", "VARCHAR(200)"),
     ("price_observations", "picked_price_text", "VARCHAR(200)", "VARCHAR(200)"),
+    # Location tree: structured location of each copy.
+    ("collection_items", "location_id", "UUID REFERENCES locations(id) ON DELETE SET NULL",
+     "CHAR(36) REFERENCES locations(id) ON DELETE SET NULL"),
 )
 
 #: Idempotent data backfills run after the columns/tables exist (both dialects).
@@ -95,6 +98,7 @@ PG_INDEXES: tuple[str, ...] = (
     "(watch_id, observed_at)",
     "CREATE INDEX IF NOT EXISTS ix_price_history_item_cond ON catalog_price_history "
     "(catalog_item_id, condition, price_date)",
+    "CREATE INDEX IF NOT EXISTS ix_collection_items_location ON collection_items (location_id)",
 )
 
 
