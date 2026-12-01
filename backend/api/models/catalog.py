@@ -19,6 +19,7 @@ from sqlalchemy.types import JSON
 
 from api.models.base import DBUUID, Base, SoftDeleteMixin, TimestampMixin, UUIDMixin
 from core.text_search import build_search_text
+from core.variant_key import item_variant_key
 
 if TYPE_CHECKING:
     from api.models.collection import Collection
@@ -142,6 +143,9 @@ class CatalogItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
         server_onupdate=FetchedValue(),
     )
 
+    #: Same product regardless of region/country/language (see core.variant_key).
+    variant_key: Mapped[str | None] = mapped_column(String(40), nullable=True, index=True)
+
     # Accent-folded lowercase title/subtitle/alternate titles (see core.text_search);
     # kept in sync by the mapper listeners below and indexed on PostgreSQL.
     search_text: Mapped[str | None] = mapped_column(Text, nullable=True)
@@ -164,5 +168,14 @@ def _refresh_search_text(_mapper: object, _connection: object, target: CatalogIt
     )
 
 
+def _refresh_variant_key(_mapper: object, _connection: object, target: CatalogItem) -> None:
+    target.variant_key = item_variant_key(
+        target.catalog_id, target.title, target.variation,
+        bool(target.is_limited_edition), target.custom_fields,
+    )
+
+
 event.listen(CatalogItem, "before_insert", _refresh_search_text)
 event.listen(CatalogItem, "before_update", _refresh_search_text)
+event.listen(CatalogItem, "before_insert", _refresh_variant_key)
+event.listen(CatalogItem, "before_update", _refresh_variant_key)

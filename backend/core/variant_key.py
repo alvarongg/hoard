@@ -82,3 +82,18 @@ def compute_variant_key(
         "ltd" if is_limited_edition else "",
     )
     return hashlib.sha1("\x1f".join(parts).encode()).hexdigest()[:KEY_LENGTH]
+
+
+def item_variant_key(
+    catalog_id: object,
+    title: str,
+    variation: str | None,
+    is_limited_edition: bool,
+    custom_fields: dict | None,
+) -> str:
+    """Key of a stored item: platform from ``custom_fields`` else its catalog."""
+    platform = (custom_fields or {}).get("platform")
+    return compute_variant_key(
+        platform if isinstance(platform, str) else None,
+        title, variation, is_limited_edition, str(catalog_id or ""),
+    )

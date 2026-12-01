@@ -15,6 +15,7 @@ from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
 from api.models import Base  # noqa: F401  (imports every model)
 from api.models.user import User
 from core.barcode_backfill import backfill_catalog_barcodes
+from core.variant_backfill import backfill_variant_keys
 from core.config import get_settings
 from core.search_setup import ensure_search_support
 from core.security import hash_password
@@ -82,12 +83,15 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     # Scanner/EAN matching: canonical barcode (see core.barcode).
     ("catalog_items", "barcode", "VARCHAR(32)", "VARCHAR(32)"),
     ("collection_items", "barcode", "VARCHAR(32)", "VARCHAR(32)"),
+    # Variant grouping: same product across regions/languages (core.variant_key).
+    ("catalog_items", "variant_key", "VARCHAR(40)", "VARCHAR(40)"),
 )
 
 #: Barcode indexes, created on both dialects (``IF NOT EXISTS``).
 BARCODE_INDEXES: tuple[str, ...] = (
     "CREATE INDEX IF NOT EXISTS ix_catalog_items_barcode ON catalog_items (barcode)",
     "CREATE INDEX IF NOT EXISTS ix_collection_items_barcode ON collection_items (barcode)",
+    "CREATE INDEX IF NOT EXISTS ix_catalog_items_variant_key ON catalog_items (variant_key)",
 )
 
 #: Idempotent data backfills run after the columns/tables exist (both dialects).
@@ -154,6 +158,7 @@ def _ensure_barcodes(sync_conn: Connection, insp: Inspector) -> None:
         if insp.has_table(table):
             sync_conn.execute(text(stmt))
     backfill_catalog_barcodes(sync_conn)
+    backfill_variant_keys(sync_conn)
 
 
 def _add_missing_columns(sync_conn: Connection) -> None:
