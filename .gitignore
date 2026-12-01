@@ -60,4 +60,4 @@ scripts/gen_catalog/.cache/
 frontend/public/downloads/
 
 # Local OCR assets copied from node_modules (language data is added by the admin)
-public/ocr/
+frontend/public/ocr/
