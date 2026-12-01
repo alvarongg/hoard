@@ -142,8 +142,10 @@ async def lifespan(_app: FastAPI):
     from core.bootstrap import ensure_admin, ensure_schema
     from core.database import async_session_factory, engine
     from core.reference_data import ensure_reference_data
+    from core.variant_backfill import start_background_backfill
 
     await ensure_schema(engine)
+    variants = start_background_backfill(engine)
     async with async_session_factory() as session:
         await ensure_admin(session)
         await ensure_reference_data(session)
@@ -161,6 +163,7 @@ async def lifespan(_app: FastAPI):
         yield
     finally:
         mirror_runner.stop()
+        variants.cancel()
         resume.cancel()
         retry_loop.cancel()
         task.cancel()

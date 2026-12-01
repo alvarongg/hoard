@@ -15,7 +15,8 @@ KEY_LENGTH = 40
 _NON_WORD = re.compile(r"[^a-z0-9]+")
 _TRAILING_PARENS = re.compile(r"(\s*\([^()]*\))+\s*$")
 #: ``En,Fr,Zh-Hant,Pt-BR`` style language lists (also a single code).
-_LANGUAGE_LIST = re.compile(r"^[A-Z][a-z]{1,2}(-[A-Za-z]{2,4})?(,[A-Z][a-z]{1,2}(-[A-Za-z]{2,4})?)*$")
+_LANGUAGE_CODE = r"[A-Z][a-z]{1,2}(-[A-Za-z]{2,4})?"
+_LANGUAGE_LIST = re.compile(rf"^{_LANGUAGE_CODE}(,{_LANGUAGE_CODE})*$")
 _MADE_IN = re.compile(r"^made in ")
 _REGION_WORDS = frozenset({
     "japan", "usa", "europe", "world", "asia", "korea", "china", "taiwan",

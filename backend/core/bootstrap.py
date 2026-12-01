@@ -15,7 +15,6 @@ from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
 from api.models import Base  # noqa: F401  (imports every model)
 from api.models.user import User
 from core.barcode_backfill import backfill_catalog_barcodes
-from core.variant_backfill import backfill_variant_keys
 from core.config import get_settings
 from core.search_setup import ensure_search_support
 from core.security import hash_password
@@ -158,7 +157,7 @@ def _ensure_barcodes(sync_conn: Connection, insp: Inspector) -> None:
         if insp.has_table(table):
             sync_conn.execute(text(stmt))
     backfill_catalog_barcodes(sync_conn)
-    backfill_variant_keys(sync_conn)
+    # variant_key is backfilled in the background after startup (core.variant_backfill).
 
 
 def _add_missing_columns(sync_conn: Connection) -> None:
