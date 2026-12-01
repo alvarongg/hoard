@@ -7,12 +7,14 @@ from decimal import Decimal
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, status
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import require_admin
-from api.services.fx_service import RATE_TYPES, FxService, since_days
+from api.services.fx_service import PROVIDERS, RATE_TYPES, FxService, since_days
 from core.database import get_async_session
+from core.exceptions import DomainError
+from core.offline import is_offline
 
 router = APIRouter(prefix="/fx", tags=["fx"])
 
@@ -25,11 +27,37 @@ class FxSettings(BaseModel):
     rate_type: Literal[*RATE_TYPES] | None = None  # type: ignore[valid-type]
     side: Literal["buy", "sell"] | None = None
     display: Literal["usd", "ars", "both"] | None = None
+    base_currency: str | None = Field(None, min_length=3, max_length=3)
+    online_provider: Literal[*PROVIDERS] | None = None  # type: ignore[valid-type]
+
+
+class ManualRateIn(BaseModel):
+    rate_date: date
+    base: str = Field(min_length=3, max_length=3)
+    quote: str = Field(min_length=3, max_length=3)
+    rate: Decimal = Field(gt=0, max_digits=18, decimal_places=8)
+    source: str | None = Field(None, max_length=200)
+
+
+class ManualRateOut(BaseModel):
+    id: str
+    rate_date: date
+    base: str
+    quote: str
+    rate: Decimal
+    source: str | None = None
+
+    model_config = {"from_attributes": True}
 
 
 @router.get("/latest")
 async def latest(svc: FxService = Depends(get_fx_service)) -> dict:
-    return {"settings": await svc.get_settings(), "rates": await svc.latest()}
+    return {
+        "settings": await svc.get_settings(),
+        "rates": await svc.latest(),
+        "currencies": await svc.currencies(),
+        "offline": is_offline(),
+    }
 
 
 @router.get("/series")
@@ -64,13 +92,38 @@ async def put_settings(body: FxSettings, svc: FxService = Depends(get_fx_service
     return await svc.update_settings(body.model_dump(exclude_none=True))
 
 
+@router.get("/manual", response_model=list[ManualRateOut])
+async def list_manual(svc: FxService = Depends(get_fx_service)) -> list:
+    return await svc.list_manual_rates()
+
+
+@router.post(
+    "/manual",
+    response_model=ManualRateOut,
+    status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(require_admin)],
+)
+async def add_manual(body: ManualRateIn, svc: FxService = Depends(get_fx_service)):
+    return await svc.add_manual_rate(body.rate_date, body.base, body.quote, body.rate, body.source)
+
+
+@router.delete(
+    "/manual/{rate_id}",
+    status_code=status.HTTP_204_NO_CONTENT,
+    dependencies=[Depends(require_admin)],
+)
+async def delete_manual(rate_id: str, svc: FxService = Depends(get_fx_service)) -> None:
+    await svc.delete_manual_rate(rate_id)
+
+
 @router.post("/refresh", dependencies=[Depends(require_admin)], status_code=status.HTTP_200_OK)
 async def refresh(
     backfill: bool = False, svc: FxService = Depends(get_fx_service)
 ) -> dict:
+    """Pull rates from the opt-in online provider (503 when off or OFFLINE_MODE)."""
     try:
-        updated = await svc.refresh_latest()
-        added = await svc.backfill() if backfill else 0
+        return await svc.refresh_online(backfill)
+    except DomainError:
+        raise
     except Exception as exc:  # network/provider failure
         raise HTTPException(status_code=502, detail=f"Rate provider error: {exc}") from exc
-    return {"updated": updated, "backfilled": added}

@@ -20,11 +20,11 @@ from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
 from typing import Any
 
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.collection import CollectionItem
-from api.models.fx import FxRate
+from api.models.fx import FxManualRate, FxRate
 from api.models.price_history import CatalogPriceHistory
 from api.models.price_watch import PriceObservation, PriceWatch
 from api.models.wishlist import WishlistItem
@@ -77,7 +77,7 @@ def acquired_on(item: CollectionItem) -> date | None:
 @dataclass
 class ItemValue:
     usd: float | None
-    source: str  # "pricecharting" | "observed" | "paid" | "none"
+    source: str  # "pricecharting" | "imported" | "observed" | "paid" | "none"
 
 
 class Valuation:
@@ -86,7 +86,19 @@ class Valuation:
         rates: list[tuple[date, float]],
         pc: dict[tuple[str, str], list[tuple[date, float]]],
         observed: dict[str, list[tuple[date, float]]],
+        cross: dict[str, list[tuple[date, float]]] | None = None,
+        imported: dict[tuple[str, str], list[tuple[date, float]]] | None = None,
     ) -> None:
+        # Manual rates: units of each currency per 1 USD, oldest first.
+        self._cross = {
+            k: ([d for d, _ in v], [x for _, x in v]) for k, v in (cross or {}).items()
+        }
+        if not rates and "ARS" in self._cross:  # no provider data: use the manual USD/ARS
+            rates = list(zip(*self._cross["ARS"], strict=True))
+        # Locally imported / manual prices of a catalog item, already in USD.
+        self._imported = {
+            k: ([d for d, _ in v], [x for _, x in v]) for k, v in (imported or {}).items()
+        }
         self._rate_days = [d for d, _ in rates]
         self._rate_vals = [v for _, v in rates]
         self._pc = {k: ([d for d, _ in v], [x for _, x in v]) for k, v in pc.items()}
@@ -110,6 +122,7 @@ class Valuation:
             )
         ).all()
         rates = [(d, float(v)) for d, v in rows]
+        cross = await cls._load_cross(db)
         ids = sorted({i.catalog_item_id for i in items})
         pc: dict[tuple[str, str], list[tuple[date, float]]] = defaultdict(list)
         observed: dict[str, list[tuple[date, float]]] = defaultdict(list)
@@ -151,7 +164,62 @@ class Valuation:
                 )
             ).all():
                 observed[cid].append((at.date(), float(usd)))
-        return cls(rates, dict(pc), dict(observed))
+        imported = await cls._load_imported(db, ids, cross)
+        return cls(rates, dict(pc), dict(observed), cross, imported)
+
+    @staticmethod
+    async def _load_cross(db: AsyncSession) -> dict[str, list[tuple[date, float]]]:
+        """Manual rates against USD as units of currency per 1 USD."""
+        out: dict[str, list[tuple[date, float]]] = defaultdict(list)
+        rows = (
+            await db.execute(
+                select(
+                    FxManualRate.rate_date, FxManualRate.base,
+                    FxManualRate.quote, FxManualRate.rate,
+                )
+                .order_by(FxManualRate.rate_date)
+            )
+        ).all()
+        for day, base, quote, rate in rows:
+            if float(rate) <= 0:
+                continue
+            if base == "USD":
+                out[quote].append((day, float(rate)))
+            elif quote == "USD":
+                out[base].append((day, 1.0 / float(rate)))
+        return dict(out)
+
+    @staticmethod
+    async def _load_imported(
+        db: AsyncSession, ids: list[str], cross: dict[str, list[tuple[date, float]]]
+    ) -> dict[tuple[str, str], list[tuple[date, float]]]:
+        """Prices from files/manual entry (any source but PriceCharting), converted to USD."""
+        probe = Valuation([], {}, {}, cross)
+        out: dict[tuple[str, str], list[tuple[date, float]]] = defaultdict(list)
+        for chunk in _chunks(ids):
+            for cid, cond, day, price, cur in (
+                await db.execute(
+                    select(
+                        CatalogPriceHistory.catalog_item_id,
+                        CatalogPriceHistory.condition,
+                        CatalogPriceHistory.price_date,
+                        CatalogPriceHistory.price,
+                        CatalogPriceHistory.currency,
+                    )
+                    .where(
+                        CatalogPriceHistory.catalog_item_id.in_(chunk),
+                        or_(
+                            CatalogPriceHistory.source.is_(None),
+                            CatalogPriceHistory.source != SOURCE_LABEL,
+                        ),
+                    )
+                    .order_by(CatalogPriceHistory.price_date)
+                )
+            ).all():
+                usd = probe.to_usd(price, cur, day)
+                if usd is not None:
+                    out[(cid, cond)].append((day, usd))
+        return dict(out)
 
     # -- FX ----------------------------------------------------------------
 
@@ -180,7 +248,14 @@ class Valuation:
         if currency == "ARS":
             rate = self.rate(day)
             return value / rate if rate else None
-        return None
+        series = self._cross.get(currency)
+        if not series or not series[0]:
+            return None
+        if day is None:
+            per_usd = series[1][-1]
+        else:
+            per_usd = series[1][max(bisect_right(series[0], day) - 1, 0)]
+        return value / per_usd if per_usd else None
 
     # -- item values ---------------------------------------------------------
 
@@ -199,6 +274,10 @@ class Valuation:
             got = self._latest(series, on)
             if got is not None:
                 return ItemValue(got, "pricecharting")
+        for key in (item.condition, *condition_chain(item)):
+            got = self._latest(self._imported.get((item.catalog_item_id, key)), on)
+            if got is not None:
+                return ItemValue(got, "imported")
         got = self._latest(self._observed.get(item.catalog_item_id), on)
         if got is not None:
             return ItemValue(got, "observed")

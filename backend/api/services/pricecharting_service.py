@@ -25,6 +25,7 @@ from api.models.wishlist import WishlistItem
 from api.services.catalog_search_service import invalidate_cache
 from api.services.price_parse import domain_of
 from core.exceptions import NotFoundError
+from core.offline import is_offline
 
 SOURCE = "pricecharting"
 SITE = "pricecharting"
@@ -128,6 +129,8 @@ class PriceChartingService:
     async def sync_wishlist_item(self, wishlist_item: WishlistItem) -> None:
         """Enable the watch while the entry is wanted, disable it otherwise."""
         wanted = bool(wishlist_item.is_active) and not wishlist_item.is_acquired
+        if wanted and is_offline():
+            return  # global price lookups need the internet
         if wanted:
             await self.ensure_watch(wishlist_item)
             return
@@ -138,6 +141,8 @@ class PriceChartingService:
 
     async def backfill(self) -> int:
         """Create watches for the wishlist entries that predate this feature."""
+        if is_offline():
+            return 0
         rows = (
             await self._db.execute(
                 select(WishlistItem).where(

@@ -16,9 +16,11 @@ from api.models.catalog import Catalog, CatalogItem
 from api.models.collection import Collection, CollectionItem, CollectionItemMembership
 from api.models.dashboard import DismissedAlert
 from api.models.image import ItemImage
+from api.models.price_history import CatalogPriceHistory
 from api.models.price_watch import PriceObservation, PriceWatch
 from api.models.wishlist import WishlistItem
 from api.services.fx_service import analyze_move
+from api.services.pricecharting_service import SOURCE_LABEL
 from api.services.valuation_service import Valuation, acquired_on, as_date
 
 PERIODS = (7, 30, 90)
@@ -276,7 +278,51 @@ class DashboardService:
                     "observed_at": o.at,
                     "obs_id": o.id,
                 }
+        for wid, offer in (await self._local_offers()).items():
+            cur = best.get(wid)
+            if cur is None or offer["price_usd"] < cur["price_usd"]:
+                best[wid] = offer
         return best
+
+    async def _local_offers(self) -> dict[str, dict[str, Any]]:
+        """Latest imported/manual price per wishlist entry (no internet, no watch needed)."""
+        _, val, _ = await self._owned()
+        wanted = {wi.catalog_item_id: wi for wi, _t, _g in await self._wanted()}
+        latest: dict[str, CatalogPriceHistory] = {}
+        ids = sorted(wanted)
+        for start in range(0, len(ids), 400):
+            rows = (
+                await self._db.execute(
+                    select(CatalogPriceHistory)
+                    .where(
+                        CatalogPriceHistory.catalog_item_id.in_(ids[start : start + 400]),
+                        CatalogPriceHistory.source.is_distinct_from(SOURCE_LABEL),
+                    )
+                    .order_by(CatalogPriceHistory.price_date, CatalogPriceHistory.recorded_at)
+                )
+            ).scalars()
+            for row in rows:
+                wi = wanted[row.catalog_item_id]
+                if wi.desired_condition and wi.desired_condition != row.condition:
+                    continue
+                latest[row.catalog_item_id] = row
+        out: dict[str, dict[str, Any]] = {}
+        for cid, row in latest.items():
+            usd = val.to_usd(row.price, row.currency, row.price_date)
+            if usd is None:
+                continue
+            out[wanted[cid].id] = {
+                "watch_id": None,
+                "shop": row.source or "local",
+                "url": row.source_url,
+                "price": float(row.price),
+                "currency": row.currency,
+                "price_usd": usd,
+                "in_stock": None,
+                "observed_at": datetime.combine(row.price_date, datetime.min.time()),
+                "obs_id": row.id,
+            }
+        return out
 
     async def wishlist(self, limit: int = 5) -> dict[str, Any]:
         _, val, _ = await self._owned()
@@ -545,7 +591,10 @@ class DashboardService:
             if max_usd and offer["price_usd"] <= max_usd:
                 out.append(
                     {
-                        "key": f"under_target:{offer['watch_id']}:{offer['price_usd']:.2f}",
+                        "key": (
+                            f"under_target:{offer['watch_id'] or 'local'}:{wid}:"
+                            f"{offer['price_usd']:.2f}"
+                        ),
                         "kind": "under_target",
                         "title": title,
                         "wishlist_item_id": wid,

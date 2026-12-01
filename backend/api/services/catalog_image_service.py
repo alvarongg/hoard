@@ -47,6 +47,7 @@ from api.models.catalog_image import (
 )
 from core.config import get_settings
 from core.exceptions import FileValidationError, ToolUnavailableError, ValidationError
+from core.offline import ensure_online, is_offline
 
 logger = logging.getLogger(__name__)
 
@@ -544,6 +545,7 @@ class ImageMirrorRunner:
         Raises:
             ToolUnavailableError: If less than the configured free space would remain.
         """
+        ensure_online("catalog-image-mirror")
         settings = get_settings()
         async with self._enqueue_lock:
             async with session_factory() as db:
@@ -868,7 +870,7 @@ mirror_runner = ImageMirrorRunner()
 
 
 def autostart_enabled() -> bool:
-    return get_settings().IMAGE_MIRROR_AUTOSTART
+    return get_settings().IMAGE_MIRROR_AUTOSTART and not is_offline()
 
 
 _background: set[asyncio.Task] = set()

@@ -18,6 +18,7 @@ from api.schemas.price_watch import (
 from api.services.fx_service import FxService
 from api.services.price_watch_service import PriceWatchService
 from core.database import get_async_session
+from core.offline import is_offline
 
 router = APIRouter(prefix="/price-watches", tags=["price-watches"])
 ext_router = APIRouter(prefix="/extension", tags=["extension"])
@@ -94,7 +95,10 @@ async def wishlist_candidates(
 
 @ext_router.get("/watches", response_model=list[WatchResponse])
 async def extension_watches(svc: PriceWatchService = Depends(get_service)) -> list[dict]:
-    return [await svc.serialize(w) for w in await svc.list(only_enabled=True)]
+    watches = await svc.list(only_enabled=True)
+    if is_offline():  # global price lookups (PriceCharting) need the internet
+        watches = [w for w in watches if w.source != "pricecharting"]
+    return [await svc.serialize(w) for w in watches]
 
 
 @ext_router.post("/watches", response_model=WatchResponse, status_code=status.HTTP_201_CREATED)

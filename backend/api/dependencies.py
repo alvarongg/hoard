@@ -201,7 +201,7 @@ def get_catalog_library_service(
 ) -> CatalogLibraryService:
     """Provide a CatalogLibraryService backed by the remote URL when set,
     otherwise the local library dir."""
-    if settings.CATALOG_LIBRARY_URL:
+    if settings.CATALOG_LIBRARY_URL and not settings.OFFLINE_MODE:
         source: CatalogSource = RemoteCatalogSource(
             settings.CATALOG_LIBRARY_URL,
             settings.catalog_library_allowed_hosts_list,
