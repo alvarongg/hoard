@@ -1529,10 +1529,18 @@
     "next": "Continuar",
     "finalTitle": "Última confirmação",
     "areYouSure": "Tem certeza? {{items}} exemplares e tudo o que estiver ligado a eles serão apagados.",
-    "backupNote": "Primeiro é criado um backup em Configuração › Dados › Backups; se não for possível, nada é apagado.",
+    "backupNote": "Para desfazer, restaure o arquivo baixado em Configuração › Dados › Backups.",
     "noKeep": "Não, manter",
     "yesDelete": "Sim, apagar tudo",
     "deleting": "Apagando…",
-    "done": "Pronto: {{items}} exemplares e {{collections}} coleções apagados. Backup: {{backup}}"
+    "done": "Pronto: {{items}} exemplares e {{collections}} coleções apagados. Backup: {{backup}}",
+    "backupStep": "1. Backup antes de apagar",
+    "backupNone": "Não há nenhum backup. Um é criado agora com todos os seus dados e baixado no seu dispositivo.",
+    "backupExisting": "Último backup: {{file}} ({{date}}). Mesmo assim um novo com os dados atuais é criado e baixado.",
+    "backupMake": "Gerar e baixar backup",
+    "backupMaking": "Gerando backup…",
+    "backupReady": "Backup baixado: {{file}}. Guarde-o antes de continuar.",
+    "backupAgain": "Baixar novamente",
+    "backupFirst": "O botão para apagar é habilitado quando você baixar o backup."
   }
 }

@@ -6,6 +6,11 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../..
 import { Modal } from "../../components/ui/Modal";
 import { ApiError, fetchApi } from "../../services/api";
 
+interface BackupRef {
+  filename: string;
+  createdAt: string;
+}
+
 interface Challenge {
   challengeId: string;
   a: number;
@@ -13,6 +18,12 @@ interface Challenge {
   phrase: string;
   expiresIn: number;
   counts: { collections: number; items: number; wishlist: number; photos: number; priceWatches: number };
+  latestBackup: BackupRef | null;
+}
+
+interface WipeBackup {
+  backup: BackupRef;
+  downloadUrl: string;
 }
 
 interface WipeResult {
@@ -22,10 +33,22 @@ interface WipeResult {
 
 type Step = "idle" | "confirm" | "final" | "done";
 
+/** Start a browser download of a same-origin URL (the session cookie goes along). */
+function downloadFile(url: string, filename: string) {
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  a.rel = "noopener";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
 /**
- * Delete the whole collection. Three confirmations, all re-checked by the server:
- * typed phrase, the result of a random sum, and a final button. A database backup is
- * made before anything is deleted; without it nothing is deleted.
+ * Delete the whole collection. Confirmations, all re-checked by the server: typed
+ * phrase, the result of a random sum, a fresh backup generated right then and
+ * downloaded by the admin, and a final button. Without the downloaded backup nothing
+ * is deleted.
  */
 export function WipeCollectionCard() {
   const { t } = useTranslation();
@@ -37,16 +60,32 @@ export function WipeCollectionCard() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<WipeResult | null>(null);
+  const [backup, setBackup] = useState<WipeBackup | null>(null);
+  const [downloaded, setDownloaded] = useState(false);
 
   const phraseOk = challenge !== null && phrase.trim().toUpperCase() === challenge.phrase;
   const answerOk = challenge !== null && answer.trim() === String(challenge.a + challenge.b);
 
-  function close() {
-    setStep(result ? "done" : "idle");
+  function resetFlow() {
     setChallenge(null);
     setPhrase("");
     setAnswer("");
+    setBackup(null);
+    setDownloaded(false);
+  }
+
+  function close() {
+    setStep(result ? "done" : "idle");
     setError(null);
+    resetFlow();
+  }
+
+  function body() {
+    return JSON.stringify({
+      challenge_id: challenge?.challengeId,
+      answer: Number(answer.trim()),
+      phrase,
+    });
   }
 
   async function start() {
@@ -63,30 +102,44 @@ export function WipeCollectionCard() {
     }
   }
 
+  function fail(e: unknown) {
+    // Any server refusal burns the challenge: start over.
+    setError(e instanceof ApiError ? e.detail : t("common.error"));
+    setStep("idle");
+    resetFlow();
+  }
+
+  async function makeBackup() {
+    if (!challenge) return;
+    setBusy(true);
+    setError(null);
+    try {
+      const made = await fetchApi<WipeBackup>("/admin/collection-wipe/backup", {
+        method: "POST",
+        body: body(),
+      });
+      setBackup(made);
+      downloadFile(made.downloadUrl, made.backup.filename);
+      setDownloaded(true);
+    } catch (e) {
+      fail(e);
+    } finally {
+      setBusy(false);
+    }
+  }
+
   async function wipe() {
     if (!challenge) return;
     setBusy(true);
     setError(null);
     try {
-      const r = await fetchApi<WipeResult>("/admin/collection-wipe", {
-        method: "POST",
-        body: JSON.stringify({
-          challenge_id: challenge.challengeId,
-          answer: Number(answer.trim()),
-          phrase,
-        }),
-      });
+      const r = await fetchApi<WipeResult>("/admin/collection-wipe", { method: "POST", body: body() });
       setResult(r);
       await qc.invalidateQueries();
       setStep("done");
-      setChallenge(null);
-      setPhrase("");
-      setAnswer("");
+      resetFlow();
     } catch (e) {
-      // The challenge is single use: any failure needs a new one.
-      setError(e instanceof ApiError ? e.detail : t("common.error"));
-      setStep("idle");
-      setChallenge(null);
+      fail(e);
     } finally {
       setBusy(false);
     }
@@ -176,16 +229,45 @@ export function WipeCollectionCard() {
         )}
         {challenge && step === "final" && (
           <div className="space-y-4">
+            <section aria-labelledby="wipe-backup-title" className="space-y-2 rounded-md border border-border p-3">
+              <h3 id="wipe-backup-title" className="font-medium">
+                {t("wipe.backupStep")}
+              </h3>
+              <p className="text-sm text-content-muted">
+                {challenge.latestBackup
+                  ? t("wipe.backupExisting", {
+                      file: challenge.latestBackup.filename,
+                      date: new Date(challenge.latestBackup.createdAt).toLocaleString(),
+                    })
+                  : t("wipe.backupNone")}
+              </p>
+              {!backup ? (
+                <Button onClick={() => void makeBackup()} disabled={busy}>
+                  {busy ? t("wipe.backupMaking") : t("wipe.backupMake")}
+                </Button>
+              ) : (
+                <div role="status" className="flex flex-wrap items-center gap-2 text-sm">
+                  <span>{t("wipe.backupReady", { file: backup.backup.filename })}</span>
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    onClick={() => downloadFile(backup.downloadUrl, backup.backup.filename)}
+                  >
+                    {t("wipe.backupAgain")}
+                  </Button>
+                </div>
+              )}
+            </section>
             <p role="alert" className="font-medium text-danger">
               {t("wipe.areYouSure", { items: challenge.counts.items })}
             </p>
-            <p className="text-sm text-content-muted">{t("wipe.backupNote")}</p>
+            {!downloaded && <p className="text-sm text-content-muted">{t("wipe.backupFirst")}</p>}
             <div className="flex justify-end gap-2">
               <Button variant="outline" onClick={close} disabled={busy}>
                 {t("wipe.noKeep")}
               </Button>
-              <Button variant="destructive" onClick={() => void wipe()} disabled={busy}>
-                {busy ? t("wipe.deleting") : t("wipe.yesDelete")}
+              <Button variant="destructive" onClick={() => void wipe()} disabled={busy || !downloaded}>
+                {busy && downloaded ? t("wipe.deleting") : t("wipe.yesDelete")}
               </Button>
             </div>
           </div>
