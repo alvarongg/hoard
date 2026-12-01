@@ -205,3 +205,24 @@ async def test_daily_entry_is_saved_even_when_price_does_not_change(client: Asyn
     assert daily[0]["status"] == "first"
     assert daily[0]["reads_count"] == 2
     assert float(daily[0]["price"]) == 20.0
+
+
+async def test_failed_read_is_retried_after_30_minutes_not_after_the_full_interval(
+    client: AsyncClient, ids
+) -> None:
+    from datetime import timedelta
+
+    from api.services.price_watch_service import ERROR_RETRY_MINUTES, is_due, next_check_at
+
+    created = await _create(client, ids["wl"])
+    await client.post(
+        f"/api/extension/watches/{created['id']}/observations", json={"ok": False, "error": "x"}
+    )
+    from api.models.price_watch import PriceWatch
+
+    async with _Session() as s:
+        watch = await s.get(PriceWatch, created["id"])
+        assert watch.interval_minutes == 360
+        later = watch.last_checked_at + timedelta(minutes=ERROR_RETRY_MINUTES + 1)
+        assert is_due(watch, later)
+        assert next_check_at(watch) == watch.last_checked_at + timedelta(minutes=ERROR_RETRY_MINUTES)

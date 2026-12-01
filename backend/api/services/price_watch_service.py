@@ -21,6 +21,7 @@ from core.exceptions import NotFoundError, ValidationError
 
 EXTENSION_SEEN_KEY = "extension_last_seen"
 EXTENSION_CYCLE_MINUTES = 5
+ERROR_RETRY_MINUTES = 30
 
 
 def _now() -> datetime:
@@ -31,7 +32,10 @@ def next_check_at(watch: PriceWatch, now: datetime | None = None) -> datetime | 
     """When the extension should read this watch next (None: unknown/paused)."""
     if not watch.enabled or watch.last_checked_at is None:
         return None
-    due_at = watch.last_checked_at + timedelta(minutes=watch.interval_minutes)
+    wait = watch.interval_minutes
+    if watch.last_status == "error":
+        wait = min(wait, ERROR_RETRY_MINUTES)
+    due_at = watch.last_checked_at + timedelta(minutes=wait)
     if watch.check_requested_at and watch.check_requested_at > watch.last_checked_at:
         return watch.check_requested_at
     return due_at
@@ -56,7 +60,11 @@ def is_due(watch: PriceWatch, now: datetime | None = None) -> bool:
         return True
     if watch.check_requested_at and watch.check_requested_at > watch.last_checked_at:
         return True
-    return now - watch.last_checked_at >= timedelta(minutes=watch.interval_minutes)
+    # A failed read is retried sooner (the cause is often fixable: permission, login).
+    wait = watch.interval_minutes
+    if watch.last_status == "error":
+        wait = min(wait, ERROR_RETRY_MINUTES)
+    return now - watch.last_checked_at >= timedelta(minutes=wait)
 
 
 class PriceWatchService:
