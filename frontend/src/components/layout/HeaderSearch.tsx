@@ -23,7 +23,7 @@ export function HeaderSearch() {
       </label>
       <input
         id="header-search"
-        type="search"
+        type="text"
         value={q}
         onChange={(e) => setQ(e.target.value)}
         placeholder={t("mySearch.headerPlaceholder")}

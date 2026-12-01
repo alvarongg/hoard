@@ -146,8 +146,8 @@ test('collection search: text, filters, URL state, add to another collection', a
   await page.getByLabel(/paid from|pagado desde/i).fill('');
 
   // Header search box goes to the same page.
-  await page.getByRole('searchbox', { name: /search my items|buscar en mis ítems/i }).fill(marker);
-  await page.getByRole('searchbox', { name: /search my items|buscar en mis ítems/i }).press('Enter');
+  await page.getByRole('textbox', { name: /search my items|buscar en mis ítems/i }).fill(marker);
+  await page.getByRole('textbox', { name: /search my items|buscar en mis ítems/i }).press('Enter');
   await expect(page).toHaveURL(new RegExp(`/my-items\\?q=${marker}`));
 
   // Quick action: also keep the first copy in collection B.

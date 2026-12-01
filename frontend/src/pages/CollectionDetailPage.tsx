@@ -28,6 +28,7 @@ export function CollectionDetailPage() {
   const items = useCollectionItems(id ?? "", filters);
   const { items: catalogItemsList } = useCollectionCatalogItems(id);
   const [showAddItemModal, setShowAddItemModal] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
   const [editItemId, setEditItemId] = useState<string | null>(null);
 
@@ -90,13 +91,18 @@ export function CollectionDetailPage() {
         <CollectionCatalogsSection collectionId={id!} />
       </section>
 
-      <details className="mt-6 rounded-lg border border-border p-3">
+      <details
+        className="mt-6 rounded-lg border border-border p-3"
+        onToggle={(e) => setSearchOpen(e.currentTarget.open)}
+      >
         <summary className="cursor-pointer text-base font-semibold">
           {t("mySearch.inCollection")}
         </summary>
-        <div className="mt-4">
-          <MyItemsSearch collectionId={id} />
-        </div>
+        {searchOpen && (
+          <div className="mt-4">
+            <MyItemsSearch collectionId={id} />
+          </div>
+        )}
       </details>
 
       <section aria-label={t("collections.items")} className="mt-6">
