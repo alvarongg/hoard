@@ -1529,10 +1529,18 @@
     "next": "Weiter",
     "finalTitle": "Letzte Bestätigung",
     "areYouSure": "Bist du sicher? {{items}} Exemplare und alles Zugehörige werden gelöscht.",
-    "backupNote": "Zuerst wird ein Backup unter Einstellungen › Daten › Backups erstellt; schlägt es fehl, wird nichts gelöscht.",
+    "backupNote": "Zum Rückgängigmachen die heruntergeladene Datei unter Einstellungen › Daten › Backups wiederherstellen.",
     "noKeep": "Nein, behalten",
     "yesDelete": "Ja, alles löschen",
     "deleting": "Lösche…",
-    "done": "Fertig: {{items}} Exemplare und {{collections}} Sammlungen gelöscht. Backup: {{backup}}"
+    "done": "Fertig: {{items}} Exemplare und {{collections}} Sammlungen gelöscht. Backup: {{backup}}",
+    "backupStep": "1. Backup vor dem Löschen",
+    "backupNone": "Es gibt noch kein Backup. Jetzt wird eines mit allen Daten erstellt und auf dein Gerät geladen.",
+    "backupExisting": "Letztes Backup: {{file}} ({{date}}). Trotzdem wird ein neues mit den aktuellen Daten erstellt und geladen.",
+    "backupMake": "Backup erstellen und herunterladen",
+    "backupMaking": "Backup wird erstellt…",
+    "backupReady": "Backup heruntergeladen: {{file}}. Bewahre es auf, bevor du fortfährst.",
+    "backupAgain": "Erneut herunterladen",
+    "backupFirst": "Der Löschen-Button wird aktiv, sobald du das Backup heruntergeladen hast."
   }
 }

@@ -1529,10 +1529,18 @@
     "next": "Continuar",
     "finalTitle": "Última confirmación",
     "areYouSure": "¿Seguro? Se van a borrar {{items}} ejemplares y todo lo asociado.",
-    "backupNote": "Primero se crea un backup en Configuración › Datos › Copias; si no se puede crear, no se borra nada.",
+    "backupNote": "Para volver atrás, restaurá el archivo descargado en Configuración › Datos › Copias.",
     "noKeep": "No, conservar",
     "yesDelete": "Sí, borrar todo",
     "deleting": "Borrando…",
-    "done": "Listo: se borraron {{items}} ejemplares y {{collections}} colecciones. Backup: {{backup}}"
+    "done": "Listo: se borraron {{items}} ejemplares y {{collections}} colecciones. Backup: {{backup}}",
+    "backupStep": "1. Backup antes de borrar",
+    "backupNone": "No hay ningún backup. Se genera uno ahora con todos tus datos y se descarga a tu equipo.",
+    "backupExisting": "Último backup: {{file}} ({{date}}). Igual se genera uno nuevo con los datos de este momento y se descarga.",
+    "backupMake": "Generar y descargar backup",
+    "backupMaking": "Generando backup…",
+    "backupReady": "Backup descargado: {{file}}. Guardalo antes de continuar.",
+    "backupAgain": "Descargar de nuevo",
+    "backupFirst": "El botón para borrar se habilita cuando descargues el backup."
   }
 }

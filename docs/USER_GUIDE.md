@@ -186,8 +186,13 @@ configuración. Pide tres confirmaciones, todas verificadas también por el serv
 
 1. Escribir la frase `BORRAR MI COLECCION`.
 2. Resolver una suma al azar (vence a los 5 minutos y sirve una sola vez).
-3. Confirmar con el botón "Sí, borrar todo".
+3. **Generar y descargar backup**: se crea en ese momento un backup completo de la base y
+   el navegador descarga el archivo (`hoard-backup-….tar.gz`). Si no había ningún backup,
+   la pantalla lo avisa; si había uno, muestra cuál y de qué fecha, pero igual genera uno
+   nuevo con los datos actuales. El backup también queda en Configuración › Datos › Copias.
+4. Confirmar con el botón "Sí, borrar todo", que recién se habilita después de descargar
+   el backup. El servidor rechaza el borrado si el backup de este paso no se generó o no
+   se descargó.
 
-Antes de borrar se crea un backup de la base (aparece en Configuración › Datos › Copias,
-con trigger `pre-wipe`). Si el backup no se puede crear, no se borra nada. Para volver
-atrás, restaurá ese backup.
+Si el backup no se puede crear, no se borra nada. Para volver atrás, restaurá el archivo
+descargado en Configuración › Datos › Copias.

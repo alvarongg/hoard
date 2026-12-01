@@ -1529,10 +1529,18 @@
     "next": "Continuer",
     "finalTitle": "Dernière confirmation",
     "areYouSure": "Êtes-vous sûr ? {{items}} exemplaires et tout ce qui y est lié seront supprimés.",
-    "backupNote": "Une sauvegarde est d'abord créée dans Paramètres › Données › Sauvegardes ; si elle échoue, rien n'est supprimé.",
+    "backupNote": "Pour annuler, restaurez le fichier téléchargé dans Paramètres › Données › Sauvegardes.",
     "noKeep": "Non, conserver",
     "yesDelete": "Oui, tout supprimer",
     "deleting": "Suppression…",
-    "done": "Terminé : {{items}} exemplaires et {{collections}} collections supprimés. Sauvegarde : {{backup}}"
+    "done": "Terminé : {{items}} exemplaires et {{collections}} collections supprimés. Sauvegarde : {{backup}}",
+    "backupStep": "1. Sauvegarde avant suppression",
+    "backupNone": "Aucune sauvegarde. Une est créée maintenant avec toutes vos données et téléchargée sur votre appareil.",
+    "backupExisting": "Dernière sauvegarde : {{file}} ({{date}}). Une nouvelle avec les données actuelles est quand même créée et téléchargée.",
+    "backupMake": "Créer et télécharger la sauvegarde",
+    "backupMaking": "Création de la sauvegarde…",
+    "backupReady": "Sauvegarde téléchargée : {{file}}. Conservez-la avant de continuer.",
+    "backupAgain": "Télécharger à nouveau",
+    "backupFirst": "Le bouton de suppression s'active une fois la sauvegarde téléchargée."
   }
 }

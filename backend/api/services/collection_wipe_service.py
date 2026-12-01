@@ -5,10 +5,10 @@ Steps the UI walks through, all checked again here:
    (``a + b``) and the exact phrase to type. The answer is kept only server-side,
    expires after 5 minutes and is single use.
 2. The admin types the phrase and the sum result.
-3. The admin presses the final confirm button, which posts both.
-
-Before deleting, a database backup is created (``BackupService.create``); if it
-cannot be made the wipe is refused, so the data can always be restored.
+3. ``POST …/backup`` (same answers) creates a fresh database backup right then and
+   ``GET …/backup/{challenge_id}/download`` hands the file to the admin.
+4. The admin presses the final confirm button. The wipe is refused unless the backup
+   of step 3 exists and was downloaded, so the data can always be restored.
 
 Kept: catalogs and their items, images and price history, categories, part types,
 suppliers, accessory stock, users, tokens, settings and exchange rates.
@@ -57,11 +57,16 @@ COUNTED = {
 }
 
 
+BACKUP_WINDOW_SECONDS = 900  # time to download the backup and confirm once it exists
+
+
 @dataclass
 class _Challenge:
     answer: int
     expires_at: float
     user_id: str
+    backup_id: str | None = None
+    downloaded: bool = False
 
 
 _CHALLENGES: dict[str, _Challenge] = {}
@@ -119,17 +124,50 @@ class CollectionWipeService:
         }
 
     @staticmethod
-    def verify(challenge_id: str, answer: int, phrase: str, user_id: str) -> None:
-        """Consume the challenge; raise ValidationError when anything does not match."""
+    def check(challenge_id: str, answer: int, phrase: str, user_id: str) -> _Challenge:
+        """Validate the confirmation. A wrong answer or phrase burns the challenge."""
         now = time.time()
         _purge_expired(now)
-        found = _CHALLENGES.pop(challenge_id, None)  # single use, even on failure
+        found = _CHALLENGES.get(challenge_id)
         if found is None or found.user_id != user_id:
+            _CHALLENGES.pop(challenge_id, None)
             raise ValidationError("La confirmación venció o no es válida. Empezá de nuevo.")
         if phrase.strip().upper() != CONFIRM_PHRASE:
+            _CHALLENGES.pop(challenge_id, None)
             raise ValidationError(f'Escribí exactamente "{CONFIRM_PHRASE}".')
         if answer != found.answer:
+            _CHALLENGES.pop(challenge_id, None)
             raise ValidationError("El resultado de la suma no es correcto.")
+        return found
+
+    @staticmethod
+    def attach_backup(challenge: _Challenge, backup_id: str) -> None:
+        """Remember the backup made for this wipe and give time to download it."""
+        challenge.backup_id = backup_id
+        challenge.downloaded = False
+        challenge.expires_at = time.time() + BACKUP_WINDOW_SECONDS
+
+    @staticmethod
+    def backup_for_download(challenge_id: str, user_id: str) -> str:
+        """Backup id of a live challenge owned by ``user_id``; marks it as downloaded."""
+        _purge_expired(time.time())
+        found = _CHALLENGES.get(challenge_id)
+        if found is None or found.user_id != user_id or found.backup_id is None:
+            raise ValidationError("No hay un backup preparado para esta confirmación.")
+        found.downloaded = True
+        return found.backup_id
+
+    @staticmethod
+    def require_downloaded_backup(challenge: _Challenge) -> str:
+        if challenge.backup_id is None:
+            raise ValidationError("Primero generá el backup.")
+        if not challenge.downloaded:
+            raise ValidationError("Primero descargá el backup.")
+        return challenge.backup_id
+
+    @staticmethod
+    def consume(challenge_id: str) -> None:
+        _CHALLENGES.pop(challenge_id, None)
 
     async def wipe(self) -> dict[str, int]:
         existing = await self._existing_tables()

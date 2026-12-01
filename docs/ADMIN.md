@@ -97,8 +97,11 @@ docker exec hoard_backend python -m tools.unify_categories --yes   # aplica
 ### Borrar toda la colección (UI)
 
 Configuración › Datos › "Borrar toda la colección" (solo admin): frase + suma + botón,
-backup `pre-wipe` previo obligatorio. API: `POST /api/admin/collection-wipe/challenge` y
-`POST /api/admin/collection-wipe` (`challenge_id`, `answer`, `phrase`). A diferencia de
+backup `pre-wipe` generado en el momento y descargado por el admin antes de borrar. API:
+`POST /api/admin/collection-wipe/challenge` (incluye `latest_backup`),
+`POST /api/admin/collection-wipe/backup` (crea el backup; mismo cuerpo `challenge_id`,
+`answer`, `phrase`), `GET /api/admin/collection-wipe/backup/{challenge_id}/download` y
+`POST /api/admin/collection-wipe`, que exige que ese backup exista y se haya descargado. A diferencia de
 `tools/reset_data`, conserva los catálogos.
 
 ## Esquema y migraciones
