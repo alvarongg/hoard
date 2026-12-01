@@ -460,7 +460,9 @@
     },
     "collections": {
       "label": "Target collections"
-    }
+    },
+    "priorityBadge": "Priority: {{value}}",
+    "urgencyBadge": "Urgency: {{value}}"
   },
   "errors": {
     "generic": "Something went wrong",
@@ -2249,5 +2251,14 @@
     "conditionOf": "Condition of {{copy}}",
     "partOf": "{{part}} of {{copy}}",
     "missing": "Missing"
+  },
+  "itemOrigin": {
+    "label": "Item origin",
+    "category": "Category",
+    "platform": "Platform",
+    "catalog": "Catalog",
+    "region": "Region",
+    "language": "Language",
+    "year": "Year"
   }
 }

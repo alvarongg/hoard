@@ -22,6 +22,7 @@ from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.audit_service import AuditService, snapshot
 from api.services.collection_sub_category_service import allowed_sub_category_ids
+from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.field_schema_service import FieldSchemaService
 from api.services.item_parts_service import ItemPartsService
 from api.services.trash_service import TrashService
@@ -73,7 +74,7 @@ class CollectionItemService:
     @staticmethod
     def _load_options():
         return (
-            selectinload(CollectionItem.catalog_item).selectinload(CatalogItem.catalog),
+            origin_loader(CollectionItem.catalog_item),
             selectinload(CollectionItem.memberships),
         )
 
@@ -193,6 +194,7 @@ class CollectionItemService:
             item.supplier_name = sup_names.get(item.supplier_id or "")  # type: ignore[attr-defined]
             catalog = item.catalog_item.catalog if item.catalog_item else None
             item.sub_category_id = catalog.sub_category_id if catalog else None  # type: ignore[attr-defined]
+        await decorate_covers(self._db, items)
 
     # ------------------------------------------------------------------
     # Writes

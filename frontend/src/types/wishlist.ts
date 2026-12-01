@@ -1,3 +1,5 @@
+import type { ItemOrigin } from "./itemOrigin";
+
 export type Urgency = "low" | "medium" | "high" | "critical";
 export type Priority = 1 | 2 | 3 | 4 | 5;
 export type SightingDecision = "buy" | "pass" | "wait" | "negotiate";
@@ -21,6 +23,9 @@ export interface WishlistItem {
   id: string;
   catalogTitle?: string | null;
   catalogCoverImageUrl?: string | null;
+  /** Remote original of a mirrored cover, tried when the local copy fails. */
+  catalogCoverFallbackUrl?: string | null;
+  origin?: ItemOrigin | null;
   collectionId: string;
   /** Every collection this single entry is sought for (primary first). */
   collectionIds?: string[];

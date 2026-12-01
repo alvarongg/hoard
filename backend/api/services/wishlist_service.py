@@ -6,11 +6,11 @@ from datetime import date, datetime
 
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
 
 from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem, membership_filter
 from api.models.wishlist import WishlistItem, WishlistSighting
+from api.schemas.item_origin import catalog_display_fields
 from api.schemas.wishlist import (
     PriceAggregates,
     SightingCreate,
@@ -23,6 +23,7 @@ from api.schemas.wishlist import (
 )
 from api.services.audit_service import AuditService, snapshot
 from api.services.collection_item_service import CollectionItemService
+from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
 from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
 from core.dialect import supports_views
@@ -55,7 +56,7 @@ class WishlistService:
         limit: int = 100,
     ) -> list[WishlistItem]:
         """Return wishlist items filtered by optional criteria, with pagination."""
-        query = select(WishlistItem).options(selectinload(WishlistItem.catalog_item))
+        query = select(WishlistItem).options(origin_loader(WishlistItem.catalog_item))
 
         if collection_id is not None:
             query = query.where(
@@ -142,12 +143,13 @@ class WishlistService:
         return {"state": "none"}
 
     async def decorate_ownership(self, items: list[WishlistItem]) -> None:
-        """Attach ``ownership`` to every wishlist item (read-only attribute)."""
+        """Attach ``ownership`` and the resolved cover to every wishlist item."""
         for item in items:
             item.ownership = await self.ownership_for(  # type: ignore[attr-defined]
                 item.collection_id, item.catalog_item_id
             )
         await self._links.decorate(items)
+        await decorate_covers(self._db, items)
 
     async def acquire_existing(
         self, wishlist_item_id: str, collection_item_id: str
@@ -179,7 +181,7 @@ class WishlistService:
         item = (
             await self._db.execute(
                 select(WishlistItem)
-                .options(selectinload(WishlistItem.catalog_item))
+                .options(origin_loader(WishlistItem.catalog_item))
                 .where(WishlistItem.id == wishlist_item_id)
             )
         ).scalar_one_or_none()
@@ -224,7 +226,7 @@ class WishlistService:
                 "acquired_collection_item_id": item.acquired_collection_item_id,
                 "ownership": getattr(item, "ownership", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
-                "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
+                **catalog_display_fields(item, item.catalog_item),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,
                 "price_aggregates": aggregates,

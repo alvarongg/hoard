@@ -128,6 +128,7 @@ Este estado también decide qué precio de PriceCharting se usa para valorar la 
 ## Wishlist
 
 - **Alta**: desde un ítem de catálogo ("Agregar a wishlist") o desde la página de la wishlist. Se define prioridad, urgencia, **precio máximo** y moneda (ARS/USD), condición deseada, si debe estar completo, variante específica y notas de búsqueda.
+- **Qué ítem es cada tarjeta**: las tarjetas y fichas de la wishlist, las tarjetas grises de wishlist dentro de una colección, las tarjetas y fichas de ejemplares y los resultados de "Mis ítems" muestran chips con el origen del ítem: **categoría › subcategoría** (por ejemplo "Videojuegos › Nintendo 64"), plataforma o catálogo cuando aportan algo distinto, **región** (por ejemplo "NA"), idioma y año. Las insignias de la wishlist dicen "Prioridad: …" y "Urgencia: …".
 - **Avistamientos**: registrás dónde y a qué precio viste el ítem; se calculan agregados (promedio, mínimo y máximo, y cantidad de avistamientos).
 - **Varias colecciones, un solo registro**: un ítem de wishlist puede buscarse para varias colecciones. Se registra una vez (si lo agregás de nuevo para otra colección, se suma esa colección al mismo registro). La wishlist muestra las colecciones destino como chips y se filtra por colección. Se editan en "Editar".
 - **Dentro de la colección**: el detalle de la colección tiene una sola vista de buscar, filtrar y listar. Los ítems de wishlist de esa colección aparecen ahí como tarjetas grises con la insignia "Wishlist" (se pueden ocultar con la casilla) y llevan al ítem de la wishlist. "Agregar a la wishlist" asigna un ítem de los catálogos de la colección.
@@ -207,6 +208,10 @@ La aplicación es una PWA instalable (la actualización se ofrece con un aviso, 
 - No se encolan operaciones que necesitan al servidor en el momento: backups, importación de catálogos, biblioteca de catálogos y consulta de precios.
 - Antes de reenviar una edición o baja se compara la fecha de modificación del servidor: si cambió desde que encolaste, queda en **conflicto** y elegís "Mantener mi cambio" o "Descartar mi cambio". Un error 4xx marca la operación como **fallida** (se puede reintentar o descartar). Un error de red reintenta hasta 5 veces.
 - El panel **Estado de sincronización** muestra pendientes, aplicadas, en conflicto y fallidas.
+
+### Portadas sin internet
+
+Las portadas de wishlist, ejemplares, "Mis ítems", estantería y faltantes usan la **copia local** de la imagen del catálogo (`/uploads/catalog/...`, la misma que ve la página del catálogo). Si la portada todavía no está copiada, la tarjeta muestra la imagen remota mientras tanto y el servidor la deja en cola para el espejo; si no hay portada, usa la primera imagen de tipo caja frontal; si nada carga, se ve el marcador gris. Algunas fuentes (por ejemplo libretro-thumbnails para revisiones "Rev 1/Rev 2") guardan la imagen como un enlace simbólico de git: la URL remota devuelve texto y no una imagen, así que esa portada solo se ve desde la copia local.
 
 ## Importar, exportar y backups
 

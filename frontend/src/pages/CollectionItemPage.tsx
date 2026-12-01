@@ -20,6 +20,7 @@ import { Button } from "../components/ui/Button";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Input } from "../components/ui/Input";
 import { ItemCover } from "../components/ui/ItemCover";
+import { ItemOriginChips } from "../components/items/ItemOriginChips";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Select } from "../components/ui/Select";
 import { useCollection } from "../hooks/useCollection";
@@ -171,13 +172,16 @@ export function CollectionItemPage() {
       <div className="mt-3 flex flex-wrap items-start gap-4">
         <ItemCover
           src={data.primaryImagePath ? uploadUrl(data.primaryImagePath) : data.catalogCoverImageUrl}
-          fallbackSrc={data.catalogCoverImageUrl}
+          fallbackSrc={
+            data.primaryImagePath ? data.catalogCoverImageUrl : data.catalogCoverFallbackUrl
+          }
           title={data.catalogTitle ?? ""}
           size="lg"
         />
         <div className="min-w-0 flex-1">
           <h1 className="text-2xl font-bold text-gray-900">{data.catalogTitle}</h1>
           {data.catalogName && <p className="text-sm text-gray-500">{data.catalogName}</p>}
+          <ItemOriginChips origin={data.origin} className="mt-1" />
           <ItemBadges item={data} />
           <p role="status" className="mt-2 text-sm text-green-700">
             {message}

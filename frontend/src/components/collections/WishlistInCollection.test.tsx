@@ -8,7 +8,16 @@ import { WishlistInCollection } from "./WishlistInCollection";
 expect.extend(toHaveNoViolations);
 
 const entries = [
-  { id: "w1", catalogTitle: "Zelda", catalogCoverImageUrl: null },
+  {
+    id: "w1",
+    catalogTitle: "Zelda",
+    catalogCoverImageUrl: "/uploads/catalog/93/93.webp",
+    catalogCoverFallbackUrl: "https://raw.example/Zelda%20%28USA%29.png",
+    origin: {
+      category: "Videojuegos", subCategory: "NES", catalogId: "c", catalogName: "NES",
+      platform: "NES", region: "NA", language: null, year: 1986,
+    },
+  },
   { id: "w2", catalogTitle: "Metroid", catalogCoverImageUrl: null },
 ];
 
@@ -35,6 +44,7 @@ vi.mock("react-i18next", () => ({
             "common.cancel": "Cancel",
             "common.loading": "Loading",
             "ui.close": "Close",
+            "itemOrigin.label": "Item origin",
           } as Record<string, string>)[key] ?? key,
   }),
 }));
@@ -53,6 +63,20 @@ describe("WishlistInCollection", () => {
     const link = screen.getByRole("link", { name: /Zelda/ });
     expect(link).toHaveAttribute("href", "/wishlist/w1");
     expect(screen.getAllByText("Wishlist")).toHaveLength(2);
+  });
+
+  it("shows the category path and region of each wishlist card", () => {
+    setup();
+    const link = screen.getByRole("link", { name: /Zelda/ });
+    expect(link).toHaveTextContent("Videojuegos › NES");
+    expect(link).toHaveTextContent("NA");
+  });
+
+  it("shows the offline cover of the wishlist entry", () => {
+    setup();
+    expect(screen.getByRole("img", { name: "Zelda" })).toHaveAttribute(
+      "src", "/uploads/catalog/93/93.webp",
+    );
   });
 
   it("narrows the cards by the search text", () => {

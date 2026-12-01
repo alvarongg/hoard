@@ -32,6 +32,7 @@ export interface MissingItem {
   region: string | null;
   releaseYear: number | null;
   coverUrl: string | null;
+  coverFallbackUrl?: string | null;
   priceUsd: number | null;
   inWishlist: boolean;
   wishlistItemId: string | null;

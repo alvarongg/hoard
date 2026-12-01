@@ -5,6 +5,7 @@ import { useWishlist } from "../../hooks/useWishlist";
 import { FadeIn } from "../motion";
 import { Button } from "../ui/Button";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "../items/ItemOriginChips";
 import { AddToWishlistDialog } from "./AddToWishlistDialog";
 
 interface WishlistInCollectionProps {
@@ -56,12 +57,16 @@ export function WishlistInCollection({ collectionId, query }: WishlistInCollecti
                   </span>
                   <ItemCover
                     src={entry.catalogCoverImageUrl}
+                    fallbackSrc={entry.catalogCoverFallbackUrl}
                     title={entry.catalogTitle ?? ""}
                     size="md"
                   />
-                  <span className="min-w-0 flex-1 pt-5 font-semibold">
-                    {entry.catalogTitle ?? entry.id.slice(0, 8)}
-                  </span>
+                  <div className="min-w-0 flex-1 space-y-1 pt-5">
+                    <span className="block font-semibold">
+                      {entry.catalogTitle ?? entry.id.slice(0, 8)}
+                    </span>
+                    <ItemOriginChips origin={entry.origin} />
+                  </div>
                 </Link>
               </FadeIn>
             </li>

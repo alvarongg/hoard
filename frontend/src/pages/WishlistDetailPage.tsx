@@ -11,6 +11,7 @@ import { PriceWatchPanel } from "../components/priceWatch/PriceWatchPanel";
 import { PriceChartingUrlEditor } from "../components/priceHistory/PriceChartingUrlEditor";
 import { GlobalPriceCard } from "../components/priceHistory/GlobalPriceCard";
 import { ItemCover } from "../components/ui/ItemCover";
+import { ItemOriginChips } from "../components/items/ItemOriginChips";
 import { SightingList } from "../components/wishlist/SightingList";
 import { SightingForm } from "../components/wishlist/SightingForm";
 import { WishlistCollectionChips } from "../components/wishlist/WishlistCollectionChips";
@@ -140,6 +141,7 @@ export function WishlistDetailPage() {
         <div className="flex items-start justify-between gap-4">
           <ItemCover
             src={item.catalogCoverImageUrl}
+            fallbackSrc={item.catalogCoverFallbackUrl}
             title={item.catalogTitle ?? ""}
             size="lg"
           />
@@ -152,6 +154,8 @@ export function WishlistDetailPage() {
                 <Badge label={t("wishlist.acquired")} tone="success" />
               )}
             </div>
+
+            <ItemOriginChips origin={item.origin} className="mt-2" />
 
             <div className="mt-2 flex flex-wrap gap-2">
               <PriorityBadge priority={item.priority} />

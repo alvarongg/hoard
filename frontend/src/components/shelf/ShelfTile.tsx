@@ -36,7 +36,10 @@ export function ShelfTile({ entry, collectionId, mode, width }: ShelfTileProps) 
       style={{ width }}
       className="group flex flex-col gap-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
     >
-      <ItemCover src={src} title={entry.title} size="fluid" className="transition-transform group-hover:scale-[1.03] motion-reduce:transition-none" />
+      <ItemCover
+        src={src}
+        fallbackSrc={entry.photoPath ? entry.coverUrl : entry.coverFallbackUrl}
+        title={entry.title} size="fluid" className="transition-transform group-hover:scale-[1.03] motion-reduce:transition-none" />
       <span aria-hidden="true" className="line-clamp-2 text-xs font-medium text-content">{entry.title}</span>
     </Link>
   );

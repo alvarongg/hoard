@@ -83,7 +83,12 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                   key={item.id}
                   className="flex gap-3 rounded-lg border border-border bg-surface p-3"
                 >
-                  <ItemCover src={item.coverUrl} title={item.title} size="md" />
+                  <ItemCover
+                    src={item.coverUrl}
+                    fallbackSrc={item.coverFallbackUrl}
+                    title={item.title}
+                    size="md"
+                  />
                   <div className="flex min-w-0 flex-1 flex-col gap-1">
                     <Link
                       to={`/catalogs/${catalogId}/items/${item.id}`}

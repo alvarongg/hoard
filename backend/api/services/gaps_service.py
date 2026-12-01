@@ -18,6 +18,7 @@ from api.models.collection import CollectionItem, membership_filter
 from api.models.price_history import CatalogPriceHistory
 from api.models.wishlist import WishlistItem
 from api.services.collection_catalog_service import resolve_catalog_ids
+from api.services.cover_resolver import apply_covers
 from core.text_search import escape_like, tokenize
 
 SORTS = ("title", "price_asc", "price_desc", "year", "priority")
@@ -125,6 +126,7 @@ class GapsService:
                 select(
                     CatalogItem.id, CatalogItem.title, CatalogItem.region,
                     CatalogItem.release_year, CatalogItem.cover_image_url, price,
+                    CatalogItem.images,
                 )
                 .where(*conds)
                 .order_by(*self._order(sort, wished), CatalogItem.title, CatalogItem.id)
@@ -132,6 +134,7 @@ class GapsService:
             )
         ).all()
         items = [self._row(r, wished) for r in rows]
+        await apply_covers(self._db, items, {r[0]: (r[4], r[6]) for r in rows})
         return {
             "items": items, "total": total, "skip": skip, "limit": limit,
             "estimated_cost_usd": round(float(cost or 0), 2),

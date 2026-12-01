@@ -460,7 +460,9 @@
     },
     "collections": {
       "label": "Collections cibles"
-    }
+    },
+    "priorityBadge": "Priorité : {{value}}",
+    "urgencyBadge": "Urgence : {{value}}"
   },
   "errors": {
     "generic": "Quelque chose s'est mal passé",
@@ -2249,5 +2251,14 @@
     "conditionOf": "État de {{copy}}",
     "partOf": "{{part}} de {{copy}}",
     "missing": "Manquant"
+  },
+  "itemOrigin": {
+    "label": "Origine de l'article",
+    "category": "Catégorie",
+    "platform": "Plateforme",
+    "catalog": "Catalogue",
+    "region": "Région",
+    "language": "Langue",
+    "year": "Année"
   }
 }
