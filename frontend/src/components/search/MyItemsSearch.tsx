@@ -262,7 +262,12 @@ export function MyItemsSearch({ collectionId }: Props) {
           </div>
         </form>
 
-        <p className="mt-3 text-sm text-content-muted" role="status" aria-live="polite">
+        <p
+          className="mt-3 text-sm text-content-muted"
+          role="status"
+          aria-live="polite"
+          data-testid="search-count"
+        >
           {data ? t("mySearch.count", { count: data.total }) : ""}
         </p>
 
@@ -273,6 +278,7 @@ export function MyItemsSearch({ collectionId }: Props) {
         {data && data.items.length === 0 && <EmptyState title={t("mySearch.empty")} description={t("mySearch.emptyHint")} />}
         {data && data.items.length > 0 && (
           <ul
+            data-testid="search-results"
             className={
               state.view === "grid"
                 ? "mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3"

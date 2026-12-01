@@ -126,23 +126,23 @@ test('collection search: text, filters, URL state, add to another collection', a
   await addItem(request, a, second.id, { notes: `${marker} suelto`, condition: 'poor', purchase_price: 10 });
 
   await page.goto(`/my-items?q=${marker}`);
-  await expect(page.getByRole('status')).toContainText('2');
-  await expect(page.getByRole('list').getByRole('listitem')).toHaveCount(2);
+  await expect(page.getByTestId('search-count')).toContainText('2');
+  await expect(page.getByTestId('search-results').getByRole('listitem')).toHaveCount(2);
 
   // Condition facet narrows the result and the URL keeps the state.
   await page.getByRole('checkbox', { name: /Poor|Malo|Pobre/i }).first().check();
   await expect(page).toHaveURL(new RegExp(`q=${marker}.*condition=poor|condition=poor.*q=${marker}`));
-  await expect(page.getByRole('list').getByRole('listitem')).toHaveCount(1);
+  await expect(page.getByTestId('search-results').getByRole('listitem')).toHaveCount(1);
 
   // Reloading restores the same filtered view from the URL alone.
   await page.reload();
-  await expect(page.getByRole('list').getByRole('listitem')).toHaveCount(1);
+  await expect(page.getByTestId('search-results').getByRole('listitem')).toHaveCount(1);
   await page.getByRole('button', { name: /clear|limpiar/i }).click();
-  await expect(page.getByRole('list').getByRole('listitem')).toHaveCount(2);
+  await expect(page.getByTestId('search-results').getByRole('listitem')).toHaveCount(2);
 
   // Range filter on what was paid (USD).
   await page.getByLabel(/paid from|pagado desde/i).fill('30');
-  await expect(page.getByRole('list').getByRole('listitem')).toHaveCount(1);
+  await expect(page.getByTestId('search-results').getByRole('listitem')).toHaveCount(1);
   await page.getByLabel(/paid from|pagado desde/i).fill('');
 
   // Header search box goes to the same page.
@@ -174,5 +174,5 @@ test('collection page embeds the same search scoped to that collection', async (
   await page.goto(`/collections/${a}`);
   await page.getByText(/search and filter in this collection|buscar y filtrar en esta colección/i).click();
   await page.getByRole('searchbox', { name: /^(text|texto)$/i }).fill(marker);
-  await expect(page.getByRole('status')).toContainText('1');
+  await expect(page.getByTestId('search-count')).toContainText('1');
 });
