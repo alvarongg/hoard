@@ -174,3 +174,34 @@ async def test_request_check_toggle_and_delete(client: AsyncClient, ids) -> None
     assert (await client.get("/api/extension/watches")).json() == []
     assert (await client.delete(f"/api/price-watches/{w['id']}")).status_code == 204
     assert (await client.get("/api/price-watches")).json() == []
+
+
+async def test_watch_exposes_scan_state_and_extension_heartbeat(client: AsyncClient, ids) -> None:
+    created = await _create(client, ids["wl"])
+    assert created["scan_state"] == "pending"
+    assert created["next_check_at"] is None
+    assert (await client.get("/api/price-watches/extension-status")).json()["last_seen_at"] is None
+    await client.get("/api/extension/watches")
+    status = (await client.get("/api/price-watches/extension-status")).json()
+    assert status["last_seen_at"] is not None and status["cycle_minutes"] == 5
+    await client.post(
+        f"/api/extension/watches/{created['id']}/observations",
+        json={"ok": False, "error": "sin permiso para https://x/*"},
+    )
+    watch = (await client.get("/api/extension/watches")).json()[0]
+    assert watch["scan_state"] == "error"
+    assert watch["last_error"].startswith("sin permiso")
+    assert watch["next_check_at"] is not None
+
+
+async def test_daily_entry_is_saved_even_when_price_does_not_change(client: AsyncClient, ids) -> None:
+    created = await _create(client, ids["wl"])
+    obs = {"ok": True, "price_text": "US$ 20.00", "name_text": "Zelda"}
+    for _ in range(2):
+        r = await client.post(f"/api/extension/watches/{created['id']}/observations", json=obs)
+        assert r.status_code == 201
+    daily = (await client.get(f"/api/price-watches/{created['id']}/daily")).json()
+    assert len(daily) == 1  # idempotent per day
+    assert daily[0]["status"] == "first"
+    assert daily[0]["reads_count"] == 2
+    assert float(daily[0]["price"]) == 20.0

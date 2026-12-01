@@ -8,6 +8,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.auth import get_current_user
 from api.models.user import User
 from api.schemas.price_watch import (
+    DailyEntryResponse,
     ObservationIn,
     ObservationResponse,
     WatchCreate,
@@ -38,6 +39,12 @@ async def list_watches(
     return [await svc.serialize(w) for w in await svc.list(wishlist_item_id)]
 
 
+@router.get("/extension-status")
+async def extension_status(svc: PriceWatchService = Depends(get_service)) -> dict:
+    """When the browser extension last called the API (heartbeat shown in the app)."""
+    return await svc.extension_status()
+
+
 @router.put("/{watch_id}", response_model=WatchResponse)
 async def update_watch(
     watch_id: str, body: WatchUpdate, svc: PriceWatchService = Depends(get_service)
@@ -63,6 +70,15 @@ async def observations(
 ):
     await svc.get(watch_id)
     return await svc.observations(watch_id, days)
+
+
+@router.get("/{watch_id}/daily", response_model=list[DailyEntryResponse])
+async def daily_entries(
+    watch_id: str, days: int = Query(365, ge=1, le=3650),
+    svc: PriceWatchService = Depends(get_service),
+):
+    """One entry per day (read changed/unchanged, no_reading or error)."""
+    return await svc.daily(watch_id, days)
 
 
 @router.get("/{watch_id}/analysis")
@@ -95,6 +111,7 @@ async def wishlist_candidates(
 
 @ext_router.get("/watches", response_model=list[WatchResponse])
 async def extension_watches(svc: PriceWatchService = Depends(get_service)) -> list[dict]:
+    await svc.touch_extension()
     watches = await svc.list(only_enabled=True)
     if is_offline():  # global price lookups (PriceCharting) need the internet
         watches = [w for w in watches if w.source != "pricecharting"]

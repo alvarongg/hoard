@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
 
@@ -96,6 +96,9 @@ class WatchResponse(BaseModel):
     created_at: datetime
     item_title: str | None = None
     due: bool = False
+    scan_state: str = "pending"
+    next_check_at: datetime | None = None
+    check_requested_at: datetime | None = None
 
 
 class ObservationIn(BaseModel):
@@ -157,3 +160,19 @@ class WishlistCandidate(BaseModel):
     title: str
     max_price: Decimal | None = None
     currency: str | None = None
+
+
+class DailyEntryResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    day: date
+    status: str
+    price: Decimal | None = None
+    currency: str | None = None
+    price_usd: Decimal | None = None
+    price_ars: Decimal | None = None
+    in_stock: bool | None = None
+    extra_prices: dict[str, float | None] | None = None
+    reads_count: int = 0
+    last_read_at: datetime | None = None
+    error: str | None = None

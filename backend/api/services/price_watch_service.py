@@ -9,17 +9,43 @@ from typing import Any
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from api.models.app_setting import AppSetting
 from api.models.catalog import CatalogItem
-from api.models.price_watch import PriceObservation, PriceWatch
+from api.models.price_watch import PriceDailyEntry, PriceObservation, PriceWatch
 from api.models.wishlist import WishlistItem
 from api.schemas.price_watch import ObservationIn, WatchCreate, WatchUpdate
 from api.services.fx_service import FxService, analyze_move
+from api.services.price_daily_service import PriceDailyService
 from api.services.price_parse import default_currency_for, domain_of, parse_price, parse_stock
 from core.exceptions import NotFoundError, ValidationError
+
+EXTENSION_SEEN_KEY = "extension_last_seen"
+EXTENSION_CYCLE_MINUTES = 5
 
 
 def _now() -> datetime:
     return datetime.now(UTC).replace(tzinfo=None)
+
+
+def next_check_at(watch: PriceWatch, now: datetime | None = None) -> datetime | None:
+    """When the extension should read this watch next (None: unknown/paused)."""
+    if not watch.enabled or watch.last_checked_at is None:
+        return None
+    due_at = watch.last_checked_at + timedelta(minutes=watch.interval_minutes)
+    if watch.check_requested_at and watch.check_requested_at > watch.last_checked_at:
+        return watch.check_requested_at
+    return due_at
+
+
+def scan_state(watch: PriceWatch, now: datetime | None = None) -> str:
+    """paused | pending (never read) | error | due | ok."""
+    if not watch.enabled:
+        return "paused"
+    if watch.last_checked_at is None:
+        return "pending"
+    if watch.last_status == "error":
+        return "error"
+    return "due" if is_due(watch, now) else "ok"
 
 
 def is_due(watch: PriceWatch, now: datetime | None = None) -> bool:
@@ -186,6 +212,7 @@ class PriceWatchService:
             obs.in_stock = parse_stock(data.stock_text)
 
         self._s.add(obs)
+        await self._s.flush()
         watch.last_checked_at = now
         watch.last_status = "ok" if obs.ok else "error"
         watch.last_error = obs.error
@@ -198,6 +225,7 @@ class PriceWatchService:
             from api.services.pricecharting_service import PriceChartingService
 
             await PriceChartingService(self._s).after_observation(watch, obs)
+        await PriceDailyService(self._s).record(watch, obs)
         await self._s.commit()
         await self._s.refresh(obs)
         return obs
@@ -236,4 +264,25 @@ class PriceWatchService:
         data = {c.name: getattr(watch, c.name) for c in watch.__table__.columns}
         data["item_title"] = await self._item_title(watch.wishlist_item_id)
         data["due"] = is_due(watch)
+        data["scan_state"] = scan_state(watch)
+        data["next_check_at"] = next_check_at(watch)
         return data
+
+    async def touch_extension(self) -> None:
+        """Remember that the extension just called the API (shown as 'last seen' in the app)."""
+        row = await self._s.get(AppSetting, EXTENSION_SEEN_KEY)
+        value = {"at": _now().isoformat()}
+        if row is None:
+            self._s.add(AppSetting(key=EXTENSION_SEEN_KEY, value=value))
+        else:
+            row.value = value
+        await self._s.commit()
+
+    async def extension_status(self) -> dict[str, Any]:
+        row = await self._s.get(AppSetting, EXTENSION_SEEN_KEY)
+        seen = row.value.get("at") if row and row.value else None
+        return {"last_seen_at": seen, "cycle_minutes": EXTENSION_CYCLE_MINUTES}
+
+    async def daily(self, watch_id: str, days: int = 365) -> list[PriceDailyEntry]:
+        await self.get(watch_id)
+        return await PriceDailyService(self._s).list(watch_id, days)
