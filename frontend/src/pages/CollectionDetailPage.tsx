@@ -3,12 +3,10 @@ import { useTranslation } from "react-i18next";
 import { Link, useParams, useNavigate } from "react-router-dom";
 import { useCollection } from "../hooks/useCollection";
 import { useCollectionItems } from "../hooks/useCollectionItems";
-import { useCollectionCatalogItems } from "../hooks/useCollectionCatalogItems";
-import { ItemList } from "../components/items/ItemList";
 import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
 import { MyItemsSearch } from "../components/search/MyItemsSearch";
+import { WishlistInCollection } from "../components/collections/WishlistInCollection";
 import { AddItemDialog } from "../components/items/AddItemDialog";
-import { CollectionItemEditForm } from "../components/items/CollectionItemEditForm";
 import { TransactionList } from "../components/transactions/TransactionList";
 import { TransactionForm } from "../components/transactions/TransactionForm";
 import { InvestmentSummary } from "../components/transactions/InvestmentSummary";
@@ -16,21 +14,15 @@ import { useTransactions, useItemInvestment } from "../hooks/useTransactions";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Button } from "../components/ui/Button";
-import { Modal } from "../components/ui/Modal";
-import type { CollectionItemFilters } from "../services/collectionItemsApi";
 
 export function CollectionDetailPage() {
   const { t } = useTranslation();
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const collection = useCollection(id ?? "");
-  const [filters, setFilters] = useState<CollectionItemFilters>({});
-  const items = useCollectionItems(id ?? "", filters);
-  const { items: catalogItemsList } = useCollectionCatalogItems(id);
+  const items = useCollectionItems(id ?? "");
   const [showAddItemModal, setShowAddItemModal] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
-  const [editItemId, setEditItemId] = useState<string | null>(null);
 
   if (collection.isLoading) {
     return (
@@ -99,75 +91,15 @@ export function CollectionDetailPage() {
         <CollectionCatalogsSection collectionId={id!} />
       </section>
 
-      <details
-        className="mt-6 rounded-lg border border-border p-3"
-        onToggle={(e) => setSearchOpen(e.currentTarget.open)}
-      >
-        <summary className="cursor-pointer text-base font-semibold">
-          {t("mySearch.inCollection")}
-        </summary>
-        {searchOpen && (
-          <div className="mt-4">
-            <MyItemsSearch collectionId={id} />
-          </div>
-        )}
-      </details>
-
-      <section aria-label={t("collections.items")} className="mt-6">
-        <h2 className="text-lg font-semibold text-gray-900">
-          {t("collections.items")}
-        </h2>
-        <fieldset className="mt-2 flex flex-wrap items-center gap-4 text-sm">
-          <legend className="sr-only">{t("parts.filters.title")}</legend>
-          <label className="flex items-center gap-1">
-            <input
-              type="checkbox"
-              checked={filters.toComplete === true}
-              onChange={(e) => setFilters((f) => ({ ...f, toComplete: e.target.checked ? true : undefined }))}
-            />
-            {t("parts.incomplete")}
-          </label>
-          <label className="flex items-center gap-1">
-            <input
-              type="checkbox"
-              checked={filters.toImprove === true}
-              onChange={(e) => setFilters((f) => ({ ...f, toImprove: e.target.checked ? true : undefined }))}
-            />
-            {t("parts.toImprove")}
-          </label>
-          <label className="flex items-center gap-1">
-            <input
-              type="checkbox"
-              checked={filters.fromWishlist === true}
-              onChange={(e) => setFilters((f) => ({ ...f, fromWishlist: e.target.checked ? true : undefined }))}
-            />
-            {t("parts.fromWishlist")}
-          </label>
-          <label className="flex items-center gap-1">
-            {t("parts.authenticity.label")}
-            <select
-              value={filters.authenticity ?? ""}
-              onChange={(e) => setFilters((f) => ({ ...f, authenticity: e.target.value || undefined }))}
-              className="rounded-md border border-gray-300 px-2 py-1"
-            >
-              <option value="">{t("parts.filters.any")}</option>
-              <option value="original">{t("parts.authenticity.original")}</option>
-              <option value="repro">{t("parts.authenticity.repro")}</option>
-              <option value="bootleg">{t("parts.authenticity.bootleg")}</option>
-            </select>
-          </label>
-        </fieldset>
+      <div className="mt-6">
+        <h2 className="text-lg font-semibold text-gray-900">{t("collections.items")}</h2>
         <div className="mt-3">
-          <ItemList
+          <MyItemsSearch
             collectionId={id}
-            items={items.data ?? []}
-            isLoading={items.isLoading}
-            error={items.error}
-            catalogItems={catalogItemsList}
-            onEdit={(itemId) => setEditItemId(itemId)}
+            renderExtra={(q) => <WishlistInCollection collectionId={id!} query={q} />}
           />
         </div>
-      </section>
+      </div>
 
       {(items.data?.length ?? 0) > 0 && (
         <section aria-label={t("transactions.title")} className="mt-8">
@@ -202,34 +134,6 @@ export function CollectionDetailPage() {
         isOpen={showAddItemModal}
         onClose={() => setShowAddItemModal(false)}
       />
-
-      {editItemId && (
-        <Modal
-          isOpen={Boolean(editItemId)}
-          onClose={() => setEditItemId(null)}
-          title={t("items.edit")}
-        >
-          {(() => {
-            const editing = (items.data ?? []).find(
-              (i) => i.id === editItemId,
-            );
-            if (!editing) return null;
-            return (
-              <CollectionItemEditForm
-                item={editing}
-                isLoading={items.updateItem.isPending}
-                onSubmit={(data) =>
-                  items.updateItem.mutate(
-                    { id: editItemId, data },
-                    { onSuccess: () => setEditItemId(null) },
-                  )
-                }
-                onCancel={() => setEditItemId(null)}
-              />
-            );
-          })()}
-        </Modal>
-      )}
     </main>
   );
 }

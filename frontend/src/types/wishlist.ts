@@ -12,11 +12,19 @@ export interface WishlistOwnership {
   editionCatalogItemId?: string | null;
 }
 
+export interface WishlistCollectionRef {
+  id: string;
+  name: string;
+}
+
 export interface WishlistItem {
   id: string;
   catalogTitle?: string | null;
   catalogCoverImageUrl?: string | null;
   collectionId: string;
+  /** Every collection this single entry is sought for (primary first). */
+  collectionIds?: string[];
+  collections?: WishlistCollectionRef[];
   catalogItemId: string;
   desiredCondition: string | null;
   desiredConditionMin: string | null;
@@ -42,6 +50,8 @@ export interface WishlistItem {
 
 export interface WishlistItemCreate {
   collectionId: string;
+  /** Extra collections for the same entry (registered once). */
+  collectionIds?: string[];
   catalogItemId: string;
   desiredCondition?: string | null;
   desiredConditionMin?: string | null;
@@ -60,6 +70,7 @@ export interface WishlistItemCreate {
 }
 
 export interface WishlistItemUpdate {
+  collectionIds?: string[];
   desiredCondition?: string | null;
   desiredConditionMin?: string | null;
   mustBeComplete?: boolean;

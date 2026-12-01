@@ -13,6 +13,7 @@ import { GlobalPriceCard } from "../components/priceHistory/GlobalPriceCard";
 import { ItemCover } from "../components/ui/ItemCover";
 import { SightingList } from "../components/wishlist/SightingList";
 import { SightingForm } from "../components/wishlist/SightingForm";
+import { WishlistCollectionChips } from "../components/wishlist/WishlistCollectionChips";
 import { AcquireDialog } from "../components/wishlist/AcquireDialog";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -103,6 +104,7 @@ export function WishlistDetailPage() {
       {
         collectionItem: result.data,
         removeFromWishlist: result.removeFromWishlist,
+        collectionId: result.collectionId,
       },
       { onSuccess: () => setIsGotItOpen(false) },
     );
@@ -158,6 +160,7 @@ export function WishlistDetailPage() {
                 <Badge label={t("wishlist.inactive")} tone="neutral" />
               )}
             </div>
+            <WishlistCollectionChips collections={item.collections} />
           </div>
 
           {!item.isAcquired && (
@@ -274,7 +277,8 @@ export function WishlistDetailPage() {
       >
         <AddToCollectionForm
           catalogItemId={item.catalogItemId}
-          fixedCollectionId={item.collectionId}
+          fixedCollectionId={(item.collections?.length ?? 0) > 1 ? undefined : item.collectionId}
+          allowedCollections={item.collections}
           showWishlistToggle
           isLoading={acquireAndAdd.isPending}
           onSubmit={handleGotIt}
