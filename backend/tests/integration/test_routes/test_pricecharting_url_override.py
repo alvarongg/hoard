@@ -1,3 +1,4 @@
+# ruff: noqa: F811  (the imported pytest fixture is used as a test argument)
 """Manual PriceCharting URL per catalog / wishlist / collection item."""
 
 from __future__ import annotations

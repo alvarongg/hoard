@@ -12,6 +12,7 @@ columns from ``core.bootstrap``).
 from collections.abc import Sequence
 
 import sqlalchemy as sa
+
 from alembic import op
 
 revision: str = "017_pricecharting_url"
