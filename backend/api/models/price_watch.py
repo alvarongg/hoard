@@ -2,10 +2,20 @@
 
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 
-from sqlalchemy import Boolean, DateTime, ForeignKey, Integer, Numeric, String, func
+from sqlalchemy import (
+    Boolean,
+    Date,
+    DateTime,
+    ForeignKey,
+    Integer,
+    Numeric,
+    String,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.types import JSON
@@ -84,3 +94,29 @@ class PriceObservation(Base, UUIDMixin):
     resolved_url: Mapped[str | None] = mapped_column(String(2000), nullable=True)
 
     watch: Mapped[PriceWatch] = relationship(back_populates="observations")
+
+
+class PriceDailyEntry(Base, UUIDMixin):
+    """One row per watch and calendar day (app timezone), whether or not the price moved.
+
+    ``status``: first | changed | unchanged (a real reading was made that day),
+    ``no_reading`` (nothing could be read; no price is invented) or ``error``.
+    """
+
+    __tablename__ = "price_daily_entries"
+    __table_args__ = (UniqueConstraint("watch_id", "day", name="uq_price_daily_watch_day"),)
+
+    watch_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("price_watches.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    day: Mapped[date] = mapped_column(Date, nullable=False, index=True)
+    status: Mapped[str] = mapped_column(String(20), nullable=False)
+    price: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
+    currency: Mapped[str | None] = mapped_column(String(3), nullable=True)
+    price_usd: Mapped[Decimal | None] = mapped_column(Numeric(14, 2), nullable=True)
+    price_ars: Mapped[Decimal | None] = mapped_column(Numeric(16, 2), nullable=True)
+    in_stock: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    extra_prices: Mapped[dict | None] = mapped_column(_JSON, nullable=True)
+    reads_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    last_read_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    error: Mapped[str | None] = mapped_column(String(500), nullable=True)

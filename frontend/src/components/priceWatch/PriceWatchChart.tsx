@@ -1,14 +1,33 @@
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-import { D3LineChart, type ChartSeries } from "../charts/D3LineChart";
+import { D3LineChart, type ChartPoint, type ChartSeries } from "../charts/D3LineChart";
 import { formatCurrency } from "../../lib/money";
+import { GLOBAL_PRICE_KEYS } from "../../types/globalPrice";
 import type { PriceObservation } from "../../types/priceWatch";
 
+interface PriceWatchChartProps {
+  observations: PriceObservation[];
+  /** Where the readings come from (domain or site name), shown in the tooltip. */
+  source?: string;
+}
+
 /** Price over time in USD (left axis) and ARS (right axis), so FX moves are visible. */
-export function PriceWatchChart({ observations }: { observations: PriceObservation[] }) {
+export function PriceWatchChart({ observations, source }: PriceWatchChartProps) {
   const { t } = useTranslation();
   const series = useMemo<ChartSeries[]>(() => {
     const valid = observations.filter((o) => o.ok && o.priceUsd != null && o.priceArs != null);
+    const details = (o: PriceObservation): string[] => {
+      const lines: string[] = [];
+      if (o.price != null && o.currency) lines.push(`${t("priceWatch.tooltip.original")}: ${formatCurrency(Number(o.price), o.currency)}`);
+      const conditions = GLOBAL_PRICE_KEYS.filter((k) => o.extraPrices?.[k] != null).map(
+        (k) => `${t(`globalPrice.conditions.${k}`)} ${formatCurrency(Number(o.extraPrices?.[k]), "USD")}`,
+      );
+      if (conditions.length) lines.push(`${t("priceWatch.tooltip.condition")}: ${conditions.join(" · ")}`);
+      if (source) lines.push(`${t("priceWatch.tooltip.source")}: ${source}`);
+      return lines;
+    };
+    const points = (pick: (o: PriceObservation) => number): ChartPoint[] =>
+      valid.map((o) => ({ x: new Date(o.observedAt), y: pick(o), details: details(o) }));
     return [
       {
         key: "usd",
@@ -16,7 +35,7 @@ export function PriceWatchChart({ observations }: { observations: PriceObservati
         color: "#16a34a",
         axis: "left",
         format: (v) => formatCurrency(v, "USD"),
-        points: valid.map((o) => ({ x: new Date(o.observedAt), y: Number(o.priceUsd) })),
+        points: points((o) => Number(o.priceUsd)),
       },
       {
         key: "ars",
@@ -24,10 +43,10 @@ export function PriceWatchChart({ observations }: { observations: PriceObservati
         color: "#2563eb",
         axis: "right",
         format: (v) => formatCurrency(v, "ARS"),
-        points: valid.map((o) => ({ x: new Date(o.observedAt), y: Number(o.priceArs) })),
+        points: points((o) => Number(o.priceArs)),
       },
     ];
-  }, [observations]);
+  }, [observations, source, t]);
 
   if (series[0]?.points.length === 0) {
     return <p className="text-sm text-content-muted">{t("priceWatch.noReadings")}</p>;

@@ -40,5 +40,19 @@ export function usePriceWatchDetail(id: string | null) {
     queryFn: () => priceWatchApi.analysis(id as string),
     enabled: !!id,
   });
-  return { observations, analysis };
+  const daily = useQuery({
+    queryKey: [...KEY, "daily", id],
+    queryFn: () => priceWatchApi.daily(id as string),
+    enabled: !!id,
+  });
+  return { observations, analysis, daily };
+}
+
+/** Heartbeat of the browser extension (last time it called the API). */
+export function useExtensionStatus() {
+  return useQuery({
+    queryKey: [...KEY, "extension-status"],
+    queryFn: priceWatchApi.extensionStatus,
+    refetchInterval: 60_000,
+  });
 }

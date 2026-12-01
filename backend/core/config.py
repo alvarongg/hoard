@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     # Air-gapped switch: when true, every feature that needs the internet
     # (rate providers, remote catalog library, image mirror, price lookups) is blocked.
     OFFLINE_MODE: bool = False
+    # IANA zone that defines "a day" for the daily price entry of each price watch.
+    PRICE_TIMEZONE: str = "America/Argentina/Buenos_Aires"
     DATABASE_URL: str = "postgresql+asyncpg://hoard:changeme@db:5432/hoard"
     SECRET_KEY: str = "change-this"
     CORS_ORIGINS: str = "http://localhost,http://localhost:3000"

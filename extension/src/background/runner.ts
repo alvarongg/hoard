@@ -36,6 +36,10 @@ export interface RunnerDeps {
 
 export interface CycleSummary {
   skipped?: "paused" | "api_error";
+  /** Motivo cuando el ciclo no pudo empezar (sin token, red, 401...). */
+  error?: string;
+  /** Watches en espera por fallos repetidos o desafío anti-bot. */
+  blocked?: number;
   processed: number;
   ok: number;
   failed: number;
@@ -45,6 +49,7 @@ export interface CycleSummary {
 export const PRICE_NOT_FOUND = "selector de precio no encontrado";
 export const LOGIN_REQUIRED = "requiere iniciar sesión";
 export const CHALLENGE = "requiere verificación del navegador";
+export const NO_PERMISSION = "sin permiso para";
 
 const STOCK_BY_HINT = { in: "In stock", out: "Out of stock" } as const;
 
@@ -81,11 +86,16 @@ export async function runCycle(deps: RunnerDeps): Promise<CycleSummary> {
   const summary: CycleSummary = { processed: 0, ok: 0, failed: 0, deferred: 0 };
   if (await deps.isPaused()) return { ...summary, skipped: "paused" };
   const listed = await deps.client.watches();
-  if (!listed.ok) return { ...summary, skipped: "api_error" };
+  if (!listed.ok) {
+    const error = `${listed.error}${listed.status ? ` (${listed.status})` : ""}${listed.detail ? `: ${listed.detail}` : ""}`.slice(0, 300);
+    await deps.log({ at: new Date(deps.now()).toISOString(), domain: "(ciclo)", ok: false, price: "", error: `no se pudo leer la lista de watches: ${error}` });
+    return { ...summary, skipped: "api_error", error };
+  }
 
   const state = await deps.loadState();
   const { run, deferred } = selectForCycle(listed.data, state.failures, deps.now());
   summary.deferred = deferred.length;
+  summary.blocked = listed.data.filter((w) => w.enabled && w.due && (state.failures[w.id]?.until ?? 0) > deps.now()).length;
   const queue = [...run];
 
   while (queue.length) {
@@ -121,7 +131,8 @@ async function processOne(deps: RunnerDeps, state: RunnerState, watch: Watch, su
     state.failures = recordSuccess(state.failures, watch.id);
   } else {
     summary.failed++;
-    state.failures = recordFailure(state.failures, watch.id, deps.now(), {
+    // Sin permiso no cuenta como fallo: se arregla en el popup y no debe bloquear el watch.
+    if (!body.error?.startsWith(NO_PERMISSION)) state.failures = recordFailure(state.failures, watch.id, deps.now(), {
       immediate: body.error === LOGIN_REQUIRED || body.error === CHALLENGE,
       ...(body.error === CHALLENGE ? { backoffMs: CHALLENGE_BACKOFF_MS } : {}),
     });

@@ -650,7 +650,9 @@
       "investmentVsValue": "Comparação entre investido e valor atual",
       "categoryDistribution": "Valor atual acumulado por categoria",
       "acquisitionTimeline": "Quantidade de itens adquiridos por período"
-    }
+    },
+    "prevPoint": "Ponto anterior",
+    "nextPoint": "Próximo ponto"
   },
   "accessories": {
     "title": "Acessórios",
@@ -1007,7 +1009,7 @@
     "dueNext": "será verificada no próximo ciclo",
     "showHistory": "Ver histórico",
     "hideHistory": "Ocultar histórico",
-    "checkNow": "Verificar agora",
+    "checkNow": "Escanear agora",
     "pause": "Pausar",
     "resume": "Retomar",
     "nominal": "Variação na própria moeda:",
@@ -1023,6 +1025,45 @@
       "fx_driven_up": "Subiu só pelo dólar",
       "fx_driven_down": "Caiu só pelo dólar",
       "mixed": "Movimento misto"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "Vencido",
+      "pending": "Aguardando primeira leitura",
+      "error": "Erro",
+      "paused": "Pausado"
+    },
+    "nextCheck": "Próxima leitura: {{when}}",
+    "errorReason": "A última leitura falhou: {{reason}}",
+    "unknownError": "motivo desconhecido",
+    "extensionSeen": "Extensão vista pela última vez: {{when}} (há {{minutes}} min).",
+    "extensionStale": "A extensão não contata o servidor há {{minutes}} min (última vez: {{when}}). Abra o Chrome e verifique o popup da extensão (permissões, vínculo, pausa).",
+    "extensionNever": "A extensão nunca contatou este servidor. Instale-a e vincule em Configurações > Extensão.",
+    "checkRequested": "Leitura solicitada. A extensão a executa em até {{minutes}} minutos.",
+    "activity": {
+      "title": "Atividade recente",
+      "read": "Leitura salva",
+      "failed": "Falhou: {{reason}}"
+    },
+    "tooltip": {
+      "original": "Preço original",
+      "condition": "Condição",
+      "source": "Fonte",
+      "currency": "Moeda",
+      "previousPage": "Leitura de uma página anterior"
+    },
+    "daily": {
+      "title": "Preço diário",
+      "day": "Dia",
+      "price": "Preço",
+      "status": "Estado",
+      "statuses": {
+        "first": "Primeira leitura",
+        "changed": "Mudou",
+        "unchanged": "Sem mudança",
+        "no_reading": "Sem leitura",
+        "error": "Erro"
+      }
     }
   },
   "catalogUx": {

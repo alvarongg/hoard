@@ -336,3 +336,17 @@ Por API: `GET /api/reports/insurance?collection_id=…&format=pdf|html&currency=
 **Lagunas** (`Colección → Lagunas`). Por cada catálogo vinculado a la colección muestra el porcentaje de completitud, cuántos ítems faltan y el costo estimado para completar (último precio conocido, preferiendo "loose"). Al elegir un catálogo se listan los faltantes con precio; se pueden ordenar por precio, año o prioridad de wishlist y agregarse a la wishlist con un clic.
 
 **Estantería virtual** (`Colección → Estantería virtual`). Grilla de carátulas (foto propia o de catálogo) o de lomos, con zoom, agrupada por ubicación, plataforma, tipo o condición y ordenada por título, año o adquisición. Carga las imágenes de forma diferida y solo dibuja las filas visibles, por lo que soporta miles de ítems.
+
+## Seguimiento de precios: estado del escaneo, precio diario y gráfico
+
+**Por qué una página "no se escanea".** La extensión revisa cada 5 minutos (alarma de Chrome) las páginas vencidas. Causas habituales, ahora visibles:
+- **Falta el permiso del sitio** (p. ej. `pricecharting.com`): el ícono de la extensión muestra un número rojo y el popup tiene el botón «Permitir todos». Al concederlo se escanea de inmediato.
+- **No vinculada / token inválido / backend inalcanzable**: el ícono muestra «!» y el popup dice el motivo.
+- **Chrome cerrado**: sin Chrome abierto no hay escaneo. En la ficha del ítem, el aviso «La extensión no contacta al servidor hace N min» lo indica.
+- Un escaneo fallido se reintenta a los 30 minutos (no espera el intervalo completo).
+
+**Por watch** (app y popup): estado (Pendiente de primer escaneo / OK / Vencido / Error / Pausado), último escaneo, próximo escaneo, motivo del error, «Escanear ahora» y actividad reciente. La extensión guarda además un log (Opciones y popup).
+
+**Un precio por día.** Cada watch guarda una entrada por día (día calendario en la zona `PRICE_TIMEZONE`, por defecto `America/Argentina/Buenos_Aires`), aunque el precio no cambie: «Primera lectura», «Cambió» o «Sin cambio». Los días en que no hubo lectura quedan como «Sin lectura» o «Error», sin precio (no se inventan valores). Se ve en «Mostrar historial › Precio diario».
+
+**Gráfico.** Ya no se corta el eje izquierdo; al pasar el mouse sobre un punto (o con los botones «Punto anterior / siguiente» por teclado) aparece el valor, fecha, moneda, condición (loose/cib/new…) y fuente.

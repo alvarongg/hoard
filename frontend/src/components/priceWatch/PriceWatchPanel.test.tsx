@@ -31,11 +31,21 @@ const watch = {
   created_at: "2026-11-01T00:00:00",
   item_title: "Zelda II",
   due: false,
+  scan_state: "ok",
+  next_check_at: "2026-11-30T18:00:00",
+  check_requested_at: null,
+  source: null,
 };
 
 function json(body: unknown): Response {
   return { ok: true, status: 200, statusText: "OK", json: async () => body } as Response;
 }
+
+let extensionStatus: { last_seen_at: string | null; age_minutes: number | null; cycle_minutes: number } = {
+  last_seen_at: null,
+  age_minutes: null,
+  cycle_minutes: 5,
+};
 
 function mockApi(watches: unknown[]) {
   const calls: string[] = [];
@@ -45,7 +55,16 @@ function mockApi(watches: unknown[]) {
       calls.push(`${init?.method ?? "GET"} ${url}`);
       if (url.includes("/analysis"))
         return json({ points: 3, verdict: "fx_driven_up", pct_usd: 0.5, pct_ars: 30 });
-      if (url.includes("/observations")) return json([]);
+      if (url.includes("/extension-status")) return json(extensionStatus);
+      if (url.includes("/daily"))
+        return json([
+          { day: "2026-11-29", status: "first", price: "45000.00", currency: "ARS", reads_count: 1 },
+          { day: "2026-11-30", status: "no_reading", price: null, currency: null, reads_count: 0 },
+        ]);
+      if (url.includes("/observations"))
+        return json([
+          { id: "o1", watch_id: "w1", observed_at: "2026-11-30T12:00:00", ok: false, error: "selector no encontrado" },
+        ]);
       if (url.includes("/price-watches/") && url.endsWith("/check")) return json(watches[0]);
       if (url.includes("/price-watches")) return json(watches);
       return json([]);
@@ -104,5 +123,34 @@ describe("PriceWatchPanel", () => {
     await waitFor(() =>
       expect(calls.some((c) => c.startsWith("POST") && c.endsWith("/price-watches/w1/check"))).toBe(true),
     );
+  });
+
+  it("shows scan state, the error reason and the extension that never connected", async () => {
+    extensionStatus = { last_seen_at: null, age_minutes: null, cycle_minutes: 5 };
+    mockApi([{ ...watch, scan_state: "error", last_status: "error", last_error: "sin permiso para https://x/*" }]);
+    const { container } = renderPanel();
+    expect(await screen.findByText("priceWatch.state.error")).toBeInTheDocument();
+    expect(screen.getByRole("alert")).toHaveTextContent("priceWatch.errorReason");
+    expect(screen.getByText("priceWatch.extensionNever")).toBeInTheDocument();
+    expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("warns when the extension has not been seen for a long time", async () => {
+    extensionStatus = { last_seen_at: "2026-11-30T00:00:00", age_minutes: 600, cycle_minutes: 5 };
+    mockApi([watch]);
+    renderPanel();
+    expect(await screen.findByText("priceWatch.extensionStale")).toBeInTheDocument();
+  });
+
+  it("confirms a requested scan and lists the daily history with no-reading days", async () => {
+    extensionStatus = { last_seen_at: "2026-11-30T00:00:00", age_minutes: 2, cycle_minutes: 5 };
+    mockApi([watch]);
+    renderPanel();
+    await userEvent.click(await screen.findByRole("button", { name: "priceWatch.checkNow" }));
+    expect(await screen.findByText("priceWatch.checkRequested")).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "priceWatch.showHistory" }));
+    expect(await screen.findByText("priceWatch.daily.statuses.no_reading")).toBeInTheDocument();
+    expect(screen.getByText("priceWatch.daily.statuses.first")).toBeInTheDocument();
+    expect(screen.getByText("priceWatch.activity.title")).toBeInTheDocument();
   });
 });
