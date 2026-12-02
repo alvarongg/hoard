@@ -1,7 +1,7 @@
 import type { TFunction } from "i18next";
 import { describe, expect, it } from "vitest";
 import { ApiError, parseErrorDetail } from "../services/api";
-import { apiFieldErrors, describeApiError } from "./apiErrors";
+import { apiFieldErrors, describeApiError, isOtherCategoryError } from "./apiErrors";
 import { collectionFormErrors } from "./collectionFormErrors";
 
 const t = ((key: string, opts?: Record<string, unknown>) =>
@@ -34,18 +34,26 @@ describe("parseErrorDetail", () => {
 });
 
 describe("describeApiError", () => {
-  it("translates the sub-category mismatch of adding an item", () => {
-    const error = new ApiError(422, "", "El item no pertenece a la sub-categoría de esta colección");
-    expect(describeApiError(error, t, "fallback")).toBe("errors.api.itemOutsideSubCategories");
+  const OTHER =
+    "Este ítem es de otra categoría (Libros). Esta colección es de una sola categoría " +
+    "(Videojuegos). Cambiá el tipo de la colección a multi-categoría o elegí otro ítem.";
+
+  it("translates the other-category rejection and passes both category names", () => {
+    const calls: Array<Record<string, unknown> | undefined> = [];
+    const spy = ((key: string, opts?: Record<string, unknown>) => {
+      calls.push(opts);
+      return key;
+    }) as unknown as TFunction;
+    expect(describeApiError(new ApiError(422, "", OTHER), spy, "fallback")).toBe(
+      "errors.api.itemOtherCategory",
+    );
+    expect(calls[0]).toEqual({ item: "Libros", collection: "Videojuegos" });
   });
 
-  it("translates the foreign catalog message", () => {
-    const error = new ApiError(
-      422,
-      "",
-      "El catálogo 'SNES' no pertenece a las sub-categorías de esta colección; x",
-    );
-    expect(describeApiError(error, t, "fallback")).toBe("errors.api.catalogOutsideSubCategories");
+  it("recognises the other-category error only for 422 with that message", () => {
+    expect(isOtherCategoryError(new ApiError(422, "", OTHER))).toBe(true);
+    expect(isOtherCategoryError(new ApiError(422, "", "otra cosa"))).toBe(false);
+    expect(isOtherCategoryError(new Error(OTHER))).toBe(false);
   });
 
   it("hides server internals behind a generic message for 5xx", () => {

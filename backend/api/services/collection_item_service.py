@@ -11,7 +11,6 @@ from sqlalchemy.orm import selectinload
 from api.models.catalog import CatalogItem
 from api.models.collection import (
     Collection,
-    CollectionCatalog,
     CollectionItem,
     CollectionItemMembership,
     membership_filter,
@@ -21,7 +20,10 @@ from api.models.supplier import Supplier
 from api.models.wishlist import WishlistItem
 from api.schemas.collection_item import CollectionItemCreate, CollectionItemUpdate
 from api.services.audit_service import AuditService, snapshot
-from api.services.collection_sub_category_service import allowed_sub_category_ids
+from api.services.collection_auto_assign_service import (
+    CollectionAutoAssignService,
+    reports_to_dicts,
+)
 from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.field_schema_service import FieldSchemaService
 from api.services.item_parts_service import ItemPartsService
@@ -214,7 +216,9 @@ class CollectionItemService:
         collection = await self._get_collection(collection_id)
         catalog_item = await self._get_catalog_item(data.catalog_item_id)
 
-        self._validate_category_compatibility(collection, catalog_item)
+        report = await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog_item.catalog
+        )
 
         payload = data.model_dump(exclude=_CREATE_ONLY)
         await FieldSchemaService(self._db).validate_values(
@@ -233,7 +237,6 @@ class CollectionItemService:
         self._db.add(
             CollectionItemMembership(collection_id=collection_id, collection_item_id=item.id)
         )
-        await self._ensure_catalog_linked(collection_id, catalog_item.catalog_id)
 
         parts = ItemPartsService(self._db)
         rows = await parts.ensure_parts(item, data.parts)
@@ -242,7 +245,9 @@ class CollectionItemService:
             "collection_item", item.id, "created", catalog_item.title
         )
         await self._db.commit()
-        return await self.get_by_id(item.id)
+        created = await self.get_by_id(item.id)
+        created.auto_assigned = reports_to_dicts([report])  # type: ignore[attr-defined]
+        return created
 
     async def update(
         self,
@@ -321,14 +326,15 @@ class CollectionItemService:
         item = await self.get_by_id(item_id)
         collection = await self._get_collection(collection_id)
         catalog_item = await self._get_catalog_item(item.catalog_item_id)
-        self._validate_category_compatibility(collection, catalog_item)
+        report = await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog_item.catalog
+        )
         if collection_id not in item.collection_ids:  # type: ignore[attr-defined]
             self._db.add(
                 CollectionItemMembership(
                     collection_id=collection_id, collection_item_id=item.id
                 )
             )
-            await self._ensure_catalog_linked(collection_id, catalog_item.catalog_id)
         wishes = (
             await self._db.execute(
                 select(WishlistItem).where(
@@ -345,7 +351,9 @@ class CollectionItemService:
             wish.acquired_date = date.today()
             wish.acquired_collection_item_id = item.id
         await self._db.commit()
-        return await self.get_by_id(item_id)
+        updated = await self.get_by_id(item_id)
+        updated.auto_assigned = reports_to_dicts([report])  # type: ignore[attr-defined]
+        return updated
 
     async def remove_from_collection(self, item_id: str, collection_id: str) -> CollectionItem:
         """Remove a copy from one collection without deleting it.
@@ -434,20 +442,6 @@ class CollectionItemService:
             )
         return collection
 
-    async def _ensure_catalog_linked(
-        self, collection_id: str, catalog_id: str
-    ) -> None:
-        """Idempotently link a catalog to a collection (N:M)."""
-        existing = await self._db.get(
-            CollectionCatalog, (collection_id, catalog_id)
-        )
-        if existing is None:
-            self._db.add(
-                CollectionCatalog(
-                    collection_id=collection_id, catalog_id=catalog_id
-                )
-            )
-
     async def _get_catalog_item(self, catalog_item_id: str) -> CatalogItem:
         """Fetch a catalog item with its catalog relationship loaded."""
         result = await self._db.execute(
@@ -461,19 +455,3 @@ class CollectionItemService:
                 f"Catalog item '{catalog_item_id}' not found"
             )
         return catalog_item
-
-    @staticmethod
-    def _validate_category_compatibility(
-        collection: Collection,
-        catalog_item: CatalogItem,
-    ) -> None:
-        """Ensure the catalog item belongs to the collection's restricted sub-category."""
-        if collection.collection_type != "single_category":
-            return
-
-        if str(catalog_item.catalog.sub_category_id) not in allowed_sub_category_ids(
-            collection
-        ):
-            raise ValidationError(
-                "El item no pertenece a la sub-categoría de esta colección"
-            )

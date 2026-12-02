@@ -30,7 +30,10 @@ import { useCatalog } from "../../hooks/useCatalog";
 import { useFieldSchemas } from "../../hooks/useFieldSchemas";
 import { cleanValues, type CustomValues } from "../../lib/customFields";
 import { PurchaseSourceSelect, type PurchaseSourceValue } from "./PurchaseSourceSelect";
-import { describeApiError } from "../../lib/apiErrors";
+import { describeApiError, isOtherCategoryError } from "../../lib/apiErrors";
+import { useCollection } from "../../hooks/useCollection";
+import { ConvertToMultiCategory } from "./ConvertToMultiCategory";
+import type { Collection } from "../../types/collection";
 
 interface AddItemDialogProps {
   collectionId: string;
@@ -81,6 +84,13 @@ export function AddItemDialog({ collectionId, isOpen, onClose, onAdded }: AddIte
   );
 }
 
+/** Category name of a card a single-category collection cannot take; null when it can. */
+function otherCategoryOf(collection: Collection | undefined, card: CatalogSearchCard): string | null {
+  if (collection?.collectionType !== "single_category") return null;
+  if (!collection.mainCategoryId || !card.mainCategoryId) return null;
+  return collection.mainCategoryId === card.mainCategoryId ? null : (card.mainCategoryName ?? "?");
+}
+
 function SearchStep({
   collectionId,
   state,
@@ -93,7 +103,9 @@ function SearchStep({
   onPick: (c: CatalogSearchCard) => void;
 }) {
   const { t } = useTranslation();
-  const search = useCatalogItemSearch(state, undefined, collectionId, { group: false });
+  // Not scoped to the collection's catalogs: picking an item links its catalog automatically.
+  const search = useCatalogItemSearch(state, undefined, undefined, { group: false });
+  const { data: collection } = useCollection(collectionId);
 
   return (
     <div>
@@ -119,13 +131,17 @@ function SearchStep({
                   {t("catalogUx.resultsCount", { count: search.data.total })}
                 </p>
                 <ul className="grid max-h-[55vh] grid-cols-2 gap-3 overflow-y-auto sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-                  {search.data.items.map((card) => (
+                  {search.data.items.map((card) => {
+                    const blocked = otherCategoryOf(collection, card);
+                    return (
                     <li key={card.id}>
                       <button
                         type="button"
                         onClick={() => onPick(card)}
+                        disabled={blocked !== null}
                         aria-label={t("addItem.pick", { title: card.title })}
-                        className="flex h-full w-full flex-col gap-1 rounded-lg border border-gray-200 p-2 text-left hover:border-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
+                        title={blocked ? t("addItem.otherCategory", { category: blocked }) : undefined}
+                        className="flex h-full w-full flex-col gap-1 rounded-lg border border-gray-200 p-2 text-left hover:border-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-50"
                       >
                         <ItemCover
                           src={card.coverLocalUrl ?? card.coverUrl}
@@ -139,9 +155,15 @@ function SearchStep({
                             .filter(Boolean)
                             .join(" · ")}
                         </span>
+                        {blocked && (
+                          <span className="text-xs text-red-700">
+                            {t("addItem.otherCategory", { category: blocked })}
+                          </span>
+                        )}
                       </button>
                     </li>
-                  ))}
+                    );
+                  })}
                 </ul>
                 <Pagination
                   page={state.page}
@@ -187,6 +209,7 @@ function ItemFormStep({
   const [purchaseDate, setPurchaseDate] = useState("");
   const [notes, setNotes] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [otherCategory, setOtherCategory] = useState(false);
   const [custom, setCustom] = useState<CustomValues>({});
   const catalog = useCatalog(card.catalogId);
   const fieldSchemas = useFieldSchemas(catalog.data?.subCategoryId);
@@ -209,9 +232,10 @@ function ItemFormStep({
     }
   }, [templateParts]);
 
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
+  const submit = (e?: React.FormEvent) => {
+    e?.preventDefault();
     setError(null);
+    setOtherCategory(false);
     const body: CollectionItemCreate = {
       catalogItemId: advanced ? editionId : card.id,
       condition,
@@ -233,7 +257,10 @@ function ItemFormStep({
     }
     addItem.mutate(body, {
       onSuccess: onDone,
-      onError: (err) => setError(describeApiError(err, t, t("addItem.error"))),
+      onError: (err) => {
+        setError(describeApiError(err, t, t("addItem.error")));
+        setOtherCategory(isOtherCategoryError(err));
+      },
     });
   };
 
@@ -366,6 +393,9 @@ function ItemFormStep({
         <p role="alert" className="text-sm text-red-600">
           {error}
         </p>
+      )}
+      {otherCategory && (
+        <ConvertToMultiCategory collectionId={collectionId} onConverted={() => submit()} />
       )}
       <div className="flex justify-end gap-2">
         <Button type="button" variant="secondary" onClick={onBack}>

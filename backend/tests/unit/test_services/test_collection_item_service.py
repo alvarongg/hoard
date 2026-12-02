@@ -186,7 +186,7 @@ class TestAddItem:
 
         data = _item_create(catalog_item.id)
 
-        with pytest.raises(ValidationError, match="sub-categoría"):
+        with pytest.raises(ValidationError, match="otra categoría"):
             await service.add_item(collection.id, data)
 
     @pytest.mark.asyncio

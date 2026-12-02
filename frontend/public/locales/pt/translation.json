@@ -538,14 +538,13 @@
     },
     "saveFailed": "Não foi possível salvar",
     "api": {
-      "itemOutsideSubCategories": "Este item é de uma subcategoria que a coleção não inclui. Adicione essa subcategoria à coleção (Subcategorias) ou escolha outro item.",
-      "catalogOutsideSubCategories": "Esse catálogo é de uma subcategoria que a coleção não inclui. Adicione a subcategoria primeiro.",
       "subCategoryNotFound": "A subcategoria escolhida não existe mais. Recarregue a página e escolha outra.",
       "subCategoriesSameCategory": "Todas as subcategorias devem ser da mesma categoria.",
       "subCategoryRequired": "Escolha pelo menos uma subcategoria.",
       "duplicateName": "Já existe uma coleção ativa com esse nome.",
       "server": "O servidor não conseguiu concluir a operação. Tente de novo; se continuar, verifique os logs.",
-      "validationFields": "Verifique estes campos: {{fields}}"
+      "validationFields": "Verifique estes campos: {{fields}}",
+      "itemOtherCategory": "Este item é de outra categoria ({{item}}). Esta coleção é de uma só categoria ({{collection}}). Mude o tipo da coleção para multicategoria ou escolha outro item."
     }
   },
   "search": {
@@ -1443,7 +1442,13 @@
     "country": "País (ISO-2)",
     "purchaseDate": "Data da compra",
     "submit": "Adicionar à coleção",
-    "error": "Não foi possível adicionar o item"
+    "error": "Não foi possível adicionar o item",
+    "otherCategory": "É de outra categoria ({{category}}) e esta coleção é de uma só categoria.",
+    "convert": {
+      "button": "Converter a coleção para multicategoria e adicionar",
+      "explain": "A coleção deixará de se limitar a uma só categoria e poderá ter itens de qualquer categoria. Isto não é revertido automaticamente.",
+      "confirm": "Converter e adicionar"
+    }
   },
   "photos": {
     "title": "Fotos",
@@ -2382,5 +2387,12 @@
     "region": "Região",
     "language": "Idioma",
     "year": "Ano"
+  },
+  "autoAssign": {
+    "catalogOnly": "O catálogo «{{catalogs}}» foi atribuído à coleção «{{collection}}».",
+    "withSub": "O catálogo «{{catalogs}}» (e a subcategoria «{{subs}}») foi atribuído à coleção «{{collection}}».",
+    "subOnly": "A subcategoria «{{subs}}» foi atribuída à coleção «{{collection}}».",
+    "view": "Ver coleção",
+    "dismiss": "Fechar"
   }
 }

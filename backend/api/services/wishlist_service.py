@@ -22,6 +22,7 @@ from api.schemas.wishlist import (
     WishlistItemUpdate,
 )
 from api.services.audit_service import AuditService, snapshot
+from api.services.collection_auto_assign_service import reports_to_dicts
 from api.services.collection_item_service import CollectionItemService
 from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
@@ -279,11 +280,12 @@ class WishlistService:
             item.acquired_collection_item_id = held
         self._db.add(item)
         await self._db.flush()
-        await self._links.add(item, [data.collection_id, *extra_ids])
+        reports = await self._links.add(item, [data.collection_id, *extra_ids])
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
         await self.decorate_ownership([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
         return item
 
     async def _find_open_entry(self, catalog_item_id: str) -> WishlistItem | None:
@@ -304,10 +306,11 @@ class WishlistService:
         self, item: WishlistItem, collection_ids: list[str]
     ) -> WishlistItem:
         """Register once: reuse the open entry and just add the collections."""
-        await self._links.add(item, collection_ids)
+        reports = await self._links.add(item, collection_ids)
         await self._db.commit()
         await self._db.refresh(item)
         await self.decorate_ownership([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
         return item
 
     async def update(
@@ -331,8 +334,9 @@ class WishlistService:
 
         for field, value in update_data.items():
             setattr(item, field, value)
+        reports = []
         if collection_ids is not None:
-            await self._links.replace(item, collection_ids)
+            reports = await self._links.replace(item, collection_ids)
 
         AuditService(self._db).record_changes(
             "wishlist_item", item.id, before, snapshot(item), item.catalog_item.title
@@ -341,6 +345,7 @@ class WishlistService:
         await self._db.refresh(item)
         await self._sync_global_price(item)
         await self._links.decorate([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
         return item
 
     async def _sync_global_price(self, item: WishlistItem) -> None:
@@ -420,6 +425,7 @@ class WishlistService:
             target_id, create
         )
         item.collection_id = target_id
+        added = list(getattr(collection_item, "auto_assigned", None) or [])
 
         item.is_acquired = True
         item.acquired_date = date.today()
@@ -430,6 +436,7 @@ class WishlistService:
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
+        item.auto_assigned = added  # type: ignore[attr-defined]
         return item
 
     async def _resolve_target(

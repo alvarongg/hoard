@@ -1,3 +1,4 @@
+import type { AutoAssigned } from "./autoAssign";
 import type { ItemOrigin } from "./itemOrigin";
 
 export type Urgency = "low" | "medium" | "high" | "critical";
@@ -20,6 +21,8 @@ export interface WishlistCollectionRef {
 }
 
 export interface WishlistItem {
+  /** Catalogs / sub-categories linked to collections by the call that returned this. */
+  autoAssigned?: AutoAssigned[];
   id: string;
   catalogTitle?: string | null;
   catalogCoverImageUrl?: string | null;

@@ -7,8 +7,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog
 from api.models.collection import Collection, CollectionCatalog
+from api.services.collection_auto_assign_service import CollectionAutoAssignService
 from api.services.collection_sub_category_service import allowed_sub_category_ids
-from core.exceptions import NotFoundError, ValidationError
+from core.exceptions import NotFoundError
 
 
 class CollectionCatalogService:
@@ -33,24 +34,20 @@ class CollectionCatalogService:
     async def associate(
         self, collection_id: str, catalog_id: str, is_primary: bool = False
     ) -> CollectionCatalog:
+        """Link a catalog; a single_category collection also takes its sub-category.
+
+        Raises:
+            ValidationError: Single-category collection and the catalog is of
+                another main category.
+        """
         collection = await self._get_collection(collection_id)
         catalog = await self._get_catalog(catalog_id)
-        self._validate_compatible(collection, catalog)
-        existing = await self._db.get(
-            CollectionCatalog, (collection_id, catalog_id)
+        await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog
         )
-        if existing is not None:
-            if is_primary and not existing.is_primary:
-                existing.is_primary = True
-                await self._db.commit()
-                await self._db.refresh(existing)
-            return existing
-        link = CollectionCatalog(
-            collection_id=collection_id,
-            catalog_id=catalog_id,
-            is_primary=is_primary,
-        )
-        self._db.add(link)
+        link = await self._db.get(CollectionCatalog, (collection_id, catalog_id))
+        if is_primary and not link.is_primary:
+            link.is_primary = True
         await self._db.commit()
         await self._db.refresh(link)
         return link
@@ -66,17 +63,6 @@ class CollectionCatalogService:
             )
         await self._db.delete(link)
         await self._db.commit()
-
-    @staticmethod
-    def _validate_compatible(collection: Collection, catalog: Catalog) -> None:
-        """A single_category collection only takes catalogs of its sub-categories."""
-        if collection.collection_type != "single_category":
-            return
-        if str(catalog.sub_category_id) not in allowed_sub_category_ids(collection):
-            raise ValidationError(
-                f"El catálogo '{catalog.name}' no pertenece a las sub-categorías "
-                "de esta colección; sus ítems no se podrían agregar"
-            )
 
     async def _get_collection(self, collection_id: str) -> Collection:
         collection = await self._db.get(Collection, collection_id)

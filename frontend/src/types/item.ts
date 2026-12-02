@@ -1,3 +1,4 @@
+import type { AutoAssigned } from "./autoAssign";
 import type { ItemOrigin } from "./itemOrigin";
 import type { CatalogImage, ExternalLink, SourceEntry } from "./catalogSearch";
 
@@ -81,6 +82,8 @@ export interface ItemParts {
 }
 
 export interface CollectionItem {
+  /** Catalogs / sub-categories linked to the collection by the call that returned this. */
+  autoAssigned?: AutoAssigned[];
   id: string;
   collectionId: string;
   catalogItemId: string;

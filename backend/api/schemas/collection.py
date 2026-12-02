@@ -130,6 +130,10 @@ class CollectionUpdate(BaseModel):
         None,
         description="Replace the sub-categories of a single_category collection",
     )
+    collection_type: Literal["multi_category", "mixed"] | None = Field(
+        None,
+        description="Widen a single_category collection to multi_category or mixed",
+    )
 
 
 class CollectionResponse(CollectionBase):

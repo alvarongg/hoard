@@ -56,6 +56,8 @@ export interface CollectionUpdate {
   isPublic?: boolean;
   isActive?: boolean;
   subCategoryIds?: string[];
+  /** Widen a single-category collection (explicit, never automatic). */
+  collectionType?: "multi_category" | "mixed";
 }
 
 /**

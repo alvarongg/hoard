@@ -6,9 +6,7 @@ import {
   useCollectionCatalogs,
 } from "../../hooks/useCollectorWorkflow";
 import { useCatalogs } from "../../hooks/useCatalogs";
-import { useCollection } from "../../hooks/useCollection";
 import { describeApiError } from "../../lib/apiErrors";
-import type { Collection } from "../../types/collection";
 import { Button } from "../ui/Button";
 import { Card } from "../ui/Card";
 import { Select } from "../ui/Select";
@@ -16,15 +14,6 @@ import { CatalogQuickAdd } from "./CatalogQuickAdd";
 
 interface CollectionCatalogsSectionProps {
   collectionId: string;
-}
-
-/** Sub-categories a single-category collection accepts; ``null`` = no restriction. */
-function allowedSubCategories(collection: Collection | undefined): Set<string> | null {
-  if (collection?.collectionType !== "single_category") return null;
-  const ids = collection.subCategoryIds?.length
-    ? collection.subCategoryIds
-    : [collection.restrictedToSubCategoryId].filter((id): id is string => Boolean(id));
-  return ids.length > 0 ? new Set(ids) : null;
 }
 
 export function CollectionCatalogsSection({
@@ -38,16 +27,12 @@ export function CollectionCatalogsSection({
   const [selected, setSelected] = useState("");
   const [showQuickAdd, setShowQuickAdd] = useState(false);
 
-  const { data: collection } = useCollection(collectionId);
-  const allowed = allowedSubCategories(collection);
   const failure = associate.error ?? dissociate.error ?? quickAdd.error;
 
   const linkedIds = new Set(linked.map((c) => c.id));
-  // A single-category collection only accepts items of its sub-categories, so
-  // only offer catalogs it can actually use.
-  const available = allCatalogs.filter(
-    (c) => !linkedIds.has(c.id) && (allowed === null || allowed.has(c.subCategoryId)),
-  );
+  // Linking a catalog also adds its sub-category to a single-category collection;
+  // the backend rejects only catalogs of another main category (with a clear message).
+  const available = allCatalogs.filter((c) => !linkedIds.has(c.id));
 
   return (
     <Card>

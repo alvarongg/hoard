@@ -15,6 +15,7 @@ from sqlalchemy import String, and_, case, cast, func, literal, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
+from api.models.category import MainCategory, SubCategory
 from api.models.price_history import CatalogPriceHistory
 from api.services.catalog_image_service import CatalogImageService, is_local_url
 from api.services.search_fuzzy import (
@@ -359,6 +360,7 @@ class CatalogSearchService:
         if p.group_variants:
             await self._attach_variants(items)
         await self._attach_local(items)
+        await self._attach_categories(items)
         self._highlights(p, items)
 
         extras: dict = {}
@@ -484,7 +486,31 @@ class CatalogSearchService:
             "variant_key": getattr(r, "variant_key", None),
             "variant_count": 1,
             "variants": [],
+            "sub_category_id": None,
+            "main_category_id": None,
+            "main_category_name": None,
         }
+
+    async def _attach_categories(self, cards: list[dict]) -> None:
+        """Add the sub-category and main category of each card's catalog (one query)."""
+        catalog_ids = {c["catalog_id"] for c in cards}
+        if not catalog_ids:
+            return
+        rows = (
+            await self._db.execute(
+                select(Catalog.id, SubCategory.id, MainCategory.id, MainCategory.name)
+                .join(SubCategory, SubCategory.id == Catalog.sub_category_id)
+                .join(MainCategory, MainCategory.id == SubCategory.main_category_id)
+                .where(Catalog.id.in_(catalog_ids))
+            )
+        ).all()
+        by_catalog = {str(r[0]): r for r in rows}
+        for card in cards:
+            row = by_catalog.get(str(card["catalog_id"]))
+            if row is not None:
+                card["sub_category_id"] = str(row[1])
+                card["main_category_id"] = str(row[2])
+                card["main_category_name"] = row[3]
 
     async def _attach_local(self, cards: list[dict]) -> None:
         urls = [c["cover_url"] for c in cards if c["cover_url"]]

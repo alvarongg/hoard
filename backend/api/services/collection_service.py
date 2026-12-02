@@ -100,6 +100,7 @@ class CollectionService:
         collection = await self.get_by_id(collection_id)
         update_data = data.model_dump(exclude_unset=True)
         new_sub_ids = update_data.pop("sub_category_ids", None)
+        self._check_type_change(collection, update_data.get("collection_type"))
 
         if "name" in update_data and update_data["name"] != collection.name:
             await self._check_name_unique(
@@ -116,6 +117,14 @@ class CollectionService:
         await self._db.commit()
         await self._db.refresh(collection)
         return self._with_report(collection, report)
+
+    @staticmethod
+    def _check_type_change(collection: Collection, new_type: str | None) -> None:
+        """Only a single_category collection can be widened (never narrowed)."""
+        if new_type is None or new_type == collection.collection_type:
+            return
+        if collection.collection_type != "single_category":
+            raise ValidationError("Only single_category collections can change their type")
 
     async def _replace_sub_categories(
         self, collection: Collection, sub_ids: list[str]

@@ -9,6 +9,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from api.schemas._types import Barcode, StrUUID
+from api.schemas.auto_assign import AutoAssigned
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 from api.schemas.smart_list import normalize_tags
 
@@ -309,6 +310,10 @@ class CollectionItemResponse(BaseModel):
     )
     origin: ItemOrigin | None = Field(
         None, description="Category, platform, region and year of the catalog item"
+    )
+    auto_assigned: list[AutoAssigned] = Field(
+        default_factory=list,
+        description="Catalogs / sub-categories linked to the collection by this call",
     )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")

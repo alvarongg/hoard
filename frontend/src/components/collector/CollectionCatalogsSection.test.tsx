@@ -54,12 +54,12 @@ const picker = () => screen.getByLabelText("collector.collectionCatalogs.associa
 describe("CollectionCatalogsSection", () => {
   beforeEach(() => serve("single_category"));
 
-  it("offers only catalogs of the sub-categories of a single-category collection", async () => {
+  it("offers every unlinked catalog to a single-category collection too", async () => {
     renderSection();
     await waitFor(() =>
       expect(within(picker()).getByRole("option", { name: "FDS games" })).toBeInTheDocument(),
     );
-    expect(within(picker()).queryByRole("option", { name: "SNES games" })).not.toBeInTheDocument();
+    expect(within(picker()).getByRole("option", { name: "SNES games" })).toBeInTheDocument();
   });
 
   it("offers every catalog to a mixed collection", async () => {
@@ -74,7 +74,11 @@ describe("CollectionCatalogsSection", () => {
     server.use(
       http.post(`${API_URL}/collections/col-1/catalogs`, () =>
         HttpResponse.json(
-          { detail: "El catálogo 'FDS games' no pertenece a las sub-categorías de esta colección" },
+          {
+            detail:
+              "Este ítem es de otra categoría (Libros). Esta colección es de una sola " +
+              "categoría (Videojuegos). Cambiá el tipo de la colección a multi-categoría.",
+          },
           { status: 422 },
         ),
       ),
@@ -88,7 +92,7 @@ describe("CollectionCatalogsSection", () => {
     await user.click(screen.getByRole("button", { name: "collector.collectionCatalogs.add" }));
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "errors.api.catalogOutsideSubCategories",
+      "errors.api.itemOtherCategory",
     );
     expect(await axe(container)).toHaveNoViolations();
   });

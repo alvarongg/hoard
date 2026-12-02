@@ -538,14 +538,13 @@
     },
     "saveFailed": "Speichern fehlgeschlagen",
     "api": {
-      "itemOutsideSubCategories": "Dieser Artikel gehört zu einer Unterkategorie, die die Sammlung nicht enthält. Füge die Unterkategorie der Sammlung hinzu (Unterkategorien) oder wähle einen anderen Artikel.",
-      "catalogOutsideSubCategories": "Dieser Katalog gehört zu einer Unterkategorie, die die Sammlung nicht enthält. Füge zuerst die Unterkategorie hinzu.",
       "subCategoryNotFound": "Die gewählte Unterkategorie existiert nicht mehr. Lade die Seite neu und wähle eine andere.",
       "subCategoriesSameCategory": "Alle Unterkategorien müssen zur selben Kategorie gehören.",
       "subCategoryRequired": "Wähle mindestens eine Unterkategorie.",
       "duplicateName": "Es gibt bereits eine aktive Sammlung mit diesem Namen.",
       "server": "Der Server konnte den Vorgang nicht abschließen. Versuche es erneut; wenn es weiter passiert, prüfe die Logs.",
-      "validationFields": "Prüfe diese Felder: {{fields}}"
+      "validationFields": "Prüfe diese Felder: {{fields}}",
+      "itemOtherCategory": "Dieser Artikel gehört zu einer anderen Kategorie ({{item}}). Diese Sammlung hat nur eine Kategorie ({{collection}}). Stelle die Sammlung auf mehrere Kategorien um oder wähle einen anderen Artikel."
     }
   },
   "search": {
@@ -1443,7 +1442,13 @@
     "country": "Land (ISO-2)",
     "purchaseDate": "Kaufdatum",
     "submit": "Zur Sammlung hinzufügen",
-    "error": "Artikel konnte nicht hinzugefügt werden"
+    "error": "Artikel konnte nicht hinzugefügt werden",
+    "otherCategory": "Gehört zu einer anderen Kategorie ({{category}}); diese Sammlung hat nur eine Kategorie.",
+    "convert": {
+      "button": "Sammlung auf mehrere Kategorien umstellen und hinzufügen",
+      "explain": "Die Sammlung ist nicht mehr auf eine Kategorie beschränkt und kann Artikel jeder Kategorie enthalten. Dies wird nicht automatisch rückgängig gemacht.",
+      "confirm": "Umstellen und hinzufügen"
+    }
   },
   "photos": {
     "title": "Fotos",
@@ -2382,5 +2387,12 @@
     "region": "Region",
     "language": "Sprache",
     "year": "Jahr"
+  },
+  "autoAssign": {
+    "catalogOnly": "Der Katalog „{{catalogs}}“ wurde der Sammlung „{{collection}}“ zugewiesen.",
+    "withSub": "Der Katalog „{{catalogs}}“ (und die Unterkategorie „{{subs}}“) wurde der Sammlung „{{collection}}“ zugewiesen.",
+    "subOnly": "Die Unterkategorie „{{subs}}“ wurde der Sammlung „{{collection}}“ zugewiesen.",
+    "view": "Sammlung ansehen",
+    "dismiss": "Schließen"
   }
 }

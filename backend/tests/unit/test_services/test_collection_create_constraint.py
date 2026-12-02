@@ -141,14 +141,26 @@ class TestCatalogLinks:
         await db.commit()
         return catalog
 
-    async def test_associate_catalog_of_other_sub_category_raises_validation_error(
+    async def test_associate_catalog_of_same_category_adds_its_sub_category(
         self, db_session: AsyncSession, subs: dict[str, SubCategory]
     ) -> None:
         collection = await CollectionService(db_session).create(
             _create(sub_category_ids=[str(subs["nes"].id)])
         )
         other = await self._catalog(db_session, subs["snes"], "SNES games")
-        with pytest.raises(ValidationError, match="no pertenece"):
+        await CollectionCatalogService(db_session).associate(collection.id, other.id)
+        await db_session.refresh(collection)
+        assert set(collection.sub_category_ids) == {str(subs["nes"].id), str(subs["snes"].id)}
+        assert str(collection.restricted_to_sub_category_id) == str(collection.sub_categories[0].id)
+
+    async def test_associate_catalog_of_other_category_raises_validation_error(
+        self, db_session: AsyncSession, subs: dict[str, SubCategory]
+    ) -> None:
+        collection = await CollectionService(db_session).create(
+            _create(sub_category_ids=[str(subs["nes"].id)])
+        )
+        other = await self._catalog(db_session, subs["vinyl"], "Vinyl")
+        with pytest.raises(ValidationError, match="otra categoría"):
             await CollectionCatalogService(db_session).associate(collection.id, other.id)
 
     async def test_resolve_ignores_linked_catalogs_outside_the_sub_categories(
@@ -201,13 +213,26 @@ class TestQuickAddOnSingleCategory:
         )
         assert str(catalog.sub_category_id) == str(subs["nes"].id)
 
-    async def test_quick_item_from_foreign_catalog_raises_validation_error(
-        self, db_session: AsyncSession, subs: dict[str, SubCategory]
-    ) -> None:
-        from api.models.collection import CollectionCatalog
+    async def _quick_add(self, db_session, collection, catalog):
         from api.schemas.collection_item import CollectionItemCreate
         from api.schemas.quick_add import CatalogItemQuickAdd
         from api.services.quick_add_service import QuickAddService
+
+        return await QuickAddService(db_session).quick_add_catalog_item_and_collection_item(
+            collection.id,
+            CatalogItemQuickAdd(
+                catalog_id=catalog.id,
+                title="X",
+                collection_item=CollectionItemCreate(
+                    catalog_item_id="ignored", condition="good"
+                ),
+            ),
+        )
+
+    async def test_quick_item_from_stray_linked_catalog_adds_its_sub_category(
+        self, db_session: AsyncSession, subs: dict[str, SubCategory]
+    ) -> None:
+        from api.models.collection import CollectionCatalog
 
         collection = await CollectionService(db_session).create(
             _create(sub_category_ids=[str(subs["nes"].id)])
@@ -217,14 +242,19 @@ class TestQuickAddOnSingleCategory:
         await db_session.flush()
         db_session.add(CollectionCatalog(collection_id=collection.id, catalog_id=stray.id))
         await db_session.commit()
-        with pytest.raises(ValidationError, match="sub-categoría"):
-            await QuickAddService(db_session).quick_add_catalog_item_and_collection_item(
-                collection.id,
-                CatalogItemQuickAdd(
-                    catalog_id=stray.id,
-                    title="X",
-                    collection_item=CollectionItemCreate(
-                        catalog_item_id="ignored", condition="good"
-                    ),
-                ),
-            )
+        item = await self._quick_add(db_session, collection, stray)
+        await db_session.refresh(collection)
+        assert str(subs["snes"].id) in collection.sub_category_ids
+        assert item.auto_assigned[0]["sub_category_ids"] == [str(subs["snes"].id)]
+
+    async def test_quick_item_from_other_category_raises_validation_error(
+        self, db_session: AsyncSession, subs: dict[str, SubCategory]
+    ) -> None:
+        collection = await CollectionService(db_session).create(
+            _create(sub_category_ids=[str(subs["nes"].id)])
+        )
+        vinyl = Catalog(sub_category_id=subs["vinyl"].id, name="Vinyl")
+        db_session.add(vinyl)
+        await db_session.commit()
+        with pytest.raises(ValidationError, match="otra categoría"):
+            await self._quick_add(db_session, collection, vinyl)
