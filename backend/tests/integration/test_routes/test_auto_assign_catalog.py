@@ -295,3 +295,42 @@ async def test_manual_catalog_link_to_single_collection_adds_sub_category(
     collection = await db.get(Collection, world["single"])
     await db.refresh(collection)
     assert str(world["subs"]["n64"].id) in collection.sub_category_ids
+
+
+async def test_single_category_can_be_widened_to_multi_category(
+    client: AsyncClient, db: AsyncSession, world: dict
+) -> None:
+    response = await client.put(
+        f"/api/collections/{world['single']}", json={"collection_type": "multi_category"}
+    )
+    assert response.status_code == 200, response.text
+    assert response.json()["collection_type"] == "multi_category"
+    added = await _add(client, world["single"], world["data"]["novel"]["item"])
+    assert added.status_code == 201
+
+
+async def test_multi_category_cannot_change_type(client: AsyncClient, world: dict) -> None:
+    response = await client.put(
+        f"/api/collections/{world['multi']}", json={"collection_type": "mixed"}
+    )
+    assert response.status_code == 422
+
+
+async def test_catalog_search_cards_carry_their_main_category(
+    client: AsyncClient, world: dict
+) -> None:
+    response = await client.get("/api/catalog-search/items?q=Novelas")
+    assert response.status_code == 200, response.text
+    card = response.json()["items"][0]
+    assert card["main_category_name"] == "Libros"
+    assert card["sub_category_id"] == str(world["subs"]["novel"].id)
+
+
+async def test_search_with_collection_id_still_lists_only_linked_catalogs(
+    client: AsyncClient, world: dict
+) -> None:
+    await _add(client, world["multi"], world["data"]["n64"]["item"])
+    scoped = (await client.get(f"/api/catalog-search/items?collection_id={world['multi']}")).json()
+    assert {c["catalog_id"] for c in scoped["items"]} == {world["data"]["n64"]["catalog"]}
+    everything = (await client.get("/api/catalog-search/items")).json()
+    assert everything["total"] > scoped["total"]
