@@ -97,7 +97,7 @@ async def test_currency_override_wins_over_detected_symbol(client, ids) -> None:
     w = await _create(client, ids["wl"])
     await client.put(f"/api/price-watches/{w['id']}", json={"currency_override": "USD"})
     obs = await _read(client, w["id"], price_text="$ 45.000")
-    assert obs["currency"] == "USD" and obs["currency_source"] == "manual"
+    assert obs["currency"] == "USD" and obs["currency_source"] == "override"
     assert obs["config_version"] == 2
     assert Decimal(obs["price_usd"]) == 45000
 
@@ -105,11 +105,13 @@ async def test_currency_override_wins_over_detected_symbol(client, ids) -> None:
 async def test_currency_detected_from_text_and_structured(client, ids) -> None:
     w = await _create(client, ids["wl"], url="https://shop.example.com/a")
     plain = await _read(client, w["id"], price_text="US$ 20")
-    assert (plain["currency"], plain["currency_source"]) == ("USD", "detected")
+    assert (plain["currency"], plain["currency_source"]) == ("USD", "symbol")
     structured = await _read(
         client, w["id"], price_text="EUR 20.00", structured_price_text="EUR 20.00"
     )
-    assert (structured["currency"], structured["currency_source"]) == ("EUR", "structured")
+    assert (structured["currency"], structured["currency_source"]) == ("EUR", "symbol")
+    jsonld = await _read(client, w["id"], price_text="20.00", price_currency="gbp")
+    assert (jsonld["currency"], jsonld["currency_source"]) == ("GBP", "jsonld")
 
 
 async def test_number_format_eu_and_us_are_applied(client, ids) -> None:
@@ -137,13 +139,13 @@ async def test_preview_parses_without_storing(client, ids) -> None:
     )
     body = r.json()
     assert body["price"] == 1299.9 and body["currency"] == "EUR"
-    assert body["currency_source"] == "detected"
+    assert body["currency_source"] == "symbol"
     assert body["stock"]["status"] == "low" and body["stock"]["quantity"] == 2
     forced = await client.post(
         "/api/price-watches/preview", json={"price_text": "10", "currency_override": "brl"}
     )
     assert forced.json()["currency"] == "BRL"
-    assert forced.json()["currency_source"] == "manual"
+    assert forced.json()["currency_source"] == "override"
 
 
 # ------------------------------ stock ------------------------------

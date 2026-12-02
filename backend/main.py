@@ -141,12 +141,14 @@ async def lifespan(_app: FastAPI):
     """Create missing tables and the first admin before serving requests."""
     from api.services.catalog_image_service import kick_mirror, mirror_runner
     from core.bootstrap import ensure_admin, ensure_schema
+    from core.currency_backfill import start_currency_backfill
     from core.database import async_session_factory, engine
     from core.reference_data import ensure_reference_data
     from core.variant_backfill import start_background_backfill
 
     await ensure_schema(engine)
     variants = start_background_backfill(engine)
+    currencies = start_currency_backfill(async_session_factory)
     async with async_session_factory() as session:
         await ensure_admin(session)
         await ensure_reference_data(session)
@@ -165,6 +167,7 @@ async def lifespan(_app: FastAPI):
     finally:
         mirror_runner.stop()
         variants.cancel()
+        currencies.cancel()
         resume.cancel()
         retry_loop.cancel()
         task.cancel()

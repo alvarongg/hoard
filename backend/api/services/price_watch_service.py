@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
-from decimal import Decimal
 from typing import Any
 
 from sqlalchemy import select
@@ -19,9 +18,16 @@ from api.models.price_watch import (
 )
 from api.models.wishlist import WishlistItem
 from api.schemas.price_watch import ObservationIn, ParsePreviewRequest, WatchCreate, WatchUpdate
+from api.services.currency_recalc_service import (
+    MODE_ALL,
+    CurrencyRecalcService,
+    FxContext,
+    fill_observation_fx,
+)
+from api.services.currency_resolution import ASSUMED_SOURCES, resolve_currency
 from api.services.fx_service import FxService, analyze_move
 from api.services.price_daily_service import PriceDailyService, local_day
-from api.services.price_parse import default_currency_for, detect_currency, domain_of, parse_price
+from api.services.price_parse import default_currency_for, domain_of, parse_price
 from api.services.stock_parse import STATUS_UNKNOWN, StockReading, read_stock
 from core.exceptions import NotFoundError, ValidationError
 
@@ -32,6 +38,9 @@ ERROR_RETRY_MINUTES = 30
 READING_FIELDS = ("url", "selectors", "currency_hint", "currency_override", "number_format")
 OTHER_CONFIG_FIELDS = ("interval_minutes", "enabled", "label")
 CONFIG_FIELDS = READING_FIELDS + OTHER_CONFIG_FIELDS
+# Changing only these keeps the stored readings: the currency columns are recalculated.
+MIN_READINGS = 2
+CURRENCY_ONLY_FIELDS = {"currency_hint", "currency_override"}
 
 
 def _now() -> datetime:
@@ -232,9 +241,13 @@ class PriceWatchService:
             watch.config_version = (watch.config_version or 1) + 1
             if "url" in changed:
                 watch.url_changed_at = now
-            if set(changed) & set(READING_FIELDS):
+            meaning = set(changed) & set(READING_FIELDS)
+            if meaning - CURRENCY_ONLY_FIELDS:
                 self._invalidate_readings(watch, now)
             self._archive(watch, watch.config_version, changed, user_id)
+            await self._s.flush()
+            if meaning and meaning <= CURRENCY_ONLY_FIELDS:
+                await CurrencyRecalcService(self._s).recompute_watch(watch.id, MODE_ALL)
         await self._s.commit()
         await self._s.refresh(watch)
         return watch
@@ -249,20 +262,27 @@ class PriceWatchService:
         return list(rows.scalars())
 
     @staticmethod
-    def preview(body: ParsePreviewRequest) -> dict[str, Any]:
+    def preview(
+        body: ParsePreviewRequest, fx_settings: dict[str, str] | None = None
+    ) -> dict[str, Any]:
         """How a price/stock text read from a page is interpreted (nothing is stored)."""
-        parsed = parse_price(
-            body.price_text, body.currency_hint, body.number_format, body.currency_override
-        )
+        parsed = parse_price(body.price_text, None, body.number_format, None)
         stock = read_stock(body.stock_text, body.stock_pattern)
-        detected = detect_currency(body.price_text)
+        cfg = fx_settings or {}
+        resolved = resolve_currency(
+            body.price_text,
+            override=body.currency_override,
+            hint=body.currency_hint,
+            configured_dollar=cfg.get("dollar_sign_currency") or None,
+            base_currency=cfg.get("base_currency"),
+        )
+        unambiguous = resolve_currency(body.price_text)
         return {
             "price": float(parsed[0]) if parsed else None,
-            "currency": parsed[1] if parsed else None,
-            "currency_source": _currency_source(
-                body.currency_override, detected, body.currency_hint, structured=False
-            ),
-            "detected_currency": detected,
+            "currency": resolved.code if parsed else None,
+            "currency_source": resolved.source if parsed else None,
+            "currency_assumed": resolved.assumed,
+            "detected_currency": unambiguous.code,
             "stock": _stock_dict(stock),
         }
 
@@ -314,10 +334,8 @@ class PriceWatchService:
             extra_prices=extra_prices,
             resolved_url=data.resolved_url,
         )
-        hint = "USD" if is_pc else watch.currency_hint
-        override = None if is_pc else watch.currency_override
         parsed = (
-            parse_price(price_text, hint, watch.number_format or "auto", override)
+            parse_price(price_text, None, watch.number_format or "auto", None)
             if data.ok
             else None
         )
@@ -327,25 +345,11 @@ class PriceWatchService:
         if data.ok and parsed is None and price_text is not None:
             obs.ok, obs.error = False, "Could not read a price from the selected text"
         if parsed:
-            obs.price, obs.currency = parsed[0], parsed[1]
-            obs.currency_source = _currency_source(
-                override, detect_currency(price_text), hint,
-                structured=bool(
-                    data.structured_price_text and price_text == data.structured_price_text
-                ),
-            )
-            if obs.currency:
-                cfg = await self._fx.get_settings()
-                conv = await self._fx.convert(
-                    parsed[0], obs.currency, now.date(), cfg["rate_type"], cfg["side"]
-                )
-                if conv["usd"] is not None:
-                    obs.price_usd = Decimal(str(round(conv["usd"], 2)))
-                if conv["ars"] is not None:
-                    obs.price_ars = Decimal(str(round(conv["ars"], 2)))
-                if conv["rate"] is not None:
-                    obs.fx_rate = Decimal(str(conv["rate"]))
-                obs.fx_type = cfg["rate_type"]
+            ctx = await FxContext.load(self._s)
+            resolved = ctx.resolve(price_text, watch, structured=data.price_currency)
+            obs.price = parsed[0]
+            obs.currency, obs.currency_source = resolved.code, resolved.source
+            await fill_observation_fx(ctx, obs)
 
         self._s.add(obs)
         await self._s.flush()
@@ -414,7 +418,13 @@ class PriceWatchService:
         same = [o for o in obs if o.currency == currency]  # never mix currencies in a series
         priced = [o for o in same if o.price_usd is not None and o.price_ars is not None]
         if len(priced) < 2:
-            return {"points": len(priced), "verdict": "insufficient_data", "currency": currency}
+            return {
+                "points": len(priced),
+                "verdict": "insufficient_data",
+                "currency": currency,
+                "reason": _insufficient_reason(obs, same, priced, currency),
+                "readings": len(obs),
+            }
         first, last = priced[0], priced[-1]
         result = analyze_move(
             {"usd": float(first.price_usd), "ars": float(first.price_ars)},
@@ -436,10 +446,23 @@ class PriceWatchService:
     async def serialize(self, watch: PriceWatch) -> dict[str, Any]:
         data = {c.name: getattr(watch, c.name) for c in watch.__table__.columns}
         data["item_title"] = await self._item_title(watch.wishlist_item_id)
+        source = await self._last_currency_source(watch.id)
+        data["last_currency_source"] = source
+        data["currency_assumed"] = source in ASSUMED_SOURCES
         data["due"] = is_due(watch)
         data["scan_state"] = scan_state(watch)
         data["next_check_at"] = next_check_at(watch)
         return data
+
+    async def _last_currency_source(self, watch_id: str) -> str | None:
+        return (
+            await self._s.execute(
+                select(PriceObservation.currency_source)
+                .where(PriceObservation.watch_id == watch_id, PriceObservation.ok.is_(True))
+                .order_by(PriceObservation.observed_at.desc())
+                .limit(1)
+            )
+        ).scalar_one_or_none()
 
     async def touch_extension(self) -> None:
         """Remember that the extension just called the API (shown as 'last seen' in the app)."""
@@ -475,14 +498,20 @@ class PriceWatchService:
         return rows if include_stale else [r for r in rows if not r.stale]  # type: ignore[attr-defined]
 
 
-def _currency_source(
-    override: str | None, detected: str | None, hint: str | None, structured: bool
-) -> str | None:
-    if override:
-        return "manual"
-    if detected:
-        return "structured" if structured else "detected"
-    return "hint" if hint else None
+def _insufficient_reason(
+    obs: list[PriceObservation],
+    same: list[PriceObservation],
+    priced: list[PriceObservation],
+    currency: str | None,
+) -> str:
+    """Why a verdict cannot be given: no_currency | no_fx_rate | few_readings."""
+    if obs and currency is None:
+        return "no_currency"
+    if len(same) >= MIN_READINGS and len(priced) < MIN_READINGS:
+        return "no_fx_rate"
+    if same and not priced:
+        return "no_fx_rate"
+    return "few_readings"
 
 
 def _stock_dict(stock: StockReading) -> dict[str, Any]:

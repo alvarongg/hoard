@@ -166,6 +166,9 @@ class WatchResponse(BaseModel):
     last_name: str | None = None
     last_price: Decimal | None = None
     last_currency: str | None = None
+    # How the last currency was decided (override|symbol|jsonld|hint|setting|assumed).
+    last_currency_source: str | None = None
+    currency_assumed: bool = False
     last_in_stock: bool | None = None
     last_stock_status: str | None = None
     last_stock_quantity: int | None = None
@@ -194,8 +197,15 @@ class ObservationIn(BaseModel):
     stock_text: str | None = Field(default=None, max_length=300)
     structured_price_text: str | None = Field(default=None, max_length=200)
     picked_price_text: str | None = Field(default=None, max_length=200)
+    # priceCurrency of the page's JSON-LD / meta tags, when the extension found one.
+    price_currency: str | None = Field(default=None, max_length=3)
     extra_texts: dict[str, str] | None = None
     resolved_url: str | None = Field(default=None, max_length=2000)
+
+    @field_validator("price_currency")
+    @classmethod
+    def _price_currency(cls, v: str | None) -> str | None:
+        return _check_currency(v) if v else None
 
     @field_validator("extra_texts")
     @classmethod

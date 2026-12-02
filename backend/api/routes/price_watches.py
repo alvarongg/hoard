@@ -48,9 +48,11 @@ async def extension_status(svc: PriceWatchService = Depends(get_service)) -> dic
 
 
 @router.post("/preview")
-async def preview_reading(body: ParsePreviewRequest) -> dict:
+async def preview_reading(
+    body: ParsePreviewRequest, session: AsyncSession = Depends(get_async_session)
+) -> dict:
     """How the app interprets a price/stock text read from a page (nothing is stored)."""
-    return PriceWatchService.preview(body)
+    return PriceWatchService.preview(body, await FxService(session).get_settings())
 
 
 @router.put("/{watch_id}", response_model=WatchResponse)
@@ -173,6 +175,8 @@ async def extension_update_watch(
 
 
 @ext_router.post("/preview")
-async def extension_preview(body: ParsePreviewRequest) -> dict:
+async def extension_preview(
+    body: ParsePreviewRequest, session: AsyncSession = Depends(get_async_session)
+) -> dict:
     """How the app would read the texts the extension just tested on a page."""
-    return PriceWatchService.preview(body)
+    return PriceWatchService.preview(body, await FxService(session).get_settings())
