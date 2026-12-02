@@ -263,6 +263,8 @@ descargado en Configuración › Datos › Copias.
 ## Animaciones / Animations
 
 La interfaz usa micro-animaciones (transiciones de página, indicador de navegación, feedback al pulsar botones, tarjetas, modales). Se desactivan automáticamente si tu sistema pide reducir el movimiento (`prefers-reduced-motion`). También puedes desactivarlas en **Ajustes → General → Reducir animaciones**; la preferencia se guarda en este navegador.
+
+Gráficos y listas también se animan: las líneas se dibujan, las barras y áreas aparecen desde la base, las cifras de las métricas (valor, inversión, ROI con color y flecha según el signo) cuentan hasta su valor, y al pasar el cursor sobre la leyenda se atenúan las demás series. En las listas y tablas las filas entran con un fundido corto (solo las primeras ~20), las altas y bajas se animan y las cargas muestran un esqueleto con la forma de la lista. Para mantener la fluidez, las listas de más de 60 elementos y las vistas virtualizadas (estantería) no animan elemento por elemento. Con **Reducir animaciones** activado los gráficos aparecen ya dibujados y las listas sin movimiento.
 ## Etiquetas y listas inteligentes
 
 - **Etiquetas**: en la ficha de cada ítem (sección *Etiquetas*) escribí una etiqueta y
