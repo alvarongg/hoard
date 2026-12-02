@@ -446,7 +446,9 @@ class PriceWatchService:
     async def serialize(self, watch: PriceWatch) -> dict[str, Any]:
         data = {c.name: getattr(watch, c.name) for c in watch.__table__.columns}
         data["item_title"] = await self._item_title(watch.wishlist_item_id)
-        source = await self._last_currency_source(watch.id)
+        currency, source = await self._last_read_currency(watch.id)
+        if data["last_currency"] is None:
+            data["last_currency"] = currency  # watches read before the currency was resolved
         data["last_currency_source"] = source
         data["currency_assumed"] = source in ASSUMED_SOURCES
         data["due"] = is_due(watch)
@@ -454,15 +456,21 @@ class PriceWatchService:
         data["next_check_at"] = next_check_at(watch)
         return data
 
-    async def _last_currency_source(self, watch_id: str) -> str | None:
-        return (
+    async def _last_read_currency(self, watch_id: str) -> tuple[str | None, str | None]:
+        """Currency and how it was decided, from the latest good reading."""
+        row = (
             await self._s.execute(
-                select(PriceObservation.currency_source)
-                .where(PriceObservation.watch_id == watch_id, PriceObservation.ok.is_(True))
+                select(PriceObservation.currency, PriceObservation.currency_source)
+                .where(
+                    PriceObservation.watch_id == watch_id,
+                    PriceObservation.ok.is_(True),
+                    PriceObservation.price.is_not(None),
+                )
                 .order_by(PriceObservation.observed_at.desc())
                 .limit(1)
             )
-        ).scalar_one_or_none()
+        ).first()
+        return (row[0], row[1]) if row else (None, None)
 
     async def touch_extension(self) -> None:
         """Remember that the extension just called the API (shown as 'last seen' in the app)."""

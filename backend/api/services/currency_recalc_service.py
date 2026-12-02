@@ -106,7 +106,19 @@ class CurrencyRecalcService:
             )
             .distinct()
         )
-        return [str(r) for r in rows.scalars()]
+        stale_last = await self._s.execute(
+            select(PriceWatch.id).where(
+                PriceWatch.last_price.is_not(None),
+                PriceWatch.last_currency.is_(None),
+                select(PriceObservation.id)
+                .where(
+                    PriceObservation.watch_id == PriceWatch.id,
+                    PriceObservation.currency.is_not(None),
+                )
+                .exists(),
+            )
+        )
+        return sorted({str(r) for r in rows.scalars()} | {str(r) for r in stale_last.scalars()})
 
     async def watch_ids_with_assumptions(self) -> list[str]:
         rows = await self._s.execute(
@@ -143,8 +155,28 @@ class CurrencyRecalcService:
                 changed_obs += await self._recompute_observation(ctx, watch, obs, mode)
             await self._s.commit()
         changed_daily = await self._recompute_daily(ctx, watch, mode)
+        await self._sync_last_currency(watch)
         await self._s.commit()
         return {"observations": changed_obs, "daily": changed_daily}
+
+    async def _sync_last_currency(self, watch: PriceWatch) -> None:
+        """Keep ``watch.last_currency`` equal to the currency of its latest good reading."""
+        if watch.last_price is None:
+            return
+        latest = (
+            await self._s.execute(
+                select(PriceObservation.currency)
+                .where(
+                    PriceObservation.watch_id == watch.id,
+                    PriceObservation.ok.is_(True),
+                    PriceObservation.price.is_not(None),
+                )
+                .order_by(PriceObservation.observed_at.desc())
+                .limit(1)
+            )
+        ).scalar_one_or_none()
+        if latest is not None:
+            watch.last_currency = latest
 
     async def _recompute_observation(
         self, ctx: FxContext, watch: PriceWatch, obs: PriceObservation, mode: str
