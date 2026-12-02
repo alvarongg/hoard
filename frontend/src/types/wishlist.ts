@@ -15,6 +15,16 @@ export interface WishlistOwnership {
   editionCatalogItemId?: string | null;
 }
 
+export interface BestOffer {
+  watchId: string;
+  price: string | number;
+  currency: string | null;
+  stockStatus: string | null;
+  stockQuantity: number | null;
+  domain: string | null;
+  lastReadAt: string | null;
+}
+
 export interface WishlistCollectionRef {
   id: string;
   name: string;
@@ -32,6 +42,10 @@ export interface WishlistItem {
   /** Catalog holding the item (for links) and pictures still to classify. */
   catalogId?: string | null;
   pendingImages?: number;
+  /** Cheapest current reading of the item's price watches (list only). */
+  bestOffer?: BestOffer | null;
+  /** Latest reading of any watch (list only). */
+  lastReadAt?: string | null;
   collectionId: string;
   /** Every collection this single entry is sought for (primary first). */
   collectionIds?: string[];

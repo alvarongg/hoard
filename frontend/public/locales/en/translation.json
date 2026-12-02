@@ -464,7 +464,31 @@
     "priorityBadge": "Priority: {{value}}",
     "urgencyBadge": "Urgency: {{value}}",
     "pendingImages_one": "{{count}} image to classify",
-    "pendingImages_other": "{{count}} images to classify"
+    "pendingImages_other": "{{count}} images to classify",
+    "view": {
+      "label": "Wishlist view",
+      "cards": "Cards",
+      "list": "List"
+    },
+    "search": {
+      "label": "Search the wishlist",
+      "placeholder": "Title, notes, tags or category",
+      "count": "{{count}} results"
+    },
+    "list": {
+      "cover": "Cover",
+      "title": "Title",
+      "category": "Category",
+      "collections": "Collections",
+      "priority": "Priority",
+      "urgency": "Urgency",
+      "maxPrice": "Max price",
+      "bestPrice": "Best price",
+      "lastRead": "Last reading",
+      "status": "Status",
+      "actions": "Actions",
+      "active": "Active"
+    }
   },
   "errors": {
     "generic": "Something went wrong",

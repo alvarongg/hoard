@@ -464,7 +464,31 @@
     "priorityBadge": "Prioridad: {{value}}",
     "urgencyBadge": "Urgencia: {{value}}",
     "pendingImages_one": "{{count}} imagen por clasificar",
-    "pendingImages_other": "{{count}} imágenes por clasificar"
+    "pendingImages_other": "{{count}} imágenes por clasificar",
+    "view": {
+      "label": "Vista de la lista de deseos",
+      "cards": "Tarjetas",
+      "list": "Lista"
+    },
+    "search": {
+      "label": "Buscar en la lista de deseos",
+      "placeholder": "Título, notas, etiquetas o categoría",
+      "count": "{{count}} resultados"
+    },
+    "list": {
+      "cover": "Portada",
+      "title": "Título",
+      "category": "Categoría",
+      "collections": "Colecciones",
+      "priority": "Prioridad",
+      "urgency": "Urgencia",
+      "maxPrice": "Precio máximo",
+      "bestPrice": "Mejor precio",
+      "lastRead": "Última lectura",
+      "status": "Estado",
+      "actions": "Acciones",
+      "active": "Activo"
+    }
   },
   "errors": {
     "generic": "Algo salió mal",

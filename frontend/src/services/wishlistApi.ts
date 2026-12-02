@@ -17,6 +17,7 @@ export interface WishlistFilters {
   urgency?: string;
   isActive?: boolean;
   includeAcquired?: boolean;
+  limit?: number;
 }
 
 export const wishlistApi = {
