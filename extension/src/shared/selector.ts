@@ -84,12 +84,96 @@ function fullNthPath(el: Element): string {
   return parts.join(" > ");
 }
 
+const DISAMBIGUATING_ATTRS = ["data-testid", "data-test", "data-qa", "data-hook", "data-limit", "data-type", "data-role", "name", "type", "role", "itemprop"];
+const MAX_ANCHOR_DEPTH = 8;
+
+function attrIsStable(v: string): boolean {
+  return v.length <= 60 && !/\d{4,}/.test(v) && !isHashLike(v);
+}
+
+function classVariants(el: Element): string[] {
+  const tag = tagOf(el);
+  const classes = Array.from(el.classList).filter(isStableClass).slice(0, 3);
+  return classes.length ? [`${tag}.${classes.map(escIdent).join(".")}`, `.${classes.map(escIdent).join(".")}`, tag] : [tag];
+}
+
+/**
+ * Agrega a `base` un atributo (presente en `el`) o la AUSENCIA de un atributo (presente en los
+ * hermanos parecidos) para que apunte solo a `el`. Evita caer a posiciones (nth-of-type).
+ */
+function disambiguate(el: Element, base: string, scope: ParentNode = el.ownerDocument): string | null {
+  let peers: Element[];
+  try {
+    peers = Array.from(scope.querySelectorAll(base)).filter((p) => p !== el);
+  } catch {
+    return null;
+  }
+  const only = (css: string): boolean => {
+    try {
+      const found = scope.querySelectorAll(css);
+      return found.length === 1 && found[0] === el;
+    } catch {
+      return false;
+    }
+  };
+  if (!peers.length) return only(base) ? base : null;
+  for (const a of DISAMBIGUATING_ATTRS) {
+    const v = el.getAttribute(a);
+    if (v === null) continue;
+    const css = v && attrIsStable(v) ? `${base}[${a}="${escAttr(v)}"]` : `${base}[${a}]`;
+    if (only(css)) return css;
+  }
+  const absent = new Set<string>();
+  for (const p of peers) for (const n of p.getAttributeNames()) if (n.startsWith("data-") || DISAMBIGUATING_ATTRS.includes(n)) absent.add(n);
+  for (const a of absent) {
+    if (el.hasAttribute(a)) continue;
+    const css = `${base}:not([${a}])`;
+    if (only(css)) return css;
+  }
+  return null;
+}
+
+/** Ancla estable para acotar la búsqueda: id manual, data-testid o itemprop. */
+function anchorOf(el: Element): string | null {
+  if (isStableId(el.id)) return `#${escIdent(el.id)}`;
+  const tag = tagOf(el);
+  for (const a of STABLE_DATA_ATTRS) {
+    const v = el.getAttribute(a);
+    if (v && attrIsStable(v)) return `${tag}[${a}="${escAttr(v)}"]`;
+  }
+  return null;
+}
+
+/** Busca el selector más estable: propio, propio+atributo, o ancla de un ancestro + propio. Sin posiciones. */
+function stableCss(el: Element): string | null {
+  const doc = el.ownerDocument;
+  for (const c of localCandidates(el)) if (isUnique(doc, c.css, el)) return c.css;
+  for (const base of classVariants(el)) {
+    const d = disambiguate(el, base);
+    if (d) return d;
+  }
+  let anchorEl = el.parentElement;
+  for (let depth = 0; anchorEl && depth < MAX_ANCHOR_DEPTH && tagOf(anchorEl) !== "html"; depth++, anchorEl = anchorEl.parentElement) {
+    const anchor = anchorOf(anchorEl);
+    if (!anchor) continue;
+    for (const base of classVariants(el)) {
+      const d = disambiguate(el, `${anchor} ${base}`, doc) ?? (isUnique(doc, `${anchor} ${base}`, el) ? `${anchor} ${base}` : null);
+      if (d) return d;
+    }
+  }
+  return null;
+}
+
+/** ¿El selector depende de posiciones (se rompe si la tienda agrega o quita un bloque)? */
+export function isFragileSelector(css: string): boolean {
+  return /:nth-(of-type|child|last-child|last-of-type)\(|:first-child|:last-child/.test(css);
+}
+
 /** Selector CSS único para `el` dentro de su documento. */
 export function buildCssSelector(el: Element): string {
   const doc = el.ownerDocument;
-  for (const c of localCandidates(el)) {
-    if (isUnique(doc, c.css, el)) return c.css;
-  }
+  const stable = stableCss(el);
+  if (stable) return stable;
   const segments: string[] = [];
   let cur: Element | null = el;
   while (cur && tagOf(cur) !== "html") {
@@ -103,6 +187,26 @@ export function buildCssSelector(el: Element): string {
   }
   const fallback = fullNthPath(el);
   return isUnique(doc, fallback, el) ? fallback : segments.join(" > ");
+}
+
+/** Segundo selector independiente del principal (ruta con posiciones desde el ancla más cercana). */
+export function buildAltCss(el: Element, primary: string): string {
+  const doc = el.ownerDocument;
+  const parts: string[] = [];
+  let cur: Element | null = el;
+  while (cur && tagOf(cur) !== "html") {
+    parts.unshift(nthOfType(cur));
+    const prefix = cur !== el && isStableId(cur.id) ? `#${escIdent(cur.id)}` : "";
+    if (prefix) {
+      parts[0] = prefix;
+    }
+    const css = parts.join(" > ");
+    if (prefix && isUnique(doc, css, el)) return css === primary ? "" : css;
+    if (prefix) break;
+    cur = cur.parentElement;
+  }
+  const full = fullNthPath(el);
+  return full !== primary && isUnique(doc, full, el) ? full : "";
 }
 
 /** XPath absoluto con índices (único aunque cambien las clases). */
@@ -165,10 +269,59 @@ export function buildFieldSelector(el: Element): FieldSelector {
   const hasContent = el.hasAttribute("content") && (tagOf(el) === "meta" || el.hasAttribute("itemprop"));
   const textual = collapse(el.textContent);
   const attr: FieldSelector["attr"] = hasContent && (tagOf(el) === "meta" || !textual) ? "content" : null;
+  const css = buildScopedCss(el);
+  const css2 = buildAltCss(el, css);
   return {
-    css: buildScopedCss(el),
+    css,
     xpath: buildXPath(el),
     sample: readElementValue(el, attr),
     attr,
+    ...(css2 ? { css2 } : {}),
+    ...(isFragileSelector(css) ? { fragile: true } : {}),
   };
+}
+
+export interface SelectorCheck {
+  /** Cuántos elementos devuelve el selector principal. */
+  count: number;
+  /** Elemento resuelto (css → xpath → css2) o null. */
+  el: Element | null;
+  via: "css" | "xpath" | "css2" | null;
+  /** Texto leído ahora. */
+  value: string;
+  /** El texto leído coincide con la muestra guardada. */
+  matchesSample: boolean;
+}
+
+function queryAll(doc: Document, css: string): Element[] {
+  try {
+    return css ? Array.from(doc.querySelectorAll(css)) : [];
+  } catch {
+    return [];
+  }
+}
+
+function byXpath(doc: Document, xpath: string): Element | null {
+  try {
+    if (!xpath) return null;
+    return doc.evaluate(xpath, doc, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue as Element | null;
+  } catch {
+    return null;
+  }
+}
+
+/** Resuelve un selector guardado con la cadena css → xpath → css2 y dice qué lee y si coincide con la muestra. */
+export function checkSelector(doc: Document, sel: FieldSelector): SelectorCheck {
+  const list = queryAll(doc, sel.css);
+  const candidates: [SelectorCheck["via"], Element | null][] = [
+    ["css", list[0] ?? null],
+    ["xpath", byXpath(doc, sel.xpath)],
+    ["css2", queryAll(doc, sel.css2 ?? "")[0] ?? null],
+  ];
+  for (const [via, el] of candidates) {
+    if (!el) continue;
+    const value = readElementValue(el, sel.attr);
+    if (value || via === "css2") return { count: list.length, el, via, value, matchesSample: collapse(sel.sample) === value };
+  }
+  return { count: list.length, el: null, via: null, value: "", matchesSample: false };
 }

@@ -88,6 +88,14 @@ export function patternFromForm(form: EditFormState): StockPattern | undefined {
   };
 }
 
+/** A hand-edited selector invalidates the extension's derived fallback (css2) and fragility flag. */
+function withoutDerived(selector: FieldSelector | undefined): FieldSelector {
+  const rest: FieldSelector = { ...(selector ?? {}) };
+  delete rest.css2;
+  delete rest.fragile;
+  return rest;
+}
+
 function nextSelectors(watch: PriceWatch, form: EditFormState): WatchSelectors {
   const original = watch.selectors as WatchSelectors;
   const next: WatchSelectors = { ...original };
@@ -97,7 +105,7 @@ function nextSelectors(watch: PriceWatch, form: EditFormState): WatchSelectors {
     const before = initial.fields[field];
     if (css === before.css && xpath === before.xpath) continue;
     if (!css.trim() && !xpath.trim()) delete next[field];
-    else next[field] = { ...(next[field] as FieldSelector | undefined), css: css.trim(), xpath: xpath.trim() };
+    else next[field] = { ...withoutDerived(next[field]), css: css.trim(), xpath: xpath.trim() };
   }
   const pattern = patternFromForm(form);
   if (JSON.stringify(pattern) === JSON.stringify(patternFromForm(initial))) return next;

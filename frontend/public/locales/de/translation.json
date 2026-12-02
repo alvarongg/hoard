@@ -1013,7 +1013,8 @@
     "linkFailed": "Verknüpfung fehlgeschlagen. Ist sie installiert und dieser Ursprung erlaubt?",
     "lastUsed": "verwendet {{when}}",
     "neverUsed": "nie verwendet",
-    "revoke": "Widerrufen"
+    "revoke": "Widerrufen",
+    "outdated": "Die installierte Erweiterung (v{{version}}) ist älter als {{minimum}}: Um Felder aus der App neu zu erfassen, laden Sie das neue Zip, ersetzen Sie den Ordner und klicken Sie in chrome://extensions auf „Neu laden“."
   },
   "priceWatch": {
     "title": "Preisüberwachung",
@@ -1144,7 +1145,7 @@
       "regexStatus": "Status bei Treffer",
       "regexStatusAuto": "Nach Menge",
       "regexGroup": "Mengengruppe",
-      "pickHelp": "Um ein Element per Klick auf der Seite zu wählen, nutzen Sie das Erweiterungs-Popup: Bearbeiten, dann Wählen.",
+      "pickHelp": "Um ein Element der Seite erneut zu wählen, nutzen Sie „In der Erweiterung neu erfassen“: Die Seite öffnet sich mit einem Panel, das jedes Feld (Name, Preis, Währung, Bestand) auflistet, den gelesenen Wert zeigt und das Markieren per Klick erlaubt. Haben Sie hier die URL geändert, wird diese URL geöffnet.",
       "rereadNote": "Beim Speichern werden alte Messwerte ausgeblendet und die Erweiterung liest die Seite sofort neu.",
       "errors": {
         "url": "Geben Sie eine gültige http(s)-URL ein.",
@@ -1172,6 +1173,25 @@
       "history": {
         "title": "Konfigurationsverlauf",
         "entry": "Version {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "In der Erweiterung neu erfassen",
+      "pickField": "{{field}} wählen",
+      "started": "Die Seite wurde mit dem Erweiterungspanel geöffnet: Markieren Sie dort jedes Feld, testen Sie es und klicken Sie auf „Speichern und neu lesen“.",
+      "openExtensionSettings": "Zu Einstellungen → Erweiterung",
+      "priceCharting": "Diese Beobachtung liest PriceCharting mit eigenen Selektoren und wird nicht per Selektor neu erfasst. Korrigieren Sie stattdessen die PriceCharting-URL.",
+      "editPriceChartingUrl": "PriceCharting-URL bearbeiten",
+      "errors": {
+        "not_installed": "Die Erweiterung wurde nicht erkannt. Installieren und verknüpfen Sie sie, um neu zu erfassen.",
+        "outdated": "Die installierte Erweiterung ist älter als 0.4.0 und kennt die Neuerfassung nicht. Aktualisieren Sie sie (neues Zip laden und neu laden).",
+        "forbidden": "Die Erweiterung erlaubt diesen Ursprung nicht. Bauen Sie sie mit dem Ursprung dieser App neu.",
+        "no_link": "Die Erweiterung ist nicht mit Ihrem Konto verknüpft. Verknüpfen Sie sie in den Einstellungen.",
+        "not_found": "Die Erweiterung hat diese Beobachtung in Ihrem Konto nicht gefunden.",
+        "pricecharting": "PriceCharting-Beobachtungen werden nicht per Selektor neu erfasst.",
+        "needs_permission": "Der Tab wurde geöffnet, aber die Website-Berechtigung fehlt. Öffnen Sie das Erweiterungs-Popup und klicken Sie auf „Website erlauben und starten“.",
+        "cannot_inject": "Das Panel konnte in diesem Tab nicht geöffnet werden (chrome://-Seiten, Chrome Web Store oder ohne Website-Berechtigung).",
+        "bad_request": "Die Erweiterung hat die Anfrage abgelehnt. Prüfen Sie die URL."
       }
     }
   },

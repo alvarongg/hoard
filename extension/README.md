@@ -65,6 +65,12 @@ una lista de resultados, abre la mejor coincidencia y reporta `resolved_url`.
 
 Guía completa para usuarios: [`../docs/EXTENSION.md`](../docs/EXTENSION.md).
 
+### Recaptura de campos (v0.4.0)
+
+`{type:"recapture", watchId, url?, field?}` (mensaje externo, solo orígenes de `externally_connectable`) o el botón **Recapturar en la página** / **Elegir …** del popup abren la pestaña del watch e inyectan `content.js`, que muestra el **panel de recaptura** (`src/content/recapturePanel.ts`, Shadow DOM, persistente, arrastrable, minimizable): lista nombre, precio, moneda/separadores, stock y extras con estado, selector, valor leído e interpretación del backend; `Elegir elemento` (`recapturePicker.ts`) con ▲/▼; `Guardar y releer` → `recaptureSave` (service worker → `PUT /api/extension/watches/{id}` + lectura real). La lógica del service worker está en `src/background/recapture.ts` (con E/S inyectable y testeada); la pura en `src/shared/recapture.ts`. Estado persistido en `chrome.storage.local` (`recaptureSession`, `recaptureDraft:<watchId>`). Selectores: `src/shared/selector.ts` prioriza id, `data-*`, `itemprop`, clases semánticas, `:not([attr])`/atributos para desambiguar y solo al final `nth-of-type`; guarda `xpath`, `css2` (respaldo) y `fragile`. Guía: [`../docs/EXTENSION.md`](../docs/EXTENSION.md#recapturar-los-campos-de-un-watch).
+
+**Actualizar la extensión instalada:** `npm run build` (y `npm run zip`), luego `chrome://extensions` → en la tarjeta **HOARD Price Watch** pulsá **Recargar** (si la cargaste descomprimida desde una carpeta nueva: **Quitar** y **Cargar descomprimida** → carpeta `dist`; el ID y el token se conservan porque el ID sale de `manifest.key`). Verificá la versión `0.4.0` en la tarjeta.
+
 ### Revisión periódica
 
 - Alarma cada 15 min, al iniciar el navegador y botón **Revisar ahora**. El backend decide
@@ -129,3 +135,7 @@ Popup → **Capturar imagen** o clic derecho sobre una imagen → **Enviar a HOA
 Descarga: `data:` se decodifica local; `http(s)` con fetch del service worker (cookies + permiso opcional de sitios); si falla, fetch/canvas dentro de la página; `blob:` siempre desde la página. Limitación: el service worker no puede fijar el `Referer` de la página, así que hotlink-protection estricta puede fallar.
 
 Permiso nuevo: `contextMenus`. Hay que **recargar/reinstalar la extensión**.
+
+### Verificación E2E con Chromium real (`e2e/`)
+
+`e2e/recapture.e2e.mjs` carga la extensión real (service worker y content script reales) en Chromium headless con `playwright@1.58.2` y un backend/tienda simulados (`e2e/fakeServer.mjs`). Requiere una copia de `dist/` construida con `APP_ORIGIN=BACKEND_URL=http://127.0.0.1:18085` y `host_permissions` ampliado con `http://127.0.0.1:18086/*` (solo en la copia de prueba), más el HTML de una ficha de tienda (los `<script>` se quitan al servirlo). Ejemplo en el contenedor `mcr.microsoft.com/playwright:v1.58.2-noble`: `EXT_DIR=/work/ext SHOP_HTML=/work/shop.html OUT=/work/out node e2e/recapture.e2e.mjs`.

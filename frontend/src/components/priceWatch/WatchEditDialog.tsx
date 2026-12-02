@@ -6,6 +6,7 @@ import { Select } from "../ui/Select";
 import { Button } from "../ui/shadcn/button";
 import { ConfigHistory } from "./ConfigHistory";
 import { ReadingTester } from "./ReadingTester";
+import { RecaptureControls } from "./RecaptureControls";
 import {
   buildPatch,
   CURRENCY_OPTIONS,
@@ -94,6 +95,7 @@ export function WatchEditDialog({ watch, isOpen, saving, onClose, onSave }: Watc
             <Input label={t("priceWatch.edit.regexGroup")} value={form.regexGroup} onChange={(e) => set("regexGroup", e.target.value)} placeholder="qty" />
           </fieldset>
           <p className="text-xs text-content-muted">{t("priceWatch.edit.pickHelp")}</p>
+          <RecaptureControls watch={watch} url={form.url} withFields />
         </div>
         <div className="space-y-3 lg:col-span-2">
           <ReadingTester form={form} currencyHint={watch.currencyHint} />

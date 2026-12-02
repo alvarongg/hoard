@@ -9,7 +9,7 @@ export const LOAD_TIMEOUT_MS = 45_000;
 export const PRICE_WAIT_MS = 15_000;
 export const TEXT_CAP = 300;
 
-function waitForComplete(tabId: number, timeoutMs: number): Promise<void> {
+export function waitForComplete(tabId: number, timeoutMs: number): Promise<void> {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => finish(new Error("la página tardó demasiado en cargar")), timeoutMs);
     const listener = (id: number, info: chrome.tabs.TabChangeInfo): void => {

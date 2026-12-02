@@ -4,21 +4,20 @@ import { defaultClient, describeApiError } from "./client";
 import { defaultExternalDeps, handleExternal } from "./external";
 import { loadLog, pushLog } from "./readLog";
 import { checkOne, runCycle, type CycleSummary, type RunnerDeps, type RunnerState } from "./runner";
-import { readPageInTab } from "./tabReader";
+import { readPageInTab, waitForComplete } from "./tabReader";
+import { createRecapture, errorText, SESSION_KEY, type BeginResult, type RecaptureSession, type SaveMessage } from "./recapture";
 import { cleanWatchUrl, fallbackFor } from "@/shared/adapters";
 import { extractInPage } from "@/shared/extract";
-import { withPickedField } from "@/shared/watchEdit";
 import { testRead, type TestReadResult } from "./testRead";
 import { computeBadge, CYCLE_MINUTES, originOf } from "@/shared/watchStatus";
 import { getSettings, setSettings } from "@/shared/settings";
-import type { FieldName, FieldSelector, PageReading, PendingWatch, Selectors, Watch, WatchCreate, WatchPatch } from "@/types";
+import type { FieldName, PageReading, PendingWatch, Selectors, Watch, WatchCreate, WatchPatch } from "@/types";
 
 const ALARM_NAME = "hoard-pricewatch-cycle";
 
 const STATE_KEY = "runnerState";
 const PENDING_KEY = "pendingWatch";
 const PICKING_KEY = "picking";
-const EDIT_KEY = "editingWatch";
 const LAST_CYCLE_KEY = "lastCycle";
 const RUNNING_STALE_MS = 30 * 60_000;
 
@@ -219,33 +218,39 @@ async function testWatch(id: string): Promise<TestReadResult | { ok: false; erro
   return testRead({ readTab: readOpenTab, preview: (b) => client.preview(b) }, watch);
 }
 
-async function beginEditPick(msg: { id: string; field: FieldName }): Promise<{ ok: boolean; error?: string }> {
-  const watch = await findWatch(msg.id);
-  if (!watch) return { ok: false, error: "watch no encontrado" };
-  let tab = await openTabFor(watch);
-  if (!tab?.id) tab = await chrome.tabs.create({ url: watch.url, active: true });
-  else await chrome.tabs.update(tab.id, { active: true });
-  const tabId = tab.id;
-  if (tabId === undefined) return { ok: false, error: "no se pudo abrir la pestaña" };
-  await chrome.storage.local.set({ [EDIT_KEY]: { watchId: watch.id, field: msg.field } });
-  try {
-    await chrome.scripting.executeScript({ target: { tabId }, files: ["content.js"] });
-    await chrome.tabs.sendMessage(tabId, { type: "startPick", title: watch.label || watch.item_title, field: msg.field });
-    return { ok: true };
-  } catch (e) {
-    return { ok: false, error: `No se pudo iniciar la selección en esta página: ${String(e)}` };
-  }
-}
+const recapture = createRecapture({
+  listWatches: () => client.watches(),
+  savePatch: async (id, patch) => {
+    const res = await client.updateWatch(id, patch);
+    return res.ok ? { ok: true } : { ok: false, error: describeApiError(res) };
+  },
+  testWatch,
+  recheck: (id) => void checkWatch(id),
+  preview: (body) => client.preview(body),
+  getSession: async () => ((await chrome.storage.local.get(SESSION_KEY))[SESSION_KEY] as RecaptureSession | undefined) ?? null,
+  setSession: async (s) => {
+    if (s) await chrome.storage.local.set({ [SESSION_KEY]: s });
+    else await chrome.storage.local.remove(SESSION_KEY);
+  },
+  findTab: async (url) => {
+    const tabs = await chrome.tabs.query({});
+    const hit = tabs.find((t) => t.id !== undefined && t.url && cleanWatchUrl(t.url) === url);
+    return hit?.id ?? null;
+  },
+  openTab: async (url) => (await chrome.tabs.create({ url, active: true })).id ?? null,
+  focusTab: async (tabId) => {
+    const tab = await chrome.tabs.update(tabId, { active: true });
+    if (tab?.windowId !== undefined) await chrome.windows.update(tab.windowId, { focused: true }).catch(() => undefined);
+  },
+  waitComplete: (tabId) => waitForComplete(tabId, 45_000),
+  hasPermission: (origin) => chrome.permissions.contains({ origins: [origin] }),
+  inject: async (tabId) => void (await chrome.scripting.executeScript({ target: { tabId }, files: ["content.js"] })),
+  send: async (tabId, msg) => void (await chrome.tabs.sendMessage(tabId, msg)),
+});
 
-/** Guarda el selector marcado y relee el watch enseguida (las lecturas viejas quedan invalidadas). */
-async function finishEditPick(msg: { field: FieldName; selector: FieldSelector }): Promise<{ ok: boolean; error?: string }> {
-  const stored = (await chrome.storage.local.get(EDIT_KEY))[EDIT_KEY] as { watchId: string; field: FieldName } | undefined;
-  if (!stored || stored.field !== msg.field) return { ok: false, error: "No hay una edición en curso." };
-  const watch = await findWatch(stored.watchId);
-  if (!watch) return { ok: false, error: "watch no encontrado" };
-  const saved = await updateWatch(watch.id, { selectors: withPickedField(watch.selectors, msg.field, msg.selector) });
-  await chrome.storage.local.remove(EDIT_KEY);
-  return saved;
+/** Respuesta uniforme para el popup: `error` ya viene en texto legible. */
+function beginReply(r: BeginResult): { ok: boolean; error?: string; code?: string } {
+  return r.ok ? { ok: true } : { ok: false, code: r.error, error: errorText(r.error, r.detail ?? "", r.detail ?? "") };
 }
 
 async function updateWatch(id: string, patch: WatchPatch): Promise<{ ok: boolean; error?: string }> {
@@ -262,7 +267,11 @@ type InternalMessage =
   | { type: "pickDone"; selectors: Selectors }
   | { type: "pickCancel" }
   | { type: "beginEditPick"; id: string; field: FieldName }
-  | { type: "editPickDone"; field: FieldName; selector: FieldSelector }
+  | { type: "recaptureResume" }
+  | { type: "recapturePending" }
+  | { type: "recaptureSave" } & SaveMessage
+  | { type: "recapturePreview"; body: object }
+  | { type: "recaptureClose" }
   | { type: "updateWatch"; id: string; patch: WatchPatch }
   | { type: "testWatch"; id: string }
   | { type: "getPending" }
@@ -287,12 +296,21 @@ async function handleInternal(msg: InternalMessage): Promise<unknown> {
     case "pickDone":
       return finishPick(msg.selectors);
     case "pickCancel":
-      await chrome.storage.local.remove([PICKING_KEY, EDIT_KEY]);
+      await chrome.storage.local.remove(PICKING_KEY);
       return { ok: true };
     case "beginEditPick":
-      return beginEditPick(msg);
-    case "editPickDone":
-      return finishEditPick(msg);
+      return beginReply(await recapture.begin({ watchId: msg.id, field: msg.field }));
+    case "recaptureResume":
+      return beginReply(await recapture.resume());
+    case "recapturePending":
+      return recapture.pending();
+    case "recaptureSave":
+      return recapture.save(msg);
+    case "recapturePreview":
+      return recapture.preview(msg.body);
+    case "recaptureClose":
+      await recapture.close();
+      return { ok: true };
     case "updateWatch":
       return updateWatch(msg.id, msg.patch);
     case "testWatch":
@@ -340,11 +358,16 @@ chrome.runtime.onMessage.addListener((msg: InternalMessage, sender, sendResponse
 });
 
 chrome.runtime.onMessageExternal.addListener((msg, sender, sendResponse) => {
-  handleExternal(msg, sender, defaultExternalDeps(version)).then(sendResponse, () =>
+  handleExternal(msg, sender, { ...defaultExternalDeps(version), recapture: (req) => recapture.begin(req) }).then(sendResponse, () =>
     sendResponse({ ok: false, error: "bad_request" }),
   );
   return true;
 });
+
+chrome.tabs.onUpdated.addListener((tabId, info) => {
+  if (info.status === "complete") void recapture.onTabComplete(tabId).catch(() => undefined);
+});
+chrome.tabs.onRemoved.addListener((tabId) => void recapture.onTabRemoved(tabId).catch(() => undefined));
 
 capture.registerMenu();
 chrome.alarms.onAlarm.addListener((alarm) => {

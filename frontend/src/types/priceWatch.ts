@@ -43,6 +43,10 @@ export interface FieldSelector {
   xpath?: string;
   sample?: string;
   attr?: string | null;
+  /** Fallback selector saved by the extension (position-based path). */
+  css2?: string;
+  /** The primary selector depends on positions and may break when the store changes. */
+  fragile?: boolean;
 }
 
 export interface StockPattern {

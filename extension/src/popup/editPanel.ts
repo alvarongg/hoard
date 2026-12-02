@@ -2,12 +2,17 @@
 // elegir elemento en la página y probar la lectura. Solo arma DOM; la lógica vive en shared/watchEdit.
 import { buildPatch, CURRENCY_CHOICES, NUMBER_FORMAT_CHOICES, type EditForm } from "@/shared/watchEdit";
 import type { TestReadResult } from "@/background/testRead";
+import { describeTest } from "@/shared/describeTest";
+
+export { describeTest };
 import type { FieldName, NumberFormat, Watch } from "@/types";
 
 export interface EditDeps {
   send<T>(msg: object): Promise<T>;
   say(text: string, isError?: boolean): void;
   refresh(): Promise<void>;
+  /** Pide el permiso del sitio dentro del gesto del usuario (el popup pasa chrome.permissions). */
+  ensurePermission?(originGlob: string): Promise<boolean>;
 }
 
 const INTERVALS: [number, string][] = [[15, "Cada 15 min"], [60, "Cada hora"], [180, "Cada 3 h"], [360, "Cada 6 h"], [720, "Cada 12 h"], [1440, "Cada día"]];
@@ -41,23 +46,6 @@ function button(text: string, onClick: () => void, primary = false): HTMLButtonE
   if (primary) b.className = "primary";
   b.addEventListener("click", onClick);
   return b;
-}
-
-/** Texto legible de una prueba de lectura (qué leyó y cómo lo interpreta la app). */
-export function describeTest(r: TestReadResult | { ok: false; error: string }): string[] {
-  const t = r as TestReadResult;
-  const lines: string[] = [];
-  if (t.nameText) lines.push(`Nombre: ${t.nameText}`);
-  lines.push(`Precio leído: ${t.priceText || "(nada)"}`);
-  if (t.preview) {
-    const p = t.preview;
-    const money = p.price === null ? "no se pudo interpretar" : `${p.price} ${p.currency ?? "?"} (moneda: ${p.currency_source ?? "sin detectar"})`;
-    lines.push(`La app lo interpreta como: ${money}`);
-    const st = p.stock;
-    lines.push(`Stock: ${st.status}${st.quantity !== null ? ` (${st.quantity})` : ""}${st.reason ? ` · ${st.source}: "${st.reason}"` : ""}`);
-  } else if (t.stockText) lines.push(`Stock leído: ${t.stockText}`);
-  if (t.error) lines.push(`Aviso: ${t.error}`);
-  return lines;
 }
 
 export function buildEditPanel(watch: Watch, deps: EditDeps): HTMLElement {
@@ -102,14 +90,18 @@ export function buildEditPanel(watch: Watch, deps: EditDeps): HTMLElement {
     result.replaceChildren(...describeTest(r).map((line) => Object.assign(document.createElement("div"), { textContent: line })));
     if (!r.ok && "error" in r && r.error) result.append(Object.assign(document.createElement("div"), { className: "err", textContent: r.error }));
   };
-  const pick = async (field: FieldName): Promise<void> => {
-    const r = await deps.send<{ ok: boolean; error?: string }>({ type: "beginEditPick", id: watch.id, field });
+  const pick = async (field?: FieldName): Promise<void> => {
+    if (deps.ensurePermission && !(await deps.ensurePermission(`${new URL(watch.url).origin}/*`))) {
+      return deps.say("Sin permiso para ese sitio no se puede abrir el panel de recaptura.", true);
+    }
+    const r = await deps.send<{ ok: boolean; error?: string }>({ type: "beginEditPick", id: watch.id, ...(field ? { field } : {}) });
     if (!r.ok) return deps.say(r.error ?? "No se pudo iniciar la selección.", true);
     window.close();
   };
 
   const pickRow = document.createElement("div");
   pickRow.className = "row";
+  pickRow.append(button("Recapturar en la página", () => void pick(), true));
   for (const [field, name] of FIELDS) pickRow.append(button(`Elegir ${name}`, () => void pick(field)));
   const details = document.createElement("details");
   const summary = document.createElement("summary");
