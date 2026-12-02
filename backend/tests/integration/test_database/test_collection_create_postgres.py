@@ -57,10 +57,15 @@ async def world(pg_factory: async_sessionmaker[AsyncSession]) -> dict[str, str]:
         db.add(catalog)
         await db.flush()
         item = CatalogItem(catalog_id=catalog.id, title="Item B")
-        db.add(item)
+        vinyl_catalog = Catalog(sub_category_id=v.id, name=f"Vinyl-{tag}")
+        db.add_all([item, vinyl_catalog])
+        await db.flush()
+        item_v = CatalogItem(catalog_id=vinyl_catalog.id, title="Item V")
+        db.add(item_v)
         await db.commit()
         return {
             "tag": tag, "a": str(a.id), "b": str(b.id), "v": str(v.id), "item_b": str(item.id),
+            "item_v": str(item_v.id),
         }
 
 
@@ -156,7 +161,7 @@ async def test_create_with_invalid_sub_categories_returns_422_not_500(
     )
 
 
-async def test_add_item_outside_sub_categories_returns_422_with_message(
+async def test_add_item_of_other_sub_category_same_category_adds_it(
     client: AsyncClient, world: dict[str, str]
 ) -> None:
     created = await client.post("/api/collections", json={
@@ -167,8 +172,23 @@ async def test_add_item_outside_sub_categories_returns_422_with_message(
         f"/api/collections/{created.json()['id']}/items",
         json={"catalog_item_id": world["item_b"], "condition": "good"},
     )
+    assert response.status_code == 201, response.text
+    assert response.json()["auto_assigned"][0]["sub_category_ids"] == [world["b"]]
+
+
+async def test_add_item_of_other_category_returns_422_with_message(
+    client: AsyncClient, world: dict[str, str]
+) -> None:
+    created = await client.post("/api/collections", json={
+        "name": f"OnlyA2-{world['tag']}", "collection_type": "single_category",
+        "sub_category_ids": [world["a"]],
+    })
+    response = await client.post(
+        f"/api/collections/{created.json()['id']}/items",
+        json={"catalog_item_id": world["item_v"], "condition": "good"},
+    )
     assert response.status_code == 422
-    assert "sub-categoría" in response.json()["detail"]
+    assert "otra categoría" in response.json()["detail"]
 
 
 async def test_add_item_inside_sub_categories_returns_201(
