@@ -27,7 +27,7 @@ from api.services.collection_auto_assign_service import (
     reports_to_dicts,
 )
 from api.services.pending_service import PendingService
-from core.exceptions import NotFoundError, ValidationError
+from core.exceptions import NotFoundError
 
 # Main category under which quick-created themed catalogs are filed.
 _QUICK_MAIN_CATEGORY_NAME = "General"
