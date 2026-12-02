@@ -7,6 +7,7 @@ import { uploadUrl } from "../../services/imagesApi";
 import { useCollections } from "../../hooks/useCollections";
 import { ItemCover } from "../ui/ItemCover";
 import { ItemOriginChips } from "../items/ItemOriginChips";
+import { RowItem, RowList } from "../motion";
 import { SmartLists } from "./SmartLists";
 import { useTags } from "../../hooks/useSmartLists";
 import { Badge } from "../ui/shadcn/badge";
@@ -341,15 +342,19 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
                 : "mt-3 divide-y divide-border rounded-lg border border-border"
             }
           >
-            {groupHits(data.items).map((copies) => (
+            <RowList count={groupHits(data.items).length}>
+            {groupHits(data.items).map((copies, index, groups) => (
               <HitCard
                 key={copies[0]!.id}
+                index={index}
+                count={groups.length}
                 hit={copies[0]!}
                 copies={copies}
                 layout={state.view}
                 lang={i18n.language}
               />
             ))}
+            </RowList>
           </ul>
         )}
 
@@ -384,7 +389,11 @@ function HitCard({
   copies,
   layout,
   lang,
+  index,
+  count,
 }: {
+  index: number;
+  count: number;
   hit: SearchHit;
   copies: SearchHit[];
   layout: "grid" | "list";
@@ -410,7 +419,7 @@ function HitCard({
       ? "flex gap-3 rounded-lg border border-border bg-surface p-3"
       : "flex gap-3 p-3";
   return (
-    <li className={rowClass}>
+    <RowItem className={rowClass} index={index} count={count}>
       <ItemCover
         src={photo ?? hit.coverImageUrl}
         fallbackSrc={photo ? hit.coverImageUrl : hit.coverFallbackUrl}
@@ -493,6 +502,6 @@ function HitCard({
           </div>
         )}
       </div>
-    </li>
+    </RowItem>
   );
 }

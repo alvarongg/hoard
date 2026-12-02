@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { useExtensionStatus, usePriceWatchDetail, usePriceWatches } from "../../hooks/usePriceWatches";
@@ -130,8 +131,9 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
           </p>
         ) : (
           <ul className="space-y-3">
-            {watches.map((w) => (
-              <li key={w.id} className="rounded-md border border-border p-3">
+            <RowList count={watches.length}>
+{watches.map((w, index) => (
+              <RowItem key={w.id} index={index} count={watches.length} className="rounded-md border border-border p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-col">
                     <MarketplaceLink url={w.url}>{w.domain}</MarketplaceLink>
@@ -221,8 +223,9 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                     }}
                   />
                 )}
-              </li>
+              </RowItem>
             ))}
+</RowList>
           </ul>
         )}
       </CardContent>

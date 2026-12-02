@@ -33,6 +33,7 @@ interface RowItemProps {
   index: number;
   count: number;
   as?: "li" | "tr" | "div";
+  role?: string;
 }
 
 /**
@@ -45,16 +46,22 @@ export function RowItem({
   index,
   count,
   as = "li",
+  role,
 }: RowItemProps) {
   if (!shouldAnimateList(count)) {
     const Plain = as;
-    return <Plain className={className}>{children}</Plain>;
+    return (
+      <Plain className={className} role={role}>
+        {children}
+      </Plain>
+    );
   }
   const Tag = motion[as];
   const delay = Math.min(index, STAGGER_VISIBLE) * ROW_STAGGER_S;
   return (
     <Tag
       className={className}
+      role={role}
       layout={count <= LAYOUT_ROWS_MAX && as !== "tr" ? "position" : false}
       initial={{ opacity: 0, y: ROW_SLIDE_PX }}
       animate={{

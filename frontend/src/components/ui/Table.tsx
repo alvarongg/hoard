@@ -1,5 +1,6 @@
 import { useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 
 export type SortDirection = "ascending" | "descending" | "none";
 
@@ -134,10 +135,17 @@ export function Table<T>({
               </td>
             </tr>
           ) : (
-            rows.map((row, rowIndex) => {
+            <RowList count={rows.length}>
+            {rows.map((row, rowIndex) => {
               const rowKey = resolveRowKey(row, rowIndex);
               return (
-                <tr key={rowKey} className="transition-colors hover:bg-gray-50">
+                <RowItem
+                  as="tr"
+                  key={rowKey}
+                  index={rowIndex}
+                  count={rows.length}
+                  className="transition-colors hover:bg-gray-50"
+                >
                   {columns.map((column) => {
                     const columnKey = String(column.key);
                     return (
@@ -149,9 +157,10 @@ export function Table<T>({
                       </td>
                     );
                   })}
-                </tr>
+                </RowItem>
               );
-            })
+            })}
+            </RowList>
           )}
         </tbody>
       </table>

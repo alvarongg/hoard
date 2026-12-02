@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 import { Money } from "../ui/Money";
 import { MarketplaceLink } from "../ui/MarketplaceTag";
 import type { Sighting } from "../../types/wishlist";
@@ -43,9 +44,12 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
 
   return (
     <ul className="space-y-3" role="list">
-      {sortedSightings.map((sighting) => (
-        <li
+      <RowList count={sortedSightings.length}>
+{sortedSightings.map((sighting, index) => (
+        <RowItem
           key={sighting.id}
+          index={index}
+          count={sortedSightings.length}
           className="rounded-lg border border-gray-200 bg-white p-4"
         >
           <div className="flex items-start justify-between">
@@ -117,8 +121,9 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
               </button>
             </div>
           </div>
-        </li>
+        </RowItem>
       ))}
+</RowList>
     </ul>
   );
 }
