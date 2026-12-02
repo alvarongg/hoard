@@ -27,6 +27,7 @@ from api.services.collection_item_service import CollectionItemService
 from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
 from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
+from api.services.wishlist_offers import decorate_best_offers
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 from core.image_roles import count_unassigned
@@ -85,6 +86,7 @@ class WishlistService:
         result = await self._db.execute(query)
         items = list(result.scalars().all())
         await self.decorate_ownership(items)
+        await decorate_best_offers(self._db, items)
         return items
 
     async def ownership_for(self, collection_id: str, catalog_item_id: str) -> dict:
