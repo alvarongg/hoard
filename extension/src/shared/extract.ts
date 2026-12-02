@@ -13,7 +13,7 @@ export interface ExtractOptions {
 }
 
 /**
- * Lee nombre/precio/stock con la cadena css → xpath → texto parecido (primero
+ * Lee nombre/precio/stock con la cadena css → xpath → css2 (respaldo) → texto parecido (primero
  * los selectores del watch, luego los del adaptador), lee SIEMPRE los datos
  * estructurados de la página (JSON-LD, microdata, meta) y reintenta hasta
  * `waitMs` esperando el precio (SPA). Devuelve siempre un objeto; nunca lanza.
@@ -60,6 +60,13 @@ export async function extractInPage(
       return null;
     }
   };
+  const byCss2 = (s: Sel): Element | null => {
+    try {
+      return s.css2 ? document.querySelector(s.css2) : null;
+    } catch {
+      return null;
+    }
+  };
   const words = (t: string): Set<string> => new Set(t.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean));
   const byText = (s: Sel): Element | null => {
     const target = norm(s.sample);
@@ -85,7 +92,7 @@ export async function extractInPage(
   };
   const readOne = (s: Sel | undefined): string => {
     if (!s) return "";
-    for (const find of [byCss, byXpath, byText]) {
+    for (const find of [byCss, byXpath, byCss2, byText]) {
       const el = find(s);
       const v = el ? valueOf(el, s.attr) : "";
       if (v) return v;

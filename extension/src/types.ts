@@ -4,6 +4,10 @@ export interface FieldSelector {
   xpath: string;
   sample: string;
   attr: null | "content";
+  /** Segundo selector (ruta con posiciones): se usa si el principal deja de leer. */
+  css2?: string;
+  /** El selector principal depende de posiciones (nth-of-type): avisar al usuario. */
+  fragile?: boolean;
 }
 
 export type FieldName = "name" | "price" | "stock";

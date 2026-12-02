@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Producto de ejemplo</title></head>
+<body class="template-product">
+<div class="js-announcement">Envíos a todo el país</div>
+<header class="header"><nav><a href="/">Inicio</a></nav></header>
+<div class="container">
+  <div class="row">
+    <div class="col-md-7"><div class="js-product-slider"><img alt="Producto" src="/img.jpg"></div></div>
+    <div class="col-md-5">
+      <h1 class="js-product-name h4 mb-3" data-store="product-name-100000001">Producto de ejemplo Edición Especial</h1>
+      <div class="price-container">
+        <div class="mb-3"><span class="js-price-display h2" id="price_display" data-product-price="9500000">$95.000,00</span></div>
+      </div>
+      <form id="product_form" class="js-product-form mt-4" method="post" action="/comprar/" data-store="product-form-100000001">
+        <input type="hidden" name="add_to_cart" value="100000001">
+        <div class="form-group"><label>Cantidad</label></div>
+        <div class="text-stock font-big mb-4">¡No te lo pierdas, es el último!</div>
+        <div class="text-stock font-big mb-4" data-limit="5" style="display:none">¡Solo quedan <span class="js-product-stock">1</span> en stock!</div>
+        <input type="submit" class="js-addtocart js-prod-submit-form btn btn-primary" value="Agregar al carrito" data-store="product-buy-button">
+      </form>
+    </div>
+  </div>
+  <section class="related">
+    <div class="item"><a href="/p/2"><div class="item-name">Otro</div>
+      <div class="text-stock font-small mt-2">¡No te lo pierdas, es el último!</div>
+      <div class="text-stock font-small mt-2" data-limit="5" style="display:none">¡Solo quedan <span class="js-product-stock">1</span> en stock!</div></a></div>
+    <div class="item"><a href="/p/3"><div class="item-name">Otro 2</div>
+      <div class="text-stock font-small mt-2">¡No te lo pierdas, es el último!</div>
+      <div class="text-stock font-small mt-2" data-limit="5" style="display:none">¡Solo quedan <span class="js-product-stock">1</span> en stock!</div></a></div>
+  </section>
+</div>
+</body></html>
