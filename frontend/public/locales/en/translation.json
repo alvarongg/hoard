@@ -1034,8 +1034,8 @@
     "pause": "Pause",
     "resume": "Resume",
     "nominal": "Change in its own currency:",
-    "needMoreReadings": "At least 2 readings with an exchange rate are needed to compare.",
-    "noReadings": "No readings with an exchange rate yet.",
+    "needMoreReadings": "At least 2 readings are needed to compare.",
+    "noReadings": "No readings with a price yet.",
     "chartTitle": "Price in dollars (left) and pesos (right)",
     "verdict": {
       "insufficient_data": "Not enough data",
@@ -1072,7 +1072,8 @@
       "source": "Source",
       "currency": "Currency",
       "previousPage": "Reading from a previous page",
-      "stock": "Stock"
+      "stock": "Stock",
+      "equivalent": "Equivalent"
     },
     "daily": {
       "title": "Daily price",
@@ -1168,7 +1169,12 @@
         "manual": "manual",
         "structured": "page data",
         "detected": "symbol in text",
-        "hint": "shop default"
+        "hint": "shop default",
+        "override": "set by hand",
+        "symbol": "symbol in the text",
+        "jsonld": "page data",
+        "setting": "$ symbol setting",
+        "assumed": "assumed"
       },
       "history": {
         "title": "Configuration history",
@@ -1193,6 +1199,23 @@
         "cannot_inject": "The panel could not be opened in that tab (chrome:// pages, Chrome Web Store, or no site permission).",
         "bad_request": "The extension rejected the request. Check the URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "Cannot compare: the price has no currency defined. Pick this watch's currency.",
+      "noFxRate": "No {{currency}}->USD rate: set it in Settings -> Currencies. The price in {{currency}} is still shown.",
+      "fewReadings": "At least 2 readings are needed to compare (there are {{count}})."
+    },
+    "currency": {
+      "assumedChip": "Assumed currency: {{currency}} (the $ symbol is ambiguous)",
+      "undefinedChip": "Currency not defined",
+      "undefinedShort": "currency not defined",
+      "change": "Change",
+      "define": "Define",
+      "selectLabel": "Currency of this watch",
+      "saved": "Currency set: existing readings are being recalculated.",
+      "automatic": "Automatic",
+      "nativeChart": "Price in {{currency}} (no rate to convert)",
+      "assumedTitle": "Assumed currency"
     }
   },
   "catalogUx": {
@@ -2270,7 +2293,10 @@
     "providerOff": "Off (manual only)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: reaches the internet. Off by default.",
-    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked."
+    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked.",
+    "dollarCurrency": "Currency the $ symbol stands for",
+    "dollarAuto": "Automatic",
+    "dollarHint": "Used when a shop price says only \"$\", which can be pesos, dollars or another currency. Automatic assumes the app's local currency."
   },
   "roi": {
     "title": "Profit & loss (ROI)",

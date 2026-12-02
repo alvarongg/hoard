@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { RowItem, RowList } from "../motion";
 import { Badge } from "../ui/shadcn/badge";
-import { formatCurrency } from "../../lib/money";
+import { NativePrice } from "./NativePrice";
 import { StockBadge } from "./StockBadge";
 import type { DailyStatus, PriceDailyEntry } from "../../types/priceWatch";
 
@@ -15,7 +15,7 @@ const VARIANT: Record<DailyStatus, "success" | "secondary" | "warning" | "destru
 };
 
 /** One row per day: a real reading (changed / unchanged) or no reading (never an invented price). */
-export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
+export function PriceWatchDaily({ entries, assumed = false }: { entries: PriceDailyEntry[]; assumed?: boolean }) {
   const { t } = useTranslation();
   if (entries.length === 0) return null;
   const rows = [...entries].reverse().slice(0, MAX_ROWS);
@@ -40,7 +40,9 @@ export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
                 <th scope="row" className="py-0.5 pr-3 text-left font-normal">
                   {e.day}
                 </th>
-                <td>{e.price != null && e.currency ? formatCurrency(Number(e.price), e.currency) : "—"}</td>
+                <td>
+                  <NativePrice amount={e.price} currency={e.currency} priceUsd={e.priceUsd} priceArs={e.priceArs} assumed={assumed} />
+                </td>
                 <td>
                   <StockBadge status={e.stockStatus} quantity={e.stockQuantity} />
                 </td>

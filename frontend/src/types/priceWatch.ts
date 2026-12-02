@@ -13,6 +13,10 @@ export interface PriceWatch {
   lastName: string | null;
   lastPrice: string | number | null;
   lastCurrency: string | null;
+  /** How the last currency was decided. */
+  lastCurrencySource?: CurrencySource | null;
+  /** The currency is a guess (ambiguous symbol): shown as "assumed currency". */
+  currencyAssumed?: boolean;
   lastInStock: boolean | null;
   createdAt: string;
   itemTitle: string | null;
@@ -32,6 +36,17 @@ export interface PriceWatch {
   configVersion?: number;
   readingsValidFrom?: string | null;
 }
+
+export type CurrencySource =
+  | "override"
+  | "symbol"
+  | "jsonld"
+  | "hint"
+  | "setting"
+  | "assumed"
+  | "manual"
+  | "structured"
+  | "detected";
 
 export type StockStatus = "in_stock" | "low" | "last_one" | "out_of_stock" | "preorder" | "unknown";
 /** Where the stock reading came from (tag sent by the extension; "custom" = per-watch regex). */
@@ -94,7 +109,8 @@ export interface ReadingPreviewRequest {
 export interface ReadingPreview {
   price: number | null;
   currency: string | null;
-  currencySource: "manual" | "structured" | "detected" | "hint" | null;
+  currencySource: CurrencySource | null;
+  currencyAssumed?: boolean;
   detectedCurrency: string | null;
   stock: {
     status: StockStatus;
@@ -179,4 +195,7 @@ export interface PriceWatchAnalysis {
   /** Currency of the series (readings in another currency are left out). */
   currency?: string | null;
   excludedOtherCurrency?: number;
+  /** Why no verdict: no_currency | no_fx_rate | few_readings. */
+  reason?: "no_currency" | "no_fx_rate" | "few_readings";
+  readings?: number;
 }

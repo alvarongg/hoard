@@ -1034,8 +1034,8 @@
     "pause": "Pausar",
     "resume": "Retomar",
     "nominal": "Variação na própria moeda:",
-    "needMoreReadings": "São necessárias pelo menos 2 leituras com cotação para comparar.",
-    "noReadings": "Sem leituras com cotação ainda.",
+    "needMoreReadings": "São necessárias pelo menos 2 leituras para comparar.",
+    "noReadings": "Sem leituras com preço ainda.",
     "chartTitle": "Preço em dólares (esquerda) e pesos (direita)",
     "verdict": {
       "insufficient_data": "Poucos dados",
@@ -1072,7 +1072,8 @@
       "source": "Fonte",
       "currency": "Moeda",
       "previousPage": "Leitura de uma página anterior",
-      "stock": "Estoque"
+      "stock": "Estoque",
+      "equivalent": "Equivalente"
     },
     "daily": {
       "title": "Preço diário",
@@ -1168,7 +1169,12 @@
         "manual": "manual",
         "structured": "dados da página",
         "detected": "símbolo no texto",
-        "hint": "padrão da loja"
+        "hint": "padrão da loja",
+        "override": "definida manualmente",
+        "symbol": "símbolo do texto",
+        "jsonld": "dados da página",
+        "setting": "ajuste do símbolo $",
+        "assumed": "assumida"
       },
       "history": {
         "title": "Histórico de configuração",
@@ -1193,6 +1199,23 @@
         "cannot_inject": "Não foi possível abrir o painel nessa aba (páginas chrome://, Chrome Web Store ou sem permissão do site).",
         "bad_request": "A extensão rejeitou o pedido. Verifique a URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "Não é possível comparar: o preço não tem moeda definida. Escolha a moeda deste monitoramento.",
+      "noFxRate": "Sem cotação {{currency}}->USD: configure em Ajustes -> Moedas. O preço em {{currency}} continua visível.",
+      "fewReadings": "São necessárias pelo menos 2 leituras para comparar (há {{count}})."
+    },
+    "currency": {
+      "assumedChip": "Moeda assumida: {{currency}} (o símbolo $ é ambíguo)",
+      "undefinedChip": "Moeda sem definir",
+      "undefinedShort": "moeda sem definir",
+      "change": "Alterar",
+      "define": "Definir",
+      "selectLabel": "Moeda deste monitoramento",
+      "saved": "Moeda definida: as leituras existentes serão recalculadas.",
+      "automatic": "Automática",
+      "nativeChart": "Preço em {{currency}} (sem cotação para converter)",
+      "assumedTitle": "Moeda assumida"
     }
   },
   "catalogUx": {
@@ -2270,7 +2293,10 @@
     "providerOff": "Desligada (somente manual)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Opcional: acessa a internet. Desligada por padrão.",
-    "offlineMode": "O servidor está em modo offline (OFFLINE_MODE): as fontes online estão bloqueadas."
+    "offlineMode": "O servidor está em modo offline (OFFLINE_MODE): as fontes online estão bloqueadas.",
+    "dollarCurrency": "Moeda que o símbolo $ representa",
+    "dollarAuto": "Automática",
+    "dollarHint": "Usada quando um preço de loja traz só «$», que pode ser pesos, dólares ou outra moeda. No automático assume-se a moeda local do app."
   },
   "roi": {
     "title": "Lucros e perdas (ROI)",

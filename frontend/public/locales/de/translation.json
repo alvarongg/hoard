@@ -1034,8 +1034,8 @@
     "pause": "Pausieren",
     "resume": "Fortsetzen",
     "nominal": "Änderung in eigener Währung:",
-    "needMoreReadings": "Für den Vergleich sind mindestens 2 Messungen mit Wechselkurs nötig.",
-    "noReadings": "Noch keine Messungen mit Wechselkurs.",
+    "needMoreReadings": "Für den Vergleich sind mindestens 2 Messungen nötig.",
+    "noReadings": "Noch keine Messungen mit Preis.",
     "chartTitle": "Preis in Dollar (links) und Pesos (rechts)",
     "verdict": {
       "insufficient_data": "Zu wenig Daten",
@@ -1072,7 +1072,8 @@
       "source": "Quelle",
       "currency": "Währung",
       "previousPage": "Messwert einer früheren Seite",
-      "stock": "Bestand"
+      "stock": "Bestand",
+      "equivalent": "Gegenwert"
     },
     "daily": {
       "title": "Tagespreis",
@@ -1168,7 +1169,12 @@
         "manual": "manuell",
         "structured": "Seitendaten",
         "detected": "Symbol im Text",
-        "hint": "Standard des Shops"
+        "hint": "Standard des Shops",
+        "override": "manuell festgelegt",
+        "symbol": "Symbol im Text",
+        "jsonld": "Seitendaten",
+        "setting": "Einstellung für das Symbol $",
+        "assumed": "angenommen"
       },
       "history": {
         "title": "Konfigurationsverlauf",
@@ -1193,6 +1199,23 @@
         "cannot_inject": "Das Panel konnte in diesem Tab nicht geöffnet werden (chrome://-Seiten, Chrome Web Store oder ohne Website-Berechtigung).",
         "bad_request": "Die Erweiterung hat die Anfrage abgelehnt. Prüfen Sie die URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "Vergleich nicht möglich: Der Preis hat keine Währung. Wähle die Währung dieser Überwachung.",
+      "noFxRate": "Kein Kurs {{currency}}->USD: In Einstellungen -> Währungen festlegen. Der Preis in {{currency}} bleibt sichtbar.",
+      "fewReadings": "Für den Vergleich sind mindestens 2 Messungen nötig (vorhanden: {{count}})."
+    },
+    "currency": {
+      "assumedChip": "Angenommene Währung: {{currency}} (das Symbol $ ist mehrdeutig)",
+      "undefinedChip": "Währung nicht definiert",
+      "undefinedShort": "Währung nicht definiert",
+      "change": "Ändern",
+      "define": "Festlegen",
+      "selectLabel": "Währung dieser Überwachung",
+      "saved": "Währung festgelegt: vorhandene Messungen werden neu berechnet.",
+      "automatic": "Automatisch",
+      "nativeChart": "Preis in {{currency}} (kein Kurs zur Umrechnung)",
+      "assumedTitle": "Angenommene Währung"
     }
   },
   "catalogUx": {
@@ -2270,7 +2293,10 @@
     "providerOff": "Aus (nur manuell)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: greift auf das Internet zu. Standardmäßig aus.",
-    "offlineMode": "Der Server läuft im Offline-Modus (OFFLINE_MODE): Online-Quellen sind gesperrt."
+    "offlineMode": "Der Server läuft im Offline-Modus (OFFLINE_MODE): Online-Quellen sind gesperrt.",
+    "dollarCurrency": "Währung, für die das Symbol $ steht",
+    "dollarAuto": "Automatisch",
+    "dollarHint": "Wird verwendet, wenn ein Shop-Preis nur «$» zeigt (Pesos, Dollar oder andere Währung). Automatisch wird die lokale Währung der App angenommen."
   },
   "roi": {
     "title": "Gewinn und Verlust (ROI)",

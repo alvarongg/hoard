@@ -15,9 +15,13 @@ interface PriceWatchChartProps {
 export function PriceWatchChart({ observations, source }: PriceWatchChartProps) {
   const { t } = useTranslation();
   const series = useMemo<ChartSeries[]>(() => {
-    const valid = observations.filter((o) => o.ok && o.priceUsd != null && o.priceArs != null);
+    const read = observations.filter((o) => o.ok && o.price != null);
+    const valid = read.filter((o) => o.priceUsd != null && o.priceArs != null);
     const details = (o: PriceObservation): string[] => {
       const lines: string[] = [];
+      if (o.price != null && o.currency && o.priceUsd != null && o.currency !== "USD") {
+        lines.push(`${t("priceWatch.tooltip.equivalent")}: ${formatCurrency(Number(o.priceUsd), "USD")}`);
+      }
       if (o.price != null && o.currency) lines.push(`${t("priceWatch.tooltip.original")}: ${formatCurrency(Number(o.price), o.currency)}`);
       const conditions = GLOBAL_PRICE_KEYS.filter((k) => o.extraPrices?.[k] != null).map(
         (k) => `${t(`globalPrice.conditions.${k}`)} ${formatCurrency(Number(o.extraPrices?.[k]), "USD")}`,
@@ -32,8 +36,23 @@ export function PriceWatchChart({ observations, source }: PriceWatchChartProps) 
       if (source) lines.push(`${t("priceWatch.tooltip.source")}: ${source}`);
       return lines;
     };
-    const points = (pick: (o: PriceObservation) => number): ChartPoint[] =>
-      valid.map((o) => ({ x: new Date(o.observedAt), y: pick(o), details: details(o) }));
+    const points = (pick: (o: PriceObservation) => number, rows = valid): ChartPoint[] =>
+      rows.map((o) => ({ x: new Date(o.observedAt), y: pick(o), details: details(o) }));
+    if (valid.length === 0) {
+      // No exchange rate: draw the price as read, in the watch's own currency.
+      const currency = [...read].reverse().find((o) => o.currency)?.currency ?? null;
+      const native = read.filter((o) => o.currency === currency);
+      return [
+        {
+          key: "native",
+          label: currency ?? t("priceWatch.currency.undefinedShort"),
+          color: "#16a34a",
+          axis: "left",
+          format: (v) => (currency ? formatCurrency(v, currency) : String(v)),
+          points: points((o) => Number(o.price), native),
+        },
+      ];
+    }
     return [
       {
         key: "usd",
@@ -57,5 +76,9 @@ export function PriceWatchChart({ observations, source }: PriceWatchChartProps) 
   if (series[0]?.points.length === 0) {
     return <p className="text-sm text-content-muted">{t("priceWatch.noReadings")}</p>;
   }
-  return <D3LineChart series={series} title={t("priceWatch.chartTitle")} />;
+  const native = series[0]?.key === "native";
+  const title = native
+    ? t("priceWatch.currency.nativeChart", { currency: series[0]?.label })
+    : t("priceWatch.chartTitle");
+  return <D3LineChart series={series} title={title} />;
 }
