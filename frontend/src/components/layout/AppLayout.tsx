@@ -10,6 +10,7 @@ import { SyncStatusPanel } from "../offline/SyncStatusPanel";
 import { OperationQueuedAnnouncer } from "../offline/OperationQueuedAnnouncer";
 import { AnnouncementProvider } from "../../hooks/useAnnouncement";
 import { PageTransition } from "../motion";
+import { AutoAssignNotice } from "../collector/AutoAssignNotice";
 import { normalizeRouteKey } from "../../lib/routeKey";
 import { useRouteChangeEffects } from "../../hooks/useRouteChangeEffects";
 import { useAuth } from "../../hooks/useAuth";
@@ -70,6 +71,7 @@ export function AppLayout() {
             <Outlet />
           </PageTransition>
         </main>
+        <AutoAssignNotice />
       </div>
     </AnnouncementProvider>
   );

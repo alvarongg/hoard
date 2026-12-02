@@ -1,3 +1,4 @@
+import { notifyAutoAssigned } from "../lib/autoAssignNotice";
 import { enqueueIfOffline } from "../offline/offlineMutation";
 
 export const API_BASE_URL = import.meta.env.VITE_API_URL || "/api";
@@ -137,5 +138,7 @@ export async function fetchApi<T>(
   }
 
   const data: unknown = await response.json();
-  return toCamelCase<T>(data);
+  const camel = toCamelCase<T>(data);
+  notifyAutoAssigned(camel);
+  return camel;
 }

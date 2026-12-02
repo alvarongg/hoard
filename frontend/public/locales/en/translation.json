@@ -538,14 +538,13 @@
     },
     "saveFailed": "Could not save",
     "api": {
-      "itemOutsideSubCategories": "This item belongs to a sub-category the collection does not include. Add that sub-category to the collection (Sub-categories) or pick another item.",
-      "catalogOutsideSubCategories": "That catalog belongs to a sub-category the collection does not include. Add the sub-category first.",
       "subCategoryNotFound": "The selected sub-category no longer exists. Reload the page and pick another one.",
       "subCategoriesSameCategory": "All sub-categories must belong to the same category.",
       "subCategoryRequired": "Pick at least one sub-category.",
       "duplicateName": "An active collection with that name already exists.",
       "server": "The server could not complete the operation. Try again; if it keeps happening, check the logs.",
-      "validationFields": "Check these fields: {{fields}}"
+      "validationFields": "Check these fields: {{fields}}",
+      "itemOtherCategory": "This item is from another category ({{item}}). This collection is single-category ({{collection}}). Change the collection type to multi-category or pick another item."
     }
   },
   "search": {
@@ -1443,7 +1442,13 @@
     "country": "Country (ISO-2)",
     "purchaseDate": "Purchase date",
     "submit": "Add to collection",
-    "error": "Could not add the item"
+    "error": "Could not add the item",
+    "otherCategory": "Belongs to another category ({{category}}); this collection is single-category.",
+    "convert": {
+      "button": "Convert the collection to multi-category and add",
+      "explain": "The collection will no longer be limited to one category and can hold items of any category. This cannot be reverted automatically.",
+      "confirm": "Convert and add"
+    }
   },
   "photos": {
     "title": "Photos",
@@ -2382,5 +2387,12 @@
     "region": "Region",
     "language": "Language",
     "year": "Year"
+  },
+  "autoAssign": {
+    "catalogOnly": "Catalog “{{catalogs}}” was assigned to collection “{{collection}}”.",
+    "withSub": "Catalog “{{catalogs}}” (and sub-category “{{subs}}”) was assigned to collection “{{collection}}”.",
+    "subOnly": "Sub-category “{{subs}}” was assigned to collection “{{collection}}”.",
+    "view": "View collection",
+    "dismiss": "Dismiss"
   }
 }

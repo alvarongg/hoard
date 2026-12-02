@@ -238,6 +238,11 @@ export function CatalogItemDetailPage() {
               ...collections.map((c) => ({ value: c.id, label: c.name })),
             ]}
           />
+          {wishlist.create.error && (
+            <p role="alert" className="text-sm text-red-600">
+              {describeApiError(wishlist.create.error, t, t("errors.saveFailed"))}
+            </p>
+          )}
           <div className="flex gap-2">
             <Button
               type="button"

@@ -538,14 +538,13 @@
     },
     "saveFailed": "Échec de l'enregistrement",
     "api": {
-      "itemOutsideSubCategories": "Cet objet appartient à une sous-catégorie que la collection n'inclut pas. Ajoutez cette sous-catégorie à la collection (Sous-catégories) ou choisissez un autre objet.",
-      "catalogOutsideSubCategories": "Ce catalogue appartient à une sous-catégorie que la collection n'inclut pas. Ajoutez d'abord la sous-catégorie.",
       "subCategoryNotFound": "La sous-catégorie choisie n'existe plus. Rechargez la page et choisissez-en une autre.",
       "subCategoriesSameCategory": "Toutes les sous-catégories doivent appartenir à la même catégorie.",
       "subCategoryRequired": "Choisissez au moins une sous-catégorie.",
       "duplicateName": "Une collection active porte déjà ce nom.",
       "server": "Le serveur n'a pas pu terminer l'opération. Réessayez ; si cela continue, consultez les journaux.",
-      "validationFields": "Vérifiez ces champs : {{fields}}"
+      "validationFields": "Vérifiez ces champs : {{fields}}",
+      "itemOtherCategory": "Cet article est d'une autre catégorie ({{item}}). Cette collection est mono-catégorie ({{collection}}). Passez la collection en multi-catégorie ou choisissez un autre article."
     }
   },
   "search": {
@@ -1443,7 +1442,13 @@
     "country": "Pays (ISO-2)",
     "purchaseDate": "Date d'achat",
     "submit": "Ajouter à la collection",
-    "error": "Impossible d'ajouter l'article"
+    "error": "Impossible d'ajouter l'article",
+    "otherCategory": "D'une autre catégorie ({{category}}) ; cette collection est mono-catégorie.",
+    "convert": {
+      "button": "Convertir la collection en multi-catégorie et ajouter",
+      "explain": "La collection ne sera plus limitée à une catégorie et pourra contenir des articles de toute catégorie. Ce n'est pas réversible automatiquement.",
+      "confirm": "Convertir et ajouter"
+    }
   },
   "photos": {
     "title": "Photos",
@@ -2382,5 +2387,12 @@
     "region": "Région",
     "language": "Langue",
     "year": "Année"
+  },
+  "autoAssign": {
+    "catalogOnly": "Le catalogue « {{catalogs}} » a été assigné à la collection « {{collection}} ».",
+    "withSub": "Le catalogue « {{catalogs}} » (et la sous-catégorie « {{subs}} ») a été assigné à la collection « {{collection}} ».",
+    "subOnly": "La sous-catégorie « {{subs}} » a été assignée à la collection « {{collection}} ».",
+    "view": "Voir la collection",
+    "dismiss": "Fermer"
   }
 }

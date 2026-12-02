@@ -52,6 +52,10 @@ export interface CatalogSearchCard {
   language: string | null;
   variation: string | null;
   releaseYear: number | null;
+  /** Sub-category and main category of the item's catalog. */
+  subCategoryId?: string | null;
+  mainCategoryId?: string | null;
+  mainCategoryName?: string | null;
   coverUrl: string | null;
   coverLocalUrl: string | null;
   imageCount: number;

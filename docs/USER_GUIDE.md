@@ -69,19 +69,21 @@ Una **colección** agrupa tus ejemplares. Tipos: *Categoría única* (restringid
 
 ### Varias subcategorías en una colección de categoría única
 
-Una colección de *Categoría única* puede tener **varias subcategorías de la misma categoría**, por ejemplo "Famicom" y "Famicom Disk System", o "Nintendo Switch 1" y "Nintendo Switch 2". Al crearla, elegí la categoría y marcá las subcategorías (casillas). No se pueden mezclar subcategorías de categorías distintas, y solo se pueden agregar ítems de alguna de las subcategorías elegidas.
+Una colección de *Categoría única* puede tener **varias subcategorías de la misma categoría**, por ejemplo "Famicom" y "Famicom Disk System", o "Nintendo Switch 1" y "Nintendo Switch 2". Al crearla, elegí la categoría y marcá las subcategorías (casillas). No se pueden mezclar subcategorías de categorías distintas, y los ítems de otra subcategoría de la misma categoría la agregan automáticamente.
 
 - **Catálogos automáticos.** Al elegir subcategorías, los catálogos activos que existan para ellas se vinculan solos a la colección. El formulario muestra cuáles se van a asignar.
 - **Editar después.** En la tarjeta de la colección, el botón *Subcategorías* abre el editor. Al agregar subcategorías se vinculan los catálogos nuevos (sin duplicar los ya vinculados). Debajo del editor podés quitar o agregar catálogos a mano.
 - **Quitar una subcategoría** no borra ítems: los ya cargados siguen en la colección y el editor avisa cuántos quedaron fuera. Los catálogos ya vinculados tampoco se desvinculan solos.
 - Las colecciones existentes conservan su subcategoría actual (se migra automáticamente).
-- **Catálogos a mano.** En una colección de *Categoría única*, el selector de catálogos solo ofrece los de sus subcategorías; para usar otro catálogo (por ejemplo "Super Famicom" en una colección de "Famicom Disk System"), primero agregá esa subcategoría con el botón *Subcategorías*. Si una colección vieja tiene vinculado un catálogo de otra subcategoría, sus ítems no aparecen en *Agregar ítem* hasta que agregues la subcategoría.
-- **Catálogo rápido.** En una colección de *Categoría única*, el catálogo creado con *Nuevo* queda en la subcategoría de la colección, así sus ítems se pueden agregar.
-- **Errores.** Si algo no se puede guardar, el formulario dice por qué y en qué campo (por ejemplo "Este ítem es de una sub-categoría que la colección no incluye"), en el idioma elegido.
+- **Asignación automática al agregar.** Al agregar un ítem a una colección (o a su wishlist) cuyo catálogo todavía no está vinculado, el catálogo se vincula solo. En *Multi categoría* y *Mixta* basta con eso. En *Categoría única*, si la subcategoría del ítem es de la **misma categoría** que las de la colección, también se agrega esa subcategoría (y los catálogos activos de ella). Un aviso al pie de la pantalla dice qué se asignó, con enlace a la colección. Lo asignado no se quita solo; se puede quitar a mano desde *Subcategorías* y la lista de catálogos.
+- **Otra categoría.** Un ítem de otra categoría (por ejemplo un libro en una colección de videojuegos de *Categoría única*) no se agrega: el mensaje indica ambas categorías y *Agregar ítem* ofrece **Convertir la colección a multi-categoría y agregar**, con confirmación. La conversión nunca es automática. En *Agregar ítem* esos ítems se ven deshabilitados con el motivo.
+- **Catálogos a mano.** El selector de catálogos de la colección ofrece todos; al vincular uno de otra subcategoría de la misma categoría se agrega también esa subcategoría.
+- **Catálogo rápido.** En una colección de *Categoría única*, el catálogo creado con *Nuevo* queda en la subcategoría de la colección.
+- **Errores.** Si algo no se puede guardar, el formulario dice por qué y en qué campo, en el idioma elegido.
 
 ### Alta de un ejemplar
 
-Desde la colección → **Agregar ítem** se busca en los catálogos asociados a la colección y se elige la edición exacta. Dos modos:
+Desde la colección → **Agregar ítem** se busca en todos los catálogos (el del ítem elegido se asocia solo a la colección) y se elige la edición exacta. Dos modos:
 
 - **Simple**: colección, estado general, autenticidad, medio de compra, precio y moneda, fecha, proveedor, ubicación física y notas. Las partes se crean automáticamente con la plantilla del ítem (las "normalmente incluidas" quedan presentes).
 - **Avanzado** ("partes y condición por parte"): además marcás qué partes tenés y la condición de cada una (sellado, mint, near mint, excelente, bueno, regular, malo) y notas por parte.
