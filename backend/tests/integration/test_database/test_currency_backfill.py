@@ -37,7 +37,7 @@ async def _factory() -> AsyncGenerator[AsyncSession, None]:
 async def _watch(s: AsyncSession, wl: str, override: str | None, url: str) -> PriceWatch:
     watch = PriceWatch(
         wishlist_item_id=wl, url=url, domain="x.mitiendanube.com", selectors={},
-        currency_override=override,
+        currency_override=override, last_price=Decimal("95000"),
     )
     s.add(watch)
     await s.flush()
@@ -100,6 +100,9 @@ async def test_backfill_resolves_ambiguous_dollar_and_converts(seeded) -> None:
             await s.execute(select(PriceDailyEntry).where(PriceDailyEntry.watch_id == seeded["plain"]))
         ).scalar_one()
     assert day.currency == "ARS" and day.price_usd == Decimal("95.00")
+    async with _Session() as s:
+        watch = await s.get(PriceWatch, seeded["plain"])
+    assert watch is not None and watch.last_currency == "ARS"  # shown on the watch card
 
 
 async def test_backfill_is_idempotent_and_skips_watches_with_override(seeded) -> None:

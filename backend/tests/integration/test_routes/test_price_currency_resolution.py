@@ -86,3 +86,19 @@ async def test_analysis_reports_reason_when_currency_or_rate_missing(client, ids
     await _read(client, other["id"], price_text="$1.100")
     a = (await client.get(f"/api/price-watches/{other['id']}/analysis")).json()
     assert a["reason"] == "no_fx_rate"
+
+
+async def test_watch_without_last_currency_falls_back_to_latest_reading(client, ids) -> None:
+    """Watches read before the fix have last_currency NULL but resolved observations."""
+    from sqlalchemy import update
+
+    from api.models.price_watch import PriceWatch
+    from tests.integration.test_routes.test_price_watches import _Session
+
+    w = await _create(client, ids["wl"], url=STORE)
+    await _read(client, w["id"], price_text="$95.000,00")
+    async with _Session() as s:
+        await s.execute(update(PriceWatch).where(PriceWatch.id == w["id"]).values(last_currency=None))
+        await s.commit()
+    watch = (await client.get(f"/api/price-watches?wishlist_item_id={ids['wl']}")).json()[0]
+    assert watch["last_currency"] == "ARS" and watch["currency_assumed"] is True
