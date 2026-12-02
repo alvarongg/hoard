@@ -367,9 +367,12 @@ class WishlistItemDetail(WishlistItemResponse):
 class WishlistAcquire(BaseModel):
     """Schema for marking a wishlist item as acquired."""
 
-    acquired_collection_item_id: StrUUID = Field(
-        ...,
-        description="UUID of the collection item created from this acquisition",
+    acquired_collection_item_id: StrUUID | None = Field(
+        None,
+        description=(
+            "UUID of the collection item of this acquisition; omit it to only mark the "
+            "wish as acquired without linking any collection item"
+        ),
     )
 
 

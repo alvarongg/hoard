@@ -384,17 +384,38 @@ class WishlistService:
                 f"Wishlist item '{wishlist_item_id}' is already acquired"
             )
 
-        # Validate collection item exists
-        collection_item = await self._db.get(CollectionItem, data.acquired_collection_item_id)
-        if collection_item is None:
-            raise NotFoundError(
-                f"Collection item '{data.acquired_collection_item_id}' not found"
+        if data.acquired_collection_item_id is not None:
+            collection_item = await self._db.get(
+                CollectionItem, data.acquired_collection_item_id
             )
+            if collection_item is None:
+                raise NotFoundError(
+                    f"Collection item '{data.acquired_collection_item_id}' not found"
+                )
 
         item.is_acquired = True
         item.acquired_date = date.today()
         item.acquired_collection_item_id = data.acquired_collection_item_id
 
+        await self._db.commit()
+        await self._db.refresh(item)
+        await self._sync_global_price(item)
+        return item
+
+    async def reopen(self, wishlist_item_id: str) -> WishlistItem:
+        """Undo "acquired": the search is open again (the collection item is kept).
+
+        Raises:
+            NotFoundError: If the wishlist item does not exist.
+            ValidationError: If the item is not marked as acquired.
+        """
+        item = await self.get(wishlist_item_id)
+        if not item.is_acquired:
+            raise ValidationError("Wishlist item is not marked as acquired")
+        item.is_acquired = False
+        item.acquired_date = None
+        item.acquired_collection_item_id = None
+        item.is_active = True
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
