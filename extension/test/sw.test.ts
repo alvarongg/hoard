@@ -39,7 +39,7 @@ function makeChrome(store: Record<string, unknown>, opts: { alarm?: chrome.alarm
     contextMenus: { create: vi.fn(), onClicked: ev("menu") },
     permissions: { contains: vi.fn(async () => opts.granted ?? true) },
     scripting: {},
-    tabs: {},
+    tabs: { onUpdated: ev("tabUpdated"), onRemoved: ev("tabRemoved") },
   };
   return { chromeMock, listeners, alarms, action };
 }
@@ -120,5 +120,29 @@ describe("diagnóstico y badge", () => {
     const second = (await send({ type: "checkNow" })) as { skipped?: string; processed: number };
     expect(second.skipped).toBeUndefined();
     expect((store.lastCycle as { at: string }).at).toBeTruthy();
+  });
+});
+
+describe("recaptura vía service worker", () => {
+  const ID = "6997ce35-3ec5-48ca-91b0-35b49b5d9a3b";
+  const sendExternal = (listeners: Record<string, ((...a: unknown[]) => unknown)[]>, msg: object, origin: string) =>
+    new Promise<unknown>((resolve) => {
+      for (const l of listeners.ext ?? []) l(msg, { origin }, resolve);
+    });
+
+  it("el mensaje externo 'recapture' respeta el origen y avisa si el watch no es del usuario", async () => {
+    const { listeners } = await boot({ fetchImpl: async () => json([]) });
+    expect(await sendExternal(listeners, { type: "recapture", watchId: ID }, "https://evil.example")).toMatchObject({ ok: false, error: "forbidden" });
+    expect(await sendExternal(listeners, { type: "recapture", watchId: ID }, "http://192.168.0.9:8085")).toMatchObject({ ok: false, error: "not_found" });
+    expect(await sendExternal(listeners, { type: "recapture", watchId: "x" }, "http://192.168.0.9:8085")).toMatchObject({ ok: false, error: "bad_request" });
+  });
+
+  it("'Elegir …' del popup sobre un watch de PriceCharting explica que no se recaptura por selector", async () => {
+    const pc = makeWatch(ID, "pricecharting.com", { selectors: { adapter: "pricecharting" } });
+    const { send } = await boot({ fetchImpl: async () => json([pc]) });
+    const r = (await send({ type: "beginEditPick", id: ID, field: "price" })) as { ok: boolean; error: string; code: string };
+    expect(r.ok).toBe(false);
+    expect(r.code).toBe("pricecharting");
+    expect(r.error).toContain("PriceCharting");
   });
 });

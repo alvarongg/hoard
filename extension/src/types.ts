@@ -210,3 +210,21 @@ export interface ImageMeta {
   /** Página donde se vio. */
   pageUrl: string;
 }
+
+/** Foto del watch que recibe el panel de recaptura en la pestaña. */
+export interface RecaptureInit {
+  watchId: string;
+  label: string;
+  itemTitle: string;
+  /** URL guardada en el watch. */
+  savedUrl: string;
+  /** URL con la que se abrió la recaptura (puede ser una URL editada en la app). */
+  url: string;
+  selectors: Selectors;
+  currencyOverride: string;
+  numberFormat: NumberFormat;
+  stockRegex: string;
+  fields: string[];
+  /** Campo a recapturar al abrir el panel (arranca directo en el modo "elegir elemento"). */
+  field?: string;
+}

@@ -1,5 +1,6 @@
 // Popup: estado, alta de watches y confirmación del alta pendiente.
 import { describeApiError } from "@/background/client";
+import { t } from "@/shared/i18n";
 import { describeWatch, originOf } from "@/shared/watchStatus";
 import { buildEditPanel } from "./editPanel";
 import type { Diagnosis } from "@/background/sw";
@@ -261,7 +262,7 @@ async function renderWatches(): Promise<void> {
         edit.setAttribute("aria-expanded", "false");
         return;
       }
-      panel = buildEditPanel(w, { send, say, refresh: renderAll });
+      panel = buildEditPanel(w, { send, say, refresh: renderAll, ensurePermission });
       row.append(panel);
       edit.setAttribute("aria-expanded", "true");
     });
@@ -271,8 +272,34 @@ async function renderWatches(): Promise<void> {
   if (!box.children.length) box.textContent = "No hay páginas vigiladas todavía.";
 }
 
+/** Pide el permiso de un sitio dentro del gesto del usuario (si ya lo tiene, no pregunta). */
+async function ensurePermission(originGlob: string): Promise<boolean> {
+  if (await chrome.permissions.contains({ origins: [originGlob] })) return true;
+  return chrome.permissions.request({ origins: [originGlob] }).catch(() => false);
+}
+
+/** Recaptura pedida desde la app web que quedó esperando el permiso del sitio. */
+async function renderRecapture(): Promise<void> {
+  const box = $("recap");
+  box.replaceChildren();
+  const p = await send<{ watchId: string; label: string; origin: string } | null>({ type: "recapturePending" });
+  box.hidden = !p;
+  if (!p) return;
+  const go = document.createElement("button");
+  go.type = "button";
+  go.className = "primary";
+  go.textContent = t("allowAndStart");
+  go.addEventListener("click", async () => {
+    if (!(await ensurePermission(`${p.origin}/*`))) return say(t("err.needs_permission", { origin: p.origin }), true);
+    const r = await send<{ ok: boolean; error?: string }>({ type: "recaptureResume" });
+    if (!r.ok) return say(r.error ?? "error", true);
+    window.close();
+  });
+  box.append(Object.assign(document.createElement("div"), { textContent: t("pendingTitle", { label: p.label }) }), go);
+}
+
 async function renderAll(): Promise<void> {
-  await Promise.all([renderDiagnosis(), renderWatches(), renderActivity(), refreshStatus()]);
+  await Promise.all([renderDiagnosis(), renderWatches(), renderActivity(), refreshStatus(), renderRecapture()]);
 }
 
 $("watch").addEventListener("click", () => void openPicker());

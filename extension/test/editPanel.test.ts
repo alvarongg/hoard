@@ -55,4 +55,24 @@ describe("buildEditPanel", () => {
     expect(d.send).toHaveBeenCalledWith({ type: "testWatch", id: "w1" });
     await new Promise((r) => setTimeout(r, 0));
   });
+
+  it("pide el permiso del sitio antes de abrir el panel y no sigue si se rechaza", async () => {
+    vi.spyOn(window, "close").mockImplementation(() => undefined);
+    const d = { ...deps(), ensurePermission: vi.fn(async () => false) };
+    document.body.replaceChildren(buildEditPanel(makeWatch("w1"), d));
+    Array.from(document.querySelectorAll("button")).find((b) => b.textContent === "Elegir precio")!.click();
+    await new Promise((r) => setTimeout(r, 0));
+    expect(d.ensurePermission).toHaveBeenCalledWith("https://a.com/*");
+    expect(d.send).not.toHaveBeenCalled();
+    expect(d.say).toHaveBeenCalled();
+  });
+
+  it("'Recapturar en la página' abre el panel sin campo preseleccionado", async () => {
+    vi.spyOn(window, "close").mockImplementation(() => undefined);
+    const d = deps();
+    document.body.replaceChildren(buildEditPanel(makeWatch("w1"), d));
+    Array.from(document.querySelectorAll("button")).find((b) => b.textContent === "Recapturar en la página")!.click();
+    await new Promise((r) => setTimeout(r, 0));
+    expect(d.send).toHaveBeenCalledWith({ type: "beginEditPick", id: "w1" });
+  });
 });
