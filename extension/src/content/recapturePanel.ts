@@ -1,4 +1,4 @@
-// Panel flotante de recaptura (Shadow DOM). Persistente: NO se cierra al hacer clic en la página.
+// Panel flotante de recaptura (Shadow DOM abierto). Persistente: NO se cierra al hacer clic en la página.
 // Lista los campos del watch (nombre, precio, moneda, stock, extras), cada uno con su selector actual,
 // el valor que lee ahora, y acciones Elegir elemento / Probar / Restablecer. Guardar persiste con la
 // configuración versionada del watch (PUT) y muestra el resultado real de la relectura.
@@ -86,7 +86,7 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
 
   const host = document.createElement("div");
   host.id = PANEL_HOST_ID;
-  const root = host.attachShadow({ mode: "closed" });
+  const root = host.attachShadow({ mode: "open" }); // abierto: solo estilos y DOM propios; los datos no salen de la página
   document.documentElement.append(host);
 
   const persist = (): void => {
@@ -354,12 +354,13 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
     return h("label", {}, t("stockRegex"), input);
   }
 
+  let entering = true; // la animación de entrada corre solo la primera vez (no en cada re-render)
   function render(): void {
     const active = root.activeElement as HTMLElement | null;
     focusKey = focusKey ?? active?.getAttribute("data-k") ?? (active?.classList.contains("hdr") ? "hdr" : null);
     root.replaceChildren(h("style", {}, RECAPTURE_STYLES), h("div", { class: "hl", "aria-hidden": "true" }, h("span", { class: "tag" })));
     if (st.cand) highlightRect(st.cand.el);
-    const panel = h("div", { class: "panel", role: "dialog", "aria-label": t("title") });
+    const panel = h("div", { class: entering ? "panel enter" : "panel", role: "dialog", "aria-label": t("title") });
     const hdr = h("div", { class: "hdr", tabindex: "0", title: t("move"), "aria-label": `${t("title")} — ${t("move")}`, "data-k": "hdr", onpointerdown: (e) => startDrag(e as PointerEvent), onkeydown: (e) => onHeaderKey(e as KeyboardEvent) });
     hdr.append(h("h1", {}, t("title")));
     hdr.append(h("button", { type: "button", "data-k": "min", "aria-expanded": String(!st.minimized), "aria-label": st.minimized ? t("restore") : t("minimize"), title: st.minimized ? t("restore") : t("minimize"), onclick: () => { st.minimized = !st.minimized; focusKey = "min"; persist(); render(); } }, st.minimized ? "▢" : "–"));
@@ -387,6 +388,7 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
       panel.append(foot);
     }
     root.append(panel);
+    entering = false;
     applyPosition();
     if (focusKey) root.querySelector<HTMLElement>(`[data-k="${focusKey}"]`)?.focus();
     focusKey = null;

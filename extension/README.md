@@ -135,3 +135,7 @@ Popup → **Capturar imagen** o clic derecho sobre una imagen → **Enviar a HOA
 Descarga: `data:` se decodifica local; `http(s)` con fetch del service worker (cookies + permiso opcional de sitios); si falla, fetch/canvas dentro de la página; `blob:` siempre desde la página. Limitación: el service worker no puede fijar el `Referer` de la página, así que hotlink-protection estricta puede fallar.
 
 Permiso nuevo: `contextMenus`. Hay que **recargar/reinstalar la extensión**.
+
+### Verificación E2E con Chromium real (`e2e/`)
+
+`e2e/recapture.e2e.mjs` carga la extensión real (service worker y content script reales) en Chromium headless con `playwright@1.58.2` y un backend/tienda simulados (`e2e/fakeServer.mjs`). Requiere una copia de `dist/` construida con `APP_ORIGIN=BACKEND_URL=http://127.0.0.1:18085` y `host_permissions` ampliado con `http://127.0.0.1:18086/*` (solo en la copia de prueba), más el HTML de una ficha de tienda (los `<script>` se quitan al servirlo). Ejemplo en el contenedor `mcr.microsoft.com/playwright:v1.58.2-noble`: `EXT_DIR=/work/ext SHOP_HTML=/work/shop.html OUT=/work/out node e2e/recapture.e2e.mjs`.

@@ -226,4 +226,12 @@ describe("panel de recaptura", () => {
     await tick();
     expect((b.sent.find((m) => m.type === "recaptureSave") as Record<string, unknown>).url).toBe(cleanWatchUrl(location.href));
   });
+
+  it("la animación de entrada corre solo al abrir, no en cada re-render (evita el parpadeo)", async () => {
+    const { env } = makeEnv();
+    handle = await openRecapturePanel(init(), env);
+    expect(q(handle, ".panel")?.classList.contains("enter")).toBe(true);
+    button(handle, /Minimizar/).click();
+    expect(q(handle, ".panel")?.classList.contains("enter")).toBe(false);
+  });
 });

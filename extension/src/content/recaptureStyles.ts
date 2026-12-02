@@ -7,7 +7,7 @@ export const RECAPTURE_STYLES = `
 .panel{position:fixed;width:400px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);overflow:auto;z-index:2147483647;
   background:#14110f;color:#f5ecd7;font:13px/1.45 system-ui,sans-serif;border:1px solid #d4a017;border-radius:8px;
   box-shadow:0 6px 24px rgba(0,0,0,.55)}
-@media (prefers-reduced-motion:no-preference){.panel{animation:in .16s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:no-preference){.panel.enter{animation:in .16s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 .hdr{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#241d17;border-bottom:1px solid #3a322b;cursor:move;position:sticky;top:0;user-select:none}
 .hdr:focus-visible{outline:2px solid #fff;outline-offset:-2px}
 .hdr h1{font-size:14px;margin:0;color:#d4a017;flex:1}
