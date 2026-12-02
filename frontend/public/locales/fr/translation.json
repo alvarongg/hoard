@@ -1013,7 +1013,8 @@
     "linkFailed": "Échec de la liaison. Est-elle installée et cette origine autorisée ?",
     "lastUsed": "utilisée {{when}}",
     "neverUsed": "jamais utilisée",
-    "revoke": "Révoquer"
+    "revoke": "Révoquer",
+    "outdated": "L'extension installée (v{{version}}) est antérieure à la {{minimum}} : pour recapturer des champs depuis l'application, téléchargez le nouveau zip, remplacez le dossier et cliquez sur « Recharger » dans chrome://extensions."
   },
   "priceWatch": {
     "title": "Suivi des prix",
@@ -1144,7 +1145,7 @@
       "regexStatus": "Statut en cas de correspondance",
       "regexStatusAuto": "Selon la quantité",
       "regexGroup": "Groupe de la quantité",
-      "pickHelp": "Pour choisir un élément en cliquant sur la page, utilisez le popup de l'extension : Modifier puis Choisir.",
+      "pickHelp": "Pour choisir à nouveau un élément de la page, utilisez « Recapturer dans l'extension » : la page s'ouvre avec un panneau listant chaque champ (nom, prix, devise, stock), affichant la valeur lue et permettant de la marquer d'un clic. Si vous avez modifié l'URL ici, cette URL est ouverte.",
       "rereadNote": "L'enregistrement masque les anciens relevés et demande à l'extension de relire cette page immédiatement.",
       "errors": {
         "url": "Saisissez une URL http(s) valide.",
@@ -1172,6 +1173,25 @@
       "history": {
         "title": "Historique de configuration",
         "entry": "Version {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "Recapturer dans l'extension",
+      "pickField": "Choisir {{field}}",
+      "started": "La page s'est ouverte avec le panneau de l'extension : marquez chaque champ, testez-le et cliquez sur « Enregistrer et relire ».",
+      "openExtensionSettings": "Aller à Réglages → Extension",
+      "priceCharting": "Ce suivi lit PriceCharting avec ses propres sélecteurs : il n'est pas recapturé par sélecteur. Corrigez l'URL PriceCharting.",
+      "editPriceChartingUrl": "Modifier l'URL PriceCharting",
+      "errors": {
+        "not_installed": "L'extension n'est pas détectée. Installez-la et liez-la pour recapturer.",
+        "outdated": "L'extension installée est antérieure à la 0.4.0 et ne comprend pas la recapture. Mettez-la à jour (téléchargez le nouveau zip et rechargez-la).",
+        "forbidden": "L'extension n'autorise pas cette origine. Reconstruisez-la avec l'origine de cette application.",
+        "no_link": "L'extension n'est pas liée à votre compte. Liez-la dans les Réglages.",
+        "not_found": "L'extension n'a pas trouvé ce suivi dans votre compte.",
+        "pricecharting": "Les suivis PriceCharting ne sont pas recapturés par sélecteur.",
+        "needs_permission": "L'onglet est ouvert mais l'autorisation du site manque. Ouvrez le popup de l'extension et cliquez sur « Autoriser le site et commencer ».",
+        "cannot_inject": "Impossible d'ouvrir le panneau dans cet onglet (pages chrome://, Chrome Web Store ou sans autorisation du site).",
+        "bad_request": "L'extension a refusé la demande. Vérifiez l'URL."
       }
     }
   },

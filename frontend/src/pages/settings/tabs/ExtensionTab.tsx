@@ -6,7 +6,9 @@ import { Button } from "../../../components/ui/shadcn/button";
 import { Badge } from "../../../components/ui/shadcn/badge";
 import { authApi } from "../../../services/authApi";
 import {
+  isOlderVersion,
   linkExtension,
+  MIN_RECAPTURE_VERSION,
   pingExtension,
   type ExtensionStatus,
 } from "../../../lib/extensionLink";
@@ -74,6 +76,11 @@ export function ExtensionTab() {
               <Badge variant="secondary">{t("extension.notDetected")}</Badge>
             )}
           </p>
+          {status?.installed && isOlderVersion(status.version) && (
+            <p role="alert" className="text-warning">
+              {t("extension.outdated", { version: status.version ?? "?", minimum: MIN_RECAPTURE_VERSION })}
+            </p>
+          )}
           <ol className="list-decimal space-y-1 pl-5">
             <li>
               <a href="/downloads/hoard-price-watch.zip" className="text-accent underline" download>

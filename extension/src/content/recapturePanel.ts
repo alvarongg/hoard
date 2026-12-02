@@ -2,6 +2,7 @@
 // Lista los campos del watch (nombre, precio, moneda, stock, extras), cada uno con su selector actual,
 // el valor que lee ahora, y acciones Elegir elemento / Probar / Restablecer. Guardar persiste con la
 // configuración versionada del watch (PUT) y muestra el resultado real de la relectura.
+import { cleanWatchUrl } from "@/shared/adapters";
 import { describeTest } from "@/shared/describeTest";
 import { t, type MessageKey } from "@/shared/i18n";
 import { applyDrafts, describeElement, extraKeyOf, fieldStatus, selectorOf } from "@/shared/recapture";
@@ -68,7 +69,8 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
     stockRegex: stored?.stockRegex ?? init.stockRegex,
     minimized: stored?.minimized ?? false,
     pos: stored?.pos ?? null,
-    useTabUrl: false,
+    /** Guardar la URL de esta pestaña en el watch (por defecto solo si se abrió con una URL editada). */
+    useTabUrl: init.url !== init.savedUrl,
     picking: null as string | null,
     cand: null as Candidate | null,
     hover: null as Element | null,
@@ -215,7 +217,7 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
         currency: st.currency,
         numberFormat: st.numberFormat,
         stockRegex: st.stockRegex,
-        ...(st.useTabUrl ? { url: location.href } : {}),
+        ...(st.useTabUrl ? { url: cleanWatchUrl(location.href) } : {}),
       })
       .catch((e: unknown) => ({ ok: false as const, error: String(e), nothing: false, test: undefined }));
     st.busy = false;
@@ -366,8 +368,8 @@ export async function openRecapturePanel(init: RecaptureInit, env: PanelEnv): Pr
     if (!st.minimized) {
       const body = h("div", { class: "body" });
       body.append(h("div", { class: "meta" }, t("watchFor", { label: init.label })), h("div", { class: "meta" }, t("pageUrl", { url: init.savedUrl })));
-      const here = location.href;
-      if (here !== init.url && here !== init.savedUrl) {
+      const here = cleanWatchUrl(location.href);
+      if (here !== init.savedUrl) {
         body.append(h("label", {}, h("input", { type: "checkbox", "data-k": "usetab", checked: st.useTabUrl, onchange: (e) => { st.useTabUrl = (e.target as HTMLInputElement).checked; } }), ` ${t("useCurrentUrl", { url: here.slice(0, 90) })}`));
       }
       for (const id of init.fields) {

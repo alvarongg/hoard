@@ -1013,7 +1013,8 @@
     "linkFailed": "Não foi possível vincular. Está instalada e esta origem é permitida?",
     "lastUsed": "usada {{when}}",
     "neverUsed": "nunca usada",
-    "revoke": "Revogar"
+    "revoke": "Revogar",
+    "outdated": "A extensão instalada (v{{version}}) é anterior à {{minimum}}: para recapturar campos pela app, baixe o zip novo, substitua a pasta e clique em «Recarregar» em chrome://extensions."
   },
   "priceWatch": {
     "title": "Vigilância de preço",
@@ -1144,7 +1145,7 @@
       "regexStatus": "Estado se coincidir",
       "regexStatusAuto": "Conforme a quantidade",
       "regexGroup": "Grupo da quantidade",
-      "pickHelp": "Para escolher um elemento clicando na página, use o popup da extensão: Editar e depois Escolher.",
+      "pickHelp": "Para escolher de novo um elemento da página use «Recapturar na extensão»: abre a página com um painel que lista cada campo (nome, preço, moeda, estoque), mostra o valor lido e permite marcá-lo com um clique. Se você alterou a URL aqui, essa URL é aberta.",
       "rereadNote": "Ao salvar, as leituras antigas são ocultadas e a extensão é solicitada a ler esta página novamente agora.",
       "errors": {
         "url": "Informe uma URL http(s) válida.",
@@ -1172,6 +1173,25 @@
       "history": {
         "title": "Histórico de configuração",
         "entry": "Versão {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "Recapturar na extensão",
+      "pickField": "Escolher {{field}}",
+      "started": "A página abriu com o painel da extensão: marque cada campo lá, teste e clique em «Guardar e reler».",
+      "openExtensionSettings": "Ir para Ajustes → Extensão",
+      "priceCharting": "Este acompanhamento lê o PriceCharting com seletores próprios, então não é recapturado por seletor. Corrija a URL do PriceCharting.",
+      "editPriceChartingUrl": "Editar a URL do PriceCharting",
+      "errors": {
+        "not_installed": "A extensão não foi detectada. Instale e vincule para poder recapturar.",
+        "outdated": "A extensão instalada é anterior à 0.4.0 e não entende a recaptura. Atualize-a (baixe o zip novo e recarregue).",
+        "forbidden": "A extensão não permite esta origem. Reconstrua-a com a origem desta app.",
+        "no_link": "A extensão não está vinculada à sua conta. Vincule em Ajustes.",
+        "not_found": "A extensão não encontrou este acompanhamento na sua conta.",
+        "pricecharting": "Os acompanhamentos do PriceCharting não são recapturados por seletor.",
+        "needs_permission": "A aba foi aberta, mas falta a permissão do site. Abra o popup da extensão e clique em «Permitir site e começar».",
+        "cannot_inject": "Não foi possível abrir o painel nessa aba (páginas chrome://, Chrome Web Store ou sem permissão do site).",
+        "bad_request": "A extensão rejeitou o pedido. Verifique a URL."
       }
     }
   },

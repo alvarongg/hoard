@@ -11,6 +11,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ui
 import { pctChange } from "../../lib/money";
 import { PriceWatchChart } from "./PriceWatchChart";
 import { PriceWatchDaily } from "./PriceWatchDaily";
+import { RecaptureControls } from "./RecaptureControls";
 import { StockBadge } from "./StockBadge";
 import { WatchEditDialog } from "./WatchEditDialog";
 import { VerdictBadge } from "./VerdictBadge";
@@ -205,6 +206,9 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                   <Button size="sm" variant="ghost" onClick={() => remove.mutate(w.id)}>
                     {t("common.delete")}
                   </Button>
+                </div>
+                <div className="mt-2">
+                  <RecaptureControls watch={w} onEditUrl={() => setEditingId(w.id)} />
                 </div>
                 {check.isSuccess && check.variables === w.id && (
                   <p className="mt-1 text-xs text-content-muted" role="status">

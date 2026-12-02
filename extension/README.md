@@ -65,6 +65,12 @@ una lista de resultados, abre la mejor coincidencia y reporta `resolved_url`.
 
 Guía completa para usuarios: [`../docs/EXTENSION.md`](../docs/EXTENSION.md).
 
+### Recaptura de campos (v0.4.0)
+
+`{type:"recapture", watchId, url?, field?}` (mensaje externo, solo orígenes de `externally_connectable`) o el botón **Recapturar en la página** / **Elegir …** del popup abren la pestaña del watch e inyectan `content.js`, que muestra el **panel de recaptura** (`src/content/recapturePanel.ts`, Shadow DOM, persistente, arrastrable, minimizable): lista nombre, precio, moneda/separadores, stock y extras con estado, selector, valor leído e interpretación del backend; `Elegir elemento` (`recapturePicker.ts`) con ▲/▼; `Guardar y releer` → `recaptureSave` (service worker → `PUT /api/extension/watches/{id}` + lectura real). La lógica del service worker está en `src/background/recapture.ts` (con E/S inyectable y testeada); la pura en `src/shared/recapture.ts`. Estado persistido en `chrome.storage.local` (`recaptureSession`, `recaptureDraft:<watchId>`). Selectores: `src/shared/selector.ts` prioriza id, `data-*`, `itemprop`, clases semánticas, `:not([attr])`/atributos para desambiguar y solo al final `nth-of-type`; guarda `xpath`, `css2` (respaldo) y `fragile`. Guía: [`../docs/EXTENSION.md`](../docs/EXTENSION.md#recapturar-los-campos-de-un-watch).
+
+**Actualizar la extensión instalada:** `npm run build` (y `npm run zip`), luego `chrome://extensions` → en la tarjeta **HOARD Price Watch** pulsá **Recargar** (si la cargaste descomprimida desde una carpeta nueva: **Quitar** y **Cargar descomprimida** → carpeta `dist`; el ID y el token se conservan porque el ID sale de `manifest.key`). Verificá la versión `0.4.0` en la tarjeta.
+
 ### Revisión periódica
 
 - Alarma cada 15 min, al iniciar el navegador y botón **Revisar ahora**. El backend decide

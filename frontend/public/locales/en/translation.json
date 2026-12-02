@@ -1013,7 +1013,8 @@
     "linkFailed": "Could not link. Is it installed and is this origin allowed?",
     "lastUsed": "used {{when}}",
     "neverUsed": "never used",
-    "revoke": "Revoke"
+    "revoke": "Revoke",
+    "outdated": "The installed extension (v{{version}}) is older than {{minimum}}: to recapture fields from the app, download the new zip, replace the folder and press “Reload” in chrome://extensions."
   },
   "priceWatch": {
     "title": "Price watch",
@@ -1144,7 +1145,7 @@
       "regexStatus": "Status when it matches",
       "regexStatusAuto": "From the quantity",
       "regexGroup": "Quantity group",
-      "pickHelp": "To pick an element by clicking on the page, use the extension popup: Edit, then Choose.",
+      "pickHelp": "To pick an element on the page again use “Recapture in the extension”: it opens the page with a panel that lists every field (name, price, currency, stock), shows the value it reads and lets you mark it with a click. If you changed the URL here, that URL is opened.",
       "rereadNote": "Saving hides the old readings and asks the extension to read this page again right away.",
       "errors": {
         "url": "Enter a valid http(s) URL.",
@@ -1172,6 +1173,25 @@
       "history": {
         "title": "Configuration history",
         "entry": "Version {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "Recapture in the extension",
+      "pickField": "Pick {{field}}",
+      "started": "The page opened with the extension panel: mark each field there, test it and press “Save and re-read”.",
+      "openExtensionSettings": "Go to Settings → Extension",
+      "priceCharting": "This watch reads PriceCharting with built-in selectors, so it is not recaptured by selector. Fix the PriceCharting URL instead.",
+      "editPriceChartingUrl": "Edit the PriceCharting URL",
+      "errors": {
+        "not_installed": "The extension was not detected. Install and link it to recapture.",
+        "outdated": "The installed extension is older than 0.4.0 and does not understand recapture. Update it (download the new zip and reload it).",
+        "forbidden": "The extension does not allow this origin. Rebuild it with this app's origin.",
+        "no_link": "The extension is not linked to your account. Link it in Settings.",
+        "not_found": "The extension did not find this watch in your account.",
+        "pricecharting": "PriceCharting watches are not recaptured by selector.",
+        "needs_permission": "The tab was opened but the site permission is missing. Open the extension popup and press “Allow site and start”.",
+        "cannot_inject": "The panel could not be opened in that tab (chrome:// pages, Chrome Web Store, or no site permission).",
+        "bad_request": "The extension rejected the request. Check the URL."
       }
     }
   },

@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openRecapturePanel, PANEL_HOST_ID, type PanelEnv, type PanelHandle } from "@/content/recapturePanel";
+import { cleanWatchUrl } from "@/shared/adapters";
 import type { RecaptureInit } from "@/types";
 
 const fixture = readFileSync(join(dirname(fileURLToPath(import.meta.url)), "fixtures", "tiendanube-product.html"), "utf8");
@@ -206,5 +207,23 @@ describe("panel de recaptura", () => {
     const { env } = makeEnv();
     handle = await openRecapturePanel(init(), env);
     expect(handle.root.textContent).toContain("Save and re-read");
+  });
+
+  it("guarda la URL de la pestaña solo si el usuario lo pide o si se abrió con una URL editada", async () => {
+    const a = makeEnv();
+    handle = await openRecapturePanel(init(), a.env);
+    handle.root.querySelector<HTMLButtonElement>('button[data-k="pick:stock"]')!.click();
+    click(document.querySelector("#product_form .text-stock") as Element);
+    button(handle, "Usar este elemento").click();
+    button(handle, "Guardar y releer").click();
+    await tick();
+    expect((a.sent.find((m) => m.type === "recaptureSave") as Record<string, unknown>).url).toBeUndefined();
+    handle.close();
+
+    const b = makeEnv();
+    handle = await openRecapturePanel(init({ url: "https://shop.example/p?color=rojo" }), b.env);
+    button(handle, "Guardar y releer").click();
+    await tick();
+    expect((b.sent.find((m) => m.type === "recaptureSave") as Record<string, unknown>).url).toBe(cleanWatchUrl(location.href));
   });
 });
