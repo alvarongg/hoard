@@ -40,7 +40,7 @@ class TestCategoryCompatibilityProperty:
 
     For any catalog item belonging to a different sub-category than the
     collection's restricted sub-category, adding it to a single_category
-    collection must raise ValidationError.
+    collection of another main category must raise ValidationError.
     """
 
     @given(condition=valid_conditions)
@@ -68,8 +68,11 @@ class TestCategoryCompatibilityProperty:
             sub_a = SubCategory(
                 main_category_id=main.id, name="Sub A", slug="sub-a",
             )
+            other_main = MainCategory(name="Other", slug="other")
+            session.add(other_main)
+            await session.flush()
             sub_b = SubCategory(
-                main_category_id=main.id, name="Sub B", slug="sub-b",
+                main_category_id=other_main.id, name="Sub B", slug="sub-b",
             )
             session.add_all([sub_a, sub_b])
             await session.flush()

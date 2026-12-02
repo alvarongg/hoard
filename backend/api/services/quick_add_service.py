@@ -22,6 +22,10 @@ from api.schemas.quick_add import (
     CatalogQuickAdd,
     SupplierQuickAdd,
 )
+from api.services.collection_auto_assign_service import (
+    CollectionAutoAssignService,
+    reports_to_dicts,
+)
 from api.services.pending_service import PendingService
 from core.exceptions import NotFoundError, ValidationError
 
@@ -178,32 +182,16 @@ class QuickAddService:
         catalog = await self._db.get(Catalog, data.catalog_id)
         if catalog is None:
             raise NotFoundError(f"Catalog '{data.catalog_id}' not found")
-        # The catalog must be associated with the collection.
-        link = await self._db.get(
-            CollectionCatalog, (collection_id, data.catalog_id)
+        report = await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog
         )
-        if link is None and data.catalog_item_id is not None:
-            # A catalog item proposed by /lookup: link its catalog on the fly.
-            self._db.add(CollectionCatalog(collection_id=collection_id, catalog_id=catalog.id))
-        elif link is None:
-            raise ValidationError(
-                "El catálogo no está asociado a la colección; "
-                "asocialo o creá uno rápido primero"
-            )
 
         from api.models.collection import CollectionItemMembership
         from api.services.collection_item_service import (
             CollectionItemService,
             sync_authenticity,
         )
-        from api.services.collection_sub_category_service import allowed_sub_category_ids
 
-        if collection.collection_type == "single_category" and str(
-            catalog.sub_category_id
-        ) not in allowed_sub_category_ids(collection):
-            raise ValidationError(
-                "El item no pertenece a la sub-categoría de esta colección"
-            )
         catalog_item = await self._resolve_catalog_item(catalog, data)
         from api.services.item_parts_service import ItemPartsService
 
@@ -253,7 +241,9 @@ class QuickAddService:
             )
             .where(CollectionItem.id == collection_item.id)
         )
-        return result.scalar_one()
+        created = result.scalar_one()
+        created.auto_assigned = reports_to_dicts([report])  # type: ignore[attr-defined]
+        return created
 
     async def _resolve_catalog_item(
         self, catalog: Catalog, data: CatalogItemQuickAdd

@@ -228,15 +228,23 @@ class TestItemValidation:
             )
             assert item.id is not None
 
-    async def test_item_of_other_sub_category_is_rejected(
+    async def test_item_of_other_sub_category_of_same_category_adds_it(
         self, service, world, db_session
     ):
         collection = await service.create(_create(world, "famicom", "fds"))
         other = Catalog(sub_category_id=world["subs"]["switch"].id, name="Switch")
         db_session.add(other)
         await db_session.commit()
-        with pytest.raises(ValidationError):
-            await self._add(db_session, str(collection.id), other)
+        item = await self._add(db_session, str(collection.id), other)
+        await db_session.refresh(collection)
+        assert str(world["subs"]["switch"].id) in collection.sub_category_ids
+        assert collection.restricted_to_sub_category_id == collection.sub_categories[0].id
+        assert item.auto_assigned[0]["sub_category_ids"] == [str(world["subs"]["switch"].id)]
+
+    async def test_item_of_other_category_is_rejected(self, service, world, db_session):
+        collection = await service.create(_create(world, "famicom", "fds"))
+        with pytest.raises(ValidationError, match="otra categoría"):
+            await self._add(db_session, str(collection.id), world["catalogs"]["vinyl"][0])
 
     async def test_validate_item_sub_category_uses_all_sub_categories(
         self, service, world

@@ -7,8 +7,13 @@ from collections.abc import Iterable
 from sqlalchemy import delete, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from api.models.catalog import Catalog, CatalogItem
 from api.models.collection import Collection
 from api.models.wishlist import WishlistItem, WishlistItemCollection
+from api.services.collection_auto_assign_service import (
+    AutoAssignReport,
+    CollectionAutoAssignService,
+)
 from core.exceptions import NotFoundError, ValidationError
 
 
@@ -72,23 +77,44 @@ class WishlistCollectionLinks:
             if await self._db.get(Collection, cid) is None:
                 raise NotFoundError(f"Collection '{cid}' not found")
 
-    async def add(self, item: WishlistItem, collection_ids: Iterable[str]) -> None:
-        """Link the entry to more collections (idempotent)."""
+    async def _auto_assign(
+        self, item: WishlistItem, collection_ids: list[str]
+    ) -> list[AutoAssignReport]:
+        """Make each collection accept the catalog of the wished item."""
+        catalog_item = await self._db.get(CatalogItem, item.catalog_item_id)
+        catalog = await self._db.get(Catalog, catalog_item.catalog_id)
+        service = CollectionAutoAssignService(self._db)
+        reports = []
+        for cid in collection_ids:
+            collection = await self._db.get(Collection, cid)
+            reports.append(await service.ensure_catalog_accepted(collection, catalog))
+        return reports
+
+    async def add(
+        self, item: WishlistItem, collection_ids: Iterable[str]
+    ) -> list[AutoAssignReport]:
+        """Link the entry to more collections (idempotent); returns what was auto-linked."""
         wanted = unique_ids(collection_ids)
         await self._require_collections(wanted)
         existing = set(await self.current_ids(item.id))
+        reports = await self._auto_assign(item, wanted)
         for cid in wanted:
             if cid not in existing:
                 self._db.add(
                     WishlistItemCollection(wishlist_item_id=item.id, collection_id=cid)
                 )
+        return reports
 
-    async def replace(self, item: WishlistItem, collection_ids: Iterable[str]) -> None:
+    async def replace(
+        self, item: WishlistItem, collection_ids: Iterable[str]
+    ) -> list[AutoAssignReport]:
         """Set the exact collections of the entry; the primary follows if removed."""
         wanted = unique_ids(collection_ids)
         if not wanted:
             raise ValidationError("A wishlist item needs at least one collection")
         await self._require_collections(wanted)
+        existing = set(await self.current_ids(item.id))
+        reports = await self._auto_assign(item, [c for c in wanted if c not in existing])
         await self._db.execute(
             delete(WishlistItemCollection).where(
                 WishlistItemCollection.wishlist_item_id == item.id
@@ -100,3 +126,4 @@ class WishlistCollectionLinks:
             )
         if str(item.collection_id) not in wanted:
             item.collection_id = wanted[0]
+        return reports

@@ -9,6 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 from api.schemas._loaded import loaded_attr
 from api.schemas._types import StrUUID
+from api.schemas.auto_assign import AutoAssigned
 from api.schemas.collection_item import CollectionItemCreate
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 from core.image_roles import count_unassigned
@@ -275,6 +276,10 @@ class WishlistItemResponse(WishlistItemBase):
         0, description="Pictures of the catalog item still waiting to be classified"
     )
     catalog_id: StrUUID | None = Field(None, description="Catalog that holds the item")
+    auto_assigned: list[AutoAssigned] = Field(
+        default_factory=list,
+        description="Catalogs / sub-categories linked to collections by this call",
+    )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
 
