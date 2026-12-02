@@ -36,6 +36,8 @@ DEFAULT_SETTINGS = {
     "display": "both",
     "base_currency": "USD",  # currency totals are expressed in
     "online_provider": PROVIDER_OFF,  # online sources are opt-in
+    # Currency a bare "$" in a shop price stands for; "" = automatic (see currency_resolution).
+    "dollar_sign_currency": "",
 }
 # Tolerance (percent) under which a move is considered flat.
 FLAT_PCT = 2.0
@@ -71,6 +73,9 @@ class FxService:
         current = await self.get_settings()
         merged = {**current, **{k: v for k, v in values.items() if k in DEFAULT_SETTINGS}}
         merged["base_currency"] = _currency(merged["base_currency"])
+        merged["dollar_sign_currency"] = (
+            _currency(merged["dollar_sign_currency"]) if merged["dollar_sign_currency"] else ""
+        )
         if merged["online_provider"] not in PROVIDERS:
             raise ValidationError(f"Unknown provider '{merged['online_provider']}'")
         row = await self._s.get(AppSetting, SETTINGS_KEY)

@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../..
 import { fxApi } from "../../services/fxApi";
 import type { FxProvider } from "../../types/fx";
 
+const DOLLAR_CURRENCIES = ["ARS", "USD", "MXN", "CLP", "COP", "UYU", "CAD", "AUD"] as const;
 const FIELD_CLASS =
   "w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-content focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent";
 const CURRENCY_RE = /^[A-Za-z]{3}$/;
@@ -159,6 +160,26 @@ export function FxManualCard({ isAdmin }: Props) {
                   </option>
                 ))}
               </select>
+            </div>
+            <div>
+              <label htmlFor={`${uid}-dollar`} className="block text-xs text-content-muted">
+                {t("fxManual.dollarCurrency")}
+              </label>
+              <select
+                id={`${uid}-dollar`}
+                className={FIELD_CLASS}
+                disabled={!isAdmin}
+                value={cfg.dollarSignCurrency ?? ""}
+                onChange={(e) => settings.mutate({ dollarSignCurrency: e.target.value })}
+              >
+                <option value="">{t("fxManual.dollarAuto")}</option>
+                {DOLLAR_CURRENCIES.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+              <p className="mt-1 text-xs text-content-muted">{t("fxManual.dollarHint")}</p>
             </div>
             <div>
               <label htmlFor={`${uid}-prov`} className="block text-xs text-content-muted">

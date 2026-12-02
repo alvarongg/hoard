@@ -380,7 +380,9 @@
       "status": "Status",
       "active": "Active",
       "inactive": "Inactive",
-      "collections": "Collections I am looking for it in"
+      "collections": "Collections I am looking for it in",
+      "tags": "Tags",
+      "tagsHint": "Comma separated"
     },
     "filters": {
       "priority": "Priority",
@@ -464,7 +466,69 @@
     "priorityBadge": "Priority: {{value}}",
     "urgencyBadge": "Urgency: {{value}}",
     "pendingImages_one": "{{count}} image to classify",
-    "pendingImages_other": "{{count}} images to classify"
+    "pendingImages_other": "{{count}} images to classify",
+    "view": {
+      "label": "Wishlist view",
+      "cards": "Cards",
+      "list": "List"
+    },
+    "search": {
+      "label": "Search the wishlist",
+      "placeholder": "Title, notes, tags or category",
+      "count": "{{count}} results"
+    },
+    "list": {
+      "cover": "Cover",
+      "title": "Title",
+      "category": "Category",
+      "collections": "Collections",
+      "priority": "Priority",
+      "urgency": "Urgency",
+      "maxPrice": "Max price",
+      "bestPrice": "Best price",
+      "lastRead": "Last reading",
+      "status": "Status",
+      "actions": "Actions",
+      "active": "Active"
+    },
+    "gotIt": {
+      "title": "I got it",
+      "question": "What do you want to do with this search?",
+      "options": {
+        "add": {
+          "label": "Add it to my collection now",
+          "help": "Creates the item in the collection you pick (condition, price paid, date) and marks the search as acquired."
+        },
+        "link": {
+          "label": "Already loaded: link it to an existing item",
+          "help": "Creates nothing new: uses a copy already in your collection (same catalog) and marks the search as acquired."
+        },
+        "only": {
+          "label": "Only mark as acquired (no item in my collection)",
+          "help": "Closes the search and nothing else."
+        }
+      },
+      "onlyWarning": "Note: the item will not appear in your collection. You can reopen the search later.",
+      "noCopies": "There are no copies of this item in your collections. Pick the first option to create it.",
+      "pickCopy": "Item in your collection",
+      "pickCopyPlaceholder": "Pick a copy",
+      "confirmLink": "Link and mark acquired",
+      "confirmOnly": "Mark as acquired"
+    },
+    "reopen": {
+      "button": "Reopen search",
+      "confirm": "Reopen the search? The acquired mark is removed; the item in your collection, if any, is not deleted."
+    },
+    "detail": {
+      "actions": "Search actions",
+      "editSearch": "Edit search",
+      "searchBlock": "Search"
+    },
+    "acquiredNotice": {
+      "linked": "Acquired on {{date}}.",
+      "viewItem": "View the item in the collection",
+      "unlinked": "Marked as acquired on {{date}}, with no item in your collection."
+    }
   },
   "errors": {
     "generic": "Something went wrong",
@@ -1034,8 +1098,8 @@
     "pause": "Pause",
     "resume": "Resume",
     "nominal": "Change in its own currency:",
-    "needMoreReadings": "At least 2 readings with an exchange rate are needed to compare.",
-    "noReadings": "No readings with an exchange rate yet.",
+    "needMoreReadings": "At least 2 readings are needed to compare.",
+    "noReadings": "No readings with a price yet.",
     "chartTitle": "Price in dollars (left) and pesos (right)",
     "verdict": {
       "insufficient_data": "Not enough data",
@@ -1072,7 +1136,8 @@
       "source": "Source",
       "currency": "Currency",
       "previousPage": "Reading from a previous page",
-      "stock": "Stock"
+      "stock": "Stock",
+      "equivalent": "Equivalent"
     },
     "daily": {
       "title": "Daily price",
@@ -1168,7 +1233,12 @@
         "manual": "manual",
         "structured": "page data",
         "detected": "symbol in text",
-        "hint": "shop default"
+        "hint": "shop default",
+        "override": "set by hand",
+        "symbol": "symbol in the text",
+        "jsonld": "page data",
+        "setting": "$ symbol setting",
+        "assumed": "assumed"
       },
       "history": {
         "title": "Configuration history",
@@ -1193,6 +1263,23 @@
         "cannot_inject": "The panel could not be opened in that tab (chrome:// pages, Chrome Web Store, or no site permission).",
         "bad_request": "The extension rejected the request. Check the URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "Cannot compare: the price has no currency defined. Pick this watch's currency.",
+      "noFxRate": "No {{currency}}->USD rate: set it in Settings -> Currencies. The price in {{currency}} is still shown.",
+      "fewReadings": "At least 2 readings are needed to compare (there are {{count}})."
+    },
+    "currency": {
+      "assumedChip": "Assumed currency: {{currency}} (the $ symbol is ambiguous)",
+      "undefinedChip": "Currency not defined",
+      "undefinedShort": "currency not defined",
+      "change": "Change",
+      "define": "Define",
+      "selectLabel": "Currency of this watch",
+      "saved": "Currency set: existing readings are being recalculated.",
+      "automatic": "Automatic",
+      "nativeChart": "Price in {{currency}} (no rate to convert)",
+      "assumedTitle": "Assumed currency"
     }
   },
   "catalogUx": {
@@ -2270,7 +2357,10 @@
     "providerOff": "Off (manual only)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: reaches the internet. Off by default.",
-    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked."
+    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked.",
+    "dollarCurrency": "Currency the $ symbol stands for",
+    "dollarAuto": "Automatic",
+    "dollarHint": "Used when a shop price says only \"$\", which can be pesos, dollars or another currency. Automatic assumes the app's local currency."
   },
   "roi": {
     "title": "Profit & loss (ROI)",

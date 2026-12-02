@@ -380,7 +380,9 @@
       "status": "Statut",
       "active": "Actif",
       "inactive": "Inactif",
-      "collections": "Collections pour lesquelles je le cherche"
+      "collections": "Collections pour lesquelles je le cherche",
+      "tags": "Étiquettes",
+      "tagsHint": "Séparées par des virgules"
     },
     "filters": {
       "priority": "Priorité",
@@ -464,7 +466,69 @@
     "priorityBadge": "Priorité : {{value}}",
     "urgencyBadge": "Urgence : {{value}}",
     "pendingImages_one": "{{count}} image à classer",
-    "pendingImages_other": "{{count}} images à classer"
+    "pendingImages_other": "{{count}} images à classer",
+    "view": {
+      "label": "Affichage de la liste de souhaits",
+      "cards": "Cartes",
+      "list": "Liste"
+    },
+    "search": {
+      "label": "Rechercher dans la liste de souhaits",
+      "placeholder": "Titre, notes, étiquettes ou catégorie",
+      "count": "{{count}} résultats"
+    },
+    "list": {
+      "cover": "Couverture",
+      "title": "Titre",
+      "category": "Catégorie",
+      "collections": "Collections",
+      "priority": "Priorité",
+      "urgency": "Urgence",
+      "maxPrice": "Prix max.",
+      "bestPrice": "Meilleur prix",
+      "lastRead": "Dernier relevé",
+      "status": "Statut",
+      "actions": "Actions",
+      "active": "Actif"
+    },
+    "gotIt": {
+      "title": "Je l'ai obtenu",
+      "question": "Que voulez-vous faire de cette recherche ?",
+      "options": {
+        "add": {
+          "label": "L'ajouter maintenant à ma collection",
+          "help": "Crée l'objet dans la collection choisie (état, prix payé, date) et marque la recherche comme acquise."
+        },
+        "link": {
+          "label": "Déjà saisi : le lier à un objet existant",
+          "help": "Ne crée rien : utilise un exemplaire déjà présent dans votre collection (même catalogue) et marque la recherche comme acquise."
+        },
+        "only": {
+          "label": "Seulement marquer comme acquis (sans créer d'objet)",
+          "help": "Clôt la recherche, rien d'autre."
+        }
+      },
+      "onlyWarning": "Attention : l'objet n'apparaîtra pas dans votre collection. Vous pourrez rouvrir la recherche plus tard.",
+      "noCopies": "Aucun exemplaire de cet objet dans vos collections. Choisissez la première option pour le créer.",
+      "pickCopy": "Objet de votre collection",
+      "pickCopyPlaceholder": "Choisissez un exemplaire",
+      "confirmLink": "Lier et marquer acquis",
+      "confirmOnly": "Marquer comme acquis"
+    },
+    "reopen": {
+      "button": "Rouvrir la recherche",
+      "confirm": "Rouvrir la recherche ? La marque « acquis » est retirée ; l'objet de votre collection, s'il existe, n'est pas supprimé."
+    },
+    "detail": {
+      "actions": "Actions de la recherche",
+      "editSearch": "Modifier la recherche",
+      "searchBlock": "Recherche"
+    },
+    "acquiredNotice": {
+      "linked": "Acquis le {{date}}.",
+      "viewItem": "Voir l'objet dans la collection",
+      "unlinked": "Marqué comme acquis le {{date}}, sans objet dans votre collection."
+    }
   },
   "errors": {
     "generic": "Quelque chose s'est mal passé",
@@ -1034,8 +1098,8 @@
     "pause": "Mettre en pause",
     "resume": "Reprendre",
     "nominal": "Variation dans sa devise :",
-    "needMoreReadings": "Il faut au moins 2 relevés avec taux de change pour comparer.",
-    "noReadings": "Pas encore de relevés avec taux.",
+    "needMoreReadings": "Il faut au moins 2 relevés pour comparer.",
+    "noReadings": "Pas encore de relevés avec prix.",
     "chartTitle": "Prix en dollars (gauche) et pesos (droite)",
     "verdict": {
       "insufficient_data": "Pas assez de données",
@@ -1072,7 +1136,8 @@
       "source": "Source",
       "currency": "Devise",
       "previousPage": "Relevé d'une page précédente",
-      "stock": "Stock"
+      "stock": "Stock",
+      "equivalent": "Équivalent"
     },
     "daily": {
       "title": "Prix quotidien",
@@ -1168,7 +1233,12 @@
         "manual": "manuelle",
         "structured": "données de la page",
         "detected": "symbole du texte",
-        "hint": "valeur par défaut de la boutique"
+        "hint": "valeur par défaut de la boutique",
+        "override": "fixée à la main",
+        "symbol": "symbole du texte",
+        "jsonld": "données de la page",
+        "setting": "réglage du symbole $",
+        "assumed": "supposée"
       },
       "history": {
         "title": "Historique de configuration",
@@ -1193,6 +1263,23 @@
         "cannot_inject": "Impossible d'ouvrir le panneau dans cet onglet (pages chrome://, Chrome Web Store ou sans autorisation du site).",
         "bad_request": "L'extension a refusé la demande. Vérifiez l'URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "Comparaison impossible : le prix n'a pas de devise définie. Choisissez la devise de ce suivi.",
+      "noFxRate": "Pas de taux {{currency}}->USD : configurez-le dans Réglages -> Devises. Le prix en {{currency}} reste affiché.",
+      "fewReadings": "Il faut au moins 2 relevés pour comparer ({{count}} disponible(s))."
+    },
+    "currency": {
+      "assumedChip": "Devise supposée : {{currency}} (le symbole $ est ambigu)",
+      "undefinedChip": "Devise non définie",
+      "undefinedShort": "devise non définie",
+      "change": "Changer",
+      "define": "Définir",
+      "selectLabel": "Devise de ce suivi",
+      "saved": "Devise fixée : les relevés existants sont recalculés.",
+      "automatic": "Automatique",
+      "nativeChart": "Prix en {{currency}} (pas de taux de conversion)",
+      "assumedTitle": "Devise supposée"
     }
   },
   "catalogUx": {
@@ -2270,7 +2357,10 @@
     "providerOff": "Désactivée (manuel seulement)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optionnel : accède à internet. Désactivée par défaut.",
-    "offlineMode": "Le serveur est en mode hors ligne (OFFLINE_MODE) : les sources en ligne sont bloquées."
+    "offlineMode": "Le serveur est en mode hors ligne (OFFLINE_MODE) : les sources en ligne sont bloquées.",
+    "dollarCurrency": "Devise que représente le symbole $",
+    "dollarAuto": "Automatique",
+    "dollarHint": "Utilisée quand un prix de boutique indique seulement « $ » (pesos, dollars ou autre devise). En automatique, la devise locale de l'app est supposée."
   },
   "roi": {
     "title": "Profits et pertes (ROI)",

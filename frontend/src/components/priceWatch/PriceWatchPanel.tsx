@@ -1,9 +1,12 @@
 import { useState } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
+import type { TFunction } from "i18next";
 import { Link } from "react-router-dom";
 import { useExtensionStatus, usePriceWatchDetail, usePriceWatches } from "../../hooks/usePriceWatches";
 import { Money } from "../ui/Money";
+import { CurrencyChip } from "./CurrencyChip";
+import { NativePrice } from "./NativePrice";
 import { MarketplaceLink } from "../ui/MarketplaceTag";
 import { Badge } from "../ui/shadcn/badge";
 import { Button } from "../ui/shadcn/button";
@@ -15,7 +18,7 @@ import { RecaptureControls } from "./RecaptureControls";
 import { StockBadge } from "./StockBadge";
 import { WatchEditDialog } from "./WatchEditDialog";
 import { VerdictBadge } from "./VerdictBadge";
-import type { PriceObservation, PriceWatch } from "../../types/priceWatch";
+import type { PriceObservation, PriceWatch, PriceWatchAnalysis } from "../../types/priceWatch";
 
 function pct(value: number | null | undefined): string {
   if (value == null) return "—";
@@ -68,6 +71,14 @@ function ActivityLog({ observations }: { observations: PriceObservation[] }) {
   );
 }
 
+function insufficientMessage(t: TFunction, a: PriceWatchAnalysis | undefined, watch: PriceWatch): string {
+  const currency = a?.currency ?? watch.lastCurrency ?? "";
+  if (a?.reason === "no_currency") return t("priceWatch.reasons.noCurrency");
+  if (a?.reason === "no_fx_rate") return t("priceWatch.reasons.noFxRate", { currency });
+  if (a && (a.readings ?? 0) === 0) return t("priceWatch.noReadings");
+  return t("priceWatch.reasons.fewReadings", { count: a?.readings ?? 0 });
+}
+
 function WatchDetail({ watch }: { watch: PriceWatch }) {
   const { t } = useTranslation();
   const { observations, analysis, daily } = usePriceWatchDetail(watch.id);
@@ -93,7 +104,9 @@ function WatchDetail({ watch }: { watch: PriceWatch }) {
           )}
         </div>
       ) : (
-        <p className="text-sm text-content-muted">{t("priceWatch.needMoreReadings")}</p>
+        <p className="text-sm text-content-muted" role="status">
+          {insufficientMessage(t, a, watch)}
+        </p>
       )}
       {a?.excludedOtherCurrency ? (
         <p className="text-xs text-content-muted" role="note">
@@ -101,7 +114,7 @@ function WatchDetail({ watch }: { watch: PriceWatch }) {
         </p>
       ) : null}
       <PriceWatchChart observations={observations.data ?? []} source={watch.domain} />
-      <PriceWatchDaily entries={daily.data ?? []} />
+      <PriceWatchDaily entries={daily.data ?? []} assumed={watch.currencyAssumed} />
       <ActivityLog observations={observations.data ?? []} />
     </div>
   );
@@ -141,13 +154,17 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                     {w.label && <span className="text-xs text-content-muted">{w.label}</span>}
                   </div>
                   <div className="flex flex-wrap items-center gap-2">
-                    {w.lastPrice != null && w.lastCurrency && (
+                    {w.lastPrice != null && (
                       <span className="font-semibold">
-                        <Money
-                          amount={w.lastPrice}
-                          currency={w.lastCurrency}
-                          date={w.lastCheckedAt?.slice(0, 10)}
-                        />
+                        {w.lastCurrency ? (
+                          <Money
+                            amount={w.lastPrice}
+                            currency={w.lastCurrency}
+                            date={w.lastCheckedAt?.slice(0, 10)}
+                          />
+                        ) : (
+                          <NativePrice amount={w.lastPrice} currency={null} />
+                        )}
                       </span>
                     )}
                     {w.lastStockStatus && w.lastStockStatus !== "unknown" ? (
@@ -166,6 +183,15 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                     )}
                     <Badge variant={STATE_VARIANT[w.scanState]}>{t(`priceWatch.state.${w.scanState}`)}</Badge>
                   </div>
+                </div>
+                <div className="mt-1">
+                  <CurrencyChip
+                    watch={w}
+                    saving={edit.isPending}
+                    onChange={async (currencyOverride) => {
+                      await edit.mutateAsync({ id: w.id, patch: { currencyOverride } });
+                    }}
+                  />
                 </div>
                 <p className="mt-1 text-xs text-content-muted">
                   {w.lastCheckedAt

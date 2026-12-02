@@ -210,6 +210,18 @@ class WishlistItemUpdate(BaseModel):
         return value
 
 
+class BestOffer(BaseModel):
+    """Cheapest current reading among the price watches of a wishlist item."""
+
+    watch_id: StrUUID
+    price: Decimal
+    currency: str | None = None
+    stock_status: str | None = None
+    stock_quantity: int | None = None
+    domain: str | None = None
+    last_read_at: datetime | None = None
+
+
 class WishlistOwnership(BaseModel):
     """Whether the user already owns this catalog item (or another edition)."""
 
@@ -275,6 +287,12 @@ class WishlistItemResponse(WishlistItemBase):
     pending_images: int = Field(
         0, description="Pictures of the catalog item still waiting to be classified"
     )
+    best_offer: BestOffer | None = Field(
+        None, description="Best current price among the item's price watches (list only)"
+    )
+    last_read_at: datetime | None = Field(
+        None, description="Most recent price reading of any watch (list only)"
+    )
     catalog_id: StrUUID | None = Field(None, description="Catalog that holds the item")
     auto_assigned: list[AutoAssigned] = Field(
         default_factory=list,
@@ -293,13 +311,16 @@ class WishlistItemResponse(WishlistItemBase):
             return data
         catalog_item = loaded_attr(data, "catalog_item")
         derived = ("catalog_title", *DISPLAY_FIELDS, "pending_images", "catalog_id")
+        extras = ("best_offer", "last_read_at")
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
-            if c not in derived and hasattr(data, c)
+            if c not in derived and c not in extras and hasattr(data, c)
         }
         fields["collection_ids"] = list(getattr(data, "collection_ids", None) or [])
         fields["collections"] = list(getattr(data, "collections", None) or [])
+        fields["best_offer"] = getattr(data, "best_offer", None)
+        fields["last_read_at"] = getattr(data, "last_read_at", None)
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         fields.update(catalog_display_fields(data, catalog_item))
         fields["catalog_id"] = getattr(catalog_item, "catalog_id", None)
@@ -346,9 +367,12 @@ class WishlistItemDetail(WishlistItemResponse):
 class WishlistAcquire(BaseModel):
     """Schema for marking a wishlist item as acquired."""
 
-    acquired_collection_item_id: StrUUID = Field(
-        ...,
-        description="UUID of the collection item created from this acquisition",
+    acquired_collection_item_id: StrUUID | None = Field(
+        None,
+        description=(
+            "UUID of the collection item of this acquisition; omit it to only mark the "
+            "wish as acquired without linking any collection item"
+        ),
     )
 
 

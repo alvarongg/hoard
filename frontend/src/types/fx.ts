@@ -20,6 +20,8 @@ export interface FxSettings {
   baseCurrency: string;
   /** Opt-in online source; "off" by default. */
   onlineProvider: FxProvider;
+  /** Currency a bare "$" in a shop price stands for ("" = automatic). */
+  dollarSignCurrency?: string;
 }
 
 export interface FxManualRate {

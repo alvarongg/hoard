@@ -130,6 +130,15 @@ async def mark_wishlist_item_acquired(
     return await service.mark_acquired(wishlist_item_id, data)
 
 
+@router.post("/{wishlist_item_id}/reopen", response_model=WishlistItemResponse)
+async def reopen_wishlist_item(
+    wishlist_item_id: str,
+    service: WishlistService = Depends(get_wishlist_service),
+) -> WishlistItemResponse:
+    """Undo an acquisition: the search is open again; no collection item is deleted."""
+    return await service.reopen(wishlist_item_id)
+
+
 @router.post(
     "/{wishlist_item_id}/acquire-and-add",
     response_model=WishlistItemResponse,

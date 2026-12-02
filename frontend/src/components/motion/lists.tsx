@@ -34,6 +34,7 @@ interface RowItemProps {
   count: number;
   as?: "li" | "tr" | "div";
   role?: string;
+  onClick?: React.MouseEventHandler<HTMLElement>;
 }
 
 /**
@@ -47,11 +48,12 @@ export function RowItem({
   count,
   as = "li",
   role,
+  onClick,
 }: RowItemProps) {
   if (!shouldAnimateList(count)) {
     const Plain = as;
     return (
-      <Plain className={className} role={role}>
+      <Plain className={className} role={role} onClick={onClick}>
         {children}
       </Plain>
     );
@@ -62,6 +64,7 @@ export function RowItem({
     <Tag
       className={className}
       role={role}
+      onClick={onClick}
       layout={count <= LAYOUT_ROWS_MAX && as !== "tr" ? "position" : false}
       initial={{ opacity: 0, y: ROW_SLIDE_PX }}
       animate={{

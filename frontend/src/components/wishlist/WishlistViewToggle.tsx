@@ -1,0 +1,31 @@
+import { useTranslation } from "react-i18next";
+import type { WishlistViewMode } from "../../hooks/useWishlistViewMode";
+
+interface WishlistViewToggleProps {
+  mode: WishlistViewMode;
+  onChange: (mode: WishlistViewMode) => void;
+}
+
+const MODES: WishlistViewMode[] = ["cards", "list"];
+
+/** "Cards | List" switch (a group of toggle buttons, keyboard and screen-reader friendly). */
+export function WishlistViewToggle({ mode, onChange }: WishlistViewToggleProps) {
+  const { t } = useTranslation();
+  return (
+    <div role="group" aria-label={t("wishlist.view.label")} className="inline-flex rounded-md border border-border">
+      {MODES.map((value) => (
+        <button
+          key={value}
+          type="button"
+          aria-pressed={mode === value}
+          onClick={() => onChange(value)}
+          className={`px-3 py-1.5 text-sm font-medium transition-colors first:rounded-l-md last:rounded-r-md focus:outline-none focus:ring-2 focus:ring-accent ${
+            mode === value ? "bg-blue-600 text-white" : "bg-white text-gray-700 hover:bg-gray-50"
+          }`}
+        >
+          {t(`wishlist.view.${value}`)}
+        </button>
+      ))}
+    </div>
+  );
+}

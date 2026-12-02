@@ -380,7 +380,9 @@
       "status": "Estado",
       "active": "Activo",
       "inactive": "Inactivo",
-      "collections": "Colecciones donde lo busco"
+      "collections": "Colecciones donde lo busco",
+      "tags": "Etiquetas",
+      "tagsHint": "Separadas por comas"
     },
     "filters": {
       "priority": "Prioridad",
@@ -464,7 +466,69 @@
     "priorityBadge": "Prioridad: {{value}}",
     "urgencyBadge": "Urgencia: {{value}}",
     "pendingImages_one": "{{count}} imagen por clasificar",
-    "pendingImages_other": "{{count}} imágenes por clasificar"
+    "pendingImages_other": "{{count}} imágenes por clasificar",
+    "view": {
+      "label": "Vista de la lista de deseos",
+      "cards": "Tarjetas",
+      "list": "Lista"
+    },
+    "search": {
+      "label": "Buscar en la lista de deseos",
+      "placeholder": "Título, notas, etiquetas o categoría",
+      "count": "{{count}} resultados"
+    },
+    "list": {
+      "cover": "Portada",
+      "title": "Título",
+      "category": "Categoría",
+      "collections": "Colecciones",
+      "priority": "Prioridad",
+      "urgency": "Urgencia",
+      "maxPrice": "Precio máximo",
+      "bestPrice": "Mejor precio",
+      "lastRead": "Última lectura",
+      "status": "Estado",
+      "actions": "Acciones",
+      "active": "Activo"
+    },
+    "gotIt": {
+      "title": "Ya lo conseguí",
+      "question": "¿Qué querés hacer con esta búsqueda?",
+      "options": {
+        "add": {
+          "label": "Agregarlo a mi colección ahora",
+          "help": "Crea el ítem en la colección que elijas (condición, precio pagado, fecha) y marca la búsqueda como adquirida."
+        },
+        "link": {
+          "label": "Ya lo tengo cargado: vincular con un ítem existente",
+          "help": "No crea nada nuevo: usa una copia que ya está en tu colección (del mismo catálogo) y marca la búsqueda como adquirida."
+        },
+        "only": {
+          "label": "Sólo marcar como adquirido (sin crear ítem en mi colección)",
+          "help": "Cierra la búsqueda y nada más."
+        }
+      },
+      "onlyWarning": "Atención: el ítem no aparecerá en tu colección. Podés reabrir la búsqueda después.",
+      "noCopies": "No hay copias de este ítem en tus colecciones. Elegí la primera opción para crearlo.",
+      "pickCopy": "Ítem de tu colección",
+      "pickCopyPlaceholder": "Elegí una copia",
+      "confirmLink": "Vincular y marcar adquirido",
+      "confirmOnly": "Marcar como adquirido"
+    },
+    "reopen": {
+      "button": "Reabrir búsqueda",
+      "confirm": "¿Reabrir la búsqueda? Se quita la marca de adquirido; el ítem de tu colección, si existe, no se borra."
+    },
+    "detail": {
+      "actions": "Acciones de la búsqueda",
+      "editSearch": "Editar búsqueda",
+      "searchBlock": "Búsqueda"
+    },
+    "acquiredNotice": {
+      "linked": "Adquirido el {{date}}.",
+      "viewItem": "Ver el ítem en la colección",
+      "unlinked": "Marcado como adquirido el {{date}}, sin ítem en tu colección."
+    }
   },
   "errors": {
     "generic": "Algo salió mal",
@@ -1034,8 +1098,8 @@
     "pause": "Pausar",
     "resume": "Reanudar",
     "nominal": "Variación en su moneda:",
-    "needMoreReadings": "Hacen falta al menos 2 lecturas con cotización para comparar.",
-    "noReadings": "Sin lecturas con cotización todavía.",
+    "needMoreReadings": "Hacen falta al menos 2 lecturas para comparar.",
+    "noReadings": "Sin lecturas con precio todavía.",
     "chartTitle": "Precio en dólares (izquierda) y pesos (derecha)",
     "verdict": {
       "insufficient_data": "Pocos datos",
@@ -1072,7 +1136,8 @@
       "source": "Fuente",
       "currency": "Moneda",
       "previousPage": "Lectura de una página anterior",
-      "stock": "Stock"
+      "stock": "Stock",
+      "equivalent": "Equivalente"
     },
     "daily": {
       "title": "Precio diario",
@@ -1168,7 +1233,12 @@
         "manual": "manual",
         "structured": "datos de la página",
         "detected": "símbolo del texto",
-        "hint": "valor por defecto de la tienda"
+        "hint": "valor por defecto de la tienda",
+        "override": "fijada a mano",
+        "symbol": "símbolo del texto",
+        "jsonld": "datos de la página",
+        "setting": "ajuste del símbolo $",
+        "assumed": "asumida"
       },
       "history": {
         "title": "Historial de configuración",
@@ -1193,6 +1263,23 @@
         "cannot_inject": "No se pudo abrir el panel en esa pestaña (páginas chrome://, Chrome Web Store o sin permiso del sitio).",
         "bad_request": "La extensión rechazó el pedido. Revisá la URL."
       }
+    },
+    "reasons": {
+      "noCurrency": "No se puede comparar: el precio no tiene moneda definida. Elegí la moneda de este seguimiento.",
+      "noFxRate": "Sin cotización {{currency}}->USD: configurala en Ajustes -> Monedas. El precio en {{currency}} se muestra igual.",
+      "fewReadings": "Hacen falta al menos 2 lecturas para comparar (hay {{count}})."
+    },
+    "currency": {
+      "assumedChip": "Moneda asumida: {{currency}} (el símbolo $ es ambiguo)",
+      "undefinedChip": "Moneda sin definir",
+      "undefinedShort": "moneda sin definir",
+      "change": "Cambiar",
+      "define": "Definir",
+      "selectLabel": "Moneda de este seguimiento",
+      "saved": "Moneda fijada: se recalculan las lecturas existentes.",
+      "automatic": "Automática",
+      "nativeChart": "Precio en {{currency}} (sin cotización para convertir)",
+      "assumedTitle": "Moneda asumida"
     }
   },
   "catalogUx": {
@@ -2270,7 +2357,10 @@
     "providerOff": "Apagada (solo manual)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Opcional: consulta internet. Viene apagada.",
-    "offlineMode": "El servidor está en modo sin internet (OFFLINE_MODE): las fuentes online están bloqueadas."
+    "offlineMode": "El servidor está en modo sin internet (OFFLINE_MODE): las fuentes online están bloqueadas.",
+    "dollarCurrency": "Moneda que representa el símbolo $",
+    "dollarAuto": "Automática",
+    "dollarHint": "Se usa cuando un precio de tienda dice solo «$», que puede ser pesos, dólares u otra moneda. En automático se asume la moneda local de la app."
   },
   "roi": {
     "title": "Ganancias y pérdidas (ROI)",

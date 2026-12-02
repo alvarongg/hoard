@@ -27,6 +27,7 @@ from api.services.collection_item_service import CollectionItemService
 from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
 from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
+from api.services.wishlist_offers import decorate_best_offers
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
 from core.image_roles import count_unassigned
@@ -85,6 +86,7 @@ class WishlistService:
         result = await self._db.execute(query)
         items = list(result.scalars().all())
         await self.decorate_ownership(items)
+        await decorate_best_offers(self._db, items)
         return items
 
     async def ownership_for(self, collection_id: str, catalog_item_id: str) -> dict:
@@ -382,17 +384,38 @@ class WishlistService:
                 f"Wishlist item '{wishlist_item_id}' is already acquired"
             )
 
-        # Validate collection item exists
-        collection_item = await self._db.get(CollectionItem, data.acquired_collection_item_id)
-        if collection_item is None:
-            raise NotFoundError(
-                f"Collection item '{data.acquired_collection_item_id}' not found"
+        if data.acquired_collection_item_id is not None:
+            collection_item = await self._db.get(
+                CollectionItem, data.acquired_collection_item_id
             )
+            if collection_item is None:
+                raise NotFoundError(
+                    f"Collection item '{data.acquired_collection_item_id}' not found"
+                )
 
         item.is_acquired = True
         item.acquired_date = date.today()
         item.acquired_collection_item_id = data.acquired_collection_item_id
 
+        await self._db.commit()
+        await self._db.refresh(item)
+        await self._sync_global_price(item)
+        return item
+
+    async def reopen(self, wishlist_item_id: str) -> WishlistItem:
+        """Undo "acquired": the search is open again (the collection item is kept).
+
+        Raises:
+            NotFoundError: If the wishlist item does not exist.
+            ValidationError: If the item is not marked as acquired.
+        """
+        item = await self.get(wishlist_item_id)
+        if not item.is_acquired:
+            raise ValidationError("Wishlist item is not marked as acquired")
+        item.is_acquired = False
+        item.acquired_date = None
+        item.acquired_collection_item_id = None
+        item.is_active = True
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)

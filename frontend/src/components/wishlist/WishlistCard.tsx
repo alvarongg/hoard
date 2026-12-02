@@ -3,6 +3,7 @@ import { ItemCover } from "../ui/ItemCover";
 import { ItemOriginChips } from "../items/ItemOriginChips";
 import { Money } from "../ui/Money";
 import { Link } from "react-router-dom";
+import { navigateOnRowClick } from "../../lib/rowNavigation";
 import type { WishlistItem } from "../../types/wishlist";
 import { Badge } from "../ui/Badge";
 import { PriorityBadge } from "./PriorityBadge";
@@ -35,7 +36,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
   return (
     <article
       aria-labelledby={headingId}
-      className={`rounded-lg border p-4 shadow-sm ${
+      onClick={navigateOnRowClick(() => onView(item.id))}
+      className={`cursor-pointer rounded-lg border p-4 shadow-sm transition-shadow hover:shadow-md ${
         item.isAcquired
           ? "border-green-200 bg-green-50"
           : "border-gray-200 bg-white"
@@ -51,7 +53,12 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         <div className="flex-1">
           <div className="flex items-center gap-2">
             <h2 id={headingId} className="text-lg font-semibold text-gray-900">
-              {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
+              <Link
+                to={`/wishlist/${item.id}`}
+                className="rounded hover:underline focus:outline-none focus:ring-2 focus:ring-gray-500"
+              >
+                {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
+              </Link>
             </h2>
             {item.isAcquired && (
               <Badge label={t("wishlist.acquired")} tone="success" pop />
