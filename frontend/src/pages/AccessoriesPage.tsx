@@ -1,6 +1,6 @@
 import { useState } from "react";
+import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Button } from "../components/ui/Button";
@@ -40,7 +40,7 @@ export function AccessoriesPage() {
       )}
 
       <section aria-label={t("accessories.title")} className="mt-6">
-        {isLoading && <LoadingSpinner />}
+        {isLoading && <CardGridSkeleton />}
         {error && (
           <ErrorMessage
             message={t("errors.loadFailed")}
@@ -52,17 +52,25 @@ export function AccessoriesPage() {
         )}
         {!isLoading && !error && (data?.length ?? 0) > 0 && (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {data?.map((acc) => (
-              <AccessoryCard
-                key={acc.id}
-                accessory={acc}
-                onEdit={(a) => {
-                  setEditing(a);
-                  setShowForm(true);
-                }}
-                onDelete={(id) => remove.mutate(id)}
-              />
-            ))}
+            <CardGrid count={data?.length ?? 0}>
+              {data?.map((acc, index) => (
+                <CardItem
+                  key={acc.id}
+                  index={index}
+                  count={data.length}
+                  lift={false}
+                >
+                  <AccessoryCard
+                    accessory={acc}
+                    onEdit={(a) => {
+                      setEditing(a);
+                      setShowForm(true);
+                    }}
+                    onDelete={(id) => remove.mutate(id)}
+                  />
+                </CardItem>
+              ))}
+            </CardGrid>
           </div>
         )}
       </section>

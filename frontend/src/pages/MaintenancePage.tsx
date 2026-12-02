@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
@@ -6,7 +7,6 @@ import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { useMaintenancePlanner } from "../hooks/useMaintenancePlanner";
 import { monthGrid } from "../lib/dates";
 import type { MaintenanceRange, MaintenanceState } from "../types/maintenance";
@@ -77,7 +77,7 @@ export function MaintenancePage() {
           </div>
         )}
       </div>
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
       {view === "calendar" && !isLoading && (
         <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} />
@@ -85,10 +85,13 @@ export function MaintenancePage() {
       {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
       {view === "list" && entries.length > 0 && (
         <ul className="flex flex-col divide-y divide-gray-200">
-          {entries.map((entry) => (
-            <li
+          <RowList count={entries.length}>
+{entries.map((entry, index) => (
+            <RowItem
               key={entry.id}
-              className={`flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-red-50" : ""}`}
+              index={index}
+              count={entries.length}
+              className={`hoard-row flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-red-50" : ""}`}
             >
               <Link
                 className="font-medium text-blue-700 hover:underline"
@@ -115,8 +118,9 @@ export function MaintenancePage() {
                   {t("maintenance.markDone")}
                 </Button>
               )}
-            </li>
+            </RowItem>
           ))}
+</RowList>
         </ul>
       )}
     </div>

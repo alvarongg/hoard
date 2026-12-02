@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import type { LocationItem } from "../../types/location";
 
@@ -38,8 +39,9 @@ export function LocationItemsTable({
           </tr>
         </thead>
         <tbody>
-          {items.map((item) => (
-            <tr key={item.id} className="border-b border-border/50">
+          <RowList count={items.length}>
+{items.map((item, index) => (
+            <RowItem as="tr" key={item.id} index={index} count={items.length} className="hoard-row border-b border-border/50">
               <td className="py-2">
                 <input
                   type="checkbox"
@@ -58,8 +60,9 @@ export function LocationItemsTable({
               </td>
               <td>{item.condition ?? "—"}</td>
               <td className="text-content-muted">{item.locationPath ?? "—"}</td>
-            </tr>
+            </RowItem>
           ))}
+</RowList>
         </tbody>
       </table>
     </div>

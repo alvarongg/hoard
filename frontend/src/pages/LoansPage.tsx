@@ -1,11 +1,11 @@
 import { useState } from "react";
+import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { useLoans } from "../hooks/useLoans";
 import type { LoanEntry, LoanFilter } from "../types/loan";
 
@@ -44,7 +44,7 @@ export function LoansPage() {
           </Button>
         ))}
       </div>
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
       {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} />}
       {loans.length > 0 && (
@@ -62,8 +62,9 @@ export function LoansPage() {
               </tr>
             </thead>
             <tbody>
-              {loans.map((loan) => (
-                <tr key={loan.id} className={`border-b border-gray-200 ${loan.isOverdue ? "bg-red-50" : ""}`}>
+              <RowList count={loans.length}>
+{loans.map((loan, index) => (
+                <RowItem as="tr" key={loan.id} index={index} count={loans.length} className={`hoard-row border-b border-gray-200 ${loan.isOverdue ? "bg-red-50" : ""}`}>
                   <td className="p-2">
                     {loan.collectionId ? (
                       <Link
@@ -94,8 +95,9 @@ export function LoansPage() {
                       </Button>
                     )}
                   </td>
-                </tr>
+                </RowItem>
               ))}
+</RowList>
             </tbody>
           </table>
         </div>
