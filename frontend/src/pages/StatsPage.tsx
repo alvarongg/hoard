@@ -13,6 +13,7 @@ import {
   ValuationOverTimeChart,
   AcquisitionTimelineChart,
 } from "../components/charts/StatsCharts";
+import { decimalMetric, formatInteger, percentMetric } from "../lib/metricFormat";
 import {
   useDashboardStats,
   useCollectionStatsList,
@@ -49,17 +50,25 @@ export function StatsPage() {
             <MetricCard
               label={t("stats.totalItems")}
               value={String(dashboard.data.totalItems)}
+              numeric={{ value: dashboard.data.totalItems, format: formatInteger }}
             />
             <MetricCard
               label={t("stats.totalValue")}
               value={dashboard.data.currentValue}
+              numeric={decimalMetric(dashboard.data.currentValue)}
             />
             <MetricCard
               label={t("stats.totalInvested")}
               value={dashboard.data.totalInvested}
+              numeric={decimalMetric(dashboard.data.totalInvested)}
             />
             <MetricCard
               label={t("stats.roi")}
+              numeric={
+                dashboard.data.roiPercentage === null
+                  ? undefined
+                  : percentMetric(dashboard.data.roiPercentage)
+              }
               value={
                 dashboard.data.roiPercentage === null
                   ? t("stats.roiUnavailable")

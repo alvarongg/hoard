@@ -8,9 +8,7 @@ import {
   YAxis,
 } from "recharts";
 import type { ChartSeries } from "../../types/chart";
-import { useMotionAllowed } from "../../hooks/useMotionAllowed";
-
-const CHART_ANIMATION_MS = 500;
+import { useRechartsMotion } from "../motion/charts";
 
 interface RechartsBarsProps {
   series: ChartSeries[];
@@ -18,7 +16,7 @@ interface RechartsBarsProps {
 
 /** Bar chart renderer. Default export for React.lazy code-splitting. */
 export default function RechartsBars({ series }: RechartsBarsProps) {
-  const animate = useMotionAllowed();
+  const chartMotion = useRechartsMotion();
   const first = series[0];
   if (!first) return null;
   const data = first.points.map((p) => ({ label: p.label, value: p.value }));
@@ -29,12 +27,11 @@ export default function RechartsBars({ series }: RechartsBarsProps) {
         <CartesianGrid strokeDasharray="3 3" />
         <XAxis dataKey="label" />
         <YAxis />
-        <Tooltip />
+        <Tooltip isAnimationActive={chartMotion.isAnimationActive} animationDuration={150} />
         <Bar
           dataKey="value"
           fill="#2563eb"
-          isAnimationActive={animate}
-          animationDuration={CHART_ANIMATION_MS}
+          {...chartMotion}
         />
       </BarChart>
     </ResponsiveContainer>

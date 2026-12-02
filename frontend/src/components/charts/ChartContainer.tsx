@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
-import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { ChartReveal, ChartSkeleton } from "../motion/charts";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 import { ChartDataTable } from "./ChartDataTable";
@@ -47,7 +47,7 @@ export function ChartContainer({
         </span>
       </figcaption>
 
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <ChartSkeleton />}
       {error && (
         <ErrorMessage message={t("charts.loadError")} onRetry={onRetry} />
       )}
@@ -58,7 +58,9 @@ export function ChartContainer({
 
       {!isLoading && !error && !isEmpty && (
         <>
-          <div aria-hidden="true">{children}</div>
+          <div aria-hidden="true">
+            <ChartReveal>{children}</ChartReveal>
+          </div>
           <details className="mt-3">
             <summary className="cursor-pointer text-sm text-blue-600 hover:underline focus:outline-none focus:ring-2 focus:ring-blue-500">
               {t("charts.viewDataTable")}
