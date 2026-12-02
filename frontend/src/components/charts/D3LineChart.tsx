@@ -1,6 +1,7 @@
 import { useId, useMemo, useState } from "react";
 import { motion } from "framer-motion";
-import { DURATION, EASE_OUT } from "../../lib/motion";
+import { DURATION, SPRING } from "../../lib/motion";
+import { DrawLine } from "../motion/charts";
 import { useMotionAllowed } from "../../hooks/useMotionAllowed";
 import { useTranslation } from "react-i18next";
 import { extent, max, min } from "d3-array";
@@ -44,6 +45,8 @@ const POINT_R = 3;
 const ACTIVE_R = 6;
 const HIT_R = 10;
 const TOOLTIP_PCT_FLIP = 60;
+const DIMMED_OPACITY = 0.25;
+const ACTIVE_SCALE = ACTIVE_R / POINT_R;
 const fmtDate = timeFormat("%d/%m/%y");
 
 interface Hit {
@@ -66,6 +69,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
   const { t } = useTranslation();
   const titleId = useId();
   const [active, setActive] = useState<Hit | null>(null);
+  const [highlight, setHighlight] = useState<string | null>(null);
   const innerH = height - M_TOP - M_BOTTOM;
 
   const model = useMemo(() => {
@@ -219,6 +223,21 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 {k.label}
               </text>
             ))}
+            {activePoint && (
+              <motion.line
+                key="guide"
+                x1={x(activePoint.x)}
+                x2={x(activePoint.x)}
+                y1={0}
+                y2={innerH}
+                stroke="currentColor"
+                strokeOpacity={0.25}
+                strokeDasharray="3 3"
+                initial={allowMotion ? { opacity: 0 } : false}
+                animate={{ opacity: 1 }}
+                transition={{ duration: DURATION.fast }}
+              />
+            )}
             {series.map((s, seriesIndex) => {
               const y = yOf(s.axis);
               if (!y || s.points.length === 0) return null;
@@ -227,14 +246,14 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 .y((p) => y(p.y))(s.points);
               return (
                 <g key={s.key}>
-                  <motion.path
+                  <DrawLine
                     d={path ?? ""}
-                    fill="none"
                     stroke={s.color}
-                    strokeWidth={2}
-                    initial={allowMotion ? { pathLength: 0 } : false}
-                    animate={{ pathLength: 1 }}
-                    transition={{ duration: DURATION.slow, ease: EASE_OUT }}
+                    opacity={
+                      highlight === null || highlight === s.key
+                        ? 1
+                        : DIMMED_OPACITY
+                    }
                   />
                   {s.points.map((p, pointIndex) => {
                     const isActive =
@@ -248,13 +267,26 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                         }
                       >
                         {/* The wide transparent stroke is the hover target. */}
-                        <circle
+                        <motion.circle
                           cx={x(p.x)}
                           cy={y(p.y)}
-                          r={isActive ? ACTIVE_R : POINT_R}
+                          r={POINT_R}
                           fill={s.color}
                           stroke={isActive ? "currentColor" : "transparent"}
-                          strokeWidth={isActive ? 2 : HIT_R * 2}
+                          strokeWidth={isActive ? 1 : HIT_R * 2}
+                          style={{
+                            transformBox: "fill-box",
+                            transformOrigin: "center",
+                          }}
+                          initial={false}
+                          animate={{
+                            scale: isActive ? ACTIVE_SCALE : 1,
+                            opacity:
+                              highlight === null || highlight === s.key
+                                ? 1
+                                : DIMMED_OPACITY,
+                          }}
+                          transition={SPRING}
                         />
                       </g>
                     );
@@ -265,8 +297,12 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
           </g>
         </svg>
         {tooltipLines.length > 0 && (
-          <div
+          <motion.div
             role="tooltip"
+            key={`${active?.seriesIndex}-${active?.pointIndex}`}
+            initial={allowMotion ? { opacity: 0 } : false}
+            animate={{ opacity: 1 }}
+            transition={{ duration: DURATION.fast }}
             className="pointer-events-none absolute z-10 max-w-[60%] rounded-md border border-border bg-surface px-2 py-1 text-xs text-content shadow-md"
             style={{
               left: `${px}%`,
@@ -282,7 +318,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 {line}
               </div>
             ))}
-          </div>
+          </motion.div>
         )}
       </div>
       <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
@@ -291,7 +327,18 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
           aria-hidden="true"
         >
           {series.map((s) => (
-            <li key={s.key} className="flex items-center gap-1">
+            <li
+              key={s.key}
+              className="flex items-center gap-1 transition-opacity duration-150"
+              style={{
+                opacity:
+                  highlight === null || highlight === s.key
+                    ? 1
+                    : DIMMED_OPACITY + 0.35,
+              }}
+              onMouseEnter={() => setHighlight(s.key)}
+              onMouseLeave={() => setHighlight(null)}
+            >
               <span
                 className="inline-block h-2 w-4 rounded"
                 style={{ backgroundColor: s.color }}

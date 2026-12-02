@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { RowItem, RowList } from "../components/motion";
 import { usePending } from "../hooks/useCollectorWorkflow";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
@@ -35,9 +36,12 @@ export function PendingPage() {
           return (
             <Card key={type} title={t(`pending.entity.${type}`)}>
               <ul className="flex flex-col gap-3">
-                {group.map((p) => (
-                  <li
+                <RowList count={group.length}>
+{group.map((p, index) => (
+                  <RowItem
                     key={p.id}
+                    index={index}
+                    count={group.length}
                     className="flex flex-col gap-2 border-b border-gray-200 pb-2"
                   >
                     <span className="text-sm text-gray-600">
@@ -60,8 +64,9 @@ export function PendingPage() {
                         </Button>
                       ))}
                     </div>
-                  </li>
+                  </RowItem>
                 ))}
+</RowList>
               </ul>
             </Card>
           );

@@ -1,6 +1,6 @@
 import { useState } from "react";
+import { ListSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Button } from "../components/ui/Button";
 import { BackupList } from "../components/backups/BackupList";
@@ -42,7 +42,7 @@ export function BackupsPage() {
       )}
 
       <section aria-label={t("backups.title")} className="mt-6">
-        {backups.isLoading && <LoadingSpinner />}
+        {backups.isLoading && <ListSkeleton />}
         {backups.isError && (
           <ErrorMessage
             message={t("errors.loadFailed")}

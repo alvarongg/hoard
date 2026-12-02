@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   Bar,
   BarChart,
@@ -8,9 +9,9 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { useMotionAllowed } from "../../hooks/useMotionAllowed";
+import { useRechartsMotion } from "../motion/charts";
 
-const CHART_ANIMATION_MS = 500;
+const DIMMED_OPACITY = 0.3;
 
 export interface PnlBarDatum {
   label: string;
@@ -30,28 +31,36 @@ export default function RechartsPnl({
   realizedLabel,
   unrealizedLabel,
 }: RechartsPnlProps) {
-  const animate = useMotionAllowed();
+  const realizedMotion = useRechartsMotion(0);
+  const unrealizedMotion = useRechartsMotion(1);
+  const chartMotion = realizedMotion;
+  const [hovered, setHovered] = useState<string | null>(null);
+  const dim = (key: string): number =>
+    hovered === null || hovered === key ? 1 : DIMMED_OPACITY;
   return (
     <ResponsiveContainer width="100%" height={280}>
       <BarChart data={data}>
         <CartesianGrid strokeDasharray="3 3" />
         <XAxis dataKey="label" />
         <YAxis />
-        <Tooltip />
-        <Legend />
+        <Tooltip isAnimationActive={chartMotion.isAnimationActive} animationDuration={150} />
+        <Legend
+          onMouseEnter={(entry) => setHovered(String(entry.dataKey))}
+          onMouseLeave={() => setHovered(null)}
+        />
         <Bar
           dataKey="realized"
           name={realizedLabel}
           fill="#16a34a"
-          isAnimationActive={animate}
-          animationDuration={CHART_ANIMATION_MS}
+          fillOpacity={dim("realized")}
+          {...realizedMotion}
         />
         <Bar
           dataKey="unrealized"
           name={unrealizedLabel}
           fill="#2563eb"
-          isAnimationActive={animate}
-          animationDuration={CHART_ANIMATION_MS}
+          fillOpacity={dim("unrealized")}
+          {...unrealizedMotion}
         />
       </BarChart>
     </ResponsiveContainer>

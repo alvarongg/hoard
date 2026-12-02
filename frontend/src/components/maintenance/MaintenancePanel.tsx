@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from "react";
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { useMaintenance } from "../../hooks/useCollectorWorkflow";
 import { useCompleteMaintenance } from "../../hooks/useMaintenancePlanner";
@@ -65,8 +66,9 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
         <p className="text-sm text-gray-600">{t("maintenance.nonePending")}</p>
       ) : (
         <ul className="flex flex-col gap-2">
-          {pending.map((s) => (
-            <li key={s.id} className="flex flex-wrap items-center gap-3 text-sm">
+          <RowList count={pending.length}>
+{pending.map((s, index) => (
+            <RowItem key={s.id} index={index} count={pending.length} className="flex flex-wrap items-center gap-3 text-sm">
               <span className="font-medium">{s.maintenanceType}</span>
               <span>{s.dueDate}</span>
               {s.intervalDays ? <span>{t("maintenance.everyDays", { count: s.intervalDays })}</span> : null}
@@ -74,8 +76,9 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
               <Button type="button" variant="secondary" onClick={() => complete.mutate(s.id)}>
                 {t("maintenance.markDone")}
               </Button>
-            </li>
+            </RowItem>
           ))}
+</RowList>
         </ul>
       )}
       {done.length > 0 && (

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 import { Button } from "../ui/Button";
 import type { AuditEntry, AuditEntryStatus } from "../../types/location";
 
@@ -23,8 +24,9 @@ export function AuditEntryList({ entries, isOpen, onMark }: AuditEntryListProps)
               {t(`audit.status.${status}`)} ({rows.length})
             </h3>
             <ul className="flex flex-col divide-y divide-border rounded border border-border">
-              {rows.map((entry) => (
-                <li key={entry.id} className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-sm">
+              <RowList count={rows.length}>
+{rows.map((entry, index) => (
+                <RowItem key={entry.id} index={index} count={rows.length} className="hoard-row flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-sm">
                   <span>
                     {entry.title}
                     {status === "surplus" && (
@@ -55,8 +57,9 @@ export function AuditEntryList({ entries, isOpen, onMark }: AuditEntryListProps)
                       )}
                     </span>
                   )}
-                </li>
+                </RowItem>
               ))}
+</RowList>
             </ul>
           </section>
         );

@@ -4,6 +4,7 @@
  * Requirements: 6.7, 6.10
  */
 
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import type { CatalogSearchResultItem } from "../../types/search";
 import { ItemCover } from "../ui/ItemCover";
@@ -81,8 +82,9 @@ export function SearchResultList({
       aria-label={t("search.resultsLabel")}
       className="divide-y divide-gray-200 dark:divide-gray-700"
     >
-      {items.map((item) => (
-        <li key={item.id} role="presentation">
+      <RowList count={items.length}>
+{items.map((item, index) => (
+        <RowItem key={item.id} index={index} count={items.length} role="presentation">
           <button
             type="button"
             role="option"
@@ -106,8 +108,9 @@ export function SearchResultList({
               </span>
             </div>
           </button>
-        </li>
+        </RowItem>
       ))}
+</RowList>
     </ul>
   );
 }

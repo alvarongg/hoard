@@ -1,7 +1,7 @@
 import { useState } from "react";
+import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
 import { useSuppliers } from "../hooks/useSuppliers";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Modal } from "../components/ui/Modal";
@@ -138,7 +138,7 @@ export function SuppliersPage() {
         <h1 className="text-2xl font-bold text-gray-900">
           {t("suppliers.title")}
         </h1>
-        <LoadingSpinner />
+        <CardGridSkeleton />
       </main>
     );
   }
@@ -193,15 +193,23 @@ export function SuppliersPage() {
           />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {suppliers.map((supplier) => (
-              <SupplierCard
-                key={supplier.id}
-                supplier={supplier}
-                onEdit={handleEdit}
-                onDelete={handleDelete}
-                onToggleFavorite={handleToggleFavorite}
-              />
-            ))}
+            <CardGrid count={suppliers.length}>
+              {suppliers.map((supplier, index) => (
+                <CardItem
+                  key={supplier.id}
+                  index={index}
+                  count={suppliers.length}
+                  lift={false}
+                >
+                  <SupplierCard
+                    supplier={supplier}
+                    onEdit={handleEdit}
+                    onDelete={handleDelete}
+                    onToggleFavorite={handleToggleFavorite}
+                  />
+                </CardItem>
+              ))}
+            </CardGrid>
           </div>
         )}
       </div>

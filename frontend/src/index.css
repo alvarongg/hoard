@@ -95,6 +95,14 @@ html.dark {
     transform: translateX(100%);
   }
 }
+/* Row hover/focus highlight: background only, no layout shift. */
+.hoard-row {
+  transition: background-color 150ms ease-out;
+}
+.hoard-row:hover,
+.hoard-row:focus-within {
+  background-color: rgba(127, 127, 127, 0.08);
+}
 :root[data-reduce-motion] *,
 :root[data-reduce-motion] *::before,
 :root[data-reduce-motion] *::after {

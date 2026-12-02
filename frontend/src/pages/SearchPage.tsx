@@ -6,7 +6,7 @@
 
 import { useTranslation } from "react-i18next";
 import { LiveRegion } from "../components/ui/LiveRegion";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { ListSkeleton } from "../components/motion";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { SearchBar } from "../components/search/SearchBar";
 import { SearchFilters } from "../components/search/SearchFilters";
@@ -114,7 +114,7 @@ export function SearchPage() {
         </h2>
 
         {isLoading ? (
-          <LoadingSpinner />
+          <ListSkeleton rows={6} />
         ) : (
           <>
             <SearchResultList

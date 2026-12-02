@@ -1,4 +1,5 @@
 import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { D3LineChart, type ChartSeries } from "./D3LineChart";
@@ -61,5 +62,20 @@ describe("D3LineChart", () => {
       <D3LineChart series={[{ ...single[0]!, points: [] }]} title="t" />,
     );
     expect(container).toBeEmptyDOMElement();
+  });
+
+  it("shows a guide line and tooltip for the active point and dims other series on legend hover", async () => {
+    const { container } = render(<D3LineChart series={series} title="Precio" />);
+    expect(container.querySelectorAll("svg line[stroke-dasharray]")).toHaveLength(0);
+    await userEvent.click(screen.getByRole("button", { name: /next|siguiente|charts.nextPoint/i }));
+    expect(container.querySelectorAll("svg line[stroke-dasharray]")).toHaveLength(1);
+    expect(screen.getByRole("tooltip")).toBeInTheDocument();
+    const ars = screen.getByText("ARS", { selector: "li" });
+    const usd = screen.getByText("USD", { selector: "li" });
+    await userEvent.hover(ars);
+    expect(usd.style.opacity).not.toBe("1");
+    expect(ars.style.opacity).toBe("1");
+    await userEvent.unhover(ars);
+    expect(usd.style.opacity).toBe("1");
   });
 });

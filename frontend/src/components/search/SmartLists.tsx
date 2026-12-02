@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { useSmartLists } from "../../hooks/useSmartLists";
 import { filterToState, stateToFilter } from "../../lib/smartListFilter";
@@ -37,8 +38,9 @@ export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
         <p className="text-content-muted">{t("smartLists.empty")}</p>
       ) : (
         <ul className="space-y-1">
-          {items.map((list) => (
-            <li key={list.id} className="flex items-center gap-1">
+          <RowList count={items.length}>
+{items.map((list, index) => (
+            <RowItem key={list.id} index={index} count={items.length} className="flex items-center gap-1">
               <button
                 type="button"
                 className="min-w-0 flex-1 truncate rounded px-2 py-1 text-left hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -54,8 +56,9 @@ export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
               >
                 ×
               </button>
-            </li>
+            </RowItem>
           ))}
+</RowList>
         </ul>
       )}
       <form onSubmit={save} className="flex gap-1">

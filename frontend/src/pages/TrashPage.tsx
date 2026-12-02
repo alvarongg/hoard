@@ -1,8 +1,8 @@
 import { useState } from "react";
+import { ListSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
 import { Button } from "../components/ui/Button";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Select } from "../components/ui/Select";
 import { TrashList } from "../components/trash/TrashList";
 import { TrashRetention } from "../components/trash/TrashRetention";
@@ -59,7 +59,7 @@ export function TrashPage() {
       </div>
 
       <section aria-label={t("trash.title")} className="mt-4">
-        {trash.isLoading && <LoadingSpinner />}
+        {trash.isLoading && <ListSkeleton />}
         {trash.isError && <ErrorMessage message={t("errors.loadFailed")} onRetry={() => trash.refetch()} />}
         {trash.restore.isError && <ErrorMessage message={trash.restore.error.message} />}
         {!trash.isLoading && !trash.isError && (

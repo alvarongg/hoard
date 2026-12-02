@@ -5,6 +5,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Badge } from "../ui/shadcn/badge";
 import { VerdictBadge } from "../priceWatch/VerdictBadge";
 import { dashboardApi } from "../../services/dashboardApi";
+import { AnimatedStat } from "../motion";
 import { DashboardWidget, EmptyLine } from "./DashboardWidget";
 import { Sparkline } from "./Sparkline";
 import { ValueHistoryChart } from "./ValueHistoryChart";
@@ -51,8 +52,12 @@ export function SummaryWidget({ data, full }: WidgetProps & { data: DashboardSum
   return (
     <DashboardWidget widget="summary" title={t("dashboard.summary.title")} seeAllTo={to("summary", full)} className="lg:col-span-2">
       <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        <Stat label={t("dashboard.summary.items")}>{data.itemsOwned}</Stat>
-        <Stat label={t("dashboard.summary.collections")}>{data.collectionsCount}</Stat>
+        <Stat label={t("dashboard.summary.items")}>
+          <AnimatedStat text={String(data.itemsOwned)} value={data.itemsOwned} />
+        </Stat>
+        <Stat label={t("dashboard.summary.collections")}>
+          <AnimatedStat text={String(data.collectionsCount)} value={data.collectionsCount} />
+        </Stat>
         <Stat label={t("dashboard.summary.paid")}>
           {usd(data.paidUsd)}
           <span className="block text-xs font-normal text-content-muted">{ars(data.paidArs)}</span>

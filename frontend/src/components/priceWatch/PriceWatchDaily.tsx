@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 import { Badge } from "../ui/shadcn/badge";
 import { formatCurrency } from "../../lib/money";
 import { StockBadge } from "./StockBadge";
@@ -33,8 +34,9 @@ export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
             </tr>
           </thead>
           <tbody>
-            {rows.map((e) => (
-              <tr key={e.day}>
+            <RowList count={rows.length}>
+{rows.map((e, index) => (
+              <RowItem as="tr" key={e.day} index={index} count={rows.length} className="hoard-row">
                 <th scope="row" className="py-0.5 pr-3 text-left font-normal">
                   {e.day}
                 </th>
@@ -47,8 +49,9 @@ export function PriceWatchDaily({ entries }: { entries: PriceDailyEntry[] }) {
                     {t(`priceWatch.daily.statuses.${e.status}`)}
                   </Badge>
                 </td>
-              </tr>
+              </RowItem>
             ))}
+</RowList>
           </tbody>
         </table>
       </div>
