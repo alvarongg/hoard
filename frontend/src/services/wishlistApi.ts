@@ -63,6 +63,10 @@ export const wishlistApi = {
       body: JSON.stringify(toSnakeCase(data)),
     }),
 
+  /** Undo an acquisition: the search is open again (no collection item is deleted). */
+  reopen: (id: string): Promise<WishlistItem> =>
+    fetchApi<WishlistItem>(`/wishlist/${id}/reopen`, { method: "POST" }),
+
   ownership: (collectionId: string, catalogItemId: string): Promise<WishlistOwnership> =>
     fetchApi<WishlistOwnership>(
       `/wishlist/ownership?collection_id=${encodeURIComponent(collectionId)}&catalog_item_id=${encodeURIComponent(catalogItemId)}`,

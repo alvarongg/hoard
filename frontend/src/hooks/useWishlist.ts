@@ -76,5 +76,26 @@ export function useWishlistItem(id: string | undefined) {
     },
   });
 
-  return { ...query, acquire };
+  const refresh = () => {
+    queryClient.invalidateQueries({ queryKey: WISHLIST_KEY });
+    queryClient.invalidateQueries({ queryKey: ["collections"] });
+    queryClient.invalidateQueries({ queryKey: ["items"] });
+  };
+
+  const update = useMutation<WishlistItem, Error, { id: string; data: WishlistItemUpdate }>({
+    mutationFn: ({ id, data }) => wishlistApi.update(id, data),
+    onSuccess: refresh,
+  });
+
+  const acquireExisting = useMutation<WishlistItem, Error, { id: string; collectionItemId: string }>({
+    mutationFn: ({ id, collectionItemId }) => wishlistApi.acquireExisting(id, collectionItemId),
+    onSuccess: refresh,
+  });
+
+  const reopen = useMutation<WishlistItem, Error, string>({
+    mutationFn: (itemId) => wishlistApi.reopen(itemId),
+    onSuccess: refresh,
+  });
+
+  return { ...query, acquire, update, acquireExisting, reopen };
 }

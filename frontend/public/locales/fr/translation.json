@@ -380,7 +380,9 @@
       "status": "Statut",
       "active": "Actif",
       "inactive": "Inactif",
-      "collections": "Collections pour lesquelles je le cherche"
+      "collections": "Collections pour lesquelles je le cherche",
+      "tags": "Étiquettes",
+      "tagsHint": "Séparées par des virgules"
     },
     "filters": {
       "priority": "Priorité",
@@ -488,6 +490,44 @@
       "status": "Statut",
       "actions": "Actions",
       "active": "Actif"
+    },
+    "gotIt": {
+      "title": "Je l'ai obtenu",
+      "question": "Que voulez-vous faire de cette recherche ?",
+      "options": {
+        "add": {
+          "label": "L'ajouter maintenant à ma collection",
+          "help": "Crée l'objet dans la collection choisie (état, prix payé, date) et marque la recherche comme acquise."
+        },
+        "link": {
+          "label": "Déjà saisi : le lier à un objet existant",
+          "help": "Ne crée rien : utilise un exemplaire déjà présent dans votre collection (même catalogue) et marque la recherche comme acquise."
+        },
+        "only": {
+          "label": "Seulement marquer comme acquis (sans créer d'objet)",
+          "help": "Clôt la recherche, rien d'autre."
+        }
+      },
+      "onlyWarning": "Attention : l'objet n'apparaîtra pas dans votre collection. Vous pourrez rouvrir la recherche plus tard.",
+      "noCopies": "Aucun exemplaire de cet objet dans vos collections. Choisissez la première option pour le créer.",
+      "pickCopy": "Objet de votre collection",
+      "pickCopyPlaceholder": "Choisissez un exemplaire",
+      "confirmLink": "Lier et marquer acquis",
+      "confirmOnly": "Marquer comme acquis"
+    },
+    "reopen": {
+      "button": "Rouvrir la recherche",
+      "confirm": "Rouvrir la recherche ? La marque « acquis » est retirée ; l'objet de votre collection, s'il existe, n'est pas supprimé."
+    },
+    "detail": {
+      "actions": "Actions de la recherche",
+      "editSearch": "Modifier la recherche",
+      "searchBlock": "Recherche"
+    },
+    "acquiredNotice": {
+      "linked": "Acquis le {{date}}.",
+      "viewItem": "Voir l'objet dans la collection",
+      "unlinked": "Marqué comme acquis le {{date}}, sans objet dans votre collection."
     }
   },
   "errors": {

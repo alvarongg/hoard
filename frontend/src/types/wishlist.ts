@@ -125,7 +125,8 @@ export interface WishlistItemDetail extends WishlistItem {
 }
 
 export interface WishlistAcquire {
-  acquiredCollectionItemId: string;
+  /** Omit it to only mark the wish as acquired, without linking a collection item. */
+  acquiredCollectionItemId?: string;
 }
 
 export interface Sighting {

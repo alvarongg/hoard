@@ -380,7 +380,9 @@
       "status": "Status",
       "active": "Aktiv",
       "inactive": "Inaktiv",
-      "collections": "Sammlungen, für die ich es suche"
+      "collections": "Sammlungen, für die ich es suche",
+      "tags": "Tags",
+      "tagsHint": "Durch Kommas getrennt"
     },
     "filters": {
       "priority": "Priorität",
@@ -488,6 +490,44 @@
       "status": "Status",
       "actions": "Aktionen",
       "active": "Aktiv"
+    },
+    "gotIt": {
+      "title": "Habe ich bekommen",
+      "question": "Was möchtest du mit dieser Suche tun?",
+      "options": {
+        "add": {
+          "label": "Jetzt zu meiner Sammlung hinzufügen",
+          "help": "Legt den Eintrag in der gewählten Sammlung an (Zustand, Preis, Datum) und markiert die Suche als erworben."
+        },
+        "link": {
+          "label": "Schon erfasst: mit vorhandenem Eintrag verknüpfen",
+          "help": "Legt nichts Neues an: nutzt ein Exemplar, das schon in deiner Sammlung ist (gleicher Katalog), und markiert die Suche als erworben."
+        },
+        "only": {
+          "label": "Nur als erworben markieren (ohne Eintrag in meiner Sammlung)",
+          "help": "Schließt die Suche ab, sonst nichts."
+        }
+      },
+      "onlyWarning": "Achtung: Der Eintrag erscheint nicht in deiner Sammlung. Du kannst die Suche später wieder öffnen.",
+      "noCopies": "Es gibt keine Exemplare dieses Eintrags in deinen Sammlungen. Wähle die erste Option, um ihn anzulegen.",
+      "pickCopy": "Eintrag in deiner Sammlung",
+      "pickCopyPlaceholder": "Exemplar wählen",
+      "confirmLink": "Verknüpfen und als erworben markieren",
+      "confirmOnly": "Als erworben markieren"
+    },
+    "reopen": {
+      "button": "Suche wieder öffnen",
+      "confirm": "Suche wieder öffnen? Die Markierung «erworben» wird entfernt; ein Eintrag in deiner Sammlung wird nicht gelöscht."
+    },
+    "detail": {
+      "actions": "Aktionen zur Suche",
+      "editSearch": "Suche bearbeiten",
+      "searchBlock": "Suche"
+    },
+    "acquiredNotice": {
+      "linked": "Erworben am {{date}}.",
+      "viewItem": "Eintrag in der Sammlung ansehen",
+      "unlinked": "Am {{date}} als erworben markiert, ohne Eintrag in deiner Sammlung."
     }
   },
   "errors": {

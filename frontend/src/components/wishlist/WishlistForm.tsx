@@ -4,6 +4,12 @@ import type { WishlistItem, WishlistItemCreate, WishlistItemUpdate, Priority, Ur
 import { Input } from "../ui/Input";
 import { useCollections } from "../../hooks/useCollections";
 
+/** "a, b ,, c" -> ["a", "b", "c"]; no tags -> null. */
+function parseTags(raw: string): string[] | null {
+  const tags = raw.split(",").map((tag) => tag.trim()).filter(Boolean);
+  return tags.length > 0 ? tags : null;
+}
+
 interface WishlistFormProps {
   item?: WishlistItem | null;
   onSubmit: (data: WishlistItemCreate | WishlistItemUpdate) => void;
@@ -39,6 +45,7 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
     urgency: item?.urgency ?? "medium",
     notes: item?.notes ?? "",
     searchNotes: item?.searchNotes ?? "",
+    tags: (item?.tags ?? []).join(", "),
     isActive: item?.isActive?.toString() ?? "true",
   });
 
@@ -89,6 +96,7 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
       urgency: formData.urgency as Urgency,
       notes: formData.notes || null,
       searchNotes: formData.searchNotes || null,
+      tags: parseTags(formData.tags),
       isActive: formData.isActive === "true",
     };
     if (isEditing && collectionIds.length > 0) data.collectionIds = collectionIds;
@@ -289,6 +297,14 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
           className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
         />
       </div>
+
+      <Input
+        id="tags"
+        label={t("wishlist.form.tags")}
+        value={formData.tags}
+        onChange={(e) => handleChange("tags", e.target.value)}
+        placeholder={t("wishlist.form.tagsHint")}
+      />
 
       <div>
         <label htmlFor="isActive" className="block text-sm font-medium text-gray-700">

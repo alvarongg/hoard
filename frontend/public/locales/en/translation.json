@@ -380,7 +380,9 @@
       "status": "Status",
       "active": "Active",
       "inactive": "Inactive",
-      "collections": "Collections I am looking for it in"
+      "collections": "Collections I am looking for it in",
+      "tags": "Tags",
+      "tagsHint": "Comma separated"
     },
     "filters": {
       "priority": "Priority",
@@ -488,6 +490,44 @@
       "status": "Status",
       "actions": "Actions",
       "active": "Active"
+    },
+    "gotIt": {
+      "title": "I got it",
+      "question": "What do you want to do with this search?",
+      "options": {
+        "add": {
+          "label": "Add it to my collection now",
+          "help": "Creates the item in the collection you pick (condition, price paid, date) and marks the search as acquired."
+        },
+        "link": {
+          "label": "Already loaded: link it to an existing item",
+          "help": "Creates nothing new: uses a copy already in your collection (same catalog) and marks the search as acquired."
+        },
+        "only": {
+          "label": "Only mark as acquired (no item in my collection)",
+          "help": "Closes the search and nothing else."
+        }
+      },
+      "onlyWarning": "Note: the item will not appear in your collection. You can reopen the search later.",
+      "noCopies": "There are no copies of this item in your collections. Pick the first option to create it.",
+      "pickCopy": "Item in your collection",
+      "pickCopyPlaceholder": "Pick a copy",
+      "confirmLink": "Link and mark acquired",
+      "confirmOnly": "Mark as acquired"
+    },
+    "reopen": {
+      "button": "Reopen search",
+      "confirm": "Reopen the search? The acquired mark is removed; the item in your collection, if any, is not deleted."
+    },
+    "detail": {
+      "actions": "Search actions",
+      "editSearch": "Edit search",
+      "searchBlock": "Search"
+    },
+    "acquiredNotice": {
+      "linked": "Acquired on {{date}}.",
+      "viewItem": "View the item in the collection",
+      "unlinked": "Marked as acquired on {{date}}, with no item in your collection."
     }
   },
   "errors": {

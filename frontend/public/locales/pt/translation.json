@@ -380,7 +380,9 @@
       "status": "Status",
       "active": "Ativo",
       "inactive": "Inativo",
-      "collections": "Coleções em que o procuro"
+      "collections": "Coleções em que o procuro",
+      "tags": "Etiquetas",
+      "tagsHint": "Separadas por vírgulas"
     },
     "filters": {
       "priority": "Prioridade",
@@ -488,6 +490,44 @@
       "status": "Estado",
       "actions": "Ações",
       "active": "Ativo"
+    },
+    "gotIt": {
+      "title": "Já consegui",
+      "question": "O que quer fazer com esta busca?",
+      "options": {
+        "add": {
+          "label": "Adicionar à minha coleção agora",
+          "help": "Cria o item na coleção escolhida (condição, preço pago, data) e marca a busca como adquirida."
+        },
+        "link": {
+          "label": "Já está cadastrado: vincular a um item existente",
+          "help": "Não cria nada novo: usa uma cópia que já está na sua coleção (mesmo catálogo) e marca a busca como adquirida."
+        },
+        "only": {
+          "label": "Apenas marcar como adquirido (sem criar item na coleção)",
+          "help": "Encerra a busca e nada mais."
+        }
+      },
+      "onlyWarning": "Atenção: o item não aparecerá na sua coleção. Você pode reabrir a busca depois.",
+      "noCopies": "Não há cópias deste item nas suas coleções. Escolha a primeira opção para criá-lo.",
+      "pickCopy": "Item da sua coleção",
+      "pickCopyPlaceholder": "Escolha uma cópia",
+      "confirmLink": "Vincular e marcar adquirido",
+      "confirmOnly": "Marcar como adquirido"
+    },
+    "reopen": {
+      "button": "Reabrir busca",
+      "confirm": "Reabrir a busca? A marca de adquirido é removida; o item da coleção, se existir, não é apagado."
+    },
+    "detail": {
+      "actions": "Ações da busca",
+      "editSearch": "Editar busca",
+      "searchBlock": "Busca"
+    },
+    "acquiredNotice": {
+      "linked": "Adquirido em {{date}}.",
+      "viewItem": "Ver o item na coleção",
+      "unlinked": "Marcado como adquirido em {{date}}, sem item na sua coleção."
     }
   },
   "errors": {

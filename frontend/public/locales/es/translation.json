@@ -380,7 +380,9 @@
       "status": "Estado",
       "active": "Activo",
       "inactive": "Inactivo",
-      "collections": "Colecciones donde lo busco"
+      "collections": "Colecciones donde lo busco",
+      "tags": "Etiquetas",
+      "tagsHint": "Separadas por comas"
     },
     "filters": {
       "priority": "Prioridad",
@@ -488,6 +490,44 @@
       "status": "Estado",
       "actions": "Acciones",
       "active": "Activo"
+    },
+    "gotIt": {
+      "title": "Ya lo conseguí",
+      "question": "¿Qué querés hacer con esta búsqueda?",
+      "options": {
+        "add": {
+          "label": "Agregarlo a mi colección ahora",
+          "help": "Crea el ítem en la colección que elijas (condición, precio pagado, fecha) y marca la búsqueda como adquirida."
+        },
+        "link": {
+          "label": "Ya lo tengo cargado: vincular con un ítem existente",
+          "help": "No crea nada nuevo: usa una copia que ya está en tu colección (del mismo catálogo) y marca la búsqueda como adquirida."
+        },
+        "only": {
+          "label": "Sólo marcar como adquirido (sin crear ítem en mi colección)",
+          "help": "Cierra la búsqueda y nada más."
+        }
+      },
+      "onlyWarning": "Atención: el ítem no aparecerá en tu colección. Podés reabrir la búsqueda después.",
+      "noCopies": "No hay copias de este ítem en tus colecciones. Elegí la primera opción para crearlo.",
+      "pickCopy": "Ítem de tu colección",
+      "pickCopyPlaceholder": "Elegí una copia",
+      "confirmLink": "Vincular y marcar adquirido",
+      "confirmOnly": "Marcar como adquirido"
+    },
+    "reopen": {
+      "button": "Reabrir búsqueda",
+      "confirm": "¿Reabrir la búsqueda? Se quita la marca de adquirido; el ítem de tu colección, si existe, no se borra."
+    },
+    "detail": {
+      "actions": "Acciones de la búsqueda",
+      "editSearch": "Editar búsqueda",
+      "searchBlock": "Búsqueda"
+    },
+    "acquiredNotice": {
+      "linked": "Adquirido el {{date}}.",
+      "viewItem": "Ver el ítem en la colección",
+      "unlinked": "Marcado como adquirido el {{date}}, sin ítem en tu colección."
     }
   },
   "errors": {

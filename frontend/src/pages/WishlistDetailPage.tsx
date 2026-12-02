@@ -4,7 +4,6 @@ import { useTranslation } from "react-i18next";
 import { useWishlistItem } from "../hooks/useWishlist";
 import { useAcquireAndAdd } from "../hooks/useCollectorWorkflow";
 import { useSightings } from "../hooks/useSightings";
-import { AddToCollectionForm } from "../components/collector/AddToCollectionForm";
 import type { AddToCollectionResult } from "../components/collector/AddToCollectionForm";
 import { PriceAggregatesPanel } from "../components/wishlist/PriceAggregatesPanel";
 import { PriceWatchPanel } from "../components/priceWatch/PriceWatchPanel";
@@ -15,14 +14,21 @@ import { ItemOriginChips } from "../components/items/ItemOriginChips";
 import { SightingList } from "../components/wishlist/SightingList";
 import { SightingForm } from "../components/wishlist/SightingForm";
 import { WishlistCollectionChips } from "../components/wishlist/WishlistCollectionChips";
-import { AcquireDialog } from "../components/wishlist/AcquireDialog";
+import { GotItDialog } from "../components/wishlist/GotItDialog";
+import { WishlistForm } from "../components/wishlist/WishlistForm";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Modal } from "../components/ui/Modal";
 import { Badge } from "../components/ui/Badge";
 import { PriorityBadge } from "../components/wishlist/PriorityBadge";
 import { UrgencyBadge } from "../components/wishlist/UrgencyBadge";
-import type { SightingCreate, SightingUpdate, Sighting } from "../types/wishlist";
+import type {
+  Sighting,
+  SightingCreate,
+  SightingUpdate,
+  WishlistItemCreate,
+  WishlistItemUpdate,
+} from "../types/wishlist";
 
 /**
  * WishlistDetailPage - Page component for viewing a single wishlist item with sightings.
@@ -31,7 +37,8 @@ import type { SightingCreate, SightingUpdate, Sighting } from "../types/wishlist
  * - Price aggregates panel
  * - List of sightings sorted by date
  * - Create, edit, delete sightings
- * - Mark as acquired dialog
+ * - Edit the search (WishlistForm) without leaving the item
+ * - "Ya lo conseguí" dialog (add to collection / link existing / only mark) and reopen
  */
 export function WishlistDetailPage() {
   const { t } = useTranslation();
@@ -39,8 +46,9 @@ export function WishlistDetailPage() {
 
   const [isSightingFormOpen, setIsSightingFormOpen] = useState(false);
   const [editingSighting, setEditingSighting] = useState<Sighting | null>(null);
-  const [isAcquireDialogOpen, setIsAcquireDialogOpen] = useState(false);
   const [isGotItOpen, setIsGotItOpen] = useState(false);
+  const [isEditOpen, setIsEditOpen] = useState(false);
+  const [actionError, setActionError] = useState<string | null>(null);
   const acquireAndAdd = useAcquireAndAdd(id ?? "");
 
   const {
@@ -48,6 +56,9 @@ export function WishlistDetailPage() {
     isLoading: isItemLoading,
     error: itemError,
     acquire,
+    update,
+    acquireExisting,
+    reopen,
   } = useWishlistItem(id);
 
   const {
@@ -92,12 +103,13 @@ export function WishlistDetailPage() {
     setEditingSighting(null);
   };
 
-  const handleAcquire = async (collectionItemId: string) => {
-    await acquire.mutateAsync({
-      id: id!,
-      data: { acquiredCollectionItemId: collectionItemId },
-    });
-    setIsAcquireDialogOpen(false);
+  const closeGotIt = () => {
+    setIsGotItOpen(false);
+    setActionError(null);
+  };
+  const finishGotIt = {
+    onSuccess: closeGotIt,
+    onError: (error: Error) => setActionError(error.message),
   };
 
   const handleGotIt = (result: AddToCollectionResult) => {
@@ -107,8 +119,26 @@ export function WishlistDetailPage() {
         removeFromWishlist: result.removeFromWishlist,
         collectionId: result.collectionId,
       },
-      { onSuccess: () => setIsGotItOpen(false) },
+      finishGotIt,
     );
+  };
+
+  const handleLinkExisting = (collectionItemId: string) =>
+    acquireExisting.mutate({ id: id!, collectionItemId }, finishGotIt);
+
+  const handleMarkOnly = () => acquire.mutate({ id: id!, data: {} }, finishGotIt);
+
+  const handleReopen = () => {
+    if (window.confirm(t("wishlist.reopen.confirm"))) reopen.mutate(id!);
+  };
+
+  const handleEditSubmit = async (data: WishlistItemCreate | WishlistItemUpdate) => {
+    try {
+      await update.mutateAsync({ id: id!, data: data as WishlistItemUpdate });
+      setIsEditOpen(false);
+    } catch {
+      /* the error is shown in the dialog (update.error) */
+    }
   };
 
   const formatPrice = (price: number | null, currency: string) => {
@@ -167,25 +197,71 @@ export function WishlistDetailPage() {
             <WishlistCollectionChips collections={item.collections} />
           </div>
 
-          {!item.isAcquired && (
+          <div className="flex flex-wrap justify-end gap-2" role="group" aria-label={t("wishlist.detail.actions")}>
             <button
-              onClick={() => setIsAcquireDialogOpen(true)}
-              className="rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500"
+              type="button"
+              onClick={() => setIsEditOpen(true)}
+              className="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
-              {t("wishlist.acquire.button")}
+              {t("wishlist.detail.editSearch")}
             </button>
-          )}
-          {!item.isAcquired && (
-            <button
-              onClick={() => setIsGotItOpen(true)}
-              className="ml-2 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              {t("collector.wishlist.gotIt")}
-            </button>
-          )}
+            {!item.isAcquired && (
+              <button
+                type="button"
+                onClick={() => setIsGotItOpen(true)}
+                className="rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500"
+              >
+                {t("collector.wishlist.gotIt")}
+              </button>
+            )}
+            {item.isAcquired && (
+              <button
+                type="button"
+                onClick={handleReopen}
+                disabled={reopen.isPending}
+                className="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
+              >
+                {t("wishlist.reopen.button")}
+              </button>
+            )}
+          </div>
         </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {item.isAcquired && (
+          <p role="status" className="mt-4 rounded border border-green-200 bg-green-50 p-3 text-sm text-green-900">
+            {item.acquiredCollectionItemId ? (
+              <>
+                {t("wishlist.acquiredNotice.linked", { date: item.acquiredDate ?? "" })}{" "}
+                <Link
+                  className="font-medium underline"
+                  to={`/collections/${item.collectionId}/items/${item.acquiredCollectionItemId}`}
+                >
+                  {t("wishlist.acquiredNotice.viewItem")}
+                </Link>
+              </>
+            ) : (
+              t("wishlist.acquiredNotice.unlinked", { date: item.acquiredDate ?? "" })
+            )}
+          </p>
+        )}
+        {reopen.isError && (
+          <p role="alert" className="mt-2 text-sm text-danger">
+            {reopen.error.message}
+          </p>
+        )}
+
+        <div className="mt-6 flex items-center justify-between border-t border-gray-100 pt-4">
+          <h2 className="text-base font-semibold text-gray-900">{t("wishlist.detail.searchBlock")}</h2>
+          <button
+            type="button"
+            onClick={() => setIsEditOpen(true)}
+            className="rounded-md px-2 py-1 text-sm font-medium text-blue-600 hover:underline focus:outline-none focus:ring-2 focus:ring-blue-500"
+          >
+            {t("wishlist.detail.editSearch")}
+          </button>
+        </div>
+
+        <dl className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {item.maxPrice !== null && (
             <div>
               <dt className="text-sm font-medium text-gray-500">{t("wishlist.budget")}</dt>
@@ -208,20 +284,20 @@ export function WishlistDetailPage() {
               {item.mustBeComplete ? t("wishlist.mustBeComplete") : t("wishlist.anyCompleteness")}
             </dd>
           </div>
-        </div>
+        </dl>
 
         {item.notes && (
-          <div className="mt-4">
+          <dl className="mt-4">
             <dt className="text-sm font-medium text-gray-500">{t("wishlist.notes")}</dt>
             <dd className="mt-1 text-gray-900">{item.notes}</dd>
-          </div>
+          </dl>
         )}
 
         {item.searchNotes && (
-          <div className="mt-4">
+          <dl className="mt-4">
             <dt className="text-sm font-medium text-gray-500">{t("wishlist.searchNotes")}</dt>
             <dd className="mt-1 text-gray-900">{item.searchNotes}</dd>
-          </div>
+          </dl>
         )}
       </div>
 
@@ -266,28 +342,35 @@ export function WishlistDetailPage() {
         />
       </Modal>
 
-      <AcquireDialog
+      <GotItDialog
         item={item}
-        isOpen={isAcquireDialogOpen}
-        onClose={() => setIsAcquireDialogOpen(false)}
-        onConfirm={handleAcquire}
-        isLoading={acquire.isPending}
+        isOpen={isGotItOpen}
+        onClose={closeGotIt}
+        onAddNow={handleGotIt}
+        onLinkExisting={handleLinkExisting}
+        onMarkOnly={handleMarkOnly}
+        isLoading={acquireAndAdd.isPending || acquireExisting.isPending || acquire.isPending}
+        errorMessage={actionError}
       />
 
-      <Modal
-        isOpen={isGotItOpen}
-        onClose={() => setIsGotItOpen(false)}
-        title={t("collector.wishlist.gotIt")}
-      >
-        <AddToCollectionForm
-          catalogItemId={item.catalogItemId}
-          fixedCollectionId={(item.collections?.length ?? 0) > 1 ? undefined : item.collectionId}
-          allowedCollections={item.collections}
-          showWishlistToggle
-          isLoading={acquireAndAdd.isPending}
-          onSubmit={handleGotIt}
-          onCancel={() => setIsGotItOpen(false)}
-        />
+      <Modal isOpen={isEditOpen} onClose={() => setIsEditOpen(false)} title={t("wishlist.detail.editSearch")} wide>
+        {isEditOpen && (
+        <div className="space-y-4">
+          {update.isError && (
+            <p role="alert" className="text-sm text-danger">
+              {update.error.message}
+            </p>
+          )}
+          <WishlistForm
+            key={item.updatedAt}
+            item={item}
+            onSubmit={(data) => void handleEditSubmit(data)}
+            onCancel={() => setIsEditOpen(false)}
+            isLoading={update.isPending}
+          />
+          <PriceChartingUrlEditor kind="wishlist" targetId={item.id} />
+        </div>
+        )}
       </Modal>
     </div>
   );

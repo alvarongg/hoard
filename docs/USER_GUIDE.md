@@ -392,3 +392,48 @@ Límites: JPEG, PNG, WebP, GIF o BMP reales (se valida el contenido, no la exten
 En la app: en la ficha del ítem de catálogo aparece **Imágenes sin clasificar** con un contador. Un administrador elige la parte (frente/dorso de caja, cartucho, disco, manual, inserto, etc.), puede reordenar, eliminar o usar una como **portada**. Las imágenes sin clasificar nunca se usan de portada. La wishlist y los resultados del catálogo muestran un aviso cuando un ítem tiene imágenes pendientes.
 
 **Permisos de la extensión (reinstalar):** la v0.3.0 agrega el permiso `contextMenus` (menú clic derecho). Chrome puede pedir aceptar el cambio de permisos: recargá la extensión en `chrome://extensions`. La primera captura pide además el permiso opcional de sitios (`http(s)://*/*`) para leer imágenes de CDNs; sin él solo se usa la descarga desde la propia página, que falla con imágenes protegidas por CORS.
+
+## Moneda de un precio con el símbolo «$»
+
+Un precio que dice solo «$» es ambiguo (pesos argentinos, dólares, pesos mexicanos o chilenos…).
+HOARD decide la moneda en este orden y guarda cuál fue el criterio en cada lectura:
+
+1. La moneda fijada a mano en el seguimiento (`Cambiar` en el chip de moneda o `Editar`).
+2. Un código o símbolo inequívoco en el texto (`US$`, `USD`, `AR$`, `R$`, `€`…).
+3. La moneda declarada por la página (JSON-LD / meta, cuando la extensión la envía).
+4. La moneda por defecto de la tienda.
+5. El ajuste **Ajustes → Monedas → Moneda que representa el símbolo $**. En «Automática» se asume
+   la moneda local de la app (pesos argentinos si la moneda base es USD). Un precio con formato
+   estadounidense (`$59.99`) en una tienda que no es de Latinoamérica se asume en dólares.
+
+Cuando la moneda es una suposición, la tarjeta del seguimiento muestra el chip
+**«Moneda asumida: ARS (el símbolo $ es ambiguo) · Cambiar»**. Al elegir otra moneda se recalculan
+las lecturas ya guardadas (sin tocar el precio leído). Si no hay moneda, el precio se muestra igual,
+con la leyenda «moneda sin definir». Las conversiones a USD/ARS aparecen solo si hay cotización:
+si falta, la pantalla lo dice («Sin cotización ARS->USD: configurala en Ajustes → Monedas») y el
+gráfico dibuja el precio en su moneda original. Con `OFFLINE_MODE` no se consulta ninguna fuente
+online: usá cotizaciones manuales.
+
+Al actualizar HOARD, las lecturas antiguas sin moneda se completan en segundo plano (una sola vez,
+sin bloquear el arranque; el log muestra cuántas filas se actualizaron).
+
+## Lista de deseos: vista Lista y búsqueda
+
+Arriba a la derecha elegí **Tarjetas | Lista** (se recuerda en el navegador). La vista Lista es una
+tabla densa con portada, título, categoría › plataforma, colecciones destino, prioridad, urgencia,
+precio máximo, **mejor precio actual** (con stock, p. ej. «Última unidad (1)»), última lectura y
+estado. Los títulos de columna ordenan; el buscador filtra por título, notas, etiquetas y categoría,
+además de los filtros de colección, prioridad, urgencia y estado. Toda la fila (y toda la tarjeta)
+abre el ítem; los botones Editar/Eliminar y los enlaces internos no navegan.
+
+## Ítem de la lista de deseos: editar búsqueda y «Ya lo conseguí»
+
+- **Editar búsqueda** (arriba del detalle y junto al bloque «Búsqueda») abre el formulario con todos
+  los campos de la búsqueda (condición, completitud, precio máximo y moneda, variante, prioridad,
+  urgencia, notas, etiquetas, colecciones destino y URL de PriceCharting).
+- **Ya lo conseguí** es el único botón para cerrar la búsqueda. Pregunta qué hacer:
+  - *Agregarlo a mi colección ahora*: crea el ítem en la colección elegida (condición, precio pagado,
+    fecha) y marca la búsqueda como adquirida.
+  - *Ya lo tengo cargado: vincular con un ítem existente*: usa una copia que ya está en tu colección.
+  - *Sólo marcar como adquirido*: no crea nada en la colección (se avisa antes de confirmar).
+- **Reabrir búsqueda** deshace la adquisición (con confirmación); el ítem de la colección no se borra.
