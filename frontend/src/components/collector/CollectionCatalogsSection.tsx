@@ -81,8 +81,8 @@ export function CollectionCatalogsSection({
           onCancel={() => setShowQuickAdd(false)}
         />
       ) : (
-        <div className="flex items-end gap-2">
-          <div className="flex-1">
+        <div className="flex flex-wrap items-end gap-2">
+          <div className="min-w-0 flex-1 basis-full sm:basis-0">
             <Select
               label={t("collector.collectionCatalogs.associate")}
               value={selected}

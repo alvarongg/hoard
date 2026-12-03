@@ -60,17 +60,17 @@ export function SearchPage() {
 
   if (isError) {
     return (
-      <main>
+      <div>
         <ErrorMessage
           message={t("errors.searchFailed")}
           onRetry={() => refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">
         {t("search.title")}
       </h1>
@@ -165,6 +165,6 @@ export function SearchPage() {
 
       {/* Live region for announcements */}
       {announcement && <LiveRegion message={announcement} />}
-    </main>
+    </div>
   );
 }

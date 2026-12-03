@@ -36,33 +36,33 @@ export function CatalogDetailPage() {
 
   if (catalog.isLoading) {
     return (
-      <main>
+      <div>
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
 
   if (catalog.error) {
     return (
-      <main>
+      <div>
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => catalog.refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   if (!catalog.data) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.notFound")} />
-      </main>
+      </div>
     );
   }
 
   return (
-    <main>
+    <div>
       <Breadcrumb
         items={[
           { label: t("navigation.catalogs"), to: "/catalogs" },
@@ -130,6 +130,6 @@ export function CatalogDetailPage() {
         </section>
       </div>
 
-    </main>
+    </div>
   );
 }

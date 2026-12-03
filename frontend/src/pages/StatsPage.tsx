@@ -31,7 +31,7 @@ export function StatsPage() {
     dashboard.data?.totalCollections === 0;
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">
         {t("stats.title")}
       </h1>
@@ -135,6 +135,6 @@ export function StatsPage() {
       )}
       <RoiSection />
       <InsuranceReportPanel />
-    </main>
+    </div>
   );
 }

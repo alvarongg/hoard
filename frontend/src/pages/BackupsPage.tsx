@@ -22,7 +22,7 @@ export function BackupsPage() {
     createError?.message?.includes("503");
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold text-content">
           {t("backups.title")}
@@ -85,6 +85,6 @@ export function BackupsPage() {
           }
         }}
       />
-    </main>
+    </div>
   );
 }

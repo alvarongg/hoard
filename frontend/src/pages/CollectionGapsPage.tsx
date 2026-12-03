@@ -21,7 +21,7 @@ export function CollectionGapsPage() {
   const selected = chosen ?? catalogs.find((c) => c.missing > 0)?.catalogId ?? catalogs[0]?.catalogId ?? null;
 
   return (
-    <main>
+    <div>
       <Link to={`/collections/${id}`} className="text-sm text-accent-fg underline">
         ← {collection.data?.name ?? t("navigation.collections")}
       </Link>
@@ -63,6 +63,6 @@ export function CollectionGapsPage() {
           </div>
         </>
       )}
-    </main>
+    </div>
   );
 }

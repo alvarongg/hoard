@@ -42,7 +42,7 @@ export function ItemHeader({ item, message }: ItemHeaderProps) {
           {place && item.locationId && (
             <li className={FACT}>
               {t("locations.itemSection.title")}:{" "}
-              <Link className="text-accent hover:underline" to={`/locations/${item.locationId}`}>
+              <Link className="text-accent-fg hover:underline" to={`/locations/${item.locationId}`}>
                 {place.label}
               </Link>
             </li>

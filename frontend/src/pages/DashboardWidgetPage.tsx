@@ -83,13 +83,13 @@ export function DashboardWidgetPage() {
   const { widget } = useParams();
   if (!widget || !KEYS.includes(widget as WidgetKey)) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.notFound")} />
-      </main>
+      </div>
     );
   }
   return (
-    <main>
+    <div>
       <Link to="/" className="text-sm text-accent-fg underline">
         ← {t("navigation.home")}
       </Link>
@@ -97,6 +97,6 @@ export function DashboardWidgetPage() {
       <div className="mt-3">
         <Body widget={widget as WidgetKey} />
       </div>
-    </main>
+    </div>
   );
 }

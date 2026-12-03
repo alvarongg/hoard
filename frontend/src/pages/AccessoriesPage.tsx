@@ -27,7 +27,7 @@ export function AccessoriesPage() {
   };
 
   return (
-    <main className="w-full">
+    <div className="w-full">
       <h1 className="text-2xl font-bold text-content">{t("consumables.title")}</h1>
       <div role="tablist" aria-label={t("consumables.sections")} className="mt-4 flex gap-2 border-b border-border">
         {TABS.map((id, index) => (
@@ -57,6 +57,6 @@ export function AccessoriesPage() {
           {tab === "consumables" ? <ConsumablesTab /> : <ProtectionTab />}
         </div>
       </FadeIn>
-    </main>
+    </div>
   );
 }

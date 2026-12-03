@@ -25,33 +25,33 @@ export function CollectionDetailPage() {
 
   if (collection.isLoading) {
     return (
-      <main>
+      <div>
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
 
   if (collection.error) {
     return (
-      <main>
+      <div>
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => collection.refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   if (!collection.data) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.notFound")} />
-      </main>
+      </div>
     );
   }
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
         <div>
           <button
@@ -134,6 +134,6 @@ export function CollectionDetailPage() {
         isOpen={showAddItemModal}
         onClose={() => setShowAddItemModal(false)}
       />
-    </main>
+    </div>
   );
 }

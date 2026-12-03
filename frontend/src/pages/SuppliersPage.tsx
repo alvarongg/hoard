@@ -136,19 +136,19 @@ export function SuppliersPage() {
   // Loading state
   if (isLoading) {
     return (
-      <main>
+      <div>
         <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
         <CardGridSkeleton />
-      </main>
+      </div>
     );
   }
 
   // Error state
   if (error) {
     return (
-      <main>
+      <div>
         <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
@@ -156,14 +156,14 @@ export function SuppliersPage() {
           message={t("errors.loadFailed")}
           onRetry={() => refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   const isSubmitting = create.isPending || update.isPending;
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
@@ -264,6 +264,6 @@ export function SuppliersPage() {
           </div>
         </div>
       </Modal>
-    </main>
+    </div>
   );
 }
