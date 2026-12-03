@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { SPRING } from "../../lib/motion";
 
-const linkClass = ({ isActive }: { isActive: boolean }): string =>
+const barLinkClass = ({ isActive }: { isActive: boolean }): string =>
   `relative inline-block pb-1 text-sm transition-[color,transform] active:scale-95 ${isActive ? "font-semibold text-blue-600" : "text-gray-600 hover:text-gray-900"}`;
 
 /** Label + sliding underline shared across links via layoutId. */
@@ -23,12 +23,22 @@ function NavLabel({ isActive, children }: { isActive: boolean; children: React.R
   );
 }
 
-export function Navigation() {
+const sheetLinkClass = ({ isActive }: { isActive: boolean }): string =>
+  `relative flex min-h-11 items-center rounded px-3 text-base ${isActive ? "bg-surface-muted font-semibold text-accent" : "text-content"}`;
+
+interface NavigationProps {
+  /** `sheet`: vertical, large touch targets (phone "More" sheet). */
+  orientation?: "bar" | "sheet";
+}
+
+export function Navigation({ orientation = "bar" }: NavigationProps) {
   const { t } = useTranslation();
+  const sheet = orientation === "sheet";
+  const linkClass = sheet ? sheetLinkClass : barLinkClass;
 
   return (
     <nav aria-label={t("navigation.main")}>
-      <ul className="flex gap-4">
+      <ul className={sheet ? "grid grid-cols-2 gap-1" : "flex gap-4"}>
         <li>
           <NavLink to="/" end className={linkClass}>
             {({ isActive }) => <NavLabel isActive={isActive}>{t("navigation.home")}</NavLabel>}
