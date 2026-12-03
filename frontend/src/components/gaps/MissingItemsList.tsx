@@ -85,7 +85,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                   key={item.id}
                   index={index}
                   count={missing.data.items.length}
-                  className="flex gap-3 rounded-lg border border-border bg-surface p-3"
+                  className="flex h-full gap-3 rounded-lg border border-border bg-surface p-3"
                 >
                   <ItemCover
                     src={item.coverUrl}

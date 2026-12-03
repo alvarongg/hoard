@@ -141,3 +141,35 @@ describe("CollectionCard", () => {
     expect(results).toHaveNoViolations();
   });
 });
+
+describe("CollectionCard layout", () => {
+  function renderCard(description: string | null) {
+    return render(
+      <MemoryRouter>
+        <CollectionCard
+          collection={{ ...mockCollection, description, itemCount: 4, wishlistCount: 2 }}
+          onEdit={vi.fn()}
+          onDelete={vi.fn()}
+        />
+      </MemoryRouter>,
+    );
+  }
+
+  it("is a full-height flex column with the actions pinned to the bottom", () => {
+    renderCard(null);
+    const card = screen.getByRole("article");
+    expect(card).toHaveClass("h-full", "flex", "flex-col");
+    expect(screen.getByRole("button", { name: /^Edit/ }).parentElement).toHaveClass("mt-auto");
+  });
+
+  it("reserves the description space so cards without one keep the same height", () => {
+    const { container } = renderCard(null);
+    expect(container.querySelector("p.line-clamp-2")).toHaveClass("min-h-[2.5rem]");
+  });
+
+  it("shows the item and wishlist counters", () => {
+    renderCard("x");
+    expect(screen.getByRole("link", { name: "collections.counts.items" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "collections.counts.wishlist" })).toBeInTheDocument();
+  });
+});

@@ -142,7 +142,14 @@
     "manageSubCategoriesTitle": "Subcategorías y catálogos: {{name}}",
     "announceSubCategoriesSaved": "Subcategorías guardadas. Catálogos asignados: {{catalogs}}. Ítems conservados fuera de las subcategorías: {{items}}.",
     "announceSubCategoriesError": "No se pudieron guardar las subcategorías",
-    "subCategoriesSavedSummary": "Guardado. Catálogos asignados automáticamente: {{catalogs}}. Ítems que siguen en la colección aunque su subcategoría se quitó: {{items}}."
+    "subCategoriesSavedSummary": "Guardado. Catálogos asignados automáticamente: {{catalogs}}. Ítems que siguen en la colección aunque su subcategoría se quitó: {{items}}.",
+    "counts": {
+      "label": "Totales de la colección",
+      "items_one": "{{count}} ítem en la colección",
+      "items_other": "{{count}} ítems en la colección",
+      "wishlist_one": "{{count}} ítem en la wishlist",
+      "wishlist_other": "{{count}} ítems en la wishlist"
+    }
   },
   "catalogs": {
     "title": "Catálogos",
