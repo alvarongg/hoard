@@ -10,6 +10,7 @@ import { PriorityBadge } from "./PriorityBadge";
 import { UrgencyBadge } from "./UrgencyBadge";
 import { OwnershipNotice } from "./OwnershipNotice";
 import { WishlistCollectionChips } from "./WishlistCollectionChips";
+import { LowestSightingSummary } from "./LowestSightingSummary";
 
 interface WishlistCardProps {
   item: WishlistItem;
@@ -85,6 +86,10 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
       <WishlistCollectionChips collections={item.collections} />
 
       <OwnershipNotice item={item} onAddCopy={onAddOwnedCopy} busy={busy} />
+
+      <div className="mt-3">
+        <LowestSightingSummary item={item} />
+      </div>
 
       <div className="mt-3 space-y-1 text-sm text-gray-600">
         {item.maxPrice !== null && (
