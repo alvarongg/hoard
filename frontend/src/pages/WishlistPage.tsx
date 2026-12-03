@@ -1,3 +1,4 @@
+import { useCanWrite } from "../hooks/useCanWrite";
 import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
@@ -41,6 +42,7 @@ const LIST_LIMIT = 500;
  */
 export function WishlistPage() {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const announce = useAnnouncement();
   const navigate = useNavigate();
 
@@ -161,12 +163,14 @@ export function WishlistPage() {
         </h1>
         <div className="flex flex-wrap items-center gap-3">
           <WishlistViewToggle mode={viewMode} onChange={setViewMode} />
+        {canWrite && (
         <button
           onClick={handleCreate}
           className="min-h-11 rounded-md bg-accent px-4 py-2 text-base font-medium text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent sm:text-sm"
         >
           {t("wishlist.create")}
         </button>
+        )}
         </div>
       </header>
 

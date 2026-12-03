@@ -5,7 +5,7 @@ from __future__ import annotations
 from fastapi import APIRouter, Depends, Query, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from api.auth import get_current_user
+from api.auth import VIEWER_ROLE, get_current_user
 from api.models.user import User
 from api.schemas.price_watch import (
     CompareSettings,
@@ -160,8 +160,11 @@ async def wishlist_candidates(
 
 
 @ext_router.get("/watches", response_model=list[WatchResponse])
-async def extension_watches(svc: PriceWatchService = Depends(get_service)) -> list[dict]:
-    await svc.touch_extension()
+async def extension_watches(
+    svc: PriceWatchService = Depends(get_service), user: User = Depends(get_current_user)
+) -> list[dict]:
+    if user.role != VIEWER_ROLE:  # read-only accounts never write the 'last seen' heartbeat
+        await svc.touch_extension()
     watches = await svc.list(only_enabled=True)
     if is_offline():  # global price lookups (PriceCharting) need the internet
         watches = [w for w in watches if w.source != "pricecharting"]

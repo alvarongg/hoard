@@ -1,3 +1,4 @@
+import { useCanWrite } from "../hooks/useCanWrite";
 import { useState } from "react";
 import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
@@ -26,6 +27,7 @@ import type { Supplier, SupplierCreate, SupplierUpdate } from "../types/supplier
  */
 export function SuppliersPage() {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const announce = useAnnouncement();
 
   // Filter state
@@ -166,9 +168,11 @@ export function SuppliersPage() {
         <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
-        <Button onClick={handleCreate}>
-          {t("suppliers.create")}
-        </Button>
+        {canWrite && (
+          <Button onClick={handleCreate}>
+            {t("suppliers.create")}
+          </Button>
+        )}
       </div>
 
       {suppliers && suppliers.length > 0 && (
@@ -189,7 +193,7 @@ export function SuppliersPage() {
         {!suppliers || suppliers.length === 0 ? (
           <EmptyState
             title={t("suppliers.empty")}
-            action={<Button onClick={handleCreate}>{t("suppliers.create")}</Button>}
+            action={canWrite ? <Button onClick={handleCreate}>{t("suppliers.create")}</Button> : undefined}
           />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

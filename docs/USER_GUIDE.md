@@ -26,6 +26,7 @@ Menú principal (barra de navegación): **Inicio · Colecciones · Catálogos ·
 - Después de 5 intentos fallidos en 15 minutos (misma IP y usuario) el ingreso se bloquea temporalmente ("Demasiados intentos").
 - El primer administrador se crea al arrancar por primera vez (ver [`ADMIN.md`](ADMIN.md#primer-administrador)). Si su contraseña fue generada, la app obliga a cambiarla en el primer ingreso.
 - Roles: **Administrador** (todo, incluida la edición de catálogos, la gestión de usuarios, la cotización y el espejo de fotos) y **Usuario** (usa colecciones, wishlist, dashboard y la extensión).
+- **Solo lectura** (`viewer`): puede navegar toda la aplicación pero no modificar nada. El servidor responde 403 («Read-only account») a cualquier POST/PUT/PATCH/DELETE salvo cambiar su propia contraseña; no puede crear tokens, disparar sincronizaciones, subir archivos ni ver Usuarios ni Respaldos. La interfaz muestra un aviso «modo solo lectura» y oculta los botones de crear de Colecciones, Wishlist y Proveedores (el resto de las acciones de escritura se rechazan desde el servidor). El administrador asigna este rol al crear o editar un usuario.
 - Los usuarios los crea un administrador en **Configuración → Usuarios** con una contraseña temporal (mínimo 8 caracteres); el usuario debe cambiarla al ingresar. Desde la misma tabla el admin cambia el rol, activa/desactiva, restablece la clave o elimina.
 
 ## Configuración
@@ -485,6 +486,15 @@ La vista `/accessories` (menú *Stock*) ahora controla el **stock de consumibles
 - **Calendario de mantenimiento**: los vencimientos aparecen como eventos de borde punteado, con ícono (⏳ / ⌛) y texto «Vence: ...» / «Vencido: ...», distintos de las tareas, y enlazan al consumible. Una tarea cuyo material estará vencido para su fecha lo marca con **material vencido**.
 - **Limitación**: un consumible tiene **una sola fecha de vencimiento**; no hay lotes. Si comprás unidades con fechas distintas, la fecha refleja la que cargaste en la última entrada (cargá la más cercana si querés el aviso más conservador) o creá un consumible por lote.
 - Migración: `026_consumables_v2` (`consumes_on_use`, `expires_on`, `expiry_warn_days`); producción la aplica con `ensure_schema`.
+
+
+## QA automatizado con el usuario de solo lectura
+
+- Crear el usuario `qa-viewer` (idempotente; la contraseña va solo a un archivo 600 del host, nunca a logs ni pantalla):
+  `umask 077; docker exec -i hoard_backend python - < scripts/create_viewer_user.py > /mnt/user/appdata/hoard-qa/viewer.cred`.
+  Borrarlo: `docker exec -i hoard_backend python - --delete < scripts/create_viewer_user.py`. Requiere el código con el rol `viewer` desplegado.
+- Recorrido: `frontend/scripts/qa-crawl.mjs` (parámetros `BASE_URL`, `QA_USER`, `QA_PASS` o `QA_CRED_FILE`, `QA_SESSION_COOKIE`, `THEME`, `VIEWPORT`, `ROUTES`, `OUT_DIR`; ver el encabezado del archivo). Revisa en claro/oscuro y 1920x1080, 1280x800 y 390x844: errores de consola, requests 4xx/5xx, desbordes, objetivos táctiles <44 px, axe, selects con texto bajo la flecha, imágenes rotas y texto cortado. Escribe `report.md`, `report.json` y capturas en `/mnt/user/appdata/hoard-qa/<fecha>/`.
+- `scripts/qa_stack_up.sh up|down` levanta una copia descartable (Postgres con un `pg_dump` de la base real, backend con el código de la rama y el frontend compilado) en la red Docker `hoardqa`, sin tocar producción.
 ## Wishlist en el celular (en la tienda)
 
 - **¿Ya lo tengo?**: arriba de la Wishlist hay un buscador grande (título, plataforma o región). Busca a la vez en tu wishlist y en tus colecciones y responde con un veredicto grande: *Ya lo tienes* (con colección y estado), *Lo estás buscando* (con el menor precio avistado) o *No está en tus listas*. Si no se pueden revisar tus colecciones (por ejemplo sin conexión) el veredicto es *No se pudieron revisar tus colecciones*: en ese caso no te fíes de «no está». El botón **Escanear** abre el escáner de códigos de barras.

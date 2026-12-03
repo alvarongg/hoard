@@ -1195,7 +1195,8 @@
     "role": "Rôle",
     "roles": {
       "admin": "Administrateur",
-      "user": "Utilisateur"
+      "user": "Utilisateur",
+      "viewer": "Lecture seule"
     },
     "active": "Actif",
     "lastLogin": "Dernière connexion",
@@ -2780,6 +2781,9 @@
     "subOnly": "La sous-catégorie « {{subs}} » a été assignée à la collection « {{collection}} ».",
     "view": "Voir la collection",
     "dismiss": "Fermer"
+  },
+  "readOnly": {
+    "banner": "Mode lecture seule : vous pouvez tout consulter, mais pas modifier les données."
   },
   "storeCheck": {
     "title": "Est-ce que je l'ai déjà ?",

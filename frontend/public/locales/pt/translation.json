@@ -1195,7 +1195,8 @@
     "role": "Papel",
     "roles": {
       "admin": "Administrador",
-      "user": "Usuário"
+      "user": "Usuário",
+      "viewer": "Somente leitura"
     },
     "active": "Ativo",
     "lastLogin": "Último acesso",
@@ -2780,6 +2781,9 @@
     "subOnly": "A subcategoria «{{subs}}» foi atribuída à coleção «{{collection}}».",
     "view": "Ver coleção",
     "dismiss": "Fechar"
+  },
+  "readOnly": {
+    "banner": "Modo somente leitura: você pode navegar por tudo, mas não alterar dados."
   },
   "storeCheck": {
     "title": "Eu já tenho?",

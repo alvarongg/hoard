@@ -11,7 +11,7 @@ from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
 
 
 class User(Base, UUIDMixin, TimestampMixin):
-    """Application user. Roles: ``admin`` or ``user``."""
+    """Application user. Roles: ``admin``, ``user`` or read-only ``viewer``."""
 
     __tablename__ = "users"
 

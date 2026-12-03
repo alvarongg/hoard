@@ -23,6 +23,27 @@ from core.security import (
 EXTENSION_ALLOWED_PREFIXES = ("/api/extension/", "/api/auth/me")
 
 
+# Roles ("admin", "user", "viewer"). A viewer may only issue safe (read) methods.
+VIEWER_ROLE = "viewer"
+SAFE_METHODS = frozenset({"GET", "HEAD", "OPTIONS"})
+# Explicit, short allow-list of non-read endpoints a viewer may still call.
+VIEWER_WRITE_ALLOWLIST: frozenset[tuple[str, str]] = frozenset(
+    {("POST", "/api/auth/change-password")}
+)
+
+
+def _enforce_read_only(user: User, request: Request) -> None:
+    """Reject any non-safe request from a ``viewer`` outside the allow-list."""
+    if user.role != VIEWER_ROLE or request.method in SAFE_METHODS:
+        return
+    if (request.method, request.url.path.rstrip("/")) in VIEWER_WRITE_ALLOWLIST:
+        return
+    raise HTTPException(
+        status_code=status.HTTP_403_FORBIDDEN,
+        detail="Read-only account: this action is not allowed",
+    )
+
+
 def _unauthorized() -> HTTPException:
     return HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
@@ -70,6 +91,7 @@ async def get_current_user(
 
     if user is None or not user.is_active:
         raise _unauthorized()
+    _enforce_read_only(user, request)
     set_actor(Actor(user_id=user.id, username=user.username))
     return user
 
