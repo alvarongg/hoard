@@ -16,6 +16,20 @@ export const CARD_GRID = `${GRID_BASE} sm:grid-cols-2 lg:grid-cols-3 2xl:grid-co
 /** Denser item cards with a cover (own items and wishlist entries). */
 export const ITEM_CARD_GRID = `${GRID_BASE} sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5`;
 
+/**
+ * Horizontal cards (cover left, body right): own item hits and wishlist
+ * entries of a collection. Auto-fill with one min width keeps both grids on
+ * the same column width even when one sits beside a filter sidebar.
+ */
+export const HORIZONTAL_CARD_GRID =
+  "grid grid-flow-row items-stretch gap-4 grid-cols-[repeat(auto-fill,minmax(min(100%,22rem),1fr))]";
+
+/** Surface of a horizontal card (own and wishlist share size and padding). */
+export const HORIZONTAL_CARD =
+  "relative flex h-full min-w-0 gap-3 rounded-lg border p-3";
+export const HORIZONTAL_CARD_OWNED = `${HORIZONTAL_CARD} border-border bg-surface`;
+export const HORIZONTAL_CARD_WISHLIST = `${HORIZONTAL_CARD} border-gray-300 bg-gray-200 text-gray-800`;
+
 /** Photo-only result grids (catalog search). */
 export const PHOTO_GRID =
   "grid grid-flow-row items-stretch gap-3 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-8";

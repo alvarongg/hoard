@@ -35,7 +35,7 @@ import { HitCopies } from "./HitCopies";
 import { groupHits } from "../../lib/groupHits";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
-import { ITEM_CARD_GRID } from "../../lib/layout";
+import { HORIZONTAL_CARD_GRID, HORIZONTAL_CARD_OWNED } from "../../lib/layout";
 
 interface Props {
   /** Scope the search to one collection (embedded in its page; state stays local). */
@@ -339,7 +339,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             data-testid="search-results"
             className={
               state.view === "grid"
-                ? `mt-3 ${ITEM_CARD_GRID}`
+                ? `mt-3 ${HORIZONTAL_CARD_GRID}`
                 : "mt-3 divide-y divide-border rounded-lg border border-border"
             }
           >
@@ -417,7 +417,7 @@ function HitCard({
   const itemPath = `/collections/${hit.collectionId}/items/${hit.id}`;
   const rowClass =
     layout === "grid"
-      ? "flex h-full gap-3 rounded-lg border border-border bg-surface p-3"
+      ? HORIZONTAL_CARD_OWNED
       : "flex gap-3 p-3";
   return (
     <RowItem className={rowClass} index={index} count={count}>
@@ -427,7 +427,7 @@ function HitCard({
         title={hit.title}
         size="md"
       />
-      <div className="min-w-0 flex-1 space-y-1">
+      <div className="flex min-w-0 flex-1 flex-col space-y-1">
         <h3 className="truncate font-semibold">
           <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
             <Highlighted text={hit.title} ranges={hit.highlight?.title} />

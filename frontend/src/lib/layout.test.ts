@@ -35,3 +35,20 @@ describe("layout tokens", () => {
     expect(heights.every(Boolean)).toBe(true);
   });
 });
+
+import { HORIZONTAL_CARD_GRID, HORIZONTAL_CARD_OWNED, HORIZONTAL_CARD_WISHLIST } from "./layout";
+
+describe("horizontal cards", () => {
+  it("own and wishlist cards share size and padding classes", () => {
+    const shared = ["h-full", "gap-3", "p-3", "rounded-lg", "flex"];
+    for (const token of shared) {
+      expect(HORIZONTAL_CARD_OWNED.split(" ")).toContain(token);
+      expect(HORIZONTAL_CARD_WISHLIST.split(" ")).toContain(token);
+    }
+  });
+
+  it("uses one auto-fill column width for both grids", () => {
+    expect(HORIZONTAL_CARD_GRID).toContain("auto-fill");
+    expect(HORIZONTAL_CARD_GRID).toContain("items-stretch");
+  });
+});
