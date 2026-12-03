@@ -439,3 +439,17 @@ abre el ítem; los botones Editar/Eliminar y los enlaces internos no navegan.
   - *Ya lo tengo cargado: vincular con un ítem existente*: usa una copia que ya está en tu colección.
   - *Sólo marcar como adquirido*: no crea nada en la colección (se avisa antes de confirmar).
 - **Reabrir búsqueda** deshace la adquisición (con confirmación); el ítem de la colección no se borra.
+
+## Stock de consumibles y materiales de mantenimiento (menú «Stock»)
+
+La vista `/accessories` (menú *Stock*) ahora controla el **stock de consumibles**: pilas, baterías, líquidos de limpieza, herramientas, paños, etc. Tiene dos solapas:
+
+- **Consumibles** (la que abre por defecto) y **Protección (fundas, estuches)**. Los *accesorios* que existían antes (fundas, estuches y similares que se asignan a ítems, con cantidad en uso) **no se tocaron ni se migraron**: siguen intactos con todos sus datos en la segunda solapa. Son otra cosa (se asignan a ítems), por eso no se convirtieron en consumibles.
+- **Alta, edición y baja** de consumibles: nombre, categoría (pilas, baterías recargables, limpieza, herramientas, paños, otros; es texto libre, podés escribir una propia), unidad (u, ml, l...), cantidad inicial, **stock mínimo**, ubicación opcional (del árbol de *Ubicaciones*), notas y foto opcional. Borrar es un borrado lógico: desaparece del stock pero las tareas de mantenimiento que lo usan conservan su nombre.
+- **Movimientos**: *Mover stock* registra una **entrada**, una **salida** o un **ajuste** (en el ajuste se indica el nuevo nivel real) con motivo y fecha. *Historial* muestra todos los movimientos con su saldo. Una salida no puede superar el stock.
+- **Bajo stock**: con stock mínimo mayor que cero, el consumible queda en *Stock bajo* cuando la cantidad llega a ese mínimo y en *Sin stock* si llega a cero (con texto e ícono, no solo color). El resumen superior cuenta y lista los bajos, y la **campana** del encabezado los avisa (`consumable_low` / `consumable_out`).
+- Filtros por texto, categoría y «solo stock bajo», y vista **tarjetas** (todas de la misma altura) o **lista**.
+
+**Materiales en un mantenimiento**: al programar una tarea (panel *Mantenimiento* de cada ejemplar) se pueden agregar consumibles con la cantidad necesaria de cada uno. La tarea los muestra en el panel, en el planificador y en el calendario (con aviso ⚠ si el stock actual **no alcanza**; el cálculo es por tarea, no suma las demás tareas pendientes). Al marcar la tarea como hecha, si tiene materiales, se pregunta si **descontarlos del stock**: confirmar crea movimientos de *salida* vinculados a la tarea, una sola vez (no se vuelve a descontar). Nunca deja el stock en negativo: lo que falta se informa como no descontado. Las tareas recurrentes copian los materiales a la siguiente.
+
+- Migración: `025_consumables` (tablas `consumables`, `consumable_movements`, `maintenance_materials` y columna `maintenance_schedules.stock_deducted_at`); en producción también se aplica de forma idempotente al arrancar.
