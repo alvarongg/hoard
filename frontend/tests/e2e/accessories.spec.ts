@@ -7,10 +7,11 @@ import { test, expect } from "@playwright/test";
  * Playwright runner + running stack).
  */
 test.describe("Accessories E2E", () => {
-  test("renders the accessories page", async ({ page }) => {
+  test("renders the stock page with consumables and protection tabs", async ({ page }) => {
     await page.goto("/accessories");
     await expect(
-      page.getByRole("heading", { name: /accessories/i }).first(),
+      page.getByRole("heading", { name: /stock|bestand|estoque/i }).first(),
     ).toBeVisible();
+    await expect(page.getByRole("tab", { name: /consumables|consumibles/i })).toBeVisible();
   });
 });

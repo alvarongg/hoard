@@ -115,3 +115,24 @@ describe("NotificationBell stock alerts", () => {
     expect(links[1]).toHaveAttribute("href", "/wishlist/w8");
   });
 });
+
+describe("NotificationBell consumable alerts", () => {
+  it("links low and out-of-stock consumables to the stock page", async () => {
+    mockUse.mockReturnValue({
+      data: {
+        count: 2,
+        criticalCount: 1,
+        items: [
+          { key: "c1", kind: "consumable_out", severity: "critical", itemTitle: "CR2032", relatedId: "c1", days: 0, detail: "0/5 u" },
+          { key: "c2", kind: "consumable_low", severity: "warning", itemTitle: "Alcohol", relatedId: "c2", days: 0, detail: "1/2 l" },
+        ],
+      },
+    });
+    renderBell();
+    await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));
+    const links = screen.getAllByRole("link");
+    expect(links[0]).toHaveAttribute("href", "/accessories");
+    expect(links[0]).toHaveTextContent("notifications.kind.consumable_out");
+    expect(links[1]).toHaveAttribute("href", "/accessories");
+  });
+});

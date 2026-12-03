@@ -96,6 +96,8 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("collection_items", "region", "VARCHAR(50)", "VARCHAR(50)"),
     ("collection_items", "warranty_expires_on", "DATE", "DATE"),
     ("maintenance_schedules", "interval_days", "INTEGER", "INTEGER"),
+    # Consumables: idempotency flag of the stock deduction of a maintenance task (025).
+    ("maintenance_schedules", "stock_deducted_at", "TIMESTAMP", "DATETIME"),
     # Trash (soft delete).
     ("collection_items", "deleted_at", "TIMESTAMP", "DATETIME"),
     ("catalog_items", "deleted_at", "TIMESTAMP", "DATETIME"),

@@ -41,6 +41,7 @@ from api.routes.collector_workflow import (
 from api.routes.collector_workflow import (
     suppliers_router as cw_suppliers_router,
 )
+from api.routes.consumables import router as consumables_router
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
 from api.routes.extension_images import router as extension_images_router
@@ -236,6 +237,7 @@ app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(gaps_router, prefix="/api", dependencies=_AUTH)
 app.include_router(shelf_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
+app.include_router(consumables_router, prefix="/api", dependencies=_AUTH)
 app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_library_router, prefix="/api", dependencies=_AUTH)

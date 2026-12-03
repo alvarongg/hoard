@@ -78,4 +78,29 @@ describe("MaintenancePage", () => {
     await userEvent.click(screen.getByRole("button", { name: "maintenance.views.calendar" }));
     expect(await axe(container)).toHaveNoViolations();
   });
+
+  it("lists the materials of a task and asks before deducting stock when marking it done", async () => {
+    HTMLDialogElement.prototype.showModal ||= function (this: HTMLDialogElement) {
+      this.setAttribute("open", "");
+    };
+    HTMLDialogElement.prototype.close ||= function (this: HTMLDialogElement) {
+      this.removeAttribute("open");
+    };
+    const withMaterials = {
+      ...ENTRY,
+      hasShortage: true,
+      materials: [
+        { consumableId: "c1", name: "CR2032", unit: "u", quantity: 2, available: 1, shortage: true, consumableDeleted: false },
+      ],
+    };
+    complete.mutate.mockClear();
+    mockPlanner.mockReturnValue({ data: [withMaterials], isLoading: false, isError: false, complete });
+    renderPage();
+    expect(screen.getByText(/CR2032 × 2 u/)).toBeInTheDocument();
+    expect(screen.getByText(/maintenance\.materials\.short/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /maintenance\.markDoneFor/ }));
+    expect(complete.mutate).not.toHaveBeenCalled();
+    await userEvent.click(screen.getByRole("button", { name: "maintenance.materials.deductYes" }));
+    expect(complete.mutate).toHaveBeenCalledWith({ id: "m1", deductStock: true });
+  });
 });

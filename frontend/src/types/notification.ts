@@ -4,7 +4,9 @@ export type NotificationKind =
   | "maintenance_overdue"
   | "maintenance_due_soon"
   | "stock_last_one"
-  | "stock_back";
+  | "stock_back"
+  | "consumable_low"
+  | "consumable_out";
 
 export type NotificationSeverity = "critical" | "warning" | "info";
 

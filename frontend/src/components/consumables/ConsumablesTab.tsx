@@ -1,0 +1,133 @@
+import { useDeferredValue, useState } from "react";
+import { useTranslation } from "react-i18next";
+import {
+  useConsumableCategories,
+  useConsumables,
+  useConsumableSummary,
+} from "../../hooks/useConsumables";
+import { CardGridSkeleton } from "../motion";
+import { Button } from "../ui/Button";
+import { EmptyState } from "../ui/EmptyState";
+import { ErrorMessage } from "../ui/ErrorMessage";
+import { Modal } from "../ui/Modal";
+import type { Consumable, MovementInput } from "../../types/consumable";
+import { ConsumableForm, type ConsumableFormValues } from "./ConsumableForm";
+import { ConsumableList, type ConsumableView } from "./ConsumableList";
+import { ConsumablesToolbar, type ConsumableFilterState } from "./ConsumablesToolbar";
+import { LowStockSummary } from "./LowStockSummary";
+import { MovementForm } from "./MovementForm";
+import { MovementHistory } from "./MovementHistory";
+
+type Dialog =
+  | { kind: "form"; consumable: Consumable | null }
+  | { kind: "move"; consumable: Consumable }
+  | { kind: "history"; consumable: Consumable }
+  | { kind: "delete"; consumable: Consumable };
+
+const NO_FILTERS: ConsumableFilterState = { search: "", category: "", lowOnly: false };
+
+/** Consumables stock: summary, filters, card/list views and the stock dialogs. */
+export function ConsumablesTab() {
+  const { t } = useTranslation();
+  const [filters, setFilters] = useState(NO_FILTERS);
+  const [view, setView] = useState<ConsumableView>("cards");
+  const [dialog, setDialog] = useState<Dialog | null>(null);
+  const [moveError, setMoveError] = useState<string>();
+  const search = useDeferredValue(filters.search);
+  const list = useConsumables({ search, category: filters.category, lowOnly: filters.lowOnly });
+  const summary = useConsumableSummary();
+  const categories = useConsumableCategories();
+  const items = list.data ?? [];
+  const close = () => {
+    setDialog(null);
+    setMoveError(undefined);
+  };
+
+  const saveForm = (current: Consumable | null, values: ConsumableFormValues) => {
+    const { photo, quantity, ...input } = values;
+    const done = (saved: Consumable) => {
+      if (photo === undefined) return close();
+      list.setPhoto.mutate({ id: saved.id, file: photo }, { onSuccess: close });
+    };
+    if (current) list.update.mutate({ id: current.id, data: input }, { onSuccess: done });
+    else list.create.mutate({ ...input, quantity }, { onSuccess: done });
+  };
+
+  const saveMovement = (consumable: Consumable, data: MovementInput) =>
+    list.addMovement.mutate(
+      { id: consumable.id, data },
+      { onSuccess: close, onError: (e) => setMoveError(e.message) },
+    );
+
+  return (
+    <div className="flex flex-col gap-4">
+      {summary.data && <LowStockSummary summary={summary.data} />}
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0 flex-1">
+          <ConsumablesToolbar
+            filters={filters}
+            categories={categories.data ?? []}
+            view={view}
+            onFilters={setFilters}
+            onView={setView}
+          />
+        </div>
+        <Button onClick={() => setDialog({ kind: "form", consumable: null })}>{t("consumables.add")}</Button>
+      </div>
+
+      {list.isLoading && <CardGridSkeleton />}
+      {list.error && <ErrorMessage message={t("errors.loadFailed")} onRetry={() => list.refetch()} />}
+      {!list.isLoading && !list.error && items.length === 0 && <EmptyState title={t("consumables.empty")} />}
+      {items.length > 0 && (
+        <ConsumableList
+          items={items}
+          view={view}
+          label={t("consumables.listLabel")}
+          onMove={(consumable) => setDialog({ kind: "move", consumable })}
+          onHistory={(consumable) => setDialog({ kind: "history", consumable })}
+          onEdit={(consumable) => setDialog({ kind: "form", consumable })}
+          onDelete={(consumable) => setDialog({ kind: "delete", consumable })}
+        />
+      )}
+
+      {dialog?.kind === "form" && (
+        <Modal isOpen onClose={close} title={dialog.consumable ? t("consumables.edit") : t("consumables.add")}>
+          <ConsumableForm
+            initialData={dialog.consumable}
+            categories={categories.data ?? []}
+            isLoading={list.create.isPending || list.update.isPending || list.setPhoto.isPending}
+            onCancel={close}
+            onSubmit={(values) => saveForm(dialog.consumable, values)}
+          />
+        </Modal>
+      )}
+      {dialog?.kind === "move" && (
+        <Modal isOpen onClose={close} title={t("consumables.moveTitle", { name: dialog.consumable.name })}>
+          <MovementForm
+            consumable={dialog.consumable}
+            isLoading={list.addMovement.isPending}
+            serverError={moveError}
+            onCancel={close}
+            onSubmit={(data) => saveMovement(dialog.consumable, data)}
+          />
+        </Modal>
+      )}
+      {dialog?.kind === "history" && (
+        <Modal isOpen wide onClose={close} title={t("consumables.historyTitle", { name: dialog.consumable.name })}>
+          <MovementHistory consumable={dialog.consumable} />
+        </Modal>
+      )}
+      {dialog?.kind === "delete" && (
+        <Modal isOpen onClose={close} title={t("consumables.deleteTitle", { name: dialog.consumable.name })}>
+          <p className="text-sm text-gray-700">{t("consumables.deleteHint")}</p>
+          <div className="mt-4 flex gap-2">
+            <Button variant="danger" isLoading={list.remove.isPending} onClick={() => list.remove.mutate(dialog.consumable.id, { onSuccess: close })}>
+              {t("common.delete")}
+            </Button>
+            <Button variant="secondary" onClick={close}>{t("common.cancel")}</Button>
+          </div>
+        </Modal>
+      )}
+    </div>
+  );
+}

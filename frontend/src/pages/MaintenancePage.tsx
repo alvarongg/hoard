@@ -2,7 +2,9 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
+import { MaterialsList } from "../components/maintenance/MaterialsList";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
@@ -108,15 +110,16 @@ export function MaintenancePage() {
               {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
+              <MaterialsList materials={entry.materials} />
               {!entry.isDone && (
-                <Button
-                  type="button"
-                  variant="secondary"
-                  onClick={() => complete.mutate(entry.id)}
-                  aria-label={t("maintenance.markDoneFor", { title: entry.itemTitle })}
-                >
-                  {t("maintenance.markDone")}
-                </Button>
+                <CompleteMaintenanceButton
+                  scheduleId={entry.id}
+                  materials={entry.materials}
+                  stockDeductedAt={entry.stockDeductedAt}
+                  label={t("maintenance.markDone")}
+                  ariaLabel={t("maintenance.markDoneFor", { title: entry.itemTitle })}
+                  onComplete={complete.mutate}
+                />
               )}
             </RowItem>
           ))}

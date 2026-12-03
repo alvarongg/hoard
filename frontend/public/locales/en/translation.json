@@ -48,7 +48,7 @@
     "wishlist": "Wishlist",
     "search": "Search",
     "stats": "Statistics",
-    "accessories": "Accessories",
+    "accessories": "Stock",
     "export": "Export",
     "import": "Import",
     "backups": "Backups",
@@ -772,6 +772,84 @@
     "unassign": "Remove",
     "quantityUsed": "Quantity used",
     "empty": "No accessories"
+  },
+  "consumables": {
+    "title": "Stock",
+    "sections": "Stock sections",
+    "tabs": {
+      "consumables": "Consumables",
+      "protection": "Protection (cases, sleeves)"
+    },
+    "add": "Add consumable",
+    "edit": "Edit consumable",
+    "name": "Name",
+    "category": "Category",
+    "categories": {
+      "batteries": "Batteries",
+      "rechargeable": "Rechargeable batteries",
+      "cleaning": "Cleaning",
+      "tools": "Tools",
+      "cloths": "Cloths",
+      "other": "Other"
+    },
+    "allCategories": "All categories",
+    "unit": "Unit",
+    "initialQuantity": "Initial quantity",
+    "quantity": "Quantity",
+    "minStock": "Minimum stock",
+    "location": "Location",
+    "noLocation": "No location",
+    "notes": "Notes",
+    "photo": "Photo",
+    "removePhoto": "Remove photo",
+    "search": "Search",
+    "lowOnly": "Low stock only",
+    "view": "View",
+    "views": {
+      "cards": "Cards",
+      "list": "List"
+    },
+    "status": {
+      "out": "Out of stock",
+      "low": "Low stock",
+      "ok": "In stock"
+    },
+    "move": "Move stock",
+    "moveFor": "Register a movement for {{name}}",
+    "history": "History",
+    "historyFor": "Stock history of {{name}}",
+    "editFor": "Edit {{name}}",
+    "deleteFor": "Delete {{name}}",
+    "moveTitle": "Stock movement: {{name}}",
+    "historyTitle": "History: {{name}}",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteHint": "It disappears from the stock. Maintenance tasks that use it keep its name.",
+    "kind": "Type",
+    "kinds": {
+      "in": "Entry",
+      "out": "Exit",
+      "adjust": "Adjustment"
+    },
+    "newLevel": "New stock level",
+    "reason": "Reason",
+    "date": "Date",
+    "register": "Register",
+    "currentStock": "Current stock: {{quantity}} {{unit}}",
+    "change": "Change",
+    "balance": "Balance",
+    "noMovements": "No movements yet.",
+    "fromMaintenance": "maintenance",
+    "summaryTitle": "Stock summary",
+    "totalCount": "Consumables",
+    "lowCount": "Low stock",
+    "outCount": "Out of stock",
+    "lowListTitle": "Running low",
+    "empty": "No consumables here.",
+    "listLabel": "Consumables",
+    "errors": {
+      "nameRequired": "Name is required",
+      "negative": "Quantities cannot be negative"
+    }
   },
   "export": {
     "title": "Export",
@@ -2020,7 +2098,9 @@
       "maintenance_overdue": "{{title}}: {{detail}} is {{days}} days overdue",
       "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days",
       "stock_last_one": "{{title}}: last unit available at {{detail}}",
-      "stock_back": "{{title}} is back in stock at {{detail}}"
+      "stock_back": "{{title}} is back in stock at {{detail}}",
+      "consumable_low": "{{title}}: low stock ({{detail}})",
+      "consumable_out": "{{title}}: out of stock ({{detail}})"
     }
   },
   "loans": {
@@ -2077,7 +2157,25 @@
     "done": "Done",
     "markDone": "Mark done",
     "markDoneFor": "Mark maintenance of {{title}} as done",
-    "history": "Maintenance history"
+    "history": "Maintenance history",
+    "materials": {
+      "title": "Materials",
+      "none": "No materials needed.",
+      "consumable": "Consumable",
+      "quantity": "Quantity needed",
+      "shortage": "Only {{available}} {{unit}} in stock",
+      "remove": "Remove material {{name}}",
+      "add": "Add material",
+      "deleted": "deleted",
+      "short": "short (stock {{available}})",
+      "deductTitle": "Use up the materials?",
+      "deductQuestion": "Subtract these materials from the stock?",
+      "deductYes": "Mark done and subtract",
+      "deductNo": "Mark done without subtracting",
+      "deducted": "stock subtracted",
+      "count": "{{count}} materials",
+      "countShort": "{{count}} materials, stock is short"
+    }
   },
   "tags": {
     "title": "Tags",

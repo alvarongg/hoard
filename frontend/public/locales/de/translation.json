@@ -48,7 +48,7 @@
     "wishlist": "Wunschliste",
     "search": "Suchen",
     "stats": "Statistiken",
-    "accessories": "Zubehör",
+    "accessories": "Bestand",
     "export": "Exportieren",
     "import": "Importieren",
     "backups": "Sicherungen",
@@ -772,6 +772,84 @@
     "unassign": "Entfernen",
     "quantityUsed": "Verwendete Menge",
     "empty": "Kein Zubehör"
+  },
+  "consumables": {
+    "title": "Bestand",
+    "sections": "Bestandsbereiche",
+    "tabs": {
+      "consumables": "Verbrauchsmaterial",
+      "protection": "Schutz (Hüllen, Boxen)"
+    },
+    "add": "Verbrauchsmaterial hinzufügen",
+    "edit": "Verbrauchsmaterial bearbeiten",
+    "name": "Name",
+    "category": "Kategorie",
+    "categories": {
+      "batteries": "Batterien",
+      "rechargeable": "Akkus",
+      "cleaning": "Reinigung",
+      "tools": "Werkzeug",
+      "cloths": "Tücher",
+      "other": "Sonstiges"
+    },
+    "allCategories": "Alle Kategorien",
+    "unit": "Einheit",
+    "initialQuantity": "Anfangsmenge",
+    "quantity": "Menge",
+    "minStock": "Mindestbestand",
+    "location": "Standort",
+    "noLocation": "Kein Standort",
+    "notes": "Notizen",
+    "photo": "Foto",
+    "removePhoto": "Foto entfernen",
+    "search": "Suchen",
+    "lowOnly": "Nur niedriger Bestand",
+    "view": "Ansicht",
+    "views": {
+      "cards": "Karten",
+      "list": "Liste"
+    },
+    "status": {
+      "out": "Nicht vorrätig",
+      "low": "Bestand niedrig",
+      "ok": "Auf Lager"
+    },
+    "move": "Bestand buchen",
+    "moveFor": "Buchung für {{name}} erfassen",
+    "history": "Verlauf",
+    "historyFor": "Bestandsverlauf von {{name}}",
+    "editFor": "{{name}} bearbeiten",
+    "deleteFor": "{{name}} löschen",
+    "moveTitle": "Bestandsbuchung: {{name}}",
+    "historyTitle": "Verlauf: {{name}}",
+    "deleteTitle": "{{name}} löschen?",
+    "deleteHint": "Es verschwindet aus dem Bestand. Wartungen, die es nutzen, behalten den Namen.",
+    "kind": "Art",
+    "kinds": {
+      "in": "Zugang",
+      "out": "Abgang",
+      "adjust": "Korrektur"
+    },
+    "newLevel": "Neuer Bestand",
+    "reason": "Grund",
+    "date": "Datum",
+    "register": "Buchen",
+    "currentStock": "Aktueller Bestand: {{quantity}} {{unit}}",
+    "change": "Änderung",
+    "balance": "Saldo",
+    "noMovements": "Noch keine Buchungen.",
+    "fromMaintenance": "Wartung",
+    "summaryTitle": "Bestandsübersicht",
+    "totalCount": "Verbrauchsmaterial",
+    "lowCount": "Bestand niedrig",
+    "outCount": "Nicht vorrätig",
+    "lowListTitle": "Wird knapp",
+    "empty": "Kein Verbrauchsmaterial vorhanden.",
+    "listLabel": "Verbrauchsmaterial",
+    "errors": {
+      "nameRequired": "Name ist erforderlich",
+      "negative": "Mengen dürfen nicht negativ sein"
+    }
   },
   "export": {
     "title": "Exportieren",
@@ -2020,7 +2098,9 @@
       "maintenance_overdue": "{{title}}: {{detail}} ist {{days}} Tage überfällig",
       "maintenance_due_soon": "{{title}}: {{detail}} fällig in {{days}} Tagen",
       "stock_last_one": "{{title}}: letztes Stück verfügbar bei {{detail}}",
-      "stock_back": "{{title}} ist bei {{detail}} wieder auf Lager"
+      "stock_back": "{{title}} ist bei {{detail}} wieder auf Lager",
+      "consumable_low": "{{title}}: Bestand niedrig ({{detail}})",
+      "consumable_out": "{{title}}: nicht vorrätig ({{detail}})"
     }
   },
   "loans": {
@@ -2077,7 +2157,25 @@
     "done": "Erledigt",
     "markDone": "Als erledigt markieren",
     "markDoneFor": "Wartung von {{title}} als erledigt markieren",
-    "history": "Wartungsverlauf"
+    "history": "Wartungsverlauf",
+    "materials": {
+      "title": "Materialien",
+      "none": "Keine Materialien nötig.",
+      "consumable": "Verbrauchsmaterial",
+      "quantity": "Benötigte Menge",
+      "shortage": "Nur {{available}} {{unit}} auf Lager",
+      "remove": "Material {{name}} entfernen",
+      "add": "Material hinzufügen",
+      "deleted": "gelöscht",
+      "short": "zu wenig (Bestand {{available}})",
+      "deductTitle": "Materialien verbrauchen?",
+      "deductQuestion": "Diese Materialien vom Bestand abziehen?",
+      "deductYes": "Als erledigt markieren und abziehen",
+      "deductNo": "Als erledigt markieren ohne abzuziehen",
+      "deducted": "Bestand abgezogen",
+      "count": "{{count}} Materialien",
+      "countShort": "{{count}} Materialien, Bestand reicht nicht"
+    }
   },
   "tags": {
     "title": "Tags",
