@@ -2770,5 +2770,19 @@
     "subOnly": "Die Unterkategorie „{{subs}}“ wurde der Sammlung „{{collection}}“ zugewiesen.",
     "view": "Sammlung ansehen",
     "dismiss": "Schließen"
+  },
+  "itemTabs": {
+    "label": "Abschnitte des Objekts",
+    "general": "Allgemein",
+    "maintenance": "Wartung",
+    "loan": "Verleih",
+    "prices": "Preise",
+    "history": "Verlauf und Einstellungen",
+    "facts": "Objektübersicht",
+    "count": "{{count}} offen",
+    "danger": "Gefahrenbereich",
+    "purchase": "Kauf",
+    "noPurchase": "Kein Kaufpreis erfasst.",
+    "paid": "Bezahlt"
   }
 }

@@ -2770,5 +2770,19 @@
     "subOnly": "A subcategoria «{{subs}}» foi atribuída à coleção «{{collection}}».",
     "view": "Ver coleção",
     "dismiss": "Fechar"
+  },
+  "itemTabs": {
+    "label": "Seções do item",
+    "general": "Geral",
+    "maintenance": "Manutenção",
+    "loan": "Empréstimo",
+    "prices": "Preços",
+    "history": "Histórico e configuração",
+    "facts": "Resumo do item",
+    "count": "{{count}} pendentes",
+    "danger": "Zona de perigo",
+    "purchase": "Compra",
+    "noPurchase": "Nenhum preço de compra registrado.",
+    "paid": "Pago"
   }
 }
