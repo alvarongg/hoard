@@ -59,7 +59,9 @@
     "maintenance": "Wartung",
     "trash": "Papierkorb",
     "locations": "Standorte",
-    "scan": "Scannen"
+    "scan": "Scannen",
+    "quick": "Schnellzugriff",
+    "more": "Mehr"
   },
   "home": {
     "welcome": "Willkommen bei H.O.A.R.D.",
@@ -548,6 +550,14 @@
       "pcOnly": "PriceCharting-Referenz, in keinem Shop gesichtet",
       "pcOnlyAria": "PriceCharting-Referenz {{price}} ({{condition}}), in keinem Shop gesichtet",
       "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filter",
+      "showMore": "{{count}} weitere anzeigen",
+      "owned": "Habe ich",
+      "ownedElsewhere": "Habe ich",
+      "seeking": "Gesucht",
+      "offlineNotice": "Offline: zuletzt gespeicherte Wunschliste. Preise können veraltet sein."
     }
   },
   "errors": {
@@ -2770,5 +2780,28 @@
     "subOnly": "Die Unterkategorie „{{subs}}“ wurde der Sammlung „{{collection}}“ zugewiesen.",
     "view": "Sammlung ansehen",
     "dismiss": "Schließen"
+  },
+  "storeCheck": {
+    "title": "Habe ich es schon?",
+    "placeholder": "Titel, Plattform oder Region",
+    "clear": "Suche löschen",
+    "scan": "Scannen",
+    "hint": "Mindestens 2 Buchstaben eingeben, um deine Sammlungen und Wunschliste zu prüfen.",
+    "loading": "Prüfe…",
+    "verdict": {
+      "owned": "Du hast es schon",
+      "wanted": "Du suchst es",
+      "none": "Nicht in deinen Listen",
+      "unknown": "Sammlungen konnten nicht geprüft werden"
+    },
+    "ownedDetail": "Sammlung: {{collection}} · Zustand: {{condition}}",
+    "noCollection": "keine Sammlung",
+    "copies": "{{count}} Exemplare in deinen Sammlungen",
+    "alsoWanted": "Steht auch auf deiner Wunschliste.",
+    "wantedPrice": "Wunschliste · niedrigster gesehener Preis {{price}}",
+    "wantedNoPrice": "Wunschliste · noch kein Preis gesehen",
+    "unknownHint": "Deine Sammlungen konnten nicht durchsucht werden (offline?). Nur die Wunschliste wurde geprüft, verlasse dich nicht darauf.",
+    "rowOwned": "Vorhanden: {{title}}",
+    "rowWanted": "Wunschliste: {{title}}"
   }
 }

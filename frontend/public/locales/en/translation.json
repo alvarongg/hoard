@@ -59,7 +59,9 @@
     "maintenance": "Maintenance",
     "trash": "Trash",
     "locations": "Locations",
-    "scan": "Scan"
+    "scan": "Scan",
+    "quick": "Quick access",
+    "more": "More"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -548,6 +550,14 @@
       "pcOnly": "PriceCharting reference, not sighted in any shop",
       "pcOnlyAria": "PriceCharting reference {{price}} ({{condition}}), not sighted in any shop",
       "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filters",
+      "showMore": "Show {{count}} more",
+      "owned": "Have it",
+      "ownedElsewhere": "Have it",
+      "seeking": "Seeking",
+      "offlineNotice": "No connection: showing the last saved wishlist. Prices may be out of date."
     }
   },
   "errors": {
@@ -2770,5 +2780,28 @@
     "subOnly": "Sub-category “{{subs}}” was assigned to collection “{{collection}}”.",
     "view": "View collection",
     "dismiss": "Dismiss"
+  },
+  "storeCheck": {
+    "title": "Do I already have it?",
+    "placeholder": "Title, platform or region",
+    "clear": "Clear search",
+    "scan": "Scan",
+    "hint": "Type at least 2 letters to check your collections and your wishlist.",
+    "loading": "Checking…",
+    "verdict": {
+      "owned": "You already have it",
+      "wanted": "You are looking for it",
+      "none": "Not on your lists",
+      "unknown": "Could not check your collections"
+    },
+    "ownedDetail": "Collection: {{collection}} · Condition: {{condition}}",
+    "noCollection": "no collection",
+    "copies": "{{count}} copies in your collections",
+    "alsoWanted": "It is also on your wishlist.",
+    "wantedPrice": "Wishlist · lowest sighted price {{price}}",
+    "wantedNoPrice": "Wishlist · no price sighted yet",
+    "unknownHint": "Your collections could not be searched (offline?). Only the wishlist was checked, so do not rely on this.",
+    "rowOwned": "Owned: {{title}}",
+    "rowWanted": "Wishlist: {{title}}"
   }
 }

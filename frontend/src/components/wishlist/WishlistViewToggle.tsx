@@ -19,7 +19,7 @@ export function WishlistViewToggle({ mode, onChange }: WishlistViewToggleProps) 
           type="button"
           aria-pressed={mode === value}
           onClick={() => onChange(value)}
-          className={`px-3 py-1.5 text-sm font-medium transition-colors first:rounded-l-md last:rounded-r-md focus:outline-none focus:ring-2 focus:ring-accent ${
+          className={`min-h-11 px-4 py-1.5 text-base font-medium sm:min-h-0 sm:px-3 sm:text-sm transition-colors first:rounded-l-md last:rounded-r-md focus:outline-none focus:ring-2 focus:ring-accent ${
             mode === value ? "bg-blue-600 text-white" : "bg-white text-gray-700 hover:bg-gray-50"
           }`}
         >
