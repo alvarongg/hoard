@@ -324,6 +324,7 @@ async function main() {
         hasTouch: vp.mobile,
         isMobile: vp.mobile,
         colorScheme: theme,
+        serviceWorkers: "block",
       });
       await context.addInitScript((t) => localStorage.setItem("hoard.theme", t), theme);
       const page = await context.newPage();
