@@ -37,7 +37,7 @@ export function ChartContainer({
   const isEmpty = data.length === 0 || data.every((s) => s.points.length === 0);
 
   return (
-    <figure className="rounded-lg border border-border p-4">
+    <figure className="min-w-0 rounded-lg border border-border p-4">
       <figcaption className="mb-2">
         <span className="block text-base font-semibold text-content">
           {title}

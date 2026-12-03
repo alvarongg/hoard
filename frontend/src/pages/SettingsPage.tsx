@@ -44,7 +44,7 @@ export function SettingsPage() {
     : "general";
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">{t("settings.title")}</h1>
       <p className="mt-1 text-content-muted">{t("settings.subtitle")}</p>
 
@@ -72,6 +72,6 @@ export function SettingsPage() {
         </TabsContent>
         <TabsContent value="audit">{current === "audit" && <AuditTab />}</TabsContent>
       </Tabs>
-    </main>
+    </div>
   );
 }

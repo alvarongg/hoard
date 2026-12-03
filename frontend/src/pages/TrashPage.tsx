@@ -23,7 +23,7 @@ export function TrashPage() {
   const entries = trash.data ?? [];
 
   return (
-    <main>
+    <div>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-content">{t("trash.title")}</h1>
         {isAdmin && entries.length > 0 && !confirmEmpty && (
@@ -73,6 +73,6 @@ export function TrashPage() {
       </section>
 
       {isAdmin && <TrashRetention />}
-    </main>
+    </div>
   );
 }

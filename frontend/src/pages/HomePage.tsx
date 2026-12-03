@@ -25,21 +25,21 @@ export function HomePage() {
 
   if (query.isLoading) {
     return (
-      <main>
+      <div>
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
   if (query.error || !query.data) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.loadFailed")} onRetry={() => void query.refetch()} />
-      </main>
+      </div>
     );
   }
   const d = query.data;
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">{t("home.welcome")}</h1>
       <p className="mt-1 text-content-muted">{t("home.description")}</p>
       <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2 2xl:grid-cols-4">
@@ -52,6 +52,6 @@ export function HomePage() {
         <ActivityWidget data={d.activity} />
         <QualityWidget data={d.quality} />
       </div>
-    </main>
+    </div>
   );
 }

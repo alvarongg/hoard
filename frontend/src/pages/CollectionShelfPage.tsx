@@ -41,7 +41,7 @@ export function CollectionShelfPage() {
   const total = shelf.data?.pages[0]?.total ?? 0;
 
   return (
-    <main>
+    <div>
       <Link to={`/collections/${id}`} className="text-sm text-accent-fg underline">
         ← {collection.data?.name ?? t("navigation.collections")}
       </Link>
@@ -139,6 +139,6 @@ export function CollectionShelfPage() {
           )}
         </>
       )}
-    </main>
+    </div>
   );
 }

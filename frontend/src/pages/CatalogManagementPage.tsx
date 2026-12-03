@@ -41,22 +41,22 @@ export function CatalogManagementPage() {
 
   if (catalogs.isLoading) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
 
   if (catalogs.error) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => catalogs.refetch()}
         />
-      </main>
+      </div>
     );
   }
 
@@ -64,10 +64,10 @@ export function CatalogManagementPage() {
 
   if (availableCatalogs.length === 0) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <EmptyState title={t("catalogs.management.noCatalogs")} />
-      </main>
+      </div>
     );
   }
 
@@ -80,7 +80,7 @@ export function CatalogManagementPage() {
   );
 
   return (
-    <main>
+    <div>
       <PageHeading title={t("catalogs.management.title")} />
 
       <div className="mt-4 max-w-sm">
@@ -208,7 +208,7 @@ export function CatalogManagementPage() {
           )}
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

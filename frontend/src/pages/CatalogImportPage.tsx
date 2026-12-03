@@ -26,7 +26,7 @@ export function CatalogImportPage() {
   };
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">
         {t("settings.importCatalog")}
       </h1>
@@ -65,6 +65,6 @@ export function CatalogImportPage() {
           {error}
         </p>
       )}
-    </main>
+    </div>
   );
 }

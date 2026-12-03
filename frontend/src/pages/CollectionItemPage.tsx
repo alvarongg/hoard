@@ -37,16 +37,16 @@ export function CollectionItemPage() {
 
   if (item.isLoading) {
     return (
-      <main>
+      <div>
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
   if (item.error || !data) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.loadFailed")} onRetry={() => item.refetch()} />
-      </main>
+      </div>
     );
   }
 
@@ -68,7 +68,7 @@ export function CollectionItemPage() {
     updateParts.mutate(form.partState, { onSuccess: () => setMessage(t("itemPage.partsSaved")) });
 
   return (
-    <main className="w-full">
+    <div className="w-full">
       <Breadcrumb
         items={[
           { label: t("navigation.collections"), to: "/collections" },
@@ -119,6 +119,6 @@ export function CollectionItemPage() {
           ),
         }}
       />
-    </main>
+    </div>
   );
 }

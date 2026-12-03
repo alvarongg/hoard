@@ -37,7 +37,7 @@ export function LoginPage() {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-surface-muted px-4">
+    <div className="flex min-h-screen items-center justify-center bg-surface-muted px-4">
       <form
         onSubmit={(e) => void onSubmit(e)}
         aria-labelledby="login-title"
@@ -83,6 +83,6 @@ export function LoginPage() {
           {t("auth.signIn")}
         </Button>
       </form>
-    </main>
+    </div>
   );
 }

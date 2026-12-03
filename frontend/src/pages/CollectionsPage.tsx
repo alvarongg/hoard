@@ -108,7 +108,7 @@ export function CollectionsPage() {
   }
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold text-content">
           {t("collections.title")}
@@ -185,6 +185,6 @@ export function CollectionsPage() {
           </div>
         )}
       </Modal>
-    </main>
+    </div>
   );
 }

@@ -29,7 +29,7 @@ export function CatalogsPage() {
   );
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">{t("catalogs.title")}</h1>
 
       <div className="mt-4">
@@ -93,6 +93,6 @@ export function CatalogsPage() {
           )}
         </section>
       </div>
-    </main>
+    </div>
   );
 }

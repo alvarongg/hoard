@@ -34,9 +34,17 @@ export function LabelsPage() {
     setParams(copy, { replace: true });
   };
 
-  if (refs.length === 0) return <EmptyState title={t("labels.nothing")} description={t("labels.nothingHint")} />;
-  if (labels.isLoading) return <LoadingSpinner />;
-  if (labels.isError || !labels.data) return <ErrorMessage message={t("common.error")} />;
+  const withTitle = (body: React.ReactNode) => (
+    <div className="flex flex-col gap-4">
+      <h1 className="text-2xl font-bold">{t("labels.title")}</h1>
+      {body}
+    </div>
+  );
+  if (refs.length === 0) {
+    return withTitle(<EmptyState title={t("labels.nothing")} description={t("labels.nothingHint")} />);
+  }
+  if (labels.isLoading) return withTitle(<LoadingSpinner />);
+  if (labels.isError || !labels.data) return withTitle(<ErrorMessage message={t("common.error")} />);
 
   return (
     <div className="flex flex-col gap-4">
