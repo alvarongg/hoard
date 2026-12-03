@@ -3,12 +3,15 @@ import { categoryGroup, categoryIcon, totalCount } from "../../lib/consumableCat
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
+import type { ConsumableSort, ExpiryFilter } from "../../types/consumable";
 import type { ConsumableView } from "./ConsumableList";
 
 export interface ConsumableFilterState {
   search: string;
   category: string;
   lowOnly: boolean;
+  expiry: ExpiryFilter;
+  sort: ConsumableSort;
 }
 
 interface ConsumablesToolbarProps {
@@ -22,6 +25,8 @@ interface ConsumablesToolbarProps {
 }
 
 const VIEWS: ConsumableView[] = ["cards", "list"];
+const EXPIRY_FILTERS: ExpiryFilter[] = ["", "expiring", "expired", "any"];
+const SORTS: ConsumableSort[] = ["name", "expiry"];
 
 /** Search, category filter, low-stock toggle and card/list switch. */
 export function ConsumablesToolbar({ filters, categories, counts = {}, view, onFilters, onView }: ConsumablesToolbarProps) {
@@ -53,6 +58,22 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           options={options}
           value={filters.category}
           onChange={(e) => onFilters({ ...filters, category: e.target.value })}
+        />
+      </div>
+      <div className="min-w-[10rem]">
+        <Select
+          label={t("consumables.expiryFilter")}
+          options={EXPIRY_FILTERS.map((value) => ({ value, label: t(`consumables.expiryFilters.${value || "all"}`) }))}
+          value={filters.expiry}
+          onChange={(e) => onFilters({ ...filters, expiry: e.target.value as ExpiryFilter })}
+        />
+      </div>
+      <div className="min-w-[10rem]">
+        <Select
+          label={t("consumables.sortBy")}
+          options={SORTS.map((value) => ({ value, label: t(`consumables.sorts.${value}`) }))}
+          value={filters.sort}
+          onChange={(e) => onFilters({ ...filters, sort: e.target.value as ConsumableSort })}
         />
       </div>
       <label className="flex items-center gap-2 pb-2 text-sm">

@@ -28,6 +28,7 @@ vi.mock("./MovementHistory", () => ({ MovementHistory: () => <p>history-body</p>
 
 const ITEM: Consumable = {
   id: "c1", name: "CR2032", category: "batteries", unit: "u", quantity: 1, minStock: 3,
+  consumesOnUse: true, expiresOn: null, expiryWarnDays: 30, expiryStatus: "none", daysToExpiry: null,
   locationId: null, locationPath: null, notes: null, hasPhoto: false, isLow: true, isOut: false,
   createdAt: "", updatedAt: "",
 };
@@ -84,7 +85,7 @@ describe("ConsumablesTab", () => {
     await userEvent.type(screen.getByLabelText("consumables.search"), "cr");
     await userEvent.selectOptions(screen.getByLabelText("consumables.category"), "batteries");
     await userEvent.click(screen.getByLabelText("consumables.lowOnly"));
-    expect(useConsumablesMock).toHaveBeenLastCalledWith({ search: "cr", category: "batteries", lowOnly: true });
+    expect(useConsumablesMock).toHaveBeenLastCalledWith({ expiry: "", sort: "name", search: "cr", category: "batteries", lowOnly: true });
   });
 
   it("switches between card and list views", async () => {

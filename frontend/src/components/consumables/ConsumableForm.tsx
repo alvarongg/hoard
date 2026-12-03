@@ -1,10 +1,13 @@
-import { useId, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
+import { stepForUnit } from "../../lib/consumableUnits";
 import { Input } from "../ui/Input";
 import type { Consumable, ConsumableCreate } from "../../types/consumable";
+import { CategorySelect } from "./CategorySelect";
 import { ConsumablePhoto } from "./ConsumablePhoto";
 import { LocationSelect } from "./LocationSelect";
+import { UnitSelect } from "./UnitSelect";
 
 export interface ConsumableFormValues extends ConsumableCreate {
   /** ``File`` = new photo, ``null`` = remove it, ``undefined`` = unchanged. */
@@ -19,12 +22,20 @@ interface ConsumableFormProps {
   onCancel: () => void;
 }
 
+const REUSABLE_CATEGORY = "tools";
+const DEFAULT_WARN_DAYS = 30;
+
 /** Create/edit form. Quantity is only editable at creation; later changes are movements. */
 export function ConsumableForm({ initialData, categories, isLoading, onSubmit, onCancel }: ConsumableFormProps) {
   const { t } = useTranslation();
-  const listId = useId();
   const [name, setName] = useState(initialData?.name ?? "");
   const [category, setCategory] = useState(initialData?.category ?? "other");
+  const [consumesOnUse, setConsumesOnUse] = useState(
+    initialData?.consumesOnUse ?? category !== REUSABLE_CATEGORY,
+  );
+  const [reusableTouched, setReusableTouched] = useState(Boolean(initialData));
+  const [expiresOn, setExpiresOn] = useState(initialData?.expiresOn ?? "");
+  const [warnDays, setWarnDays] = useState(String(initialData?.expiryWarnDays ?? DEFAULT_WARN_DAYS));
   const [unit, setUnit] = useState(initialData?.unit ?? "u");
   const [quantity, setQuantity] = useState("0");
   const [minStock, setMinStock] = useState(String(initialData?.minStock ?? 0));
@@ -33,10 +44,19 @@ export function ConsumableForm({ initialData, categories, isLoading, onSubmit, o
   const [photo, setPhoto] = useState<File | null | undefined>(undefined);
   const [error, setError] = useState<string>();
 
+  const changeCategory = (next: string) => {
+    setCategory(next);
+    if (!reusableTouched) setConsumesOnUse(next !== REUSABLE_CATEGORY);
+  };
+
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (!name.trim()) {
       setError(t("consumables.errors.nameRequired"));
+      return;
+    }
+    if (!category.trim() || !unit.trim()) {
+      setError(t("consumables.errors.categoryUnitRequired"));
       return;
     }
     if (Number(minStock) < 0 || Number(quantity) < 0) {
@@ -49,6 +69,9 @@ export function ConsumableForm({ initialData, categories, isLoading, onSubmit, o
       unit: unit.trim() || "u",
       quantity: Number(quantity),
       minStock: Number(minStock),
+      consumesOnUse,
+      expiresOn: expiresOn || null,
+      expiryWarnDays: Number(warnDays) || 0,
       locationId: locationId || null,
       notes: notes.trim() || null,
       photo,
@@ -59,19 +82,32 @@ export function ConsumableForm({ initialData, categories, isLoading, onSubmit, o
     <form onSubmit={submit} className="flex flex-col gap-3">
       <Input label={t("consumables.name")} value={name} onChange={(e) => setName(e.target.value)} error={error} required />
       <div className="grid gap-3 sm:grid-cols-2">
-        <Input label={t("consumables.category")} value={category} onChange={(e) => setCategory(e.target.value)} list={listId} />
-        <datalist id={listId}>
-          {categories.map((value) => (
-            <option key={value} value={value}>
-              {t(`consumables.categories.${value}`, { defaultValue: value })}
-            </option>
-          ))}
-        </datalist>
-        <Input label={t("consumables.unit")} value={unit} onChange={(e) => setUnit(e.target.value)} />
+        <CategorySelect value={category} categories={categories} onChange={changeCategory} />
+        <UnitSelect value={unit} onChange={setUnit} />
         {!initialData && (
-          <Input label={t("consumables.initialQuantity")} type="number" min="0" step="any" value={quantity} onChange={(e) => setQuantity(e.target.value)} />
+          <Input label={t("consumables.initialQuantity")} type="number" min="0" step={stepForUnit(unit)} value={quantity} onChange={(e) => setQuantity(e.target.value)} />
         )}
-        <Input label={t("consumables.minStock")} type="number" min="0" step="any" value={minStock} onChange={(e) => setMinStock(e.target.value)} />
+        <Input label={t("consumables.minStock")} type="number" min="0" step={stepForUnit(unit)} value={minStock} onChange={(e) => setMinStock(e.target.value)} />
+      </div>
+      <label className="flex items-start gap-3 text-sm">
+        <input
+          type="checkbox"
+          role="switch"
+          className="mt-1"
+          checked={!consumesOnUse}
+          onChange={(e) => {
+            setReusableTouched(true);
+            setConsumesOnUse(!e.target.checked);
+          }}
+        />
+        <span>
+          <span className="font-medium">{t("consumables.reusable")}</span>
+          <span className="block text-gray-600">{t("consumables.reusableHint")}</span>
+        </span>
+      </label>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Input label={t("consumables.expiresOn")} type="date" value={expiresOn} onChange={(e) => setExpiresOn(e.target.value)} />
+        <Input label={t("consumables.expiryWarnDays")} type="number" min="0" max="3650" step="1" value={warnDays} onChange={(e) => setWarnDays(e.target.value)} disabled={!expiresOn} />
       </div>
       <LocationSelect value={locationId} onChange={setLocationId} />
       <Input label={t("consumables.notes")} value={notes} onChange={(e) => setNotes(e.target.value)} />

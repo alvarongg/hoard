@@ -860,7 +860,8 @@
     "errors": {
       "nameRequired": "Le nom est obligatoire",
       "negative": "Les quantités ne peuvent pas être négatives",
-      "photoFailed": "Enregistré, mais la photo n'a pas pu être envoyée : {{message}}"
+      "photoFailed": "Enregistré, mais la photo n'a pas pu être envoyée : {{message}}",
+      "categoryUnitRequired": "Choisissez une catégorie et une unité"
     },
     "categoryGroups": {
       "power": "Énergie",
@@ -869,7 +870,57 @@
       "organization": "Emballage et organisation",
       "other": "Autres"
     },
-    "allCategoriesCount": "Toutes les catégories ({{count}})"
+    "allCategoriesCount": "Toutes les catégories ({{count}})",
+    "customCategory": "Autre catégorie...",
+    "customCategoryName": "Nom de votre catégorie",
+    "customUnit": "Autre unité...",
+    "customUnitName": "Nom de votre unité",
+    "units": {
+      "u": "u (unités)",
+      "par": "paire",
+      "caja": "boîte",
+      "paquete": "paquet",
+      "rollo": "rouleau",
+      "mg": "mg (milligrammes)",
+      "g": "g (grammes)",
+      "kg": "kg (kilogrammes)",
+      "ml": "ml (millilitres)",
+      "l": "l (litres)",
+      "mm": "mm (millimètres)",
+      "cm": "cm (centimètres)",
+      "m": "m (mètres)"
+    },
+    "unitGroups": {
+      "count": "Unités",
+      "mass": "Masse",
+      "volume": "Volume",
+      "length": "Longueur"
+    },
+    "reusable": "Réutilisable (ne se consomme pas)",
+    "reusableHint": "Les outils sont associés aux entretiens comme nécessaires, mais ne sont jamais déduits du stock.",
+    "reusableBadge": "Réutilisable : non déduit",
+    "expiresOn": "Expire le",
+    "expiryWarnDays": "Prévenir (jours avant)",
+    "newExpiry": "Nouvelle date de péremption",
+    "expiry": {
+      "expired": "Périmé le {{date}}",
+      "soon": "Expire le {{date}} (dans {{days}} j)",
+      "ok": "Expire le {{date}}"
+    },
+    "expiryFilter": "Péremption",
+    "expiryFilters": {
+      "all": "Tous",
+      "expiring": "Bientôt périmés",
+      "expired": "Périmés",
+      "any": "Avec date"
+    },
+    "sortBy": "Trier par",
+    "sorts": {
+      "name": "Nom",
+      "expiry": "Péremption"
+    },
+    "expiringCount": "Bientôt périmés",
+    "expiredCount": "Périmés"
   },
   "export": {
     "title": "Exporter",
@@ -2120,7 +2171,9 @@
       "stock_last_one": "{{title}} : dernier exemplaire disponible chez {{detail}}",
       "stock_back": "{{title}} est de nouveau en stock chez {{detail}}",
       "consumable_low": "{{title}} : stock bas ({{detail}})",
-      "consumable_out": "{{title}} : rupture de stock ({{detail}})"
+      "consumable_out": "{{title}} : rupture de stock ({{detail}})",
+      "consumable_expiring": "{{title}} : expire bientôt ({{detail}})",
+      "consumable_expired": "{{title}} : périmé ({{detail}})"
     }
   },
   "loans": {
@@ -2194,8 +2247,17 @@
       "deductNo": "Marquer fait sans déduire",
       "deducted": "stock déduit",
       "count": "{{count}} matériaux",
-      "countShort": "{{count}} matériaux, stock insuffisant"
-    }
+      "countShort": "{{count}} matériaux, stock insuffisant",
+      "unit": "Unité",
+      "reusable": "Réutilisable : non déduit",
+      "toolUnavailable": "outil indisponible",
+      "expired": "matériel périmé ({{date}})",
+      "willDeduct": "Sera déduit du stock",
+      "wontDeduct": "Non déduit (réutilisable)"
+    },
+    "expiryEventTitle": "Péremption de {{name}}",
+    "expirySoon": "Expire : {{name}}",
+    "expiryExpired": "Périmé : {{name}}"
   },
   "tags": {
     "title": "Étiquettes",

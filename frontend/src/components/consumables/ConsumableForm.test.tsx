@@ -28,6 +28,7 @@ vi.mock("./LocationSelect", () => ({
 
 const EXISTING: Consumable = {
   id: "c1", name: "AA", category: "batteries", unit: "u", quantity: 4, minStock: 2,
+  consumesOnUse: true, expiresOn: null, expiryWarnDays: 30, expiryStatus: "none", daysToExpiry: null,
   locationId: null, locationPath: null, notes: null, hasPhoto: true, isLow: false, isOut: false,
   createdAt: "", updatedAt: "",
 };
@@ -42,10 +43,9 @@ describe("ConsumableForm", () => {
 
   it("submits the new consumable with its initial quantity and a free category", async () => {
     const onSubmit = vi.fn();
-    render(<ConsumableForm categories={["batteries"]} isLoading={false} onSubmit={onSubmit} onCancel={vi.fn()} />);
+    render(<ConsumableForm categories={["batteries", "adhesives"]} isLoading={false} onSubmit={onSubmit} onCancel={vi.fn()} />);
     await userEvent.type(screen.getByLabelText("consumables.name"), "Glue");
-    await userEvent.clear(screen.getByLabelText("consumables.category"));
-    await userEvent.type(screen.getByLabelText("consumables.category"), "adhesives");
+    await userEvent.selectOptions(screen.getByLabelText("consumables.category"), "adhesives");
     await userEvent.clear(screen.getByLabelText("consumables.initialQuantity"));
     await userEvent.type(screen.getByLabelText("consumables.initialQuantity"), "3");
     await userEvent.type(screen.getByLabelText("consumables.minStock"), "1");
@@ -76,7 +76,7 @@ describe("ConsumableForm", () => {
 describe("MovementForm", () => {
   it("submits an exit with quantity, reason and date", async () => {
     const onSubmit = vi.fn();
-    render(<MovementForm consumable={EXISTING} isLoading={false} onSubmit={onSubmit} onCancel={vi.fn()} />);
+    render(<MovementForm consumable={{ ...EXISTING, unit: "kg" }} isLoading={false} onSubmit={onSubmit} onCancel={vi.fn()} />);
     await userEvent.selectOptions(screen.getByLabelText("consumables.kind"), "out");
     await userEvent.type(screen.getByLabelText("consumables.quantity"), "1.5");
     await userEvent.type(screen.getByLabelText("consumables.reason"), "used");

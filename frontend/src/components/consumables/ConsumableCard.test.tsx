@@ -18,6 +18,7 @@ vi.mock("react-i18next", () => ({
 
 const BASE: Consumable = {
   id: "c1", name: "CR2032", category: "batteries", unit: "u", quantity: 2, minStock: 5,
+  consumesOnUse: true, expiresOn: null, expiryWarnDays: 30, expiryStatus: "none", daysToExpiry: null,
   locationId: null, locationPath: "Office > Shelf", notes: "Coin cells", hasPhoto: false,
   isLow: true, isOut: false, createdAt: "2026-12-01T00:00:00", updatedAt: "2026-12-01T00:00:00",
 };

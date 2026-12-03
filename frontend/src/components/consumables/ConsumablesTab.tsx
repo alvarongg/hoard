@@ -25,18 +25,34 @@ type Dialog =
   | { kind: "history"; consumable: Consumable }
   | { kind: "delete"; consumable: Consumable };
 
-const NO_FILTERS: ConsumableFilterState = { search: "", category: "", lowOnly: false };
+const NO_FILTERS: ConsumableFilterState = {
+  search: "",
+  category: "",
+  lowOnly: false,
+  expiry: "",
+  sort: "name",
+};
 
 /** Consumables stock: summary, filters, card/list views and the stock dialogs. */
 export function ConsumablesTab() {
   const { t } = useTranslation();
-  const [filters, setFilters] = useState(NO_FILTERS);
+  // Calendar expiry events link here with ?consumable=<name>.
+  const [filters, setFilters] = useState<ConsumableFilterState>(() => ({
+    ...NO_FILTERS,
+    search: new URLSearchParams(window.location.search).get("consumable") ?? "",
+  }));
   const [view, setView] = useState<ConsumableView>("cards");
   const [dialog, setDialog] = useState<Dialog | null>(null);
   const [moveError, setMoveError] = useState<string>();
   const [photoError, setPhotoError] = useState<string>();
   const search = useDeferredValue(filters.search);
-  const list = useConsumables({ search, category: filters.category, lowOnly: filters.lowOnly });
+  const list = useConsumables({
+    search,
+    category: filters.category,
+    lowOnly: filters.lowOnly,
+    expiry: filters.expiry,
+    sort: filters.sort,
+  });
   const summary = useConsumableSummary();
   const categoryStats = useConsumableCategoryStats();
   const items = list.data ?? [];

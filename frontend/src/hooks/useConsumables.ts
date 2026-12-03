@@ -7,6 +7,7 @@ import type {
   ConsumableFilters,
   ConsumableInput,
   ConsumableSummary,
+  ExpiryEvent,
   MovementInput,
   StockMovement,
 } from "../types/consumable";
@@ -27,7 +28,15 @@ function useInvalidate() {
 export function useConsumables(filters: ConsumableFilters = {}) {
   const invalidate = useInvalidate();
   const query = useQuery<Consumable[], Error>({
-    queryKey: [...KEY, "list", filters.search ?? "", filters.category ?? "", !!filters.lowOnly],
+    queryKey: [
+      ...KEY,
+      "list",
+      filters.search ?? "",
+      filters.category ?? "",
+      !!filters.lowOnly,
+      filters.expiry ?? "",
+      filters.sort ?? "name",
+    ],
     queryFn: () => consumablesApi.list(filters),
   });
   const create = useMutation<Consumable, Error, ConsumableCreate>({
@@ -73,5 +82,14 @@ export function useConsumableMovements(id: string | undefined) {
     queryKey: [...KEY, "movements", id],
     queryFn: () => consumablesApi.movements(id as string),
     enabled: Boolean(id),
+  });
+}
+
+/** Expiry dates inside a calendar window (shown next to the maintenance tasks). */
+export function useExpiryEvents(start: string | undefined, end: string | undefined) {
+  return useQuery<ExpiryEvent[], Error>({
+    queryKey: [...KEY, "expiries", start, end],
+    queryFn: () => consumablesApi.expiryEvents(start as string, end as string),
+    enabled: Boolean(start && end),
   });
 }

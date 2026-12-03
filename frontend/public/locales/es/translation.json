@@ -860,7 +860,8 @@
     "errors": {
       "nameRequired": "El nombre es obligatorio",
       "negative": "Las cantidades no pueden ser negativas",
-      "photoFailed": "Se guardó, pero no se pudo subir la foto: {{message}}"
+      "photoFailed": "Se guardó, pero no se pudo subir la foto: {{message}}",
+      "categoryUnitRequired": "Elegí una categoría y una unidad"
     },
     "categoryGroups": {
       "power": "Energía",
@@ -869,7 +870,57 @@
       "organization": "Embalaje y organización",
       "other": "Otros"
     },
-    "allCategoriesCount": "Todas las categorías ({{count}})"
+    "allCategoriesCount": "Todas las categorías ({{count}})",
+    "customCategory": "Otra categoría...",
+    "customCategoryName": "Nombre de la categoría propia",
+    "customUnit": "Otra unidad...",
+    "customUnitName": "Nombre de la unidad propia",
+    "units": {
+      "u": "u (unidades)",
+      "par": "par",
+      "caja": "caja",
+      "paquete": "paquete",
+      "rollo": "rollo",
+      "mg": "mg (miligramos)",
+      "g": "g (gramos)",
+      "kg": "kg (kilos)",
+      "ml": "ml (mililitros)",
+      "l": "l (litros)",
+      "mm": "mm (milímetros)",
+      "cm": "cm (centímetros)",
+      "m": "m (metros)"
+    },
+    "unitGroups": {
+      "count": "Unidades",
+      "mass": "Masa",
+      "volume": "Volumen",
+      "length": "Longitud"
+    },
+    "reusable": "Es reutilizable (no se gasta al usarse)",
+    "reusableHint": "Las herramientas se asocian a los mantenimientos como necesarias, pero nunca se descuentan del stock.",
+    "reusableBadge": "Reutilizable: no se descuenta",
+    "expiresOn": "Vence el",
+    "expiryWarnDays": "Avisar con (días)",
+    "newExpiry": "Nueva fecha de vencimiento",
+    "expiry": {
+      "expired": "Vencido el {{date}}",
+      "soon": "Vence el {{date}} (en {{days}} d)",
+      "ok": "Vence el {{date}}"
+    },
+    "expiryFilter": "Vencimiento",
+    "expiryFilters": {
+      "all": "Todos",
+      "expiring": "Por vencer",
+      "expired": "Vencidos",
+      "any": "Con fecha"
+    },
+    "sortBy": "Ordenar por",
+    "sorts": {
+      "name": "Nombre",
+      "expiry": "Vencimiento"
+    },
+    "expiringCount": "Por vencer",
+    "expiredCount": "Vencidos"
   },
   "export": {
     "title": "Exportar",
@@ -2120,7 +2171,9 @@
       "stock_last_one": "{{title}}: última unidad disponible en {{detail}}",
       "stock_back": "{{title}} volvió a tener stock en {{detail}}",
       "consumable_low": "{{title}}: stock bajo ({{detail}})",
-      "consumable_out": "{{title}}: sin stock ({{detail}})"
+      "consumable_out": "{{title}}: sin stock ({{detail}})",
+      "consumable_expiring": "{{title}}: vence pronto ({{detail}})",
+      "consumable_expired": "{{title}}: vencido ({{detail}})"
     }
   },
   "loans": {
@@ -2194,8 +2247,17 @@
       "deductNo": "Marcar hecho sin descontar",
       "deducted": "stock descontado",
       "count": "{{count}} materiales",
-      "countShort": "{{count}} materiales, falta stock"
-    }
+      "countShort": "{{count}} materiales, falta stock",
+      "unit": "Unidad",
+      "reusable": "Reutilizable: no se descuenta",
+      "toolUnavailable": "herramienta no disponible",
+      "expired": "material vencido ({{date}})",
+      "willDeduct": "Se descontará del stock",
+      "wontDeduct": "No se descuenta (reutilizable)"
+    },
+    "expiryEventTitle": "Vencimiento de {{name}}",
+    "expirySoon": "Vence: {{name}}",
+    "expiryExpired": "Vencido: {{name}}"
   },
   "tags": {
     "title": "Etiquetas",

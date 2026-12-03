@@ -860,7 +860,8 @@
     "errors": {
       "nameRequired": "Name is required",
       "negative": "Quantities cannot be negative",
-      "photoFailed": "Saved, but the photo could not be uploaded: {{message}}"
+      "photoFailed": "Saved, but the photo could not be uploaded: {{message}}",
+      "categoryUnitRequired": "Choose a category and a unit"
     },
     "categoryGroups": {
       "power": "Power",
@@ -869,7 +870,57 @@
       "organization": "Packaging & organization",
       "other": "Other"
     },
-    "allCategoriesCount": "All categories ({{count}})"
+    "allCategoriesCount": "All categories ({{count}})",
+    "customCategory": "Other category...",
+    "customCategoryName": "Name of your own category",
+    "customUnit": "Other unit...",
+    "customUnitName": "Name of your own unit",
+    "units": {
+      "u": "u (units)",
+      "par": "pair",
+      "caja": "box",
+      "paquete": "pack",
+      "rollo": "roll",
+      "mg": "mg (milligrams)",
+      "g": "g (grams)",
+      "kg": "kg (kilograms)",
+      "ml": "ml (millilitres)",
+      "l": "l (litres)",
+      "mm": "mm (millimetres)",
+      "cm": "cm (centimetres)",
+      "m": "m (metres)"
+    },
+    "unitGroups": {
+      "count": "Units",
+      "mass": "Mass",
+      "volume": "Volume",
+      "length": "Length"
+    },
+    "reusable": "Reusable (not used up)",
+    "reusableHint": "Tools are linked to maintenance tasks as needed, but are never deducted from stock.",
+    "reusableBadge": "Reusable: not deducted",
+    "expiresOn": "Expires on",
+    "expiryWarnDays": "Warn (days before)",
+    "newExpiry": "New expiry date",
+    "expiry": {
+      "expired": "Expired on {{date}}",
+      "soon": "Expires {{date}} (in {{days}} d)",
+      "ok": "Expires {{date}}"
+    },
+    "expiryFilter": "Expiry",
+    "expiryFilters": {
+      "all": "All",
+      "expiring": "Expiring soon",
+      "expired": "Expired",
+      "any": "With a date"
+    },
+    "sortBy": "Sort by",
+    "sorts": {
+      "name": "Name",
+      "expiry": "Expiry"
+    },
+    "expiringCount": "Expiring soon",
+    "expiredCount": "Expired"
   },
   "export": {
     "title": "Export",
@@ -2120,7 +2171,9 @@
       "stock_last_one": "{{title}}: last unit available at {{detail}}",
       "stock_back": "{{title}} is back in stock at {{detail}}",
       "consumable_low": "{{title}}: low stock ({{detail}})",
-      "consumable_out": "{{title}}: out of stock ({{detail}})"
+      "consumable_out": "{{title}}: out of stock ({{detail}})",
+      "consumable_expiring": "{{title}}: expires soon ({{detail}})",
+      "consumable_expired": "{{title}}: expired ({{detail}})"
     }
   },
   "loans": {
@@ -2194,8 +2247,17 @@
       "deductNo": "Mark done without subtracting",
       "deducted": "stock subtracted",
       "count": "{{count}} materials",
-      "countShort": "{{count}} materials, stock is short"
-    }
+      "countShort": "{{count}} materials, stock is short",
+      "unit": "Unit",
+      "reusable": "Reusable: not deducted",
+      "toolUnavailable": "tool not available",
+      "expired": "expired material ({{date}})",
+      "willDeduct": "Will be deducted from stock",
+      "wontDeduct": "Not deducted (reusable)"
+    },
+    "expiryEventTitle": "Expiry of {{name}}",
+    "expirySoon": "Expires: {{name}}",
+    "expiryExpired": "Expired: {{name}}"
   },
   "tags": {
     "title": "Tags",

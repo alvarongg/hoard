@@ -21,7 +21,14 @@ export function MaterialsList({ materials, compact = false }: MaterialsListProps
             {m.name} × {formatQuantity(m.quantity, i18n.language)} {m.unit}
           </span>
           {m.consumableDeleted && <Badge tone="neutral" label={t("maintenance.materials.deleted")} />}
-          {m.shortage && (
+          {m.reusable && <Badge tone="neutral" icon="♻" label={t("maintenance.materials.reusable")} />}
+          {m.reusable && m.shortage && (
+            <Badge tone="danger" icon="⚠" label={t("maintenance.materials.toolUnavailable")} />
+          )}
+          {m.expired && (
+            <Badge tone="danger" icon="⌛" label={t("maintenance.materials.expired", { date: m.expiresOn ?? "" })} />
+          )}
+          {m.shortage && !m.reusable && (
             <Badge
               tone="danger"
               icon="⚠"

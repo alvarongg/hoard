@@ -9,6 +9,7 @@ import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
+import { useExpiryEvents } from "../hooks/useConsumables";
 import { useMaintenancePlanner } from "../hooks/useMaintenancePlanner";
 import { monthGrid } from "../lib/dates";
 import type { MaintenanceRange, MaintenanceState } from "../types/maintenance";
@@ -31,6 +32,11 @@ export function MaintenancePage() {
       ? { state: "all", start: grid[0]?.date, end: grid[grid.length - 1]?.date }
       : { state };
   const { data: entries = [], isLoading, isError, complete } = useMaintenancePlanner(range);
+
+  const expiries = useExpiryEvents(
+    view === "calendar" ? grid[0]?.date : undefined,
+    view === "calendar" ? grid[grid.length - 1]?.date : undefined,
+  );
 
   const shiftMonth = (delta: number) => {
     const next = new Date(cursor.year, cursor.month + delta, 1);
@@ -82,7 +88,7 @@ export function MaintenancePage() {
       {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
       {view === "calendar" && !isLoading && (
-        <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} />
+        <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} expiries={expiries.data} />
       )}
       {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
       {view === "list" && entries.length > 0 && (

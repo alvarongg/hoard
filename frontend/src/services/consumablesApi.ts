@@ -6,15 +6,18 @@ import type {
   ConsumableFilters,
   ConsumableInput,
   ConsumableSummary,
+  ExpiryEvent,
   MovementInput,
   StockMovement,
 } from "../types/consumable";
 
-function filtersQuery({ search, category, lowOnly }: ConsumableFilters): string {
+function filtersQuery({ search, category, lowOnly, expiry, sort }: ConsumableFilters): string {
   const params = new URLSearchParams();
   if (search?.trim()) params.set("search", search.trim());
   if (category) params.set("category", category);
   if (lowOnly) params.set("low_only", "true");
+  if (expiry) params.set("expiry", expiry);
+  if (sort && sort !== "name") params.set("sort", sort);
   const qs = params.toString();
   return qs ? `?${qs}` : "";
 }
@@ -55,6 +58,9 @@ export const consumablesApi = {
       method: "POST",
       body: JSON.stringify(toSnakeCase(data)),
     }),
+
+  expiryEvents: (start: string, end: string): Promise<ExpiryEvent[]> =>
+    fetchApi<ExpiryEvent[]>(`/maintenance/expiries?start=${start}&end=${end}`),
 
   uploadPhoto: (id: string, file: File): Promise<Consumable> => {
     const body = new FormData();

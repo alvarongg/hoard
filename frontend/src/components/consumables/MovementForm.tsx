@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { toIsoDate } from "../../lib/dates";
+import { stepForUnit } from "../../lib/consumableUnits";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
@@ -23,13 +24,20 @@ export function MovementForm({ consumable, isLoading, serverError, onSubmit, onC
   const [quantity, setQuantity] = useState("");
   const [reason, setReason] = useState("");
   const [date, setDate] = useState(toIsoDate(new Date()));
+  const [expiresOn, setExpiresOn] = useState(consumable.expiresOn ?? "");
   const options = KINDS.map((value) => ({ value, label: t(`consumables.kinds.${value}`) }));
   const invalid = quantity === "" || Number(quantity) < 0 || (kind !== "adjust" && Number(quantity) <= 0);
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (invalid) return;
-    onSubmit({ kind, quantity: Number(quantity), reason: reason.trim() || null, occurredOn: date });
+    onSubmit({
+      kind,
+      quantity: Number(quantity),
+       reason: reason.trim() || null,
+      occurredOn: date,
+      ...(kind === "in" && expiresOn ? { expiresOn } : {}),
+    });
   };
 
   return (
@@ -42,13 +50,16 @@ export function MovementForm({ consumable, isLoading, serverError, onSubmit, onC
         label={kind === "adjust" ? t("consumables.newLevel") : t("consumables.quantity")}
         type="number"
         min="0"
-        step="any"
+        step={stepForUnit(consumable.unit)}
         value={quantity}
         onChange={(e) => setQuantity(e.target.value)}
         required
       />
       <Input label={t("consumables.reason")} value={reason} onChange={(e) => setReason(e.target.value)} maxLength={300} />
       <Input label={t("consumables.date")} type="date" value={date} onChange={(e) => setDate(e.target.value)} required />
+      {kind === "in" && (
+        <Input label={t("consumables.newExpiry")} type="date" value={expiresOn} onChange={(e) => setExpiresOn(e.target.value)} />
+      )}
       {serverError && <p role="alert" className="text-sm text-red-600">{serverError}</p>}
       <div className="flex gap-2">
         <Button type="submit" isLoading={isLoading} disabled={invalid}>{t("consumables.register")}</Button>

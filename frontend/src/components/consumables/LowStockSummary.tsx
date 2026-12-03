@@ -8,7 +8,7 @@ export function LowStockSummary({ summary }: { summary: ConsumableSummary }) {
   const { t, i18n } = useTranslation();
   return (
     <section aria-label={t("consumables.summaryTitle")} className="grid gap-3 md:grid-cols-[auto_1fr]">
-      <dl className="grid grid-cols-3 gap-3 text-center">
+      <dl className="grid grid-cols-5 gap-3 text-center">
         <div className="rounded-lg border border-gray-200 bg-white px-4 py-2">
           <dt className="text-xs text-gray-600">{t("consumables.totalCount")}</dt>
           <dd className="text-xl font-bold">{summary.total}</dd>
@@ -20,6 +20,14 @@ export function LowStockSummary({ summary }: { summary: ConsumableSummary }) {
         <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-2">
           <dt className="text-xs text-gray-700">{t("consumables.outCount")}</dt>
           <dd className="text-xl font-bold">{summary.outCount}</dd>
+        </div>
+        <div className="rounded-lg border border-orange-200 bg-orange-50 px-4 py-2">
+          <dt className="text-xs text-gray-700">{t("consumables.expiringCount")}</dt>
+          <dd className="text-xl font-bold">{summary.expiringCount}</dd>
+        </div>
+        <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-2">
+          <dt className="text-xs text-gray-700">{t("consumables.expiredCount")}</dt>
+          <dd className="text-xl font-bold">{summary.expiredCount}</dd>
         </div>
       </dl>
       {summary.low.length > 0 && (
