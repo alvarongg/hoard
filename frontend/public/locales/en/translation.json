@@ -629,7 +629,8 @@
       "server": "The server could not complete the operation. Try again; if it keeps happening, check the logs.",
       "validationFields": "Check these fields: {{fields}}",
       "itemOtherCategory": "This item is from another category ({{item}}). This collection is single-category ({{collection}}). Change the collection type to multi-category or pick another item."
-    }
+    },
+    "actionFailed": "The action failed: {{message}}"
   },
   "search": {
     "title": "Search Catalog",
@@ -848,7 +849,8 @@
     "listLabel": "Consumables",
     "errors": {
       "nameRequired": "Name is required",
-      "negative": "Quantities cannot be negative"
+      "negative": "Quantities cannot be negative",
+      "photoFailed": "Saved, but the photo could not be uploaded: {{message}}"
     }
   },
   "export": {

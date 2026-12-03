@@ -10,6 +10,7 @@ import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { Modal } from "../ui/Modal";
+import { MutationError } from "../ui/MutationError";
 import type { Consumable, MovementInput } from "../../types/consumable";
 import { ConsumableForm, type ConsumableFormValues } from "./ConsumableForm";
 import { ConsumableList, type ConsumableView } from "./ConsumableList";
@@ -33,6 +34,7 @@ export function ConsumablesTab() {
   const [view, setView] = useState<ConsumableView>("cards");
   const [dialog, setDialog] = useState<Dialog | null>(null);
   const [moveError, setMoveError] = useState<string>();
+  const [photoError, setPhotoError] = useState<string>();
   const search = useDeferredValue(filters.search);
   const list = useConsumables({ search, category: filters.category, lowOnly: filters.lowOnly });
   const summary = useConsumableSummary();
@@ -41,14 +43,29 @@ export function ConsumablesTab() {
   const close = () => {
     setDialog(null);
     setMoveError(undefined);
+    list.create.reset();
+    list.update.reset();
+    list.setPhoto.reset();
+    list.remove.reset();
   };
 
   const saveForm = (current: Consumable | null, values: ConsumableFormValues) => {
     const { photo, quantity, ...input } = values;
     const done = (saved: Consumable) => {
       if (photo === undefined) return close();
-      list.setPhoto.mutate({ id: saved.id, file: photo }, { onSuccess: close });
+      // The consumable is already saved: close, and report the photo failure on the page.
+      list.setPhoto.mutate(
+        { id: saved.id, file: photo },
+        {
+          onSuccess: close,
+          onError: (e) => {
+            close();
+            setPhotoError(e.message);
+          },
+        },
+      );
     };
+    setPhotoError(undefined);
     if (current) list.update.mutate({ id: current.id, data: input }, { onSuccess: done });
     else list.create.mutate({ ...input, quantity }, { onSuccess: done });
   };
@@ -75,6 +92,11 @@ export function ConsumablesTab() {
         <Button onClick={() => setDialog({ kind: "form", consumable: null })}>{t("consumables.add")}</Button>
       </div>
 
+      {photoError !== undefined && (
+        <p role="alert" className="text-sm text-red-600">
+          {t("consumables.errors.photoFailed", { message: photoError })}
+        </p>
+      )}
       {list.isLoading && <CardGridSkeleton />}
       {list.error && <ErrorMessage message={t("errors.loadFailed")} onRetry={() => list.refetch()} />}
       {!list.isLoading && !list.error && items.length === 0 && <EmptyState title={t("consumables.empty")} />}
@@ -99,6 +121,7 @@ export function ConsumablesTab() {
             onCancel={close}
             onSubmit={(values) => saveForm(dialog.consumable, values)}
           />
+          <MutationError error={list.create.error ?? list.update.error ?? list.setPhoto.error} />
         </Modal>
       )}
       {dialog?.kind === "move" && (
@@ -120,6 +143,7 @@ export function ConsumablesTab() {
       {dialog?.kind === "delete" && (
         <Modal isOpen onClose={close} title={t("consumables.deleteTitle", { name: dialog.consumable.name })}>
           <p className="text-sm text-gray-700">{t("consumables.deleteHint")}</p>
+          <MutationError error={list.remove.error} />
           <div className="mt-4 flex gap-2">
             <Button variant="danger" isLoading={list.remove.isPending} onClick={() => list.remove.mutate(dialog.consumable.id, { onSuccess: close })}>
               {t("common.delete")}

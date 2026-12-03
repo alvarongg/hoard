@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
 import { ErrorMessage } from "../ui/ErrorMessage";
+import { MutationError } from "../ui/MutationError";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { LocationForm } from "./LocationForm";
 import { LocationItemsTable } from "./LocationItemsTable";
@@ -126,6 +127,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
         <ErrorMessage message={t("common.error")} />
       )}
 
+      <MutationError error={moveItems.error} />
       <h3 className="text-lg font-semibold">{t("locations.whatIsHere")}</h3>
       <label className="flex items-center gap-2 text-sm">
         <input type="checkbox" checked={deep} onChange={(e) => { setDeep(e.target.checked); setSelected(new Set()); }} />

@@ -629,7 +629,8 @@
       "server": "El servidor no pudo completar la operación. Probá de nuevo; si sigue pasando, revisá los logs.",
       "validationFields": "Revisá estos campos: {{fields}}",
       "itemOtherCategory": "Este ítem es de otra categoría ({{item}}). Esta colección es de una sola categoría ({{collection}}). Cambiá el tipo de la colección a multi-categoría o elegí otro ítem."
-    }
+    },
+    "actionFailed": "La acción falló: {{message}}"
   },
   "search": {
     "title": "Buscar Catálogo",
@@ -848,7 +849,8 @@
     "listLabel": "Consumibles",
     "errors": {
       "nameRequired": "El nombre es obligatorio",
-      "negative": "Las cantidades no pueden ser negativas"
+      "negative": "Las cantidades no pueden ser negativas",
+      "photoFailed": "Se guardó, pero no se pudo subir la foto: {{message}}"
     }
   },
   "export": {

@@ -5,6 +5,7 @@ import { useMaintenance } from "../../hooks/useCollectorWorkflow";
 import { useCompleteMaintenance } from "../../hooks/useMaintenancePlanner";
 import { toIsoDate } from "../../lib/dates";
 import { Badge } from "../ui/Badge";
+import { MutationError } from "../ui/MutationError";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
 import type { MaterialInput } from "../../types/maintenance";
@@ -72,6 +73,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           <MaterialsPicker value={materials} onChange={setMaterials} />
         </div>
       </form>
+      <MutationError error={create.error ?? complete.error} />
       {pending.length === 0 ? (
         <p className="text-sm text-gray-600">{t("maintenance.nonePending")}</p>
       ) : (
