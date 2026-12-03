@@ -14,13 +14,14 @@ from sqlalchemy.orm import ORMExecuteState, Session, with_loader_criteria
 
 from api.models.catalog import CatalogItem
 from api.models.collection import CollectionItem
+from api.models.consumable import Consumable
 from api.models.wishlist import WishlistItem
 
 #: Execution option that disables the filter for one statement.
 INCLUDE_DELETED = "include_deleted"
 
 #: Models that support the trash.
-SOFT_DELETE_MODELS: tuple[type, ...] = (CollectionItem, CatalogItem, WishlistItem)
+SOFT_DELETE_MODELS: tuple[type, ...] = (CollectionItem, CatalogItem, WishlistItem, Consumable)
 
 
 def _hide_deleted(state: ORMExecuteState) -> None:

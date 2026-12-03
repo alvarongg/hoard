@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime
 from typing import TYPE_CHECKING
 
-from sqlalchemy import Boolean, Date, ForeignKey, Integer, String, Text
+from sqlalchemy import Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from api.models.base import DBUUID, Base, TimestampMixin, UUIDMixin
@@ -35,9 +35,18 @@ class MaintenanceSchedule(UUIDMixin, TimestampMixin, Base):
     is_done: Mapped[bool] = mapped_column(Boolean, default=False)
     done_date: Mapped[date | None] = mapped_column(Date, nullable=True)
     done_notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    #: Set once the materials were deducted from stock (makes the deduction idempotent).
+    stock_deducted_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 
     collection_item: Mapped[CollectionItem] = relationship(
         back_populates="maintenance_schedules",
+    )
+    materials: Mapped[list[MaintenanceMaterial]] = relationship(
+        back_populates="schedule",
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+        lazy="selectin",
+        order_by="MaintenanceMaterial.name",
     )
 
     def __repr__(self) -> str:
@@ -45,3 +54,28 @@ class MaintenanceSchedule(UUIDMixin, TimestampMixin, Base):
             f"<MaintenanceSchedule(id={self.id!r}, "
             f"type={self.maintenance_type!r}, due={self.due_date!r})>"
         )
+
+
+class MaintenanceMaterial(UUIDMixin, Base):
+    """A consumable (with quantity) needed by a maintenance task.
+
+    ``name``/``unit`` are snapshots, so a deleted consumable never breaks the task.
+    """
+
+    __tablename__ = "maintenance_materials"
+    __table_args__ = (
+        UniqueConstraint("maintenance_id", "consumable_id", name="uq_maintenance_material"),
+    )
+
+    maintenance_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("maintenance_schedules.id", ondelete="CASCADE"), nullable=False,
+        index=True,
+    )
+    consumable_id: Mapped[str | None] = mapped_column(
+        DBUUID(), ForeignKey("consumables.id", ondelete="SET NULL"), nullable=True
+    )
+    quantity: Mapped[float] = mapped_column(Float, nullable=False)
+    name: Mapped[str] = mapped_column(String(200), nullable=False)
+    unit: Mapped[str] = mapped_column(String(30), nullable=False, default="u")
+
+    schedule: Mapped[MaintenanceSchedule] = relationship(back_populates="materials")
