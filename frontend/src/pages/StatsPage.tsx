@@ -125,7 +125,7 @@ export function StatsPage() {
           <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.timeline")}
           </h2>
-          <div className="grid gap-4 lg:grid-cols-2">
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
             <InvestmentVsValueChart />
             <CategoryDistributionChart />
             <ValuationOverTimeChart />

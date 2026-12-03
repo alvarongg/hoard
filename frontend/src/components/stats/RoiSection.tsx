@@ -94,7 +94,7 @@ export function RoiSection() {
             <MetricCard label={t("stats.roi")} value={pct(data.total.roiPercentage)}
               numeric={data.total.roiPercentage == null ? undefined : percentMetric(data.total.roiPercentage)} />
           </div>
-          <div className="mt-4 grid gap-4 xl:grid-cols-2">
+          <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4 xl:grid-cols-2">
             <ChartContainer
               title={t("roi.chartTitle")}
               description={t("roi.chartDescription")}

@@ -481,7 +481,7 @@ function HitCard({
             </label>
             <SelectControl
               id={`add-${hit.id}`}
-              className="min-w-0 flex-1 rounded border border-border bg-surface px-2 py-1 text-xs"
+              className="min-w-0 flex-1 py-1 pl-2 text-xs"
               value={target}
               onChange={(e) => setTarget(e.target.value)}
             >
