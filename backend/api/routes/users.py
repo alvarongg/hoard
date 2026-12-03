@@ -64,7 +64,7 @@ async def update_user(
     if user is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
     data = body.model_dump(exclude_unset=True)
-    demoting = (data.get("role") == "user" and user.role == "admin") or (
+    demoting = (data.get("role") not in (None, "admin") and user.role == "admin") or (
         data.get("is_active") is False and user.role == "admin" and user.is_active
     )
     if demoting and await _active_admins(session) <= 1:
