@@ -788,9 +788,19 @@
     "categories": {
       "batteries": "Pilas",
       "rechargeable": "Baterías recargables",
-      "cleaning": "Limpieza",
-      "tools": "Herramientas",
-      "cloths": "Paños",
+      "button_cell": "Pilas de botón y respaldo (CR2032)",
+      "chargers": "Cargadores y cables",
+      "lighting": "Iluminación",
+      "cleaning": "Limpieza (alcohol, limpiacontactos)",
+      "cloths": "Paños y hisopos",
+      "preservation": "Conservación (silica gel, antiamarilleo, grasa)",
+      "adhesives": "Adhesivos y químicos",
+      "tools": "Herramientas (destornilladores, pinzas, soldadura)",
+      "spare_parts": "Repuestos (correas, gomas, lentes)",
+      "packaging": "Protección y embalaje",
+      "storage": "Almacenamiento y organización",
+      "stationery": "Papelería y etiquetado",
+      "printing": "Impresión (tinta, papel)",
       "other": "Otros"
     },
     "allCategories": "Todas las categorías",
@@ -851,7 +861,15 @@
       "nameRequired": "El nombre es obligatorio",
       "negative": "Las cantidades no pueden ser negativas",
       "photoFailed": "Se guardó, pero no se pudo subir la foto: {{message}}"
-    }
+    },
+    "categoryGroups": {
+      "power": "Energía",
+      "care": "Limpieza y conservación",
+      "workshop": "Taller",
+      "organization": "Embalaje y organización",
+      "other": "Otros"
+    },
+    "allCategoriesCount": "Todas las categorías ({{count}})"
   },
   "export": {
     "title": "Exportar",

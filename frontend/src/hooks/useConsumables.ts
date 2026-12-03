@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { consumablesApi } from "../services/consumablesApi";
 import type {
   Consumable,
+  ConsumableCategoryStats,
   ConsumableCreate,
   ConsumableFilters,
   ConsumableInput,
@@ -60,8 +61,8 @@ export function useConsumableSummary() {
   });
 }
 
-export function useConsumableCategories() {
-  return useQuery<string[], Error>({
+export function useConsumableCategoryStats() {
+  return useQuery<ConsumableCategoryStats, Error>({
     queryKey: [...KEY, "categories"],
     queryFn: consumablesApi.categories,
   });

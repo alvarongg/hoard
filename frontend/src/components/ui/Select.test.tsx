@@ -56,3 +56,21 @@ describe("Select", () => {
     expect(results).toHaveNoViolations();
   });
 });
+
+describe("Select grouping", () => {
+  it("renders consecutive options with the same group inside one optgroup", () => {
+    render(
+      <Select
+        label="Category"
+        options={[
+          { value: "a", label: "A", group: "G1" },
+          { value: "b", label: "B", group: "G1" },
+          { value: "c", label: "C", group: "G2" },
+        ]}
+      />,
+    );
+    const groups = screen.getAllByRole("group");
+    expect(groups.map((g) => g.getAttribute("label"))).toEqual(["G1", "G2"]);
+    expect(screen.getAllByRole("option")).toHaveLength(3);
+  });
+});

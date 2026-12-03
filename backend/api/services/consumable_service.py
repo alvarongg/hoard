@@ -80,9 +80,15 @@ class ConsumableService:
 
     async def categories(self) -> list[str]:
         """Default categories plus any custom one already in use."""
-        rows = (await self._db.execute(select(Consumable.category).distinct())).scalars().all()
-        extra = sorted({c for c in rows if c and c not in DEFAULT_CONSUMABLE_CATEGORIES})
+        counts = await self.category_counts()
+        extra = sorted(c for c in counts if c not in DEFAULT_CONSUMABLE_CATEGORIES)
         return [*DEFAULT_CONSUMABLE_CATEGORIES, *extra]
+
+    async def category_counts(self) -> dict[str, int]:
+        """Number of (non-deleted) consumables per category in use."""
+        stmt = select(Consumable.category, func.count()).group_by(Consumable.category)
+        rows = (await self._db.execute(stmt)).all()
+        return {category: count for category, count in rows if category}
 
     async def summary(self) -> ConsumableSummary:
         total = (await self._db.execute(select(func.count()).select_from(Consumable))).scalar_one()

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { categoryGroup, categoryIcon, totalCount } from "../../lib/consumableCategories";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
@@ -13,6 +14,8 @@ export interface ConsumableFilterState {
 interface ConsumablesToolbarProps {
   filters: ConsumableFilterState;
   categories: string[];
+  /** Consumables per category; omitted counts are not shown. */
+  counts?: Record<string, number>;
   view: ConsumableView;
   onFilters: (next: ConsumableFilterState) => void;
   onView: (view: ConsumableView) => void;
@@ -21,13 +24,17 @@ interface ConsumablesToolbarProps {
 const VIEWS: ConsumableView[] = ["cards", "list"];
 
 /** Search, category filter, low-stock toggle and card/list switch. */
-export function ConsumablesToolbar({ filters, categories, view, onFilters, onView }: ConsumablesToolbarProps) {
+export function ConsumablesToolbar({ filters, categories, counts = {}, view, onFilters, onView }: ConsumablesToolbarProps) {
   const { t } = useTranslation();
   const options = [
-    { value: "", label: t("consumables.allCategories") },
+    {
+      value: "",
+      label: t("consumables.allCategoriesCount", { count: totalCount(counts) }),
+    },
     ...categories.map((value) => ({
       value,
-      label: t(`consumables.categories.${value}`, { defaultValue: value }),
+      label: `${categoryIcon(value)} ${t(`consumables.categories.${value}`, { defaultValue: value })} (${counts[value] ?? 0})`,
+      group: t(`consumables.categoryGroups.${categoryGroup(value)}`),
     })),
   ];
   return (

@@ -1,6 +1,7 @@
 import { API_BASE_URL, fetchApi, toSnakeCase } from "./api";
 import type {
   Consumable,
+  ConsumableCategoryStats,
   ConsumableCreate,
   ConsumableFilters,
   ConsumableInput,
@@ -29,8 +30,8 @@ export const consumablesApi = {
 
   summary: (): Promise<ConsumableSummary> => fetchApi<ConsumableSummary>("/consumables/summary"),
 
-  categories: async (): Promise<string[]> =>
-    (await fetchApi<{ categories: string[] }>("/consumables/categories")).categories,
+  categories: (): Promise<ConsumableCategoryStats> =>
+    fetchApi<ConsumableCategoryStats>("/consumables/categories"),
 
   create: (data: ConsumableCreate): Promise<Consumable> =>
     fetchApi<Consumable>("/consumables", {
