@@ -17,7 +17,9 @@ from api.schemas.maintenance import (
     MaintenanceEntry,
     MaintenanceResponse,
     MaintenanceUpdate,
+    StockDeduction,
 )
+from api.services.maintenance_material_service import MaintenanceMaterialService
 from core import events
 from core.exceptions import NotFoundError, ValidationError
 
@@ -29,6 +31,7 @@ class MaintenanceService:
 
     def __init__(self, db: AsyncSession) -> None:
         self._db = db
+        self._materials = MaintenanceMaterialService(db)
 
     async def list_for_item(
         self, collection_item_id: str
@@ -41,18 +44,23 @@ class MaintenanceService:
             )
             .order_by(MaintenanceSchedule.due_date)
         )
-        return list(result.scalars().all())
+        rows = list(result.scalars().all())
+        await self._materials.annotate(rows)
+        return rows
 
     async def create(
         self, collection_item_id: str, data: MaintenanceCreate
     ) -> MaintenanceSchedule:
         await self._get_item(collection_item_id)
         sched = MaintenanceSchedule(
-            collection_item_id=collection_item_id, **data.model_dump()
+            collection_item_id=collection_item_id,
+            **data.model_dump(exclude={"materials"}),
         )
+        await self._materials.set_materials(sched, data.materials)
         self._db.add(sched)
         await self._db.commit()
         await self._db.refresh(sched)
+        await self._materials.annotate([sched])
         await events.publish(events.MAINTENANCE_CREATED, self._event(sched))
         return sched
 
@@ -62,10 +70,14 @@ class MaintenanceService:
         sched = await self._db.get(MaintenanceSchedule, schedule_id)
         if sched is None:
             raise NotFoundError(f"Maintenance '{schedule_id}' not found")
-        for field, value in data.model_dump(exclude_unset=True).items():
+        changes = data.model_dump(exclude_unset=True, exclude={"materials"})
+        for field, value in changes.items():
             setattr(sched, field, value)
+        if data.materials is not None:
+            await self._materials.set_materials(sched, data.materials)
         await self._db.commit()
         await self._db.refresh(sched)
+        await self._materials.annotate([sched])
         return sched
 
     async def delete(self, schedule_id: str) -> None:
@@ -86,7 +98,9 @@ class MaintenanceService:
             stmt = stmt.where(MaintenanceSchedule.due_date <= before)
         stmt = stmt.order_by(MaintenanceSchedule.due_date)
         result = await self._db.execute(stmt)
-        return list(result.scalars().all())
+        rows = list(result.scalars().all())
+        await self._materials.annotate(rows)
+        return rows
 
     async def complete(
         self, schedule_id: str, data: MaintenanceComplete
@@ -111,15 +125,21 @@ class MaintenanceService:
                 notes=sched.notes,
                 interval_days=sched.interval_days,
             )
+            self._materials.copy_materials(sched, following)
             self._db.add(following)
+        deduction: StockDeduction | None = None
+        if data.deduct_stock:
+            deduction = await self._materials.deduct(sched, done_date)
         await self._db.commit()
         await self._db.refresh(sched)
         if following is not None:
             await self._db.refresh(following)
+        await self._materials.annotate([s for s in (sched, following) if s is not None])
         await events.publish(events.MAINTENANCE_COMPLETED, self._event(sched))
         return MaintenanceCompleteResult(
             completed=MaintenanceResponse.model_validate(sched),
             next=MaintenanceResponse.model_validate(following) if following else None,
+            deduction=deduction,
         )
 
     async def list_entries(
@@ -156,7 +176,8 @@ class MaintenanceService:
         if end is not None:
             stmt = stmt.where(MaintenanceSchedule.due_date <= end)
         stmt = stmt.order_by(MaintenanceSchedule.due_date)
-        rows = (await self._db.execute(stmt)).scalars().all()
+        rows = list((await self._db.execute(stmt)).scalars().all())
+        await self._materials.annotate(rows)
         return [self._entry(sched, today) for sched in rows]
 
     @staticmethod

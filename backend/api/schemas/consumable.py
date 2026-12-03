@@ -1,0 +1,99 @@
+"""Pydantic v2 schemas for the consumables stock."""
+
+from __future__ import annotations
+
+from datetime import date, datetime
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field
+
+from api.schemas._types import StrUUID
+
+MovementKind = Literal["in", "out", "adjust"]
+#: Suggested categories; the field is free text so the user can add their own.
+DEFAULT_CONSUMABLE_CATEGORIES: tuple[str, ...] = (
+    "batteries",
+    "rechargeable",
+    "cleaning",
+    "tools",
+    "cloths",
+    "other",
+)
+MAX_QUANTITY = 1_000_000
+
+
+class ConsumableBase(BaseModel):
+    """Editable fields of a consumable (the quantity changes only via movements)."""
+
+    name: str = Field(..., min_length=1, max_length=200)
+    category: str = Field("other", min_length=1, max_length=100)
+    unit: str = Field("u", min_length=1, max_length=30)
+    min_stock: float = Field(0, ge=0, le=MAX_QUANTITY)
+    location_id: StrUUID | None = None
+    notes: str | None = None
+
+
+class ConsumableCreate(ConsumableBase):
+    """Create a consumable; ``quantity`` is recorded as its first movement."""
+
+    quantity: float = Field(0, ge=0, le=MAX_QUANTITY)
+
+
+class ConsumableUpdate(BaseModel):
+    """Partial update (all optional)."""
+
+    name: str | None = Field(None, min_length=1, max_length=200)
+    category: str | None = Field(None, min_length=1, max_length=100)
+    unit: str | None = Field(None, min_length=1, max_length=30)
+    min_stock: float | None = Field(None, ge=0, le=MAX_QUANTITY)
+    location_id: StrUUID | None = None
+    notes: str | None = None
+
+
+class ConsumableResponse(ConsumableBase):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: StrUUID
+    quantity: float
+    has_photo: bool = False
+    location_path: str | None = None
+    is_low: bool = False
+    is_out: bool = False
+    created_at: datetime
+    updated_at: datetime
+
+
+class ConsumableSummary(BaseModel):
+    """Counters and the list of consumables at/below their minimum."""
+
+    total: int
+    low_count: int
+    out_count: int
+    low: list[ConsumableResponse]
+
+
+class MovementCreate(BaseModel):
+    """Register a movement. For ``adjust`` the quantity is the NEW stock level."""
+
+    kind: MovementKind
+    quantity: float = Field(..., ge=0, le=MAX_QUANTITY)
+    reason: str | None = Field(None, max_length=300)
+    occurred_on: date | None = Field(None, description="Defaults to today")
+
+
+class MovementResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: StrUUID
+    consumable_id: StrUUID
+    kind: str
+    delta: float
+    quantity_after: float
+    reason: str | None = None
+    occurred_on: date
+    maintenance_id: StrUUID | None = None
+    created_at: datetime
+
+
+class CategoriesResponse(BaseModel):
+    categories: list[str]

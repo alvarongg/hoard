@@ -14,6 +14,7 @@ from api.models.catalog import CatalogItem
 from api.models.price_watch import PriceWatch
 from api.models.wishlist import WishlistItem
 from api.schemas.notification import NotificationItem, NotificationSummary
+from api.services.consumable_service import ConsumableService
 from api.services.loan_service import LoanService
 from api.services.maintenance_service import MaintenanceService
 
@@ -41,6 +42,7 @@ class NotificationService:
             *await self._loan_items(today, loan_days_ahead),
             *await self._maintenance_items(today, maintenance_days_ahead),
             *await self._stock_items(),
+            *await self._consumable_items(),
         ]
         items.sort(key=lambda n: (_SEVERITY_ORDER[n.severity], n.due_date or today))
         return NotificationSummary(
@@ -120,6 +122,25 @@ class NotificationService:
                     due_date=changed.date(),
                     days=(date.today() - changed.date()).days,
                     detail=watch.domain,
+                )
+            )
+        return out
+
+
+    async def _consumable_items(self) -> list[NotificationItem]:
+        """Consumables at or below their minimum stock (out of stock is critical)."""
+        out: list[NotificationItem] = []
+        for row in await ConsumableService(self._db).list(low_only=True, limit=500):
+            empty = row.quantity <= 0
+            kind = "consumable_out" if empty else "consumable_low"
+            out.append(
+                NotificationItem(
+                    key=f"consumable:{row.id}:{kind}",
+                    kind=kind,
+                    severity="critical" if empty else "warning",
+                    item_title=row.name,
+                    related_id=row.id,
+                    detail=f"{row.quantity:g}/{row.min_stock:g} {row.unit}",
                 )
             )
         return out
