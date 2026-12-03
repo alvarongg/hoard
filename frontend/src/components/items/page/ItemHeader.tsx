@@ -48,7 +48,7 @@ export function ItemHeader({ item, message }: ItemHeaderProps) {
             </li>
           )}
         </ul>
-        <p role="status" className="mt-2 min-h-5 text-sm text-green-700 dark:text-green-400">
+        <p role="status" className="mt-2 min-h-5 text-sm text-success-soft-fg">
           {message}
         </p>
       </div>

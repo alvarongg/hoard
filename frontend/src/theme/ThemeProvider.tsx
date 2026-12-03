@@ -1,4 +1,4 @@
-import { createContext, useEffect, useState, useCallback, type ReactNode } from "react";
+import { createContext, useEffect, useRef, useState, useCallback, type ReactNode } from "react";
 import type { ThemePreference, ResolvedTheme, ThemeContextValue } from "./types";
 import { readPreference, writePreference, clearPreference, STORAGE_KEY } from "./storage";
 
@@ -21,8 +21,21 @@ function getSystemTheme(): ResolvedTheme {
 /**
  * Apply the theme to the document by adding/removing the 'dark' class.
  */
-function applyTheme(theme: ResolvedTheme): void {
+const TRANSITION_CLASS = "theme-transition";
+const TRANSITION_MS = 250;
+
+function prefersReducedMotion(): boolean {
+  if (document.documentElement.hasAttribute("data-reduce-motion")) return true;
+  return window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches === true;
+}
+
+function applyTheme(theme: ResolvedTheme, animate: boolean): void {
   const root = document.documentElement;
+  const isChange = root.classList.contains("dark") !== (theme === "dark");
+  if (animate && isChange && !prefersReducedMotion()) {
+    root.classList.add(TRANSITION_CLASS);
+    window.setTimeout(() => root.classList.remove(TRANSITION_CLASS), TRANSITION_MS);
+  }
   if (theme === "dark") {
     root.classList.add("dark");
   } else {
@@ -41,8 +54,10 @@ export function ThemeProvider({ children }: ThemeProviderProps): ReactNode {
   });
 
   // Apply theme on mount and when resolvedTheme changes
+  const hasAppliedRef = useRef(false);
   useEffect(() => {
-    applyTheme(resolvedTheme);
+    applyTheme(resolvedTheme, hasAppliedRef.current);
+    hasAppliedRef.current = true;
   }, [resolvedTheme]);
 
   // Listen for system theme changes when preference is 'auto'

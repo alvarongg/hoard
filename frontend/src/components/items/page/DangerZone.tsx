@@ -12,10 +12,10 @@ export function DangerZone({ onDelete }: DangerZoneProps) {
   const { t } = useTranslation();
   const [confirming, setConfirming] = useState(false);
   return (
-    <ItemPanel id="item-danger" title={t("itemTabs.danger")} className="border-red-300">
+    <ItemPanel id="item-danger" title={t("itemTabs.danger")} className="border-danger-soft-border">
       {confirming ? (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-sm text-red-700 dark:text-red-400">{t("itemPage.deleteConfirm")}</span>
+          <span className="text-sm text-danger-soft-fg">{t("itemPage.deleteConfirm")}</span>
           <Button variant="danger" onClick={onDelete}>
             {t("itemPage.deleteYes")}
           </Button>

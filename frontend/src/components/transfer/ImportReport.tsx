@@ -11,11 +11,11 @@ export function ImportReport({ report }: ImportReportProps) {
     <section aria-labelledby="import-report-heading">
       <h3
         id="import-report-heading"
-        className="mb-2 text-sm font-semibold text-gray-900 dark:text-white"
+        className="mb-2 text-sm font-semibold text-content"
       >
         {t("import.report")}
       </h3>
-      <ul className="text-sm text-gray-700 dark:text-gray-300">
+      <ul className="text-sm text-content">
         <li>
           {t("import.toCreate")}: {report.createdCount}
         </li>
@@ -28,10 +28,10 @@ export function ImportReport({ report }: ImportReportProps) {
       </ul>
       {report.errors.length > 0 && (
         <div className="mt-2">
-          <p className="text-sm font-medium text-red-700 dark:text-red-400">
+          <p className="text-sm font-medium text-danger-fg">
             {t("import.partialErrors")}
           </p>
-          <ul className="text-sm text-red-600 dark:text-red-400" role="list">
+          <ul className="text-sm text-danger-fg" role="list">
             {report.errors.map((e, i) => (
               <li key={i}>
                 {t("import.errorRow", { row: e.row })}: {e.message}

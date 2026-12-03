@@ -187,7 +187,7 @@ describe("WishlistCard", () => {
     renderCard({ isAcquired: true });
 
     const article = screen.getByRole("article");
-    expect(article).toHaveClass("bg-green-50");
+    expect(article).toHaveClass("bg-success-soft");
   });
 
   it("has no accessibility violations", async () => {

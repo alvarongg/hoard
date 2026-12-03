@@ -59,7 +59,7 @@ export function ComponentChecklist({
 
   if (!template || template.length === 0) {
     return (
-      <p className="text-sm text-gray-500 italic">
+      <p className="text-sm text-content-muted italic">
         {t("components.template.empty")}
       </p>
     );
@@ -81,7 +81,7 @@ export function ComponentChecklist({
 
       {requiredComponents.length > 0 && (
         <div className="mb-4">
-          <h4 className="text-sm font-medium text-gray-700 mb-2">
+          <h4 className="text-sm font-medium text-content mb-2">
             {t("components.requiredComponents")}
           </h4>
           <div className="space-y-1">
@@ -99,7 +99,7 @@ export function ComponentChecklist({
 
       {optionalComponents.length > 0 && (
         <div>
-          <h4 className="text-sm font-medium text-gray-700 mb-2">
+          <h4 className="text-sm font-medium text-content mb-2">
             {t("components.optionalComponents")}
           </h4>
           <div className="space-y-1">

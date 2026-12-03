@@ -28,8 +28,8 @@ export function AccessoriesPage() {
 
   return (
     <main className="w-full">
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{t("consumables.title")}</h1>
-      <div role="tablist" aria-label={t("consumables.sections")} className="mt-4 flex gap-2 border-b border-gray-200">
+      <h1 className="text-2xl font-bold text-content">{t("consumables.title")}</h1>
+      <div role="tablist" aria-label={t("consumables.sections")} className="mt-4 flex gap-2 border-b border-border">
         {TABS.map((id, index) => (
           <button
             key={id}
@@ -44,8 +44,8 @@ export function AccessoriesPage() {
             tabIndex={tab === id ? 0 : -1}
             onClick={() => setTab(id)}
             onKeyDown={(event) => onKeyDown(event, index)}
-            className={`-mb-px border-b-2 px-4 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 ${
-              tab === id ? "border-blue-600 text-blue-700" : "border-transparent text-gray-600 hover:text-gray-900"
+            className={`-mb-px border-b-2 px-4 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-accent ${
+              tab === id ? "border-accent text-accent-fg" : "border-transparent text-content-muted hover:text-content"
             }`}
           >
             {t(`consumables.tabs.${id}`)}

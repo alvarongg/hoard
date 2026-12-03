@@ -12,6 +12,7 @@ import { AddItemDialog } from "../components/items/AddItemDialog";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Button } from "../components/ui/Button";
+import { SelectControl } from "../components/ui/Select";
 
 export function CollectionDetailPage() {
   const { t } = useTranslation();
@@ -55,25 +56,25 @@ export function CollectionDetailPage() {
         <div>
           <button
             onClick={() => navigate("/collections")}
-            className="text-sm text-blue-600 hover:underline"
+            className="text-sm text-accent-fg hover:underline"
             aria-label={t("navigation.collections")}
           >
             ← {t("navigation.collections")}
           </button>
-          <h1 className="mt-1 text-2xl font-bold text-gray-900">
+          <h1 className="mt-1 text-2xl font-bold text-content">
             {collection.data.name}
           </h1>
           {collection.data.description && (
-            <p className="mt-1 text-gray-600">
+            <p className="mt-1 text-content-muted">
               {collection.data.description}
             </p>
           )}
         </div>
         <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
-          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent underline">
+          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent-fg underline">
             {t("gaps.title")}
           </Link>
-          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent underline">
+          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent-fg underline">
             {t("shelf.title")}
           </Link>
         </nav>
@@ -91,7 +92,7 @@ export function CollectionDetailPage() {
       </section>
 
       <div className="mt-6">
-        <h2 className="text-lg font-semibold text-gray-900">{t("collections.items")}</h2>
+        <h2 className="text-lg font-semibold text-content">{t("collections.items")}</h2>
         <div className="mt-3">
           <MyItemsSearch
             collectionId={id}
@@ -102,15 +103,15 @@ export function CollectionDetailPage() {
 
       {(items.data?.length ?? 0) > 0 && (
         <section aria-label={t("transactions.title")} className="mt-8">
-          <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="text-lg font-semibold text-content">
             {t("transactions.title")}
           </h2>
           <label className="mt-2 block text-sm">
-            <span className="mr-2 text-gray-700 dark:text-gray-300">
+            <span className="mr-2 text-content">
               {t("items.title")}
             </span>
-            <select
-              className="rounded-md border border-gray-300 px-2 py-1 text-sm"
+            <SelectControl
+              className="rounded-md border border-border-strong px-2 py-1 text-sm"
               value={selectedItemId ?? ""}
               onChange={(e) => setSelectedItemId(e.target.value || null)}
             >
@@ -120,7 +121,7 @@ export function CollectionDetailPage() {
                   {`${it.condition} · ${it.id.slice(0, 8)}`}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </label>
           {selectedItemId && (
             <ItemTransactionsSection collectionItemId={selectedItemId} />

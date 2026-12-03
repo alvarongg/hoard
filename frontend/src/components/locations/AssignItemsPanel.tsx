@@ -8,6 +8,7 @@ import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { useAssignableItems, useLocationMutations } from "../../hooks/useLocations";
 import { useCollections } from "../../hooks/useCollections";
 import { useDebouncedValue } from "../../hooks/useDebouncedValue";
+import { SelectControl } from "../ui/Select";
 
 const SEARCH_DEBOUNCE_MS = 300;
 
@@ -62,7 +63,7 @@ export function AssignItemsPanel({ locationId, locationName, onDone }: AssignIte
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("locations.assign.collection")}
-          <select
+          <SelectControl
             value={collectionId}
             onChange={(e) => setCollectionId(e.target.value)}
             className="rounded border border-border bg-surface px-2 py-1"
@@ -71,7 +72,7 @@ export function AssignItemsPanel({ locationId, locationName, onDone }: AssignIte
             {(collections.data ?? []).map((c) => (
               <option key={c.id} value={c.id}>{c.name}</option>
             ))}
-          </select>
+          </SelectControl>
         </label>
       </div>
       {items.isLoading && <LoadingSpinner />}
@@ -96,7 +97,7 @@ export function AssignItemsPanel({ locationId, locationName, onDone }: AssignIte
                   <span className="truncate font-medium" title={item.title}>{item.title}</span>
                   <span className="truncate text-content-muted">{item.collectionName ?? "—"}</span>
                   {item.locationPath ? (
-                    <span className="truncate text-amber-700" title={item.locationPath}>
+                    <span className="truncate text-warning-fg" title={item.locationPath}>
                       {t("locations.assign.willMove", { path: item.locationPath })}
                     </span>
                   ) : (
@@ -112,7 +113,7 @@ export function AssignItemsPanel({ locationId, locationName, onDone }: AssignIte
       <div className="flex flex-wrap items-center gap-3">
         <span className="text-sm" aria-live="polite">{t("locations.selectedCount", { count: selected.size })}</span>
         {willMove > 0 && (
-          <span role="status" className="text-sm text-amber-700">
+          <span role="status" className="text-sm text-warning-fg">
             {t("locations.assign.moveWarning", { count: willMove })}
           </span>
         )}

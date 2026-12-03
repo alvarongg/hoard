@@ -20,7 +20,7 @@ export function CatalogQuickAdd({
   const [tematica, setTematica] = useState("");
 
   return (
-    <fieldset className="rounded border border-gray-300 p-3">
+    <fieldset className="rounded border border-border-strong p-3">
       <legend className="px-1 text-sm font-medium">
         {t("collector.catalogQuickAdd.title")}
       </legend>

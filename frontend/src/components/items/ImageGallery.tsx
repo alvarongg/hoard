@@ -32,7 +32,7 @@ export function ImageGallery({ images, onDelete }: ImageGalleryProps) {
             <button
               type="button"
               onClick={() => setLightboxIndex(index)}
-              className="w-full focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded-md"
+              className="w-full focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 rounded-md"
               aria-label={image.fileName}
             >
               <img
@@ -43,7 +43,7 @@ export function ImageGallery({ images, onDelete }: ImageGalleryProps) {
               />
             </button>
             {image.isPrimary && (
-              <span className="absolute left-1 top-1 rounded bg-blue-600 px-1.5 py-0.5 text-xs text-white">
+              <span className="absolute left-1 top-1 rounded bg-accent px-1.5 py-0.5 text-xs text-white">
                 {t("images.primary")}
               </span>
             )}
@@ -51,7 +51,7 @@ export function ImageGallery({ images, onDelete }: ImageGalleryProps) {
               <button
                 onClick={() => onDelete(image.id)}
                 aria-label={t("images.delete")}
-                className="absolute right-1 top-1 rounded bg-red-600 px-1.5 py-0.5 text-xs text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500"
+                className="absolute right-1 top-1 rounded bg-danger px-1.5 py-0.5 text-xs text-white hover:bg-danger-hover focus:outline-none focus:ring-2 focus:ring-danger"
               >
                 ✕
               </button>

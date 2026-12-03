@@ -85,7 +85,7 @@ export function FxTab() {
             </Button>
           )}
           {refresh.isError && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {t("fx.refreshError")}
             </p>
           )}

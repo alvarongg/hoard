@@ -3,6 +3,7 @@ import type { ItemEditForm } from "../../../hooks/useItemEditForm";
 import { CONDITIONS, CONDITION_KEYS, partName } from "../../../lib/parts";
 import type { ItemCondition } from "../../../types/item";
 import { Button } from "../../ui/Button";
+import { SelectControl } from "../../ui/Select";
 import { ItemPanel } from "./ItemPanel";
 
 export interface TemplatePart {
@@ -58,11 +59,11 @@ export function GoalsPanel({ form, template, onSave, isSaving }: GoalsPanelProps
                   {t("itemPage.improvePart", { part: name })}
                 </label>
                 {sel && (
-                  <select
+                  <SelectControl
                     aria-label={t("itemPage.targetOf", { part: name })}
                     value={sel.targetCondition ?? ""}
                     onChange={(e) => setTarget(p.key, e.target.value)}
-                    className="rounded-md border border-border bg-surface px-2 py-1 text-sm text-content"
+                    className="px-2 py-1"
                   >
                     <option value="">{t("itemPage.noTarget")}</option>
                     {CONDITIONS.map((c) => (
@@ -70,7 +71,7 @@ export function GoalsPanel({ form, template, onSave, isSaving }: GoalsPanelProps
                         {t(CONDITION_KEYS[c])}
                       </option>
                     ))}
-                  </select>
+                  </SelectControl>
                 )}
               </li>
             );

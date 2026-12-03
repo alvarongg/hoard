@@ -29,7 +29,7 @@ export function SearchModeNotice({ mode, className = "" }: SearchModeNoticeProps
     <div
       role="status"
       aria-live="polite"
-      className={`rounded-md border border-yellow-200 bg-yellow-50 px-4 py-3 text-sm text-yellow-800 dark:border-yellow-800 dark:bg-yellow-900/20 dark:text-yellow-200 ${className}`}
+      className={`rounded-md border border-warning-soft-border bg-warning-soft px-4 py-3 text-sm text-warning-soft-fg ${className}`}
     >
       <div className="flex items-center gap-2">
         <svg

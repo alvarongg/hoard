@@ -18,7 +18,7 @@ export function TrashRetention() {
 
   return (
     <form
-      className="mt-8 flex max-w-md flex-col gap-2 rounded-lg border border-gray-200 p-4"
+      className="mt-8 flex max-w-md flex-col gap-2 rounded-lg border border-border p-4"
       onSubmit={(e) => {
         e.preventDefault();
         if (valid) update.mutate({ retentionDays: Number(days) });
@@ -34,14 +34,14 @@ export function TrashRetention() {
         onChange={(e) => setDays(e.target.value)}
         error={valid ? undefined : t("trash.retention.invalid")}
       />
-      <p className="text-sm text-gray-600">{t("trash.retention.hint")}</p>
+      <p className="text-sm text-content-muted">{t("trash.retention.hint")}</p>
       <div>
         <Button type="submit" disabled={!valid || update.isPending}>
           {t("common.save")}
         </Button>
       </div>
       {update.isSuccess && (
-        <p role="status" className="text-sm text-green-700">{t("trash.retention.saved")}</p>
+        <p role="status" className="text-sm text-success-fg">{t("trash.retention.saved")}</p>
       )}
     </form>
   );

@@ -28,7 +28,7 @@ export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSe
       </div>
 
       {showForm && (
-        <div className="mt-3 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <div className="mt-3 rounded-lg border border-border p-4">
           <TransactionForm
             isLoading={create.isPending}
             onCancel={() => setShowForm(false)}

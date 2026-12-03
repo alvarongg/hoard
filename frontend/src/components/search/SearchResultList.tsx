@@ -39,7 +39,7 @@ export function SearchResultList({
         className="flex items-center justify-center py-12"
       >
         <svg
-          className="h-8 w-8 animate-spin text-gray-400"
+          className="h-8 w-8 animate-spin text-content-muted"
           fill="none"
           viewBox="0 0 24 24"
           aria-hidden="true"
@@ -58,7 +58,7 @@ export function SearchResultList({
             d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
           />
         </svg>
-        <span className="ml-2 text-gray-500">{t("common.loading")}</span>
+        <span className="ml-2 text-content-muted">{t("common.loading")}</span>
       </div>
     );
   }
@@ -68,7 +68,7 @@ export function SearchResultList({
       <div
         role="status"
         aria-live="polite"
-        className="py-12 text-center text-gray-500"
+        className="py-12 text-center text-content-muted"
       >
         <p>{emptyMessage ?? t("search.noResults")}</p>
         <p className="mt-2 text-sm">{t("search.noResultsHint")}</p>
@@ -80,7 +80,7 @@ export function SearchResultList({
     <ul
       role="listbox"
       aria-label={t("search.resultsLabel")}
-      className="divide-y divide-gray-200 dark:divide-gray-700"
+      className="divide-y divide-border"
     >
       <RowList count={items.length}>
 {items.map((item, index) => (
@@ -89,21 +89,21 @@ export function SearchResultList({
             type="button"
             role="option"
             onClick={() => onSelect?.(item)}
-            className="w-full cursor-pointer border-none bg-transparent px-4 py-3 text-left hover:bg-gray-50 focus:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500 dark:hover:bg-gray-800 dark:focus:bg-gray-800"
+            className="w-full cursor-pointer border-none bg-transparent px-4 py-3 text-left hover:bg-surface-muted focus:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent"
           >
             <div className="flex items-center justify-between gap-3">
               <ItemCover src={item.coverImageUrl} title={item.title} size="sm" />
               <div className="min-w-0 flex-1">
-                <p className="truncate font-medium text-gray-900 dark:text-white">
+                <p className="truncate font-medium text-content">
                   {item.title}
                 </p>
                 {item.subtitle && (
-                  <p className="mt-1 truncate text-sm text-gray-500 dark:text-gray-400">
+                  <p className="mt-1 truncate text-sm text-content-muted">
                     {item.subtitle}
                   </p>
                 )}
               </div>
-              <span className="ml-3 shrink-0 text-xs text-gray-400 dark:text-gray-500">
+              <span className="ml-3 shrink-0 text-xs text-content-muted">
                 {item.catalogId}
               </span>
             </div>

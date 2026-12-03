@@ -52,7 +52,7 @@ export function CatalogImportPage() {
         </button>
       </form>
       {result && (
-        <p role="status" className="mt-3 text-sm text-green-700">
+        <p role="status" className="mt-3 text-sm text-success-fg">
           {t("catalogLibrary.loaded", {
             created: result.createdCount,
             updated: result.updatedCount,
@@ -61,7 +61,7 @@ export function CatalogImportPage() {
         </p>
       )}
       {error && (
-        <p role="alert" className="mt-3 text-sm text-red-600">
+        <p role="alert" className="mt-3 text-sm text-danger-fg">
           {error}
         </p>
       )}

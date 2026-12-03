@@ -21,7 +21,7 @@ export function AuditsPage() {
         <ul className="flex flex-col divide-y divide-border rounded border border-border">
           {audits.data.map((a) => (
             <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-sm">
-              <Link to={`/audits/${a.id}`} className="font-medium text-accent hover:underline">
+              <Link to={`/audits/${a.id}`} className="font-medium text-accent-fg hover:underline">
                 {a.locationPath}
               </Link>
               <span className="text-content-muted">

@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import type { Urgency } from "../../types/wishlist";
+import { SelectControl } from "../ui/Select";
 
 interface WishlistFiltersProps {
   priority: number | undefined;
@@ -43,18 +44,18 @@ export function WishlistFilters({
   const hasFilters = priority !== undefined || urgency !== undefined || isActive !== undefined || includeAcquired || collectionId !== undefined;
 
   return (
-    <div className="rounded-lg border border-gray-200 bg-white p-4">
+    <div className="rounded-lg border border-border bg-surface p-4">
       <div className="flex flex-wrap items-end gap-4">
         {onCollectionChange && (
           <div>
-            <label htmlFor="filter-collection" className="block text-sm font-medium text-gray-700">
+            <label htmlFor="filter-collection" className="block text-sm font-medium text-content">
               {t("wishlist.filters.collection")}
             </label>
-            <select
+            <SelectControl
               id="filter-collection"
               value={collectionId ?? ""}
               onChange={(e) => onCollectionChange(e.target.value || undefined)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {collections.map((c) => (
@@ -62,22 +63,22 @@ export function WishlistFilters({
                   {c.name}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
         <div>
-          <label htmlFor="filter-priority" className="block text-sm font-medium text-gray-700">
+          <label htmlFor="filter-priority" className="block text-sm font-medium text-content">
             {t("wishlist.filters.priority")}
           </label>
-          <select
+          <SelectControl
             id="filter-priority"
             value={priority ?? ""}
             onChange={(e) => {
               const value = e.target.value;
               onPriorityChange(value ? parseInt(value, 10) : undefined);
             }}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="1">{t("wishlist.priority.critical")}</option>
@@ -85,47 +86,47 @@ export function WishlistFilters({
             <option value="3">{t("wishlist.priority.medium")}</option>
             <option value="4">{t("wishlist.priority.low")}</option>
             <option value="5">{t("wishlist.priority.lowest")}</option>
-          </select>
+          </SelectControl>
         </div>
 
         <div>
-          <label htmlFor="filter-urgency" className="block text-sm font-medium text-gray-700">
+          <label htmlFor="filter-urgency" className="block text-sm font-medium text-content">
             {t("wishlist.filters.urgency")}
           </label>
-          <select
+          <SelectControl
             id="filter-urgency"
             value={urgency ?? ""}
             onChange={(e) => {
               const value = e.target.value as Urgency | "";
               onUrgencyChange(value || undefined);
             }}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="critical">{t("wishlist.urgency.critical")}</option>
             <option value="high">{t("wishlist.urgency.high")}</option>
             <option value="medium">{t("wishlist.urgency.medium")}</option>
             <option value="low">{t("wishlist.urgency.low")}</option>
-          </select>
+          </SelectControl>
         </div>
 
         <div>
-          <label htmlFor="filter-active" className="block text-sm font-medium text-gray-700">
+          <label htmlFor="filter-active" className="block text-sm font-medium text-content">
             {t("wishlist.filters.status")}
           </label>
-          <select
+          <SelectControl
             id="filter-active"
             value={isActive === undefined ? "" : isActive ? "true" : "false"}
             onChange={(e) => {
               const value = e.target.value;
               onIsActiveChange(value === "" ? undefined : value === "true");
             }}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="true">{t("wishlist.filters.activeOnly")}</option>
             <option value="false">{t("wishlist.filters.inactiveOnly")}</option>
-          </select>
+          </SelectControl>
         </div>
 
         <div className="flex items-center gap-2">
@@ -134,9 +135,9 @@ export function WishlistFilters({
             id="filter-acquired"
             checked={includeAcquired}
             onChange={(e) => onIncludeAcquiredChange(e.target.checked)}
-            className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+            className="h-4 w-4 rounded border-border-strong text-accent-fg focus:ring-accent"
           />
-          <label htmlFor="filter-acquired" className="text-sm font-medium text-gray-700">
+          <label htmlFor="filter-acquired" className="text-sm font-medium text-content">
             {t("wishlist.filters.includeAcquired")}
           </label>
         </div>
@@ -145,7 +146,7 @@ export function WishlistFilters({
           <button
             type="button"
             onClick={onClear}
-            className="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="rounded-md border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
           >
             {t("common.clearFilters")}
           </button>

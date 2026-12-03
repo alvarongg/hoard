@@ -5,6 +5,7 @@ import { Button } from "../../components/ui/shadcn/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/shadcn/card";
 import { fxApi } from "../../services/fxApi";
 import type { FxProvider } from "../../types/fx";
+import { SelectControl } from "../../components/ui/Select";
 
 const DOLLAR_CURRENCIES = ["ARS", "USD", "MXN", "CLP", "COP", "UYU", "CAD", "AUD"] as const;
 const FIELD_CLASS =
@@ -95,7 +96,7 @@ export function FxManualCard({ isAdmin }: Props) {
           </form>
         )}
         {error && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {error}
           </p>
         )}
@@ -147,7 +148,7 @@ export function FxManualCard({ isAdmin }: Props) {
               <label htmlFor={`${uid}-base`} className="block text-xs text-content-muted">
                 {t("fxManual.baseCurrency")}
               </label>
-              <select
+              <SelectControl
                 id={`${uid}-base`}
                 className={FIELD_CLASS}
                 disabled={!isAdmin}
@@ -159,13 +160,13 @@ export function FxManualCard({ isAdmin }: Props) {
                     {c}
                   </option>
                 ))}
-              </select>
+              </SelectControl>
             </div>
             <div>
               <label htmlFor={`${uid}-dollar`} className="block text-xs text-content-muted">
                 {t("fxManual.dollarCurrency")}
               </label>
-              <select
+              <SelectControl
                 id={`${uid}-dollar`}
                 className={FIELD_CLASS}
                 disabled={!isAdmin}
@@ -178,14 +179,14 @@ export function FxManualCard({ isAdmin }: Props) {
                     {c}
                   </option>
                 ))}
-              </select>
+              </SelectControl>
               <p className="mt-1 text-xs text-content-muted">{t("fxManual.dollarHint")}</p>
             </div>
             <div>
               <label htmlFor={`${uid}-prov`} className="block text-xs text-content-muted">
                 {t("fxManual.provider")}
               </label>
-              <select
+              <SelectControl
                 id={`${uid}-prov`}
                 className={FIELD_CLASS}
                 disabled={!isAdmin || offline}
@@ -194,7 +195,7 @@ export function FxManualCard({ isAdmin }: Props) {
               >
                 <option value="off">{t("fxManual.providerOff")}</option>
                 <option value="dolarapi">{t("fxManual.providerDolarapi")}</option>
-              </select>
+              </SelectControl>
               <p className="mt-1 text-xs text-content-muted" role={offline ? "status" : undefined}>
                 {offline ? t("fxManual.offlineMode") : t("fxManual.providerHint")}
               </p>

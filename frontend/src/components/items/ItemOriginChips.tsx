@@ -16,7 +16,7 @@ interface Chip {
 
 const TONES: Record<Chip["tone"], string> = {
   path: "border-accent/30 bg-accent/10 text-content",
-  region: "border-blue-300 bg-blue-50 font-semibold text-blue-900",
+  region: "border-accent-soft-border bg-accent-soft font-semibold text-accent-soft-fg",
   plain: "border-border bg-surface-muted text-content-muted",
 };
 

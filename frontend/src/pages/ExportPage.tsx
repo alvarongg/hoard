@@ -5,7 +5,7 @@ export function ExportPage() {
   const { t } = useTranslation();
   return (
     <main>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+      <h1 className="text-2xl font-bold text-content">
         {t("export.title")}
       </h1>
       <div className="mt-4 max-w-md">

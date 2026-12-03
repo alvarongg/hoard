@@ -17,7 +17,7 @@ export function ItemHistory({ itemId, entityType = "collection_item" }: ItemHist
   if (isLoading) return <LoadingSpinner />;
   if (isError) return <ErrorMessage message={t("errors.loadFailed")} onRetry={() => refetch()} />;
   if (!data || data.length === 0) {
-    return <p className="text-sm text-gray-500">{t("history.empty")}</p>;
+    return <p className="text-sm text-content-muted">{t("history.empty")}</p>;
   }
   return (
     <ol className="flex flex-col gap-2" aria-label={t("history.title")}>

@@ -36,7 +36,7 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
 
   if (editing) {
     return (
-      <li className="rounded-md border border-gray-200 p-3">
+      <li className="rounded-md border border-border p-3">
         <form onSubmit={save} className="flex flex-wrap items-end gap-3">
           <Input label={t("customFields.label")} value={label} onChange={(e) => setLabel(e.target.value)} />
           {isSelect && (
@@ -62,12 +62,12 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
   }
 
   return (
-    <li className="flex flex-wrap items-center gap-3 rounded-md border border-gray-200 p-3 text-sm">
+    <li className="flex flex-wrap items-center gap-3 rounded-md border border-border p-3 text-sm">
       <span className="font-medium">{field.fieldLabel}</span>
-      <code className="text-xs text-gray-500">{field.fieldName}</code>
+      <code className="text-xs text-content-muted">{field.fieldName}</code>
       <span>{t(`customFields.types.${field.fieldType}`)}</span>
-      {field.isRequired && <span className="text-amber-700">{t("customFields.required")}</span>}
-      {isSelect && <span className="text-gray-600">{(field.fieldOptions?.values ?? []).join(", ")}</span>}
+      {field.isRequired && <span className="text-warning-fg">{t("customFields.required")}</span>}
+      {isSelect && <span className="text-content-muted">{(field.fieldOptions?.values ?? []).join(", ")}</span>}
       <span className="ml-auto flex gap-2">
         <Button
           type="button"

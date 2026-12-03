@@ -24,10 +24,10 @@ export function InsuranceReportPanel() {
 
   return (
     <section aria-label={t("insurance.title")} className="mt-8">
-      <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
+      <h2 className="text-lg font-semibold text-content">
         {t("insurance.title")}
       </h2>
-      <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">{t("insurance.description")}</p>
+      <p className="mt-1 text-sm text-content-muted">{t("insurance.description")}</p>
       <div className="mt-3 flex flex-wrap items-end gap-3">
         <Select
           label={t("insurance.collection")}
@@ -51,7 +51,7 @@ export function InsuranceReportPanel() {
         </Button>
       </div>
       {report.isError && (
-        <p role="alert" className="mt-2 text-sm text-red-600">{t("insurance.failed")}</p>
+        <p role="alert" className="mt-2 text-sm text-danger-fg">{t("insurance.failed")}</p>
       )}
     </section>
   );

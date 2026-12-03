@@ -130,12 +130,12 @@ export function TransactionForm({
           onChange={(e) => setOtherFees(e.target.value)}
         />
         <div>
-          <span className="text-sm font-medium text-gray-700">
+          <span className="text-sm font-medium text-content">
             {t("transactions.totalAmount")}
           </span>
           <output
             aria-label={t("transactions.totalAmount")}
-            className="ml-2 text-sm font-semibold text-gray-900 dark:text-white"
+            className="ml-2 text-sm font-semibold text-content"
           >
             {liveTotal} {currency}
           </output>

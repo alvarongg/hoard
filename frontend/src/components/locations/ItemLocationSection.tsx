@@ -28,13 +28,13 @@ export function ItemLocationSection({ itemId, locationId }: ItemLocationSectionP
     create.mutate({ name, parentId }, { onSuccess: (node) => assign(node.id) });
 
   return (
-    <section aria-labelledby="item-location" className="mt-6 rounded-lg border border-gray-200 p-4">
+    <section aria-labelledby="item-location" className="mt-6 rounded-lg border border-border p-4">
       <h2 id="item-location" className="text-lg font-semibold">{t("locations.itemSection.title")}</h2>
       <p className="mt-2 text-sm" aria-live="polite">
         {current && locationId ? (
           <>
             {t("locations.itemSection.current")}{" "}
-            <Link className="text-accent hover:underline" to={`/locations/${locationId}`}>
+            <Link className="text-accent-fg hover:underline" to={`/locations/${locationId}`}>
               {current.label}
             </Link>
           </>

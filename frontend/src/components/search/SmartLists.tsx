@@ -43,14 +43,14 @@ export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
             <RowItem key={list.id} index={index} count={items.length} className="flex items-center gap-1">
               <button
                 type="button"
-                className="min-w-0 flex-1 truncate rounded px-2 py-1 text-left hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="min-w-0 flex-1 truncate rounded px-2 py-1 text-left hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
                 onClick={() => onApply(filterToState(list.definition, state))}
               >
                 {list.name}
               </button>
               <button
                 type="button"
-                className="rounded px-1 text-gray-500 hover:text-red-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="rounded px-1 text-content-muted hover:text-danger-fg focus:outline-none focus:ring-2 focus:ring-accent"
                 aria-label={t("smartLists.delete", { name: list.name })}
                 onClick={() => lists.remove.mutate(list.id)}
               >
@@ -73,13 +73,13 @@ export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
         <button
           type="submit"
           disabled={!canSave || !name.trim() || lists.create.isPending}
-          className="rounded bg-blue-600 px-2 py-1 text-white disabled:opacity-50"
+          className="rounded bg-accent px-2 py-1 text-white disabled:opacity-50"
         >
           {t("smartLists.save")}
         </button>
       </form>
       {lists.create.isError && (
-        <p role="alert" className="text-red-600">
+        <p role="alert" className="text-danger-fg">
           {lists.create.error.message}
         </p>
       )}

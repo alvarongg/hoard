@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { forwardRef, useId } from "react";
 
 interface SelectOption {
   value: string;
@@ -33,6 +33,27 @@ function groupOptions(options: SelectOption[]): { group?: string; items: SelectO
   return runs;
 }
 
+/** Base classes shared by every field (Input, Select, SelectControl). */
+export const FIELD_CLASS =
+  "rounded-md border bg-surface px-3 py-2 text-sm text-content focus:outline-none focus:ring-2 focus:ring-accent";
+
+/**
+ * Bare themed <select> (no label) for filters, toolbars and inline forms.
+ * Arrow, right padding, ellipsis and dark-mode colors come from index.css.
+ */
+export const SelectControl = forwardRef<
+  HTMLSelectElement,
+  React.SelectHTMLAttributes<HTMLSelectElement>
+>(function SelectControl({ className = "", ...props }, ref) {
+  return (
+    <select
+      ref={ref}
+      className={`hoard-select ${FIELD_CLASS} border-border-strong ${className}`}
+      {...props}
+    />
+  );
+});
+
 export function Select({
   label,
   options,
@@ -48,13 +69,13 @@ export function Select({
 
   return (
     <div className="flex flex-col gap-1">
-      <label htmlFor={selectId} className="text-sm font-medium text-gray-700">
+      <label htmlFor={selectId} className="text-sm font-medium text-content">
         {label}
       </label>
       <select
         id={selectId}
-        className={`rounded-md border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 ${
-          error ? "border-red-500" : "border-gray-300"
+        className={`rounded-md border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accent ${
+          error ? "border-danger" : "border-border-strong"
         } ${className}`}
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? errorId : undefined}
@@ -76,7 +97,7 @@ export function Select({
         )}
       </select>
       {error && (
-        <p id={errorId} className="text-sm text-red-600" role="alert">
+        <p id={errorId} className="text-sm text-danger-fg" role="alert">
           {error}
         </p>
       )}

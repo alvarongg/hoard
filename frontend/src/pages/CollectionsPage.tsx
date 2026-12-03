@@ -108,7 +108,7 @@ export function CollectionsPage() {
   return (
     <main>
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("collections.title")}
         </h1>
         <Button
@@ -170,7 +170,7 @@ export function CollectionsPage() {
               }
             />
             {update.data && update.data.id === managed.id && (
-              <p role="status" className="text-sm text-gray-700">
+              <p role="status" className="text-sm text-content">
                 {t("collections.subCategoriesSavedSummary", {
                   catalogs: update.data.autoAssignedCatalogIds?.length ?? 0,
                   items: update.data.orphanedItemCount ?? 0,

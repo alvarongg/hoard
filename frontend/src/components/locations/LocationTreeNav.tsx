@@ -17,7 +17,7 @@ function TreeLevel({ nodes }: LocationTreeNavProps) {
             className={({ isActive }) =>
               `flex items-center justify-between rounded px-2 py-1 text-sm transition-colors motion-reduce:transition-none ${
                 isActive
-                  ? "bg-surface-muted font-semibold text-accent"
+                  ? "bg-surface-muted font-semibold text-accent-fg"
                   : "text-content hover:bg-surface-muted"
               }`
             }

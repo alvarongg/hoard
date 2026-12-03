@@ -9,6 +9,7 @@ import type { CopyColumn } from "../../types/itemCopies";
 import { FadeIn } from "../motion";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { SelectControl } from "../ui/Select";
 
 interface CopiesComparisonProps {
   itemId: string;
@@ -50,11 +51,11 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
 
   return (
     <FadeIn>
-      <section aria-labelledby="copies-title" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="copies-title" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="copies-title" className="text-lg font-semibold">
           {t("copies.title", { count: data.count })}
         </h2>
-        <p className="mt-1 text-sm text-gray-600">
+        <p className="mt-1 text-sm text-content-muted">
           {data.differences.length > 0
             ? t("copies.differences", { count: data.differences.length })
             : t("copies.identical")}
@@ -71,12 +72,12 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
                   <th key={c.id} scope="col" className="p-2 text-left">
                     {c.id === itemId ? (
                       <span>
-                        {label(c)} <span className="text-xs text-gray-500">({t("copies.current")})</span>
+                        {label(c)} <span className="text-xs text-content-muted">({t("copies.current")})</span>
                       </span>
                     ) : (
                       <Link
                         to={`/collections/${collectionId}/items/${c.id}`}
-                        className="text-blue-700 underline focus-visible:outline focus-visible:outline-2"
+                        className="text-accent-fg underline focus-visible:outline focus-visible:outline-2"
                       >
                         {label(c)}
                       </Link>
@@ -93,20 +94,20 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
               >
                 {data.copies.map((c) => (
                   <td key={c.id} className="p-2">
-                    <select
+                    <SelectControl
                       aria-label={t("copies.conditionOf", { copy: label(c) })}
                       value={c.condition}
                       onChange={(e) =>
                         setCondition.mutate({ id: c.id, condition: e.target.value as ItemCondition })
                       }
-                      className="rounded-md border border-gray-300 px-2 py-1"
+                      className="rounded-md border border-border-strong px-2 py-1"
                     >
                       {CONDITIONS.map((o) => (
                         <option key={o} value={o}>
                           {t(CONDITION_KEYS[o])}
                         </option>
                       ))}
-                    </select>
+                    </SelectControl>
                   </td>
                 ))}
               </Row>
@@ -119,7 +120,7 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
                       const value = state?.isPresent ? (state.condition ?? "good") : ABSENT;
                       return (
                         <td key={c.id} className="p-2">
-                          <select
+                          <SelectControl
                             aria-label={t("copies.partOf", { part: name, copy: label(c) })}
                             value={value}
                             onChange={(e) =>
@@ -130,7 +131,7 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
                                   : { key: p.key, isPresent: false },
                               })
                             }
-                            className="rounded-md border border-gray-300 px-2 py-1"
+                            className="rounded-md border border-border-strong px-2 py-1"
                           >
                             <option value={ABSENT}>{t("copies.missing")}</option>
                             {CONDITIONS.map((o) => (
@@ -138,7 +139,7 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
                                 {t(CONDITION_KEYS[o])}
                               </option>
                             ))}
-                          </select>
+                          </SelectControl>
                         </td>
                       );
                     })}
@@ -149,7 +150,7 @@ export function CopiesComparison({ itemId, collectionId }: CopiesComparisonProps
           </table>
         </div>
         {(setCondition.error || setPart.error) && (
-          <p role="alert" className="mt-2 text-sm text-red-700">
+          <p role="alert" className="mt-2 text-sm text-danger-fg">
             {(setCondition.error ?? setPart.error)?.message}
           </p>
         )}
@@ -170,11 +171,11 @@ function Row({
   children: React.ReactNode;
 }) {
   return (
-    <tr className={differs ? "bg-amber-50" : undefined}>
+    <tr className={differs ? "bg-warning-soft" : undefined}>
       <th scope="row" className="p-2 text-left font-medium">
         {header}
         {differs && (
-          <span className="ml-2 rounded-full border border-amber-400 bg-amber-100 px-2 py-0.5 text-xs text-amber-900">
+          <span className="ml-2 rounded-full border border-warning-soft-border bg-warning-soft px-2 py-0.5 text-xs text-warning-soft-fg">
             {marker}
           </span>
         )}

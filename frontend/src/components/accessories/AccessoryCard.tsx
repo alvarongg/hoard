@@ -25,7 +25,7 @@ export function AccessoryCard({
           isLowStock={accessory.isLowStock}
         />
       </div>
-      <dl className="text-sm text-gray-600 dark:text-gray-300">
+      <dl className="text-sm text-content-muted">
         <div className="flex justify-between">
           <dt>{t("accessories.quantityTotal")}</dt>
           <dd>{accessory.quantityTotal}</dd>

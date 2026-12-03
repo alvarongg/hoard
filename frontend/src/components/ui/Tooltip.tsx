@@ -120,7 +120,7 @@ export function Tooltip({ content, children }: TooltipProps) {
         <TooltipSurface
           id={tooltipId}
           role="tooltip"
-          className="fixed z-50 max-w-xs rounded-md bg-gray-900 px-3 py-2 text-sm text-white shadow-lg"
+          className="fixed z-50 max-w-xs rounded-md bg-content px-3 py-2 text-sm text-surface shadow-lg"
           style={{ top: position.top, left: position.left }}
           aria-hidden="false"
         >

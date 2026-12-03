@@ -69,11 +69,11 @@ export function CatalogDetailPage() {
           { label: catalog.data.name },
         ]}
       />
-      <h1 className="mt-1 text-2xl font-bold text-gray-900">
+      <h1 className="mt-1 text-2xl font-bold text-content">
         {catalog.data.name}
       </h1>
       {catalog.data.description && (
-        <p className="mt-1 text-gray-600">{catalog.data.description}</p>
+        <p className="mt-1 text-content-muted">{catalog.data.description}</p>
       )}
       <div className="mt-3">
         <SourcesList
@@ -94,7 +94,7 @@ export function CatalogDetailPage() {
         </aside>
 
         <section aria-label={t("catalogs.items")} aria-busy={search.isFetching}>
-          <h2 className="text-lg font-semibold text-gray-900">
+          <h2 className="text-lg font-semibold text-content">
             {t("catalogs.items")}
           </h2>
 

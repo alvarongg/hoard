@@ -21,7 +21,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
     <table className="w-full text-left text-sm">
       <caption className="sr-only">{t("trash.title")}</caption>
       <thead>
-        <tr className="border-b border-gray-200">
+        <tr className="border-b border-border">
           <th scope="col" className="py-2">{t("trash.item")}</th>
           <th scope="col">{t("trash.type")}</th>
           <th scope="col">{t("trash.deletedAt")}</th>
@@ -31,7 +31,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
       <tbody>
         <RowList count={entries.length}>
 {entries.map((entry, index) => (
-          <RowItem as="tr" key={`${entry.entityType}-${entry.entityId}`} index={index} count={entries.length} className="hoard-row border-b border-gray-100">
+          <RowItem as="tr" key={`${entry.entityType}-${entry.entityId}`} index={index} count={entries.length} className="hoard-row border-b border-border">
             <td className="py-2 font-medium">{entry.label}</td>
             <td>{t(`trash.types.${entry.entityType}`)}</td>
             <td>{new Date(entry.deletedAt).toLocaleString(i18n.language)}</td>

@@ -72,7 +72,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
   if (isError || !data) {
     return (
       <Card title={t("globalPrice.title")}>
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("globalPrice.loadError")}
         </p>
       </Card>
@@ -103,7 +103,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
           <p className="text-sm text-content-muted">{t("globalPrice.notTracked")}</p>
         ) : (
           <p
-            className={`text-sm ${data.state === "error" ? "text-red-600" : "text-content-muted"}`}
+            className={`text-sm ${data.state === "error" ? "text-danger-fg" : "text-content-muted"}`}
             role={data.state === "error" ? "alert" : "status"}
             data-testid="global-price-state"
           >

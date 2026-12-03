@@ -12,7 +12,7 @@ export function ConsumablePhoto({ consumable, className = "h-14 w-14" }: Consuma
     return (
       <span
         aria-hidden="true"
-        className={`flex shrink-0 items-center justify-center rounded-md bg-gray-100 text-xl text-gray-400 ${className}`}
+        className={`flex shrink-0 items-center justify-center rounded-md bg-surface-muted text-xl text-content-muted ${className}`}
       >
         ▢
       </span>

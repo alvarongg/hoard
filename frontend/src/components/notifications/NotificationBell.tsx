@@ -6,9 +6,9 @@ import { useNotifications } from "../../hooks/useNotifications";
 import type { NotificationItem } from "../../types/notification";
 
 const SEVERITY_DOT: Record<NotificationItem["severity"], string> = {
-  critical: "bg-red-600",
-  warning: "bg-yellow-500",
-  info: "bg-blue-500",
+  critical: "bg-danger",
+  warning: "bg-warning",
+  info: "bg-accent",
 };
 
 function itemLink(n: NotificationItem): string {
@@ -65,7 +65,7 @@ export function NotificationBell() {
         {count > 0 && (
           <span
             aria-hidden="true"
-            className="ml-1 rounded-full bg-red-600 px-1.5 text-xs font-semibold text-white"
+            className="ml-1 rounded-full bg-danger px-1.5 text-xs font-semibold text-white"
           >
             {count}
           </span>
@@ -116,14 +116,14 @@ export function NotificationBell() {
           <Link
             to="/loans"
             onClick={() => setOpen(false)}
-            className="text-accent hover:underline"
+            className="text-accent-fg hover:underline"
           >
             {t("navigation.loans")}
           </Link>
           <Link
             to="/maintenance"
             onClick={() => setOpen(false)}
-            className="text-accent hover:underline"
+            className="text-accent-fg hover:underline"
           >
             {t("navigation.maintenance")}
           </Link>

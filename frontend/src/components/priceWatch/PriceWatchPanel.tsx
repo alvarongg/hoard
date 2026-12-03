@@ -43,7 +43,7 @@ function ExtensionHeartbeat() {
   const minutes = data.ageMinutes;
   const stale = minutes === null || minutes > STALE_EXTENSION_MINUTES;
   return (
-    <p className={`mt-2 text-xs ${stale ? "text-danger" : "text-content-muted"}`} role="status">
+    <p className={`mt-2 text-xs ${stale ? "text-danger-fg" : "text-content-muted"}`} role="status">
       {seen
         ? t(stale ? "priceWatch.extensionStale" : "priceWatch.extensionSeen", { when: seen.toLocaleString(), minutes })
         : t("priceWatch.extensionNever")}
@@ -62,7 +62,7 @@ function ActivityLog({ observations }: { observations: PriceObservation[] }) {
       <h4 className="text-sm font-semibold">{t("priceWatch.activity.title")}</h4>
       <ul className="text-xs text-content-muted">
         {rows.map((o) => (
-          <li key={o.id} className={o.ok ? undefined : "text-danger"}>
+          <li key={o.id} className={o.ok ? undefined : "text-danger-fg"}>
             {new Date(o.observedAt + "Z").toLocaleString()} ·{" "}
             {o.ok ? t("priceWatch.activity.read") : t("priceWatch.activity.failed", { reason: o.error ?? "" })}
           </li>
@@ -140,7 +140,7 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
         {watches.length === 0 ? (
           <p className="text-sm text-content-muted">
             {t("priceWatch.empty")}{" "}
-            <Link to="/settings/extension" className="text-accent underline">
+            <Link to="/settings/extension" className="text-accent-fg underline">
               {t("priceWatch.setupExtension")}
             </Link>
           </p>
@@ -207,7 +207,7 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                   {w.due && w.enabled ? ` · ${t("priceWatch.dueNext")}` : ""}
                 </p>
                 {w.lastStatus === "error" && (
-                  <p className="mt-1 text-xs text-danger" role="alert">
+                  <p className="mt-1 text-xs text-danger-fg" role="alert">
                     {t("priceWatch.errorReason", { reason: w.lastError ?? t("priceWatch.unknownError") })}
                   </p>
                 )}

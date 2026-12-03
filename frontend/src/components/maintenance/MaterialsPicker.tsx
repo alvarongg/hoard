@@ -28,9 +28,9 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
   };
 
   return (
-    <fieldset className="flex flex-col gap-2 rounded-md border border-gray-200 p-3">
+    <fieldset className="flex flex-col gap-2 rounded-md border border-border p-3">
       <legend className="px-1 text-sm font-medium">{t("maintenance.materials.title")}</legend>
-      {value.length === 0 && <p className="text-sm text-gray-600">{t("maintenance.materials.none")}</p>}
+      {value.length === 0 && <p className="text-sm text-content-muted">{t("maintenance.materials.none")}</p>}
       {value.map((material, index) => {
         const stock = byId.get(material.consumableId);
         const unit = material.unit ?? stock?.unit ?? "";
