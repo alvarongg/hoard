@@ -2202,7 +2202,38 @@
     "addRoot": "New location",
     "emptyTree": "No locations yet. Create your first one (for example, your house).",
     "pickOne": "Pick a location",
-    "pickOneHint": "Select one from the tree to see what is in it."
+    "pickOneHint": "Select one from the tree to see what is in it.",
+    "removeFromHere": "Remove from location",
+    "picker": {
+      "search": "Search location",
+      "results_one": "{{count}} location",
+      "results_other": "{{count}} locations",
+      "none": "No location matches",
+      "parent": "Inside",
+      "createAndUse": "Create and use",
+      "createNew": "Create new location"
+    },
+    "itemSection": {
+      "title": "Location",
+      "current": "Stored in:",
+      "none": "No location assigned",
+      "change": "Change location",
+      "choose": "Choose location",
+      "remove": "Remove location"
+    },
+    "assign": {
+      "open": "Add items",
+      "title": "Add items to {{name}}",
+      "collection": "Collection",
+      "allCollections": "All collections",
+      "none": "No items to add",
+      "willMove": "Will move from: {{path}}",
+      "unassignedBadge": "No location",
+      "moveWarning_one": "{{count}} item already has another location and will be moved.",
+      "moveWarning_other": "{{count}} items already have another location and will be moved.",
+      "submit_one": "Add {{count}} item",
+      "submit_other": "Add {{count}} items"
+    }
   },
   "labels": {
     "title": "QR labels",

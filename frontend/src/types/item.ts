@@ -96,6 +96,7 @@ export interface CollectionItem {
   purchaseDate: string | null;
   acquisitionType: AcquisitionType | null;
   storageLocation: string | null;
+  locationId?: string | null;
   supplierId: string | null;
   isAuthentic: boolean;
   authenticity?: Authenticity;

@@ -7,6 +7,7 @@ import { CopiesComparison } from "../components/items/CopiesComparison";
 import { ItemAttachments } from "../components/items/ItemAttachments";
 import { ItemBadges } from "../components/items/ItemBadges";
 import { ItemIdentityFields, type ItemIdentityValues } from "../components/items/ItemIdentityFields";
+import { ItemLocationSection } from "../components/locations/ItemLocationSection";
 import { ItemRelations } from "../components/items/ItemRelations";
 import { CustomFieldsEditor } from "../components/items/CustomFieldsEditor";
 import { ItemHistory } from "../components/items/ItemHistory";
@@ -224,6 +225,8 @@ export function CollectionItemPage() {
           </p>
         )}
       </section>
+
+      <ItemLocationSection itemId={itemId} locationId={data.locationId} />
 
       <section aria-labelledby="item-tags" className="mt-6 rounded-lg border border-gray-200 p-4">
         <h2 id="item-tags" className="text-lg font-semibold">
