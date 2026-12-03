@@ -75,7 +75,7 @@ export function PhotoEditor({ itemId, images: allImages }: PhotoEditorProps) {
           options={typeOptions}
         />
         <div className="flex flex-col gap-1">
-          <label htmlFor="photo-upload" className="text-sm font-medium text-gray-700">
+          <label htmlFor="photo-upload" className="text-sm font-medium text-content">
             {t("catalogUx.photos.upload")}
           </label>
           <input
@@ -94,9 +94,9 @@ export function PhotoEditor({ itemId, images: allImages }: PhotoEditorProps) {
       <p className="mt-1 text-xs text-content-muted">{t("catalogUx.photos.uploadHint")}</p>
 
       <div aria-live="polite">
-        {message && !error && <p className="mt-2 text-sm text-green-700">{message}</p>}
+        {message && !error && <p className="mt-2 text-sm text-success-fg">{message}</p>}
         {error && (
-          <p role="alert" className="mt-2 text-sm text-red-600">
+          <p role="alert" className="mt-2 text-sm text-danger-fg">
             {error}
           </p>
         )}

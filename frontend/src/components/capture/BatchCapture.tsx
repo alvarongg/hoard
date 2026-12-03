@@ -98,7 +98,7 @@ export function BatchCapture({ collectionId }: BatchCaptureProps) {
   return (
     <div className="flex flex-col gap-4">
       {cameraFailed ? (
-        <p role="alert" className="text-sm text-red-600">{t("scanner.error.unknown")}</p>
+        <p role="alert" className="text-sm text-danger-fg">{t("scanner.error.unknown")}</p>
       ) : (
         <video
           ref={videoRef}
@@ -113,18 +113,18 @@ export function BatchCapture({ collectionId }: BatchCaptureProps) {
           {t("capture.shoot")}
         </Button>
       </div>
-      <p role="status" className="text-sm text-gray-600">{message}</p>
+      <p role="status" className="text-sm text-content-muted">{message}</p>
 
       <section aria-labelledby="capture-queue-title">
         <h3 id="capture-queue-title" className="mb-2 font-semibold">
           {t("capture.queue", { count: photos.length })}
         </h3>
         {photos.length === 0 ? (
-          <p className="text-sm text-gray-600">{t("capture.empty")}</p>
+          <p className="text-sm text-content-muted">{t("capture.empty")}</p>
         ) : (
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-6">
             {photos.map((photo, index) => (
-              <li key={photo.id} className="flex flex-col gap-2 rounded border border-gray-200 p-2">
+              <li key={photo.id} className="flex flex-col gap-2 rounded border border-border p-2">
                 <Thumbnail photo={photo} alt={t("capture.photoAlt", { number: index + 1 })} />
                 <Select
                   label={t("capture.assignTo")}

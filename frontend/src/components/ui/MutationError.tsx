@@ -10,7 +10,7 @@ export function MutationError({ error }: MutationErrorProps) {
   const { t } = useTranslation();
   if (!error) return null;
   return (
-    <p role="alert" className="text-sm text-red-600">
+    <p role="alert" className="text-sm text-danger-fg">
       {t("errors.actionFailed", { message: error.message || t("errors.generic") })}
     </p>
   );

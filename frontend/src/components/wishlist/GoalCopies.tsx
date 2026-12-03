@@ -15,16 +15,16 @@ export function GoalCopies() {
   const list = goals.data ?? [];
   if (list.length === 0) return null;
   return (
-    <section aria-labelledby="goal-copies-title" className="rounded-lg border border-gray-200 bg-white p-4">
-      <h2 id="goal-copies-title" className="text-lg font-semibold text-gray-900">
+    <section aria-labelledby="goal-copies-title" className="rounded-lg border border-border bg-surface p-4">
+      <h2 id="goal-copies-title" className="text-lg font-semibold text-content">
         {t("wishlist.goals.title")}
       </h2>
       <ul className="mt-2 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((item) => (
-          <li key={item.id} className="rounded border border-gray-200 p-3">
+          <li key={item.id} className="rounded border border-border p-3">
             <Link
               to={`/collections/${item.collectionId}/items/${item.id}`}
-              className="font-medium text-blue-700 hover:underline"
+              className="font-medium text-accent-fg hover:underline"
             >
               {item.catalogTitle}
             </Link>

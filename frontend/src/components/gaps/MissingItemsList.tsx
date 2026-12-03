@@ -12,6 +12,7 @@ import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 import { Pagination } from "../catalog/Pagination";
 import type { MissingSort } from "../../types/gaps";
+import { SelectControl } from "../ui/Select";
 
 const SORTS: MissingSort[] = ["title", "price_asc", "price_desc", "year", "priority"];
 
@@ -46,7 +47,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("catalogUx.sort.label")}
-          <select
+          <SelectControl
             className="rounded border border-border bg-surface px-2 py-1.5"
             value={sort}
             onChange={(e) => {
@@ -59,7 +60,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                 {t(`gaps.sort.${s}`)}
               </option>
             ))}
-          </select>
+          </SelectControl>
         </label>
       </div>
 

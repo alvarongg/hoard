@@ -109,7 +109,7 @@ function SearchStep({
 
   return (
     <div>
-      <p className="text-sm text-gray-600">{t("addItem.searchHint")}</p>
+      <p className="text-sm text-content-muted">{t("addItem.searchHint")}</p>
       <div className="mt-3">
         <SearchBar state={state} placeholder={t("catalogUx.searchInCatalog")} onChange={onState} />
       </div>
@@ -127,7 +127,7 @@ function SearchStep({
               <EmptyState title={t("items.empty")} />
             ) : (
               <>
-                <p role="status" className="mb-2 text-sm text-gray-600">
+                <p role="status" className="mb-2 text-sm text-content-muted">
                   {t("catalogUx.resultsCount", { count: search.data.total })}
                 </p>
                 <ul className="grid max-h-[55vh] grid-cols-2 gap-3 overflow-y-auto sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
@@ -141,7 +141,7 @@ function SearchStep({
                         disabled={blocked !== null}
                         aria-label={t("addItem.pick", { title: card.title })}
                         title={blocked ? t("addItem.otherCategory", { category: blocked }) : undefined}
-                        className="flex h-full w-full flex-col gap-1 rounded-lg border border-gray-200 p-2 text-left hover:border-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-50"
+                        className="flex h-full w-full flex-col gap-1 rounded-lg border border-border p-2 text-left hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-50"
                       >
                         <ItemCover
                           src={card.coverLocalUrl ?? card.coverUrl}
@@ -150,13 +150,13 @@ function SearchStep({
                           size="fluid"
                         />
                         <span className="line-clamp-2 text-sm font-semibold">{card.title}</span>
-                        <span className="truncate text-xs text-gray-500">
+                        <span className="truncate text-xs text-content-muted">
                           {[card.region ?? card.country, card.releaseYear, card.variation]
                             .filter(Boolean)
                             .join(" · ")}
                         </span>
                         {blocked && (
-                          <span className="text-xs text-red-700">
+                          <span className="text-xs text-danger-fg">
                             {t("addItem.otherCategory", { category: blocked })}
                           </span>
                         )}
@@ -280,7 +280,7 @@ function ItemFormStep({
         />
         <div className="min-w-0 flex-1">
           <p className="truncate font-semibold">{card.title}</p>
-          <p className="truncate text-sm text-gray-500">
+          <p className="truncate text-sm text-content-muted">
             {[card.catalogName, card.region ?? card.country, card.releaseYear]
               .filter(Boolean)
               .join(" · ")}
@@ -390,7 +390,7 @@ function ItemFormStep({
       )}
 
       {error && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {error}
         </p>
       )}

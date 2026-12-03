@@ -12,7 +12,7 @@ export function OfflineBanner() {
     <div
       role="status"
       aria-live="polite"
-      className="bg-yellow-100 px-4 py-2 text-center text-sm text-yellow-800 dark:bg-yellow-950 dark:text-yellow-200"
+      className="bg-warning-soft px-4 py-2 text-center text-sm text-warning-soft-fg"
     >
       {t("offline.banner")}
     </div>

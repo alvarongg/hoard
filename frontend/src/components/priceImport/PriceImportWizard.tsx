@@ -12,6 +12,7 @@ import {
   type PriceImportOptions,
   type PriceImportReport,
 } from "../../types/priceImport";
+import { SelectControl } from "../ui/Select";
 
 function readFileText(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -93,7 +94,7 @@ export function PriceImportWizard() {
                     <label htmlFor={`${uid}-${field}`} className="block text-xs text-content-muted">
                       {t(`priceImport.fields.${field}`)}
                     </label>
-                    <select
+                    <SelectControl
                       id={`${uid}-${field}`}
                       className={FIELD_CLASS}
                       value={mapping[field] ?? ""}
@@ -105,7 +106,7 @@ export function PriceImportWizard() {
                           {c}
                         </option>
                       ))}
-                    </select>
+                    </SelectControl>
                   </div>
                 ))}
               </div>
@@ -165,7 +166,7 @@ export function PriceImportWizard() {
             <label htmlFor={`${uid}-dup`} className="block text-xs text-content-muted">
               {t("priceImport.onDuplicate")}
             </label>
-            <select
+            <SelectControl
               id={`${uid}-dup`}
               className={FIELD_CLASS}
               value={onDuplicate}
@@ -173,7 +174,7 @@ export function PriceImportWizard() {
             >
               <option value="skip">{t("priceImport.dupSkip")}</option>
               <option value="update">{t("priceImport.dupUpdate")}</option>
-            </select>
+            </SelectControl>
           </div>
           <div className="flex flex-wrap gap-2">
             <Button variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>

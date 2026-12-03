@@ -15,10 +15,10 @@ export function Card({ children, title, className = "" }: CardProps) {
       whileHover={{ y: HOVER_LIFT_PX }}
       transition={SPRING}
       aria-labelledby={titleId}
-      className={`rounded-lg border border-gray-200 bg-white p-4 shadow-sm ${className}`}
+      className={`rounded-lg border border-border bg-surface p-4 shadow-sm ${className}`}
     >
       {title && (
-        <h3 id={titleId} className="mb-2 text-lg font-semibold text-gray-900">
+        <h3 id={titleId} className="mb-2 text-lg font-semibold text-content">
           {title}
         </h3>
       )}

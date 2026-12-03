@@ -52,7 +52,7 @@ export function LoansPage() {
           <table className="w-full text-left text-sm">
             <caption className="sr-only">{t("loans.pageTitle")}</caption>
             <thead>
-              <tr className="border-b border-gray-300">
+              <tr className="border-b border-border-strong">
                 <th scope="col" className="p-2">{t("loans.item")}</th>
                 <th scope="col" className="p-2">{t("loans.borrower")}</th>
                 <th scope="col" className="p-2">{t("loans.loanedAt")}</th>
@@ -64,11 +64,11 @@ export function LoansPage() {
             <tbody>
               <RowList count={loans.length}>
 {loans.map((loan, index) => (
-                <RowItem as="tr" key={loan.id} index={index} count={loans.length} className={`hoard-row border-b border-gray-200 ${loan.isOverdue ? "bg-red-50" : ""}`}>
+                <RowItem as="tr" key={loan.id} index={index} count={loans.length} className={`hoard-row border-b border-border ${loan.isOverdue ? "bg-danger-soft" : ""}`}>
                   <td className="p-2">
                     {loan.collectionId ? (
                       <Link
-                        className="text-blue-700 hover:underline"
+                        className="text-accent-fg hover:underline"
                         to={`/collections/${loan.collectionId}/items/${loan.collectionItemId}`}
                       >
                         {loan.itemTitle}

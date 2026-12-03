@@ -37,7 +37,7 @@ export function SourcesList({ title, sources, note, testId }: SourcesListProps) 
         {sources.map((s, i) => (
           <li key={`${s.name}-${i}`} className="flex flex-wrap items-baseline gap-2">
             {s.url ? <ExternalAnchor href={s.url}>{s.name}</ExternalAnchor> : <span>{s.name}</span>}
-            <span className="rounded bg-gray-100 px-1.5 py-0.5 text-xs text-content-muted">
+            <span className="rounded bg-surface-muted px-1.5 py-0.5 text-xs text-content-muted">
               {t(`sources.kinds.${s.kind}`, { defaultValue: s.kind })}
             </span>
           </li>

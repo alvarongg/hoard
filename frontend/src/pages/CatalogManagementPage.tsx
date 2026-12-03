@@ -135,10 +135,10 @@ export function CatalogManagementPage() {
       )}
 
       <section aria-label={t("catalogs.items")} className="mt-6">
-        <h2 className="text-lg font-semibold text-gray-900">
+        <h2 className="text-lg font-semibold text-content">
           {t("catalogs.items")}
         </h2>
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("catalogs.management.itemCount", { count: allItems.length })}
         </p>
 
@@ -163,10 +163,10 @@ export function CatalogManagementPage() {
                   <li key={item.id} className="h-full">
                     <Card title={item.title} className="h-full">
                       {item.subtitle && (
-                        <p className="text-sm text-gray-600">{item.subtitle}</p>
+                        <p className="text-sm text-content-muted">{item.subtitle}</p>
                       )}
                       {item.manufacturer && (
-                        <p className="mt-1 text-sm text-gray-500">
+                        <p className="mt-1 text-sm text-content-muted">
                           {item.manufacturer}
                         </p>
                       )}
@@ -188,7 +188,7 @@ export function CatalogManagementPage() {
                   >
                     {t("catalogs.management.previousPage")}
                   </Button>
-                  <p aria-live="polite" className="text-sm text-gray-600">
+                  <p aria-live="polite" className="text-sm text-content-muted">
                     {t("catalogs.management.pageStatus", {
                       current: currentPage + 1,
                       total: totalPages,
@@ -213,5 +213,5 @@ export function CatalogManagementPage() {
 }
 
 function PageHeading({ title }: { title: string }) {
-  return <h1 className="text-2xl font-bold text-gray-900">{title}</h1>;
+  return <h1 className="text-2xl font-bold text-content">{title}</h1>;
 }

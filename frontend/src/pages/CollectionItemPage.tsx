@@ -23,7 +23,7 @@ import { Input } from "../components/ui/Input";
 import { ItemCover } from "../components/ui/ItemCover";
 import { ItemOriginChips } from "../components/items/ItemOriginChips";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
-import { Select } from "../components/ui/Select";
+import { Select, SelectControl } from "../components/ui/Select";
 import { useCollection } from "../hooks/useCollection";
 import { useCollectionItem } from "../hooks/useCollectionItems";
 import { useCollections } from "../hooks/useCollections";
@@ -180,11 +180,11 @@ export function CollectionItemPage() {
           size="lg"
         />
         <div className="min-w-0 flex-1">
-          <h1 className="text-2xl font-bold text-gray-900">{data.catalogTitle}</h1>
-          {data.catalogName && <p className="text-sm text-gray-500">{data.catalogName}</p>}
+          <h1 className="text-2xl font-bold text-content">{data.catalogTitle}</h1>
+          {data.catalogName && <p className="text-sm text-content-muted">{data.catalogName}</p>}
           <ItemOriginChips origin={data.origin} className="mt-1" />
           <ItemBadges item={data} />
-          <p role="status" className="mt-2 text-sm text-green-700">
+          <p role="status" className="mt-2 text-sm text-success-fg">
             {message}
           </p>
         </div>
@@ -192,7 +192,7 @@ export function CollectionItemPage() {
 
       <CopiesComparison itemId={itemId} collectionId={collectionId} />
 
-      <section aria-labelledby="item-details" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="item-details" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="item-details" className="text-lg font-semibold">
           {t("itemPage.details")}
         </h2>
@@ -220,7 +220,7 @@ export function CollectionItemPage() {
           <ItemIdentityFields values={identity} onChange={setIdentity} />
         </div>
         {data.supplierName && (
-          <p className="mt-2 text-sm text-gray-600">
+          <p className="mt-2 text-sm text-content-muted">
             {t("parts.source.label")}: {data.supplierName}
           </p>
         )}
@@ -228,7 +228,7 @@ export function CollectionItemPage() {
 
       <ItemLocationSection itemId={itemId} locationId={data.locationId} />
 
-      <section aria-labelledby="item-tags" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="item-tags" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="item-tags" className="text-lg font-semibold">
           {t("tags.title")}
         </h2>
@@ -238,7 +238,7 @@ export function CollectionItemPage() {
       </section>
 
       {(fieldSchemas.data ?? []).length > 0 && (
-        <section aria-labelledby="item-custom" className="mt-6 rounded-lg border border-gray-200 p-4">
+        <section aria-labelledby="item-custom" className="mt-6 rounded-lg border border-border p-4">
           <h2 id="item-custom" className="text-lg font-semibold">
             {t("customFields.title")}
           </h2>
@@ -248,7 +248,7 @@ export function CollectionItemPage() {
         </section>
       )}
 
-      <section aria-labelledby="item-goals" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="item-goals" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="item-goals" className="text-lg font-semibold">
           {t("itemPage.goals")}
         </h2>
@@ -276,7 +276,7 @@ export function CollectionItemPage() {
                     {t("itemPage.improvePart", { part: name })}
                   </label>
                   {sel && (
-                    <select
+                    <SelectControl
                       aria-label={t("itemPage.targetOf", { part: name })}
                       value={sel.targetCondition ?? ""}
                       onChange={(e) =>
@@ -288,7 +288,7 @@ export function CollectionItemPage() {
                           ),
                         )
                       }
-                      className="rounded-md border border-gray-300 px-2 py-1 text-sm"
+                      className="rounded-md border border-border-strong px-2 py-1 text-sm"
                     >
                       <option value="">{t("itemPage.noTarget")}</option>
                       {CONDITIONS.map((c) => (
@@ -296,7 +296,7 @@ export function CollectionItemPage() {
                           {t(CONDITION_KEYS[c])}
                         </option>
                       ))}
-                    </select>
+                    </SelectControl>
                   )}
                 </li>
               );
@@ -342,7 +342,7 @@ export function CollectionItemPage() {
         <ItemPhotoManager itemId={itemId} partKeys={template.map((p) => p.key)} />
       </div>
 
-      <section aria-labelledby="item-collections" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="item-collections" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="item-collections" className="text-lg font-semibold">
           {t("itemPage.collections")}
         </h2>
@@ -381,10 +381,10 @@ export function CollectionItemPage() {
             </Button>
           </div>
         )}
-        <div className="mt-4 border-t border-gray-200 pt-3">
+        <div className="mt-4 border-t border-border pt-3">
           {confirmDelete ? (
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm text-red-700">{t("itemPage.deleteConfirm")}</span>
+              <span className="text-sm text-danger-fg">{t("itemPage.deleteConfirm")}</span>
               <Button
                 variant="danger"
                 onClick={() =>
@@ -408,7 +408,7 @@ export function CollectionItemPage() {
       <PriceChartingUrlEditor kind="collection" targetId={itemId} />
       <LoanPanel collectionItemId={itemId} />
       <MaintenancePanel collectionItemId={itemId} />
-      <section aria-labelledby="item-history" className="mt-6 rounded-lg border border-gray-200 p-4">
+      <section aria-labelledby="item-history" className="mt-6 rounded-lg border border-border p-4">
         <h2 id="item-history" className="text-lg font-semibold">
           {t("history.title")}
         </h2>

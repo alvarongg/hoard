@@ -43,7 +43,7 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
   const options = IMAGE_TYPES.map((v) => ({ value: v, label: t(`catalogUx.imageTypes.${v}`) }));
 
   return (
-    <section aria-labelledby="unassigned-title" className="rounded-lg border border-amber-300 bg-amber-50 p-4">
+    <section aria-labelledby="unassigned-title" className="rounded-lg border border-warning-soft-border bg-warning-soft p-4">
       <div className="flex flex-wrap items-center gap-2">
         <h2 id="unassigned-title" className="text-lg font-semibold">
           {t("catalogUx.unassigned.title")}
@@ -54,8 +54,8 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
         {canEdit ? t("catalogUx.unassigned.hint") : t("catalogUx.unassigned.readOnly")}
       </p>
       <div aria-live="polite">
-        {message && !error && <p className="mt-2 text-sm text-green-700">{message}</p>}
-        {error && <p role="alert" className="mt-2 text-sm text-red-600">{error}</p>}
+        {message && !error && <p className="mt-2 text-sm text-success-fg">{message}</p>}
+        {error && <p role="alert" className="mt-2 text-sm text-danger-fg">{error}</p>}
       </div>
       <ul className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
         <CardGrid count={unassigned.length}>

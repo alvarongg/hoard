@@ -59,7 +59,7 @@ export function ScanPage() {
   return (
     <div className="flex w-full flex-col gap-4">
       <h1 className="text-2xl font-bold">{t("scanner.pageTitle")}</h1>
-      <p className="text-sm text-gray-600">{t("scanner.pageHelp")}</p>
+      <p className="text-sm text-content-muted">{t("scanner.pageHelp")}</p>
 
       <div className="max-w-md">
         <Select
@@ -88,10 +88,10 @@ export function ScanPage() {
         ))}
       </div>
 
-      <p role="status" className="min-h-6 text-sm text-gray-700">{notice}</p>
+      <p role="status" className="min-h-6 text-sm text-content">{notice}</p>
 
       {!collectionId ? (
-        <p className="text-sm text-gray-600">{t("scanner.pickCollection")}</p>
+        <p className="text-sm text-content-muted">{t("scanner.pickCollection")}</p>
       ) : (
         <div className="grid gap-6 xl:grid-cols-2">
           <section aria-label={t(`scanner.mode.${mode}`)}>

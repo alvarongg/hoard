@@ -17,7 +17,7 @@ export function GroupedItemList({ groups }: GroupedItemListProps) {
 
   if (groups.length === 0) {
     return (
-      <p className="text-sm text-gray-500 dark:text-gray-400">
+      <p className="text-sm text-content-muted">
         {t("collections.grouped.empty")}
       </p>
     );
@@ -26,11 +26,11 @@ export function GroupedItemList({ groups }: GroupedItemListProps) {
   return (
     <section
       aria-labelledby="grouped-items-heading"
-      className="rounded-lg border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800"
+      className="rounded-lg border border-border bg-surface p-4"
     >
       <h3
         id="grouped-items-heading"
-        className="mb-4 text-lg font-semibold text-gray-900 dark:text-white"
+        className="mb-4 text-lg font-semibold text-content"
       >
         {t("collections.grouped.title")}
       </h3>
@@ -39,19 +39,19 @@ export function GroupedItemList({ groups }: GroupedItemListProps) {
         {groups.map((group, index) => (
           <li
             key={`${group.mainCategoryId ?? "none"}-${group.subCategoryId ?? "none"}-${index}`}
-            className="flex items-center justify-between rounded-md bg-gray-50 px-3 py-2 dark:bg-gray-700"
+            className="flex items-center justify-between rounded-md bg-surface-muted px-3 py-2"
           >
             <div className="flex flex-col">
-              <span className="font-medium text-gray-900 dark:text-white">
+              <span className="font-medium text-content">
                 {group.mainCategoryName ?? t("collections.grouped.uncategorized")}
               </span>
               {group.subCategoryName && (
-                <span className="text-sm text-gray-500 dark:text-gray-400">
+                <span className="text-sm text-content-muted">
                   {group.subCategoryName}
                 </span>
               )}
             </div>
-            <span className="text-sm font-medium text-gray-600 dark:text-gray-300">
+            <span className="text-sm font-medium text-content-muted">
               {t("collections.grouped.itemCount", { count: group.itemCount })}
             </span>
           </li>

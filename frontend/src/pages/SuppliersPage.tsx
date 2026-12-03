@@ -135,7 +135,7 @@ export function SuppliersPage() {
   if (isLoading) {
     return (
       <main>
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
         <CardGridSkeleton />
@@ -147,7 +147,7 @@ export function SuppliersPage() {
   if (error) {
     return (
       <main>
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
         <ErrorMessage
@@ -163,7 +163,7 @@ export function SuppliersPage() {
   return (
     <main>
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
         <Button onClick={handleCreate}>
@@ -235,11 +235,11 @@ export function SuppliersPage() {
         title={t("suppliers.delete")}
       >
         <div className="space-y-4">
-          <p className="text-gray-600">
+          <p className="text-content-muted">
             {t("suppliers.deleteConfirm", { name: deletingSupplier?.name })}
           </p>
           {remove.isError && (
-            <p className="text-sm text-red-600">
+            <p className="text-sm text-danger-fg">
               {remove.error?.message || t("errors.deleteFailed")}
             </p>
           )}

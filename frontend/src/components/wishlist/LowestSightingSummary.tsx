@@ -55,7 +55,7 @@ function SightingBlock({ item, sighting, compact }: { item: WishlistItem; sighti
         <Link
           to={`/wishlist/${item.id}`}
           aria-label={t("wishlist.lowest.viewWatch", { store })}
-          className="whitespace-nowrap rounded font-semibold text-gray-900 hover:underline focus:outline-none focus:ring-2 focus:ring-accent"
+          className="whitespace-nowrap rounded font-semibold text-content hover:underline focus:outline-none focus:ring-2 focus:ring-accent"
         >
           <NativePrice
             amount={sighting.price}

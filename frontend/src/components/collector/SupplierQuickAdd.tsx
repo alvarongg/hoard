@@ -28,7 +28,7 @@ export function SupplierQuickAdd({
   };
 
   return (
-    <fieldset className="rounded border border-gray-300 p-3">
+    <fieldset className="rounded border border-border-strong p-3">
       <legend className="px-1 text-sm font-medium">
         {t("collector.supplierQuickAdd.title")}
       </legend>
@@ -59,7 +59,7 @@ export function SupplierQuickAdd({
           </Button>
         </div>
         {quickAdd.isError && (
-          <p className="text-sm text-red-600">
+          <p className="text-sm text-danger-fg">
             {t("collector.supplierQuickAdd.error")}
           </p>
         )}

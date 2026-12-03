@@ -110,7 +110,7 @@ export function ConsumablesTab() {
       </div>
 
       {photoError !== undefined && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("consumables.errors.photoFailed", { message: photoError })}
         </p>
       )}
@@ -159,7 +159,7 @@ export function ConsumablesTab() {
       )}
       {dialog?.kind === "delete" && (
         <Modal isOpen onClose={close} title={t("consumables.deleteTitle", { name: dialog.consumable.name })}>
-          <p className="text-sm text-gray-700">{t("consumables.deleteHint")}</p>
+          <p className="text-sm text-content">{t("consumables.deleteHint")}</p>
           <MutationError error={list.remove.error} />
           <div className="mt-4 flex gap-2">
             <Button variant="danger" isLoading={list.remove.isPending} onClick={() => list.remove.mutate(dialog.consumable.id, { onSuccess: close })}>

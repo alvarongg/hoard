@@ -35,15 +35,15 @@ export function InvestmentSummary({ investment }: InvestmentSummaryProps) {
     <section aria-labelledby="investment-heading">
       <h3
         id="investment-heading"
-        className="mb-2 text-sm font-semibold text-gray-900 dark:text-white"
+        className="mb-2 text-sm font-semibold text-content"
       >
         {t("transactions.investment.title")}
       </h3>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
         {rows.map((row) => (
           <div key={row.label} className="contents">
-            <dt className="text-gray-500 dark:text-gray-400">{row.label}</dt>
-            <dd className="text-right font-medium text-gray-900 dark:text-white">
+            <dt className="text-content-muted">{row.label}</dt>
+            <dd className="text-right font-medium text-content">
               {row.value}
             </dd>
           </div>

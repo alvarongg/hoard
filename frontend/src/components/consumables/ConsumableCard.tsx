@@ -32,12 +32,12 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
       whileHover={{ y: HOVER_LIFT_PX }}
       transition={SPRING}
       aria-labelledby={titleId}
-      className="flex h-full flex-col gap-3 rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
+      className="flex h-full flex-col gap-3 rounded-lg border border-border bg-surface p-4 shadow-sm"
     >
       <div className="flex items-start gap-3">
         <ConsumablePhoto consumable={consumable} />
         <div className="min-w-0 flex-1">
-          <h3 id={titleId} className="truncate text-base font-semibold text-gray-900" title={consumable.name}>
+          <h3 id={titleId} className="truncate text-base font-semibold text-content" title={consumable.name}>
             {consumable.name}
           </h3>
           <div className="mt-1 flex flex-wrap gap-1">
@@ -48,11 +48,11 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
           </div>
         </div>
       </div>
-      <p className="text-2xl font-bold text-gray-900">
+      <p className="text-2xl font-bold text-content">
         <AnimatedNumber value={consumable.quantity} format={format} />{" "}
-        <span className="text-sm font-normal text-gray-600">{consumable.unit}</span>
+        <span className="text-sm font-normal text-content-muted">{consumable.unit}</span>
       </p>
-      <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm text-gray-600">
+      <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm text-content-muted">
         <dt>{t("consumables.minStock")}</dt>
         <dd className="text-right">{format(consumable.minStock)} {consumable.unit}</dd>
         <dt>{t("consumables.location")}</dt>
@@ -60,7 +60,7 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
           {consumable.locationPath ?? t("consumables.noLocation")}
         </dd>
       </dl>
-      <p className="line-clamp-2 min-h-[2.5rem] text-sm text-gray-500">{consumable.notes}</p>
+      <p className="line-clamp-2 min-h-[2.5rem] text-sm text-content-muted">{consumable.notes}</p>
       <div className="mt-auto flex flex-wrap gap-2">
         <Button variant="primary" onClick={() => onMove(consumable)} aria-label={t("consumables.moveFor", { name: consumable.name })}>
           {t("consumables.move")}

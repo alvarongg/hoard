@@ -26,19 +26,19 @@ describe("Button", () => {
   it("renders primary variant by default", () => {
     render(<Button>Primary</Button>);
     const button = screen.getByRole("button");
-    expect(button.className).toContain("bg-blue-600");
+    expect(button.className).toContain("bg-accent");
   });
 
   it("renders secondary variant", () => {
     render(<Button variant="secondary">Secondary</Button>);
     const button = screen.getByRole("button");
-    expect(button.className).toContain("bg-gray-200");
+    expect(button.className).toContain("bg-surface-strong");
   });
 
   it("renders danger variant", () => {
     render(<Button variant="danger">Danger</Button>);
     const button = screen.getByRole("button");
-    expect(button.className).toContain("bg-red-600");
+    expect(button.className).toContain("bg-danger");
   });
 
   it("shows loading state with aria-busy", () => {

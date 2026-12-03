@@ -36,11 +36,11 @@ export function CollectionCatalogsSection({
 
   return (
     <Card>
-      <h2 className="mb-2 text-lg font-semibold text-gray-900">
+      <h2 className="mb-2 text-lg font-semibold text-content">
         {t("collector.collectionCatalogs.title")}
       </h2>
       {linked.length === 0 ? (
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("collector.collectionCatalogs.empty")}
         </p>
       ) : (
@@ -64,7 +64,7 @@ export function CollectionCatalogsSection({
       )}
 
       {failure && (
-        <p role="alert" className="mb-2 text-sm text-red-600">
+        <p role="alert" className="mb-2 text-sm text-danger-fg">
           {describeApiError(failure, t, t("errors.saveFailed"))}
         </p>
       )}

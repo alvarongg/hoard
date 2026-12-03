@@ -16,8 +16,8 @@ const DAY_MS = 86400000;
 const REFERENCE_MONDAY = new Date(2024, 0, 1);
 
 function entryTone(entry: MaintenanceEntry): string {
-  if (entry.isDone) return "bg-green-100 text-green-900 line-through";
-  return entry.isOverdue ? "bg-red-100 text-red-900" : "bg-blue-100 text-blue-900";
+  if (entry.isDone) return "bg-success-soft text-success-soft-fg line-through";
+  return entry.isOverdue ? "bg-danger-soft text-danger-soft-fg" : "bg-accent-soft text-accent-soft-fg";
 }
 
 function entryTitle(entry: MaintenanceEntry): string {
@@ -69,7 +69,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
       <thead>
         <tr>
           {weekdays.map((day) => (
-            <th key={day} scope="col" className="border border-gray-200 p-1 text-center">
+            <th key={day} scope="col" className="border border-border p-1 text-center">
               {day}
             </th>
           ))}
@@ -81,7 +81,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
             {cells.slice(week * 7, week * 7 + 7).map((cell) => (
               <td
                 key={cell.date}
-                className={`h-24 border border-gray-200 p-1 align-top ${cell.inMonth ? "" : "bg-gray-50 text-gray-500"}`}
+                className={`h-24 border border-border p-1 align-top ${cell.inMonth ? "" : "bg-surface-muted text-content-muted"}`}
               >
                 <span className="block text-xs">{Number(cell.date.slice(8))}</span>
                 <ul className="flex flex-col gap-0.5">

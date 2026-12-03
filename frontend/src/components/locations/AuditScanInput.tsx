@@ -66,7 +66,7 @@ export function AuditScanInput({ onScan }: AuditScanInputProps) {
           <p
             id="audit-scan-error"
             role="alert"
-            className="w-full text-sm text-red-600"
+            className="w-full text-sm text-danger-fg"
           >
             {error}
           </p>

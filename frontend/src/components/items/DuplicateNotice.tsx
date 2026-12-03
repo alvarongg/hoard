@@ -41,7 +41,7 @@ export function DuplicateNotice({ collectionId, catalogItemId, onShared }: Dupli
       {data && (
         <section
           aria-labelledby="duplicate-title"
-          className="rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900"
+          className="rounded-lg border border-warning-soft-border bg-warning-soft p-4 text-sm text-warning-soft-fg"
         >
           <h3 id="duplicate-title" className="font-semibold">
             {t("copies.duplicateTitle")}
@@ -68,7 +68,7 @@ export function DuplicateNotice({ collectionId, catalogItemId, onShared }: Dupli
           )}
           <p className="mt-2">{t("copies.orNewCopy")}</p>
           {share.error && (
-            <p role="alert" className="mt-1 text-red-700">
+            <p role="alert" className="mt-1 text-danger-fg">
               {describeApiError(share.error, t, t("addItem.error"))}
             </p>
           )}

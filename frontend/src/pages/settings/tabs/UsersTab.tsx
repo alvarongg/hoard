@@ -17,6 +17,7 @@ import { useAuth } from "../../../hooks/useAuth";
 import { authApi } from "../../../services/authApi";
 import { ApiError } from "../../../services/api";
 import type { UserRole } from "../../../types/auth";
+import { SelectControl } from "../../../components/ui/Select";
 
 const USERS_KEY = ["users"] as const;
 
@@ -117,14 +118,14 @@ export function UsersTab() {
             </label>
             <label className="text-sm">
               <span className="mb-1 block font-medium">{t("users.role")}</span>
-              <select
+              <SelectControl
                 value={role}
                 onChange={(e) => setRole(e.target.value as UserRole)}
                 className="w-full rounded-md border border-border bg-surface px-2 py-2"
               >
                 <option value="user">{t("users.roles.user")}</option>
                 <option value="admin">{t("users.roles.admin")}</option>
-              </select>
+              </SelectControl>
             </label>
             <Button type="submit" disabled={create.isPending}>
               {t("users.create")}
@@ -164,7 +165,7 @@ export function UsersTab() {
                     )}
                   </TableCell>
                   <TableCell>
-                    <select
+                    <SelectControl
                       aria-label={`${t("users.role")} ${u.username}`}
                       value={u.role}
                       onChange={(e) =>
@@ -174,7 +175,7 @@ export function UsersTab() {
                     >
                       <option value="user">{t("users.roles.user")}</option>
                       <option value="admin">{t("users.roles.admin")}</option>
-                    </select>
+                    </SelectControl>
                   </TableCell>
                   <TableCell>
                     <Switch

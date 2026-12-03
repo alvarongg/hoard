@@ -9,6 +9,7 @@ import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { DEFAULT_TILE_WIDTH, MAX_TILE_WIDTH, MIN_TILE_WIDTH } from "../lib/shelfLayout";
 import type { ShelfEntry, ShelfGroupBy, ShelfSort } from "../types/shelf";
+import { SelectControl } from "../components/ui/Select";
 
 const GROUPS: ShelfGroupBy[] = ["none", "location", "platform", "kind", "condition"];
 const SORTS: ShelfSort[] = ["title", "year", "acquired", "recent"];
@@ -62,7 +63,7 @@ export function CollectionShelfPage() {
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("shelf.groupBy")}
-          <select
+          <SelectControl
             value={groupBy}
             onChange={(e) => setGroupBy(e.target.value as ShelfGroupBy)}
             className="rounded border border-border bg-surface px-2 py-1.5"
@@ -72,11 +73,11 @@ export function CollectionShelfPage() {
                 {t(`shelf.group.${g}`)}
               </option>
             ))}
-          </select>
+          </SelectControl>
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("catalogUx.sort.label")}
-          <select
+          <SelectControl
             value={sort}
             onChange={(e) => setSort(e.target.value as ShelfSort)}
             className="rounded border border-border bg-surface px-2 py-1.5"
@@ -86,18 +87,18 @@ export function CollectionShelfPage() {
                 {t(`shelf.sort.${s}`)}
               </option>
             ))}
-          </select>
+          </SelectControl>
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("shelf.view")}
-          <select
+          <SelectControl
             value={mode}
             onChange={(e) => setMode(e.target.value as "covers" | "spines")}
             className="rounded border border-border bg-surface px-2 py-1.5"
           >
             <option value="covers">{t("shelf.covers")}</option>
             <option value="spines">{t("shelf.spines")}</option>
-          </select>
+          </SelectControl>
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("shelf.zoom")}

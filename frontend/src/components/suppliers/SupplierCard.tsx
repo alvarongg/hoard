@@ -47,11 +47,11 @@ export function SupplierCard({
   return (
     <article
       aria-labelledby={headingId}
-      className="rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
+      className="rounded-lg border border-border bg-surface p-4 shadow-sm"
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex-1">
-          <h2 id={headingId} className="text-lg font-semibold text-gray-900">
+          <h2 id={headingId} className="text-lg font-semibold text-content">
             {supplier.name}
           </h2>
           {typeLabel && (
@@ -66,16 +66,16 @@ export function SupplierCard({
       </div>
 
       {location && (
-        <p className="mt-2 text-sm text-gray-600">{location}</p>
+        <p className="mt-2 text-sm text-content-muted">{location}</p>
       )}
 
       {supplier.rating !== null && supplier.rating !== undefined && (
-        <div className="mt-2 flex items-center gap-1 text-sm text-gray-600">
+        <div className="mt-2 flex items-center gap-1 text-sm text-content-muted">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 20 20"
             fill="currentColor"
-            className="h-4 w-4 text-yellow-500"
+            className="h-4 w-4 text-warning-fg"
             aria-hidden="true"
           >
             <path
@@ -95,7 +95,7 @@ export function SupplierCard({
           href={supplier.website}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-2 block text-sm text-blue-600 hover:underline"
+          className="mt-2 block text-sm text-accent-fg hover:underline"
         >
           {supplier.website}
         </a>
@@ -105,14 +105,14 @@ export function SupplierCard({
         <button
           onClick={() => onEdit(supplier.id)}
           aria-label={t("suppliers.edit")}
-          className="rounded-md bg-blue-600 px-3 py-1.5 text-sm text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+          className="rounded-md bg-accent px-3 py-1.5 text-sm text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2"
         >
           {t("common.edit")}
         </button>
         <button
           onClick={() => onDelete(supplier.id)}
           aria-label={t("suppliers.delete")}
-          className="rounded-md bg-red-600 px-3 py-1.5 text-sm text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
+          className="rounded-md bg-danger px-3 py-1.5 text-sm text-white hover:bg-danger-hover focus:outline-none focus:ring-2 focus:ring-danger focus:ring-offset-2"
         >
           {t("common.delete")}
         </button>

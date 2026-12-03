@@ -58,7 +58,7 @@ export function WishlistListView({
   ];
 
   return (
-    <div className="overflow-x-auto rounded-lg border border-border bg-white">
+    <div className="overflow-x-auto rounded-lg border border-border bg-surface">
       <table className="w-full min-w-[64rem] text-left text-sm">
         <caption className="sr-only">{t("wishlist.title")}</caption>
         <thead className="bg-surface-muted text-xs uppercase text-content-muted">
@@ -127,7 +127,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
       index={index}
       count={count}
       className={`cursor-pointer border-t border-border align-middle hover:bg-surface-muted ${
-        item.isAcquired ? "bg-green-50" : ""
+        item.isAcquired ? "bg-success-soft" : ""
       }`}
       onClick={navigateOnRowClick(onOpen)}
     >
@@ -142,7 +142,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
       <th scope="row" className="px-3 py-2 font-semibold">
         <Link
           to={`/wishlist/${item.id}`}
-          className="rounded text-gray-900 hover:underline focus:outline-none focus:ring-2 focus:ring-accent"
+          className="rounded text-content hover:underline focus:outline-none focus:ring-2 focus:ring-accent"
         >
           {title}
         </Link>
@@ -205,7 +205,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
           type="button"
           onClick={() => onDelete(item.id)}
           aria-label={`${t("wishlist.delete")}: ${title}`}
-          className="rounded border border-red-300 px-2 py-1 text-xs text-red-700 hover:bg-red-50 focus:outline-none focus:ring-2 focus:ring-red-500"
+          className="rounded border border-danger-soft-border px-2 py-1 text-xs text-danger-fg hover:bg-danger-soft focus:outline-none focus:ring-2 focus:ring-danger"
         >
           {t("common.delete")}
         </button>

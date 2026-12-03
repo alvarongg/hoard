@@ -29,7 +29,7 @@ export function CollectionCountChips({
         <Link
           to={base}
           aria-label={t("collections.counts.items", { count: itemCount })}
-          className={cn(CHIP, "border-gray-300 bg-gray-100 text-gray-800 hover:bg-gray-200")}
+          className={cn(CHIP, "border-border-strong bg-surface-muted text-content hover:bg-surface-strong")}
         >
           <Package size={14} aria-hidden="true" />
           <AnimatedNumber value={itemCount} />

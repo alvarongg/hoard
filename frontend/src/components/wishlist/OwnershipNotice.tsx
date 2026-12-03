@@ -21,13 +21,13 @@ export function OwnershipNotice({ item, onAddCopy, busy }: OwnershipNoticeProps)
   if (own.state === "owned") {
     if (item.isAcquired || own.inCollection) {
       return (
-        <p role="status" className="mt-2 text-sm font-medium text-green-700">
+        <p role="status" className="mt-2 text-sm font-medium text-success-fg">
           {t("wishlist.ownership.acquired")}
         </p>
       );
     }
     return (
-      <div role="status" className="mt-2 rounded border border-blue-200 bg-blue-50 p-2 text-sm">
+      <div role="status" className="mt-2 rounded border border-accent-soft-border bg-accent-soft p-2 text-sm">
         <p>{t("wishlist.ownership.owned")}</p>
         {onAddCopy && own.collectionItemId && (
           <Button
@@ -44,7 +44,7 @@ export function OwnershipNotice({ item, onAddCopy, busy }: OwnershipNoticeProps)
   }
 
   return (
-    <p role="status" className="mt-2 rounded border border-yellow-200 bg-yellow-50 p-2 text-sm text-yellow-900">
+    <p role="status" className="mt-2 rounded border border-warning-soft-border bg-warning-soft p-2 text-sm text-warning-soft-fg">
       {t("wishlist.ownership.edition", { edition: own.editionLabel ?? "" })}
     </p>
   );
