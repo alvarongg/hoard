@@ -475,3 +475,11 @@ La vista `/accessories` (menú *Stock*) ahora controla el **stock de consumibles
 - **Calendario de mantenimiento**: los vencimientos aparecen como eventos de borde punteado, con ícono (⏳ / ⌛) y texto «Vence: ...» / «Vencido: ...», distintos de las tareas, y enlazan al consumible. Una tarea cuyo material estará vencido para su fecha lo marca con **material vencido**.
 - **Limitación**: un consumible tiene **una sola fecha de vencimiento**; no hay lotes. Si comprás unidades con fechas distintas, la fecha refleja la que cargaste en la última entrada (cargá la más cercana si querés el aviso más conservador) o creá un consumible por lote.
 - Migración: `026_consumables_v2` (`consumes_on_use`, `expires_on`, `expiry_warn_days`); producción la aplica con `ensure_schema`.
+## Wishlist en el celular (en la tienda)
+
+- **¿Ya lo tengo?**: arriba de la Wishlist hay un buscador grande (título, plataforma o región). Busca a la vez en tu wishlist y en tus colecciones y responde con un veredicto grande: *Ya lo tienes* (con colección y estado), *Lo estás buscando* (con el menor precio avistado) o *No está en tus listas*. Si no se pueden revisar tus colecciones (por ejemplo sin conexión) el veredicto es *No se pudieron revisar tus colecciones*: en ese caso no te fíes de «no está». El botón **Escanear** abre el escáner de códigos de barras.
+- **Lista compacta**: en pantallas de menos de 640 px la vista por defecto es una lista compacta (portada, título, plataforma/región, precio avistado y *Lo tengo* / *Buscando*). Toda la fila abre el ítem. Si ya elegiste Tarjetas o Lista, se respeta tu elección. Se muestran 30 filas y un botón *Mostrar más*.
+- **Filtros** en una hoja inferior (botón *Filtros*, con el número de filtros activos).
+- **Navegación**: en celular y tablet vertical hay una barra inferior con Wishlist, Mis ítems, Colecciones y Escanear; *Más* abre el resto del menú.
+- **Ficha del ítem**: una sola columna, con las acciones principales fijas abajo.
+- **Sin conexión**: se muestra la última wishlist guardada con un aviso; los precios pueden estar desactualizados.
