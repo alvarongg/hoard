@@ -122,3 +122,25 @@ async def test_disabled_watch_is_ignored(client, ids) -> None:
     await _read(client, shop["id"], "US$ 18.00")
     await client.put(f"/api/price-watches/{shop['id']}", json={"enabled": False})
     assert (await _item(client, ids["wl"]))["lowest_sighting"] is None
+
+
+async def test_collection_filtered_list_carries_sighting_and_reference(client, ids) -> None:
+    """The collection view lists wishlist items with ?collection_id=: same decorated payload."""
+    async with _Session() as s:
+        collection_id = (await s.get(WishlistItem, ids["wl"])).collection_id
+    watch = await _create(client, ids["wl"], STORE_A)
+    await _read(client, watch["id"], "US$ 42.00")
+    rows = (await client.get(WISHLIST, params={"collection_id": collection_id})).json()
+    row = next(i for i in rows if i["id"] == ids["wl"])
+    assert row["lowest_sighting"]["price"] == 42.0
+    assert row["pricecharting_reference"] is None
+
+
+async def test_collection_filtered_list_falls_back_to_pricecharting_reference(client, ids) -> None:
+    async with _Session() as s:
+        collection_id = (await s.get(WishlistItem, ids["wl"])).collection_id
+    await _reference(ids["wl"], "loose", "30.00")
+    rows = (await client.get(WISHLIST, params={"collection_id": collection_id})).json()
+    row = next(i for i in rows if i["id"] == ids["wl"])
+    assert row["lowest_sighting"] is None
+    assert row["pricecharting_reference"]["price"] == 30.0

@@ -6,6 +6,7 @@ import { FadeIn } from "../motion";
 import { Button } from "../ui/Button";
 import { ItemCover } from "../ui/ItemCover";
 import { ItemOriginChips } from "../items/ItemOriginChips";
+import { LowestSightingSummary } from "../wishlist/LowestSightingSummary";
 import { AddToWishlistDialog } from "./AddToWishlistDialog";
 
 interface WishlistInCollectionProps {
@@ -48,26 +49,31 @@ export function WishlistInCollection({ collectionId, query }: WishlistInCollecti
           {shown.map((entry) => (
             <li key={entry.id}>
               <FadeIn>
-                <Link
-                  to={`/wishlist/${entry.id}`}
-                  className="relative flex gap-3 rounded-lg border border-gray-300 bg-gray-200 p-3 text-gray-800 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-accent"
-                >
+                <div className="relative rounded-lg border border-gray-300 bg-gray-200 p-3 text-gray-800 hover:bg-gray-300 focus-within:ring-2 focus-within:ring-accent">
                   <span className="absolute right-2 top-2 rounded-full bg-gray-700 px-2 py-0.5 text-xs font-semibold text-white">
                     {t("collectionWishlist.badge")}
                   </span>
-                  <ItemCover
-                    src={entry.catalogCoverImageUrl}
-                    fallbackSrc={entry.catalogCoverFallbackUrl}
-                    title={entry.catalogTitle ?? ""}
-                    size="md"
-                  />
-                  <div className="min-w-0 flex-1 space-y-1 pt-5">
-                    <span className="block font-semibold">
-                      {entry.catalogTitle ?? entry.id.slice(0, 8)}
-                    </span>
-                    <ItemOriginChips origin={entry.origin} />
+                  <Link
+                    to={`/wishlist/${entry.id}`}
+                    className="flex gap-3 rounded focus:outline-none focus:ring-2 focus:ring-accent"
+                  >
+                    <ItemCover
+                      src={entry.catalogCoverImageUrl}
+                      fallbackSrc={entry.catalogCoverFallbackUrl}
+                      title={entry.catalogTitle ?? ""}
+                      size="md"
+                    />
+                    <div className="min-w-0 flex-1 space-y-1 pt-5">
+                      <span className="block font-semibold">
+                        {entry.catalogTitle ?? entry.id.slice(0, 8)}
+                      </span>
+                      <ItemOriginChips origin={entry.origin} />
+                    </div>
+                  </Link>
+                  <div className="mt-2">
+                    <LowestSightingSummary item={entry} />
                   </div>
-                </Link>
+                </div>
               </FadeIn>
             </li>
           ))}
