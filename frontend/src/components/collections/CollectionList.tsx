@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import type { Collection } from "../../types/collection";
 import { CollectionCard } from "./CollectionCard";
 import { CardGrid, CardGridSkeleton, CardItem } from "../motion";
+import { CARD_GRID } from "../../lib/layout";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 
@@ -37,7 +38,7 @@ export function CollectionList({
   }
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className={CARD_GRID}>
       <CardGrid count={collections.length}>
         {collections.map((collection, index) => (
           <CardItem

@@ -10,6 +10,7 @@ import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Select } from "../components/ui/Select";
 import { useCatalogItems } from "../hooks/useCatalogItems";
 import { useCatalogs } from "../hooks/useCatalogs";
+import { CARD_GRID } from "../lib/layout";
 
 const PAGE_SIZE = 20;
 
@@ -157,10 +158,10 @@ export function CatalogManagementPage() {
 
           {!items.isLoading && !items.error && allItems.length > 0 && (
             <>
-              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className={CARD_GRID}>
                 {visibleItems.map((item) => (
-                  <li key={item.id}>
-                    <Card title={item.title}>
+                  <li key={item.id} className="h-full">
+                    <Card title={item.title} className="h-full">
                       {item.subtitle && (
                         <p className="text-sm text-gray-600">{item.subtitle}</p>
                       )}

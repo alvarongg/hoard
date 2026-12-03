@@ -142,7 +142,14 @@
     "manageSubCategoriesTitle": "Unterkategorien und Kataloge: {{name}}",
     "announceSubCategoriesSaved": "Unterkategorien gespeichert. Zugewiesene Kataloge: {{catalogs}}. Behaltene Einträge außerhalb der Unterkategorien: {{items}}.",
     "announceSubCategoriesError": "Die Unterkategorien konnten nicht gespeichert werden",
-    "subCategoriesSavedSummary": "Gespeichert. Automatisch zugewiesene Kataloge: {{catalogs}}. Einträge, die in der Sammlung bleiben, obwohl ihre Unterkategorie entfernt wurde: {{items}}."
+    "subCategoriesSavedSummary": "Gespeichert. Automatisch zugewiesene Kataloge: {{catalogs}}. Einträge, die in der Sammlung bleiben, obwohl ihre Unterkategorie entfernt wurde: {{items}}.",
+    "counts": {
+      "label": "Summen der Sammlung",
+      "items_one": "{{count}} Objekt in der Sammlung",
+      "items_other": "{{count}} Objekte in der Sammlung",
+      "wishlist_one": "{{count}} Wunschlisten-Eintrag",
+      "wishlist_other": "{{count}} Wunschlisten-Einträge"
+    }
   },
   "catalogs": {
     "title": "Kataloge",

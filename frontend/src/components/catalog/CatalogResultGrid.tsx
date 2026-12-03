@@ -6,6 +6,7 @@ import { Badge } from "../ui/Badge";
 import { Highlighted } from "./Highlighted";
 import { CardGrid, CardItem } from "../motion";
 import { rememberScroll } from "../../lib/scrollRestore";
+import { PHOTO_GRID } from "../../lib/layout";
 
 interface CatalogResultGridProps {
   items: CatalogSearchCard[];
@@ -45,7 +46,7 @@ export function CatalogResultGrid({
 
   return (
     <ul
-      className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-8"
+      className={PHOTO_GRID}
       aria-label={t("catalogUx.results")}
     >
       <CardGrid count={items.length}>

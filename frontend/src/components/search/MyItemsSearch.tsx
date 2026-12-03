@@ -35,6 +35,7 @@ import { HitCopies } from "./HitCopies";
 import { groupHits } from "../../lib/groupHits";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
+import { ITEM_CARD_GRID } from "../../lib/layout";
 
 interface Props {
   /** Scope the search to one collection (embedded in its page; state stays local). */
@@ -338,7 +339,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             data-testid="search-results"
             className={
               state.view === "grid"
-                ? "mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3"
+                ? `mt-3 ${ITEM_CARD_GRID}`
                 : "mt-3 divide-y divide-border rounded-lg border border-border"
             }
           >
@@ -416,7 +417,7 @@ function HitCard({
   const itemPath = `/collections/${hit.collectionId}/items/${hit.id}`;
   const rowClass =
     layout === "grid"
-      ? "flex gap-3 rounded-lg border border-border bg-surface p-3"
+      ? "flex h-full gap-3 rounded-lg border border-border bg-surface p-3"
       : "flex gap-3 p-3";
   return (
     <RowItem className={rowClass} index={index} count={count}>

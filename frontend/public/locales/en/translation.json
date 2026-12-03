@@ -142,7 +142,14 @@
     "manageSubCategoriesTitle": "Sub-categories and catalogs: {{name}}",
     "announceSubCategoriesSaved": "Sub-categories saved. Catalogs assigned: {{catalogs}}. Items kept outside the sub-categories: {{items}}.",
     "announceSubCategoriesError": "Could not save the sub-categories",
-    "subCategoriesSavedSummary": "Saved. Catalogs assigned automatically: {{catalogs}}. Items still in the collection although their sub-category was removed: {{items}}."
+    "subCategoriesSavedSummary": "Saved. Catalogs assigned automatically: {{catalogs}}. Items still in the collection although their sub-category was removed: {{items}}.",
+    "counts": {
+      "label": "Collection totals",
+      "items_one": "{{count}} item in the collection",
+      "items_other": "{{count}} items in the collection",
+      "wishlist_one": "{{count}} wishlist entry",
+      "wishlist_other": "{{count}} wishlist entries"
+    }
   },
   "catalogs": {
     "title": "Catalogs",

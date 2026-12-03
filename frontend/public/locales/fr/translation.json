@@ -142,7 +142,14 @@
     "manageSubCategoriesTitle": "Sous-catégories et catalogues : {{name}}",
     "announceSubCategoriesSaved": "Sous-catégories enregistrées. Catalogues assignés : {{catalogs}}. Éléments conservés hors des sous-catégories : {{items}}.",
     "announceSubCategoriesError": "Impossible d'enregistrer les sous-catégories",
-    "subCategoriesSavedSummary": "Enregistré. Catalogues assignés automatiquement : {{catalogs}}. Éléments toujours dans la collection bien que leur sous-catégorie ait été retirée : {{items}}."
+    "subCategoriesSavedSummary": "Enregistré. Catalogues assignés automatiquement : {{catalogs}}. Éléments toujours dans la collection bien que leur sous-catégorie ait été retirée : {{items}}.",
+    "counts": {
+      "label": "Totaux de la collection",
+      "items_one": "{{count}} objet dans la collection",
+      "items_other": "{{count}} objets dans la collection",
+      "wishlist_one": "{{count}} objet dans la wishlist",
+      "wishlist_other": "{{count}} objets dans la wishlist"
+    }
   },
   "catalogs": {
     "title": "Catalogues",

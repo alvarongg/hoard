@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 import { navigateOnRowClick } from "../../lib/rowNavigation";
 import type { WishlistItem } from "../../types/wishlist";
 import { Badge } from "../ui/Badge";
+import { CARD_ACTION, CARD_FOOTER, CARD_PRICE_BLOCK, CARD_SHELL } from "../../lib/layout";
 import { PriorityBadge } from "./PriorityBadge";
 import { UrgencyBadge } from "./UrgencyBadge";
 import { OwnershipNotice } from "./OwnershipNotice";
@@ -38,7 +39,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
     <article
       aria-labelledby={headingId}
       onClick={navigateOnRowClick(() => onView(item.id))}
-      className={`cursor-pointer rounded-lg border p-4 shadow-sm transition-shadow hover:shadow-md ${
+      className={`${CARD_SHELL} cursor-pointer transition-shadow hover:shadow-md ${
         item.isAcquired
           ? "border-green-200 bg-green-50"
           : "border-gray-200 bg-white"
@@ -51,9 +52,9 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
           title={item.catalogTitle ?? ""}
           size="md"
         />
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <h2 id={headingId} className="text-lg font-semibold text-gray-900">
+            <h2 id={headingId} className="line-clamp-2 break-words text-lg font-semibold leading-7 text-gray-900">
               <Link
                 to={`/wishlist/${item.id}`}
                 className="rounded hover:underline focus:outline-none focus:ring-2 focus:ring-gray-500"
@@ -87,7 +88,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
 
       <OwnershipNotice item={item} onAddCopy={onAddOwnedCopy} busy={busy} />
 
-      <div className="mt-3">
+      <div className={`mt-3 ${CARD_PRICE_BLOCK}`}>
         <LowestSightingSummary item={item} />
       </div>
 
@@ -122,25 +123,25 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         )}
       </div>
 
-      <div className="mt-4 flex gap-2">
+      <div className={CARD_FOOTER}>
         <Link
           to={`/wishlist/${item.id}`}
           onClick={() => onView(item.id)}
-          className="rounded-md bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-gray-500"
+          className={CARD_ACTION.neutral}
           aria-label={t("wishlist.viewDetails")}
         >
           {t("common.view")}
         </Link>
         <button
           onClick={() => onEdit(item.id)}
-          className="rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className={CARD_ACTION.primary}
           aria-label={t("wishlist.edit")}
         >
           {t("common.edit")}
         </button>
         <button
           onClick={() => onDelete(item.id)}
-          className="rounded-md bg-red-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500"
+          className={CARD_ACTION.danger}
           aria-label={t("wishlist.delete")}
         >
           {t("common.delete")}

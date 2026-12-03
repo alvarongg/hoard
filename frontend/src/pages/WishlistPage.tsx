@@ -21,6 +21,7 @@ import type {
   WishlistItemUpdate,
   Urgency,
 } from "../types/wishlist";
+import { CARD_GRID } from "../lib/layout";
 
 /** The list view must reach hundreds of items (the API default is 100). */
 const LIST_LIMIT = 500;
@@ -218,7 +219,7 @@ export function WishlistPage() {
         <section aria-label={t("wishlist.title")}>
           <ul
             role="list"
-            className="grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4"
+            className={`${CARD_GRID} list-none p-0`}
           >
             <CardGrid count={items.length}>
               {items.map((item, index) => (

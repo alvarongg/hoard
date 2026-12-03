@@ -24,6 +24,10 @@ export interface Collection {
   autoAssignedCatalogIds?: string[];
   /** Items kept although their sub-category was removed (last update). */
   orphanedItemCount?: number;
+  /** Items held (collection list endpoint only). */
+  itemCount?: number;
+  /** Pending wishlist entries linked to the collection (list only). */
+  wishlistCount?: number;
   goalDescription: string | null;
   goalItemsCount: number | null;
   displayOrder: DisplayOrder;

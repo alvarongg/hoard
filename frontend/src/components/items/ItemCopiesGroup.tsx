@@ -27,7 +27,7 @@ export function ItemCopiesGroup({
   const listId = `copies-${first.id}`;
 
   return (
-    <div className="relative">
+    <div className="relative flex h-full flex-col">
       <span
         className="absolute right-2 top-2 z-10 rounded-full bg-blue-700 px-2 py-0.5 text-xs font-bold text-white"
         aria-label={t("copies.countLabel", { count: items.length })}
@@ -39,6 +39,7 @@ export function ItemCopiesGroup({
         catalogTitle={catalogTitle}
         collectionId={collectionId}
         onEdit={onEdit}
+        className="h-auto flex-1"
       />
       <button
         type="button"
