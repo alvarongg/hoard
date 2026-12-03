@@ -7,7 +7,7 @@ import { WishlistInCollection } from "./WishlistInCollection";
 
 expect.extend(toHaveNoViolations);
 
-const entries = [
+const entries: Array<Record<string, unknown>> = [
   {
     id: "w1",
     catalogTitle: "Zelda",
@@ -18,8 +18,20 @@ const entries = [
       platform: "NES", region: "NA", language: null, year: 1986,
     },
   },
-  { id: "w2", catalogTitle: "Metroid", catalogCoverImageUrl: null },
+  {
+    id: "w2", catalogTitle: "Metroid", catalogCoverImageUrl: null,
+    pricechartingReference: { price: 30, currency: "USD", condition: "loose", readAt: "2026-12-01", url: null },
+  },
 ];
+entries[0] = {
+  ...entries[0],
+  lowestSighting: {
+    price: 42, currency: "USD", priceUsd: 42, currencyAssumed: false, condition: "used",
+    completeness: "loose", stock: "in_stock", stockQuantity: null, watchId: "wt1",
+    store: "Tienda B", domain: "tienda-b.example", url: "https://tienda-b.example/x",
+    readAt: "2026-12-03T10:00:00", comparison: { pct: -12, verdict: "below" },
+  },
+};
 
 vi.mock("../../hooks/useWishlist", () => ({
   useWishlist: () => ({ data: entries, create: { mutate: vi.fn(), isPending: false } }),
@@ -89,6 +101,26 @@ describe("WishlistInCollection", () => {
     setup();
     await userEvent.click(screen.getByRole("checkbox", { name: "Show wishlist (2)" }));
     expect(screen.queryByRole("link", { name: /Zelda/ })).not.toBeInTheDocument();
+  });
+
+  it("shows the lowest sighting on a card and links its price to the wishlist entry", () => {
+    setup();
+    expect(screen.getByText("wishlist.lowest.title")).toBeInTheDocument();
+    expect(screen.getByText(/Tienda B/)).toBeInTheDocument();
+    const price = screen.getByRole("link", { name: /wishlist.lowest.viewWatch/ });
+    expect(price).toHaveAttribute("href", "/wishlist/w1");
+  });
+
+  it("shows the PriceCharting reference when there are no sightings", () => {
+    setup();
+    expect(screen.getByAltText("wishlist.lowest.pcIconAlt")).toHaveAttribute(
+      "src", "/pricecharting-favicon.svg",
+    );
+  });
+
+  it("does not nest links inside the card", () => {
+    const { container } = setup();
+    expect(container.querySelectorAll("a a")).toHaveLength(0);
   });
 
   it("has no accessibility violations", async () => {
