@@ -66,6 +66,8 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("price_watches", "config_version", "INTEGER NOT NULL DEFAULT 1",
      "INTEGER NOT NULL DEFAULT 1"),
     ("price_watches", "readings_valid_from", "TIMESTAMP", "DATETIME"),
+    ("price_watches", "item_condition", "VARCHAR(20)", "VARCHAR(20)"),
+    ("price_watches", "item_completeness", "VARCHAR(20)", "VARCHAR(20)"),
     ("price_watches", "last_stock_status", "VARCHAR(20)", "VARCHAR(20)"),
     ("price_watches", "last_stock_quantity", "INTEGER", "INTEGER"),
     ("price_watches", "prev_stock_status", "VARCHAR(20)", "VARCHAR(20)"),

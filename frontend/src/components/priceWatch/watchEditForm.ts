@@ -1,5 +1,7 @@
 import type {
   FieldSelector,
+  ItemCompleteness,
+  ItemCondition,
   NumberFormat,
   PriceWatch,
   StockPattern,
@@ -31,6 +33,8 @@ export interface EditFormState {
   intervalMinutes: string;
   currencyOverride: string;
   numberFormat: NumberFormat;
+  itemCondition: ItemCondition | "";
+  itemCompleteness: ItemCompleteness | "";
   fields: Record<EditableField, SelectorFormState>;
   regex: string;
   regexStatus: "" | Exclude<StockStatus, "unknown">;
@@ -55,6 +59,8 @@ export function formFromWatch(watch: PriceWatch): EditFormState {
     intervalMinutes: String(watch.intervalMinutes),
     currencyOverride: watch.currencyOverride ?? "",
     numberFormat: watch.numberFormat ?? "auto",
+    itemCondition: watch.itemCondition ?? "",
+    itemCompleteness: watch.itemCompleteness ?? "",
     fields: {
       name: selectorState(selectors, "name"),
       price: selectorState(selectors, "price"),
@@ -128,6 +134,8 @@ export function buildPatch(watch: PriceWatch, form: EditFormState): BuildResult 
   if (interval !== watch.intervalMinutes) patch.intervalMinutes = interval;
   if (form.currencyOverride !== (watch.currencyOverride ?? "")) patch.currencyOverride = form.currencyOverride;
   if (form.numberFormat !== (watch.numberFormat ?? "auto")) patch.numberFormat = form.numberFormat;
+  if (form.itemCondition !== (watch.itemCondition ?? "")) patch.itemCondition = form.itemCondition;
+  if (form.itemCompleteness !== (watch.itemCompleteness ?? "")) patch.itemCompleteness = form.itemCompleteness;
   if (regexError(form.regex.trim())) return { ok: false, errorKey: "priceWatch.edit.errors.regex" };
   const selectors = nextSelectors(watch, form);
   if (JSON.stringify(selectors) !== JSON.stringify(watch.selectors)) patch.selectors = selectors;

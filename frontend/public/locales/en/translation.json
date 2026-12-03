@@ -1280,6 +1280,41 @@
       "automatic": "Automatic",
       "nativeChart": "Price in {{currency}} (no rate to convert)",
       "assumedTitle": "Assumed currency"
+    },
+    "condition": {
+      "title": "State in this shop",
+      "condition": "Condition",
+      "completeness": "Completeness",
+      "unset": "Not set",
+      "conditions": {
+        "sealed": "New / sealed",
+        "used": "Used",
+        "graded": "Graded"
+      },
+      "completenessOptions": {
+        "complete": "Complete (CIB)",
+        "loose": "Loose (no box)",
+        "box_only": "Box only",
+        "manual_only": "Manual only"
+      },
+      "help": "Pick the state the item has in this shop. It is compared with the PriceCharting price of the same state.",
+      "suggestion": "Suggested from the shop text: {{condition}} {{completeness}}",
+      "apply": "Use suggestion"
+    },
+    "compare": {
+      "no_condition": "Set the item's state in this shop to compare it with PriceCharting.",
+      "no_price": "No shop price read yet, so there is nothing to compare.",
+      "no_reference": "No PriceCharting reference for this condition ({{condition}}).",
+      "no_fx": "No exchange rate {{currency}} to USD: cannot compare.",
+      "editUrl": "Edit the PriceCharting URL",
+      "verdict": {
+        "below": "{{pct}}% below PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}}% above PriceCharting ({{condition}}, {{price}})",
+        "match": "Matches PriceCharting ({{condition}}, {{price}}, ±{{tolerance}}%)"
+      },
+      "referenceOn": "Reference from {{date}}",
+      "referenceStale": "Old reference: {{date}} ({{days}} days)",
+      "assumedCurrency": "Assumed shop currency: {{currency}}"
     }
   },
   "catalogUx": {

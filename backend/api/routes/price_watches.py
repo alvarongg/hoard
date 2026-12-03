@@ -8,6 +8,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.auth import get_current_user
 from api.models.user import User
 from api.schemas.price_watch import (
+    CompareSettings,
     ConfigVersionResponse,
     DailyEntryResponse,
     ObservationIn,
@@ -19,6 +20,7 @@ from api.schemas.price_watch import (
     WishlistCandidate,
 )
 from api.services.fx_service import FxService
+from api.services.price_comparison import WatchComparisonService
 from api.services.price_watch_service import PriceWatchService
 from core.database import get_async_session
 from core.offline import is_offline
@@ -45,6 +47,29 @@ async def list_watches(
 async def extension_status(svc: PriceWatchService = Depends(get_service)) -> dict:
     """When the browser extension last called the API (heartbeat shown in the app)."""
     return await svc.extension_status()
+
+
+@router.get("/compare-settings", response_model=CompareSettings)
+async def get_compare_settings(session: AsyncSession = Depends(get_async_session)) -> dict:
+    """Tolerance (%) under which a shop price counts as matching PriceCharting."""
+    return {"tolerance_pct": await WatchComparisonService(session).get_tolerance()}
+
+
+@router.put("/compare-settings", response_model=CompareSettings)
+async def set_compare_settings(
+    body: CompareSettings,
+    user: User = Depends(get_current_user),
+    session: AsyncSession = Depends(get_async_session),
+) -> dict:
+    value = await WatchComparisonService(session).set_tolerance(body.tolerance_pct)
+    return {"tolerance_pct": value}
+
+
+@router.get("/{watch_id}/comparison")
+async def comparison(watch_id: str, svc: PriceWatchService = Depends(get_service)) -> dict:
+    """Shop price vs the PriceCharting price of the watch's condition (status, delta, %)."""
+    watch = await svc.get(watch_id)
+    return await WatchComparisonService(svc.session).compare(watch) or {"status": "not_applicable"}
 
 
 @router.post("/preview")

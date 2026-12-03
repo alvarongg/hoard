@@ -10,6 +10,7 @@ from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
+from api.services.price_comparison import COMPLETENESS, CONDITIONS, MAX_TOLERANCE_PCT
 from api.services.price_parse import NUMBER_FORMATS
 from api.services.stock_parse import MAX_CUSTOM_REGEX, STOCK_STATUSES
 
@@ -53,6 +54,15 @@ def _check_number_format(value: str | None) -> str | None:
     return value
 
 
+def _check_choice(value: str | None, allowed: tuple[str, ...], name: str) -> str | None:
+    """"" clears the field; anything else must be one of ``allowed``."""
+    if not value:
+        return None
+    if value not in allowed:
+        raise ValueError(f"{name} must be one of {', '.join(allowed)}")
+    return value
+
+
 def _check_url(url: str) -> str:
     if not url.lower().startswith(("http://", "https://")) or len(url) > 2000:
         raise ValueError("url must be http(s) and at most 2000 characters")
@@ -69,6 +79,18 @@ class WatchCreate(BaseModel):
     number_format: str = "auto"
     label: str | None = Field(default=None, max_length=200)
     source: str | None = Field(default=None, max_length=30)
+    item_condition: str | None = Field(default=None, max_length=20)
+    item_completeness: str | None = Field(default=None, max_length=20)
+
+    @field_validator("item_condition")
+    @classmethod
+    def _condition(cls, v: str | None) -> str | None:
+        return _check_choice(v, CONDITIONS, "item_condition")
+
+    @field_validator("item_completeness")
+    @classmethod
+    def _completeness(cls, v: str | None) -> str | None:
+        return _check_choice(v, COMPLETENESS, "item_completeness")
 
     @field_validator("currency_override")
     @classmethod
@@ -126,6 +148,19 @@ class WatchUpdate(BaseModel):
     # "" clears the manual currency (back to automatic detection).
     currency_override: str | None = Field(default=None, max_length=3)
     number_format: str | None = None
+    # "" clears the value.
+    item_condition: str | None = Field(default=None, max_length=20)
+    item_completeness: str | None = Field(default=None, max_length=20)
+
+    @field_validator("item_condition")
+    @classmethod
+    def _condition(cls, v: str | None) -> str | None:
+        return _check_choice(v, CONDITIONS, "item_condition")
+
+    @field_validator("item_completeness")
+    @classmethod
+    def _completeness(cls, v: str | None) -> str | None:
+        return _check_choice(v, COMPLETENESS, "item_completeness")
 
     @field_validator("url")
     @classmethod
@@ -181,6 +216,12 @@ class WatchResponse(BaseModel):
     number_format: str = "auto"
     config_version: int = 1
     readings_valid_from: datetime | None = None
+    item_condition: str | None = None
+    item_completeness: str | None = None
+    # Editable guess from the shop text (None when nothing was recognised).
+    condition_suggestion: dict[str, str] | None = None
+    # Shop price vs PriceCharting for the chosen condition (None for PriceCharting's own watch).
+    comparison: dict[str, Any] | None = None
     created_at: datetime
     item_title: str | None = None
     due: bool = False
@@ -318,3 +359,7 @@ class ParsePreviewRequest(BaseModel):
         if v is not None:
             _check_stock_pattern(v)
         return v
+
+
+class CompareSettings(BaseModel):
+    tolerance_pct: float = Field(ge=0, le=MAX_TOLERANCE_PCT)

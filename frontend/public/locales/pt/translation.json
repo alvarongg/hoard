@@ -1280,6 +1280,41 @@
       "automatic": "Automática",
       "nativeChart": "Preço em {{currency}} (sem cotação para converter)",
       "assumedTitle": "Moeda assumida"
+    },
+    "condition": {
+      "title": "Estado nesta loja",
+      "condition": "Condição",
+      "completeness": "Completude",
+      "unset": "Não definido",
+      "conditions": {
+        "sealed": "Novo / lacrado",
+        "used": "Usado",
+        "graded": "Graduado (graded)"
+      },
+      "completenessOptions": {
+        "complete": "Completo (CIB)",
+        "loose": "Solto (sem caixa)",
+        "box_only": "Só caixa",
+        "manual_only": "Só manual"
+      },
+      "help": "Escolha o estado do item nesta loja. Ele é comparado com o preço do PriceCharting do mesmo estado.",
+      "suggestion": "Sugerido pelo texto da loja: {{condition}} {{completeness}}",
+      "apply": "Usar sugestão"
+    },
+    "compare": {
+      "no_condition": "Defina o estado do item nesta loja para compará-lo com o PriceCharting.",
+      "no_price": "Ainda não foi lido um preço da loja: nada para comparar.",
+      "no_reference": "Sem referência do PriceCharting para esta condição ({{condition}}).",
+      "no_fx": "Sem taxa de câmbio {{currency}} para USD: não é possível comparar.",
+      "editUrl": "Editar a URL do PriceCharting",
+      "verdict": {
+        "below": "{{pct}}% abaixo do PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}}% acima do PriceCharting ({{condition}}, {{price}})",
+        "match": "Igual ao PriceCharting ({{condition}}, {{price}}, ±{{tolerance}}%)"
+      },
+      "referenceOn": "Referência de {{date}}",
+      "referenceStale": "Referência antiga: {{date}} ({{days}} dias)",
+      "assumedCurrency": "Moeda da loja presumida: {{currency}}"
     }
   },
   "catalogUx": {

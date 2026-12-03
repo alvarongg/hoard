@@ -7,6 +7,7 @@ import { Button } from "../ui/shadcn/button";
 import { ConfigHistory } from "./ConfigHistory";
 import { ReadingTester } from "./ReadingTester";
 import { RecaptureControls } from "./RecaptureControls";
+import { WatchConditionFields } from "./WatchConditionFields";
 import {
   buildPatch,
   CURRENCY_OPTIONS,
@@ -68,6 +69,14 @@ export function WatchEditDialog({ watch, isOpen, saving, onClose, onSave }: Watc
             options={NUMBER_FORMATS.map((f) => ({ value: f, label: t(`priceWatch.edit.formats.${f}`) }))}
           />
           <p className="text-xs text-content-muted">{t("priceWatch.edit.currencyHelp")}</p>
+          <WatchConditionFields
+            condition={form.itemCondition}
+            completeness={form.itemCompleteness}
+            suggestion={watch.conditionSuggestion}
+            onChange={(itemCondition, itemCompleteness) =>
+              setForm((f) => ({ ...f, itemCondition, itemCompleteness }))
+            }
+          />
         </div>
         <div className="space-y-3">
           {EDITABLE_FIELDS.map((field) => (

@@ -1280,6 +1280,41 @@
       "automatic": "Automática",
       "nativeChart": "Precio en {{currency}} (sin cotización para convertir)",
       "assumedTitle": "Moneda asumida"
+    },
+    "condition": {
+      "title": "Estado en esta tienda",
+      "condition": "Condición",
+      "completeness": "Completitud",
+      "unset": "Sin definir",
+      "conditions": {
+        "sealed": "Nuevo / sellado",
+        "used": "Usado",
+        "graded": "Graduado (graded)"
+      },
+      "completenessOptions": {
+        "complete": "Completo (CIB)",
+        "loose": "Suelto (sin caja)",
+        "box_only": "Solo caja",
+        "manual_only": "Solo manual"
+      },
+      "help": "Elegí el estado que tiene el ítem en esta tienda. Se compara con el precio de PriceCharting del mismo estado.",
+      "suggestion": "Sugerido por el texto de la tienda: {{condition}} {{completeness}}",
+      "apply": "Usar sugerencia"
+    },
+    "compare": {
+      "no_condition": "Definí el estado del ítem en esta tienda para compararlo con PriceCharting.",
+      "no_price": "Todavía no se leyó un precio de la tienda: no hay nada que comparar.",
+      "no_reference": "No hay referencia de PriceCharting para esta condición ({{condition}}).",
+      "no_fx": "No hay tipo de cambio {{currency}} a USD: no se puede comparar.",
+      "editUrl": "Editar la URL de PriceCharting",
+      "verdict": {
+        "below": "{{pct}}% por debajo de PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}}% por encima de PriceCharting ({{condition}}, {{price}})",
+        "match": "Coincide con PriceCharting ({{condition}}, {{price}}, ±{{tolerance}}%)"
+      },
+      "referenceOn": "Referencia del {{date}}",
+      "referenceStale": "Referencia vieja: {{date}} ({{days}} días)",
+      "assumedCurrency": "Moneda de la tienda supuesta: {{currency}}"
     }
   },
   "catalogUx": {
