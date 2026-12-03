@@ -96,7 +96,7 @@ export function FxManualCard({ isAdmin }: Props) {
           </form>
         )}
         {error && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {error}
           </p>
         )}

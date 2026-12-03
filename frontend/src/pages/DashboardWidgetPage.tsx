@@ -90,7 +90,7 @@ export function DashboardWidgetPage() {
   }
   return (
     <main>
-      <Link to="/" className="text-sm text-accent underline">
+      <Link to="/" className="text-sm text-accent-fg underline">
         ← {t("navigation.home")}
       </Link>
       <h1 className="sr-only">{t("dashboard.fullPage")}</h1>

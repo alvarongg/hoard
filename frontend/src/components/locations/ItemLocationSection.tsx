@@ -34,7 +34,7 @@ export function ItemLocationSection({ itemId, locationId }: ItemLocationSectionP
         {current && locationId ? (
           <>
             {t("locations.itemSection.current")}{" "}
-            <Link className="text-accent hover:underline" to={`/locations/${locationId}`}>
+            <Link className="text-accent-fg hover:underline" to={`/locations/${locationId}`}>
               {current.label}
             </Link>
           </>

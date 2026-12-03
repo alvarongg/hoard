@@ -74,10 +74,10 @@ export function CollectionDetailPage() {
           )}
         </div>
         <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
-          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent underline">
+          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent-fg underline">
             {t("gaps.title")}
           </Link>
-          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent underline">
+          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent-fg underline">
             {t("shelf.title")}
           </Link>
         </nav>

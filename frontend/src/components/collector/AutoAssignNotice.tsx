@@ -49,7 +49,7 @@ export function AutoAssignNotice() {
                 <Link
                   to={`/collections/${entry.collectionId}`}
                   onClick={dismissAutoAssigned}
-                  className="font-medium text-accent underline"
+                  className="font-medium text-accent-fg underline"
                 >
                   {t("autoAssign.view")}
                 </Link>

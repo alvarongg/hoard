@@ -111,7 +111,7 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
               <a
                 href={attachmentUrl(a.id)}
                 download={a.fileName}
-                className="text-accent underline"
+                className="text-accent-fg underline"
                 aria-label={t("itemExtras.attachments.downloadOf", { name: a.title || a.fileName })}
               >
                 {t("itemExtras.attachments.download")}

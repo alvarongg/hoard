@@ -65,7 +65,7 @@ export function LabelsPage() {
             {(["png", "svg"] as const).map((fmt) => (
               <a
                 key={fmt}
-                className="text-accent hover:underline"
+                className="text-accent-fg hover:underline"
                 href={`/api/qr/${label.kind}/${label.id}.${fmt}`}
                 download
                 aria-label={t("labels.download", { format: fmt.toUpperCase(), title: label.title })}

@@ -185,7 +185,7 @@ export function PriceImportWizard() {
             </Button>
           </div>
           {run.isError && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {run.error instanceof Error ? run.error.message : t("priceImport.error")}
             </p>
           )}

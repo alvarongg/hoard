@@ -245,7 +245,7 @@ export function WishlistDetailPage() {
           </p>
         )}
         {reopen.isError && (
-          <p role="alert" className="mt-2 text-sm text-danger">
+          <p role="alert" className="mt-2 text-sm text-danger-fg">
             {reopen.error.message}
           </p>
         )}
@@ -357,7 +357,7 @@ export function WishlistDetailPage() {
         {isEditOpen && (
         <div className="space-y-4">
           {update.isError && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {update.error.message}
             </p>
           )}

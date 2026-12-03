@@ -67,10 +67,10 @@ export function RecaptureControls({ watch, url, withFields = false, onEditUrl }:
       )}
       {outcome && !outcome.ok && (
         <FadeIn>
-          <p className="text-xs text-danger" role="alert">
+          <p className="text-xs text-danger-fg" role="alert">
             {t(recaptureMessageKey(outcome.reason))}{" "}
             {NEEDS_EXTENSION_SETUP.includes(outcome.reason) && (
-              <Link to="/settings/extension" className="text-accent underline">
+              <Link to="/settings/extension" className="text-accent-fg underline">
                 {t("priceWatch.recapture.openExtensionSettings")}
               </Link>
             )}

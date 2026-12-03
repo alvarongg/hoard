@@ -116,14 +116,14 @@ export function NotificationBell() {
           <Link
             to="/loans"
             onClick={() => setOpen(false)}
-            className="text-accent hover:underline"
+            className="text-accent-fg hover:underline"
           >
             {t("navigation.loans")}
           </Link>
           <Link
             to="/maintenance"
             onClick={() => setOpen(false)}
-            className="text-accent hover:underline"
+            className="text-accent-fg hover:underline"
           >
             {t("navigation.maintenance")}
           </Link>

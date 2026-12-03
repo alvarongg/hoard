@@ -42,7 +42,7 @@ export function CollectionShelfPage() {
 
   return (
     <main>
-      <Link to={`/collections/${id}`} className="text-sm text-accent underline">
+      <Link to={`/collections/${id}`} className="text-sm text-accent-fg underline">
         ← {collection.data?.name ?? t("navigation.collections")}
       </Link>
       <h1 className="mt-1 text-2xl font-bold text-content">{t("shelf.title")}</h1>

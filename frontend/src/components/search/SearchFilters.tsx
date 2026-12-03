@@ -76,7 +76,7 @@ export function SearchFilters({
           <button
             type="button"
             onClick={clearFilters}
-            className="text-sm text-accent hover:text-accent focus:outline-none focus:underline dark:text-accent"
+            className="text-sm text-accent-fg hover:text-accent-fg focus:outline-none focus:underline"
           >
             {t("common.clearFilters")}
           </button>

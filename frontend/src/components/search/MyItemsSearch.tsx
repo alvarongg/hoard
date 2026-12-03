@@ -143,7 +143,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           {filterCount > 0 && (
             <button
               type="button"
-              className="text-sm text-accent underline"
+              className="text-sm text-accent-fg underline"
               onClick={() => setState({ ...emptyState(), q: state.q, sort: state.sort, view: state.view })}
             >
               {t("mySearch.clear", { count: filterCount })}
@@ -430,7 +430,7 @@ function HitCard({
       />
       <div className="flex min-w-0 flex-1 flex-col space-y-1">
         <h3 className="truncate font-semibold">
-          <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
+          <Link to={itemPath} className="text-accent-fg underline hover:text-accent-hover">
             <Highlighted text={hit.title} ranges={hit.highlight?.title} />
           </Link>
         </h3>
@@ -461,7 +461,7 @@ function HitCard({
           {t("mySearch.paid")}: <strong>{usd(hit.paidUsd)}</strong> · {t("mySearch.value")}:{" "}
           <strong>{usd(hit.valueUsd)}</strong>
           {hit.changePct !== null && (
-            <span className={hit.changePct >= 0 ? "ml-1 text-success" : "ml-1 text-danger"}>
+            <span className={hit.changePct >= 0 ? "ml-1 text-success-fg" : "ml-1 text-danger-fg"}>
               {pct(hit.changePct)}
             </span>
           )}

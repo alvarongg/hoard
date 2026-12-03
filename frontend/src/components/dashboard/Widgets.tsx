@@ -30,7 +30,7 @@ interface WidgetProps {
 }
 
 const COMPACT = 5;
-const link = "text-accent underline hover:text-accent-hover";
+const link = "text-accent-fg underline hover:text-accent-hover";
 const to = (key: string, full?: boolean) => (full ? undefined : `/dashboard/${key}`);
 
 function Stat({ label, children }: { label: string; children: React.ReactNode }) {
@@ -69,7 +69,7 @@ export function SummaryWidget({ data, full }: WidgetProps & { data: DashboardSum
       </dl>
       <p className="mt-3 text-sm">
         {t("dashboard.summary.gain")}:{" "}
-        <strong className={gain === null ? "" : gain >= 0 ? "text-success" : "text-danger"}>{pct(gain)}</strong>
+        <strong className={gain === null ? "" : gain >= 0 ? "text-success-fg" : "text-danger-fg"}>{pct(gain)}</strong>
         {data.paidUnknown > 0 && (
           <span className="ml-2 text-content-muted">
             {t("dashboard.summary.paidUnknown", { count: data.paidUnknown })}
@@ -228,7 +228,7 @@ export function ScansWidget({ data, full }: WidgetProps & { data: DashboardScans
                 {s.ok ? (
                   <strong className="text-content">{money(s.price, s.currency)}</strong>
                 ) : (
-                  <span className="text-danger">{t("dashboard.scans.error")}</span>
+                  <span className="text-danger-fg">{t("dashboard.scans.error")}</span>
                 )}
                 {s.stockChange && (
                   <>
@@ -401,7 +401,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
       seeAllTo={to("alerts", full)}
       actions={
         full ? (
-          <button type="button" className="text-sm text-accent underline" onClick={() => restore.mutate()}>
+          <button type="button" className="text-sm text-accent-fg underline" onClick={() => restore.mutate()}>
             {t("dashboard.alerts.restore")}
           </button>
         ) : undefined

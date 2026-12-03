@@ -1,5 +1,5 @@
 import { render, screen, act } from "@testing-library/react";
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { ThemeProvider, ThemeContext } from "./ThemeProvider";
 import type { ThemeContextValue } from "./types";
 
@@ -113,5 +113,49 @@ describe("ThemeProvider", () => {
     });
 
     expect(document.documentElement.classList.contains("dark")).toBe(true);
+  });
+});
+
+describe("ThemeProvider transition", () => {
+  beforeEach(() => {
+    localStorage.clear();
+    document.documentElement.classList.remove("dark", "theme-transition");
+    document.documentElement.removeAttribute("data-reduce-motion");
+    vi.useFakeTimers();
+  });
+  afterEach(() => vi.useRealTimers());
+
+  const mount = (): { set: (p: "light" | "dark") => void } => {
+    window.matchMedia = vi.fn(createMatchMedia(false));
+    const holder: { set: (p: "light" | "dark") => void } = { set: () => undefined };
+    render(
+      <ThemeProvider>
+        <ThemeContext.Consumer>
+          {(value) => {
+            holder.set = (p) => value?.setPreference(p);
+            return null;
+          }}
+        </ThemeContext.Consumer>
+      </ThemeProvider>,
+    );
+    return holder;
+  };
+
+  it("adds a temporary transition class when the theme changes and removes it after", () => {
+    const holder = mount();
+    expect(document.documentElement.classList.contains("theme-transition")).toBe(false);
+    act(() => holder.set("dark"));
+    expect(document.documentElement.classList.contains("theme-transition")).toBe(true);
+    act(() => {
+      vi.advanceTimersByTime(400);
+    });
+    expect(document.documentElement.classList.contains("theme-transition")).toBe(false);
+  });
+
+  it("skips the transition when reduced motion is forced", () => {
+    document.documentElement.setAttribute("data-reduce-motion", "");
+    const holder = mount();
+    act(() => holder.set("dark"));
+    expect(document.documentElement.classList.contains("theme-transition")).toBe(false);
   });
 });

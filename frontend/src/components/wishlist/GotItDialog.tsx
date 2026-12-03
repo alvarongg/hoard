@@ -99,7 +99,7 @@ export function GotItDialog({
           </fieldset>
 
           {errorMessage && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {errorMessage}
             </p>
           )}

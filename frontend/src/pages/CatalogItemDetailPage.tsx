@@ -205,7 +205,7 @@ export function CatalogItemDetailPage() {
       <PriceHistorySection catalogItemId={item.id} />
 
       <p className="text-sm">
-        <Link to={listUrl} className="text-accent hover:underline">
+        <Link to={listUrl} className="text-accent-fg hover:underline">
           ← {t("catalogUx.backToResults")}
         </Link>
       </p>

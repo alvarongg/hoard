@@ -148,7 +148,7 @@ export function WipeCollectionCard() {
   return (
     <Card className="border-danger">
       <CardHeader>
-        <CardTitle className="text-danger">{t("wipe.title")}</CardTitle>
+        <CardTitle className="text-danger-fg">{t("wipe.title")}</CardTitle>
         <CardDescription>{t("wipe.description")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
@@ -156,7 +156,7 @@ export function WipeCollectionCard() {
           {t("wipe.start")}
         </Button>
         {error && step === "idle" && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {error}
           </p>
         )}
@@ -258,7 +258,7 @@ export function WipeCollectionCard() {
                 </div>
               )}
             </section>
-            <p role="alert" className="font-medium text-danger">
+            <p role="alert" className="font-medium text-danger-fg">
               {t("wipe.areYouSure", { items: challenge.counts.items })}
             </p>
             {!downloaded && <p className="text-sm text-content-muted">{t("wipe.backupFirst")}</p>}

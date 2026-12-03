@@ -132,7 +132,7 @@ export function UsersTab() {
             </Button>
           </form>
           {error && (
-            <p role="alert" className="mt-3 text-sm text-danger">
+            <p role="alert" className="mt-3 text-sm text-danger-fg">
               {error}
             </p>
           )}

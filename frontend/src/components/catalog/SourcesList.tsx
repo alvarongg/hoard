@@ -5,7 +5,7 @@ import type { SourceEntry } from "../../types/catalogSearch";
 export function ExternalAnchor({
   href,
   children,
-  className = "text-accent hover:underline",
+  className = "text-accent-fg hover:underline",
 }: {
   href: string;
   children: React.ReactNode;

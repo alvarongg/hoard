@@ -43,7 +43,7 @@ export function LoginPage() {
         aria-labelledby="login-title"
         className="w-full max-w-sm space-y-4 rounded-lg border border-border bg-surface p-6 shadow-sm"
       >
-        <h1 id="login-title" className="text-2xl font-bold text-accent">
+        <h1 id="login-title" className="text-2xl font-bold text-accent-fg">
           H.O.A.R.D.
         </h1>
         <p className="text-sm text-content-muted">{t("auth.subtitle")}</p>
@@ -75,7 +75,7 @@ export function LoginPage() {
           />
         </div>
         {error && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {error}
           </p>
         )}

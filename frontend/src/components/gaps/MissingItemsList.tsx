@@ -97,7 +97,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                   <div className="flex min-w-0 flex-1 flex-col gap-1">
                     <Link
                       to={`/catalogs/${catalogId}/items/${item.id}`}
-                      className="truncate font-semibold text-accent underline"
+                      className="truncate font-semibold text-accent-fg underline"
                     >
                       {item.title}
                     </Link>

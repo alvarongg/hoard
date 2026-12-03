@@ -65,7 +65,7 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
               </span>
               <Link
                 to={`/collections/${r.item.collectionId}/items/${r.item.id}`}
-                className="text-accent underline"
+                className="text-accent-fg underline"
               >
                 {r.item.title}
               </Link>
