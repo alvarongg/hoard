@@ -169,7 +169,7 @@ function pageChecks({ minTarget, maxItems, mobile }) {
   for (const el of document.querySelectorAll("h1,h2,h3,h4,p,span,a,button,label,td,th,li,div")) {
     if (el.children.length > 0 || !el.textContent.trim() || !visible(el)) continue;
     const s = getComputedStyle(el);
-    if (el.scrollWidth <= el.clientWidth + 1 || el.clientWidth === 0) continue;
+    if (el.scrollWidth <= el.clientWidth + 1 || el.clientWidth <= 2) continue; // <=2px: sr-only / skip links
     if (s.overflow === "visible" && s.overflowX === "visible") continue;
     if (s.textOverflow === "ellipsis") continue;
     out.clipped.push(`${describe(el)} content ${el.scrollWidth}px in ${el.clientWidth}px`);
