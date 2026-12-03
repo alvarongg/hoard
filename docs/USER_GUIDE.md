@@ -67,6 +67,14 @@ Un **catálogo** describe productos (no tu copia): juegos por plataforma, consol
 
 Una **colección** agrupa tus ejemplares. Tipos: *Categoría única* (restringida a una subcategoría, por ejemplo "Juegos de N64"), *Multi categoría* (temática, por ejemplo "Todo de Zelda") y *Mixta* (sin restricciones). Pueden tener una meta de cantidad de ítems (`goal`), que alimenta el avance del dashboard.
 
+### Totales en la lista de colecciones
+
+Cada tarjeta de `/collections` muestra dos chips con ícono y texto accesible: la **cantidad de ítems** de la colección (incluye ejemplares compartidos con otras colecciones; no cuenta los de la papelera) y la **cantidad de ítems en wishlist** pendientes de esa colección (incluye los de wishlist vinculados a varias colecciones; no cuenta los ya adquiridos ni los de la papelera). El primer chip abre la colección y el segundo abre la colección en su sección de wishlist.
+
+### Tarjetas alineadas
+
+Las tarjetas de colecciones, ítems, wishlist, catálogos y búsqueda comparten una grilla de filas de igual altura: título recortado a 2 líneas, bloque de precio/estado de altura mínima y botones del mismo tamaño siempre al pie. Dentro de una colección, las tarjetas propias y las grises de wishlist usan el mismo tamaño, relleno y ancho de columna.
+
 ### Varias subcategorías en una colección de categoría única
 
 Una colección de *Categoría única* puede tener **varias subcategorías de la misma categoría**, por ejemplo "Famicom" y "Famicom Disk System", o "Nintendo Switch 1" y "Nintendo Switch 2". Al crearla, elegí la categoría y marcá las subcategorías (casillas). No se pueden mezclar subcategorías de categorías distintas, y los ítems de otra subcategoría de la misma categoría la agregan automáticamente.
