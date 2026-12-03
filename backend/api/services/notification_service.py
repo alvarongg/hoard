@@ -14,7 +14,7 @@ from api.models.catalog import CatalogItem
 from api.models.price_watch import PriceWatch
 from api.models.wishlist import WishlistItem
 from api.schemas.notification import NotificationItem, NotificationSummary
-from api.services.consumable_service import ConsumableService
+from api.services.consumable_service import ConsumableService, expiry_status
 from api.services.loan_service import LoanService
 from api.services.maintenance_service import MaintenanceService
 
@@ -43,6 +43,7 @@ class NotificationService:
             *await self._maintenance_items(today, maintenance_days_ahead),
             *await self._stock_items(),
             *await self._consumable_items(),
+            *await self._expiry_items(today),
         ]
         items.sort(key=lambda n: (_SEVERITY_ORDER[n.severity], n.due_date or today))
         return NotificationSummary(
@@ -141,6 +142,33 @@ class NotificationService:
                     item_title=row.name,
                     related_id=row.id,
                     detail=f"{row.quantity:g}/{row.min_stock:g} {row.unit}",
+                )
+            )
+        return out
+
+    async def _expiry_items(self, today: date) -> list[NotificationItem]:
+        """Expired (critical) and soon-to-expire (warning) consumables.
+
+        The key carries the expiry date: one alert per date, a restock with a new date
+        raises a new one (computed on demand, so nothing is repeated every day).
+        """
+        out: list[NotificationItem] = []
+        for row in await ConsumableService(self._db).list(expiry="any", limit=2000):
+            status = expiry_status(row, today)
+            if status not in ("expired", "soon"):
+                continue
+            kind = "consumable_expired" if status == "expired" else "consumable_expiring"
+            out.append(
+                NotificationItem(
+                    key=f"consumable:{row.id}:{kind}:{row.expires_on.isoformat()}",
+                    kind=kind,
+                    severity="critical" if status == "expired" else "warning",
+                    item_title=row.name,
+                    related_id=row.id,
+                    due_date=row.expires_on,
+                    days=(today - row.expires_on).days if status == "expired"
+                    else (row.expires_on - today).days,
+                    detail=row.expires_on.isoformat(),
                 )
             )
         return out

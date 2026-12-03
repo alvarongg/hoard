@@ -13,6 +13,7 @@ class NotificationItem(BaseModel):
     key: str
     # loan_overdue | loan_due_soon | maintenance_overdue | maintenance_due_soon
     # | stock_last_one | stock_back | consumable_low | consumable_out
+    # | consumable_expiring | consumable_expired
     kind: str
     severity: str  # critical | warning | info
     item_title: str
