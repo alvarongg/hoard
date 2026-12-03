@@ -25,7 +25,7 @@ export function TrashPage() {
   return (
     <main>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-bold text-gray-900">{t("trash.title")}</h1>
+        <h1 className="text-2xl font-bold text-content">{t("trash.title")}</h1>
         {isAdmin && entries.length > 0 && !confirmEmpty && (
           <Button variant="danger" onClick={() => setConfirmEmpty(true)}>
             {t("trash.empty")}
@@ -33,7 +33,7 @@ export function TrashPage() {
         )}
         {isAdmin && confirmEmpty && (
           <div className="flex items-center gap-2">
-            <span className="text-sm text-red-700">{t("trash.emptyConfirm")}</span>
+            <span className="text-sm text-danger-fg">{t("trash.emptyConfirm")}</span>
             <Button
               variant="danger"
               onClick={() => trash.empty.mutate(undefined, { onSuccess: () => setConfirmEmpty(false) })}
@@ -46,7 +46,7 @@ export function TrashPage() {
           </div>
         )}
       </div>
-      <p className="mt-1 text-sm text-gray-600">{t("trash.description")}</p>
+      <p className="mt-1 text-sm text-content-muted">{t("trash.description")}</p>
 
       <div className="mt-4 max-w-xs">
         <Select

@@ -137,7 +137,7 @@ export function ItemForm({
               type="button"
               onClick={() => setShowInlineForm(true)}
               aria-expanded={showInlineForm}
-              className="text-sm font-medium text-blue-600 underline hover:text-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="text-sm font-medium text-accent-fg underline hover:text-accent-soft-fg focus:outline-none focus:ring-2 focus:ring-accent"
             >
               {t("items.inline.createNew")}
             </button>

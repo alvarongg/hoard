@@ -31,6 +31,8 @@ export default defineConfig({
         globPatterns: ["**/*.{js,css,html,ico,png,svg}"],
         // OCR worker/wasm are large and optional: fetched on demand, never precached.
         globIgnores: ["ocr/**"],
+        // API and uploaded files are never answered with the app shell.
+        navigateFallbackDenylist: [/^\/api\//, /^\/uploads\//],
         runtimeCaching: [
           {
             urlPattern: /\/locales\/.*\/translation\.json$/,
@@ -46,12 +48,13 @@ export default defineConfig({
             },
           },
           {
-            urlPattern: /\/api\/(collections|collection-items|stats|search).*/,
+            urlPattern: /\/api\/(collections|collection-items|stats|search|wishlist|my-items).*/,
             method: "GET",
             handler: "NetworkFirst",
             options: {
               cacheName: "api-read",
               networkTimeoutSeconds: 3,
+              expiration: { maxEntries: 150, maxAgeSeconds: 60 * 60 * 24 * 7 },
             },
           },
         ],

@@ -12,26 +12,51 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Semantic tokens for light/dark mode
+        // Semantic tokens for light/dark mode (values in src/index.css)
         surface: {
           DEFAULT: "var(--color-surface)",
           muted: "var(--color-surface-muted)",
+          strong: "var(--color-surface-strong)",
         },
         content: {
           DEFAULT: "var(--color-content)",
           muted: "var(--color-content-muted)",
         },
-        border: "var(--color-border)",
+        border: {
+          DEFAULT: "var(--color-border)",
+          strong: "var(--color-border-strong)",
+        },
         accent: {
           DEFAULT: "var(--color-accent)",
           hover: "var(--color-accent-hover)",
+          fg: "var(--color-accent-fg)",
+          soft: "var(--color-accent-soft)",
+          "soft-fg": "var(--color-accent-soft-fg)",
+          "soft-border": "var(--color-accent-soft-border)",
         },
         danger: {
           DEFAULT: "var(--color-danger)",
           hover: "var(--color-danger-hover)",
+          fg: "var(--color-danger-fg)",
+          soft: "var(--color-danger-soft)",
+          "soft-fg": "var(--color-danger-soft-fg)",
+          "soft-border": "var(--color-danger-soft-border)",
         },
-        success: "var(--color-success)",
-        warning: "var(--color-warning)",
+        success: {
+          DEFAULT: "var(--color-success)",
+          hover: "var(--color-success-hover)",
+          fg: "var(--color-success-fg)",
+          soft: "var(--color-success-soft)",
+          "soft-fg": "var(--color-success-soft-fg)",
+          "soft-border": "var(--color-success-soft-border)",
+        },
+        warning: {
+          DEFAULT: "var(--color-warning)",
+          fg: "var(--color-warning-fg)",
+          soft: "var(--color-warning-soft)",
+          "soft-fg": "var(--color-warning-soft-fg)",
+          "soft-border": "var(--color-warning-soft-border)",
+        },
       },
     },
   },

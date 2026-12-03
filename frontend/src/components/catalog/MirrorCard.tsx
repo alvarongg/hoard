@@ -14,7 +14,7 @@ export function MirrorCard() {
   if (status.isLoading) return <p role="status">{t("common.loading")}</p>;
   if (status.isError || !s) {
     return (
-      <p role="alert" className="text-red-600">
+      <p role="alert" className="text-danger-fg">
         {t("catalogUx.mirror.loadError")}
       </p>
     );
@@ -68,12 +68,12 @@ export function MirrorCard() {
         </p>
       )}
       {s.job.error && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {s.job.error}
         </p>
       )}
       {start.isError && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("catalogUx.mirror.startError")}
         </p>
       )}

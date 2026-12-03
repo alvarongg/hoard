@@ -20,7 +20,7 @@ export function WishlistCollectionChips({ collections }: WishlistCollectionChips
         <li key={c.id}>
           <Link
             to={`/collections/${c.id}`}
-            className="inline-flex items-center rounded-full border border-border bg-surface-muted px-2.5 py-0.5 text-xs font-medium text-content hover:bg-surface focus:outline-none focus:ring-2 focus:ring-accent"
+            className="inline-flex min-h-11 items-center rounded-full border border-border bg-surface-muted px-3 py-0.5 text-sm font-medium sm:min-h-0 sm:px-2.5 sm:text-xs text-content hover:bg-surface focus:outline-none focus:ring-2 focus:ring-accent"
           >
             {c.name}
           </Link>

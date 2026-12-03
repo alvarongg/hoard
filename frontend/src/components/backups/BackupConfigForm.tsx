@@ -56,12 +56,12 @@ export function BackupConfigForm({
           onChange={(e) => setRetention(e.target.value)}
         />
         {config.nextRunAt && (
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-content-muted">
             {t("backups.nextRun")}: {config.nextRunAt}
           </p>
         )}
         {config.lastRunStatus === "failed" && (
-          <p className="text-sm text-red-600">{t("backups.lastRunFailed")}</p>
+          <p className="text-sm text-danger-fg">{t("backups.lastRunFailed")}</p>
         )}
       </div>
       <Button className="mt-4" type="submit" disabled={isLoading}>

@@ -66,7 +66,7 @@ export function GotItDialog({
       {isOpen && (
         <div className="space-y-4">
           <fieldset className="space-y-2">
-            <legend className="text-sm font-semibold text-gray-900">
+            <legend className="text-sm font-semibold text-content">
               {t("wishlist.gotIt.question")}
             </legend>
             {MODES.map((value) => (
@@ -74,8 +74,8 @@ export function GotItDialog({
                 key={value}
                 className={`flex cursor-pointer gap-3 rounded-md border p-3 ${
                   mode === value
-                    ? "border-blue-500 bg-blue-50"
-                    : "border-gray-200"
+                    ? "border-accent bg-accent-soft"
+                    : "border-border"
                 }`}
               >
                 <input
@@ -87,7 +87,7 @@ export function GotItDialog({
                   className="mt-1"
                 />
                 <span>
-                  <span className="block text-sm font-medium text-gray-900">
+                  <span className="block text-sm font-medium text-content">
                     {t(`wishlist.gotIt.options.${value}.label`)}
                   </span>
                   <span className="block text-xs text-content-muted">
@@ -99,7 +99,7 @@ export function GotItDialog({
           </fieldset>
 
           {errorMessage && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {errorMessage}
             </p>
           )}
@@ -160,7 +160,7 @@ export function GotItDialog({
             <div className="space-y-3">
               <p
                 role="note"
-                className="rounded border border-yellow-200 bg-yellow-50 p-2 text-sm text-yellow-900"
+                className="rounded border border-warning-soft-border bg-warning-soft p-2 text-sm text-warning-soft-fg"
               >
                 {t("wishlist.gotIt.onlyWarning")}
               </p>

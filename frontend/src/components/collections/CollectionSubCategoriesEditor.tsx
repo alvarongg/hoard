@@ -54,7 +54,7 @@ export function CollectionSubCategoriesEditor({
         error={validation}
       />
       {removedCount > 0 && (
-        <p role="status" className="text-sm text-amber-700">
+        <p role="status" className="text-sm text-warning-fg">
           {t("collections.form.removeSubCategoryWarning", { count: removedCount })}
         </p>
       )}
@@ -62,7 +62,7 @@ export function CollectionSubCategoriesEditor({
         <AutoCatalogsPreview catalogs={catalogs} selectedSubCategoryIds={newIds} />
       )}
       {error && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {error}
         </p>
       )}

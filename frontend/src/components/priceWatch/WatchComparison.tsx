@@ -42,7 +42,7 @@ export function WatchComparison({ comparison, compact = false }: WatchComparison
         {comparison.status === "no_reference" && (
           <>
             {" "}
-            <a href={PRICECHARTING_EDITOR_HREF} className="text-accent underline">
+            <a href={PRICECHARTING_EDITOR_HREF} className="text-accent-fg underline">
               {t("priceWatch.compare.editUrl")}
             </a>
           </>
@@ -67,7 +67,7 @@ export function WatchComparison({ comparison, compact = false }: WatchComparison
           {text}
         </Badge>
         {!compact && comparison.referenceDate && (
-          <span className={`text-xs ${comparison.referenceStale ? "text-warning" : "text-content-muted"}`}>
+          <span className={`text-xs ${comparison.referenceStale ? "text-warning-fg" : "text-content-muted"}`}>
             {t(comparison.referenceStale ? "priceWatch.compare.referenceStale" : "priceWatch.compare.referenceOn", {
               date: comparison.referenceDate,
               days: comparison.referenceAgeDays ?? 0,

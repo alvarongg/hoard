@@ -68,9 +68,9 @@ export function WishlistInCollection({ collectionId, query }: WishlistInCollecti
               <FadeIn className="h-full">
                 <article
                   aria-label={entry.catalogTitle ?? entry.id.slice(0, 8)}
-                  className={`${HORIZONTAL_CARD_WISHLIST} hover:bg-gray-300 focus-within:ring-2 focus-within:ring-accent`}
+                  className={`${HORIZONTAL_CARD_WISHLIST} hover:bg-surface-strong focus-within:ring-2 focus-within:ring-accent`}
                 >
-                  <span className="absolute right-2 top-2 z-10 rounded-full bg-gray-700 px-2 py-0.5 text-xs font-semibold text-white">
+                  <span className="absolute right-2 top-2 z-10 rounded-full bg-black/75 px-2 py-0.5 text-xs font-semibold text-white">
                     {t("collectionWishlist.badge")}
                   </span>
                   <ItemCover

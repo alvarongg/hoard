@@ -59,7 +59,9 @@
     "maintenance": "Manutenção",
     "trash": "Lixeira",
     "locations": "Locais",
-    "scan": "Escanear"
+    "scan": "Escanear",
+    "quick": "Acesso rápido",
+    "more": "Mais"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",
@@ -548,6 +550,14 @@
       "pcOnly": "Referência PriceCharting, não avistado em nenhuma loja",
       "pcOnlyAria": "Referência PriceCharting {{price}} ({{condition}}), não avistado em nenhuma loja",
       "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filtros",
+      "showMore": "Mostrar mais {{count}}",
+      "owned": "Tenho",
+      "ownedElsewhere": "Tenho",
+      "seeking": "Procurando",
+      "offlineNotice": "Sem conexão: mostrando a última wishlist salva. Os preços podem estar desatualizados."
     }
   },
   "errors": {
@@ -2774,5 +2784,42 @@
   },
   "readOnly": {
     "banner": "Modo somente leitura: você pode navegar por tudo, mas não alterar dados."
+  },
+  "storeCheck": {
+    "title": "Eu já tenho?",
+    "placeholder": "Título, plataforma ou região",
+    "clear": "Limpar busca",
+    "scan": "Escanear",
+    "hint": "Digite pelo menos 2 letras para consultar suas coleções e sua wishlist.",
+    "loading": "Verificando…",
+    "verdict": {
+      "owned": "Você já tem",
+      "wanted": "Você está procurando",
+      "none": "Não está nas suas listas",
+      "unknown": "Não foi possível consultar suas coleções"
+    },
+    "ownedDetail": "Coleção: {{collection}} · Estado: {{condition}}",
+    "noCollection": "sem coleção",
+    "copies": "{{count}} cópias nas suas coleções",
+    "alsoWanted": "Também está na sua wishlist.",
+    "wantedPrice": "Wishlist · menor preço visto {{price}}",
+    "wantedNoPrice": "Wishlist · ainda sem preço visto",
+    "unknownHint": "Não foi possível buscar nas suas coleções (sem conexão?). Só a wishlist foi consultada, não confie neste resultado.",
+    "rowOwned": "Você tem: {{title}}",
+    "rowWanted": "Wishlist: {{title}}"
+  },
+  "itemTabs": {
+    "label": "Seções do item",
+    "general": "Geral",
+    "maintenance": "Manutenção",
+    "loan": "Empréstimo",
+    "prices": "Preços",
+    "history": "Histórico e configuração",
+    "facts": "Resumo do item",
+    "count": "{{count}} pendentes",
+    "danger": "Zona de perigo",
+    "purchase": "Compra",
+    "noPurchase": "Nenhum preço de compra registrado.",
+    "paid": "Pago"
   }
 }

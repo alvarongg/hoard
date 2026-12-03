@@ -1,13 +1,22 @@
 import { useCallback, useState } from "react";
+import { PHONE_QUERY } from "./useMediaQuery";
 
 export type WishlistViewMode = "cards" | "list";
 export const WISHLIST_VIEW_STORAGE_KEY = "hoard.wishlist.view";
 
+/** No stored choice: the compact list on phones, cards elsewhere. */
+function defaultMode(): WishlistViewMode {
+  const phone = typeof window.matchMedia === "function" && window.matchMedia(PHONE_QUERY).matches;
+  return phone ? "list" : "cards";
+}
+
 function readStored(): WishlistViewMode {
   try {
-    return localStorage.getItem(WISHLIST_VIEW_STORAGE_KEY) === "list" ? "list" : "cards";
+    const stored = localStorage.getItem(WISHLIST_VIEW_STORAGE_KEY);
+    if (stored === "list" || stored === "cards") return stored;
+    return defaultMode();
   } catch {
-    return "cards";
+    return defaultMode();
   }
 }
 

@@ -23,7 +23,7 @@ export function OfficialCatalogList() {
   }
   if (isError) {
     return (
-      <p role="alert" className="text-red-600">
+      <p role="alert" className="text-danger-fg">
         {t("catalogLibrary.loadError")}
       </p>
     );
@@ -44,7 +44,7 @@ export function OfficialCatalogList() {
         </p>
       )}
       {result && (
-        <p role="status" className="mb-3 text-sm text-green-700">
+        <p role="status" className="mb-3 text-sm text-success-fg">
           {t("catalogLibrary.loaded", {
             created: result.createdCount,
             updated: result.updatedCount,
@@ -53,7 +53,7 @@ export function OfficialCatalogList() {
         </p>
       )}
       {load.isError && (
-        <p role="alert" className="mb-3 text-sm text-red-600">
+        <p role="alert" className="mb-3 text-sm text-danger-fg">
           {t("catalogLibrary.loadError")}
         </p>
       )}

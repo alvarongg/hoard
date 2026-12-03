@@ -52,7 +52,7 @@ export function LocationItemsTable({
               </td>
               <td>
                 <Link
-                  className="text-accent hover:underline"
+                  className="text-accent-fg hover:underline"
                   to={`/collections/${item.collectionId}/items/${item.id}`}
                 >
                   {item.title}

@@ -10,6 +10,7 @@ import { locationsApi } from "../services/locationsApi";
 import { isLabelSize, LABEL_SIZE_ORDER, type LabelSize } from "../lib/labelSizes";
 import { parseIdList } from "../lib/locationTree";
 import type { Label, LabelRef } from "../types/location";
+import { SelectControl } from "../components/ui/Select";
 
 export function LabelsPage() {
   const { t } = useTranslation();
@@ -43,7 +44,7 @@ export function LabelsPage() {
         <h1 className="text-2xl font-bold">{t("labels.title")}</h1>
         <label className="flex flex-col gap-1 text-sm">
           {t("labels.size")}
-          <select
+          <SelectControl
             value={size}
             onChange={(e) => setSize(e.target.value as LabelSize)}
             className="rounded border border-border bg-surface px-2 py-1"
@@ -51,7 +52,7 @@ export function LabelsPage() {
             {LABEL_SIZE_ORDER.map((s) => (
               <option key={s} value={s}>{t(`labels.sizes.${s}`)}</option>
             ))}
-          </select>
+          </SelectControl>
         </label>
         <Button onClick={() => window.print()}>{t("labels.print")}</Button>
       </div>
@@ -64,7 +65,7 @@ export function LabelsPage() {
             {(["png", "svg"] as const).map((fmt) => (
               <a
                 key={fmt}
-                className="text-accent hover:underline"
+                className="text-accent-fg hover:underline"
                 href={`/api/qr/${label.kind}/${label.id}.${fmt}`}
                 download
                 aria-label={t("labels.download", { format: fmt.toUpperCase(), title: label.title })}

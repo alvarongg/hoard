@@ -35,19 +35,19 @@ export function CollectionCard({
     <article aria-labelledby={headingId} className={CARD_SHELL_OWNED}>
       <h3
         id={headingId}
-        className="line-clamp-2 min-h-[3.5rem] break-words text-lg font-semibold leading-7 text-gray-900"
+        className="line-clamp-2 min-h-[3.5rem] break-words text-lg font-semibold leading-7 text-content"
       >
         <Link
           to={`/collections/${collection.id}`}
-          className="text-blue-700 hover:underline"
+          className="text-accent-fg hover:underline"
         >
           {collection.name}
         </Link>
       </h3>
-      <p className="mt-1 text-sm text-gray-500">
+      <p className="mt-1 text-sm text-content-muted">
         {t(TYPE_KEYS[collection.collectionType])}
       </p>
-      <p className="mt-1 line-clamp-2 min-h-[2.5rem] text-sm text-gray-600">
+      <p className="mt-1 line-clamp-2 min-h-[2.5rem] text-sm text-content-muted">
         {collection.description}
       </p>
       <div className="mt-2">

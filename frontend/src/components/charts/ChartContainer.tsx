@@ -37,12 +37,12 @@ export function ChartContainer({
   const isEmpty = data.length === 0 || data.every((s) => s.points.length === 0);
 
   return (
-    <figure className="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+    <figure className="rounded-lg border border-border p-4">
       <figcaption className="mb-2">
-        <span className="block text-base font-semibold text-gray-900 dark:text-white">
+        <span className="block text-base font-semibold text-content">
           {title}
         </span>
-        <span className="block text-sm text-gray-500 dark:text-gray-400">
+        <span className="block text-sm text-content-muted">
           {description}
         </span>
       </figcaption>
@@ -62,7 +62,7 @@ export function ChartContainer({
             <ChartReveal>{children}</ChartReveal>
           </div>
           <details className="mt-3">
-            <summary className="cursor-pointer text-sm text-blue-600 hover:underline focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <summary className="cursor-pointer text-sm text-accent-fg hover:underline focus:outline-none focus:ring-2 focus:ring-accent">
               {t("charts.viewDataTable")}
             </summary>
             <div className="mt-2">

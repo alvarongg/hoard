@@ -92,17 +92,17 @@ export function MaintenancePage() {
       )}
       {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
       {view === "list" && entries.length > 0 && (
-        <ul className="flex flex-col divide-y divide-gray-200">
+        <ul className="flex flex-col divide-y divide-border">
           <RowList count={entries.length}>
 {entries.map((entry, index) => (
             <RowItem
               key={entry.id}
               index={index}
               count={entries.length}
-              className={`hoard-row flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-red-50" : ""}`}
+              className={`hoard-row flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-danger-soft" : ""}`}
             >
               <Link
-                className="font-medium text-blue-700 hover:underline"
+                className="font-medium text-accent-fg hover:underline"
                 to={
                   entry.collectionId
                     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`

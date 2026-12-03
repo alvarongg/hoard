@@ -36,10 +36,10 @@ export function SubCategoryCheckboxGroup({
       aria-invalid={error ? true : undefined}
       className="flex flex-col gap-1"
     >
-      <legend className="text-sm font-medium text-gray-700">
+      <legend className="text-sm font-medium text-content">
         {t("collections.form.subCategories")}
       </legend>
-      <p className="text-xs text-gray-500">
+      <p className="text-xs text-content-muted">
         {t("collections.form.subCategoriesHint")}
       </p>
       <ul className="grid gap-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -59,7 +59,7 @@ export function SubCategoryCheckboxGroup({
         })}
       </ul>
       {error && (
-        <p id={errorId} role="alert" className="text-sm text-red-600">
+        <p id={errorId} role="alert" className="text-sm text-danger-fg">
           {error}
         </p>
       )}

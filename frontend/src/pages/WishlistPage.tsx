@@ -17,6 +17,11 @@ import { CardGrid, CardGridSkeleton, CardItem } from "../components/motion";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Modal } from "../components/ui/Modal";
 import { useAnnouncement } from "../hooks/useAnnouncement";
+import { useIsPhone } from "../hooks/useMediaQuery";
+import { useOnlineStatus } from "../hooks/useOnlineStatus";
+import { StoreCheck } from "../components/wishlist/StoreCheck";
+import { WishlistMobileList } from "../components/wishlist/WishlistMobileList";
+import { BottomSheet } from "../components/ui/BottomSheet";
 import type {
   WishlistItemCreate,
   WishlistItemUpdate,
@@ -49,6 +54,9 @@ export function WishlistPage() {
   const [collectionId, setCollectionId] = useState<string | undefined>();
   const { data: collections = [] } = useCollections();
   const [viewMode, setViewMode] = useWishlistViewMode();
+  const isPhone = useIsPhone();
+  const online = useOnlineStatus();
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [search, setSearch] = useState("");
   const [sortKey, setSortKey] = useState<WishlistSortKey>("priority");
   const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
@@ -141,22 +149,24 @@ export function WishlistPage() {
     setSearch("");
   };
 
+  const activeFilters = [priority, urgency, isActive, collectionId].filter((v) => v !== undefined).length + (includeAcquired ? 1 : 0);
+
   const editingItemData = editingItem
     ? allItems?.find((i) => i.id === editingItem)
     : null;
 
   return (
     <main className="space-y-6">
-      <header className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900">
+      <header className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold text-content">
           {t("wishlist.title")}
         </h1>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           <WishlistViewToggle mode={viewMode} onChange={setViewMode} />
         {canWrite && (
         <button
           onClick={handleCreate}
-          className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="min-h-11 rounded-md bg-accent px-4 py-2 text-base font-medium text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent sm:text-sm"
         >
           {t("wishlist.create")}
         </button>
@@ -164,8 +174,16 @@ export function WishlistPage() {
         </div>
       </header>
 
+      {!online && (
+        <p role="status" className="rounded-lg border border-warning-soft-border bg-warning-soft p-3 text-base text-warning-soft-fg">
+          {t("wishlist.mobile.offlineNotice")}
+        </p>
+      )}
+
+      <StoreCheck />
+
       <div>
-        <label htmlFor="wishlist-search" className="block text-sm font-medium text-gray-700">
+        <label htmlFor="wishlist-search" className="block text-sm font-medium text-content">
           {t("wishlist.search.label")}
         </label>
         <input
@@ -174,10 +192,42 @@ export function WishlistPage() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={t("wishlist.search.placeholder")}
-          className="mt-1 block w-full max-w-xl rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+          className="mt-1 block min-h-12 w-full max-w-xl rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
         />
       </div>
 
+      {isPhone ? (
+        <>
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(true)}
+            className="min-h-12 w-full rounded-lg border border-border bg-surface text-base font-medium"
+          >
+            {t("wishlist.mobile.filters")}
+            {activeFilters > 0 && ` (${activeFilters})`}
+          </button>
+          <BottomSheet
+            isOpen={filtersOpen}
+            onClose={() => setFiltersOpen(false)}
+            title={t("wishlist.mobile.filters")}
+          >
+            <WishlistFilters
+        priority={priority}
+        urgency={urgency}
+        isActive={isActive}
+        includeAcquired={includeAcquired}
+        collectionId={collectionId}
+        collections={collections}
+        onCollectionChange={setCollectionId}
+        onPriorityChange={setPriority}
+        onUrgencyChange={setUrgency}
+        onIsActiveChange={setIsActive}
+        onIncludeAcquiredChange={setIncludeAcquired}
+        onClear={handleClearFilters}
+      />
+          </BottomSheet>
+        </>
+      ) : (
       <WishlistFilters
         priority={priority}
         urgency={urgency}
@@ -192,13 +242,14 @@ export function WishlistPage() {
         onIncludeAcquiredChange={setIncludeAcquired}
         onClear={handleClearFilters}
       />
+      )}
 
       {isLoading && <CardGridSkeleton />}
 
       {error && <ErrorMessage message={error.message} />}
 
       {allItems && items.length === 0 && (
-        <p className="rounded-lg border border-gray-200 bg-white p-6 text-center text-gray-500">
+        <p className="rounded-lg border border-border bg-surface p-6 text-center text-content-muted">
           {t("wishlist.empty")}
         </p>
       )}
@@ -208,14 +259,18 @@ export function WishlistPage() {
           <p className="mb-2 text-sm text-content-muted" role="status">
             {t("wishlist.search.count", { count: items.length })}
           </p>
-          <WishlistListView
-            items={items}
-            sortKey={sortKey}
-            sortDirection={sortDirection}
-            onSort={handleSort}
-            onEdit={handleEdit}
-            onDelete={handleDelete}
-          />
+          {isPhone ? (
+            <WishlistMobileList items={items} />
+          ) : (
+            <WishlistListView
+              items={items}
+              sortKey={sortKey}
+              sortDirection={sortDirection}
+              onSort={handleSort}
+              onEdit={handleEdit}
+              onDelete={handleDelete}
+            />
+          )}
         </section>
       )}
 

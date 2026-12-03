@@ -1,0 +1,179 @@
+{
+ "baseURL": "http://127.0.0.1:8196",
+ "routes": [
+  "/",
+  "/collections",
+  "/catalogs",
+  "/catalogs/manage",
+  "/suppliers",
+  "/wishlist",
+  "/search",
+  "/my-items",
+  "/stats",
+  "/pending",
+  "/loans",
+  "/maintenance",
+  "/accessories",
+  "/export",
+  "/import",
+  "/trash",
+  "/price-import",
+  "/settings",
+  "/settings/catalog-import",
+  "/settings/backups",
+  "/locations",
+  "/labels",
+  "/audits",
+  "/scan",
+  "/login",
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113",
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/gaps",
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/shelf",
+  "/catalogs/f1272bbe-bb5d-4d3d-9164-13a2e6aedb58",
+  "/wishlist/cfad76d6-1228-448c-8bc1-f4e3165248a9",
+  "/locations/ece739cd-2173-49b7-b1fe-5ff5834312c0",
+  "/settings/general",
+  "/settings/users",
+  "/settings/fx",
+  "/dashboard/value"
+ ],
+ "themes": [
+  "light",
+  "dark"
+ ],
+ "viewports": [
+  {
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "width": 1280,
+   "height": 800
+  },
+  {
+   "width": 390,
+   "height": 844
+  }
+ ],
+ "violations": 2298,
+ "selectIssues": 828,
+ "errors": [],
+ "byRoute": {
+  "/": {
+   "light": 12,
+   "dark": 60
+  },
+  "/wishlist": {
+   "light": 81,
+   "dark": 285
+  },
+  "/my-items": {
+   "light": 15,
+   "dark": 48
+  },
+  "/stats": {
+   "light": 6,
+   "dark": 75
+  },
+  "/settings": {
+   "light": 18,
+   "dark": 51
+  },
+  "/login": {
+   "light": 12,
+   "dark": 60
+  },
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113": {
+   "light": 30,
+   "dark": 87
+  },
+  "/catalogs/f1272bbe-bb5d-4d3d-9164-13a2e6aedb58": {
+   "light": 9,
+   "dark": 63
+  },
+  "/wishlist/cfad76d6-1228-448c-8bc1-f4e3165248a9": {
+   "light": 9,
+   "dark": 75
+  },
+  "/locations/ece739cd-2173-49b7-b1fe-5ff5834312c0": {
+   "light": 3,
+   "dark": 48
+  },
+  "/settings/general": {
+   "light": 18,
+   "dark": 51
+  },
+  "/collections": {
+   "dark": 45
+  },
+  "/catalogs": {
+   "dark": 51
+  },
+  "/catalogs/manage": {
+   "dark": 54
+  },
+  "/suppliers": {
+   "dark": 45
+  },
+  "/search": {
+   "dark": 51
+  },
+  "/pending": {
+   "dark": 48
+  },
+  "/loans": {
+   "dark": 48
+  },
+  "/maintenance": {
+   "dark": 51
+  },
+  "/accessories": {
+   "dark": 57
+  },
+  "/export": {
+   "dark": 48
+  },
+  "/import": {
+   "dark": 48
+  },
+  "/trash": {
+   "dark": 63
+  },
+  "/price-import": {
+   "dark": 45
+  },
+  "/settings/catalog-import": {
+   "dark": 45
+  },
+  "/settings/backups": {
+   "dark": 54
+  },
+  "/locations": {
+   "dark": 48
+  },
+  "/labels": {
+   "dark": 48
+  },
+  "/audits": {
+   "dark": 48
+  },
+  "/scan": {
+   "dark": 54
+  },
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/gaps": {
+   "dark": 45
+  },
+  "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/shelf": {
+   "dark": 45
+  },
+  "/settings/users": {
+   "dark": 48
+  },
+  "/settings/fx": {
+   "dark": 48
+  },
+  "/dashboard/value": {
+   "dark": 45
+  }
+ }
+}

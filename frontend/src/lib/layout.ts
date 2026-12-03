@@ -28,7 +28,7 @@ export const HORIZONTAL_CARD_GRID =
 export const HORIZONTAL_CARD =
   "relative flex h-full min-h-[13rem] min-w-0 gap-3 rounded-lg border p-3";
 export const HORIZONTAL_CARD_OWNED = `${HORIZONTAL_CARD} border-border bg-surface`;
-export const HORIZONTAL_CARD_WISHLIST = `${HORIZONTAL_CARD} border-gray-300 bg-gray-200 text-gray-800`;
+export const HORIZONTAL_CARD_WISHLIST = `${HORIZONTAL_CARD} border-border-strong bg-surface-strong text-content`;
 
 /** Photo-only result grids (catalog search). */
 export const PHOTO_GRID =
@@ -37,11 +37,11 @@ export const PHOTO_GRID =
 /** Card surface: full-height flex column. */
 export const CARD_SHELL =
   "flex h-full min-w-0 flex-col rounded-lg border p-4 shadow-sm";
-export const CARD_SHELL_OWNED = `${CARD_SHELL} border-gray-200 bg-white`;
-export const CARD_SHELL_WISHLIST = `${CARD_SHELL} border-gray-300 bg-gray-200 text-gray-800`;
+export const CARD_SHELL_OWNED = `${CARD_SHELL} border-border bg-surface`;
+export const CARD_SHELL_WISHLIST = `${CARD_SHELL} border-border-strong bg-surface-strong text-content`;
 
 /** Title clamped to two lines, reserving the space so rows align. */
-export const CARD_TITLE = `line-clamp-2 break-words text-base font-semibold leading-6 text-gray-900 ${CARD_TITLE_MIN_HEIGHT}`;
+export const CARD_TITLE = `line-clamp-2 break-words text-base font-semibold leading-6 text-content ${CARD_TITLE_MIN_HEIGHT}`;
 
 /** Fixed-height block for price/state so cards line up. */
 export const CARD_PRICE_BLOCK = "min-h-[3.5rem]";
@@ -50,12 +50,12 @@ export const CARD_PRICE_BLOCK = "min-h-[3.5rem]";
 export const CARD_FOOTER = "mt-auto flex flex-wrap items-center gap-2 pt-3";
 
 const ACTION_BASE =
-  "inline-flex h-9 items-center justify-center rounded-md px-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2";
+  "inline-flex h-11 items-center justify-center rounded-md px-4 text-base font-medium sm:h-9 sm:px-3 sm:text-sm focus:outline-none focus:ring-2 focus:ring-offset-2";
 /** Same-size action buttons across cards. */
 export const CARD_ACTION = {
-  neutral: `${ACTION_BASE} bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-400`,
-  primary: `${ACTION_BASE} bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500`,
-  danger: `${ACTION_BASE} bg-red-600 text-white hover:bg-red-700 focus:ring-red-500`,
+  neutral: `${ACTION_BASE} bg-surface-strong text-content hover:bg-surface-strong focus:ring-accent`,
+  primary: `${ACTION_BASE} bg-accent text-white hover:bg-accent-hover focus:ring-accent`,
+  danger: `${ACTION_BASE} bg-danger text-white hover:bg-danger-hover focus:ring-danger`,
 } as const;
 
 /** Hash of the wishlist section inside the collection page. */

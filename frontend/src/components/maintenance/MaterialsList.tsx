@@ -14,7 +14,7 @@ export function MaterialsList({ materials, compact = false }: MaterialsListProps
   const { t, i18n } = useTranslation();
   if (!materials || materials.length === 0) return null;
   return (
-    <ul aria-label={t("maintenance.materials.title")} className={compact ? "text-xs" : "flex flex-wrap gap-x-4 gap-y-1 text-sm text-gray-700"}>
+    <ul aria-label={t("maintenance.materials.title")} className={compact ? "text-xs" : "flex flex-wrap gap-x-4 gap-y-1 text-sm text-content"}>
       {materials.map((m) => (
         <li key={`${m.consumableId}-${m.name}`} className="flex items-center gap-1">
           <span>

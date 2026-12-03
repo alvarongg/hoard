@@ -28,14 +28,14 @@ export function ProtectionTab() {
   return (
     <div>
       <div className="flex items-center justify-between">
-        <h2 className="text-xl font-semibold text-gray-900 dark:text-white">
+        <h2 className="text-xl font-semibold text-content">
           {t("accessories.title")}
         </h2>
         <Button onClick={() => setShowForm(true)}>{t("accessories.add")}</Button>
       </div>
 
       {lowStock.data && lowStock.data.length > 0 && (
-        <div className="mt-4 rounded-lg border border-yellow-200 bg-yellow-50 p-4 dark:border-yellow-900 dark:bg-yellow-950">
+        <div className="mt-4 rounded-lg border border-warning-soft-border bg-warning-soft p-4">
           <LowStockList entries={lowStock.data} />
         </div>
       )}

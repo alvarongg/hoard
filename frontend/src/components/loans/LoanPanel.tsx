@@ -38,7 +38,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
   };
 
   return (
-    <section aria-labelledby="item-loans" className="mt-6 rounded-lg border border-gray-200 p-4">
+    <section aria-labelledby="item-loans" className="mt-6 rounded-lg border border-border p-4">
       <h2 id="item-loans" className="mb-3 text-lg font-semibold">
         {t("loans.title")}
       </h2>
@@ -76,13 +76,13 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
         </form>
       )}
       {lend.isError && (
-        <p role="alert" className="mb-2 text-sm text-red-600">
+        <p role="alert" className="mb-2 text-sm text-danger-fg">
           {t("loans.lendError")}
         </p>
       )}
       <h3 className="mb-1 text-sm font-semibold">{t("loans.history")}</h3>
       {loans.length === 0 ? (
-        <p className="text-sm text-gray-600">{t("loans.historyEmpty")}</p>
+        <p className="text-sm text-content-muted">{t("loans.historyEmpty")}</p>
       ) : (
         <ul className="flex flex-col gap-1 text-sm">
           <RowList count={loans.length}>

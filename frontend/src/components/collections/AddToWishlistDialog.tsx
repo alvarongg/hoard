@@ -75,7 +75,7 @@ export function AddToWishlistDialog({ collectionId, isOpen, onClose }: AddToWish
           </ul>
         </fieldset>
         {create.error && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {t("errors.saveFailed")}
           </p>
         )}

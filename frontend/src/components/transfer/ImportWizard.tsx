@@ -31,8 +31,8 @@ export function ImportWizard() {
             aria-current={step === s ? "step" : undefined}
             className={
               step === s
-                ? "font-semibold text-blue-600"
-                : "text-gray-500 dark:text-gray-400"
+                ? "font-semibold text-accent-fg"
+                : "text-content-muted"
             }
           >
             {t(`import.steps.${s}`)}
@@ -69,7 +69,7 @@ export function ImportWizard() {
               {t("import.cancel")}
             </Button>
           </div>
-          <p className="mt-2 text-xs text-gray-500">
+          <p className="mt-2 text-xs text-content-muted">
             {t("import.cancelHint")}
           </p>
           {isExecuting && <LoadingSpinner />}

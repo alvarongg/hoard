@@ -25,7 +25,7 @@ export function PendingPage() {
   return (
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-bold">{t("pending.title")}</h1>
-      <p className="text-sm text-gray-600">{t("pending.description")}</p>
+      <p className="text-sm text-content-muted">{t("pending.description")}</p>
 
       {pendings.length === 0 ? (
         <EmptyState title={t("pending.empty")} />
@@ -42,9 +42,9 @@ export function PendingPage() {
                     key={p.id}
                     index={index}
                     count={group.length}
-                    className="flex flex-col gap-2 border-b border-gray-200 pb-2"
+                    className="flex flex-col gap-2 border-b border-border pb-2"
                   >
-                    <span className="text-sm text-gray-600">
+                    <span className="text-sm text-content-muted">
                       {t("pending.missing")}: {p.missingFields.join(", ")}
                     </span>
                     <div className="flex flex-wrap gap-1">
