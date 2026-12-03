@@ -629,7 +629,8 @@
       "server": "Der Server konnte den Vorgang nicht abschließen. Versuche es erneut; wenn es weiter passiert, prüfe die Logs.",
       "validationFields": "Prüfe diese Felder: {{fields}}",
       "itemOtherCategory": "Dieser Artikel gehört zu einer anderen Kategorie ({{item}}). Diese Sammlung hat nur eine Kategorie ({{collection}}). Stelle die Sammlung auf mehrere Kategorien um oder wähle einen anderen Artikel."
-    }
+    },
+    "actionFailed": "Die Aktion ist fehlgeschlagen: {{message}}"
   },
   "search": {
     "title": "Katalog durchsuchen",
@@ -848,7 +849,8 @@
     "listLabel": "Verbrauchsmaterial",
     "errors": {
       "nameRequired": "Name ist erforderlich",
-      "negative": "Mengen dürfen nicht negativ sein"
+      "negative": "Mengen dürfen nicht negativ sein",
+      "photoFailed": "Gespeichert, aber das Foto konnte nicht hochgeladen werden: {{message}}"
     }
   },
   "export": {

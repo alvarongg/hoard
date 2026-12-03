@@ -629,7 +629,8 @@
       "server": "Le serveur n'a pas pu terminer l'opération. Réessayez ; si cela continue, consultez les journaux.",
       "validationFields": "Vérifiez ces champs : {{fields}}",
       "itemOtherCategory": "Cet article est d'une autre catégorie ({{item}}). Cette collection est mono-catégorie ({{collection}}). Passez la collection en multi-catégorie ou choisissez un autre article."
-    }
+    },
+    "actionFailed": "L'action a échoué : {{message}}"
   },
   "search": {
     "title": "Rechercher dans le Catalogue",
@@ -848,7 +849,8 @@
     "listLabel": "Consommables",
     "errors": {
       "nameRequired": "Le nom est obligatoire",
-      "negative": "Les quantités ne peuvent pas être négatives"
+      "negative": "Les quantités ne peuvent pas être négatives",
+      "photoFailed": "Enregistré, mais la photo n'a pas pu être envoyée : {{message}}"
     }
   },
   "export": {

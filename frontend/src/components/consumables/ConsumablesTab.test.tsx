@@ -1,7 +1,8 @@
-import { render, screen, within } from "@testing-library/react";
+import { StrictMode } from "react";
+import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { axe, toHaveNoViolations } from "jest-axe";
-import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Consumable } from "../../types/consumable";
 
 expect.extend(toHaveNoViolations);
@@ -30,12 +31,13 @@ const ITEM: Consumable = {
   locationId: null, locationPath: null, notes: null, hasPhoto: false, isLow: true, isOut: false,
   createdAt: "", updatedAt: "",
 };
+const mutation = () => ({ mutate: vi.fn(), reset: vi.fn(), isPending: false, error: null as Error | null });
 const mutations = {
-  create: { mutate: vi.fn(), isPending: false },
-  update: { mutate: vi.fn(), isPending: false },
-  remove: { mutate: vi.fn(), isPending: false },
-  addMovement: { mutate: vi.fn(), isPending: false },
-  setPhoto: { mutate: vi.fn(), isPending: false },
+  create: mutation(),
+  update: mutation(),
+  remove: mutation(),
+  addMovement: mutation(),
+  setPhoto: mutation(),
 };
 const listState = { data: [ITEM] as Consumable[], isLoading: false, error: null as Error | null, refetch: vi.fn() };
 const useConsumablesMock = vi.fn();
@@ -49,6 +51,7 @@ import { ConsumablesTab } from "./ConsumablesTab";
 
 beforeEach(() => {
   vi.clearAllMocks();
+  for (const m of Object.values(mutations)) m.error = null;
   listState.data = [ITEM];
   listState.error = null;
   useConsumablesMock.mockImplementation(() => ({ ...listState, ...mutations }));
@@ -130,5 +133,70 @@ describe("ConsumablesTab", () => {
   it("has no accessibility violations", async () => {
     const { container } = render(<ConsumablesTab />);
     expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("ConsumablesTab in the real browser lifecycle", () => {
+  // jsdom's dialog does not queue the async `close` event a real browser fires after
+  // close(). That event, combined with StrictMode's mount -> unmount -> mount of effects,
+  // made the "add" dialog vanish right after opening (production dev server bug).
+  const realShowModal = HTMLDialogElement.prototype.showModal;
+  const realClose = HTMLDialogElement.prototype.close;
+  beforeAll(() => {
+    HTMLDialogElement.prototype.showModal = function (this: HTMLDialogElement) {
+      this.setAttribute("open", "");
+    };
+    HTMLDialogElement.prototype.close = function (this: HTMLDialogElement) {
+      if (!this.hasAttribute("open")) return;
+      this.removeAttribute("open");
+      setTimeout(() => this.dispatchEvent(new Event("close")), 0);
+    };
+  });
+  afterAll(() => {
+    HTMLDialogElement.prototype.showModal = realShowModal;
+    HTMLDialogElement.prototype.close = realClose;
+  });
+
+  const renderStrict = () =>
+    render(
+      <StrictMode>
+        <ConsumablesTab />
+      </StrictMode>,
+    );
+
+  it("keeps the add dialog open after the click and posts the new consumable", async () => {
+    renderStrict();
+    await userEvent.click(screen.getByRole("button", { name: "consumables.add" }));
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    const dialog = await screen.findByRole("dialog");
+    expect(dialog).toHaveAttribute("open");
+    await userEvent.type(within(dialog).getByLabelText("consumables.name"), "ZZ test");
+    await userEvent.click(within(dialog).getByRole("button", { name: "common.save" }));
+    expect(mutations.create.mutate).toHaveBeenCalledWith(
+      expect.objectContaining({ name: "ZZ test" }),
+      expect.anything(),
+    );
+  });
+
+  it("still closes the dialog on Cancel", async () => {
+    renderStrict();
+    await userEvent.click(screen.getByRole("button", { name: "consumables.add" }));
+    await userEvent.click(within(await screen.findByRole("dialog")).getByRole("button", { name: "common.cancel" }));
+    await waitFor(() => expect(screen.queryByRole("dialog")).not.toBeInTheDocument());
+  });
+
+  it("shows the server error when creating fails", async () => {
+    mutations.create.error = new Error("Server said no");
+    renderStrict();
+    await userEvent.click(screen.getByRole("button", { name: "consumables.add" }));
+    const dialog = await screen.findByRole("dialog");
+    expect(within(dialog).getByRole("alert")).toHaveTextContent("errors.actionFailed");
+  });
+
+  it("shows the server error when deleting fails", async () => {
+    mutations.remove.error = new Error("Cannot delete");
+    renderStrict();
+    await userEvent.click(screen.getByRole("button", { name: "consumables.deleteFor CR2032" }));
+    expect(within(await screen.findByRole("dialog")).getByRole("alert")).toHaveTextContent("errors.actionFailed");
   });
 });
