@@ -1,11 +1,9 @@
 import { Heart, Package } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
+import { COLLECTION_WISHLIST_HASH } from "../../lib/layout";
 import { cn } from "../../lib/utils";
 import { AnimatedNumber } from "../motion";
-
-/** Hash of the wishlist section inside the collection page. */
-export const COLLECTION_WISHLIST_HASH = "collection-wishlist";
 
 interface CollectionCountChipsProps {
   collectionId: string;

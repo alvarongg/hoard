@@ -2,13 +2,12 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation } from "react-router-dom";
 import { useWishlist } from "../../hooks/useWishlist";
-import { CARD_PRICE_BLOCK, CARD_SHELL_WISHLIST, CARD_TITLE, ITEM_CARD_GRID } from "../../lib/layout";
+import { CARD_PRICE_BLOCK, COLLECTION_WISHLIST_HASH, CARD_SHELL_WISHLIST, CARD_TITLE, ITEM_CARD_GRID } from "../../lib/layout";
 import { FadeIn } from "../motion";
 import { Button } from "../ui/Button";
 import { ItemCover } from "../ui/ItemCover";
 import { ItemOriginChips } from "../items/ItemOriginChips";
 import { LowestSightingSummary } from "../wishlist/LowestSightingSummary";
-import { COLLECTION_WISHLIST_HASH } from "./CollectionCountChips";
 import { AddToWishlistDialog } from "./AddToWishlistDialog";
 
 /** Same title metrics as the owned card (ItemCard), on the grey surface. */

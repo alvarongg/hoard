@@ -43,3 +43,6 @@ export const CARD_ACTION = {
   primary: `${ACTION_BASE} bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500`,
   danger: `${ACTION_BASE} bg-red-600 text-white hover:bg-red-700 focus:ring-red-500`,
 } as const;
+
+/** Hash of the wishlist section inside the collection page. */
+export const COLLECTION_WISHLIST_HASH = "collection-wishlist";
