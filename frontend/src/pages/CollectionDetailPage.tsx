@@ -7,11 +7,8 @@ import { CollectionCatalogsSection } from "../components/collector/CollectionCat
 import { MyItemsSearch } from "../components/search/MyItemsSearch";
 import { WishlistInCollection } from "../components/collections/WishlistInCollection";
 import { ManageSubCategoriesButton } from "../components/collections/ManageSubCategoriesButton";
+import { ItemTransactionsSection } from "../components/transactions/ItemTransactionsSection";
 import { AddItemDialog } from "../components/items/AddItemDialog";
-import { TransactionList } from "../components/transactions/TransactionList";
-import { TransactionForm } from "../components/transactions/TransactionForm";
-import { InvestmentSummary } from "../components/transactions/InvestmentSummary";
-import { useTransactions, useItemInvestment } from "../hooks/useTransactions";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Button } from "../components/ui/Button";
@@ -127,7 +124,7 @@ export function CollectionDetailPage() {
             </SelectControl>
           </label>
           {selectedItemId && (
-            <TransactionsSection collectionItemId={selectedItemId} />
+            <ItemTransactionsSection collectionItemId={selectedItemId} />
           )}
         </section>
       )}
@@ -138,61 +135,5 @@ export function CollectionDetailPage() {
         onClose={() => setShowAddItemModal(false)}
       />
     </main>
-  );
-}
-
-interface TransactionsSectionProps {
-  collectionItemId: string;
-}
-
-function TransactionsSection({ collectionItemId }: TransactionsSectionProps) {
-  const { t } = useTranslation();
-  const { data, isLoading, error, refetch, create, remove } =
-    useTransactions(collectionItemId);
-  const investment = useItemInvestment(collectionItemId);
-  const [showForm, setShowForm] = useState(false);
-
-  return (
-    <div className="mt-4">
-      <div className="flex items-center justify-between">
-        <Button onClick={() => setShowForm((s) => !s)}>
-          {t("transactions.add")}
-        </Button>
-      </div>
-
-      {showForm && (
-        <div className="mt-3 rounded-lg border border-border p-4">
-          <TransactionForm
-            isLoading={create.isPending}
-            onCancel={() => setShowForm(false)}
-            onSubmit={(payload) =>
-              create.mutate(payload, { onSuccess: () => setShowForm(false) })
-            }
-          />
-        </div>
-      )}
-
-      {investment.data && (
-        <div className="mt-4">
-          <InvestmentSummary investment={investment.data} />
-        </div>
-      )}
-
-      <div className="mt-4">
-        {isLoading && <LoadingSpinner />}
-        {error && (
-          <ErrorMessage
-            message={t("errors.loadFailed")}
-            onRetry={() => refetch()}
-          />
-        )}
-        {!isLoading && !error && (
-          <TransactionList
-            transactions={data ?? []}
-            onDelete={(id) => remove.mutate(id)}
-          />
-        )}
-      </div>
-    </div>
   );
 }

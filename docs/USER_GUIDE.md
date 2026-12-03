@@ -118,6 +118,16 @@ Este estado también decide qué precio de PriceCharting se usa para valorar la 
 - **Comparar copias.** En la página de cualquiera de las copias aparece «Comparar copias»: una tabla con el estado general y el de cada parte (caja, manual, cartucho/disco, inserts…) lado a lado. Las filas que difieren se resaltan y llevan la etiqueta «Difiere» (no solo color).
 - **Editar por copia y por parte.** Cada celda es un selector: cambiás el estado de una copia o de una parte, o la marcás como «Falta». El cambio se guarda al instante.
 
+### Página de una copia: solapas
+
+La página de una copia (en pantallas anchas) tiene una cabecera fija con la portada, el título, las etiquetas de categoría y plataforma, el estado y la ubicación, y cinco solapas. La solapa activa queda en la URL (`?tab=precios`), así que se puede copiar el enlace y sobrevive al recargar. Se navega con las flechas del teclado; en pantallas angostas la lista de solapas se desplaza horizontalmente.
+
+- **General**: comparar copias, datos de la copia, objetivos (con el botón Guardar), partes y su estado, ubicación, etiquetas, campos personalizados, fotos, adjuntos y relaciones.
+- **Mantenimiento**: tareas programadas y materiales. La solapa muestra cuántas tareas hay pendientes.
+- **Préstamo**: prestar la copia, marcarla devuelta e historial de préstamos. Muestra un contador si hay un préstamo activo.
+- **Precios**: precio de compra, precio global de PriceCharting con su gráfico, el enlace de PriceCharting editable y las transacciones con el resumen de inversión.
+- **Historial y configuración**: auditoría de cambios, colecciones que contienen la copia y la zona de peligro (eliminar la copia).
+
 ### Autenticidad, compra y fotos
 
 - **Autenticidad**: Original, Repro o Bootleg (con notas). Es un filtro de "Mis ítems".
