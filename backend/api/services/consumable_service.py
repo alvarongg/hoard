@@ -25,6 +25,9 @@ from core.exceptions import NotFoundError, ValidationError
 from core.soft_delete import INCLUDE_DELETED
 
 QUANTITY_DECIMALS = 3
+_REQUIRED_FIELDS = (
+    "name", "category", "unit", "min_stock", "expiry_warn_days", "consumes_on_use",
+)
 INITIAL_STOCK_REASON = "initial stock"
 
 
@@ -184,7 +187,7 @@ class ConsumableService:
     async def update(self, consumable_id: str, data: ConsumableUpdate) -> Consumable:
         consumable = await self.get(consumable_id)
         changes = data.model_dump(exclude_unset=True)
-        for required in ("name", "category", "unit", "min_stock", "expiry_warn_days", "consumes_on_use"):
+        for required in _REQUIRED_FIELDS:
             if required in changes and changes[required] is None:
                 raise ValidationError(f"{required} cannot be null")
         if changes.get("location_id"):
