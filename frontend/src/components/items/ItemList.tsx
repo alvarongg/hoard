@@ -4,6 +4,7 @@ import type { CatalogItem, CollectionItem } from "../../types/item";
 import { ItemCard } from "./ItemCard";
 import { ItemCopiesGroup } from "./ItemCopiesGroup";
 import { CardGrid, CardGridSkeleton, CardItem } from "../motion";
+import { ITEM_CARD_GRID } from "../../lib/layout";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 
@@ -32,7 +33,7 @@ export function ItemList({
     return (
       <CardGridSkeleton
         cards={8}
-        className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+        className={ITEM_CARD_GRID}
       />
     );
   }
@@ -48,7 +49,7 @@ export function ItemList({
   const groups = groupCopies(items);
 
   return (
-    <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
+    <div className={ITEM_CARD_GRID}>
       <CardGrid count={groups.length}>
         {groups.map((group, index) => {
           const catalogTitle = byId.get(group.catalogItemId)?.title;

@@ -1,6 +1,12 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import type { Collection, CollectionType } from "../../types/collection";
+import {
+  CARD_ACTION,
+  CARD_FOOTER,
+  CARD_SHELL_OWNED,
+} from "../../lib/layout";
+import { CollectionCountChips } from "./CollectionCountChips";
 
 interface CollectionCardProps {
   collection: Collection;
@@ -26,11 +32,11 @@ export function CollectionCard({
   const headingId = `collection-${collection.id}`;
 
   return (
-    <article
-      aria-labelledby={headingId}
-      className="rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
-    >
-      <h3 id={headingId} className="text-lg font-semibold text-gray-900">
+    <article aria-labelledby={headingId} className={CARD_SHELL_OWNED}>
+      <h3
+        id={headingId}
+        className="line-clamp-2 min-h-[3.5rem] break-words text-lg font-semibold leading-7 text-gray-900"
+      >
         <Link
           to={`/collections/${collection.id}`}
           className="text-blue-700 hover:underline"
@@ -41,20 +47,24 @@ export function CollectionCard({
       <p className="mt-1 text-sm text-gray-500">
         {t(TYPE_KEYS[collection.collectionType])}
       </p>
-      {collection.description && (
-        <p className="mt-1 text-sm text-gray-600">{collection.description}</p>
-      )}
-      <div className="mt-3 flex gap-2">
-        <Link
-          to={`/collections/${collection.id}`}
-          className="rounded-md bg-gray-200 px-3 py-1 text-sm text-gray-800 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
-        >
+      <p className="mt-1 line-clamp-2 min-h-[2.5rem] text-sm text-gray-600">
+        {collection.description}
+      </p>
+      <div className="mt-2">
+        <CollectionCountChips
+          collectionId={collection.id}
+          itemCount={collection.itemCount ?? 0}
+          wishlistCount={collection.wishlistCount ?? 0}
+        />
+      </div>
+      <div className={CARD_FOOTER}>
+        <Link to={`/collections/${collection.id}`} className={CARD_ACTION.neutral}>
           {t("common.view")}
         </Link>
         <button
           onClick={() => onEdit(collection.id)}
           aria-label={t("collections.editLabel", { name: collection.name })}
-          className="rounded-md bg-blue-600 px-3 py-1 text-sm text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+          className={CARD_ACTION.primary}
         >
           {t("common.edit")}
         </button>
@@ -62,7 +72,7 @@ export function CollectionCard({
           <button
             onClick={() => onManageSubCategories(collection.id)}
             aria-label={t("collections.manageSubCategoriesLabel", { name: collection.name })}
-            className="rounded-md bg-gray-200 px-3 py-1 text-sm text-gray-800 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
+            className={CARD_ACTION.neutral}
           >
             {t("collections.manageSubCategories")}
           </button>
@@ -70,7 +80,7 @@ export function CollectionCard({
         <button
           onClick={() => onDelete(collection.id)}
           aria-label={t("collections.deleteLabel", { name: collection.name })}
-          className="rounded-md bg-red-600 px-3 py-1 text-sm text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
+          className={CARD_ACTION.danger}
         >
           {t("common.delete")}
         </button>

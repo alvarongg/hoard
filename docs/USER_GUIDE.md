@@ -67,6 +67,14 @@ Un **catálogo** describe productos (no tu copia): juegos por plataforma, consol
 
 Una **colección** agrupa tus ejemplares. Tipos: *Categoría única* (restringida a una subcategoría, por ejemplo "Juegos de N64"), *Multi categoría* (temática, por ejemplo "Todo de Zelda") y *Mixta* (sin restricciones). Pueden tener una meta de cantidad de ítems (`goal`), que alimenta el avance del dashboard.
 
+### Totales en la lista de colecciones
+
+Cada tarjeta de `/collections` muestra dos chips con ícono y texto accesible: la **cantidad de ítems** de la colección (incluye ejemplares compartidos con otras colecciones; no cuenta los de la papelera) y la **cantidad de ítems en wishlist** pendientes de esa colección (incluye los de wishlist vinculados a varias colecciones; no cuenta los ya adquiridos ni los de la papelera). El primer chip abre la colección y el segundo abre la colección en su sección de wishlist.
+
+### Tarjetas alineadas
+
+Las tarjetas de colecciones, ítems, wishlist, catálogos y búsqueda comparten una grilla de filas de igual altura: título recortado a 2 líneas, bloque de precio/estado de altura mínima y botones del mismo tamaño siempre al pie. Dentro de una colección, las tarjetas propias y las grises de wishlist usan el mismo tamaño, relleno y ancho de columna.
+
 ### Varias subcategorías en una colección de categoría única
 
 Una colección de *Categoría única* puede tener **varias subcategorías de la misma categoría**, por ejemplo "Famicom" y "Famicom Disk System", o "Nintendo Switch 1" y "Nintendo Switch 2". Al crearla, elegí la categoría y marcá las subcategorías (casillas). No se pueden mezclar subcategorías de categorías distintas, y los ítems de otra subcategoría de la misma categoría la agregan automáticamente.
@@ -307,6 +315,10 @@ borra los valores ya guardados en los ítems.
 ## Ubicaciones, etiquetas QR y auditoría de inventario
 
 **Ubicaciones** (menú *Ubicaciones*): árbol jerárquico de profundidad libre (casa › habitación › mueble › caja). Cada nodo muestra la ruta (breadcrumbs), cuántos ítems tiene y la vista *Qué hay aquí* (con o sin sububicaciones). En *Ítems sin ubicación* se seleccionan varios ítems y se mueven en lote a cualquier ubicación. Al eliminar una ubicación, sus ítems y sububicaciones suben al padre.
+
+**Asignar ubicaciones desde el ítem**: en la ficha de un ítem (sección *Ubicación*) se ve la ruta completa actual (por ejemplo *Casa > Estantería > Caja 2*) con enlace al panel de la ubicación. *Cambiar ubicación* abre un selector con búsqueda sobre todo el árbol; *Quitar ubicación* deja el ítem sin ubicación y *Crear ubicación nueva* permite crearla ahí mismo (con su padre) y usarla.
+
+**Agregar ítems desde la ubicación**: en el panel de una ubicación, *Agregar ítems* lista los ítems de tus colecciones (filtro por colección y texto). Los que ya tienen otra ubicación muestran de dónde se moverán y un aviso. Se marcan varios y *Agregar* los asigna en lote. En la lista *Qué hay aquí*, *Quitar de la ubicación* deja los seleccionados sin ubicación. Los ítems en la papelera no cuentan ni aparecen. No hay historial de movimientos: el modelo actual solo guarda la ubicación vigente.
 
 **Etiquetas QR**: desde una ubicación (*Imprimir etiqueta de la ubicación*) o desde la selección de ítems (*Imprimir etiquetas de la selección*) se abre una hoja A4 imprimible en tres tamaños (38, 63 y 95 mm) con descarga individual en PNG o SVG. El QR codifica `<PUBLIC_BASE_URL>/l/<id>` (ubicación) o `/i/<id>` (ítem); si `PUBLIC_BASE_URL` está vacío se usa el origen desde el que se pide la hoja. Los QR se generan en el servidor (librería `qrcode`), sin internet. Al abrir el enlace, la app resuelve el destino y redirige a la ficha.
 

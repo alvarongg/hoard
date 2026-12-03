@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { DURATION, EASE_OUT, HOVER_LIFT_PX, SPRING } from "../../lib/motion";
+import { CARD_GRID } from "../../lib/layout";
 import { Skeleton } from "./primitives";
 
 /** Above this many items lists render plain: no per-card entrance, layout or exit animation. */
@@ -50,14 +51,16 @@ export function CardItem({
   lift = true,
 }: CardItemProps) {
   const Tag = motion[as];
+  // h-full: the cell fills its grid row so the card inside can stretch.
+  const cell = ["h-full", className].filter(Boolean).join(" ");
   if (!shouldAnimateList(count)) {
     const Plain = as;
-    return <Plain className={className}>{children}</Plain>;
+    return <Plain className={cell}>{children}</Plain>;
   }
   const delay = Math.min(index, STAGGER_VISIBLE) * CARD_STAGGER_S;
   return (
     <Tag
-      className={className}
+      className={cell}
       layout="position"
       initial={{ opacity: 0, y: 8 }}
       animate={{
@@ -103,7 +106,7 @@ export function PopOnChange({
 /** Loading placeholder for card grids (announced like a spinner). */
 export function CardGridSkeleton({
   cards = 6,
-  className = "grid gap-4 sm:grid-cols-2 lg:grid-cols-3",
+  className = CARD_GRID,
 }: {
   cards?: number;
   className?: string;

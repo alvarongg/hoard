@@ -31,6 +31,7 @@ export interface LocationItem {
   id: string;
   title: string;
   collectionId: string;
+  collectionName?: string | null;
   condition: string | null;
   locationId: string | null;
   locationPath: string | null;

@@ -157,6 +157,10 @@ class CollectionResponse(CollectionBase):
         0,
         description="Items kept although their sub-category was removed (last update)",
     )
+    item_count: int = Field(0, description="Items held (list endpoint only)")
+    wishlist_count: int = Field(
+        0, description="Pending wishlist entries linked to the collection (list only)"
+    )
 
     model_config = ConfigDict(from_attributes=True)
 

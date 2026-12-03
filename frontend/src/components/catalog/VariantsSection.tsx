@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useVariants } from "../../hooks/useCatalogSearch";
 import { ItemCover } from "../ui/ItemCover";
 import { Badge } from "../ui/Badge";
+import { PHOTO_GRID } from "../../lib/layout";
 
 /** "Otras ediciones": every item sharing the same ``related_items_group``. */
 export function VariantsSection({ itemId }: { itemId: string }) {
@@ -18,9 +19,9 @@ export function VariantsSection({ itemId }: { itemId: string }) {
       <h2 id="variants-title" className="text-lg font-semibold">
         {t("catalogUx.variants.title")}
       </h2>
-      <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-8">
+      <ul className={`mt-3 ${PHOTO_GRID}`}>
         {others.map((v) => (
-          <li key={v.id}>
+          <li key={v.id} className="h-full">
             <Link
               to={`/catalogs/${v.catalogId}/items/${v.id}`}
               state={{ from }}

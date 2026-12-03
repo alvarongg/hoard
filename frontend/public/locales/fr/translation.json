@@ -142,7 +142,14 @@
     "manageSubCategoriesTitle": "Sous-catégories et catalogues : {{name}}",
     "announceSubCategoriesSaved": "Sous-catégories enregistrées. Catalogues assignés : {{catalogs}}. Éléments conservés hors des sous-catégories : {{items}}.",
     "announceSubCategoriesError": "Impossible d'enregistrer les sous-catégories",
-    "subCategoriesSavedSummary": "Enregistré. Catalogues assignés automatiquement : {{catalogs}}. Éléments toujours dans la collection bien que leur sous-catégorie ait été retirée : {{items}}."
+    "subCategoriesSavedSummary": "Enregistré. Catalogues assignés automatiquement : {{catalogs}}. Éléments toujours dans la collection bien que leur sous-catégorie ait été retirée : {{items}}.",
+    "counts": {
+      "label": "Totaux de la collection",
+      "items_one": "{{count}} objet dans la collection",
+      "items_other": "{{count}} objets dans la collection",
+      "wishlist_one": "{{count}} objet dans la wishlist",
+      "wishlist_other": "{{count}} objets dans la wishlist"
+    }
   },
   "catalogs": {
     "title": "Catalogues",
@@ -2300,7 +2307,38 @@
     "addRoot": "Nouvel emplacement",
     "emptyTree": "Aucun emplacement. Créez le premier (par exemple, votre maison).",
     "pickOne": "Choisissez un emplacement",
-    "pickOneHint": "Sélectionnez-en un dans l'arbre pour voir son contenu."
+    "pickOneHint": "Sélectionnez-en un dans l'arbre pour voir son contenu.",
+    "removeFromHere": "Retirer de l'emplacement",
+    "picker": {
+      "search": "Rechercher un emplacement",
+      "results_one": "{{count}} emplacement",
+      "results_other": "{{count}} emplacements",
+      "none": "Aucun emplacement ne correspond",
+      "parent": "Dans",
+      "createAndUse": "Créer et utiliser",
+      "createNew": "Créer un nouvel emplacement"
+    },
+    "itemSection": {
+      "title": "Emplacement",
+      "current": "Rangé dans :",
+      "none": "Aucun emplacement attribué",
+      "change": "Changer d'emplacement",
+      "choose": "Choisir un emplacement",
+      "remove": "Retirer l'emplacement"
+    },
+    "assign": {
+      "open": "Ajouter des objets",
+      "title": "Ajouter des objets à {{name}}",
+      "collection": "Collection",
+      "allCollections": "Toutes les collections",
+      "none": "Aucun objet à ajouter",
+      "willMove": "Sera déplacé depuis : {{path}}",
+      "unassignedBadge": "Sans emplacement",
+      "moveWarning_one": "{{count}} objet a déjà un autre emplacement et sera déplacé.",
+      "moveWarning_other": "{{count}} objets ont déjà un autre emplacement et seront déplacés.",
+      "submit_one": "Ajouter {{count}} objet",
+      "submit_other": "Ajouter {{count}} objets"
+    }
   },
   "labels": {
     "title": "Étiquettes QR",

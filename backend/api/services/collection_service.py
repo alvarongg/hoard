@@ -8,6 +8,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.models.category import SubCategory
 from api.models.collection import Collection, CollectionItem, membership_filter
 from api.schemas.collection import CollectionCreate, CollectionUpdate
+from api.services.collection_counts_service import CollectionCountsService
 from api.services.collection_sub_category_service import (
     CollectionSubCategoryService,
     SubCategorySyncReport,
@@ -38,7 +39,19 @@ class CollectionService:
             .offset(skip)
             .limit(limit)
         )
-        return list(result.scalars().all())
+        collections = list(result.scalars().all())
+        await self._attach_counts(collections)
+        return collections
+
+    async def _attach_counts(self, collections: list[Collection]) -> None:
+        """Set ``item_count`` / ``wishlist_count`` using two batched queries."""
+        ids = [str(c.id) for c in collections]
+        counter = CollectionCountsService(self._db)
+        items = await counter.item_counts(ids)
+        wishes = await counter.wishlist_counts(ids)
+        for collection in collections:
+            collection.item_count = items.get(str(collection.id), 0)
+            collection.wishlist_count = wishes.get(str(collection.id), 0)
 
     async def get_by_id(self, collection_id: str) -> Collection:
         """Return a single collection by id.
