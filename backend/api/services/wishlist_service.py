@@ -27,6 +27,7 @@ from api.services.collection_item_service import CollectionItemService
 from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
 from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
+from api.services.wishlist_lowest_sighting import decorate_lowest_sightings
 from api.services.wishlist_offers import decorate_best_offers
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
@@ -87,6 +88,7 @@ class WishlistService:
         items = list(result.scalars().all())
         await self.decorate_ownership(items)
         await decorate_best_offers(self._db, items)
+        await decorate_lowest_sightings(self._db, items)
         return items
 
     async def ownership_for(self, collection_id: str, catalog_item_id: str) -> dict:
@@ -192,6 +194,7 @@ class WishlistService:
         if item is None:
             raise NotFoundError(f"Wishlist item '{wishlist_item_id}' not found")
         await self.decorate_ownership([item])
+        await decorate_lowest_sightings(self._db, [item])
         return item
 
     async def get_with_price_aggregates(
@@ -229,6 +232,8 @@ class WishlistService:
                 "acquired_date": item.acquired_date,
                 "acquired_collection_item_id": item.acquired_collection_item_id,
                 "ownership": getattr(item, "ownership", None),
+                "lowest_sighting": getattr(item, "lowest_sighting", None),
+                "pricecharting_reference": getattr(item, "pricecharting_reference", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
                 **catalog_display_fields(item, item.catalog_item),
                 "catalog_id": getattr(item.catalog_item, "catalog_id", None),

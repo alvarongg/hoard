@@ -222,6 +222,42 @@ class BestOffer(BaseModel):
     last_read_at: datetime | None = None
 
 
+class SightingComparison(BaseModel):
+    """Shop price vs PriceCharting of the same condition (% relative to the reference)."""
+
+    pct: float | None = None
+    verdict: str | None = None
+
+
+class LowestSighting(BaseModel):
+    """Lowest latest-reading price among the item's shop watches (PriceCharting excluded)."""
+
+    price: float
+    currency: str | None = None
+    price_usd: float | None = None
+    currency_assumed: bool = False
+    condition: str | None = None
+    completeness: str | None = None
+    stock: str | None = None
+    stock_quantity: int | None = None
+    watch_id: StrUUID
+    store: str | None = None
+    domain: str | None = None
+    url: str | None = None
+    read_at: datetime | None = None
+    comparison: SightingComparison | None = None
+
+
+class PriceChartingReference(BaseModel):
+    """Only price reference when the item was never sighted in a shop."""
+
+    price: float
+    currency: str = "USD"
+    condition: str
+    read_at: date | None = None
+    url: str | None = None
+
+
 class WishlistOwnership(BaseModel):
     """Whether the user already owns this catalog item (or another edition)."""
 
@@ -293,6 +329,12 @@ class WishlistItemResponse(WishlistItemBase):
     last_read_at: datetime | None = Field(
         None, description="Most recent price reading of any watch (list only)"
     )
+    lowest_sighting: LowestSighting | None = Field(
+        None, description="Lowest latest shop reading with its state, stock and store"
+    )
+    pricecharting_reference: PriceChartingReference | None = Field(
+        None, description="PriceCharting price, only when no shop has sighted the item"
+    )
     catalog_id: StrUUID | None = Field(None, description="Catalog that holds the item")
     auto_assigned: list[AutoAssigned] = Field(
         default_factory=list,
@@ -311,7 +353,7 @@ class WishlistItemResponse(WishlistItemBase):
             return data
         catalog_item = loaded_attr(data, "catalog_item")
         derived = ("catalog_title", *DISPLAY_FIELDS, "pending_images", "catalog_id")
-        extras = ("best_offer", "last_read_at")
+        extras = ("best_offer", "last_read_at", "lowest_sighting", "pricecharting_reference")
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
@@ -321,6 +363,8 @@ class WishlistItemResponse(WishlistItemBase):
         fields["collections"] = list(getattr(data, "collections", None) or [])
         fields["best_offer"] = getattr(data, "best_offer", None)
         fields["last_read_at"] = getattr(data, "last_read_at", None)
+        fields["lowest_sighting"] = getattr(data, "lowest_sighting", None)
+        fields["pricecharting_reference"] = getattr(data, "pricecharting_reference", None)
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         fields.update(catalog_display_fields(data, catalog_item))
         fields["catalog_id"] = getattr(catalog_item, "catalog_id", None)
