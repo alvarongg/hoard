@@ -64,6 +64,10 @@ class PriceWatch(Base, UUIDMixin, TimestampMixin):
     currency_override: Mapped[str | None] = mapped_column(String(3), nullable=True)
     number_format: Mapped[str] = mapped_column(String(10), default="auto", nullable=False)
     config_version: Mapped[int] = mapped_column(Integer, default=1, nullable=False)
+    # State of the item as offered in THIS shop: sealed | used | graded, and what comes with it
+    # (complete | loose | box_only | manual_only). Mapped to a PriceCharting price key.
+    item_condition: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    item_completeness: Mapped[str | None] = mapped_column(String(20), nullable=True)
     # Readings before this moment were made with an older configuration (hidden by default).
     readings_valid_from: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 

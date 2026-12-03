@@ -26,6 +26,7 @@ from api.services.currency_recalc_service import (
 )
 from api.services.currency_resolution import ASSUMED_SOURCES, resolve_currency
 from api.services.fx_service import FxService, analyze_move
+from api.services.price_comparison import WatchComparisonService, suggest_condition
 from api.services.price_daily_service import PriceDailyService, local_day
 from api.services.price_parse import default_currency_for, domain_of, parse_price
 from api.services.stock_parse import STATUS_UNKNOWN, StockReading, read_stock
@@ -36,7 +37,9 @@ EXTENSION_CYCLE_MINUTES = 5
 ERROR_RETRY_MINUTES = 30
 # Config fields archived in the history; the first group changes what a reading means.
 READING_FIELDS = ("url", "selectors", "currency_hint", "currency_override", "number_format")
-OTHER_CONFIG_FIELDS = ("interval_minutes", "enabled", "label")
+OTHER_CONFIG_FIELDS = (
+    "interval_minutes", "enabled", "label", "item_condition", "item_completeness",
+)
 CONFIG_FIELDS = READING_FIELDS + OTHER_CONFIG_FIELDS
 # Changing only these keeps the stored readings: the currency columns are recalculated.
 MIN_READINGS = 2
@@ -89,6 +92,7 @@ def is_due(watch: PriceWatch, now: datetime | None = None) -> bool:
 class PriceWatchService:
     def __init__(self, session: AsyncSession) -> None:
         self._s = session
+        self.session = session
         self._fx = FxService(session)
 
     async def _item_title(self, wishlist_item_id: str) -> str | None:
@@ -146,6 +150,8 @@ class PriceWatchService:
             existing.currency_override = data.currency_override or existing.currency_override
             existing.label = data.label or existing.label
             existing.number_format = data.number_format
+            existing.item_condition = data.item_condition or existing.item_condition
+            existing.item_completeness = data.item_completeness or existing.item_completeness
             watch = existing
         else:
             watch = PriceWatch(
@@ -159,6 +165,8 @@ class PriceWatchService:
                 number_format=data.number_format,
                 label=data.label,
                 source=data.source,
+                item_condition=data.item_condition,
+                item_completeness=data.item_completeness,
                 config_version=1,
                 created_by=user_id,
             )
@@ -227,6 +235,9 @@ class PriceWatchService:
             values["currency_override"] = values["currency_override"] or None
         if "label" in values:
             values["label"] = (values["label"] or "").strip() or None
+        for field in ("item_condition", "item_completeness"):
+            if field in values:
+                values[field] = values[field] or None
         if "url" in values and values["url"] != watch.url:
             if await self._url_in_use(watch, values["url"]):
                 raise ValidationError("Another watch of this item already uses that url")
@@ -454,6 +465,8 @@ class PriceWatchService:
         data["due"] = is_due(watch)
         data["scan_state"] = scan_state(watch)
         data["next_check_at"] = next_check_at(watch)
+        data["condition_suggestion"] = suggest_condition(watch.label, watch.last_name)
+        data["comparison"] = await WatchComparisonService(self._s).compare(watch)
         return data
 
     async def _last_read_currency(self, watch_id: str) -> tuple[str | None, str | None]:
