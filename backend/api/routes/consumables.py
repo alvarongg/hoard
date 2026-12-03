@@ -54,7 +54,9 @@ async def consumable_categories(
     service: ConsumableService = Depends(get_consumable_service),
 ) -> CategoriesResponse:
     """Default categories plus the custom ones in use."""
-    return CategoriesResponse(categories=await service.categories())
+    return CategoriesResponse(
+        categories=await service.categories(), counts=await service.category_counts()
+    )
 
 
 @router.post("", response_model=ConsumableResponse, status_code=201)

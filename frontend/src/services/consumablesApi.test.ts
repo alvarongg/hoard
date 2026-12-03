@@ -27,9 +27,12 @@ describe("consumablesApi", () => {
     expect(result.quantityAfter).toBe(3);
   });
 
-  it("unwraps the categories list", async () => {
-    mockFetch({ categories: ["batteries", "other"] });
-    expect(await consumablesApi.categories()).toEqual(["batteries", "other"]);
+  it("returns the categories with their counts", async () => {
+    mockFetch({ categories: ["batteries", "other"], counts: { batteries: 2 } });
+    expect(await consumablesApi.categories()).toEqual({
+      categories: ["batteries", "other"],
+      counts: { batteries: 2 },
+    });
   });
 
   it("uploads the photo as multipart without a JSON content type", async () => {

@@ -11,12 +11,24 @@ from api.schemas._types import StrUUID
 
 MovementKind = Literal["in", "out", "adjust"]
 #: Suggested categories; the field is free text so the user can add their own.
+#: Ordered by group (power, care, workshop, organization). The first six keys are the
+#: original ones and stay valid for existing rows.
 DEFAULT_CONSUMABLE_CATEGORIES: tuple[str, ...] = (
     "batteries",
     "rechargeable",
+    "button_cell",
+    "chargers",
+    "lighting",
     "cleaning",
-    "tools",
     "cloths",
+    "preservation",
+    "adhesives",
+    "tools",
+    "spare_parts",
+    "packaging",
+    "storage",
+    "stationery",
+    "printing",
     "other",
 )
 MAX_QUANTITY = 1_000_000
@@ -97,3 +109,4 @@ class MovementResponse(BaseModel):
 
 class CategoriesResponse(BaseModel):
     categories: list[str]
+    counts: dict[str, int] = Field(default_factory=dict)

@@ -44,7 +44,9 @@ const useConsumablesMock = vi.fn();
 vi.mock("../../hooks/useConsumables", () => ({
   useConsumables: (filters: unknown) => useConsumablesMock(filters),
   useConsumableSummary: () => ({ data: { total: 1, lowCount: 1, outCount: 0, low: [ITEM] } }),
-  useConsumableCategories: () => ({ data: ["batteries", "other"] }),
+  useConsumableCategoryStats: () => ({
+    data: { categories: ["batteries", "other"], counts: { batteries: 2 } },
+  }),
 }));
 
 import { ConsumablesTab } from "./ConsumablesTab";

@@ -15,7 +15,12 @@ from api.models.category import MainCategory, SubCategory
 from api.models.collection import Collection, CollectionItem
 from api.models.consumable import ConsumableMovement
 from api.models.location import Location
-from api.schemas.consumable import ConsumableCreate, ConsumableUpdate, MovementCreate
+from api.schemas.consumable import (
+    DEFAULT_CONSUMABLE_CATEGORIES,
+    ConsumableCreate,
+    ConsumableUpdate,
+    MovementCreate,
+)
 from api.schemas.maintenance import (
     MaintenanceComplete,
     MaintenanceCreate,
@@ -139,9 +144,22 @@ class TestConsumableCrud:
     async def test_categories_include_defaults_and_custom_ones(
         self, service: ConsumableService
     ) -> None:
-        await _make(service, category="adhesives")
+        await _make(service, category="custom_glue")
         cats = await service.categories()
-        assert "batteries" in cats and cats[-1] == "adhesives"
+        assert "batteries" in cats and cats[-1] == "custom_glue"
+
+    async def test_category_counts_group_rows_by_category(
+        self, service: ConsumableService
+    ) -> None:
+        await _make(service, name="A", category="tools")
+        await _make(service, name="B", category="tools")
+        await _make(service, name="C", category="custom_glue")
+        assert await service.category_counts() == {"tools": 2, "custom_glue": 1}
+
+    async def test_legacy_category_keys_remain_defaults(self) -> None:
+        legacy = {"batteries", "rechargeable", "cleaning", "tools", "cloths", "other"}
+        assert legacy <= set(DEFAULT_CONSUMABLE_CATEGORIES)
+        assert len(DEFAULT_CONSUMABLE_CATEGORIES) == len(set(DEFAULT_CONSUMABLE_CATEGORIES))
 
     async def test_response_has_location_path(
         self, service: ConsumableService, db_session: AsyncSession

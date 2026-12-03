@@ -4,11 +4,27 @@ export type MovementKind = "in" | "out" | "adjust";
 export const DEFAULT_CONSUMABLE_CATEGORIES = [
   "batteries",
   "rechargeable",
+  "button_cell",
+  "chargers",
+  "lighting",
   "cleaning",
-  "tools",
   "cloths",
+  "preservation",
+  "adhesives",
+  "tools",
+  "spare_parts",
+  "packaging",
+  "storage",
+  "stationery",
+  "printing",
   "other",
 ] as const;
+
+/** Category list plus how many consumables each one holds. */
+export interface ConsumableCategoryStats {
+  categories: string[];
+  counts: Record<string, number>;
+}
 
 export interface Consumable {
   id: string;

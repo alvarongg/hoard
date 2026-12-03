@@ -142,6 +142,16 @@ class TestConsumablesApi:
         cats = (await client.get("/api/consumables/categories")).json()["categories"]
         assert "batteries" in cats and "glue" in cats
 
+    async def test_categories_include_new_defaults_and_counts(self, client: AsyncClient) -> None:
+        await _create(client, name="A", category="button_cell")
+        await _create(client, name="B", category="button_cell")
+        await _create(client, name="C", category="batteries")
+        body = (await client.get("/api/consumables/categories")).json()
+        for key in ("batteries", "rechargeable", "cloths", "tools", "other", "packaging"):
+            assert key in body["categories"]
+        assert len(body["categories"]) == len(set(body["categories"]))
+        assert body["counts"] == {"button_cell": 2, "batteries": 1}
+
     async def test_photo_upload_download_and_delete(self, client: AsyncClient) -> None:
         row = await _create(client)
         url = f"/api/consumables/{row['id']}/photo"

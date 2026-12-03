@@ -1,7 +1,7 @@
 import { useDeferredValue, useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
-  useConsumableCategories,
+  useConsumableCategoryStats,
   useConsumables,
   useConsumableSummary,
 } from "../../hooks/useConsumables";
@@ -38,7 +38,7 @@ export function ConsumablesTab() {
   const search = useDeferredValue(filters.search);
   const list = useConsumables({ search, category: filters.category, lowOnly: filters.lowOnly });
   const summary = useConsumableSummary();
-  const categories = useConsumableCategories();
+  const categoryStats = useConsumableCategoryStats();
   const items = list.data ?? [];
   const close = () => {
     setDialog(null);
@@ -83,7 +83,8 @@ export function ConsumablesTab() {
         <div className="min-w-0 flex-1">
           <ConsumablesToolbar
             filters={filters}
-            categories={categories.data ?? []}
+            categories={categoryStats.data?.categories ?? []}
+            counts={categoryStats.data?.counts}
             view={view}
             onFilters={setFilters}
             onView={setView}
@@ -116,7 +117,7 @@ export function ConsumablesTab() {
         <Modal isOpen onClose={close} title={dialog.consumable ? t("consumables.edit") : t("consumables.add")}>
           <ConsumableForm
             initialData={dialog.consumable}
-            categories={categories.data ?? []}
+            categories={categoryStats.data?.categories ?? []}
             isLoading={list.create.isPending || list.update.isPending || list.setPhoto.isPending}
             onCancel={close}
             onSubmit={(values) => saveForm(dialog.consumable, values)}

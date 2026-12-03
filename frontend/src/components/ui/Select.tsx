@@ -3,6 +3,8 @@ import { useId } from "react";
 interface SelectOption {
   value: string;
   label: string;
+  /** Optional group label: consecutive options sharing it render inside one <optgroup>. */
+  group?: string;
 }
 
 interface SelectProps extends Omit<React.SelectHTMLAttributes<HTMLSelectElement>, "children"> {
@@ -10,6 +12,25 @@ interface SelectProps extends Omit<React.SelectHTMLAttributes<HTMLSelectElement>
   options: SelectOption[];
   placeholder?: string;
   error?: string;
+}
+
+function renderOption(option: SelectOption) {
+  return (
+    <option key={option.value} value={option.value}>
+      {option.label}
+    </option>
+  );
+}
+
+/** Splits options into runs of consecutive entries with the same group. */
+function groupOptions(options: SelectOption[]): { group?: string; items: SelectOption[] }[] {
+  const runs: { group?: string; items: SelectOption[] }[] = [];
+  for (const option of options) {
+    const last = runs[runs.length - 1];
+    if (last && last.group === option.group) last.items.push(option);
+    else runs.push({ group: option.group, items: [option] });
+  }
+  return runs;
 }
 
 export function Select({
@@ -44,11 +65,15 @@ export function Select({
             {placeholder}
           </option>
         )}
-        {options.map((option) => (
-          <option key={option.value} value={option.value}>
-            {option.label}
-          </option>
-        ))}
+        {groupOptions(options).map(({ group, items }) =>
+          group ? (
+            <optgroup key={group} label={group}>
+              {items.map(renderOption)}
+            </optgroup>
+          ) : (
+            items.map(renderOption)
+          ),
+        )}
       </select>
       {error && (
         <p id={errorId} className="text-sm text-red-600" role="alert">
