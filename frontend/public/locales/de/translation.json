@@ -1185,7 +1185,8 @@
     "role": "Rolle",
     "roles": {
       "admin": "Administrator",
-      "user": "Benutzer"
+      "user": "Benutzer",
+      "viewer": "Nur Lesen"
     },
     "active": "Aktiv",
     "lastLogin": "Letzte Anmeldung",
@@ -2770,5 +2771,8 @@
     "subOnly": "Die Unterkategorie „{{subs}}“ wurde der Sammlung „{{collection}}“ zugewiesen.",
     "view": "Sammlung ansehen",
     "dismiss": "Schließen"
+  },
+  "readOnly": {
+    "banner": "Schreibgeschützter Modus: Sie können alles ansehen, aber keine Daten ändern."
   }
 }

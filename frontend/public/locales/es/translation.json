@@ -1185,7 +1185,8 @@
     "role": "Rol",
     "roles": {
       "admin": "Administrador",
-      "user": "Usuario"
+      "user": "Usuario",
+      "viewer": "Solo lectura"
     },
     "active": "Activo",
     "lastLogin": "Último ingreso",
@@ -2770,5 +2771,8 @@
     "subOnly": "Se asignó la sub-categoría «{{subs}}» a la colección «{{collection}}».",
     "view": "Ver colección",
     "dismiss": "Cerrar"
+  },
+  "readOnly": {
+    "banner": "Modo solo lectura: puedes navegar todo, pero no modificar datos."
   }
 }

@@ -14,6 +14,7 @@ import { AutoAssignNotice } from "../collector/AutoAssignNotice";
 import { normalizeRouteKey } from "../../lib/routeKey";
 import { useRouteChangeEffects } from "../../hooks/useRouteChangeEffects";
 import { useAuth } from "../../hooks/useAuth";
+import { ReadOnlyBanner } from "../auth/ReadOnlyBanner";
 
 export function AppLayout() {
   const { t } = useTranslation();
@@ -28,6 +29,7 @@ export function AppLayout() {
       <div className="min-h-screen bg-surface">
         <SkipLink targetId="main-content" />
         <OfflineBanner />
+        <ReadOnlyBanner />
         <OperationQueuedAnnouncer />
         <header className="border-b border-border bg-surface shadow-sm">
           <div className="mx-auto flex max-w-[120rem] items-center justify-between px-4 py-3">

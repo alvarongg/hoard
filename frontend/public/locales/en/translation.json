@@ -1185,7 +1185,8 @@
     "role": "Role",
     "roles": {
       "admin": "Administrator",
-      "user": "User"
+      "user": "User",
+      "viewer": "Read-only"
     },
     "active": "Active",
     "lastLogin": "Last sign-in",
@@ -2770,5 +2771,8 @@
     "subOnly": "Sub-category “{{subs}}” was assigned to collection “{{collection}}”.",
     "view": "View collection",
     "dismiss": "Dismiss"
+  },
+  "readOnly": {
+    "banner": "Read-only mode: you can browse everything but cannot change data."
   }
 }

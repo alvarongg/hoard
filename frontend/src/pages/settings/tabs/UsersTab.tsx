@@ -124,6 +124,7 @@ export function UsersTab() {
               >
                 <option value="user">{t("users.roles.user")}</option>
                 <option value="admin">{t("users.roles.admin")}</option>
+                <option value="viewer">{t("users.roles.viewer")}</option>
               </select>
             </label>
             <Button type="submit" disabled={create.isPending}>
@@ -174,6 +175,7 @@ export function UsersTab() {
                     >
                       <option value="user">{t("users.roles.user")}</option>
                       <option value="admin">{t("users.roles.admin")}</option>
+                <option value="viewer">{t("users.roles.viewer")}</option>
                     </select>
                   </TableCell>
                   <TableCell>

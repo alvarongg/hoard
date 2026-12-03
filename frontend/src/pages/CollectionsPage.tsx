@@ -1,3 +1,4 @@
+import { useCanWrite } from "../hooks/useCanWrite";
 import { useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
@@ -15,6 +16,7 @@ import { describeApiError } from "../lib/apiErrors";
 
 export function CollectionsPage() {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const navigate = useNavigate();
   const announce = useAnnouncement();
   const { data, isLoading, error, create, update, remove } = useCollections();
@@ -111,12 +113,14 @@ export function CollectionsPage() {
         <h1 className="text-2xl font-bold text-gray-900">
           {t("collections.title")}
         </h1>
-        <Button
-          onClick={() => setShowCreateModal(true)}
-          aria-label={t("collections.create")}
-        >
-          {t("collections.create")}
-        </Button>
+        {canWrite && (
+          <Button
+            onClick={() => setShowCreateModal(true)}
+            aria-label={t("collections.create")}
+          >
+            {t("collections.create")}
+          </Button>
+        )}
       </div>
 
       <section className="mt-6" aria-label={t("collections.title")}>
