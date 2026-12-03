@@ -42,7 +42,7 @@ export function MovementForm({ consumable, isLoading, serverError, onSubmit, onC
 
   return (
     <form onSubmit={submit} className="flex flex-col gap-3">
-      <p className="text-sm text-gray-600">
+      <p className="text-sm text-content-muted">
         {t("consumables.currentStock", { quantity: consumable.quantity, unit: consumable.unit })}
       </p>
       <Select label={t("consumables.kind")} options={options} value={kind} onChange={(e) => setKind(e.target.value as MovementKind)} />
@@ -60,7 +60,7 @@ export function MovementForm({ consumable, isLoading, serverError, onSubmit, onC
       {kind === "in" && (
         <Input label={t("consumables.newExpiry")} type="date" value={expiresOn} onChange={(e) => setExpiresOn(e.target.value)} />
       )}
-      {serverError && <p role="alert" className="text-sm text-red-600">{serverError}</p>}
+      {serverError && <p role="alert" className="text-sm text-danger-fg">{serverError}</p>}
       <div className="flex gap-2">
         <Button type="submit" isLoading={isLoading} disabled={invalid}>{t("consumables.register")}</Button>
         <Button type="button" variant="secondary" onClick={onCancel}>{t("common.cancel")}</Button>

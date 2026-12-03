@@ -27,8 +27,8 @@ function entryTitle(entry: MaintenanceEntry): string {
 
 function expiryTone(event: ExpiryEvent): string {
   return event.status === "expired"
-    ? "border border-dashed border-red-500 bg-white text-red-900"
-    : "border border-dashed border-orange-500 bg-white text-orange-900";
+    ? "border border-dashed border-danger bg-surface text-danger-soft-fg"
+    : "border border-dashed border-orange-500 bg-surface text-warning-soft-fg";
 }
 
 function expiryLink(event: ExpiryEvent): string {
