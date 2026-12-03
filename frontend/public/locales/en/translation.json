@@ -528,6 +528,19 @@
       "linked": "Acquired on {{date}}.",
       "viewItem": "View the item in the collection",
       "unlinked": "Marked as acquired on {{date}}, with no item in your collection."
+    },
+    "lowest": {
+      "title": "Lowest sighted price",
+      "noState": "State not set",
+      "outOfStock": "Out of stock",
+      "allOut": "Out of stock in every shop",
+      "readOn": "Read {{date}}",
+      "viewWatch": "Open the price watch of {{store}}",
+      "assumedCurrency": "Currency assumed",
+      "vsPriceCharting": "{{pct}}% vs PriceCharting",
+      "pcOnly": "PriceCharting reference, not sighted in any shop",
+      "pcOnlyAria": "PriceCharting reference {{price}} ({{condition}}), not sighted in any shop",
+      "pcIconAlt": "PriceCharting"
     }
   },
   "errors": {

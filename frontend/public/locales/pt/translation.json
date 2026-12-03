@@ -528,6 +528,19 @@
       "linked": "Adquirido em {{date}}.",
       "viewItem": "Ver o item na coleção",
       "unlinked": "Marcado como adquirido em {{date}}, sem item na sua coleção."
+    },
+    "lowest": {
+      "title": "Menor preço avistado",
+      "noState": "Estado não definido",
+      "outOfStock": "Sem estoque",
+      "allOut": "Sem estoque em todas as lojas",
+      "readOn": "Lido em {{date}}",
+      "viewWatch": "Abrir o acompanhamento de preço de {{store}}",
+      "assumedCurrency": "Moeda presumida",
+      "vsPriceCharting": "{{pct}}% vs PriceCharting",
+      "pcOnly": "Referência PriceCharting, não avistado em nenhuma loja",
+      "pcOnlyAria": "Referência PriceCharting {{price}} ({{condition}}), não avistado em nenhuma loja",
+      "pcIconAlt": "PriceCharting"
     }
   },
   "errors": {

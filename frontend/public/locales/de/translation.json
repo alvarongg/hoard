@@ -528,6 +528,19 @@
       "linked": "Erworben am {{date}}.",
       "viewItem": "Eintrag in der Sammlung ansehen",
       "unlinked": "Am {{date}} als erworben markiert, ohne Eintrag in deiner Sammlung."
+    },
+    "lowest": {
+      "title": "Niedrigster gesichteter Preis",
+      "noState": "Zustand nicht gesetzt",
+      "outOfStock": "Nicht vorrätig",
+      "allOut": "In allen Shops nicht vorrätig",
+      "readOn": "Gelesen am {{date}}",
+      "viewWatch": "Preisbeobachtung von {{store}} öffnen",
+      "assumedCurrency": "Währung angenommen",
+      "vsPriceCharting": "{{pct}} % vs. PriceCharting",
+      "pcOnly": "PriceCharting-Referenz, in keinem Shop gesichtet",
+      "pcOnlyAria": "PriceCharting-Referenz {{price}} ({{condition}}), in keinem Shop gesichtet",
+      "pcIconAlt": "PriceCharting"
     }
   },
   "errors": {

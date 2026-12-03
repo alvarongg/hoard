@@ -10,6 +10,7 @@ import { Money } from "../ui/Money";
 import { PriorityBadge } from "./PriorityBadge";
 import { UrgencyBadge } from "./UrgencyBadge";
 import { WishlistCollectionChips } from "./WishlistCollectionChips";
+import { LowestSightingSummary } from "./LowestSightingSummary";
 import { navigateOnRowClick } from "../../lib/rowNavigation";
 import type { SortDirection, WishlistSortKey } from "../../lib/wishlistList";
 import type { StockStatus } from "../../types/priceWatch";
@@ -162,7 +163,9 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
         {item.maxPrice !== null ? <Money amount={item.maxPrice} currency={item.currency} /> : "—"}
       </td>
       <td className="px-3 py-2">
-        {offer ? (
+        {item.lowestSighting || item.pricechartingReference ? (
+          <LowestSightingSummary item={item} compact />
+        ) : offer ? (
           <div className="flex flex-col items-start gap-1">
             <span className="whitespace-nowrap font-medium">
               <NativePrice amount={offer.price} currency={offer.currency} />

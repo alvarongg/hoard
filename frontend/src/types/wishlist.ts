@@ -25,6 +25,39 @@ export interface BestOffer {
   lastReadAt: string | null;
 }
 
+export interface SightingComparison {
+  /** Percent relative to PriceCharting for the shop's state; negative = below. */
+  pct: number | null;
+  verdict: "match" | "below" | "above" | null;
+}
+
+/** Lowest latest shop reading (PriceCharting is never a sighting). */
+export interface LowestSighting {
+  price: number;
+  currency: string | null;
+  priceUsd: number | null;
+  currencyAssumed: boolean;
+  condition: string | null;
+  completeness: string | null;
+  stock: string | null;
+  stockQuantity: number | null;
+  watchId: string;
+  store: string | null;
+  domain: string | null;
+  url: string | null;
+  readAt: string | null;
+  comparison: SightingComparison | null;
+}
+
+/** Only price reference when no shop has sighted the item. */
+export interface PriceChartingReference {
+  price: number;
+  currency: string;
+  condition: string;
+  readAt: string | null;
+  url: string | null;
+}
+
 export interface WishlistCollectionRef {
   id: string;
   name: string;
@@ -44,6 +77,8 @@ export interface WishlistItem {
   pendingImages?: number;
   /** Cheapest current reading of the item's price watches (list only). */
   bestOffer?: BestOffer | null;
+  lowestSighting?: LowestSighting | null;
+  pricechartingReference?: PriceChartingReference | null;
   /** Latest reading of any watch (list only). */
   lastReadAt?: string | null;
   collectionId: string;
