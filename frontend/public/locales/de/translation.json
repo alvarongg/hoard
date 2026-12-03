@@ -1280,6 +1280,41 @@
       "automatic": "Automatisch",
       "nativeChart": "Preis in {{currency}} (kein Kurs zur Umrechnung)",
       "assumedTitle": "Angenommene Währung"
+    },
+    "condition": {
+      "title": "Zustand in diesem Shop",
+      "condition": "Zustand",
+      "completeness": "Vollständigkeit",
+      "unset": "Nicht festgelegt",
+      "conditions": {
+        "sealed": "Neu / versiegelt",
+        "used": "Gebraucht",
+        "graded": "Bewertet (graded)"
+      },
+      "completenessOptions": {
+        "complete": "Komplett (CIB)",
+        "loose": "Lose (ohne Box)",
+        "box_only": "Nur Box",
+        "manual_only": "Nur Anleitung"
+      },
+      "help": "Wähle den Zustand des Artikels in diesem Shop. Er wird mit dem PriceCharting-Preis desselben Zustands verglichen.",
+      "suggestion": "Aus dem Shop-Text vorgeschlagen: {{condition}} {{completeness}}",
+      "apply": "Vorschlag übernehmen"
+    },
+    "compare": {
+      "no_condition": "Lege den Zustand des Artikels in diesem Shop fest, um ihn mit PriceCharting zu vergleichen.",
+      "no_price": "Noch kein Shop-Preis gelesen: nichts zu vergleichen.",
+      "no_reference": "Keine PriceCharting-Referenz für diesen Zustand ({{condition}}).",
+      "no_fx": "Kein Wechselkurs {{currency}} zu USD: Vergleich nicht möglich.",
+      "editUrl": "PriceCharting-URL bearbeiten",
+      "verdict": {
+        "below": "{{pct}} % unter PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}} % über PriceCharting ({{condition}}, {{price}})",
+        "match": "Entspricht PriceCharting ({{condition}}, {{price}}, ±{{tolerance}} %)"
+      },
+      "referenceOn": "Referenz vom {{date}}",
+      "referenceStale": "Alte Referenz: {{date}} ({{days}} Tage)",
+      "assumedCurrency": "Angenommene Shop-Währung: {{currency}}"
     }
   },
   "catalogUx": {

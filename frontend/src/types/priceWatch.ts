@@ -35,6 +35,47 @@ export interface PriceWatch {
   numberFormat?: NumberFormat;
   configVersion?: number;
   readingsValidFrom?: string | null;
+  itemCondition?: ItemCondition | null;
+  itemCompleteness?: ItemCompleteness | null;
+  /** Guess read from the shop text; only a suggestion the user can accept. */
+  conditionSuggestion?: ConditionSuggestion | null;
+  /** Shop price vs PriceCharting (null for PriceCharting's own watch). */
+  comparison?: WatchComparison | null;
+}
+
+/** State of the item as offered in one shop. */
+export type ItemCondition = "sealed" | "used" | "graded";
+export type ItemCompleteness = "complete" | "loose" | "box_only" | "manual_only";
+export const ITEM_CONDITIONS: ItemCondition[] = ["sealed", "used", "graded"];
+export const ITEM_COMPLETENESS: ItemCompleteness[] = ["complete", "loose", "box_only", "manual_only"];
+
+export interface ConditionSuggestion {
+  condition: ItemCondition;
+  completeness: ItemCompleteness;
+}
+
+export type ComparisonStatus = "ok" | "no_condition" | "no_price" | "no_reference" | "no_fx" | "not_applicable";
+export type ComparisonVerdict = "match" | "below" | "above";
+
+export interface WatchComparison {
+  status: ComparisonStatus;
+  /** PriceCharting price key (new | cib | loose | graded | box_only | manual_only). */
+  key: string | null;
+  tolerancePct: number;
+  referenceCurrency?: string;
+  webPrice?: number;
+  webCurrency?: string | null;
+  currencyAssumed?: boolean;
+  webPriceUsd?: number;
+  referencePrice?: number;
+  referenceDate?: string;
+  referenceAgeDays?: number;
+  referenceStale?: boolean;
+  referenceUrl?: string | null;
+  deltaUsd?: number;
+  /** Relative to the reference: negative = below PriceCharting. */
+  pct?: number | null;
+  verdict?: ComparisonVerdict | null;
 }
 
 export type CurrencySource =
@@ -88,6 +129,9 @@ export interface WatchEditPatch {
   currencyOverride?: string;
   numberFormat?: NumberFormat;
   selectors?: WatchSelectors;
+  /** "" clears the value. */
+  itemCondition?: ItemCondition | "";
+  itemCompleteness?: ItemCompleteness | "";
 }
 
 export interface WatchConfigVersion {

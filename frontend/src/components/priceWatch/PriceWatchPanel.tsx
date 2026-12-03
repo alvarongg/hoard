@@ -16,6 +16,7 @@ import { PriceWatchChart } from "./PriceWatchChart";
 import { PriceWatchDaily } from "./PriceWatchDaily";
 import { RecaptureControls } from "./RecaptureControls";
 import { StockBadge } from "./StockBadge";
+import { WatchComparison } from "./WatchComparison";
 import { WatchEditDialog } from "./WatchEditDialog";
 import { VerdictBadge } from "./VerdictBadge";
 import type { PriceObservation, PriceWatch, PriceWatchAnalysis } from "../../types/priceWatch";
@@ -192,6 +193,9 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                       await edit.mutateAsync({ id: w.id, patch: { currencyOverride } });
                     }}
                   />
+                </div>
+                <div className="mt-1">
+                  <WatchComparison comparison={w.comparison} compact={openId !== w.id} />
                 </div>
                 <p className="mt-1 text-xs text-content-muted">
                   {w.lastCheckedAt
