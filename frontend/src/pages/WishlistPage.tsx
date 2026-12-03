@@ -156,14 +156,14 @@ export function WishlistPage() {
   return (
     <main className="space-y-6">
       <header className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("wishlist.title")}
         </h1>
         <div className="flex flex-wrap items-center gap-3">
           <WishlistViewToggle mode={viewMode} onChange={setViewMode} />
         <button
           onClick={handleCreate}
-          className="min-h-11 rounded-md bg-blue-600 px-4 py-2 text-base font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 sm:text-sm"
+          className="min-h-11 rounded-md bg-accent px-4 py-2 text-base font-medium text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent sm:text-sm"
         >
           {t("wishlist.create")}
         </button>
@@ -171,7 +171,7 @@ export function WishlistPage() {
       </header>
 
       {!online && (
-        <p role="status" className="rounded-lg border border-amber-300 bg-amber-50 p-3 text-base text-amber-900">
+        <p role="status" className="rounded-lg border border-warning-soft-border bg-warning-soft p-3 text-base text-warning-soft-fg">
           {t("wishlist.mobile.offlineNotice")}
         </p>
       )}
@@ -179,7 +179,7 @@ export function WishlistPage() {
       <StoreCheck />
 
       <div>
-        <label htmlFor="wishlist-search" className="block text-sm font-medium text-gray-700">
+        <label htmlFor="wishlist-search" className="block text-sm font-medium text-content">
           {t("wishlist.search.label")}
         </label>
         <input
@@ -188,7 +188,7 @@ export function WishlistPage() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={t("wishlist.search.placeholder")}
-          className="mt-1 block min-h-12 w-full max-w-xl rounded-md border border-gray-300 px-3 py-2 text-base text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+          className="mt-1 block min-h-12 w-full max-w-xl rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
         />
       </div>
 
@@ -245,7 +245,7 @@ export function WishlistPage() {
       {error && <ErrorMessage message={error.message} />}
 
       {allItems && items.length === 0 && (
-        <p className="rounded-lg border border-gray-200 bg-white p-6 text-center text-gray-500">
+        <p className="rounded-lg border border-border bg-surface p-6 text-center text-content-muted">
           {t("wishlist.empty")}
         </p>
       )}

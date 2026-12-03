@@ -21,7 +21,7 @@ export function ItemBadges({ item }: ItemBadgesProps) {
     <ul className="mt-2 flex flex-wrap gap-1" aria-label={t("parts.badges")}>
       {summary && (
         <li>
-          <span className={`${BASE} border-gray-200 bg-gray-100 text-gray-800`}>
+          <span className={`${BASE} border-border bg-surface-muted text-content`}>
             {t(SUMMARY_KEYS[summary.code])}
           </span>
         </li>
@@ -30,7 +30,7 @@ export function ItemBadges({ item }: ItemBadgesProps) {
         <li>
           <span
             data-testid="badge-incomplete"
-            className={`${BASE} border-red-300 bg-red-100 text-red-800`}
+            className={`${BASE} border-danger-soft-border bg-danger-soft text-danger-soft-fg`}
           >
             {t("parts.incomplete")}
             {summary ? ` · ${heldLabel(t, i18n.language, summary.held)}` : ""}
@@ -41,7 +41,7 @@ export function ItemBadges({ item }: ItemBadgesProps) {
         <li>
           <span
             data-testid="badge-improve"
-            className={`${BASE} border-orange-300 bg-orange-100 text-orange-900`}
+            className={`${BASE} border-warning-soft-border bg-warning-soft text-warning-soft-fg`}
           >
             {t("parts.toImprove")}
             {item.improveParts?.length ? ` · ${improveLabel(t, item)}` : ""}
@@ -50,14 +50,14 @@ export function ItemBadges({ item }: ItemBadgesProps) {
       )}
       {authenticity !== "original" && (
         <li>
-          <span className={`${BASE} border-yellow-300 bg-yellow-100 text-yellow-900`}>
+          <span className={`${BASE} border-warning-soft-border bg-warning-soft text-warning-soft-fg`}>
             {t(`parts.authenticity.${authenticity}`)}
           </span>
         </li>
       )}
       {item.fromWishlist && (
         <li>
-          <span className={`${BASE} border-green-200 bg-green-100 text-green-800`}>
+          <span className={`${BASE} border-success-soft-border bg-success-soft text-success-soft-fg`}>
             {t("parts.fromWishlist")}
           </span>
         </li>

@@ -41,8 +41,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
       onClick={navigateOnRowClick(() => onView(item.id))}
       className={`${CARD_SHELL} cursor-pointer transition-shadow hover:shadow-md ${
         item.isAcquired
-          ? "border-green-200 bg-green-50"
-          : "border-gray-200 bg-white"
+          ? "border-success-soft-border bg-success-soft"
+          : "border-border bg-surface"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
@@ -54,10 +54,10 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <h2 id={headingId} className="line-clamp-2 break-words text-lg font-semibold leading-7 text-gray-900">
+            <h2 id={headingId} className="line-clamp-2 break-words text-lg font-semibold leading-7 text-content">
               <Link
                 to={`/wishlist/${item.id}`}
-                className="inline-block rounded py-2 hover:underline focus:outline-none focus:ring-2 focus:ring-gray-500 sm:py-0"
+                className="inline-block rounded py-2 hover:underline focus:outline-none focus:ring-2 focus:ring-accent sm:py-0"
               >
                 {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
               </Link>
@@ -92,7 +92,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         <LowestSightingSummary item={item} />
       </div>
 
-      <div className="mt-3 space-y-1 text-sm text-gray-600">
+      <div className="mt-3 space-y-1 text-sm text-content-muted">
         {item.maxPrice !== null && (
           <p>
             <span className="font-medium">{t("wishlist.budget")}:</span>{" "}
@@ -109,7 +109,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
 
         {item.mustBeComplete && (
           <p className="flex items-center gap-1">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 text-green-600" aria-hidden="true" focusable="false">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4 text-success-fg" aria-hidden="true" focusable="false">
               <path fillRule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clipRule="evenodd" />
             </svg>
             <span>{t("wishlist.mustBeComplete")}</span>
@@ -117,7 +117,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         )}
 
         {item.notes && (
-          <p className="mt-2 italic text-gray-500 line-clamp-2">
+          <p className="mt-2 italic text-content-muted line-clamp-2">
             {item.notes}
           </p>
         )}

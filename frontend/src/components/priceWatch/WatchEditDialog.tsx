@@ -115,7 +115,7 @@ export function WatchEditDialog({ watch, isOpen, saving, onClose, onSave }: Watc
             </p>
           )}
           {errorKey && (
-            <p className="text-sm text-danger" role="alert">
+            <p className="text-sm text-danger-fg" role="alert">
               {t(errorKey)}
             </p>
           )}

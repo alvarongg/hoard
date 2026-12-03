@@ -28,13 +28,13 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
         {tags.map((tag) => (
           <li
             key={tag}
-            className="inline-flex items-center gap-1 rounded-full bg-gray-100 px-3 py-1 text-sm"
+            className="inline-flex items-center gap-1 rounded-full bg-surface-muted px-3 py-1 text-sm"
           >
             {tag}
             <button
               type="button"
               disabled={disabled}
-              className="rounded-full px-1 text-gray-500 hover:text-red-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="rounded-full px-1 text-content-muted hover:text-danger-fg focus:outline-none focus:ring-2 focus:ring-accent"
               aria-label={t("tags.remove", { tag })}
               onClick={() => onChange(tags.filter((x) => x !== tag))}
             >
@@ -51,7 +51,7 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
           maxLength={30}
           aria-label={t("tags.add")}
           placeholder={t("tags.placeholder")}
-          className="rounded-md border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="rounded-md border border-border-strong px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accent"
           onChange={(e) => setDraft(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === "Enter" || e.key === ",") {

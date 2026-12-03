@@ -15,7 +15,7 @@ interface ConsumableListProps extends ConsumableActions {
 export function ConsumableList({ items, view, label, ...actions }: ConsumableListProps) {
   if (view === "list") {
     return (
-      <ul aria-label={label} className="divide-y divide-gray-200 rounded-lg border border-gray-200 bg-white">
+      <ul aria-label={label} className="divide-y divide-border rounded-lg border border-border bg-surface">
         <RowList count={items.length}>
           {items.map((consumable, index) => (
             <RowItem key={consumable.id} index={index} count={items.length}>

@@ -20,14 +20,14 @@ export function AutoCatalogsPreview({
   );
 
   return (
-    <section aria-live="polite" className="rounded-md bg-gray-50 p-3 text-sm">
-      <h3 className="font-medium text-gray-800">
+    <section aria-live="polite" className="rounded-md bg-surface-muted p-3 text-sm">
+      <h3 className="font-medium text-content">
         {t("collections.form.autoCatalogsTitle")}
       </h3>
       {matching.length === 0 ? (
-        <p className="text-gray-500">{t("collections.form.autoCatalogsNone")}</p>
+        <p className="text-content-muted">{t("collections.form.autoCatalogsNone")}</p>
       ) : (
-        <ul className="mt-1 list-disc pl-5 text-gray-700">
+        <ul className="mt-1 list-disc pl-5 text-content">
           {matching.map((catalog) => (
             <li key={catalog.id}>{catalog.name}</li>
           ))}

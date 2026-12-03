@@ -44,7 +44,7 @@ export function ConvertToMultiCategory({ collectionId, onConverted }: ConvertToM
         </div>
       </AnimatedCollapse>
       {convert.error && (
-        <p role="alert" className="text-red-600">
+        <p role="alert" className="text-danger-fg">
           {describeApiError(convert.error, t, t("errors.saveFailed"))}
         </p>
       )}

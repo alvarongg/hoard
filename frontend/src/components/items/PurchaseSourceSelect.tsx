@@ -5,6 +5,7 @@ import { marketplaceById, type MarketplaceId } from "../../lib/marketplace";
 import { PURCHASE_SOURCES, type PurchaseSource } from "../../types/item";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
+import { SelectControl } from "../ui/Select";
 
 export interface PurchaseSourceValue {
   purchaseSource?: PurchaseSource;
@@ -89,15 +90,15 @@ export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectPr
   return (
     <div className="flex flex-col gap-2">
       <div className="flex flex-col gap-1">
-        <label htmlFor={id} className="text-sm font-medium text-gray-700">
+        <label htmlFor={id} className="text-sm font-medium text-content">
           {t("parts.source.label")}
         </label>
         <div className="flex items-center gap-2">
-          <select
+          <SelectControl
             id={id}
             value={toSelectValue(value)}
             onChange={(e) => select(e.target.value)}
-            className="min-w-0 flex-1 rounded-md border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="min-w-0 flex-1 rounded-md border border-border-strong px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accent"
           >
             <option value="">{t("parts.source.none")}</option>
             {own.length > 0 && (
@@ -116,7 +117,7 @@ export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectPr
                 </option>
               ))}
             </optgroup>
-          </select>
+          </SelectControl>
           {info && (
             <span
               data-marketplace={info.id}
@@ -156,7 +157,7 @@ export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectPr
       ) : (
         <button
           type="button"
-          className="self-start text-sm text-blue-600 underline"
+          className="self-start text-sm text-accent-fg underline"
           onClick={() => setAdding(true)}
         >
           {t("parts.source.quickAdd")}

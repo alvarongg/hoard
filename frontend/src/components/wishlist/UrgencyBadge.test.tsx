@@ -26,25 +26,25 @@ describe("UrgencyBadge", () => {
   it("renders critical urgency with correct tone", () => {
     render(<UrgencyBadge urgency="critical" />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-red-100");
+    expect(badge).toHaveClass("bg-danger-soft");
   });
 
   it("renders high urgency with correct tone", () => {
     render(<UrgencyBadge urgency="high" />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-yellow-100");
+    expect(badge).toHaveClass("bg-warning-soft");
   });
 
   it("renders medium urgency with correct tone", () => {
     render(<UrgencyBadge urgency="medium" />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-gray-100");
+    expect(badge).toHaveClass("bg-surface-muted");
   });
 
   it("renders low urgency with correct tone", () => {
     render(<UrgencyBadge urgency="low" />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-gray-100");
+    expect(badge).toHaveClass("bg-surface-muted");
   });
 
   it("accepts additional className", () => {

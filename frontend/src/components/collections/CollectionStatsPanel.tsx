@@ -27,63 +27,63 @@ export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
   return (
     <section
       aria-labelledby="collection-stats-heading"
-      className="rounded-lg border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800"
+      className="rounded-lg border border-border bg-surface p-4"
     >
       <h3
         id="collection-stats-heading"
-        className="mb-4 text-lg font-semibold text-gray-900 dark:text-white"
+        className="mb-4 text-lg font-semibold text-content"
       >
         {t("collections.stats.title")}
       </h3>
 
       <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.totalItems")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {stats.totalItems}
           </dd>
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.differentCategories")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {stats.differentCategoriesCount}
           </dd>
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.totalInvested")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {formatCurrency(stats.totalInvested)}
           </dd>
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.currentValue")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {formatCurrency(stats.currentValue)}
           </dd>
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.valueGain")}
           </dt>
           <dd
             className={`mt-1 text-2xl font-semibold ${
               stats.valueGain === null
-                ? "text-gray-900 dark:text-white"
+                ? "text-content"
                 : stats.valueGain >= 0
-                  ? "text-green-600 dark:text-green-400"
-                  : "text-red-600 dark:text-red-400"
+                  ? "text-success-fg"
+                  : "text-danger-fg"
             }`}
           >
             {formatCurrency(stats.valueGain)}
@@ -91,16 +91,16 @@ export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.roi")}
           </dt>
           <dd
             className={`mt-1 text-2xl font-semibold ${
               stats.roiPercentage === null
-                ? "text-gray-500 dark:text-gray-400"
+                ? "text-content-muted"
                 : stats.roiPercentage >= 0
-                  ? "text-green-600 dark:text-green-400"
-                  : "text-red-600 dark:text-red-400"
+                  ? "text-success-fg"
+                  : "text-danger-fg"
             }`}
           >
             {formatPercentage(stats.roiPercentage)}
@@ -108,19 +108,19 @@ export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.completeItems")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {stats.completeItems}
           </dd>
         </div>
 
         <div>
-          <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">
+          <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.gradedItems")}
           </dt>
-          <dd className="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">
+          <dd className="mt-1 text-2xl font-semibold text-content">
             {stats.gradedItems}
           </dd>
         </div>

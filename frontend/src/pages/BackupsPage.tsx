@@ -24,7 +24,7 @@ export function BackupsPage() {
   return (
     <main>
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-2xl font-bold text-content">
           {t("backups.title")}
         </h1>
         <Button
@@ -60,7 +60,7 @@ export function BackupsPage() {
       </section>
 
       <section aria-label={t("backups.config")} className="mt-8 max-w-md">
-        <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+        <h2 className="mb-2 text-lg font-semibold text-content">
           {t("backups.config")}
         </h2>
         {config.data && (

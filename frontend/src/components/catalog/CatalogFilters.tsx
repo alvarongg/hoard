@@ -68,7 +68,7 @@ function FacetGroup({ name, legend, values, selected, format, onToggle }: GroupP
       {merged.length > VISIBLE && (
         <button
           type="button"
-          className="mt-1 text-sm text-accent underline"
+          className="mt-1 text-sm text-accent-fg underline"
           aria-expanded={expanded}
           onClick={() => setExpanded((e) => !e)}
         >
@@ -117,7 +117,7 @@ export function CatalogFilters({ state, data, mode, onChange }: CatalogFiltersPr
         {activeFilterCount(state) > 0 && (
           <button
             type="button"
-            className="text-sm text-accent underline"
+            className="text-sm text-accent-fg underline"
             onClick={() =>
               onChange({
                 ...withFilterChange(state, {}),

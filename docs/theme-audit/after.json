@@ -1,0 +1,62 @@
+{
+  "baseURL": "http://127.0.0.1:8197",
+  "routes": [
+    "/",
+    "/collections",
+    "/catalogs",
+    "/catalogs/manage",
+    "/suppliers",
+    "/wishlist",
+    "/search",
+    "/my-items",
+    "/stats",
+    "/pending",
+    "/loans",
+    "/maintenance",
+    "/accessories",
+    "/export",
+    "/import",
+    "/trash",
+    "/price-import",
+    "/settings",
+    "/settings/catalog-import",
+    "/settings/backups",
+    "/locations",
+    "/labels",
+    "/audits",
+    "/scan",
+    "/login",
+    "/collections/a53c691f-c745-4c81-aa90-19ded1a35113",
+    "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/gaps",
+    "/collections/a53c691f-c745-4c81-aa90-19ded1a35113/shelf",
+    "/catalogs/f1272bbe-bb5d-4d3d-9164-13a2e6aedb58",
+    "/wishlist/cfad76d6-1228-448c-8bc1-f4e3165248a9",
+    "/locations/ece739cd-2173-49b7-b1fe-5ff5834312c0",
+    "/settings/general",
+    "/settings/users",
+    "/settings/fx",
+    "/dashboard/value"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "violations": [],
+  "selectIssues": [],
+  "errors": [],
+  "byRoute": {}
+}

@@ -11,7 +11,7 @@ export function MovementHistory({ consumable }: { consumable: Consumable }) {
   const { data = [], isLoading, isError } = useConsumableMovements(consumable.id);
   if (isLoading) return <ListSkeleton rows={3} />;
   if (isError) return <ErrorMessage message={t("errors.loadFailed")} />;
-  if (data.length === 0) return <p className="text-sm text-gray-600">{t("consumables.noMovements")}</p>;
+  if (data.length === 0) return <p className="text-sm text-content-muted">{t("consumables.noMovements")}</p>;
   return (
     <table className="w-full text-left text-sm">
       <caption className="sr-only">{t("consumables.historyTitle", { name: consumable.name })}</caption>
@@ -26,7 +26,7 @@ export function MovementHistory({ consumable }: { consumable: Consumable }) {
       </thead>
       <tbody>
         {data.map((m) => (
-          <tr key={m.id} className="border-t border-gray-100">
+          <tr key={m.id} className="border-t border-border">
             <td className="py-1">{m.occurredOn}</td>
             <td>{t(`consumables.kinds.${m.kind}`)}</td>
             <td className="text-right">
@@ -35,7 +35,7 @@ export function MovementHistory({ consumable }: { consumable: Consumable }) {
             <td className="text-right">{formatQuantity(m.quantityAfter, i18n.language)}</td>
             <td>
               {m.reason}
-              {m.maintenanceId && <span className="ml-1 text-xs text-gray-500">({t("consumables.fromMaintenance")})</span>}
+              {m.maintenanceId && <span className="ml-1 text-xs text-content-muted">({t("consumables.fromMaintenance")})</span>}
             </td>
           </tr>
         ))}

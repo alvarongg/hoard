@@ -40,7 +40,7 @@ export function SearchBar({
           {t("search.placeholder")}
         </label>
         <div className="relative flex-1">
-          <span className="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-500">
+          <span className="absolute inset-y-0 left-0 flex items-center pl-3 text-content-muted">
             <svg
               className="h-5 w-5"
               fill="none"
@@ -62,13 +62,13 @@ export function SearchBar({
             value={value}
             onChange={(e) => onChange(e.target.value)}
             placeholder={placeholder ?? t("search.placeholder")}
-            className="w-full rounded-lg border border-gray-300 py-2 pl-10 pr-10 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="w-full rounded-lg border border-border-strong py-2 pl-10 pr-10 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             aria-describedby="search-description"
           />
           {isLoading && (
             <span className="absolute inset-y-0 right-0 flex items-center pr-3">
               <svg
-                className="h-5 w-5 animate-spin text-gray-400"
+                className="h-5 w-5 animate-spin text-content-muted"
                 fill="none"
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -94,7 +94,7 @@ export function SearchBar({
           <button
             type="button"
             onClick={() => onChange("")}
-            className="rounded-lg border border-gray-300 px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary-500 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-700"
+            className="rounded-lg border border-border-strong px-3 py-2 text-sm text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
             aria-label={t("search.clearSearch")}
           >
             {t("common.clearFilters")}

@@ -24,10 +24,10 @@ import type { WishlistItem } from "../../types/wishlist";
 const WISHLIST_LIMIT = 500;
 
 const TONE: Record<StoreVerdict["kind"], string> = {
-  owned: "border-green-600 bg-green-50 text-green-900",
-  wanted: "border-amber-600 bg-amber-50 text-amber-900",
+  owned: "border-success bg-success-soft text-success-soft-fg",
+  wanted: "border-warning bg-warning-soft text-warning-soft-fg",
   none: "border-border bg-surface-muted text-content",
-  unknown: "border-red-400 bg-red-50 text-red-900",
+  unknown: "border-danger bg-danger-soft text-danger-soft-fg",
 };
 const ICON: Record<StoreVerdict["kind"], string> = { owned: "✓", wanted: "★", none: "✗", unknown: "?" };
 
@@ -141,7 +141,7 @@ export function StoreCheck() {
               value={text}
               onChange={(e) => setText(e.target.value)}
               placeholder={t("storeCheck.placeholder")}
-              className="h-14 w-full rounded-lg border border-border bg-white px-4 pr-12 text-base"
+              className="h-14 w-full rounded-lg border border-border bg-surface px-4 pr-12 text-base"
             />
             {text && (
               <button

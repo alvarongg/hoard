@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest --run",
     "test:watch": "vitest",
+    "test:theme": "THEME_AUDIT=1 playwright test -c playwright.theme.config.ts",
     "test:coverage": "vitest --run --coverage",
     "lint": "tsc --noEmit && eslint .",
     "lint:fix": "eslint . --fix",

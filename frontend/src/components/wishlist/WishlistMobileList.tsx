@@ -57,7 +57,7 @@ function Row({ item }: { item: WishlistItem }) {
         </span>
         <span
           className={`shrink-0 rounded-full px-2.5 py-1 text-sm font-medium ${
-            status.owned ? "bg-green-100 text-green-900" : "bg-amber-100 text-amber-900"
+            status.owned ? "bg-success-soft text-success-soft-fg" : "bg-warning-soft text-warning-soft-fg"
           }`}
         >
           {status.text}

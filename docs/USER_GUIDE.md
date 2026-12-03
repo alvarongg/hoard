@@ -118,6 +118,16 @@ Este estado también decide qué precio de PriceCharting se usa para valorar la 
 - **Comparar copias.** En la página de cualquiera de las copias aparece «Comparar copias»: una tabla con el estado general y el de cada parte (caja, manual, cartucho/disco, inserts…) lado a lado. Las filas que difieren se resaltan y llevan la etiqueta «Difiere» (no solo color).
 - **Editar por copia y por parte.** Cada celda es un selector: cambiás el estado de una copia o de una parte, o la marcás como «Falta». El cambio se guarda al instante.
 
+### Página de una copia: solapas
+
+La página de una copia (en pantallas anchas) tiene una cabecera fija con la portada, el título, las etiquetas de categoría y plataforma, el estado y la ubicación, y cinco solapas. La solapa activa queda en la URL (`?tab=precios`), así que se puede copiar el enlace y sobrevive al recargar. Se navega con las flechas del teclado; en pantallas angostas la lista de solapas se desplaza horizontalmente.
+
+- **General**: comparar copias, datos de la copia, objetivos (con el botón Guardar), partes y su estado, ubicación, etiquetas, campos personalizados, fotos, adjuntos y relaciones.
+- **Mantenimiento**: tareas programadas y materiales. La solapa muestra cuántas tareas hay pendientes.
+- **Préstamo**: prestar la copia, marcarla devuelta e historial de préstamos. Muestra un contador si hay un préstamo activo.
+- **Precios**: precio de compra, precio global de PriceCharting con su gráfico, el enlace de PriceCharting editable y las transacciones con el resumen de inversión.
+- **Historial y configuración**: auditoría de cambios, colecciones que contienen la copia y la zona de peligro (eliminar la copia).
+
 ### Autenticidad, compra y fotos
 
 - **Autenticidad**: Original, Repro o Bootleg (con notas). Es un filtro de "Mis ítems".
@@ -483,3 +493,11 @@ La vista `/accessories` (menú *Stock*) ahora controla el **stock de consumibles
 - **Navegación**: en celular y tablet vertical hay una barra inferior con Wishlist, Mis ítems, Colecciones y Escanear; *Más* abre el resto del menú.
 - **Ficha del ítem**: una sola columna, con las acciones principales fijas abajo.
 - **Sin conexión**: se muestra la última wishlist guardada con un aviso; los precios pueden estar desactualizados.
+
+## Tema (claro / oscuro)
+
+En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**, **Oscuro** o **Automático** (sigue el tema del sistema). La elección se guarda en el navegador y se aplica antes de pintar la página, así que no hay parpadeo al cargar. Al cambiar de tema los colores se funden suavemente; con «reducir movimiento» activado el cambio es instantáneo.
+
+- Todos los colores salen de una sola paleta de tokens (superficie, texto, borde, acento, peligro, éxito, aviso) pensada para cumplir contraste **WCAG AA** (4,5:1 en texto normal) en ambos temas.
+- Las listas desplegables comparten un mismo estilo: la flecha tiene su propio espacio, el texto largo se recorta con «…» y nunca queda debajo de la flecha.
+- Auditoría automática: `npm run test:theme` (con `THEME_AUDIT=1`, `BASE_URL` y `THEME_TOKEN`) recorre todas las rutas en claro y oscuro a 1920×1080, 1280×800 y 390×844, ejecuta axe `color-contrast` y revisa el solapamiento de los desplegables. Ver `frontend/tests/e2e/theme-contrast.spec.ts`.

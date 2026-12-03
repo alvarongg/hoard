@@ -132,9 +132,9 @@ export function InlineCatalogItemForm({
   return (
     <section
       aria-labelledby={headingId}
-      className="space-y-4 rounded-md border border-gray-200 bg-gray-50 p-4"
+      className="space-y-4 rounded-md border border-border bg-surface-muted p-4"
     >
-      <h3 id={headingId} className="text-sm font-semibold text-gray-800">
+      <h3 id={headingId} className="text-sm font-semibold text-content">
         {t("items.inline.createNew")}
       </h3>
 
@@ -156,7 +156,7 @@ export function InlineCatalogItemForm({
           onClick={() => setShowOptional((previous) => !previous)}
           aria-expanded={showOptional}
           aria-controls={optionalFieldsId}
-          className="text-sm font-medium text-blue-600 underline hover:text-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="text-sm font-medium text-accent-fg underline hover:text-accent-soft-fg focus:outline-none focus:ring-2 focus:ring-accent"
         >
           {showOptional
             ? t("items.inline.hideOptional")

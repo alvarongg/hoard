@@ -77,13 +77,13 @@ export function ExtensionTab() {
             )}
           </p>
           {status?.installed && isOlderVersion(status.version) && (
-            <p role="alert" className="text-warning">
+            <p role="alert" className="text-warning-fg">
               {t("extension.outdated", { version: status.version ?? "?", minimum: MIN_RECAPTURE_VERSION })}
             </p>
           )}
           <ol className="list-decimal space-y-1 pl-5">
             <li>
-              <a href="/downloads/hoard-price-watch.zip" className="text-accent underline" download>
+              <a href="/downloads/hoard-price-watch.zip" className="text-accent-fg underline" download>
                 {t("extension.download")}
               </a>{" "}
               {t("extension.installHint")}
@@ -130,9 +130,9 @@ export function ExtensionTab() {
                 <Button size="sm" onClick={() => void link()}>
                   {t("extension.linkOneClick")}
                 </Button>
-                {linkResult === "ok" && <span className="text-success">{t("extension.linkedOk")}</span>}
+                {linkResult === "ok" && <span className="text-success-fg">{t("extension.linkedOk")}</span>}
                 {linkResult === "fail" && (
-                  <span role="alert" className="text-danger">
+                  <span role="alert" className="text-danger-fg">
                     {t("extension.linkFailed")}
                   </span>
                 )}

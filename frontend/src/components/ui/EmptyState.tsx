@@ -12,10 +12,10 @@ export function EmptyState({ title, description, action }: EmptyStateProps) {
 
   return (
     <FadeIn className="flex flex-col items-center justify-center py-12 text-center">
-      <p className="text-lg font-medium text-gray-900">
+      <p className="text-lg font-medium text-content">
         {title ?? t("ui.emptyTitle")}
       </p>
-      <p className="mt-1 text-sm text-gray-500">
+      <p className="mt-1 text-sm text-content-muted">
         {description ?? t("ui.emptyDescription")}
       </p>
       {action && <div className="mt-4">{action}</div>}

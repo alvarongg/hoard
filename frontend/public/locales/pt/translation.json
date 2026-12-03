@@ -2803,5 +2803,19 @@
     "unknownHint": "Não foi possível buscar nas suas coleções (sem conexão?). Só a wishlist foi consultada, não confie neste resultado.",
     "rowOwned": "Você tem: {{title}}",
     "rowWanted": "Wishlist: {{title}}"
+  },
+  "itemTabs": {
+    "label": "Seções do item",
+    "general": "Geral",
+    "maintenance": "Manutenção",
+    "loan": "Empréstimo",
+    "prices": "Preços",
+    "history": "Histórico e configuração",
+    "facts": "Resumo do item",
+    "count": "{{count}} pendentes",
+    "danger": "Zona de perigo",
+    "purchase": "Compra",
+    "noPurchase": "Nenhum preço de compra registrado.",
+    "paid": "Pago"
   }
 }

@@ -1,0 +1,37 @@
+import { useTranslation } from "react-i18next";
+import type { CollectionItem } from "../../../types/item";
+import { GlobalPriceCard } from "../../priceHistory/GlobalPriceCard";
+import { PriceChartingUrlEditor } from "../../priceHistory/PriceChartingUrlEditor";
+import { ItemTransactionsSection } from "../../transactions/ItemTransactionsSection";
+import { Money } from "../../ui/Money";
+import { ItemColumn, ItemPanel } from "./ItemPanel";
+
+interface PricesTabProps {
+  item: CollectionItem;
+}
+
+/** Purchase, market value (PriceCharting) and transactions / ROI of the copy. */
+export function PricesTab({ item }: PricesTabProps) {
+  const { t } = useTranslation();
+  return (
+    <div className="grid grid-cols-1 items-start gap-4 xl:grid-cols-2">
+      <ItemColumn>
+        <ItemPanel id="item-purchase" title={t("itemTabs.purchase")}>
+          {item.purchasePrice == null ? (
+            <p className="text-sm text-content-muted">{t("itemTabs.noPurchase")}</p>
+          ) : (
+            <p className="text-sm">
+              {t("itemTabs.paid")}: <Money amount={item.purchasePrice} currency={item.purchaseCurrency} />
+              {item.purchaseDate ? ` · ${item.purchaseDate}` : ""}
+            </p>
+          )}
+        </ItemPanel>
+        <GlobalPriceCard catalogItemId={item.catalogItemId} />
+        <PriceChartingUrlEditor kind="collection" targetId={item.id} />
+      </ItemColumn>
+      <ItemPanel id="item-transactions" title={t("transactions.title")}>
+        <ItemTransactionsSection collectionItemId={item.id} />
+      </ItemPanel>
+    </div>
+  );
+}

@@ -2803,5 +2803,19 @@
     "unknownHint": "Your collections could not be searched (offline?). Only the wishlist was checked, so do not rely on this.",
     "rowOwned": "Owned: {{title}}",
     "rowWanted": "Wishlist: {{title}}"
+  },
+  "itemTabs": {
+    "label": "Item sections",
+    "general": "General",
+    "maintenance": "Maintenance",
+    "loan": "Loan",
+    "prices": "Prices",
+    "history": "History and settings",
+    "facts": "Item summary",
+    "count": "{{count}} pending",
+    "danger": "Danger zone",
+    "purchase": "Purchase",
+    "noPurchase": "No purchase price recorded.",
+    "paid": "Paid"
   }
 }

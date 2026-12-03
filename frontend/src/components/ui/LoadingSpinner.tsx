@@ -16,7 +16,7 @@ export function LoadingSpinner({ size = "md" }: LoadingSpinnerProps) {
   return (
     <div role="status" aria-label={t("ui.loading")} className="flex items-center justify-center py-4">
       <svg
-        className={`animate-spin text-blue-600 ${SIZE_CLASSES[size]}`}
+        className={`animate-spin text-accent-fg ${SIZE_CLASSES[size]}`}
         xmlns="http://www.w3.org/2000/svg"
         fill="none"
         viewBox="0 0 24 24"

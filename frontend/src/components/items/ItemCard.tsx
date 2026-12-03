@@ -83,17 +83,17 @@ export function ItemCard({
       </h3>
       <ItemOriginChips origin={item.origin} className="mt-1" />
       {!item.origin && (catalogName ?? item.catalogName) && (
-        <p className="text-xs text-gray-400">
+        <p className="text-xs text-content-muted">
           {catalogName ?? item.catalogName}
         </p>
       )}
-      <p className="mt-1 text-sm text-gray-500">
+      <p className="mt-1 text-sm text-content-muted">
         {t("items.condition")}: {t(CONDITION_KEYS[item.condition])}
       </p>
       <ItemBadges item={item} />
       <div className={CARD_PRICE_BLOCK}>
         {item.purchasePrice !== null && (
-          <p className="mt-1 text-sm text-gray-600">
+          <p className="mt-1 text-sm text-content-muted">
             {t("items.price")}:{" "}
             <Money
               amount={item.purchasePrice}

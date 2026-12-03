@@ -111,7 +111,7 @@ export function CatalogItemDetailPage() {
           title={item.title}
         />
         {!hasPhoto && isAdmin && (
-          <p className="text-sm text-amber-700" data-testid="no-photo-hint">
+          <p className="text-sm text-warning-fg" data-testid="no-photo-hint">
             {t("sources.noPhotoHint")}{" "}
             <a href="#photo-editor" className="underline">
               {t("sources.noPhotoAction")}
@@ -120,7 +120,7 @@ export function CatalogItemDetailPage() {
         )}
         <div>
         <h1 className="text-2xl font-bold">{item.title}</h1>
-        {item.subtitle && <p className="text-gray-600">{item.subtitle}</p>}
+        {item.subtitle && <p className="text-content-muted">{item.subtitle}</p>}
         <div className="mt-1 flex flex-wrap gap-2 text-sm">
           {item.region && <Badge label={item.region} tone="neutral" />}
           {item.manufacturer && (
@@ -139,7 +139,7 @@ export function CatalogItemDetailPage() {
 
       {ownership?.owned ? (
         <Card>
-          <p className="font-medium text-green-700">
+          <p className="font-medium text-success-fg">
             {t("collector.ownership.owned", { count: ownership.count })}
           </p>
           <ul className="mt-1 list-disc pl-5 text-sm">
@@ -151,7 +151,7 @@ export function CatalogItemDetailPage() {
           </ul>
         </Card>
       ) : (
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("collector.ownership.notOwned")}
         </p>
       )}
@@ -205,7 +205,7 @@ export function CatalogItemDetailPage() {
       <PriceHistorySection catalogItemId={item.id} />
 
       <p className="text-sm">
-        <Link to={listUrl} className="text-accent hover:underline">
+        <Link to={listUrl} className="text-accent-fg hover:underline">
           ← {t("catalogUx.backToResults")}
         </Link>
       </p>
@@ -239,7 +239,7 @@ export function CatalogItemDetailPage() {
             ]}
           />
           {wishlist.create.error && (
-            <p role="alert" className="text-sm text-red-600">
+            <p role="alert" className="text-sm text-danger-fg">
               {describeApiError(wishlist.create.error, t, t("errors.saveFailed"))}
             </p>
           )}

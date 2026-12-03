@@ -11,9 +11,9 @@ interface ButtonProps extends Omit<HTMLMotionProps<"button">, "children"> {
 }
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  primary: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500",
-  secondary: "bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-400",
-  danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
+  primary: "bg-accent text-white hover:bg-accent-hover focus:ring-accent",
+  secondary: "bg-surface-strong text-content hover:bg-surface-strong focus:ring-accent",
+  danger: "bg-danger text-white hover:bg-danger-hover focus:ring-danger",
 };
 
 export function Button({

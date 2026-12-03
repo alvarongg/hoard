@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { withFilterChange, type SearchState } from "../../lib/catalogSearchState";
+import { SelectControl } from "../ui/Select";
 
 const COMMIT_DELAY_MS = 400;
 
@@ -44,7 +45,7 @@ export function PhotoAndPriceFilters({ state, onChange }: PhotoAndPriceFiltersPr
         <label htmlFor="facet-photo" className="font-semibold">
           {t("catalogUx.filters.photo")}
         </label>
-        <select
+        <SelectControl
           id="facet-photo"
           className="rounded border border-border bg-surface px-2 py-1"
           value={photoValue}
@@ -59,7 +60,7 @@ export function PhotoAndPriceFilters({ state, onChange }: PhotoAndPriceFiltersPr
           <option value="">{t("catalogUx.filters.photoAny")}</option>
           <option value="1">{t("catalogUx.filters.photoWith")}</option>
           <option value="0">{t("catalogUx.filters.photoWithout")}</option>
-        </select>
+        </SelectControl>
       </div>
       <fieldset className="min-w-0 border-0 p-0">
         <legend className="mb-1 text-sm font-semibold">{t("catalogUx.filters.price")}</legend>

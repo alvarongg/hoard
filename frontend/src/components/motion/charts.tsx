@@ -110,10 +110,10 @@ export function TrendValue({ value, format, className = "" }: TrendValueProps) {
     value > TREND_THRESHOLD ? "up" : value < TREND_THRESHOLD ? "down" : "flat";
   const tone =
     direction === "up"
-      ? "text-green-600"
+      ? "text-success-fg"
       : direction === "down"
-        ? "text-red-600"
-        : "text-gray-500";
+        ? "text-danger-fg"
+        : "text-content-muted";
   const arrow = direction === "up" ? "▲" : direction === "down" ? "▼" : "▬";
   return (
     <span
