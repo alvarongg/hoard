@@ -26,6 +26,10 @@ export interface ConsumableCategoryStats {
   counts: Record<string, number>;
 }
 
+export type ExpiryStatus = "none" | "ok" | "soon" | "expired";
+export type ExpiryFilter = "" | "expiring" | "expired" | "any";
+export type ConsumableSort = "name" | "expiry";
+
 export interface Consumable {
   id: string;
   name: string;
@@ -33,6 +37,12 @@ export interface Consumable {
   unit: string;
   quantity: number;
   minStock: number;
+  /** False for reusable items (tools): maintenance lists them but never deducts stock. */
+  consumesOnUse: boolean;
+  expiresOn: string | null;
+  expiryWarnDays: number;
+  expiryStatus: ExpiryStatus;
+  daysToExpiry: number | null;
   locationId: string | null;
   locationPath: string | null;
   notes: string | null;
@@ -48,6 +58,9 @@ export interface ConsumableInput {
   category: string;
   unit: string;
   minStock: number;
+  consumesOnUse: boolean;
+  expiresOn: string | null;
+  expiryWarnDays: number;
   locationId: string | null;
   notes: string | null;
 }
@@ -60,12 +73,16 @@ export interface ConsumableFilters {
   search?: string;
   category?: string;
   lowOnly?: boolean;
+  expiry?: ExpiryFilter;
+  sort?: ConsumableSort;
 }
 
 export interface ConsumableSummary {
   total: number;
   lowCount: number;
   outCount: number;
+  expiredCount: number;
+  expiringCount: number;
   low: Consumable[];
 }
 
@@ -86,4 +103,15 @@ export interface MovementInput {
   quantity: number;
   reason?: string | null;
   occurredOn?: string | null;
+  /** Only for "in": new expiry date of the restocked units. */
+  expiresOn?: string | null;
+}
+
+/** A consumable expiry shown on the maintenance calendar. */
+export interface ExpiryEvent {
+  consumableId: string;
+  name: string;
+  expiresOn: string;
+  status: ExpiryStatus;
+  daysToExpiry: number;
 }

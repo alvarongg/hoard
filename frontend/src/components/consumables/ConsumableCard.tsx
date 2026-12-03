@@ -6,6 +6,7 @@ import { AnimatedNumber } from "../motion";
 import { Button } from "../ui/Button";
 import type { Consumable } from "../../types/consumable";
 import { CategoryBadge } from "./CategoryBadge";
+import { ExpiryBadge, ReusableBadge } from "./ExpiryBadge";
 import { ConsumablePhoto } from "./ConsumablePhoto";
 import { StockStatusBadge } from "./StockStatusBadge";
 
@@ -42,6 +43,8 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
           <div className="mt-1 flex flex-wrap gap-1">
             <CategoryBadge category={consumable.category} />
             <StockStatusBadge consumable={consumable} />
+            <ReusableBadge consumable={consumable} />
+            <ExpiryBadge consumable={consumable} />
           </div>
         </div>
       </div>

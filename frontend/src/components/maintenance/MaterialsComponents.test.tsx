@@ -26,7 +26,8 @@ vi.mock("react-i18next", () => ({
 
 const CONSUMABLES: Consumable[] = ["a", "b"].map((id, i) => ({
   id, name: id === "a" ? "CR2032" : "Alcohol", category: "other", unit: "u", quantity: i === 0 ? 3 : 10,
-  minStock: 0, locationId: null, locationPath: null, notes: null, hasPhoto: false,
+  minStock: 0, consumesOnUse: true, expiresOn: null, expiryWarnDays: 30, expiryStatus: "none", daysToExpiry: null,
+  locationId: null, locationPath: null, notes: null, hasPhoto: false,
   isLow: false, isOut: false, createdAt: "", updatedAt: "",
 }));
 vi.mock("../../hooks/useConsumables", () => ({ useConsumables: () => ({ data: CONSUMABLES }) }));
@@ -54,7 +55,7 @@ describe("MaterialsPicker", () => {
     render(<Harness />);
     expect(screen.getByText("maintenance.materials.none")).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: "maintenance.materials.add" }));
-    expect(screen.getByTestId("value")).toHaveTextContent('[{"consumableId":"a","quantity":1}]');
+    expect(screen.getByTestId("value")).toHaveTextContent('[{"consumableId":"a","quantity":1,"unit":"u"}]');
     await userEvent.click(screen.getByRole("button", { name: /maintenance\.materials\.remove/ }));
     expect(screen.getByTestId("value")).toHaveTextContent("[]");
   });

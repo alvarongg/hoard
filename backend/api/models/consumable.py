@@ -5,14 +5,17 @@ from __future__ import annotations
 from datetime import date, datetime
 
 from sqlalchemy import (
+    Boolean,
     Date,
     DateTime,
     Float,
     ForeignKey,
     Index,
+    Integer,
     String,
     Text,
     func,
+    true,
 )
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -38,6 +41,15 @@ class Consumable(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
         DBUUID(), ForeignKey("locations.id", ondelete="SET NULL"), nullable=True
     )
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    #: False for reusable items (tools): maintenance lists them but never deducts stock.
+    consumes_on_use: Mapped[bool] = mapped_column(
+        Boolean, nullable=False, default=True, server_default=true()
+    )
+    #: Optional expiry date (one date per consumable, no batches).
+    expires_on: Mapped[date | None] = mapped_column(Date, nullable=True)
+    expiry_warn_days: Mapped[int] = mapped_column(
+        Integer, nullable=False, default=30, server_default="30"
+    )
     #: Path relative to ``UPLOAD_DIR`` (served through the authenticated photo route).
     photo_path: Mapped[str | None] = mapped_column(String(1000), nullable=True)
 

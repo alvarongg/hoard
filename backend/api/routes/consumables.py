@@ -29,6 +29,8 @@ async def list_consumables(
     category: str | None = Query(None, max_length=100),
     location_id: str | None = Query(None),
     low_only: bool = Query(False),
+    expiry: str | None = Query(None, pattern="^(expired|expiring|any)$"),
+    sort: str = Query("name", pattern="^(name|expiry)$"),
     skip: int = Query(0, ge=0),
     limit: int = Query(200, ge=1, le=500),
     service: ConsumableService = Depends(get_consumable_service),
@@ -36,7 +38,7 @@ async def list_consumables(
     """List consumables with search, category/location filters and low-stock filter."""
     rows = await service.list(
         search=search, category=category, location_id=location_id,
-        low_only=low_only, skip=skip, limit=limit,
+        low_only=low_only, expiry=expiry, sort=sort, skip=skip, limit=limit,
     )
     return await service.to_responses(rows)
 

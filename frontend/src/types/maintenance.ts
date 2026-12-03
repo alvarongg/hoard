@@ -9,11 +9,18 @@ export interface MaintenanceMaterial {
   available: number | null;
   shortage: boolean;
   consumableDeleted: boolean;
+  /** Tool: needed by the task but never deducted from stock. */
+  reusable?: boolean;
+  expiresOn?: string | null;
+  /** Expired, or expires before the task is due. */
+  expired?: boolean;
 }
 
 export interface MaterialInput {
   consumableId: string;
   quantity: number;
+  /** Unit of ``quantity``; defaults to the stock unit. */
+  unit?: string;
 }
 
 export interface DeductedMaterial {
@@ -31,9 +38,18 @@ export interface SkippedMaterial {
   reason: "deleted" | "no_stock";
 }
 
+export interface ReusableMaterial {
+  name: string;
+  unit: string;
+  quantity: number;
+  /** False when the tool has no stock. */
+  available: boolean;
+}
+
 export interface StockDeduction {
   deducted: DeductedMaterial[];
   skipped: SkippedMaterial[];
+  reusable?: ReusableMaterial[];
 }
 
 export interface MaintenanceEntry {
@@ -49,6 +65,7 @@ export interface MaintenanceEntry {
   stockDeductedAt?: string | null;
   materials: MaintenanceMaterial[];
   hasShortage: boolean;
+  hasExpiredMaterial?: boolean;
   itemTitle: string;
   collectionId?: string | null;
   isOverdue: boolean;

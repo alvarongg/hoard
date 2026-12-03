@@ -860,7 +860,8 @@
     "errors": {
       "nameRequired": "Name ist erforderlich",
       "negative": "Mengen dürfen nicht negativ sein",
-      "photoFailed": "Gespeichert, aber das Foto konnte nicht hochgeladen werden: {{message}}"
+      "photoFailed": "Gespeichert, aber das Foto konnte nicht hochgeladen werden: {{message}}",
+      "categoryUnitRequired": "Wählen Sie eine Kategorie und eine Einheit"
     },
     "categoryGroups": {
       "power": "Energie",
@@ -869,7 +870,57 @@
       "organization": "Verpackung & Organisation",
       "other": "Sonstiges"
     },
-    "allCategoriesCount": "Alle Kategorien ({{count}})"
+    "allCategoriesCount": "Alle Kategorien ({{count}})",
+    "customCategory": "Andere Kategorie...",
+    "customCategoryName": "Name Ihrer eigenen Kategorie",
+    "customUnit": "Andere Einheit...",
+    "customUnitName": "Name Ihrer eigenen Einheit",
+    "units": {
+      "u": "u (Stück)",
+      "par": "Paar",
+      "caja": "Schachtel",
+      "paquete": "Packung",
+      "rollo": "Rolle",
+      "mg": "mg (Milligramm)",
+      "g": "g (Gramm)",
+      "kg": "kg (Kilogramm)",
+      "ml": "ml (Milliliter)",
+      "l": "l (Liter)",
+      "mm": "mm (Millimeter)",
+      "cm": "cm (Zentimeter)",
+      "m": "m (Meter)"
+    },
+    "unitGroups": {
+      "count": "Stück",
+      "mass": "Masse",
+      "volume": "Volumen",
+      "length": "Länge"
+    },
+    "reusable": "Wiederverwendbar (wird nicht verbraucht)",
+    "reusableHint": "Werkzeuge werden Wartungen als benötigt zugeordnet, aber nie vom Bestand abgezogen.",
+    "reusableBadge": "Wiederverwendbar: nicht abgezogen",
+    "expiresOn": "Läuft ab am",
+    "expiryWarnDays": "Warnen (Tage vorher)",
+    "newExpiry": "Neues Ablaufdatum",
+    "expiry": {
+      "expired": "Abgelaufen am {{date}}",
+      "soon": "Läuft am {{date}} ab (in {{days}} T)",
+      "ok": "Läuft am {{date}} ab"
+    },
+    "expiryFilter": "Ablaufdatum",
+    "expiryFilters": {
+      "all": "Alle",
+      "expiring": "Läuft bald ab",
+      "expired": "Abgelaufen",
+      "any": "Mit Datum"
+    },
+    "sortBy": "Sortieren nach",
+    "sorts": {
+      "name": "Name",
+      "expiry": "Ablaufdatum"
+    },
+    "expiringCount": "Läuft bald ab",
+    "expiredCount": "Abgelaufen"
   },
   "export": {
     "title": "Exportieren",
@@ -2120,7 +2171,9 @@
       "stock_last_one": "{{title}}: letztes Stück verfügbar bei {{detail}}",
       "stock_back": "{{title}} ist bei {{detail}} wieder auf Lager",
       "consumable_low": "{{title}}: Bestand niedrig ({{detail}})",
-      "consumable_out": "{{title}}: nicht vorrätig ({{detail}})"
+      "consumable_out": "{{title}}: nicht vorrätig ({{detail}})",
+      "consumable_expiring": "{{title}}: läuft bald ab ({{detail}})",
+      "consumable_expired": "{{title}}: abgelaufen ({{detail}})"
     }
   },
   "loans": {
@@ -2194,8 +2247,17 @@
       "deductNo": "Als erledigt markieren ohne abzuziehen",
       "deducted": "Bestand abgezogen",
       "count": "{{count}} Materialien",
-      "countShort": "{{count}} Materialien, Bestand reicht nicht"
-    }
+      "countShort": "{{count}} Materialien, Bestand reicht nicht",
+      "unit": "Einheit",
+      "reusable": "Wiederverwendbar: nicht abgezogen",
+      "toolUnavailable": "Werkzeug nicht verfügbar",
+      "expired": "Material abgelaufen ({{date}})",
+      "willDeduct": "Wird vom Bestand abgezogen",
+      "wontDeduct": "Nicht abgezogen (wiederverwendbar)"
+    },
+    "expiryEventTitle": "Ablauf von {{name}}",
+    "expirySoon": "Läuft ab: {{name}}",
+    "expiryExpired": "Abgelaufen: {{name}}"
   },
   "tags": {
     "title": "Tags",

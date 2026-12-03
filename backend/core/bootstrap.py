@@ -110,6 +110,17 @@ NEW_COLUMNS: tuple[tuple[str, str, str, str], ...] = (
     ("collection_items", "barcode", "VARCHAR(32)", "VARCHAR(32)"),
     # Variant grouping: same product across regions/languages (core.variant_key).
     ("catalog_items", "variant_key", "VARCHAR(40)", "VARCHAR(40)"),
+    # Consumables v2 (026): reusable tools, expiry date.
+    ("consumables", "consumes_on_use", "BOOLEAN NOT NULL DEFAULT TRUE",
+     "BOOLEAN NOT NULL DEFAULT 1"),
+    ("consumables", "expires_on", "DATE", "DATE"),
+    ("consumables", "expiry_warn_days", "INTEGER NOT NULL DEFAULT 30",
+     "INTEGER NOT NULL DEFAULT 30"),
+)
+
+#: One-shot (only when ``consumes_on_use`` is first added): existing tools are reusable.
+TOOLS_REUSABLE_BACKFILL: str = (
+    "UPDATE consumables SET consumes_on_use = :f WHERE category = 'tools'"
 )
 
 #: Barcode indexes, created on both dialects (``IF NOT EXISTS``).
@@ -186,9 +197,15 @@ def _ensure_barcodes(sync_conn: Connection, insp: Inspector) -> None:
     # variant_key is backfilled in the background after startup (core.variant_backfill).
 
 
+def _lacks_column(insp: Inspector, table: str, column: str) -> bool:
+    """True when the table exists but does not have the column yet."""
+    return insp.has_table(table) and column not in {c["name"] for c in insp.get_columns(table)}
+
+
 def _add_missing_columns(sync_conn: Connection) -> None:
     insp = inspect(sync_conn)
     is_pg = sync_conn.dialect.name == "postgresql"
+    first_consumables_v2 = _lacks_column(insp, "consumables", "consumes_on_use")
     for table, column, pg_type, sqlite_type in NEW_COLUMNS:
         if not insp.has_table(table):
             continue
@@ -200,6 +217,8 @@ def _add_missing_columns(sync_conn: Connection) -> None:
             sync_conn.execute(
                 text(f"ALTER TABLE {table} ADD COLUMN {column} {sqlite_type}")
             )
+    if first_consumables_v2:
+        sync_conn.execute(text(TOOLS_REUSABLE_BACKFILL), {"f": False})
     if is_pg:
         for stmt in PG_INDEXES:
             sync_conn.execute(text(stmt))

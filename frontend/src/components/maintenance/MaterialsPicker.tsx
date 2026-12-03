@@ -1,8 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { useConsumables } from "../../hooks/useConsumables";
 import { formatQuantity } from "../../lib/consumables";
+import { compatibleUnits, convertQuantity, stepForUnit } from "../../lib/consumableUnits";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
+import { Badge } from "../ui/Badge";
 import { Select } from "../ui/Select";
 import type { MaterialInput } from "../../types/maintenance";
 
@@ -22,7 +24,7 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
     onChange(value.map((m, i) => (i === index ? { ...m, ...patch } : m)));
   const add = () => {
     const first = consumables.find((c) => !taken.has(c.id));
-    if (first) onChange([...value, { consumableId: first.id, quantity: 1 }]);
+    if (first) onChange([...value, { consumableId: first.id, quantity: 1, unit: first.unit }]);
   };
 
   return (
@@ -31,26 +33,40 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
       {value.length === 0 && <p className="text-sm text-gray-600">{t("maintenance.materials.none")}</p>}
       {value.map((material, index) => {
         const stock = byId.get(material.consumableId);
-        const short = stock !== undefined && material.quantity > stock.quantity;
+        const unit = material.unit ?? stock?.unit ?? "";
+        const inStockUnit = stock ? convertQuantity(material.quantity, unit, stock.unit) : null;
+        const reusable = stock !== undefined && !stock.consumesOnUse;
+        const short = stock !== undefined && !reusable && (inStockUnit ?? material.quantity) > stock.quantity;
+        const unitOptions = stock ? compatibleUnits(stock.unit).map((u) => ({ value: u, label: u })) : [];
         const options = consumables
           .filter((c) => c.id === material.consumableId || !taken.has(c.id))
           .map((c) => ({ value: c.id, label: `${c.name} (${formatQuantity(c.quantity, i18n.language)} ${c.unit})` }));
         return (
-          <div key={material.consumableId} className="grid items-end gap-2 md:grid-cols-[2fr_1fr_auto]">
+          <div key={material.consumableId} className="grid items-end gap-2 md:grid-cols-[2fr_1fr_1fr_auto]">
             <Select
               label={t("maintenance.materials.consumable")}
               options={options}
               value={material.consumableId}
-              onChange={(e) => update(index, { consumableId: e.target.value })}
+              onChange={(e) => {
+                const next = byId.get(e.target.value);
+                update(index, { consumableId: e.target.value, unit: next?.unit });
+              }}
             />
             <Input
               label={t("maintenance.materials.quantity")}
               type="number"
               min="0.001"
-              step="any"
+              step={stepForUnit(unit)}
               value={material.quantity}
               onChange={(e) => update(index, { quantity: Number(e.target.value) })}
               error={short ? t("maintenance.materials.shortage", { available: formatQuantity(stock.quantity, i18n.language), unit: stock.unit }) : undefined}
+            />
+            <Select
+              label={t("maintenance.materials.unit")}
+              options={unitOptions}
+              value={unit}
+              disabled={unitOptions.length <= 1}
+              onChange={(e) => update(index, { unit: e.target.value })}
             />
             <Button
               type="button"
@@ -60,6 +76,19 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
             >
               {t("common.delete")}
             </Button>
+            {reusable && (
+              <div className="md:col-span-4">
+                <Badge tone="neutral" icon="♻" label={t("maintenance.materials.reusable")} />
+                {stock.quantity <= 0 && (
+                  <Badge tone="danger" icon="⚠" label={t("maintenance.materials.toolUnavailable")} className="ml-2" />
+                )}
+              </div>
+            )}
+            {stock?.expiryStatus === "expired" && (
+              <div className="md:col-span-4">
+                <Badge tone="danger" icon="⌛" label={t("maintenance.materials.expired", { date: stock.expiresOn ?? "" })} />
+              </div>
+            )}
           </div>
         );
       })}

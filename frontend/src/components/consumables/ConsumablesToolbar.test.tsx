@@ -14,7 +14,7 @@ vi.mock("react-i18next", () => ({
   }),
 }));
 
-const FILTERS = { search: "", category: "", lowOnly: false };
+const FILTERS = { search: "", category: "", lowOnly: false, expiry: "" as const, sort: "name" as const };
 const CATEGORIES = ["batteries", "button_cell", "tools", "my_custom"];
 const COUNTS = { batteries: 2, tools: 3, my_custom: 1 };
 

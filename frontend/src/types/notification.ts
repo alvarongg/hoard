@@ -6,7 +6,9 @@ export type NotificationKind =
   | "stock_last_one"
   | "stock_back"
   | "consumable_low"
-  | "consumable_out";
+  | "consumable_out"
+  | "consumable_expiring"
+  | "consumable_expired";
 
 export type NotificationSeverity = "critical" | "warning" | "info";
 

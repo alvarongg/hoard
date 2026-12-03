@@ -29,7 +29,9 @@ export function CompleteMaintenanceButton({
 }: CompleteMaintenanceButtonProps) {
   const { t } = useTranslation();
   const [asking, setAsking] = useState(false);
-  const needsAsk = (materials?.length ?? 0) > 0 && !stockDeductedAt;
+  const deducted = (materials ?? []).filter((m) => !m.reusable);
+  const kept = (materials ?? []).filter((m) => m.reusable);
+  const needsAsk = deducted.length > 0 && !stockDeductedAt;
 
   const finish = (deductStock: boolean) => {
     setAsking(false);
@@ -49,7 +51,18 @@ export function CompleteMaintenanceButton({
       {asking && (
         <Modal isOpen onClose={() => setAsking(false)} title={t("maintenance.materials.deductTitle")}>
           <p className="mb-2 text-sm">{t("maintenance.materials.deductQuestion")}</p>
-          <MaterialsList materials={materials} />
+          {deducted.length > 0 && (
+            <section aria-labelledby={`${scheduleId}-deduct`} className="mb-2">
+              <h3 id={`${scheduleId}-deduct`} className="text-sm font-semibold">{t("maintenance.materials.willDeduct")}</h3>
+              <MaterialsList materials={deducted} />
+            </section>
+          )}
+          {kept.length > 0 && (
+            <section aria-labelledby={`${scheduleId}-kept`} className="mb-2">
+              <h3 id={`${scheduleId}-kept`} className="text-sm font-semibold">{t("maintenance.materials.wontDeduct")}</h3>
+              <MaterialsList materials={kept} />
+            </section>
+          )}
           <div className="mt-4 flex flex-wrap gap-2">
             <Button type="button" onClick={() => finish(true)}>{t("maintenance.materials.deductYes")}</Button>
             <Button type="button" variant="secondary" onClick={() => finish(false)}>{t("maintenance.materials.deductNo")}</Button>

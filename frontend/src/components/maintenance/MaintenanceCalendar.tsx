@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { monthGrid } from "../../lib/dates";
+import type { ExpiryEvent } from "../../types/consumable";
 import type { MaintenanceEntry } from "../../types/maintenance";
 
 interface MaintenanceCalendarProps {
   year: number;
   month: number; // 0-based
   entries: MaintenanceEntry[];
+  /** Consumable expiry dates, drawn as a different kind of event than the tasks. */
+  expiries?: ExpiryEvent[];
 }
 
 const DAY_MS = 86400000;
@@ -22,6 +25,16 @@ function entryTitle(entry: MaintenanceEntry): string {
   return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...materials].join("\n");
 }
 
+function expiryTone(event: ExpiryEvent): string {
+  return event.status === "expired"
+    ? "border border-dashed border-red-500 bg-white text-red-900"
+    : "border border-dashed border-orange-500 bg-white text-orange-900";
+}
+
+function expiryLink(event: ExpiryEvent): string {
+  return `/accessories?consumable=${encodeURIComponent(event.name)}`;
+}
+
 function entryLink(entry: MaintenanceEntry): string {
   return entry.collectionId
     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
@@ -29,12 +42,16 @@ function entryLink(entry: MaintenanceEntry): string {
 }
 
 /** Month grid: each day lists the maintenance due that day (overdue in red). */
-export function MaintenanceCalendar({ year, month, entries }: MaintenanceCalendarProps) {
+export function MaintenanceCalendar({ year, month, entries, expiries = [] }: MaintenanceCalendarProps) {
   const { t, i18n } = useTranslation();
   const cells = monthGrid(year, month);
   const byDate = new Map<string, MaintenanceEntry[]>();
   for (const entry of entries) {
     byDate.set(entry.dueDate, [...(byDate.get(entry.dueDate) ?? []), entry]);
+  }
+  const expiriesByDate = new Map<string, ExpiryEvent[]>();
+  for (const event of expiries) {
+    expiriesByDate.set(event.expiresOn, [...(expiriesByDate.get(event.expiresOn) ?? []), event]);
   }
   const weekdays = Array.from({ length: 7 }, (_, i) =>
     new Date(REFERENCE_MONDAY.getTime() + i * DAY_MS).toLocaleDateString(i18n.language, {
@@ -88,6 +105,18 @@ export function MaintenanceCalendar({ year, month, entries }: MaintenanceCalenda
                             </span>
                           </span>
                         )}
+                      </Link>
+                    </li>
+                  ))}
+                  {(expiriesByDate.get(cell.date) ?? []).map((event) => (
+                    <li key={`exp-${event.consumableId}`}>
+                      <Link
+                        to={expiryLink(event)}
+                        className={`block truncate rounded px-1 text-xs ${expiryTone(event)}`}
+                        title={t("maintenance.expiryEventTitle", { name: event.name })}
+                      >
+                        <span aria-hidden="true">{event.status === "expired" ? "⌛" : "⏳"} </span>
+                        {t(event.status === "expired" ? "maintenance.expiryExpired" : "maintenance.expirySoon", { name: event.name })}
                       </Link>
                     </li>
                   ))}

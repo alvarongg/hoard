@@ -4,6 +4,7 @@ import { Button } from "../ui/Button";
 import type { Consumable } from "../../types/consumable";
 import type { ConsumableActions } from "./ConsumableCard";
 import { CategoryBadge } from "./CategoryBadge";
+import { ExpiryBadge, ReusableBadge } from "./ExpiryBadge";
 import { ConsumablePhoto } from "./ConsumablePhoto";
 import { StockStatusBadge } from "./StockStatusBadge";
 
@@ -33,7 +34,11 @@ export function ConsumableRow({ consumable, onMove, onHistory, onEdit, onDelete 
       <span className="truncate text-gray-600" title={consumable.locationPath ?? undefined}>
         {consumable.locationPath ?? t("consumables.noLocation")}
       </span>
-      <StockStatusBadge consumable={consumable} />
+      <div className="flex flex-col items-start gap-1">
+        <StockStatusBadge consumable={consumable} />
+        <ReusableBadge consumable={consumable} />
+        <ExpiryBadge consumable={consumable} />
+      </div>
       <div className="flex gap-2">
         <Button variant="primary" onClick={() => onMove(consumable)} aria-label={t("consumables.moveFor", { name: consumable.name })}>
           {t("consumables.move")}

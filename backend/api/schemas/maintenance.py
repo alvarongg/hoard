@@ -14,6 +14,10 @@ class MaterialInput(BaseModel):
 
     consumable_id: StrUUID
     quantity: float = Field(..., gt=0, le=1_000_000)
+    unit: str | None = Field(
+        None, min_length=1, max_length=30,
+        description="Unit of the requested quantity; must be convertible to the stock unit",
+    )
 
 
 class MaterialResponse(BaseModel):
@@ -28,6 +32,9 @@ class MaterialResponse(BaseModel):
     available: float | None = None
     shortage: bool = False
     consumable_deleted: bool = False
+    reusable: bool = Field(False, description="Tool: needed, but never deducted from stock")
+    expires_on: date | None = None
+    expired: bool = Field(False, description="Expired (or expires before the task is due)")
 
 
 class MaintenanceCreate(BaseModel):
@@ -80,6 +87,7 @@ class MaintenanceResponse(BaseModel):
     stock_deducted_at: datetime | None = None
     materials: list[MaterialResponse] = Field(default_factory=list)
     has_shortage: bool = False
+    has_expired_material: bool = False
     created_at: datetime
     updated_at: datetime
 
@@ -110,9 +118,19 @@ class SkippedMaterial(BaseModel):
     reason: str = Field(..., description="deleted | no_stock")
 
 
+class ReusableMaterial(BaseModel):
+    """A tool needed by the task: nothing is deducted from its stock."""
+
+    name: str
+    unit: str
+    quantity: float
+    available: bool = Field(True, description="False when the tool has no stock (0)")
+
+
 class StockDeduction(BaseModel):
     deducted: list[DeductedMaterial] = Field(default_factory=list)
     skipped: list[SkippedMaterial] = Field(default_factory=list)
+    reusable: list[ReusableMaterial] = Field(default_factory=list)
 
 
 class MaintenanceCompleteResult(BaseModel):

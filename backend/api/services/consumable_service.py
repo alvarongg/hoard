@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -11,10 +11,13 @@ from api.models.consumable import Consumable, ConsumableMovement
 from api.models.location import Location
 from api.schemas.consumable import (
     DEFAULT_CONSUMABLE_CATEGORIES,
+    REUSABLE_CATEGORY,
     ConsumableCreate,
     ConsumableResponse,
     ConsumableSummary,
     ConsumableUpdate,
+    ExpiryEvent,
+    ExpiryStatus,
     MovementCreate,
 )
 from api.services.location_service import LocationService
@@ -22,6 +25,9 @@ from core.exceptions import NotFoundError, ValidationError
 from core.soft_delete import INCLUDE_DELETED
 
 QUANTITY_DECIMALS = 3
+_REQUIRED_FIELDS = (
+    "name", "category", "unit", "min_stock", "expiry_warn_days", "consumes_on_use",
+)
 INITIAL_STOCK_REASON = "initial stock"
 
 
@@ -32,6 +38,18 @@ def _round(value: float) -> float:
 def is_low(consumable: Consumable) -> bool:
     """Alert condition: a threshold is set and the stock reached it."""
     return consumable.min_stock > 0 and consumable.quantity <= consumable.min_stock
+
+
+def expiry_status(consumable: Consumable, today: date | None = None) -> ExpiryStatus:
+    """``expired`` past the date, ``soon`` within ``expiry_warn_days``, else ``ok``."""
+    if consumable.expires_on is None:
+        return "none"
+    today = today or date.today()
+    if consumable.expires_on < today:
+        return "expired"
+    if consumable.expires_on <= today + timedelta(days=consumable.expiry_warn_days):
+        return "soon"
+    return "ok"
 
 
 class ConsumableService:
@@ -51,6 +69,8 @@ class ConsumableService:
         category: str | None = None,
         location_id: str | None = None,
         low_only: bool = False,
+        expiry: str | None = None,
+        sort: str = "name",
         skip: int = 0,
         limit: int = 200,
     ) -> list[Consumable]:
@@ -69,8 +89,16 @@ class ConsumableService:
             stmt = stmt.where(Consumable.location_id == location_id)
         if low_only:
             stmt = stmt.where(Consumable.min_stock > 0, Consumable.quantity <= Consumable.min_stock)
-        stmt = stmt.order_by(func.lower(Consumable.name)).offset(skip).limit(limit)
-        return list((await self._db.execute(stmt)).scalars().all())
+        if expiry in ("expired", "expiring", "any"):
+            stmt = stmt.where(Consumable.expires_on.is_not(None))
+        by_name = func.lower(Consumable.name)
+        order = (Consumable.expires_on.is_(None), Consumable.expires_on, by_name)
+        stmt = stmt.order_by(*(order if sort == "expiry" else (by_name,)))
+        rows = list((await self._db.execute(stmt)).scalars().all())
+        if expiry in ("expired", "expiring"):
+            wanted = "expired" if expiry == "expired" else "soon"
+            rows = [r for r in rows if expiry_status(r) == wanted]
+        return rows[skip : skip + limit]
 
     async def get(self, consumable_id: str) -> Consumable:
         found = await self._db.get(Consumable, consumable_id)
@@ -93,12 +121,33 @@ class ConsumableService:
     async def summary(self) -> ConsumableSummary:
         total = (await self._db.execute(select(func.count()).select_from(Consumable))).scalar_one()
         low = await self.list(low_only=True, limit=500)
+        dated = await self.list(expiry="any", limit=2000)
+        statuses = [expiry_status(r) for r in dated]
         return ConsumableSummary(
+            expired_count=statuses.count("expired"),
+            expiring_count=statuses.count("soon"),
             total=total,
             low_count=len(low),
             out_count=sum(1 for c in low if c.quantity <= 0),
             low=await self.to_responses(low),
         )
+
+    async def expiry_events(self, start: date, end: date) -> list[ExpiryEvent]:
+        """Expiry dates inside ``[start, end]`` for the maintenance calendar."""
+        stmt = select(Consumable).where(
+            Consumable.expires_on.is_not(None),
+            Consumable.expires_on >= start,
+            Consumable.expires_on <= end,
+        )
+        today = date.today()
+        rows = (await self._db.execute(stmt.order_by(Consumable.expires_on))).scalars().all()
+        return [
+            ExpiryEvent(
+                consumable_id=r.id, name=r.name, expires_on=r.expires_on,
+                status=expiry_status(r, today), days_to_expiry=(r.expires_on - today).days,
+            )
+            for r in rows
+        ]
 
     async def list_movements(
         self, consumable_id: str, *, skip: int = 0, limit: int = 100
@@ -119,8 +168,11 @@ class ConsumableService:
 
     async def create(self, data: ConsumableCreate) -> Consumable:
         await self._check_location(data.location_id)
-        values = data.model_dump(exclude={"quantity"})
-        consumable = Consumable(**values, quantity=0)
+        values = data.model_dump(exclude={"quantity", "consumes_on_use"})
+        reusable = data.consumes_on_use is False or (
+            data.consumes_on_use is None and data.category == REUSABLE_CATEGORY
+        )
+        consumable = Consumable(**values, quantity=0, consumes_on_use=not reusable)
         self._db.add(consumable)
         await self._db.flush()
         if data.quantity > 0:
@@ -135,7 +187,7 @@ class ConsumableService:
     async def update(self, consumable_id: str, data: ConsumableUpdate) -> Consumable:
         consumable = await self.get(consumable_id)
         changes = data.model_dump(exclude_unset=True)
-        for required in ("name", "category", "unit", "min_stock"):
+        for required in _REQUIRED_FIELDS:
             if required in changes and changes[required] is None:
                 raise ValidationError(f"{required} cannot be null")
         if changes.get("location_id"):
@@ -194,6 +246,8 @@ class ConsumableService:
             maintenance_id=maintenance_id,
         )
         consumable.quantity = after
+        if data.kind == "in" and data.expires_on is not None:
+            consumable.expires_on = data.expires_on
         self._db.add(movement)
         if commit:
             await self._db.commit()
@@ -220,6 +274,11 @@ class ConsumableService:
             unit=row.unit,
             quantity=row.quantity,
             min_stock=row.min_stock,
+            consumes_on_use=row.consumes_on_use,
+            expires_on=row.expires_on,
+            expiry_warn_days=row.expiry_warn_days,
+            expiry_status=expiry_status(row),
+            days_to_expiry=(row.expires_on - date.today()).days if row.expires_on else None,
             location_id=row.location_id,
             location_path=path,
             notes=row.notes,
