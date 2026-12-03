@@ -21,6 +21,8 @@ export function matchesSearch(item: WishlistItem, query: string): boolean {
     origin?.category,
     origin?.subCategory,
     origin?.platform,
+    origin?.region,
+    origin?.language,
   ]
     .map(text)
     .join("\n");

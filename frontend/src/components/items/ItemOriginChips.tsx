@@ -62,7 +62,7 @@ export function ItemOriginChips({ origin, className = "" }: ItemOriginChipsProps
         {chips.map((chip) => (
           <StaggerItem
             key={chip.key}
-            className={`rounded-full border px-2 py-0.5 text-xs ${TONES[chip.tone]}`}
+            className={`rounded-full border px-2 py-0.5 text-sm sm:text-xs ${TONES[chip.tone]}`}
           >
             <span className="sr-only">{chip.srLabel}: </span>
             {chip.text}

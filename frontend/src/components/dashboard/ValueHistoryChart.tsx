@@ -114,7 +114,8 @@ export function ValueHistoryChart({ points, currency }: Props) {
           {t("dashboard.valueChart.paid")}
         </span>
       </figcaption>
-      <table className="sr-only">
+      <div className="sr-only">
+      <table>
         <caption>{t("dashboard.valueChart.title")}</caption>
         <thead>
           <tr>
@@ -133,6 +134,7 @@ export function ValueHistoryChart({ points, currency }: Props) {
           ))}
         </tbody>
       </table>
+      </div>
     </figure>
   );
 }

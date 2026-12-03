@@ -59,7 +59,9 @@
     "maintenance": "Entretien",
     "trash": "Corbeille",
     "locations": "Emplacements",
-    "scan": "Scanner"
+    "scan": "Scanner",
+    "quick": "Accès rapide",
+    "more": "Plus"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -548,6 +550,14 @@
       "pcOnly": "Référence PriceCharting, non observé dans une boutique",
       "pcOnlyAria": "Référence PriceCharting {{price}} ({{condition}}), non observé dans une boutique",
       "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filtres",
+      "showMore": "Afficher {{count}} de plus",
+      "owned": "Je l'ai",
+      "ownedElsewhere": "Je l'ai",
+      "seeking": "Recherché",
+      "offlineNotice": "Hors ligne : dernière wishlist enregistrée affichée. Les prix peuvent être périmés."
     }
   },
   "errors": {
@@ -2770,6 +2780,29 @@
     "subOnly": "La sous-catégorie « {{subs}} » a été assignée à la collection « {{collection}} ».",
     "view": "Voir la collection",
     "dismiss": "Fermer"
+  },
+  "storeCheck": {
+    "title": "Est-ce que je l'ai déjà ?",
+    "placeholder": "Titre, plateforme ou région",
+    "clear": "Effacer la recherche",
+    "scan": "Scanner",
+    "hint": "Saisissez au moins 2 lettres pour vérifier vos collections et votre wishlist.",
+    "loading": "Vérification…",
+    "verdict": {
+      "owned": "Vous l'avez déjà",
+      "wanted": "Vous le cherchez",
+      "none": "Pas dans vos listes",
+      "unknown": "Impossible de vérifier vos collections"
+    },
+    "ownedDetail": "Collection : {{collection}} · État : {{condition}}",
+    "noCollection": "aucune collection",
+    "copies": "{{count}} exemplaires dans vos collections",
+    "alsoWanted": "Il est aussi dans votre wishlist.",
+    "wantedPrice": "Wishlist · prix le plus bas vu {{price}}",
+    "wantedNoPrice": "Wishlist · aucun prix vu pour l'instant",
+    "unknownHint": "Vos collections n'ont pas pu être interrogées (hors ligne ?). Seule la wishlist a été vérifiée, ne vous fiez pas à ce résultat.",
+    "rowOwned": "Vous l'avez : {{title}}",
+    "rowWanted": "Wishlist : {{title}}"
   },
   "itemTabs": {
     "label": "Sections de l'objet",

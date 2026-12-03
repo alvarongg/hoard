@@ -50,7 +50,7 @@ export const CARD_PRICE_BLOCK = "min-h-[3.5rem]";
 export const CARD_FOOTER = "mt-auto flex flex-wrap items-center gap-2 pt-3";
 
 const ACTION_BASE =
-  "inline-flex h-9 items-center justify-center rounded-md px-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2";
+  "inline-flex h-11 items-center justify-center rounded-md px-4 text-base font-medium sm:h-9 sm:px-3 sm:text-sm focus:outline-none focus:ring-2 focus:ring-offset-2";
 /** Same-size action buttons across cards. */
 export const CARD_ACTION = {
   neutral: `${ACTION_BASE} bg-surface-strong text-content hover:bg-surface-strong focus:ring-accent`,

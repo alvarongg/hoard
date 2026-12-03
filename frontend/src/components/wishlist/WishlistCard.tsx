@@ -57,7 +57,7 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
             <h2 id={headingId} className="line-clamp-2 break-words text-lg font-semibold leading-7 text-content">
               <Link
                 to={`/wishlist/${item.id}`}
-                className="rounded hover:underline focus:outline-none focus:ring-2 focus:ring-accent"
+                className="inline-block rounded py-2 hover:underline focus:outline-none focus:ring-2 focus:ring-accent sm:py-0"
               >
                 {item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) })}
               </Link>

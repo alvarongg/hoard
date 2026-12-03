@@ -367,7 +367,8 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
       <p className="sr-only" aria-live="polite">
         {tooltipLines.join(", ")}
       </p>
-      <table className="sr-only">
+      <div className="sr-only">
+      <table>
         <caption>{title}</caption>
         <thead>
           <tr>
@@ -392,6 +393,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
           ))}
         </tbody>
       </table>
+      </div>
     </figure>
   );
 }

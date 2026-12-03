@@ -45,7 +45,7 @@ export function WishlistFilters({
 
   return (
     <div className="rounded-lg border border-border bg-surface p-4">
-      <div className="flex flex-wrap items-end gap-4">
+      <div className="grid grid-cols-1 gap-4 sm:flex sm:flex-wrap sm:items-end">
         {onCollectionChange && (
           <div>
             <label htmlFor="filter-collection" className="block text-sm font-medium text-content">
@@ -55,7 +55,7 @@ export function WishlistFilters({
               id="filter-collection"
               value={collectionId ?? ""}
               onChange={(e) => onCollectionChange(e.target.value || undefined)}
-              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+              className="mt-1 block min-h-11 w-full rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {collections.map((c) => (
@@ -78,7 +78,7 @@ export function WishlistFilters({
               const value = e.target.value;
               onPriorityChange(value ? parseInt(value, 10) : undefined);
             }}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+            className="mt-1 block min-h-11 w-full rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="1">{t("wishlist.priority.critical")}</option>
@@ -100,7 +100,7 @@ export function WishlistFilters({
               const value = e.target.value as Urgency | "";
               onUrgencyChange(value || undefined);
             }}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+            className="mt-1 block min-h-11 w-full rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="critical">{t("wishlist.urgency.critical")}</option>
@@ -121,7 +121,7 @@ export function WishlistFilters({
               const value = e.target.value;
               onIsActiveChange(value === "" ? undefined : value === "true");
             }}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+            className="mt-1 block min-h-11 w-full rounded-md border border-border-strong px-3 py-2 text-base text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="">{t("common.all")}</option>
             <option value="true">{t("wishlist.filters.activeOnly")}</option>
@@ -129,13 +129,13 @@ export function WishlistFilters({
           </SelectControl>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex min-h-11 items-center gap-3">
           <input
             type="checkbox"
             id="filter-acquired"
             checked={includeAcquired}
             onChange={(e) => onIncludeAcquiredChange(e.target.checked)}
-            className="h-4 w-4 rounded border-border-strong text-accent-fg focus:ring-accent"
+            className="h-6 w-6 rounded border-border-strong text-accent-fg sm:h-4 sm:w-4 focus:ring-accent"
           />
           <label htmlFor="filter-acquired" className="text-sm font-medium text-content">
             {t("wishlist.filters.includeAcquired")}
@@ -146,7 +146,7 @@ export function WishlistFilters({
           <button
             type="button"
             onClick={onClear}
-            className="rounded-md border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
+            className="min-h-11 rounded-md border border-border-strong bg-surface px-4 py-2 text-base font-medium sm:text-sm text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
           >
             {t("common.clearFilters")}
           </button>

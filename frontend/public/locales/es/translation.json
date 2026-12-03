@@ -59,7 +59,9 @@
     "maintenance": "Mantenimiento",
     "trash": "Papelera",
     "locations": "Ubicaciones",
-    "scan": "Escanear"
+    "scan": "Escanear",
+    "quick": "Accesos rápidos",
+    "more": "Más"
   },
   "home": {
     "welcome": "Bienvenido a H.O.A.R.D.",
@@ -548,6 +550,14 @@
       "pcOnly": "Referencia PriceCharting, no avistado en ninguna tienda",
       "pcOnlyAria": "Referencia PriceCharting {{price}} ({{condition}}), no avistado en ninguna tienda",
       "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filtros",
+      "showMore": "Mostrar {{count}} más",
+      "owned": "Lo tengo",
+      "ownedElsewhere": "Lo tengo",
+      "seeking": "Buscando",
+      "offlineNotice": "Sin conexión: se muestra la última wishlist guardada. Los precios pueden estar desactualizados."
     }
   },
   "errors": {
@@ -2770,6 +2780,29 @@
     "subOnly": "Se asignó la sub-categoría «{{subs}}» a la colección «{{collection}}».",
     "view": "Ver colección",
     "dismiss": "Cerrar"
+  },
+  "storeCheck": {
+    "title": "¿Ya lo tengo?",
+    "placeholder": "Título, plataforma o región",
+    "clear": "Borrar búsqueda",
+    "scan": "Escanear",
+    "hint": "Escribe al menos 2 letras para revisar tus colecciones y tu wishlist.",
+    "loading": "Comprobando…",
+    "verdict": {
+      "owned": "Ya lo tienes",
+      "wanted": "Lo estás buscando",
+      "none": "No está en tus listas",
+      "unknown": "No se pudieron revisar tus colecciones"
+    },
+    "ownedDetail": "Colección: {{collection}} · Estado: {{condition}}",
+    "noCollection": "sin colección",
+    "copies": "{{count}} copias en tus colecciones",
+    "alsoWanted": "También está en tu wishlist.",
+    "wantedPrice": "Wishlist · menor precio avistado {{price}}",
+    "wantedNoPrice": "Wishlist · aún sin precio avistado",
+    "unknownHint": "No se pudo buscar en tus colecciones (¿sin conexión?). Solo se revisó la wishlist, no te fíes de este resultado.",
+    "rowOwned": "Lo tienes: {{title}}",
+    "rowWanted": "Wishlist: {{title}}"
   },
   "itemTabs": {
     "label": "Secciones del ítem",

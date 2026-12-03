@@ -59,7 +59,7 @@ export function NotificationBell() {
         aria-controls="notification-panel"
         aria-label={t("notifications.bell", { count })}
         onClick={() => setOpen((value) => !value)}
-        className="rounded border border-border px-2 py-1 text-sm text-content hover:bg-surface-muted"
+        className="min-h-11 rounded border border-border px-3 py-1 text-base text-content sm:min-h-0 sm:px-2 sm:text-sm hover:bg-surface-muted"
       >
         <span aria-hidden="true">🔔</span>
         {count > 0 && (
