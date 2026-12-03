@@ -2209,7 +2209,38 @@
     "addRoot": "Novo local",
     "emptyTree": "Ainda não há locais. Crie o primeiro (por exemplo, sua casa).",
     "pickOne": "Escolha um local",
-    "pickOneHint": "Selecione um na árvore para ver o que ele contém."
+    "pickOneHint": "Selecione um na árvore para ver o que ele contém.",
+    "removeFromHere": "Remover da localização",
+    "picker": {
+      "search": "Pesquisar localização",
+      "results_one": "{{count}} localização",
+      "results_other": "{{count}} localizações",
+      "none": "Nenhuma localização corresponde",
+      "parent": "Dentro de",
+      "createAndUse": "Criar e usar",
+      "createNew": "Criar nova localização"
+    },
+    "itemSection": {
+      "title": "Localização",
+      "current": "Guardado em:",
+      "none": "Sem localização atribuída",
+      "change": "Alterar localização",
+      "choose": "Escolher localização",
+      "remove": "Remover localização"
+    },
+    "assign": {
+      "open": "Adicionar itens",
+      "title": "Adicionar itens a {{name}}",
+      "collection": "Coleção",
+      "allCollections": "Todas as coleções",
+      "none": "Não há itens para adicionar",
+      "willMove": "Será movido de: {{path}}",
+      "unassignedBadge": "Sem localização",
+      "moveWarning_one": "{{count}} item já tem outra localização e será movido.",
+      "moveWarning_other": "{{count}} itens já têm outra localização e serão movidos.",
+      "submit_one": "Adicionar {{count}} item",
+      "submit_other": "Adicionar {{count}} itens"
+    }
   },
   "labels": {
     "title": "Etiquetas QR",

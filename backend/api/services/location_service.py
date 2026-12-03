@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from sqlalchemy import func, select, update
+from sqlalchemy import func, or_, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -20,6 +20,7 @@ from api.schemas.location import (
 from core.exceptions import NotFoundError, ValidationError
 
 PATH_SEPARATOR = " > "
+ASSIGNABLE_LIMIT = 200
 
 
 class LocationTree:
@@ -173,7 +174,10 @@ class LocationService:
         stmt = (
             select(CollectionItem)
             .where(CollectionItem.location_id.in_(location_ids))
-            .options(selectinload(CollectionItem.catalog_item))
+            .options(
+                selectinload(CollectionItem.catalog_item),
+                selectinload(CollectionItem.collection),
+            )
         )
         rows = (await self._db.execute(stmt)).scalars().all()
         return sorted((self.to_item_row(r, tree) for r in rows), key=lambda i: i.title.lower())
@@ -184,7 +188,10 @@ class LocationService:
             select(CollectionItem)
             .join(CatalogItem, CatalogItem.id == CollectionItem.catalog_item_id)
             .where(CollectionItem.location_id.is_(None))
-            .options(selectinload(CollectionItem.catalog_item))
+            .options(
+                selectinload(CollectionItem.catalog_item),
+                selectinload(CollectionItem.collection),
+            )
             .order_by(CatalogItem.title)
             .limit(limit)
         )
@@ -198,12 +205,55 @@ class LocationService:
         rows = (await self._db.execute(stmt)).scalars().all()
         return [self.to_item_row(r, tree) for r in rows]
 
+    async def assignable_items(
+        self,
+        q: str | None = None,
+        collection_id: str | None = None,
+        exclude_location_id: str | None = None,
+        limit: int = ASSIGNABLE_LIMIT,
+    ) -> list[LocationItem]:
+        """Collection items that can be put in a location, with their current one.
+
+        Filters by collection and title text; items already stored directly in
+        ``exclude_location_id`` are left out. One query plus the in-memory tree.
+        """
+        stmt = (
+            select(CollectionItem)
+            .join(CatalogItem, CatalogItem.id == CollectionItem.catalog_item_id)
+            .options(
+                selectinload(CollectionItem.catalog_item),
+                selectinload(CollectionItem.collection),
+            )
+            .order_by(func.lower(func.coalesce(CollectionItem.title_override, CatalogItem.title)))
+            .limit(limit)
+        )
+        if collection_id:
+            stmt = stmt.where(CollectionItem.collection_id == collection_id)
+        if exclude_location_id:
+            stmt = stmt.where(
+                or_(
+                    CollectionItem.location_id.is_(None),
+                    CollectionItem.location_id != exclude_location_id,
+                )
+            )
+        if q:
+            stmt = stmt.where(
+                func.lower(func.coalesce(CollectionItem.title_override, CatalogItem.title)).like(
+                    f"%{q.lower()}%"
+                )
+            )
+        tree = await self.tree()
+        rows = (await self._db.execute(stmt)).scalars().all()
+        return [self.to_item_row(r, tree) for r in rows]
+
     @staticmethod
     def to_item_row(item: CollectionItem, tree: LocationTree) -> LocationItem:
         catalog_item: CatalogItem | None = item.catalog_item
+        collection = item.collection
         title = item.title_override or (catalog_item.title if catalog_item else "")
         return LocationItem(
             id=item.id, title=title, collection_id=item.collection_id,
+            collection_name=collection.name if collection else None,
             condition=item.condition, location_id=item.location_id,
             location_path=tree.path(item.location_id),
         )

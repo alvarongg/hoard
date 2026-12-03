@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { locationsApi } from "../services/locationsApi";
+import { locationsApi, type AssignableParams } from "../services/locationsApi";
 import type {
   LocationDetail,
   LocationInput,
@@ -37,6 +37,14 @@ export function useUnassignedItems(q: string, enabled: boolean) {
   });
 }
 
+export function useAssignableItems(params: AssignableParams, enabled: boolean) {
+  return useQuery<LocationItem[], Error>({
+    queryKey: [...KEY, "assignable", params],
+    queryFn: () => locationsApi.assignable(params),
+    enabled,
+  });
+}
+
 export function useLocationMutations() {
   const queryClient = useQueryClient();
   const refresh = () => queryClient.invalidateQueries({ queryKey: KEY });
@@ -63,7 +71,10 @@ export function useLocationMutations() {
     { itemIds: string[]; locationId: string | null }
   >({
     mutationFn: ({ itemIds, locationId }) => locationsApi.moveItems(itemIds, locationId),
-    onSuccess: refresh,
+    onSuccess: () => {
+      refresh();
+      queryClient.invalidateQueries({ queryKey: ["items"] });
+    },
   });
 
   return { create, update, remove, moveItems };

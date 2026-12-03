@@ -2209,7 +2209,38 @@
     "addRoot": "Neuer Standort",
     "emptyTree": "Noch keine Standorte. Lege den ersten an (z. B. dein Haus).",
     "pickOne": "Wähle einen Standort",
-    "pickOneHint": "Wähle einen Standort im Baum, um den Inhalt zu sehen."
+    "pickOneHint": "Wähle einen Standort im Baum, um den Inhalt zu sehen.",
+    "removeFromHere": "Aus Standort entfernen",
+    "picker": {
+      "search": "Standort suchen",
+      "results_one": "{{count}} Standort",
+      "results_other": "{{count}} Standorte",
+      "none": "Kein Standort gefunden",
+      "parent": "Innerhalb von",
+      "createAndUse": "Erstellen und verwenden",
+      "createNew": "Neuen Standort erstellen"
+    },
+    "itemSection": {
+      "title": "Standort",
+      "current": "Gelagert in:",
+      "none": "Kein Standort zugewiesen",
+      "change": "Standort ändern",
+      "choose": "Standort wählen",
+      "remove": "Standort entfernen"
+    },
+    "assign": {
+      "open": "Artikel hinzufügen",
+      "title": "Artikel zu {{name}} hinzufügen",
+      "collection": "Sammlung",
+      "allCollections": "Alle Sammlungen",
+      "none": "Keine Artikel zum Hinzufügen",
+      "willMove": "Wird verschoben von: {{path}}",
+      "unassignedBadge": "Kein Standort",
+      "moveWarning_one": "{{count}} Artikel hat bereits einen anderen Standort und wird verschoben.",
+      "moveWarning_other": "{{count}} Artikel haben bereits einen anderen Standort und werden verschoben.",
+      "submit_one": "{{count}} Artikel hinzufügen",
+      "submit_other": "{{count}} Artikel hinzufügen"
+    }
   },
   "labels": {
     "title": "QR-Etiketten",

@@ -12,6 +12,12 @@ import type {
   ResolvedTarget,
 } from "../types/location";
 
+export interface AssignableParams {
+  q?: string;
+  collectionId?: string;
+  excludeLocationId?: string;
+}
+
 const json = (method: string, body: unknown): RequestInit => ({
   method,
   body: JSON.stringify(toSnakeCase(body)),
@@ -28,6 +34,14 @@ export const locationsApi = {
     fetchApi<LocationItem[]>(
       `/locations/unassigned/items${q ? `?q=${encodeURIComponent(q)}` : ""}`,
     ),
+  assignable: (params: AssignableParams) => {
+    const query = new URLSearchParams();
+    if (params.q) query.set("q", params.q);
+    if (params.collectionId) query.set("collection_id", params.collectionId);
+    if (params.excludeLocationId) query.set("exclude_location_id", params.excludeLocationId);
+    const qs = query.toString();
+    return fetchApi<LocationItem[]>(`/locations/assignable/items${qs ? `?${qs}` : ""}`);
+  },
   create: (data: LocationInput) => fetchApi<LocationNode>("/locations", json("POST", data)),
   update: (id: string, data: Partial<LocationInput>) =>
     fetchApi<LocationNode>(`/locations/${id}`, json("PUT", data)),

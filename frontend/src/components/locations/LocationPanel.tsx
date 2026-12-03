@@ -7,13 +7,14 @@ import { ErrorMessage } from "../ui/ErrorMessage";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { LocationForm } from "./LocationForm";
 import { LocationItemsTable } from "./LocationItemsTable";
+import { AssignItemsPanel } from "./AssignItemsPanel";
 import { MoveItemsBar } from "./MoveItemsBar";
 import { useLocationDetail, useLocationItems, useLocationMutations } from "../../hooks/useLocations";
 import { useAuditCreate } from "../../hooks/useInventoryAudit";
 import { flattenLocations } from "../../lib/locationTree";
 import type { LocationNode } from "../../types/location";
 
-type Mode = "view" | "edit" | "addChild";
+type Mode = "view" | "edit" | "addChild" | "assign";
 
 interface LocationPanelProps {
   locationId: string;
@@ -70,6 +71,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           {loc.kind && <span className="ml-2 text-sm font-normal text-content-muted">({loc.kind})</span>}
         </h2>
         <div className="flex flex-wrap gap-2">
+          <Button variant="secondary" onClick={() => setMode("assign")}>{t("locations.assign.open")}</Button>
           <Button variant="secondary" onClick={() => setMode("addChild")}>{t("locations.addChild")}</Button>
           <Button variant="secondary" onClick={() => setMode("edit")}>{t("common.edit")}</Button>
           <Button variant="secondary" onClick={() => labelsFor("l", [loc.id])}>{t("labels.printLocation")}</Button>
@@ -117,6 +119,9 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           }
         />
       )}
+      {mode === "assign" && (
+        <AssignItemsPanel locationId={loc.id} locationName={loc.name} onDone={() => setMode("view")} />
+      )}
       {(update.isError || create.isError || remove.isError) && (
         <ErrorMessage message={t("common.error")} />
       )}
@@ -141,6 +146,19 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
               moveItems.mutate({ itemIds: [...selected], locationId: target }, { onSuccess: () => setSelected(new Set()) })
             }
           />
+          <div>
+            <Button
+              type="button"
+              variant="secondary"
+              disabled={selected.size === 0}
+              isLoading={moveItems.isPending}
+              onClick={() =>
+                moveItems.mutate({ itemIds: [...selected], locationId: null }, { onSuccess: () => setSelected(new Set()) })
+              }
+            >
+              {t("locations.removeFromHere")}
+            </Button>
+          </div>
           <LocationItemsTable
             items={rows}
             selected={selected}
