@@ -40,7 +40,7 @@ import { HORIZONTAL_CARD_GRID, HORIZONTAL_CARD_OWNED, HORIZONTAL_CARD_WISHLIST }
 
 describe("horizontal cards", () => {
   it("own and wishlist cards share size and padding classes", () => {
-    const shared = ["h-full", "gap-3", "p-3", "rounded-lg", "flex"];
+    const shared = ["h-full", "min-h-[13rem]", "gap-3", "p-3", "rounded-lg", "flex"];
     for (const token of shared) {
       expect(HORIZONTAL_CARD_OWNED.split(" ")).toContain(token);
       expect(HORIZONTAL_CARD_WISHLIST.split(" ")).toContain(token);
