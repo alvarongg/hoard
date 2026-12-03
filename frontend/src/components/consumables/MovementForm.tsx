@@ -1,0 +1,59 @@
+import { useState, type FormEvent } from "react";
+import { useTranslation } from "react-i18next";
+import { toIsoDate } from "../../lib/dates";
+import { Button } from "../ui/Button";
+import { Input } from "../ui/Input";
+import { Select } from "../ui/Select";
+import type { Consumable, MovementInput, MovementKind } from "../../types/consumable";
+
+interface MovementFormProps {
+  consumable: Consumable;
+  isLoading: boolean;
+  serverError?: string;
+  onSubmit: (data: MovementInput) => void;
+  onCancel: () => void;
+}
+
+const KINDS: MovementKind[] = ["in", "out", "adjust"];
+
+/** Entry / exit / adjustment. For an adjustment the quantity is the new stock level. */
+export function MovementForm({ consumable, isLoading, serverError, onSubmit, onCancel }: MovementFormProps) {
+  const { t } = useTranslation();
+  const [kind, setKind] = useState<MovementKind>("in");
+  const [quantity, setQuantity] = useState("");
+  const [reason, setReason] = useState("");
+  const [date, setDate] = useState(toIsoDate(new Date()));
+  const options = KINDS.map((value) => ({ value, label: t(`consumables.kinds.${value}`) }));
+  const invalid = quantity === "" || Number(quantity) < 0 || (kind !== "adjust" && Number(quantity) <= 0);
+
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    if (invalid) return;
+    onSubmit({ kind, quantity: Number(quantity), reason: reason.trim() || null, occurredOn: date });
+  };
+
+  return (
+    <form onSubmit={submit} className="flex flex-col gap-3">
+      <p className="text-sm text-gray-600">
+        {t("consumables.currentStock", { quantity: consumable.quantity, unit: consumable.unit })}
+      </p>
+      <Select label={t("consumables.kind")} options={options} value={kind} onChange={(e) => setKind(e.target.value as MovementKind)} />
+      <Input
+        label={kind === "adjust" ? t("consumables.newLevel") : t("consumables.quantity")}
+        type="number"
+        min="0"
+        step="any"
+        value={quantity}
+        onChange={(e) => setQuantity(e.target.value)}
+        required
+      />
+      <Input label={t("consumables.reason")} value={reason} onChange={(e) => setReason(e.target.value)} maxLength={300} />
+      <Input label={t("consumables.date")} type="date" value={date} onChange={(e) => setDate(e.target.value)} required />
+      {serverError && <p role="alert" className="text-sm text-red-600">{serverError}</p>}
+      <div className="flex gap-2">
+        <Button type="submit" isLoading={isLoading} disabled={invalid}>{t("consumables.register")}</Button>
+        <Button type="button" variant="secondary" onClick={onCancel}>{t("common.cancel")}</Button>
+      </div>
+    </form>
+  );
+}

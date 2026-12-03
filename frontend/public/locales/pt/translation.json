@@ -48,7 +48,7 @@
     "wishlist": "Lista de desejos",
     "search": "Pesquisar",
     "stats": "Estatísticas",
-    "accessories": "Acessórios",
+    "accessories": "Estoque",
     "export": "Exportar",
     "import": "Importar",
     "backups": "Backups",
@@ -765,6 +765,84 @@
     "unassign": "Remover",
     "quantityUsed": "Quantidade usada",
     "empty": "Sem acessórios"
+  },
+  "consumables": {
+    "title": "Estoque",
+    "sections": "Seções do estoque",
+    "tabs": {
+      "consumables": "Consumíveis",
+      "protection": "Proteção (capas, estojos)"
+    },
+    "add": "Adicionar consumível",
+    "edit": "Editar consumível",
+    "name": "Nome",
+    "category": "Categoria",
+    "categories": {
+      "batteries": "Pilhas",
+      "rechargeable": "Baterias recarregáveis",
+      "cleaning": "Limpeza",
+      "tools": "Ferramentas",
+      "cloths": "Panos",
+      "other": "Outros"
+    },
+    "allCategories": "Todas as categorias",
+    "unit": "Unidade",
+    "initialQuantity": "Quantidade inicial",
+    "quantity": "Quantidade",
+    "minStock": "Estoque mínimo",
+    "location": "Localização",
+    "noLocation": "Sem localização",
+    "notes": "Notas",
+    "photo": "Foto",
+    "removePhoto": "Remover foto",
+    "search": "Buscar",
+    "lowOnly": "Apenas estoque baixo",
+    "view": "Vista",
+    "views": {
+      "cards": "Cartões",
+      "list": "Lista"
+    },
+    "status": {
+      "out": "Sem estoque",
+      "low": "Estoque baixo",
+      "ok": "Em estoque"
+    },
+    "move": "Movimentar estoque",
+    "moveFor": "Registrar movimento de {{name}}",
+    "history": "Histórico",
+    "historyFor": "Histórico de estoque de {{name}}",
+    "editFor": "Editar {{name}}",
+    "deleteFor": "Excluir {{name}}",
+    "moveTitle": "Movimento de estoque: {{name}}",
+    "historyTitle": "Histórico: {{name}}",
+    "deleteTitle": "Excluir {{name}}?",
+    "deleteHint": "Ele some do estoque. As manutenções que o usam mantêm o nome.",
+    "kind": "Tipo",
+    "kinds": {
+      "in": "Entrada",
+      "out": "Saída",
+      "adjust": "Ajuste"
+    },
+    "newLevel": "Novo nível de estoque",
+    "reason": "Motivo",
+    "date": "Data",
+    "register": "Registrar",
+    "currentStock": "Estoque atual: {{quantity}} {{unit}}",
+    "change": "Variação",
+    "balance": "Saldo",
+    "noMovements": "Ainda não há movimentos.",
+    "fromMaintenance": "manutenção",
+    "summaryTitle": "Resumo do estoque",
+    "totalCount": "Consumíveis",
+    "lowCount": "Estoque baixo",
+    "outCount": "Sem estoque",
+    "lowListTitle": "Acabando",
+    "empty": "Nenhum consumível aqui.",
+    "listLabel": "Consumíveis",
+    "errors": {
+      "nameRequired": "O nome é obrigatório",
+      "negative": "As quantidades não podem ser negativas"
+    }
   },
   "export": {
     "title": "Exportar",
@@ -2013,7 +2091,9 @@
       "maintenance_overdue": "{{title}}: {{detail}} está atrasado {{days}} dias",
       "maintenance_due_soon": "{{title}}: {{detail}} vence em {{days}} dias",
       "stock_last_one": "{{title}}: última unidade disponível em {{detail}}",
-      "stock_back": "{{title}} voltou a ter estoque em {{detail}}"
+      "stock_back": "{{title}} voltou a ter estoque em {{detail}}",
+      "consumable_low": "{{title}}: estoque baixo ({{detail}})",
+      "consumable_out": "{{title}}: sem estoque ({{detail}})"
     }
   },
   "loans": {
@@ -2070,7 +2150,25 @@
     "done": "Feita",
     "markDone": "Marcar feita",
     "markDoneFor": "Marcar manutenção de {{title}} como feita",
-    "history": "Histórico de manutenção"
+    "history": "Histórico de manutenção",
+    "materials": {
+      "title": "Materiais",
+      "none": "Nenhum material necessário.",
+      "consumable": "Consumível",
+      "quantity": "Quantidade necessária",
+      "shortage": "Só há {{available}} {{unit}} em estoque",
+      "remove": "Remover material {{name}}",
+      "add": "Adicionar material",
+      "deleted": "excluído",
+      "short": "falta (estoque {{available}})",
+      "deductTitle": "Usar os materiais?",
+      "deductQuestion": "Descontar estes materiais do estoque?",
+      "deductYes": "Marcar como feito e descontar",
+      "deductNo": "Marcar como feito sem descontar",
+      "deducted": "estoque descontado",
+      "count": "{{count}} materiais",
+      "countShort": "{{count}} materiais, falta estoque"
+    }
   },
   "tags": {
     "title": "Etiquetas",

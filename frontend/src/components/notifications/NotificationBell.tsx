@@ -12,6 +12,7 @@ const SEVERITY_DOT: Record<NotificationItem["severity"], string> = {
 };
 
 function itemLink(n: NotificationItem): string {
+  if (n.kind.startsWith("consumable_")) return "/accessories";
   if (n.kind.startsWith("stock_") && n.wishlistItemId) return `/wishlist/${n.wishlistItemId}`;
   if (n.collectionId && n.collectionItemId)
     return `/collections/${n.collectionId}/items/${n.collectionItemId}`;

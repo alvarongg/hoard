@@ -18,7 +18,7 @@ export function AccessoryCard({
   const { t } = useTranslation();
 
   return (
-    <Card title={accessory.name}>
+    <Card title={accessory.name} className="h-full">
       <div className="mb-2">
         <StockBadge
           quantityAvailable={accessory.quantityAvailable}

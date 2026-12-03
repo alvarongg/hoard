@@ -1,101 +1,62 @@
-import { useState } from "react";
-import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
+import { useRef, useState, type KeyboardEvent } from "react";
 import { useTranslation } from "react-i18next";
-import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { EmptyState } from "../components/ui/EmptyState";
-import { Button } from "../components/ui/Button";
-import { Modal } from "../components/ui/Modal";
-import { AccessoryCard } from "../components/accessories/AccessoryCard";
-import { AccessoryForm } from "../components/accessories/AccessoryForm";
-import { LowStockList } from "../components/accessories/LowStockList";
-import { useAccessories, useLowStock } from "../hooks/useAccessories";
-import type { Accessory } from "../types/accessory";
+import { FadeIn } from "../components/motion";
+import { ProtectionTab } from "../components/accessories/ProtectionTab";
+import { ConsumablesTab } from "../components/consumables/ConsumablesTab";
 
+type TabId = "consumables" | "protection";
+const TABS: TabId[] = ["consumables", "protection"];
+
+/**
+ * Stock control. The default tab is the consumables stock (batteries, cleaning liquids,
+ * tools...); the earlier "accessories" (protection cases and sleeves assigned to items)
+ * stay available in the second tab with all their data.
+ */
 export function AccessoriesPage() {
   const { t } = useTranslation();
-  const { data, isLoading, error, refetch, create, update, remove } =
-    useAccessories();
-  const lowStock = useLowStock();
-  const [showForm, setShowForm] = useState(false);
-  const [editing, setEditing] = useState<Accessory | null>(null);
+  const [tab, setTab] = useState<TabId>("consumables");
+  const tabRefs = useRef<Record<TabId, HTMLButtonElement | null>>({ consumables: null, protection: null });
 
-  const closeForm = () => {
-    setShowForm(false);
-    setEditing(null);
+  const onKeyDown = (event: KeyboardEvent, index: number) => {
+    const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
+    if (step === 0) return;
+    event.preventDefault();
+    const next = TABS[(index + step + TABS.length) % TABS.length] as TabId;
+    setTab(next);
+    tabRefs.current[next]?.focus();
   };
 
   return (
-    <main>
-      <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
-          {t("accessories.title")}
-        </h1>
-        <Button onClick={() => setShowForm(true)}>{t("accessories.add")}</Button>
+    <main className="w-full">
+      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{t("consumables.title")}</h1>
+      <div role="tablist" aria-label={t("consumables.sections")} className="mt-4 flex gap-2 border-b border-gray-200">
+        {TABS.map((id, index) => (
+          <button
+            key={id}
+            ref={(el) => {
+              tabRefs.current[id] = el;
+            }}
+            role="tab"
+            id={`stock-tab-${id}`}
+            type="button"
+            aria-selected={tab === id}
+            aria-controls={`stock-panel-${id}`}
+            tabIndex={tab === id ? 0 : -1}
+            onClick={() => setTab(id)}
+            onKeyDown={(event) => onKeyDown(event, index)}
+            className={`-mb-px border-b-2 px-4 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 ${
+              tab === id ? "border-blue-600 text-blue-700" : "border-transparent text-gray-600 hover:text-gray-900"
+            }`}
+          >
+            {t(`consumables.tabs.${id}`)}
+          </button>
+        ))}
       </div>
-
-      {lowStock.data && lowStock.data.length > 0 && (
-        <div className="mt-4 rounded-lg border border-yellow-200 bg-yellow-50 p-4 dark:border-yellow-900 dark:bg-yellow-950">
-          <LowStockList entries={lowStock.data} />
+      <FadeIn key={tab}>
+        <div role="tabpanel" id={`stock-panel-${tab}`} aria-labelledby={`stock-tab-${tab}`} className="mt-6">
+          {tab === "consumables" ? <ConsumablesTab /> : <ProtectionTab />}
         </div>
-      )}
-
-      <section aria-label={t("accessories.title")} className="mt-6">
-        {isLoading && <CardGridSkeleton />}
-        {error && (
-          <ErrorMessage
-            message={t("errors.loadFailed")}
-            onRetry={() => refetch()}
-          />
-        )}
-        {!isLoading && !error && (data?.length ?? 0) === 0 && (
-          <EmptyState title={t("accessories.empty")} />
-        )}
-        {!isLoading && !error && (data?.length ?? 0) > 0 && (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <CardGrid count={data?.length ?? 0}>
-              {data?.map((acc, index) => (
-                <CardItem
-                  key={acc.id}
-                  index={index}
-                  count={data.length}
-                  lift={false}
-                >
-                  <AccessoryCard
-                    accessory={acc}
-                    onEdit={(a) => {
-                      setEditing(a);
-                      setShowForm(true);
-                    }}
-                    onDelete={(id) => remove.mutate(id)}
-                  />
-                </CardItem>
-              ))}
-            </CardGrid>
-          </div>
-        )}
-      </section>
-
-      <Modal
-        isOpen={showForm}
-        onClose={closeForm}
-        title={editing ? t("accessories.title") : t("accessories.add")}
-      >
-        <AccessoryForm
-          initialData={editing}
-          isLoading={create.isPending || update.isPending}
-          onCancel={closeForm}
-          onSubmit={(payload) => {
-            if (editing) {
-              update.mutate(
-                { id: editing.id, data: payload },
-                { onSuccess: closeForm },
-              );
-            } else {
-              create.mutate(payload, { onSuccess: closeForm });
-            }
-          }}
-        />
-      </Modal>
+      </FadeIn>
     </main>
   );
 }

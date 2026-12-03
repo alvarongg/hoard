@@ -1,10 +1,11 @@
 import { fetchApi } from "./api";
 import type { MaintenanceSchedule } from "../types/collectorWorkflow";
-import type { MaintenanceEntry, MaintenanceRange } from "../types/maintenance";
+import type { MaintenanceEntry, MaintenanceRange, StockDeduction } from "../types/maintenance";
 
 export interface MaintenanceCompleteResult {
   completed: MaintenanceSchedule;
   next: MaintenanceSchedule | null;
+  deduction: StockDeduction | null;
 }
 
 export const maintenanceApi = {
@@ -15,9 +16,9 @@ export const maintenanceApi = {
     return fetchApi<MaintenanceEntry[]>(`/maintenance?${params.toString()}`);
   },
 
-  complete: (scheduleId: string): Promise<MaintenanceCompleteResult> =>
+  complete: (scheduleId: string, deductStock = false): Promise<MaintenanceCompleteResult> =>
     fetchApi<MaintenanceCompleteResult>(`/maintenance/${scheduleId}/complete`, {
       method: "POST",
-      body: JSON.stringify({}),
+      body: JSON.stringify(deductStock ? { deduct_stock: true } : {}),
     }),
 };

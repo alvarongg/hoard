@@ -17,6 +17,11 @@ function entryTone(entry: MaintenanceEntry): string {
   return entry.isOverdue ? "bg-red-100 text-red-900" : "bg-blue-100 text-blue-900";
 }
 
+function entryTitle(entry: MaintenanceEntry): string {
+  const materials = (entry.materials ?? []).map((m) => `${m.name} × ${m.quantity} ${m.unit}`);
+  return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...materials].join("\n");
+}
+
 function entryLink(entry: MaintenanceEntry): string {
   return entry.collectionId
     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
@@ -68,10 +73,21 @@ export function MaintenanceCalendar({ year, month, entries }: MaintenanceCalenda
                       <Link
                         to={entryLink(entry)}
                         className={`block truncate rounded px-1 text-xs ${entryTone(entry)}`}
-                        title={`${entry.itemTitle} · ${entry.maintenanceType}`}
+                        title={entryTitle(entry)}
                       >
                         {entry.isOverdue && !entry.isDone ? `${t("maintenance.overdue")}: ` : ""}
                         {entry.itemTitle} · {entry.maintenanceType}
+                        {(entry.materials?.length ?? 0) > 0 && (
+                          <span>
+                            {" "}
+                            <span aria-hidden="true">{entry.hasShortage ? "⚠" : "▣"}{entry.materials.length}</span>
+                            <span className="sr-only">
+                              {t(entry.hasShortage ? "maintenance.materials.countShort" : "maintenance.materials.count", {
+                                count: entry.materials.length,
+                              })}
+                            </span>
+                          </span>
+                        )}
                       </Link>
                     </li>
                   ))}
