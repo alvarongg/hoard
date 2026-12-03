@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { Sighting, SightingCreate, SightingUpdate } from "../../types/wishlist";
 import { Input } from "../ui/Input";
+import { SelectControl } from "../ui/Select";
 
 interface SightingFormProps {
   sighting?: Sighting | null;
@@ -100,19 +101,19 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
         />
 
         <div>
-          <label htmlFor="currency" className="block text-sm font-medium text-gray-700">
+          <label htmlFor="currency" className="block text-sm font-medium text-content">
             {t("wishlist.sightings.form.currency")}
           </label>
-          <select
+          <SelectControl
             id="currency"
             value={formData.currency}
             onChange={(e) => handleChange("currency", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           >
             <option value="USD">USD</option>
             <option value="EUR">EUR</option>
             <option value="GBP">GBP</option>
-          </select>
+          </SelectControl>
         </div>
       </div>
 
@@ -139,37 +140,37 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
       />
 
       <div>
-        <label htmlFor="isAvailable" className="block text-sm font-medium text-gray-700">
+        <label htmlFor="isAvailable" className="block text-sm font-medium text-content">
           {t("wishlist.sightings.form.availability")}
         </label>
-        <select
+        <SelectControl
           id="isAvailable"
           value={formData.isAvailable}
           onChange={(e) => handleChange("isAvailable", e.target.value)}
-          className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+          className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
         >
           <option value="true">{t("wishlist.sightings.available")}</option>
           <option value="false">{t("wishlist.sightings.unavailable")}</option>
-        </select>
+        </SelectControl>
       </div>
 
-      <div className="border-t border-gray-200 pt-4">
-        <h4 className="text-sm font-medium text-gray-700">{t("wishlist.sightings.form.contactSection")}</h4>
+      <div className="border-t border-border pt-4">
+        <h4 className="text-sm font-medium text-content">{t("wishlist.sightings.form.contactSection")}</h4>
 
         <div className="mt-3 space-y-4">
           <div>
-            <label htmlFor="contacted" className="block text-sm font-medium text-gray-700">
+            <label htmlFor="contacted" className="block text-sm font-medium text-content">
               {t("wishlist.sightings.form.contacted")}
             </label>
-            <select
+            <SelectControl
               id="contacted"
               value={formData.contacted}
               onChange={(e) => handleChange("contacted", e.target.value)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="false">{t("common.no")}</option>
               <option value="true">{t("common.yes")}</option>
-            </select>
+            </SelectControl>
           </div>
 
           {formData.contacted === "true" && (
@@ -182,7 +183,7 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
               />
 
               <div>
-                <label htmlFor="responseNotes" className="block text-sm font-medium text-gray-700">
+                <label htmlFor="responseNotes" className="block text-sm font-medium text-content">
                   {t("wishlist.sightings.form.responseNotes")}
                 </label>
                 <textarea
@@ -190,7 +191,7 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
                   value={formData.responseNotes}
                   onChange={(e) => handleChange("responseNotes", e.target.value)}
                   rows={2}
-                  className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                  className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
                 />
               </div>
             </>
@@ -198,30 +199,30 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
         </div>
       </div>
 
-      <div className="border-t border-gray-200 pt-4">
-        <h4 className="text-sm font-medium text-gray-700">{t("wishlist.sightings.form.decisionSection")}</h4>
+      <div className="border-t border-border pt-4">
+        <h4 className="text-sm font-medium text-content">{t("wishlist.sightings.form.decisionSection")}</h4>
 
         <div className="mt-3 space-y-4">
           <div>
-            <label htmlFor="decision" className="block text-sm font-medium text-gray-700">
+            <label htmlFor="decision" className="block text-sm font-medium text-content">
               {t("wishlist.sightings.form.decision")}
             </label>
-            <select
+            <SelectControl
               id="decision"
               value={formData.decision}
               onChange={(e) => handleChange("decision", e.target.value)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("wishlist.sightings.form.noDecision")}</option>
               <option value="buy">{t("wishlist.sightings.decision.buy")}</option>
               <option value="pass">{t("wishlist.sightings.decision.pass")}</option>
               <option value="wait">{t("wishlist.sightings.decision.wait")}</option>
               <option value="negotiate">{t("wishlist.sightings.decision.negotiate")}</option>
-            </select>
+            </SelectControl>
           </div>
 
           <div>
-            <label htmlFor="decisionNotes" className="block text-sm font-medium text-gray-700">
+            <label htmlFor="decisionNotes" className="block text-sm font-medium text-content">
               {t("wishlist.sightings.form.decisionNotes")}
             </label>
             <textarea
@@ -229,7 +230,7 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
               value={formData.decisionNotes}
               onChange={(e) => handleChange("decisionNotes", e.target.value)}
               rows={2}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-gray-900 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             />
           </div>
         </div>
@@ -239,14 +240,14 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
         <button
           type="button"
           onClick={onCancel}
-          className="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="rounded-md border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
         >
           {t("common.cancel")}
         </button>
         <button
           type="submit"
           disabled={isLoading}
-          className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
+          className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent disabled:opacity-50"
         >
           {isLoading ? t("common.saving") : (isEditing ? t("common.save") : t("common.create"))}
         </button>

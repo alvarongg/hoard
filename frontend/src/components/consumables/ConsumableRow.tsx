@@ -20,18 +20,18 @@ export function ConsumableRow({ consumable, onMove, onHistory, onEdit, onDelete 
     <div className="grid min-h-[4rem] grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)_auto_auto] items-center gap-4 px-3 py-2 text-sm">
       <div className="flex min-w-0 items-center gap-3">
         <ConsumablePhoto consumable={consumable} className="h-10 w-10" />
-        <span className="truncate font-medium text-gray-900" title={consumable.name}>
+        <span className="truncate font-medium text-content" title={consumable.name}>
           {consumable.name}
         </span>
       </div>
       <CategoryBadge category={consumable.category} />
       <span>
         <strong>{format(consumable.quantity)}</strong> {consumable.unit}
-        <span className="block text-xs text-gray-500">
+        <span className="block text-xs text-content-muted">
           {t("consumables.minStock")}: {format(consumable.minStock)}
         </span>
       </span>
-      <span className="truncate text-gray-600" title={consumable.locationPath ?? undefined}>
+      <span className="truncate text-content-muted" title={consumable.locationPath ?? undefined}>
         {consumable.locationPath ?? t("consumables.noLocation")}
       </span>
       <div className="flex flex-col items-start gap-1">

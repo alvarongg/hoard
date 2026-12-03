@@ -2,6 +2,7 @@ import { useId, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import type { LocationOption } from "../../lib/locationTree";
+import { SelectControl } from "../ui/Select";
 
 export const PICKER_MAX_VISIBLE = 50;
 
@@ -91,7 +92,7 @@ export function LocationPicker({
           </label>
           <label className="flex flex-col gap-1 text-sm">
             {t("locations.picker.parent")}
-            <select
+            <SelectControl
               value={parentId}
               onChange={(e) => setParentId(e.target.value)}
               className="rounded border border-border bg-surface px-2 py-1"
@@ -102,7 +103,7 @@ export function LocationPicker({
                   {o.label}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </label>
           <Button type="submit" isLoading={isCreating} disabled={!name.trim()}>
             {t("locations.picker.createAndUse")}

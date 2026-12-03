@@ -55,7 +55,7 @@ export function RoiSection() {
   return (
     <section aria-label={t("roi.title")} className="mt-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h2 className="text-lg font-semibold text-gray-900 dark:text-white">{t("roi.title")}</h2>
+        <h2 className="text-lg font-semibold text-content">{t("roi.title")}</h2>
         <div className="flex items-end gap-3">
           <Select
             label={t("roi.currency")}
@@ -72,11 +72,11 @@ export function RoiSection() {
       {report.isError && (
         <ErrorMessage message={t("errors.loadFailed")} onRetry={() => report.refetch()} />
       )}
-      {csv.isError && <p role="alert" className="mt-2 text-sm text-red-600">{t("roi.exportFailed")}</p>}
+      {csv.isError && <p role="alert" className="mt-2 text-sm text-danger-fg">{t("roi.exportFailed")}</p>}
       {data && (
         <>
           {data.incompleteItems > 0 && (
-            <p role="status" className="mt-2 text-sm text-amber-700">
+            <p role="status" className="mt-2 text-sm text-warning-fg">
               {t("roi.incomplete", { count: data.incompleteItems })}
             </p>
           )}

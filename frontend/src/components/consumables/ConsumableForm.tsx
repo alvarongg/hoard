@@ -102,7 +102,7 @@ export function ConsumableForm({ initialData, categories, isLoading, onSubmit, o
         />
         <span>
           <span className="font-medium">{t("consumables.reusable")}</span>
-          <span className="block text-gray-600">{t("consumables.reusableHint")}</span>
+          <span className="block text-content-muted">{t("consumables.reusableHint")}</span>
         </span>
       </label>
       <div className="grid gap-3 sm:grid-cols-2">

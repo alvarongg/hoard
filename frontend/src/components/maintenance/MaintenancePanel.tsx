@@ -52,7 +52,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
   const done = schedules.filter((s) => s.isDone);
 
   return (
-    <section aria-labelledby="item-maintenance" className="mt-6 rounded-lg border border-gray-200 p-4">
+    <section aria-labelledby="item-maintenance" className="mt-6 rounded-lg border border-border p-4">
       <h2 id="item-maintenance" className="mb-3 text-lg font-semibold">
         {t("maintenance.title")}
       </h2>
@@ -75,7 +75,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
       </form>
       <MutationError error={create.error ?? complete.error} />
       {pending.length === 0 ? (
-        <p className="text-sm text-gray-600">{t("maintenance.nonePending")}</p>
+        <p className="text-sm text-content-muted">{t("maintenance.nonePending")}</p>
       ) : (
         <ul className="flex flex-col gap-2">
           <RowList count={pending.length}>

@@ -51,10 +51,10 @@ export function PhotoOcrSearch({ onResult }: PhotoOcrSearchProps) {
 
   if (available === null) return <p role="status">{t("common.loading")}</p>;
   if (!available) {
-    return <p className="text-sm text-gray-600">{t("scanner.ocrUnavailable")}</p>;
+    return <p className="text-sm text-content-muted">{t("scanner.ocrUnavailable")}</p>;
   }
   if (cameraError) {
-    return <p role="alert" className="text-sm text-red-600">{t("scanner.error.unknown")}</p>;
+    return <p role="alert" className="text-sm text-danger-fg">{t("scanner.error.unknown")}</p>;
   }
 
   const run = async () => {
@@ -90,7 +90,7 @@ export function PhotoOcrSearch({ onResult }: PhotoOcrSearchProps) {
           {t("scanner.ocrRead")}
         </Button>
       </div>
-      <p role="status" className="text-sm text-gray-600">
+      <p role="status" className="text-sm text-content-muted">
         {status === "empty" && t("scanner.ocrEmpty")}
         {status === "error" && t("scanner.ocrError")}
       </p>

@@ -31,7 +31,7 @@ export function FavoriteToggle({
       onClick={onToggle}
       aria-pressed={isFavorite}
       aria-label={ariaLabel ?? label}
-      className="rounded-md p-2 text-gray-500 hover:text-yellow-500 focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 aria-pressed:text-yellow-500"
+      className="rounded-md p-2 text-content-muted hover:text-warning-fg focus:outline-none focus:ring-2 focus:ring-warning focus:ring-offset-2 aria-pressed:text-warning-fg"
       title={label}
     >
       {isFavorite ? (

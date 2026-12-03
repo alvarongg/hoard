@@ -13,7 +13,7 @@ export function LatestPriceSummary({ entries }: LatestPriceSummaryProps) {
 
   if (entries.length === 0) {
     return (
-      <p className="text-sm text-gray-500 dark:text-gray-400">
+      <p className="text-sm text-content-muted">
         {t("priceHistory.empty")}
       </p>
     );
@@ -23,7 +23,7 @@ export function LatestPriceSummary({ entries }: LatestPriceSummaryProps) {
     <section aria-labelledby="latest-price-heading">
       <h3
         id="latest-price-heading"
-        className="mb-2 text-sm font-semibold text-gray-900 dark:text-white"
+        className="mb-2 text-sm font-semibold text-content"
       >
         {t("priceHistory.latest")}
       </h3>
@@ -33,15 +33,15 @@ export function LatestPriceSummary({ entries }: LatestPriceSummaryProps) {
             key={`${entry.condition}-${entry.isComplete}`}
             className="flex items-center justify-between text-sm"
           >
-            <span className="text-gray-700 dark:text-gray-300">
+            <span className="text-content">
               {entry.condition}
               {!entry.isComplete && (
-                <span className="ml-1 text-xs text-gray-500">
+                <span className="ml-1 text-xs text-content-muted">
                   ({t("priceHistory.incompleteShort")})
                 </span>
               )}
             </span>
-            <span className="font-medium text-gray-900 dark:text-white">
+            <span className="font-medium text-content">
               {entry.price} {entry.currency}
             </span>
           </li>

@@ -79,7 +79,7 @@ export function ComponentRow({
           checked={entry.isPresent}
           onChange={handleToggle}
           onKeyDown={handleKeyDown}
-          className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+          className="h-4 w-4 rounded border-border-strong text-accent-fg focus:ring-accent"
           aria-label={t("components.toggleComponent", {
             name: entry.componentName,
             status: entry.isPresent ? "present" : "absent",
@@ -90,25 +90,25 @@ export function ComponentRow({
       <div className="flex-1 min-w-0">
         <label
           htmlFor={`component-${entry.standardComponentId}`}
-          className="block text-sm font-medium text-gray-900 cursor-pointer"
+          className="block text-sm font-medium text-content cursor-pointer"
         >
           {entry.componentName}
           {entry.componentType === "required" && (
-            <span className="ml-2 text-xs text-gray-500">
+            <span className="ml-2 text-xs text-content-muted">
               ({t("components.required")})
             </span>
           )}
         </label>
 
         {entry.description && (
-          <p className="text-xs text-gray-500 mt-0.5">{entry.description}</p>
+          <p className="text-xs text-content-muted mt-0.5">{entry.description}</p>
         )}
 
         {entry.isPresent && (
           <button
             type="button"
             onClick={() => setIsExpanded(!isExpanded)}
-            className="text-xs text-blue-600 hover:text-blue-800 mt-1 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded"
+            className="text-xs text-accent-fg hover:text-accent-soft-fg mt-1 focus:outline-none focus:ring-2 focus:ring-accent rounded"
             aria-expanded={isExpanded}
           >
             {isExpanded
@@ -122,7 +122,7 @@ export function ComponentRow({
             <div>
               <label
                 htmlFor={`condition-${entry.standardComponentId}`}
-                className="block text-xs text-gray-600"
+                className="block text-xs text-content-muted"
               >
                 {t("components.condition")}
               </label>
@@ -131,13 +131,13 @@ export function ComponentRow({
                 id={`condition-${entry.standardComponentId}`}
                 value={condition}
                 onChange={(e) => setCondition(e.target.value)}
-                className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
+                className="mt-1 block w-full rounded-md border-border-strong shadow-sm focus:border-accent focus:ring-accent sm:text-sm"
               />
             </div>
             <div>
               <label
                 htmlFor={`notes-${entry.standardComponentId}`}
-                className="block text-xs text-gray-600"
+                className="block text-xs text-content-muted"
               >
                 {t("components.conditionNotes")}
               </label>
@@ -146,7 +146,7 @@ export function ComponentRow({
                 value={conditionNotes}
                 onChange={(e) => setConditionNotes(e.target.value)}
                 rows={2}
-                className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
+                className="mt-1 block w-full rounded-md border-border-strong shadow-sm focus:border-accent focus:ring-accent sm:text-sm"
               />
             </div>
           </div>

@@ -49,27 +49,27 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
   };
 
   return (
-    <section aria-labelledby="item-relations" className="rounded-lg border border-gray-200 p-4">
+    <section aria-labelledby="item-relations" className="rounded-lg border border-border p-4">
       <h2 id="item-relations" className="text-lg font-semibold">
         {t("itemExtras.relations.title")}
       </h2>
-      <p className="text-sm text-gray-600">{t("itemExtras.relations.hint")}</p>
+      <p className="text-sm text-content-muted">{t("itemExtras.relations.hint")}</p>
       {list.length === 0 ? (
-        <p className="mt-3 text-sm text-gray-500">{t("itemExtras.relations.empty")}</p>
+        <p className="mt-3 text-sm text-content-muted">{t("itemExtras.relations.empty")}</p>
       ) : (
         <ul className="mt-3 flex flex-col gap-2">
           {list.map((r) => (
             <li key={r.id} className="flex flex-wrap items-center gap-3 text-sm">
-              <span className="rounded bg-gray-100 px-2 py-0.5 text-xs font-medium">
+              <span className="rounded bg-surface-muted px-2 py-0.5 text-xs font-medium">
                 {t(`itemExtras.relations.${r.direction}.${r.relationType}`)}
               </span>
               <Link
                 to={`/collections/${r.item.collectionId}/items/${r.item.id}`}
-                className="text-accent underline"
+                className="text-accent-fg underline"
               >
                 {r.item.title}
               </Link>
-              {r.item.catalogName && <span className="text-gray-500">{r.item.catalogName}</span>}
+              {r.item.catalogName && <span className="text-content-muted">{r.item.catalogName}</span>}
               <Button
                 variant="secondary"
                 type="button"
@@ -83,7 +83,7 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
         </ul>
       )}
       {error && (
-        <p role="alert" className="mt-2 text-sm text-red-700">
+        <p role="alert" className="mt-2 text-sm text-danger-fg">
           {error}
         </p>
       )}
@@ -109,14 +109,14 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
             </Button>
           </div>
           {q.length >= MIN_QUERY_LENGTH && !candidates.isLoading && hits.length === 0 && (
-            <p className="text-sm text-gray-500">{t("itemExtras.relations.noResults")}</p>
+            <p className="text-sm text-content-muted">{t("itemExtras.relations.noResults")}</p>
           )}
           <ul className="flex flex-col gap-1">
             {hits.map((h) => (
               <li key={h.id} className="flex flex-wrap items-center gap-3 text-sm">
                 <span>
                   {h.title}
-                  <span className="ml-2 text-gray-500">{h.catalogName}</span>
+                  <span className="ml-2 text-content-muted">{h.catalogName}</span>
                 </span>
                 <Button
                   type="button"

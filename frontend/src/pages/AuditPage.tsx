@@ -24,7 +24,7 @@ export function AuditPage() {
     <div className="flex flex-col gap-4">
       <div>
         <h1 className="text-2xl font-bold">{t("audit.title", { path: data.locationPath })}</h1>
-        <Link to={`/locations/${data.locationId}`} className="text-sm text-accent hover:underline">
+        <Link to={`/locations/${data.locationId}`} className="text-sm text-accent-fg hover:underline">
           {t("audit.backToLocation")}
         </Link>
       </div>

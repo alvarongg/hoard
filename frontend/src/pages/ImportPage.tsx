@@ -5,7 +5,7 @@ export function ImportPage() {
   const { t } = useTranslation();
   return (
     <main>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+      <h1 className="text-2xl font-bold text-content">
         {t("import.title")}
       </h1>
       <div className="mt-4 max-w-2xl">

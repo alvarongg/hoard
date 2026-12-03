@@ -91,7 +91,7 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
           <button
             onClick={onClose}
             aria-label={t("ui.close")}
-            className="rounded-md p-1 text-gray-400 hover:text-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="rounded-md p-1 text-content-muted hover:text-content focus:outline-none focus:ring-2 focus:ring-accent"
           >
             ✕
           </button>

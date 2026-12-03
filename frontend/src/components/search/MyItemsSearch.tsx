@@ -36,6 +36,7 @@ import { groupHits } from "../../lib/groupHits";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
 import { HORIZONTAL_CARD_GRID, HORIZONTAL_CARD_OWNED } from "../../lib/layout";
+import { SelectControl } from "../ui/Select";
 
 interface Props {
   /** Scope the search to one collection (embedded in its page; state stays local). */
@@ -142,7 +143,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           {filterCount > 0 && (
             <button
               type="button"
-              className="text-sm text-accent underline"
+              className="text-sm text-accent-fg underline"
               onClick={() => setState({ ...emptyState(), q: state.q, sort: state.sort, view: state.view })}
             >
               {t("mySearch.clear", { count: filterCount })}
@@ -176,7 +177,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           </label>
           <label className="mt-2 flex flex-col gap-1">
             {t("mySearch.photos")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-1"
               value={state.hasPhotos}
               onChange={(e) => update({ hasPhotos: e.target.value as TriState })}
@@ -184,11 +185,11 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
               <option value="">{t("mySearch.any")}</option>
               <option value="true">{t("mySearch.withPhotos")}</option>
               <option value="false">{t("mySearch.withoutPhotos")}</option>
-            </select>
+            </SelectControl>
           </label>
           <label className="mt-2 flex flex-col gap-1">
             {t("mySearch.price")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-1"
               value={state.hasPrice}
               onChange={(e) => update({ hasPrice: e.target.value as TriState })}
@@ -196,7 +197,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
               <option value="">{t("mySearch.any")}</option>
               <option value="true">{t("mySearch.withPrice")}</option>
               <option value="false">{t("mySearch.withoutPrice")}</option>
-            </select>
+            </SelectControl>
           </label>
         </fieldset>
 
@@ -289,7 +290,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           </label>
           <label className="flex flex-col gap-1 text-sm">
             {t("mySearch.sort")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-2"
               value={state.sort}
               onChange={(e) => update({ sort: e.target.value as SortKey })}
@@ -299,7 +300,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
                   {t(`mySearch.sorts.${s}`)}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </label>
           <div role="group" aria-label={t("mySearch.view")} className="flex gap-1">
             {(["grid", "list"] as const).map((v) => (
@@ -429,7 +430,7 @@ function HitCard({
       />
       <div className="flex min-w-0 flex-1 flex-col space-y-1">
         <h3 className="truncate font-semibold">
-          <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
+          <Link to={itemPath} className="text-accent-fg underline hover:text-accent-hover">
             <Highlighted text={hit.title} ranges={hit.highlight?.title} />
           </Link>
         </h3>
@@ -460,7 +461,7 @@ function HitCard({
           {t("mySearch.paid")}: <strong>{usd(hit.paidUsd)}</strong> · {t("mySearch.value")}:{" "}
           <strong>{usd(hit.valueUsd)}</strong>
           {hit.changePct !== null && (
-            <span className={hit.changePct >= 0 ? "ml-1 text-success" : "ml-1 text-danger"}>
+            <span className={hit.changePct >= 0 ? "ml-1 text-success-fg" : "ml-1 text-danger-fg"}>
               {pct(hit.changePct)}
             </span>
           )}
@@ -478,7 +479,7 @@ function HitCard({
             <label className="sr-only" htmlFor={`add-${hit.id}`}>
               {t("mySearch.addToLabel", { title: hit.title })}
             </label>
-            <select
+            <SelectControl
               id={`add-${hit.id}`}
               className="min-w-0 flex-1 rounded border border-border bg-surface px-2 py-1 text-xs"
               value={target}
@@ -490,7 +491,7 @@ function HitCard({
                   {c.name}
                 </option>
               ))}
-            </select>
+            </SelectControl>
             <button
               type="button"
               className="rounded border border-border px-2 py-1 text-xs hover:bg-surface-muted disabled:opacity-50"

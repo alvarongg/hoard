@@ -15,7 +15,7 @@ export function HitCopies({ copies }: { copies: SearchHit[] }) {
   return (
     <div className="text-sm">
       <span
-        className="rounded-full bg-blue-700 px-2 py-0.5 text-xs font-bold text-white"
+        className="rounded-full bg-accent-hover px-2 py-0.5 text-xs font-bold text-white"
         aria-label={t("copies.countLabel", { count: copies.length })}
       >
         ×{copies.length}

@@ -2,52 +2,103 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Light mode (default) */
+/* Semantic color tokens. Every text/background pair below meets WCAG AA
+   (4.5:1) in its theme; solid colors are meant to carry white text. */
 :root {
-  /* Surface colors - backgrounds */
   --color-surface: #ffffff;
   --color-surface-muted: #f3f4f6;
-
-  /* Content colors - text */
+  --color-surface-strong: #e5e7eb;
   --color-content: #111827;
-  --color-content-muted: #6b7280;
-
-  /* Border color */
+  --color-content-muted: #4b5563;
   --color-border: #e5e7eb;
+  --color-border-strong: #7c8594;
 
-  /* Accent (primary) color */
   --color-accent: #2563eb;
   --color-accent-hover: #1d4ed8;
+  --color-accent-fg: #1d4ed8;
+  --color-accent-soft: #eff6ff;
+  --color-accent-soft-fg: #1e3a8a;
+  --color-accent-soft-border: #bfdbfe;
 
-  /* Semantic colors */
   --color-danger: #dc2626;
   --color-danger-hover: #b91c1c;
-  --color-success: #16a34a;
+  --color-danger-fg: #b91c1c;
+  --color-danger-soft: #fef2f2;
+  --color-danger-soft-fg: #7f1d1d;
+  --color-danger-soft-border: #fecaca;
+
+  --color-success: #15803d;
+  --color-success-hover: #166534;
+  --color-success-fg: #15803d;
+  --color-success-soft: #f0fdf4;
+  --color-success-soft-fg: #14532d;
+  --color-success-soft-border: #bbf7d0;
+
   --color-warning: #ca8a04;
+  --color-warning-fg: #92400e;
+  --color-warning-soft: #fffbeb;
+  --color-warning-soft-fg: #78350f;
+  --color-warning-soft-border: #fde68a;
 }
 
-/* Dark mode */
 .dark {
-  /* Surface colors - backgrounds */
-  --color-surface: #111827;
-  --color-surface-muted: #1f2937;
+  --color-surface: #0f172a;
+  --color-surface-muted: #1e293b;
+  --color-surface-strong: #334155;
+  --color-content: #f1f5f9;
+  --color-content-muted: #a8b3c4;
+  --color-border: #334155;
+  --color-border-strong: #64748b;
 
-  /* Content colors - text */
-  --color-content: #f9fafb;
-  --color-content-muted: #9ca3af;
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-fg: #93c5fd;
+  --color-accent-soft: #172554;
+  --color-accent-soft-fg: #dbeafe;
+  --color-accent-soft-border: #1e40af;
 
-  /* Border color */
-  --color-border: #374151;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-fg: #fca5a5;
+  --color-danger-soft: #450a0a;
+  --color-danger-soft-fg: #fecaca;
+  --color-danger-soft-border: #991b1b;
 
-  /* Accent (primary) color */
-  --color-accent: #3b82f6;
-  --color-accent-hover: #60a5fa;
+  --color-success: #15803d;
+  --color-success-hover: #166534;
+  --color-success-fg: #86efac;
+  --color-success-soft: #052e16;
+  --color-success-soft-fg: #bbf7d0;
+  --color-success-soft-border: #166534;
 
-  /* Semantic colors */
-  --color-danger: #ef4444;
-  --color-danger-hover: #f87171;
-  --color-success: #22c55e;
   --color-warning: #eab308;
+  --color-warning-fg: #fcd34d;
+  --color-warning-soft: #451a03;
+  --color-warning-soft-fg: #fde68a;
+  --color-warning-soft-border: #92400e;
+}
+
+/* Base: page background/text follow the tokens; placeholders stay readable. */
+body {
+  background-color: var(--color-surface);
+  color: var(--color-content);
+}
+::placeholder {
+  color: var(--color-content-muted);
+  opacity: 1;
+}
+
+/* Smooth theme switch (class is set only while toggling, see ThemeProvider). */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    fill 200ms ease,
+    stroke 200ms ease !important;
 }
 
 /* Reduce motion for users who prefer it */
@@ -147,4 +198,66 @@ html.dark {
   .hoard-tab-in {
     animation: none;
   }
+}
+
+/* Recharts: follow the theme (library defaults are fixed greys/white). */
+.recharts-cartesian-axis-tick-value,
+.recharts-legend-item-text {
+  fill: var(--color-content-muted);
+  color: var(--color-content-muted);
+}
+.recharts-cartesian-grid line,
+.recharts-polar-grid-concentric-polygon {
+  stroke: var(--color-border);
+}
+.recharts-default-tooltip {
+  background-color: var(--color-surface) !important;
+  border-color: var(--color-border-strong) !important;
+  color: var(--color-content);
+}
+.recharts-tooltip-label,
+.recharts-tooltip-item {
+  color: var(--color-content) !important;
+}
+
+/* Dropdowns: one look for every <select>. The arrow is a themed background SVG
+   and the right padding is reserved with higher specificity than px-* utilities,
+   so long labels are ellipsized before reaching the arrow. */
+select:not([multiple]):not([size]),
+select.hoard-select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: var(--color-surface);
+  color: var(--color-content);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%234b5563' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.75' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.625rem center;
+  background-size: 1.25rem 1.25rem;
+  padding-right: 2.5rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
+}
+.dark select:not([multiple]):not([size]) {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23a8b3c4' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.75' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+}
+select option,
+select optgroup {
+  background-color: var(--color-surface);
+  color: var(--color-content);
+}
+select:disabled {
+  opacity: 0.6;
+}
+/* Text-like fields follow the tokens (the forms plugin hardcodes white). */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]):not([type="submit"]):not([type="button"]),
+textarea {
+  background-color: var(--color-surface);
+  color: var(--color-content);
+}
+[type="checkbox"],
+[type="radio"] {
+  color: var(--color-accent);
 }

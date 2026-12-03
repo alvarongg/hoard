@@ -32,7 +32,7 @@ export function StatsPage() {
 
   return (
     <main>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+      <h1 className="text-2xl font-bold text-content">
         {t("stats.title")}
       </h1>
 
@@ -85,7 +85,7 @@ export function StatsPage() {
       {/* By collection */}
       {!globalEmpty && (
         <section aria-label={t("stats.byCollection")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.byCollection")}
           </h2>
           {collections.isLoading && <LoadingSpinner />}
@@ -104,7 +104,7 @@ export function StatsPage() {
       {/* By category */}
       {!globalEmpty && (
         <section aria-label={t("stats.byCategory")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.byCategory")}
           </h2>
           {categories.isLoading && <LoadingSpinner />}
@@ -122,7 +122,7 @@ export function StatsPage() {
 
       {!globalEmpty && (
         <section aria-label={t("stats.timeline")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.timeline")}
           </h2>
           <div className="grid gap-4 lg:grid-cols-2">

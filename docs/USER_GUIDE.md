@@ -475,3 +475,11 @@ La vista `/accessories` (menú *Stock*) ahora controla el **stock de consumibles
 - **Calendario de mantenimiento**: los vencimientos aparecen como eventos de borde punteado, con ícono (⏳ / ⌛) y texto «Vence: ...» / «Vencido: ...», distintos de las tareas, y enlazan al consumible. Una tarea cuyo material estará vencido para su fecha lo marca con **material vencido**.
 - **Limitación**: un consumible tiene **una sola fecha de vencimiento**; no hay lotes. Si comprás unidades con fechas distintas, la fecha refleja la que cargaste en la última entrada (cargá la más cercana si querés el aviso más conservador) o creá un consumible por lote.
 - Migración: `026_consumables_v2` (`consumes_on_use`, `expires_on`, `expiry_warn_days`); producción la aplica con `ensure_schema`.
+
+## Tema (claro / oscuro)
+
+En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**, **Oscuro** o **Automático** (sigue el tema del sistema). La elección se guarda en el navegador y se aplica antes de pintar la página, así que no hay parpadeo al cargar. Al cambiar de tema los colores se funden suavemente; con «reducir movimiento» activado el cambio es instantáneo.
+
+- Todos los colores salen de una sola paleta de tokens (superficie, texto, borde, acento, peligro, éxito, aviso) pensada para cumplir contraste **WCAG AA** (4,5:1 en texto normal) en ambos temas.
+- Las listas desplegables comparten un mismo estilo: la flecha tiene su propio espacio, el texto largo se recorta con «…» y nunca queda debajo de la flecha.
+- Auditoría automática: `npm run test:theme` (con `THEME_AUDIT=1`, `BASE_URL` y `THEME_TOKEN`) recorre todas las rutas en claro y oscuro a 1920×1080, 1280×800 y 390×844, ejecuta axe `color-contrast` y revisa el solapamiento de los desplegables. Ver `frontend/tests/e2e/theme-contrast.spec.ts`.

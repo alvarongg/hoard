@@ -245,7 +245,7 @@ export function AnimatedProgress({
 
 /** Animated success check (stroke draw). */
 export function SuccessCheck({
-  className = "h-6 w-6 text-success",
+  className = "h-6 w-6 text-success-fg",
 }: {
   className?: string;
 }) {

@@ -21,10 +21,10 @@ export function CatalogsTab() {
         <CardContent>
           <OfficialCatalogList />
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <NavLink to="/catalogs/manage" className="text-accent underline">
+            <NavLink to="/catalogs/manage" className="text-accent-fg underline">
               {t("settings.createCatalog")}
             </NavLink>
-            <NavLink to="/settings/catalog-import" className="text-accent underline">
+            <NavLink to="/settings/catalog-import" className="text-accent-fg underline">
               {t("settings.importCatalog")}
             </NavLink>
           </div>

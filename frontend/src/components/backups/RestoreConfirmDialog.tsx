@@ -30,7 +30,7 @@ export function RestoreConfirmDialog({
 
   return (
     <Modal isOpen={isOpen} onClose={onClose} title={t("backups.restore")}>
-      <p className="text-sm text-red-700 dark:text-red-400">
+      <p className="text-sm text-danger-fg">
         {t("backups.restoreWarning", { filename })}
       </p>
       <div className="mt-3">

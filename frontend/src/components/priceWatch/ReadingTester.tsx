@@ -47,7 +47,7 @@ export function ReadingTester({ form, currencyHint }: { form: EditFormState; cur
         {t("priceWatch.edit.test.run")}
       </Button>
       <div role="status" aria-live="polite" className="text-sm">
-        {failed && <p className="text-danger">{t("priceWatch.edit.test.failed")}</p>}
+        {failed && <p className="text-danger-fg">{t("priceWatch.edit.test.failed")}</p>}
         {result && (
           <ul className="space-y-1">
             <li>
