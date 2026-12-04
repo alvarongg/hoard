@@ -75,3 +75,12 @@ export function formatDateMedium(value: string | Date | null | undefined, langua
     day: "numeric", month: "short", year: "numeric",
   }).format(date);
 }
+
+/** "—" for an amount that is missing or zero (no price known), otherwise the amount with its currency. */
+export function amountOrDash(amount: string | number | null | undefined, currency?: string): string {
+  const numeric = Number(amount);
+  if (amount === null || amount === undefined || amount === "" || !Number.isFinite(numeric) || numeric === 0) {
+    return EMPTY_VALUE;
+  }
+  return currency ? `${amount} ${currency}` : String(amount);
+}

@@ -22,3 +22,18 @@ describe("format helpers", () => {
     expect(formatDateTime("2026-12-03T10:05:00Z", "es")).not.toMatch(/m\./);
   });
 });
+
+describe("amountOrDash", () => {
+  it("returns a dash for missing or zero amounts", async () => {
+    const { amountOrDash } = await import("./format");
+    expect(amountOrDash("0.00", "USD")).toBe("—");
+    expect(amountOrDash(null)).toBe("—");
+    expect(amountOrDash("")).toBe("—");
+  });
+
+  it("returns the amount with its currency otherwise", async () => {
+    const { amountOrDash } = await import("./format");
+    expect(amountOrDash("17.86", "USD")).toBe("17.86 USD");
+    expect(amountOrDash("17.86")).toBe("17.86");
+  });
+});

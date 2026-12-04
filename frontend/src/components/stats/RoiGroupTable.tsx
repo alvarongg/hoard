@@ -1,3 +1,4 @@
+import { amountOrDash } from "../../lib/format";
 import { PercentValue } from "../ui/PercentValue";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
@@ -20,7 +21,7 @@ export function RoiGroupTable({ caption, groupHeader, rows }: RoiGroupTableProps
   const columns: TableColumn<GroupPnl>[] = [
     { key: "groupName", header: groupHeader, accessor: (r) => r.groupName },
     { key: "cost", header: t("roi.cost"), accessor: (r) => r.cost },
-    { key: "currentValue", header: t("stats.totalValue"), accessor: (r) => r.currentValue },
+    { key: "currentValue", header: t("stats.totalValue"), accessor: (r) => amountOrDash(r.currentValue) },
     { key: "realizedPnl", header: t("roi.realized"), accessor: (r) => r.realizedPnl },
     { key: "unrealizedPnl", header: t("roi.unrealized"), accessor: (r) => r.unrealizedPnl },
     { key: "roiPercentage", header: t("stats.roi"), accessor: (r) => pct(r.roiPercentage) },

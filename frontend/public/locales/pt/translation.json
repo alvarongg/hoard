@@ -674,7 +674,7 @@
     "clearSearch": "Limpar pesquisa",
     "searching": "Pesquisando...",
     "searchHint": "Digite um termo de pesquisa",
-    "degradedMode": "Usando modo de pesquisa básico. Alguns recursos podem estar limitados.",
+    "degradedMode": "Modo de busca básica: o índice de busca está indisponível, então os resultados usam apenas o texto exato. Sem ordenação por relevância nem tolerância a erros de digitação.",
     "fuzzyMode": "Usando pesquisa difusa para encontrar correspondências próximas.",
     "pagination": "Paginação de resultados da pesquisa",
     "pageStatus": "Página {{current}} de {{total, number}}",

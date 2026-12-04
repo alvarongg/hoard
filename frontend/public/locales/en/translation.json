@@ -674,7 +674,7 @@
     "clearSearch": "Clear search",
     "searching": "Searching...",
     "searchHint": "Enter a search term",
-    "degradedMode": "Using basic search mode. Some features may be limited.",
+    "degradedMode": "Basic search mode: the search index is unavailable, so results are matched by plain text only. Ranking and typo tolerance are off.",
     "fuzzyMode": "Using fuzzy search to find close matches.",
     "pagination": "Search results pagination",
     "pageStatus": "Page {{current}} of {{total, number}}",
