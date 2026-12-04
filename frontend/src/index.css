@@ -261,3 +261,28 @@ textarea {
 [type="radio"] {
   color: var(--color-accent);
 }
+
+/* Touch targets: 44px minimum on coarse pointers (WCAG 2.5.5). Zero specificity, in the base
+   layer, so any utility class (block, flex, h-*, min-h-*) still wins on a given element. */
+@layer base {
+  @media (pointer: coarse) {
+    :where(button, [role="button"], [role="tab"], select, summary, input:not([type="checkbox"], [type="radio"], [type="hidden"], [type="file"], [type="range"])) {
+      min-height: 2.75rem;
+    }
+    :where(button, [role="button"], [role="tab"]) {
+      min-width: 2.75rem;
+    }
+    :where(a[href]:not(.sr-only)) {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      min-width: 2.75rem;
+    }
+    :where(label:has(> input[type="checkbox"], > input[type="radio"])) {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 2.75rem;
+    }
+  }
+}

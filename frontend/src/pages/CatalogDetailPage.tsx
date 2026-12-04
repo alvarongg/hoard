@@ -89,9 +89,9 @@ export function CatalogDetailPage() {
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
-        <aside aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
+        <div role="group" aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
           <CatalogFilters state={state} data={search.data} mode="catalog" onChange={setState} />
-        </aside>
+        </div>
 
         <section aria-label={t("catalogs.items")} aria-busy={search.isFetching}>
           <h2 className="text-lg font-semibold text-content">

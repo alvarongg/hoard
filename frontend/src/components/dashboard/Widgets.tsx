@@ -345,16 +345,16 @@ export function MoversWidget({ data, full }: WidgetProps & { data: MoversByPerio
         <EmptyLine>{t("dashboard.movers.none")}</EmptyLine>
       ) : (
         <div className="grid gap-6 md:grid-cols-2">
-          <section aria-label={t("dashboard.movers.wishlist")} className="space-y-4">
+          <div role="group" aria-label={t("dashboard.movers.wishlist")} className="space-y-4">
             <h3 className="text-sm font-medium">{t("dashboard.movers.wishlist")}</h3>
             <MoverList title={t("dashboard.movers.drops")} rows={cur.wishlist.drops} href={wishHref} n={n} />
             <MoverList title={t("dashboard.movers.rises")} rows={cur.wishlist.rises} href={wishHref} n={n} />
-          </section>
-          <section aria-label={t("dashboard.movers.owned")} className="space-y-4">
+          </div>
+          <div role="group" aria-label={t("dashboard.movers.owned")} className="space-y-4">
             <h3 className="text-sm font-medium">{t("dashboard.movers.owned")}</h3>
             <MoverList title={t("dashboard.movers.drops")} rows={cur.owned.drops} href={ownedHref} n={n} />
             <MoverList title={t("dashboard.movers.rises")} rows={cur.owned.rises} href={ownedHref} n={n} />
-          </section>
+          </div>
         </div>
       )}
     </DashboardWidget>

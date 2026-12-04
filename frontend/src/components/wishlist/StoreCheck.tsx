@@ -71,7 +71,7 @@ function Verdict({ verdict }: { verdict: StoreVerdict }) {
   );
 }
 
-const ROW_LINK = "flex min-h-11 items-center break-words rounded px-1 py-2 text-base text-accent underline";
+const ROW_LINK = "flex min-h-11 items-center break-words rounded px-1 py-2 text-base text-accent-fg underline";
 
 function MatchList({ verdict }: { verdict: StoreVerdict }) {
   const { t } = useTranslation();

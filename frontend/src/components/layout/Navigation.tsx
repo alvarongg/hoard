@@ -24,7 +24,7 @@ function NavLabel({ isActive, children }: { isActive: boolean; children: React.R
 }
 
 const sheetLinkClass = ({ isActive }: { isActive: boolean }): string =>
-  `relative flex min-h-11 items-center rounded px-3 text-base ${isActive ? "bg-surface-muted font-semibold text-accent" : "text-content"}`;
+  `relative flex min-h-11 items-center rounded px-3 text-base ${isActive ? "bg-surface-muted font-semibold text-accent-fg" : "text-content"}`;
 
 interface NavigationProps {
   /** `sheet`: vertical, large touch targets (phone "More" sheet). */

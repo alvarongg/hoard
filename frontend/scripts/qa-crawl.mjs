@@ -14,6 +14,7 @@
  *   OUT_DIR             default /mnt/user/appdata/hoard-qa/<YYYY-MM-DD>
  *   SETTLE_MS           wait after network idle (default 700)
  *   SHOTS               0 to skip screenshots (default 1)
+ *   EXTRA_SHOTS         1 to also capture item-sheet tabs and an opened select
  *
  * Run (Unraid, version must match `npm ci`, see package-lock @playwright/test):
  *   docker run --rm --network host -v $PWD:/w -w /w -e BASE_URL=... -e QA_CRED_FILE=... \
@@ -125,7 +126,10 @@ function pageChecks({ minTarget, maxItems, mobile }) {
     for (const el of document.querySelectorAll(sel)) {
       if (!visible(el) || el.closest("[aria-hidden=true]")) continue;
       if (el.matches(".sr-only,[class*=sr-only]")) continue;
-      const r = el.getBoundingClientRect();
+      // A checkbox/radio is hit through its label: measure the label when there is one.
+      const isToggle = el.matches("input[type=checkbox],input[type=radio]");
+      const hit = isToggle ? (el.closest("label") ?? (el.id ? document.querySelector(`label[for="${el.id}"]`) : null)) : null;
+      const r = (hit ?? el).getBoundingClientRect();
       if (r.width < minTarget || r.height < minTarget) {
         out.targets.push(`${describe(el)} ${Math.round(r.width)}x${Math.round(r.height)}`);
       }
@@ -188,6 +192,47 @@ function isExpected(status, url) {
   return EXPECTED_STATUS.some((e) => e.status === status && e.pattern.test(url));
 }
 
+/** Waits until skeletons/spinners/aria-busy are gone and the main region has content. */
+async function waitForContent(page) {
+  await page
+    .waitForFunction(
+      () => {
+        const main = document.querySelector("main") ?? document.body;
+        if (!main || main.innerText.trim().length < 20) return false;
+        const busy = document.querySelector("[aria-busy=true],.hoard-skeleton,[role=progressbar][aria-label*=oading],.animate-spin");
+        return !busy;
+      },
+      undefined,
+      { timeout: 15000 },
+    )
+    .catch(() => {});
+  await page.waitForLoadState("networkidle", { timeout: 10000 }).catch(() => {});
+}
+
+/** Extra captures: item sheet tabs and an opened select, to look at them by eye. */
+async function extraShots(page, route, theme, vpName, shotDir) {
+  const shot = (name) => page.screenshot({ path: path.join(shotDir, `${slug(route)}__${name}__${theme}__${vpName}.png`), fullPage: false }).catch(() => {});
+  if (/\/items\/[^/]+$|^\/i\/[^/]+$/.test(route)) {
+    for (const tab of ["mantenimiento", "prestamo", "precios", "historial"]) {
+      await page.goto(`${BASE_URL}${route}?tab=${tab}`, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+      await waitForContent(page);
+      await page.waitForTimeout(SETTLE_MS);
+      await page.screenshot({ path: path.join(shotDir, `${slug(route)}__tab-${tab}__${theme}__${vpName}.png`), fullPage: true }).catch(() => {});
+    }
+  }
+  const select = page.locator("select:visible").first();
+  if (await select.count()) {
+    await page.goto(`${BASE_URL}${route}`, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+    await waitForContent(page);
+    await select.scrollIntoViewIfNeeded().catch(() => {});
+    await select.focus().catch(() => {});
+    await page.keyboard.press("Alt+ArrowDown").catch(() => {});
+    await page.waitForTimeout(400);
+    await shot("select-open");
+    await page.keyboard.press("Escape").catch(() => {});
+  }
+}
+
 async function auditPage(page, route, theme, vpName, vp, shotDir) {
   const findings = [];
   const add = (severity, check, message, extra = {}) =>
@@ -211,6 +256,7 @@ async function auditPage(page, route, theme, vpName, vp, shotDir) {
   } catch (e) {
     add("high", "navigation", `navigation did not settle: ${String(e.message).split("\n")[0]}`);
   }
+  await waitForContent(page);
   await page.waitForTimeout(SETTLE_MS);
   page.off("console", onConsole);
   page.off("pageerror", onPageError);
@@ -251,6 +297,7 @@ async function auditPage(page, route, theme, vpName, vp, shotDir) {
   if (SHOTS) {
     const file = path.join(shotDir, `${slug(route)}__${theme}__${vpName}.png`);
     await page.screenshot({ path: file, fullPage: true }).catch(() => {});
+    if (process.env.EXTRA_SHOTS === "1") await extraShots(page, route, theme, vpName, shotDir);
   }
   return findings;
 }
