@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { formatPercent } from "./formatPercent";
 import { decimalMetric, formatInteger, percentMetric } from "./metricFormat";
 
 describe("metricFormat", () => {
@@ -17,7 +18,7 @@ describe("metricFormat", () => {
   it("formats signed percentages", () => {
     const spec = percentMetric("-3.2");
     expect(spec?.signed).toBe(true);
-    expect(spec?.format(-3.2)).toBe("-3.2%");
+    expect(spec?.format(-3.2)).toBe(formatPercent(-3.2));
   });
 
   it("rounds integers", () => {

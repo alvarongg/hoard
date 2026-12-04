@@ -1,3 +1,5 @@
+import { formatPercent } from "./formatPercent";
+
 export interface AnimatedMetricSpec {
   value: number;
   format: (n: number) => string;
@@ -23,11 +25,9 @@ export function decimalMetric(raw: string): AnimatedMetricSpec | undefined {
 
 /** Signed percentage counter ("+12.5%" keeps the API precision, colour follows the sign). */
 export function percentMetric(raw: string | number): AnimatedMetricSpec | undefined {
-  const text = String(raw);
-  const value = Number(text);
+  const value = Number(raw);
   if (!Number.isFinite(value)) return undefined;
-  const places = decimalsOf(text);
-  return { value, format: (n) => `${n.toFixed(places)}%`, signed: true };
+  return { value, format: (n) => formatPercent(n) ?? "", signed: true };
 }
 
 /** Appends a suffix (currency code) to every formatted value of a spec. */

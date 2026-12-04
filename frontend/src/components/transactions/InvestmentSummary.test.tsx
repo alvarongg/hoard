@@ -17,6 +17,8 @@ const investment: ItemInvestment = {
   currentMarketValue: null,
   roiPercentage: null,
   source: "transactions",
+  currency: "USD",
+  incomplete: false,
 };
 
 describe("InvestmentSummary", () => {

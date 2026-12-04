@@ -727,7 +727,8 @@
       "totalOutflow": "Abflüsse",
       "totalInflow": "Zuflüsse",
       "roi": "ROI",
-      "roiUnavailable": "keine Daten"
+      "roiUnavailable": "keine Daten",
+      "incomplete": "Einige Beträge haben keinen Wechselkurs und werden nicht gezählt."
     }
   },
   "stats": {
@@ -742,7 +743,8 @@
     "byCategory": "Nach Kategorie",
     "timeline": "Zeitleiste",
     "empty": "Keine Daten vorhanden",
-    "retry": "Erneut versuchen"
+    "retry": "Erneut versuchen",
+    "itemsWithoutRate": "{{count}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
   },
   "charts": {
     "valuationOverTime": "Wert im Zeitverlauf",

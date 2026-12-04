@@ -6,6 +6,7 @@
  */
 
 import { Money } from "../ui/Money";
+import { PercentValue } from "../ui/PercentValue";
 import { useTranslation } from "react-i18next";
 import type { CollectionStats } from "../../types/collection";
 
@@ -17,12 +18,7 @@ export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
   const { t } = useTranslation();
 
   const formatCurrency = (value: number | null) =>
-    value === null ? "—" : <Money amount={value} currency="USD" />;
-
-  const formatPercentage = (value: number | null): string => {
-    if (value === null) return t("collections.stats.roiUnavailable");
-    return `${value >= 0 ? "+" : ""}${value.toFixed(1)}%`;
-  };
+    value === null ? "—" : <Money amount={value} currency={stats.currency ?? "USD"} />;
 
   return (
     <section
@@ -94,16 +90,11 @@ export function CollectionStatsPanel({ stats }: CollectionStatsPanelProps) {
           <dt className="text-sm font-medium text-content-muted">
             {t("collections.stats.roi")}
           </dt>
-          <dd
-            className={`mt-1 text-2xl font-semibold ${
-              stats.roiPercentage === null
-                ? "text-content-muted"
-                : stats.roiPercentage >= 0
-                  ? "text-success-fg"
-                  : "text-danger-fg"
-            }`}
-          >
-            {formatPercentage(stats.roiPercentage)}
+          <dd className="mt-1 text-2xl font-semibold">
+            <PercentValue
+              value={stats.roiPercentage}
+              unavailable={t("collections.stats.roiUnavailable")}
+            />
           </dd>
         </div>
 

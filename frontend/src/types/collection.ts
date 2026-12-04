@@ -76,6 +76,9 @@ export interface CollectionStats {
   roiPercentage: number | null;
   completeItems: number;
   gradedItems: number;
+  currency: string;
+  itemsWithoutRate: number;
+  assumedCurrencyItems: number;
 }
 
 /**

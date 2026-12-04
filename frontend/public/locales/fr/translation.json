@@ -727,7 +727,8 @@
       "totalOutflow": "Sorties",
       "totalInflow": "Entrées",
       "roi": "ROI",
-      "roiUnavailable": "aucune donnée"
+      "roiUnavailable": "aucune donnée",
+      "incomplete": "Certains montants n'ont pas de taux de change et ne sont pas comptés."
     }
   },
   "stats": {
@@ -742,7 +743,8 @@
     "byCategory": "Par catégorie",
     "timeline": "Chronologie",
     "empty": "Aucune donnée à afficher",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "itemsWithoutRate": "{{count}} articles sans taux de change : exclus des totaux"
   },
   "charts": {
     "valuationOverTime": "Valeur dans le temps",

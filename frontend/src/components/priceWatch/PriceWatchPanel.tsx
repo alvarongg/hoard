@@ -12,6 +12,7 @@ import { Badge } from "../ui/shadcn/badge";
 import { Button } from "../ui/shadcn/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ui/shadcn/card";
 import { pctChange } from "../../lib/money";
+import { formatPercent } from "../../lib/formatPercent";
 import { PriceWatchChart } from "./PriceWatchChart";
 import { PriceWatchDaily } from "./PriceWatchDaily";
 import { RecaptureControls } from "./RecaptureControls";
@@ -22,8 +23,7 @@ import { VerdictBadge } from "./VerdictBadge";
 import type { PriceObservation, PriceWatch, PriceWatchAnalysis } from "../../types/priceWatch";
 
 function pct(value: number | null | undefined): string {
-  if (value == null) return "—";
-  return `${value >= 0 ? "+" : ""}${value.toFixed(1)}%`;
+  return formatPercent(value) ?? "—";
 }
 
 const STATE_VARIANT = {

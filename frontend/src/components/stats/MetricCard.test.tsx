@@ -53,13 +53,17 @@ describe("CollectionStatsTable", () => {
       totalInvested: "100.00",
       currentValue: "150.00",
       roiPercentage: "50.00",
+      currency: "USD",
+      valuedItems: 3,
+      itemsWithoutRate: 0,
+      assumedCurrencyItems: 0,
     },
   ];
 
   it("renders rows and ROI", () => {
     render(<CollectionStatsTable entries={entries} />);
     expect(screen.getByText("Games")).toBeInTheDocument();
-    expect(screen.getByText("50.00%")).toBeInTheDocument();
+    expect(screen.getByText(/\+50[.,]0\s?%/)).toBeInTheDocument();
   });
 
   it("renders null ROI as text", () => {
@@ -91,6 +95,8 @@ describe("CategoryStatsTable", () => {
       subCategoryName: "N64",
       itemCount: 2,
       currentValue: "80.00",
+      currency: "USD",
+      itemsWithoutRate: 0,
     },
   ];
 
