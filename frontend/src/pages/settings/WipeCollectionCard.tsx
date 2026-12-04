@@ -153,7 +153,7 @@ export function WipeCollectionCard() {
         <CardDescription>{t("wipe.description")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
-        <Button variant="destructive" disabled={busy} onClick={() => void start()}>
+        <Button requiresWrite variant="destructive" disabled={busy} onClick={() => void start()}>
           {t("wipe.start")}
         </Button>
         {error && step === "idle" && (
@@ -243,7 +243,7 @@ export function WipeCollectionCard() {
                   : t("wipe.backupNone")}
               </p>
               {!backup ? (
-                <Button onClick={() => void makeBackup()} disabled={busy}>
+                <Button requiresWrite onClick={() => void makeBackup()} disabled={busy}>
                   {busy ? t("wipe.backupMaking") : t("wipe.backupMake")}
                 </Button>
               ) : (

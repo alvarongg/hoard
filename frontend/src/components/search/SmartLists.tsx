@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { useSmartLists } from "../../hooks/useSmartLists";
@@ -14,6 +15,7 @@ interface SmartListsProps {
 
 /** Saved filters ("smart lists"): apply one with a click, save the current filter, delete. */
 export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const lists = useSmartLists();
   const [name, setName] = useState("");
@@ -51,6 +53,7 @@ export function SmartLists({ state, onApply, canSave }: SmartListsProps) {
               <button
                 type="button"
                 className="rounded px-1 text-content-muted hover:text-danger-fg focus:outline-none focus:ring-2 focus:ring-accent"
+                disabled={!canWrite}
                 aria-label={t("smartLists.delete", { name: list.name })}
                 onClick={() => lists.remove.mutate(list.id)}
               >

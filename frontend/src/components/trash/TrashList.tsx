@@ -47,6 +47,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
               </Button>
               {isAdmin && (
                 <Button
+                  requiresWrite
                   variant="danger"
                   type="button"
                   aria-label={t("trash.purgeLabel", { name: entry.label })}

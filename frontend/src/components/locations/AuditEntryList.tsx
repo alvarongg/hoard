@@ -38,13 +38,13 @@ export function AuditEntryList({ entries, isOpen, onMark }: AuditEntryListProps)
                   {isOpen && status !== "surplus" && (
                     <span className="flex gap-2">
                       {status !== "found" && (
-                        <Button variant="secondary" onClick={() => onMark(entry.itemId, "found")}
+                        <Button requiresWrite variant="secondary" onClick={() => onMark(entry.itemId, "found")}
                           aria-label={t("audit.markFoundLabel", { title: entry.title })}>
                           {t("audit.markFound")}
                         </Button>
                       )}
                       {status !== "missing" && (
-                        <Button variant="secondary" onClick={() => onMark(entry.itemId, "missing")}
+                        <Button requiresWrite variant="secondary" onClick={() => onMark(entry.itemId, "missing")}
                           aria-label={t("audit.markMissingLabel", { title: entry.title })}>
                           {t("audit.markMissing")}
                         </Button>

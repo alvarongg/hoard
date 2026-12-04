@@ -1,9 +1,11 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useOfficialCatalogs } from "../../hooks/useOfficialCatalogs";
 import type { CatalogLoadResult } from "../../types/catalogLibrary";
 
 export function OfficialCatalogList() {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const { data, isLoading, isError, load } = useOfficialCatalogs();
   const [result, setResult] = useState<CatalogLoadResult | null>(null);
@@ -73,7 +75,8 @@ export function OfficialCatalogList() {
             <button
               type="button"
               onClick={() => handleLoad(c.id)}
-              disabled={loadingId === c.id}
+              disabled={loadingId === c.id || !canWrite}
+              title={canWrite ? undefined : t("readOnly.actionDisabled")}
               className="rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-white disabled:opacity-50"
             >
               {loadingId === c.id
