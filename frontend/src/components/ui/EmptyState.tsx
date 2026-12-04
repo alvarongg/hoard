@@ -15,9 +15,11 @@ export function EmptyState({ title, description, action }: EmptyStateProps) {
       <p className="text-lg font-medium text-content">
         {title ?? t("ui.emptyTitle")}
       </p>
-      <p className="mt-1 text-sm text-content-muted">
-        {description ?? t("ui.emptyDescription")}
-      </p>
+      {(description ?? (title === undefined ? t("ui.emptyDescription") : undefined)) && (
+        <p className="mt-1 text-sm text-content-muted">
+          {description ?? t("ui.emptyDescription")}
+        </p>
+      )}
       {action && <div className="mt-4">{action}</div>}
     </FadeIn>
   );

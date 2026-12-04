@@ -24,6 +24,11 @@ describe("EmptyState", () => {
     expect(screen.getByText("Get started by creating your first item")).toBeInTheDocument();
   });
 
+  it("omits the generic description when a title is given", () => {
+    render(<EmptyState title="No loans" />);
+    expect(screen.queryByText("Get started by creating your first item")).not.toBeInTheDocument();
+  });
+
   it("renders custom title and description", () => {
     render(<EmptyState title="No collections" description="Create one" />);
     expect(screen.getByText("No collections")).toBeInTheDocument();

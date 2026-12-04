@@ -18,3 +18,10 @@ describe("index.css form controls", () => {
     expect(css).toMatch(/input\[type="date"\][\s\S]*?min-width: 11rem/);
   });
 });
+
+describe("index.css touch targets", () => {
+  it("applies the 44px targets on coarse pointers and on phone widths", () => {
+    expect(css).toContain("@media (pointer: coarse), (max-width: 639.98px)");
+    expect(css).toMatch(/:where\(input\[type="file"\]\) \{\s*min-height: 2\.75rem;/);
+  });
+});

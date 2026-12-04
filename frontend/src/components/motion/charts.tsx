@@ -114,7 +114,7 @@ export function TrendValue({ value, format, className = "" }: TrendValueProps) {
       : direction === "down"
         ? "text-danger-fg"
         : "text-content-muted";
-  const arrow = direction === "up" ? "▲" : direction === "down" ? "▼" : "▬";
+  const arrow = direction === "up" ? "▲" : direction === "down" ? "▼" : "-";
   return (
     <span
       className={`inline-flex items-center gap-1 transition-colors duration-200 ${tone} ${className}`}

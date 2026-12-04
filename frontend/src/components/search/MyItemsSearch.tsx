@@ -1,3 +1,5 @@
+import { formatDate } from "../../lib/format";
+import { MobileFiltersPanel } from "../ui/MobileFiltersPanel";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useSearchParams } from "react-router-dom";
@@ -138,6 +140,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
+      <MobileFiltersPanel count={filterCount}>
       <div role="group" aria-label={t("mySearch.filters")} className="space-y-4">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-semibold">{t("mySearch.filters")}</h2>
@@ -267,6 +270,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           ))}
         </fieldset>
       </div>
+      </MobileFiltersPanel>
 
       <section aria-label={t("mySearch.results")} className="min-w-0">
         <form
@@ -473,7 +477,7 @@ function HitCard({
         </p>
         {hit.acquiredAt && (
           <p className="text-xs text-content-muted">
-            {t("mySearch.acquired")}: {new Date(`${hit.acquiredAt}T00:00:00`).toLocaleDateString(lang)}
+            {t("mySearch.acquired")}: {formatDate(hit.acquiredAt, lang)}
           </p>
         )}
         {options.length > 0 && (

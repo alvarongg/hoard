@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useState } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
@@ -39,13 +40,13 @@ function ExtensionHeartbeat() {
   const { t } = useTranslation();
   const { data } = useExtensionStatus();
   if (!data) return null;
-  const seen = data.lastSeenAt ? new Date(data.lastSeenAt + "Z") : null;
+  const seen = data.lastSeenAt ?? null;
   const minutes = data.ageMinutes;
   const stale = minutes === null || minutes > STALE_EXTENSION_MINUTES;
   return (
     <p className={`mt-2 text-xs ${stale ? "text-danger-fg" : "text-content-muted"}`} role="status">
       {seen
-        ? t(stale ? "priceWatch.extensionStale" : "priceWatch.extensionSeen", { when: seen.toLocaleString(), minutes })
+        ? t(stale ? "priceWatch.extensionStale" : "priceWatch.extensionSeen", { when: formatDateTime(seen), minutes })
         : t("priceWatch.extensionNever")}
     </p>
   );
@@ -63,7 +64,7 @@ function ActivityLog({ observations }: { observations: PriceObservation[] }) {
       <ul className="text-xs text-content-muted">
         {rows.map((o) => (
           <li key={o.id} className={o.ok ? undefined : "text-danger-fg"}>
-            {new Date(o.observedAt + "Z").toLocaleString()} ·{" "}
+            {formatDateTime(o.observedAt)} ·{" "}
             {o.ok ? t("priceWatch.activity.read") : t("priceWatch.activity.failed", { reason: o.error ?? "" })}
           </li>
         ))}
@@ -199,10 +200,10 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                 </div>
                 <p className="mt-1 text-xs text-content-muted">
                   {w.lastCheckedAt
-                    ? t("priceWatch.lastChecked", { when: new Date(w.lastCheckedAt).toLocaleString() })
+                    ? t("priceWatch.lastChecked", { when: formatDateTime(w.lastCheckedAt) })
                     : t("priceWatch.neverChecked")}
                   {w.enabled && w.nextCheckAt && !w.due
-                    ? ` · ${t("priceWatch.nextCheck", { when: new Date(w.nextCheckAt).toLocaleString() })}`
+                    ? ` · ${t("priceWatch.nextCheck", { when: formatDateTime(w.nextCheckAt) })}`
                     : ""}
                   {w.due && w.enabled ? ` · ${t("priceWatch.dueNext")}` : ""}
                 </p>

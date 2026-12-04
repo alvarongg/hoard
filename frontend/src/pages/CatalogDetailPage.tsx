@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
 import { useLocation, useParams } from "react-router-dom";
 import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItemSearch } from "../hooks/useCatalogSearch";
@@ -11,7 +12,7 @@ import type { Catalog } from "../types/catalog";
 import type { SourceEntry } from "../types/catalogSearch";
 import { SearchBar } from "../components/catalog/SearchBar";
 import { useUrlSearchState } from "../components/catalog/useUrlSearchState";
-import { PAGE_SIZE } from "../lib/catalogSearchState";
+import { PAGE_SIZE, activeFilterCount } from "../lib/catalogSearchState";
 import { useScrollRestore } from "../lib/scrollRestore";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -89,9 +90,11 @@ export function CatalogDetailPage() {
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
-        <div role="group" aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
-          <CatalogFilters state={state} data={search.data} mode="catalog" onChange={setState} />
-        </div>
+        <MobileFiltersPanel count={activeFilterCount(state)} className="lg:sticky lg:top-4 lg:self-start">
+          <div role="group" aria-label={t("catalogUx.filters.title")}>
+            <CatalogFilters state={state} data={search.data} mode="catalog" onChange={setState} />
+          </div>
+        </MobileFiltersPanel>
 
         <section aria-label={t("catalogs.items")} aria-busy={search.isFetching}>
           <h2 className="text-lg font-semibold text-content">

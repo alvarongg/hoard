@@ -1,3 +1,4 @@
+import { formatDate } from "../../../lib/format";
 import { useMemo } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -70,7 +71,7 @@ export function FxTab() {
                       <td className="py-1 pr-4">{t(`fx.types.${r}`)}</td>
                       <td className="py-1 pr-4">{v?.buy != null ? formatCurrency(v.buy, "ARS") : "—"}</td>
                       <td className="py-1 pr-4">{v?.sell != null ? formatCurrency(v.sell, "ARS") : "—"}</td>
-                      <td className="py-1">{v?.date}</td>
+                      <td className="py-1">{v?.date ? formatDate(v.date) : "—"}</td>
                     </tr>
                   );
                 })}

@@ -277,7 +277,7 @@ input[type="datetime-local"] {
 /* Touch targets: 44px minimum on coarse pointers (WCAG 2.5.5). Zero specificity, in the base
    layer, so any utility class (block, flex, h-*, min-h-*) still wins on a given element. */
 @layer base {
-  @media (pointer: coarse) {
+  @media (pointer: coarse), (max-width: 639.98px) {
     :where(button, [role="button"], [role="tab"], select, summary, input:not([type="checkbox"], [type="radio"], [type="hidden"], [type="file"], [type="range"])) {
       min-height: 2.75rem;
     }
@@ -291,6 +291,9 @@ input[type="datetime-local"] {
       align-items: center;
       min-height: 2.75rem;
       min-width: 2.75rem;
+    }
+    :where(input[type="file"]) {
+      min-height: 2.75rem;
     }
     :where(label:has(> input[type="checkbox"], > input[type="radio"])) {
       display: inline-flex;

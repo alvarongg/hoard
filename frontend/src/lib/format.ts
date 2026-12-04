@@ -1,0 +1,68 @@
+import i18n from "i18next";
+
+const LOCALES: Record<string, string> = {
+  es: "es-AR",
+  en: "en-GB",
+  pt: "pt-BR",
+  fr: "fr-FR",
+  de: "de-DE",
+};
+const NAIVE_TIMESTAMP_UTC_SUFFIX = "Z";
+const DATE_ONLY_LENGTH = 10;
+const DAY_MS = 86_400_000;
+const MINUTE_MS = 60_000;
+const EMPTY_VALUE = "—";
+
+export function resolveLocale(language?: string): string {
+  const code = (language ?? i18n.language ?? "en").slice(0, 2).toLowerCase();
+  return LOCALES[code] ?? "en-GB";
+}
+
+/** Parses an API date: "YYYY-MM-DD" as local midnight, naive timestamps as UTC. */
+export function parseApiDate(value: string | Date | null | undefined): Date | null {
+  if (!value) return null;
+  if (value instanceof Date) return Number.isNaN(value.getTime()) ? null : value;
+  let text = value;
+  if (text.length === DATE_ONLY_LENGTH) text = `${text}T00:00:00`;
+  else if (!/[zZ]|[+-]\d\d:?\d\d$/.test(text)) text = `${text}${NAIVE_TIMESTAMP_UTC_SUFFIX}`;
+  const date = new Date(text);
+  return Number.isNaN(date.getTime()) ? null : date;
+}
+
+export function formatDate(value: string | Date | null | undefined, language?: string): string {
+  const date = parseApiDate(value);
+  if (!date) return EMPTY_VALUE;
+  return new Intl.DateTimeFormat(resolveLocale(language), {
+    day: "2-digit", month: "2-digit", year: "numeric",
+  }).format(date);
+}
+
+export function formatShortDate(value: string | Date | null | undefined, language?: string): string {
+  const date = parseApiDate(value);
+  if (!date) return EMPTY_VALUE;
+  return new Intl.DateTimeFormat(resolveLocale(language), {
+    day: "2-digit", month: "2-digit",
+  }).format(date);
+}
+
+export function formatDateTime(value: string | Date | null | undefined, language?: string): string {
+  const date = parseApiDate(value);
+  if (!date) return EMPTY_VALUE;
+  return new Intl.DateTimeFormat(resolveLocale(language), {
+    day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+  }).format(date);
+}
+
+export function formatRelative(value: string | Date | null | undefined, language?: string): string {
+  const date = parseApiDate(value);
+  if (!date) return EMPTY_VALUE;
+  const rtf = new Intl.RelativeTimeFormat(resolveLocale(language), { numeric: "auto" });
+  const diff = date.getTime() - Date.now();
+  if (Math.abs(diff) < DAY_MS) return rtf.format(Math.round(diff / MINUTE_MS), "minute");
+  return rtf.format(Math.round(diff / DAY_MS), "day");
+}
+
+export function formatNumber(value: number | null | undefined, language?: string): string {
+  if (value === null || value === undefined || Number.isNaN(value)) return EMPTY_VALUE;
+  return new Intl.NumberFormat(resolveLocale(language)).format(value);
+}

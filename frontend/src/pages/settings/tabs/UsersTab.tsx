@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../../lib/format";
 import { useState, type FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -188,7 +189,7 @@ export function UsersTab() {
                     />
                   </TableCell>
                   <TableCell>
-                    {u.lastLoginAt ? new Date(u.lastLoginAt).toLocaleString() : "—"}
+                    {u.lastLoginAt ? formatDateTime(u.lastLoginAt) : "—"}
                   </TableCell>
                   <TableCell>
                     <div className="flex gap-2">

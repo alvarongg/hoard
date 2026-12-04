@@ -160,7 +160,7 @@ describe("GlobalPriceCard", () => {
     expect(points).toHaveLength(2);
     await userEvent.hover(points[1]!.parentElement as Element);
     const tip = await screen.findByRole("tooltip");
-    expect(tip).toHaveTextContent("01/12/26");
+    expect(tip).toHaveTextContent("01/12/2026");
     expect(tip).toHaveTextContent("globalPrice.conditions.cib");
     expect(tip).toHaveTextContent("PriceCharting");
     expect(tip).toHaveTextContent("USD");

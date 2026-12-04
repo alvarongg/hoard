@@ -17,6 +17,8 @@ import {
 } from "react-router-dom";
 import { AppLayout } from "./components/layout/AppLayout";
 import { HomePage } from "./pages/HomePage";
+import { NotFoundPage } from "./pages/NotFoundPage";
+import { RouteErrorPage } from "./pages/RouteErrorPage";
 import { CollectionsPage } from "./pages/CollectionsPage";
 import { CollectionItemPage } from "./pages/CollectionItemPage";
 import { CollectionDetailPage } from "./pages/CollectionDetailPage";
@@ -75,9 +77,10 @@ const queryClient = new QueryClient({
 });
 
 export const appRoutes: RouteObject[] = [
-  { path: "/login", element: <LoginPage /> },
+  { path: "/login", element: <LoginPage />, errorElement: <RouteErrorPage /> },
   {
     element: <RequireAuth />,
+    errorElement: <RouteErrorPage />,
     children: [
   {
     path: "/",
@@ -126,6 +129,7 @@ export const appRoutes: RouteObject[] = [
       { path: "l/:id", element: <LandingPage kind="location" /> },
       { path: "i/:id", element: <LandingPage kind="item" /> },
       { path: "scan", element: <ScanPage /> },
+      { path: "*", element: <NotFoundPage /> },
     ],
   },
     ],

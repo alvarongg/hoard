@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
 import { useTranslation } from "react-i18next";
 import { Link, useParams, useNavigate } from "react-router-dom";
 import { useCollection } from "../hooks/useCollection";
@@ -52,8 +53,8 @@ export function CollectionDetailPage() {
 
   return (
     <div>
-      <div className="flex items-center justify-between">
-        <div>
+      <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <div className="min-w-0">
           <button
             onClick={() => navigate("/collections")}
             className="text-sm text-accent-fg hover:underline"
@@ -61,7 +62,7 @@ export function CollectionDetailPage() {
           >
             ← {t("navigation.collections")}
           </button>
-          <h1 className="mt-1 text-2xl font-bold text-content">
+          <h1 className="mt-1 break-words text-xl font-bold text-content sm:text-2xl">
             {collection.data.name}
           </h1>
           {collection.data.description && (
@@ -70,11 +71,12 @@ export function CollectionDetailPage() {
             </p>
           )}
         </div>
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
         <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
-          <Link to={`/collections/${id}/gaps`} className="text-sm text-accent-fg underline">
+          <Link to={`/collections/${id}/gaps`} className="inline-flex min-h-11 items-center text-sm text-accent-fg underline sm:min-h-0">
             {t("gaps.title")}
           </Link>
-          <Link to={`/collections/${id}/shelf`} className="text-sm text-accent-fg underline">
+          <Link to={`/collections/${id}/shelf`} className="inline-flex min-h-11 items-center text-sm text-accent-fg underline sm:min-h-0">
             {t("shelf.title")}
           </Link>
         </nav>
@@ -85,10 +87,13 @@ export function CollectionDetailPage() {
         >
           {t("items.add")}
         </Button>
+        </div>
       </div>
 
       <section aria-label={t("collector.collectionCatalogs.title")} className="mt-6">
-        <CollectionCatalogsSection collectionId={id!} />
+        <MobileFiltersPanel count={0} label={t("collector.collectionCatalogs.title")}>
+          <CollectionCatalogsSection collectionId={id!} />
+        </MobileFiltersPanel>
       </section>
 
       <div className="mt-6">

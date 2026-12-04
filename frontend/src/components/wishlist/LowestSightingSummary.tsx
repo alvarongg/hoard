@@ -1,3 +1,4 @@
+import { formatDate } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { formatCurrency } from "../../lib/money";
@@ -72,7 +73,7 @@ function SightingBlock({ item, sighting, compact }: { item: WishlistItem; sighti
       {!compact && (
         <span className="text-xs text-content-muted">
           {store}
-          {sighting.readAt && ` · ${t("wishlist.lowest.readOn", { date: new Date(`${sighting.readAt}Z`).toLocaleDateString() })}`}
+          {sighting.readAt && ` · ${t("wishlist.lowest.readOn", { date: formatDate(sighting.readAt) })}`}
         </span>
       )}
     </div>

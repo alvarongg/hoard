@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { RowItem, RowList } from "../motion";
 import { Button } from "../ui/Button";
@@ -34,7 +35,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
           <RowItem as="tr" key={`${entry.entityType}-${entry.entityId}`} index={index} count={entries.length} className="hoard-row border-b border-border">
             <td className="py-2 font-medium">{entry.label}</td>
             <td>{t(`trash.types.${entry.entityType}`)}</td>
-            <td>{new Date(entry.deletedAt).toLocaleString(i18n.language)}</td>
+            <td>{formatDateTime(entry.deletedAt, i18n.language)}</td>
             <td className="flex justify-end gap-2 py-2">
               <Button requiresWrite
                 variant="secondary"

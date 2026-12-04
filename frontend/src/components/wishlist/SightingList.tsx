@@ -1,3 +1,4 @@
+import { formatDate } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { RowItem, RowList } from "../motion";
@@ -39,10 +40,6 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
     return new Date(b.sightedAt).getTime() - new Date(a.sightedAt).getTime();
   });
 
-  const formatDate = (dateStr: string | null) => {
-    if (!dateStr) return null;
-    return new Date(dateStr).toLocaleDateString();
-  };
 
   return (
     <ul className="space-y-3" role="list">
