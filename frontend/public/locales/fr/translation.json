@@ -2264,6 +2264,8 @@
     "schedule": "Planifier",
     "nonePending": "Aucun entretien en attente.",
     "everyDays": "tous les {{count, number}} jours",
+    "dueToday": "À faire aujourd'hui",
+    "dueUpcoming": "À venir",
     "overdue": "En retard",
     "done": "Fait",
     "markDone": "Marquer fait",

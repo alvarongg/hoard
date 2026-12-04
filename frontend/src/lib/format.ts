@@ -66,3 +66,12 @@ export function formatNumber(value: number | null | undefined, language?: string
   if (value === null || value === undefined || Number.isNaN(value)) return EMPTY_VALUE;
   return new Intl.NumberFormat(resolveLocale(language)).format(value);
 }
+
+/** Date with the month spelled out in short text ("10 nov 2036"), unambiguous across locales. */
+export function formatDateMedium(value: string | Date | null | undefined, language?: string): string {
+  const date = parseApiDate(value);
+  if (!date) return EMPTY_VALUE;
+  return new Intl.DateTimeFormat(resolveLocale(language), {
+    day: "numeric", month: "short", year: "numeric",
+  }).format(date);
+}

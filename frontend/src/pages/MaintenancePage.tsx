@@ -2,7 +2,6 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { formatDate } from "../lib/format";
 import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
 import { MaterialsList } from "../components/maintenance/MaterialsList";
@@ -13,6 +12,7 @@ import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { useExpiryEvents } from "../hooks/useConsumables";
 import { useMaintenancePlanner } from "../hooks/useMaintenancePlanner";
 import { monthGrid } from "../lib/dates";
+import { formatDate, formatDateMedium } from "../lib/format";
 import type { MaintenanceRange, MaintenanceState } from "../types/maintenance";
 
 type View = "list" | "calendar";
@@ -21,7 +21,7 @@ const VIEWS: View[] = ["list", "calendar"];
 
 /** Planner of scheduled maintenance: list view and month calendar. */
 export function MaintenancePage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const now = new Date();
   const [view, setView] = useState<View>("list");
   const [state, setState] = useState<MaintenanceState>("pending");
@@ -102,21 +102,30 @@ export function MaintenancePage() {
               count={entries.length}
               className={`hoard-row flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-danger-soft" : ""}`}
             >
-              <Link
-                className="font-medium text-accent-fg hover:underline"
-                to={
-                  entry.collectionId
-                    ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
-                    : "/maintenance"
-                }
-              >
-                {entry.itemTitle}
-              </Link>
-              <span>{entry.maintenanceType}</span>
-              <span>{formatDate(entry.dueDate)}</span>
-              {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
-              {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
+              <div className="flex w-full flex-col gap-0.5 sm:w-auto sm:flex-row sm:items-center sm:gap-3">
+                <Link
+                  className="text-base font-semibold text-accent-fg hover:underline sm:text-sm sm:font-medium"
+                  to={
+                    entry.collectionId
+                      ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
+                      : "/maintenance"
+                  }
+                >
+                  {entry.itemTitle}
+                </Link>
+                <span className="font-medium sm:font-normal">{entry.maintenanceType}</span>
+              </div>
+              <span className="sm:hidden">{formatDateMedium(entry.dueDate, i18n.language)}</span>
+              <span className="hidden sm:inline">{formatDate(entry.dueDate, i18n.language)}</span>
+              {!entry.isDone && entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
+              {!entry.isDone && !entry.isOverdue && entry.daysUntilDue === 0 && (
+                <Badge tone="warning" label={t("maintenance.dueToday")} />
+              )}
+              {!entry.isDone && !entry.isOverdue && entry.daysUntilDue > 0 && (
+                <Badge tone="neutral" label={t("maintenance.dueUpcoming")} />
+              )}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
+              {entry.intervalDays ? <span className="text-content-muted">{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               <MaterialsList materials={entry.materials} />
               {!entry.isDone && (
                 <CompleteMaintenanceButton

@@ -2264,6 +2264,8 @@
     "schedule": "Schedule",
     "nonePending": "No pending maintenance.",
     "everyDays": "every {{count, number}} days",
+    "dueToday": "Due today",
+    "dueUpcoming": "Upcoming",
     "overdue": "Overdue",
     "done": "Done",
     "markDone": "Mark done",

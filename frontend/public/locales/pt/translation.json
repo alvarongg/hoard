@@ -2264,6 +2264,8 @@
     "schedule": "Agendar",
     "nonePending": "Sem manutenção pendente.",
     "everyDays": "a cada {{count, number}} dias",
+    "dueToday": "Vence hoje",
+    "dueUpcoming": "Próxima",
     "overdue": "Atrasada",
     "done": "Feita",
     "markDone": "Marcar feita",
