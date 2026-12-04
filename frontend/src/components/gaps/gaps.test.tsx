@@ -79,9 +79,9 @@ describe("MissingItemsList", () => {
   it("keeps a single shrinkable grid column on narrow screens", async () => {
     renderList();
     await screen.findByText("Metroid");
-    const grid = screen.getAllByRole("list")[0];
+    const grid = screen.getAllByRole("list")[0]!;
     expect(grid.className).toContain("grid-cols-[minmax(0,1fr)]");
-    expect(screen.getAllByRole("listitem")[0].className).toContain("min-w-0");
+    expect(screen.getAllByRole("listitem")[0]!.className).toContain("min-w-0");
   });
 
   it("adds a missing item to the wishlist of the collection", async () => {
