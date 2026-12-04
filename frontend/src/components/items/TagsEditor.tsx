@@ -1,4 +1,5 @@
 import { useId, useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useTags } from "../../hooks/useSmartLists";
 
@@ -10,6 +11,7 @@ interface TagsEditorProps {
 
 /** Free-form labels: type and press Enter (or comma) to add, button to remove. */
 export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const [draft, setDraft] = useState("");
   const listId = useId();
@@ -33,7 +35,7 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
             {tag}
             <button
               type="button"
-              disabled={disabled}
+              disabled={disabled || !canWrite}
               className="rounded-full px-1 text-content-muted hover:text-danger-fg focus:outline-none focus:ring-2 focus:ring-accent"
               aria-label={t("tags.remove", { tag })}
               onClick={() => onChange(tags.filter((x) => x !== tag))}

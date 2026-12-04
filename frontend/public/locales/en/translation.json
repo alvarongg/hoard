@@ -674,7 +674,7 @@
     "clearSearch": "Clear search",
     "searching": "Searching...",
     "searchHint": "Enter a search term",
-    "degradedMode": "Using basic search mode. Some features may be limited.",
+    "degradedMode": "Basic search mode: the search index is unavailable, so results are matched by plain text only. Ranking and typo tolerance are off.",
     "fuzzyMode": "Using fuzzy search to find close matches.",
     "pagination": "Search results pagination",
     "pageStatus": "Page {{current}} of {{total, number}}",
@@ -1088,7 +1088,8 @@
   "catalogLibrary": {
     "title": "Official catalogs",
     "description": "Load catalogs published in the project repository.",
-    "items": "items",
+    "items_one": "{{count, number}} item",
+    "items_other": "{{count, number}} items",
     "load": "Load",
     "loading": "Loading…",
     "loaded": "Loaded: {{created}} created, {{updated}} updated, {{skipped}} skipped.",
@@ -2299,7 +2300,9 @@
     "expirySoon": "Expires: {{name}}",
     "expiryExpired": "Expired: {{name}}",
     "today": "Today",
-    "agendaEmpty": "No tasks or expiries this month."
+    "agendaEmpty": "No tasks or expiries this month.",
+    "agendaTodayEmpty": "Nothing scheduled today.",
+    "entryDone": "Done"
   },
   "tags": {
     "title": "Tags",

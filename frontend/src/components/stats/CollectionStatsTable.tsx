@@ -1,3 +1,4 @@
+import { amountOrDash } from "../../lib/format";
 import { PercentValue } from "../ui/PercentValue";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
@@ -34,7 +35,7 @@ export function CollectionStatsTable({ entries }: CollectionStatsTableProps) {
     {
       key: "currentValue",
       header: t("stats.totalValue"),
-      accessor: (r) => `${r.currentValue} ${r.currency}`,
+      accessor: (r) => amountOrDash(r.currentValue, r.currency),
     },
     {
       key: "roiPercentage",

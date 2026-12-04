@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useItemComponents } from "../../hooks/useCatalogSearch";
 import { useItemPartsOverride, usePartTypes } from "../../hooks/usePartTypes";
@@ -17,6 +18,7 @@ interface CatalogItemPartsEditorProps {
  * Saving writes the item override; "Restablecer" removes it so the catalog template applies.
  */
 export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEditorProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const listId = useId();
   const effective = useItemComponents(itemId);
@@ -227,7 +229,8 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
                 </button>
                 <button
                   type="button"
-                  className="rounded border px-2 py-0.5 text-sm text-danger-fg"
+                  className="rounded border px-2 py-0.5 text-sm text-danger-fg disabled:opacity-50"
+                  disabled={!canWrite}
                   onClick={() => change(parts.filter((x) => x.key !== p.key))}
                   aria-label={t("partsEditor.remove", { part: name })}
                 >

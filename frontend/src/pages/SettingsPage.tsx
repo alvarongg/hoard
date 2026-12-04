@@ -1,3 +1,4 @@
+import { ReadOnlyFieldset } from "../components/ui/ReadOnlyFieldset";
 import { Navigate, useNavigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../components/ui/shadcn/tabs";
@@ -63,12 +64,12 @@ export function SettingsPage() {
         <TabsContent value="general">{current === "general" && <GeneralTab />}</TabsContent>
         <TabsContent value="account">{current === "account" && <AccountTab />}</TabsContent>
         <TabsContent value="users">{current === "users" && <UsersTab />}</TabsContent>
-        <TabsContent value="catalogs">{current === "catalogs" && <CatalogsTab />}</TabsContent>
+        <TabsContent value="catalogs">{current === "catalogs" && <ReadOnlyFieldset><CatalogsTab /></ReadOnlyFieldset>}</TabsContent>
         <TabsContent value="data">{current === "data" && <DataTab />}</TabsContent>
-        <TabsContent value="extension">{current === "extension" && <ExtensionTab />}</TabsContent>
-        <TabsContent value="fx">{current === "fx" && <FxTab />}</TabsContent>
+        <TabsContent value="extension">{current === "extension" && <ReadOnlyFieldset><ExtensionTab /></ReadOnlyFieldset>}</TabsContent>
+        <TabsContent value="fx">{current === "fx" && <ReadOnlyFieldset><FxTab /></ReadOnlyFieldset>}</TabsContent>
         <TabsContent value="customFields">
-          {current === "customFields" && <FieldSchemasTab />}
+          {current === "customFields" && <ReadOnlyFieldset><FieldSchemasTab /></ReadOnlyFieldset>}
         </TabsContent>
         <TabsContent value="audit">{current === "audit" && <AuditTab />}</TabsContent>
       </Tabs>

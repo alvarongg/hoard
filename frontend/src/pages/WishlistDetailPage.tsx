@@ -211,8 +211,10 @@ export function WishlistDetailPage() {
             {!item.isAcquired && (
               <button
                 type="button"
+                disabled={!canWrite}
+                title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => setIsGotItOpen(true)}
-                className="min-h-11 flex-1 rounded-md bg-success px-4 py-2 text-base font-medium sm:flex-none sm:text-sm text-white hover:bg-success-hover focus:outline-none focus:ring-2 focus:ring-accent"
+                className="min-h-11 flex-1 rounded-md bg-success px-4 py-2 text-base font-medium sm:flex-none sm:text-sm text-white hover:bg-success-hover disabled:opacity-50 focus:outline-none focus:ring-2 focus:ring-accent"
               >
                 {t("collector.wishlist.gotIt")}
               </button>
@@ -253,15 +255,8 @@ export function WishlistDetailPage() {
           </p>
         )}
 
-        <div className="mt-6 flex items-center justify-between border-t border-border pt-4">
+        <div className="mt-6 border-t border-border pt-4">
           <h2 className="text-base font-semibold text-content">{t("wishlist.detail.searchBlock")}</h2>
-          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
-            type="button"
-            onClick={() => setIsEditOpen(true)}
-            className="min-h-11 rounded-md px-2 py-1 text-base font-medium text-accent-fg hover:underline sm:min-h-0 sm:text-sm focus:outline-none focus:ring-2 focus:ring-accent"
-          >
-            {t("wishlist.detail.editSearch")}
-          </button>
         </div>
 
         <dl className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

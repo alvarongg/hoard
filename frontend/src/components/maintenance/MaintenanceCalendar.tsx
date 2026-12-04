@@ -90,10 +90,10 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
                     <li key={entry.id}>
                       <Link
                         to={entryLink(entry)}
-                        className={`block truncate rounded px-1 text-xs ${entryTone(entry)}`}
+                        className={`block line-clamp-2 break-words rounded px-1 text-xs ${entryTone(entry)}`}
                         title={entryTitle(entry)}
                       >
-                        {entry.isOverdue && !entry.isDone ? `${t("maintenance.overdue")}: ` : ""}
+                        {entry.isDone ? `✓ ${t("maintenance.entryDone")}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
                         {entry.itemTitle} · {entry.maintenanceType}
                         {(entry.materials?.length ?? 0) > 0 && (
                           <span>
@@ -113,7 +113,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
                     <li key={`exp-${event.consumableId}`}>
                       <Link
                         to={expiryLink(event)}
-                        className={`block truncate rounded px-1 text-xs ${expiryTone(event)}`}
+                        className={`block line-clamp-2 break-words rounded px-1 text-xs ${expiryTone(event)}`}
                         title={t("maintenance.expiryEventTitle", { name: event.name })}
                       >
                         <span aria-hidden="true">{event.status === "expired" ? "⌛" : "⏳"} </span>

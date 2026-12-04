@@ -1,3 +1,4 @@
+import { amountOrDash } from "../lib/format";
 import { useTranslation } from "react-i18next";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -60,8 +61,12 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalValue")}
-              value={`${dashboard.data.currentValue} ${dashboard.data.currency}`}
-              numeric={withSuffix(decimalMetric(dashboard.data.currentValue), dashboard.data.currency)}
+              value={amountOrDash(dashboard.data.currentValue, dashboard.data.currency)}
+              numeric={
+                amountOrDash(dashboard.data.currentValue) === "—"
+                  ? undefined
+                  : withSuffix(decimalMetric(dashboard.data.currentValue), dashboard.data.currency)
+              }
             />
             <MetricCard
               label={t("stats.totalInvested")}

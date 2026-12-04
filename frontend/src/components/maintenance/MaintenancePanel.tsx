@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { formatDate } from "../../lib/format";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useMaintenance } from "../../hooks/useCollectorWorkflow";
 import { useCompleteMaintenance } from "../../hooks/useMaintenancePlanner";
 import { toIsoDate } from "../../lib/dates";
@@ -21,6 +22,7 @@ interface MaintenancePanelProps {
 /** Schedule (optionally recurring) maintenance for an owned copy and see its history. */
 export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const { data: schedules = [], create } = useMaintenance(collectionItemId);
   const complete = useCompleteMaintenance();
   const [type, setType] = useState("");
@@ -57,6 +59,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
       <h2 id="item-maintenance" className="mb-3 text-lg font-semibold">
         {t("maintenance.title")}
       </h2>
+      {canWrite && (
       <form onSubmit={submit} className="mb-4 grid gap-3 md:grid-cols-4 md:items-end">
         <Input label={t("maintenance.type")} value={type} onChange={(e) => setType(e.target.value)} required />
         <Input label={t("maintenance.dueDate")} type="date" value={due} onChange={(e) => setDue(e.target.value)} required />
@@ -74,6 +77,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           <MaterialsPicker value={materials} onChange={setMaterials} />
         </div>
       </form>
+      )}
       <MutationError error={create.error ?? complete.error} />
       {pending.length === 0 ? (
         <p className="text-sm text-content-muted">{t("maintenance.nonePending")}</p>
@@ -105,7 +109,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           <ul className="flex flex-col gap-1 text-sm">
             {done.map((s) => (
               <li key={s.id}>
-                {s.maintenanceType} · {s.doneDate ?? s.dueDate}
+                {s.maintenanceType} · {formatDate(s.doneDate ?? s.dueDate)}
                 {s.stockDeductedAt ? ` · ${t("maintenance.materials.deducted")}` : ""}
               </li>
             ))}

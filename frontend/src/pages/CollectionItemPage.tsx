@@ -1,3 +1,4 @@
+import { ReadOnlyFieldset } from "../components/ui/ReadOnlyFieldset";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useParams } from "react-router-dom";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
@@ -81,6 +82,7 @@ export function CollectionItemPage() {
         counts={{ mantenimiento: pendingTasks, prestamo: activeLoans }}
         panels={{
           general: (
+            <ReadOnlyFieldset>
             <GeneralTab
               item={data}
               collectionId={collectionId}
@@ -93,6 +95,7 @@ export function CollectionItemPage() {
               onSaveParts={saveParts}
               isSavingParts={updateParts.isPending}
             />
+            </ReadOnlyFieldset>
           ),
           mantenimiento: (
             <div className="[&>section]:mt-0">
@@ -104,8 +107,13 @@ export function CollectionItemPage() {
               <LoanPanel collectionItemId={itemId} />
             </div>
           ),
-          precios: <PricesTab item={data} />,
+          precios: (
+            <ReadOnlyFieldset>
+              <PricesTab item={data} />
+            </ReadOnlyFieldset>
+          ),
           historial: (
+            <ReadOnlyFieldset>
             <HistoryTab
               itemId={itemId}
               holding={collections.filter((c) => heldIds.includes(c.id))}
@@ -116,6 +124,7 @@ export function CollectionItemPage() {
                 remove.mutate(undefined, { onSuccess: () => navigate(`/collections/${collectionId}`) })
               }
             />
+            </ReadOnlyFieldset>
           ),
         }}
       />

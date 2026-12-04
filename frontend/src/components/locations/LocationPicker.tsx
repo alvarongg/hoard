@@ -112,7 +112,7 @@ export function LocationPicker({
       ) : null}
       <div className="flex flex-wrap gap-2">
         {onCreate && !creating && (
-          <Button type="button" variant="secondary" onClick={() => setCreating(true)}>
+          <Button requiresWrite type="button" variant="secondary" onClick={() => setCreating(true)}>
             {t("locations.picker.createNew")}
           </Button>
         )}

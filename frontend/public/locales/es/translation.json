@@ -674,7 +674,7 @@
     "clearSearch": "Limpiar búsqueda",
     "searching": "Buscando...",
     "searchHint": "Introduce un término de búsqueda",
-    "degradedMode": "Usando modo de búsqueda básico. Algunas funciones pueden estar limitadas.",
+    "degradedMode": "Modo de búsqueda básica: el índice de búsqueda no está disponible, así que los resultados se buscan solo por texto exacto. Sin orden por relevancia ni tolerancia a errores.",
     "fuzzyMode": "Usando búsqueda difusa para encontrar coincidencias cercanas.",
     "pagination": "Paginación de resultados de búsqueda",
     "pageStatus": "Página {{current}} de {{total, number}}",
@@ -1088,7 +1088,8 @@
   "catalogLibrary": {
     "title": "Catálogos oficiales",
     "description": "Cargá catálogos publicados en el repositorio del proyecto.",
-    "items": "ítems",
+    "items_one": "{{count, number}} ítem",
+    "items_other": "{{count, number}} ítems",
     "load": "Cargar",
     "loading": "Cargando…",
     "loaded": "Cargado: {{created}} creados, {{updated}} actualizados, {{skipped}} omitidos.",
@@ -2299,7 +2300,9 @@
     "expirySoon": "Vence: {{name}}",
     "expiryExpired": "Vencido: {{name}}",
     "today": "Hoy",
-    "agendaEmpty": "No hay tareas ni vencimientos este mes."
+    "agendaEmpty": "No hay tareas ni vencimientos este mes.",
+    "agendaTodayEmpty": "Nada programado para hoy.",
+    "entryDone": "Hecho"
   },
   "tags": {
     "title": "Etiquetas",

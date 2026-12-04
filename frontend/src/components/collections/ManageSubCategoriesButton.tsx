@@ -37,6 +37,7 @@ export function ManageSubCategoriesButton({ collection }: { collection: Collecti
   return (
     <>
       <Button
+        requiresWrite
         variant="secondary"
         onClick={() => setOpen(true)}
         aria-label={t("collections.manageSubCategoriesLabel", { name: collection.name })}

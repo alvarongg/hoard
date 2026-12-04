@@ -38,14 +38,14 @@ export function PriceAggregatesPanel({ aggregates, currency = "USD" }: PriceAggr
 
         <div>
           <dt className="text-sm font-medium text-content-muted">{t("wishlist.aggregates.minimum")}</dt>
-          <dd className="mt-1 text-lg font-semibold text-success-fg">
+          <dd className={`mt-1 text-lg font-semibold ${aggregates.minPrice === null || aggregates.minPrice === undefined ? "text-content-muted" : "text-success-fg"}`}>
             {formatPrice(aggregates.minPrice)}
           </dd>
         </div>
 
         <div>
           <dt className="text-sm font-medium text-content-muted">{t("wishlist.aggregates.maximum")}</dt>
-          <dd className="mt-1 text-lg font-semibold text-danger-fg">
+          <dd className={`mt-1 text-lg font-semibold ${aggregates.maxPrice === null || aggregates.maxPrice === undefined ? "text-content-muted" : "text-danger-fg"}`}>
             {formatPrice(aggregates.maxPrice)}
           </dd>
         </div>

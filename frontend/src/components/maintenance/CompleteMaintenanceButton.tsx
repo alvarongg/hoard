@@ -41,6 +41,7 @@ export function CompleteMaintenanceButton({
   return (
     <>
       <Button
+        requiresWrite
         type="button"
         variant="secondary"
         aria-label={ariaLabel}

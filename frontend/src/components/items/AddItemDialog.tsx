@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useCatalogItemSearch, useItemComponents, useVariants } from "../../hooks/useCatalogSearch";
 import { useCollectionItems } from "../../hooks/useCollectionItems";
@@ -103,6 +104,7 @@ function SearchStep({
   onPick: (c: CatalogSearchCard) => void;
 }) {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   // Not scoped to the collection's catalogs: picking an item links its catalog automatically.
   const search = useCatalogItemSearch(state, undefined, undefined, { group: false });
   const { data: collection } = useCollection(collectionId);
@@ -138,7 +140,7 @@ function SearchStep({
                       <button
                         type="button"
                         onClick={() => onPick(card)}
-                        disabled={blocked !== null}
+                        disabled={blocked !== null || !canWrite}
                         aria-label={t("addItem.pick", { title: card.title })}
                         title={blocked ? t("addItem.otherCategory", { category: blocked }) : undefined}
                         className="flex h-full w-full flex-col gap-1 rounded-lg border border-border p-2 text-left hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600 disabled:cursor-not-allowed disabled:opacity-50"
