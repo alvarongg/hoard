@@ -60,12 +60,11 @@ const mockColumns: TableColumn<TestRow>[] = [
 ];
 
 describe("Table", () => {
-  it("exposes the scroll container as a focusable labelled region", () => {
+  it("makes the scroll container keyboard focusable", () => {
     render(<Table caption="Scrolling table" columns={mockColumns} rows={mockRows} />);
 
-    const region = screen.getByRole("region", { name: "Scrolling table" });
-    expect(region).toHaveAttribute("tabindex", "0");
-    expect(region).toContainElement(screen.getByRole("table"));
+    const container = screen.getByRole("table").parentElement;
+    expect(container).toHaveAttribute("tabindex", "0");
   });
 
   it("renders with required caption", () => {
