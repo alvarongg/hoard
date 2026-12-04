@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { RowItem, RowList } from "../motion";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { formatDate } from "../../lib/format";
 import { useItemLoans } from "../../hooks/useLoans";
@@ -14,6 +15,7 @@ interface LoanPanelProps {
 /** Lend an owned copy, mark it returned and see who had it before. */
 export function LoanPanel({ collectionItemId }: LoanPanelProps) {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const { data: loans = [], lend, markReturned } = useItemLoans(collectionItemId);
   const [borrower, setBorrower] = useState("");
   const [contact, setContact] = useState("");
@@ -61,7 +63,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
             {t("loans.markReturned")}
           </Button>
         </div>
-      ) : (
+      ) : canWrite ? (
         <form onSubmit={submit} className="mb-4 grid gap-3 md:grid-cols-4 md:items-end">
           <Input label={t("loans.borrower")} value={borrower} onChange={(e) => setBorrower(e.target.value)} required />
           <Input label={t("loans.contact")} value={contact} onChange={(e) => setContact(e.target.value)} />
@@ -75,7 +77,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
             {t("loans.lend")}
           </Button>
         </form>
-      )}
+      ) : null}
       {lend.isError && (
         <p role="alert" className="mb-2 text-sm text-danger-fg">
           {t("loans.lendError")}

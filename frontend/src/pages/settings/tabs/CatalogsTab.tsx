@@ -1,3 +1,4 @@
+import { useCanWrite } from "../../../hooks/useCanWrite";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
@@ -10,6 +11,7 @@ import { useAuth } from "../../../hooks/useAuth";
 export function CatalogsTab() {
   const { t } = useTranslation();
   const { user } = useAuth();
+  const canWrite = useCanWrite();
   const isAdmin = user?.role === "admin" || user === null; // user null: isolated render
   return (
     <div className="space-y-4">
@@ -21,12 +23,24 @@ export function CatalogsTab() {
         <CardContent>
           <OfficialCatalogList />
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <NavLink to="/catalogs/manage" className="text-accent-fg underline">
-              {t("settings.createCatalog")}
-            </NavLink>
-            <NavLink to="/settings/catalog-import" className="text-accent-fg underline">
-              {t("settings.importCatalog")}
-            </NavLink>
+            {canWrite ? (
+              <NavLink to="/catalogs/manage" className="text-accent-fg underline">
+                {t("settings.createCatalog")}
+              </NavLink>
+            ) : (
+              <span aria-disabled="true" title={t("readOnly.actionDisabled")} className="text-content-muted">
+                {t("settings.createCatalog")}
+              </span>
+            )}
+            {canWrite ? (
+              <NavLink to="/settings/catalog-import" className="text-accent-fg underline">
+                {t("settings.importCatalog")}
+              </NavLink>
+            ) : (
+              <span aria-disabled="true" title={t("readOnly.actionDisabled")} className="text-content-muted">
+                {t("settings.importCatalog")}
+              </span>
+            )}
           </div>
           <p className="mt-3 text-xs text-content-muted">{t("catalogLibrary.generateNote")}</p>
         </CardContent>

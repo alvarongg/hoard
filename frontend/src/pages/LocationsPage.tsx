@@ -1,3 +1,4 @@
+import { ReadOnlyFieldset } from "../components/ui/ReadOnlyFieldset";
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -64,7 +65,7 @@ export function LocationsPage() {
         </div>
         <div>
           {locationId === UNASSIGNED_ID ? (
-            <UnassignedPanel tree={tree.data} />
+            <ReadOnlyFieldset><UnassignedPanel tree={tree.data} /></ReadOnlyFieldset>
           ) : locationId ? (
             <LocationPanel key={locationId} locationId={locationId} tree={tree.data} />
           ) : (
