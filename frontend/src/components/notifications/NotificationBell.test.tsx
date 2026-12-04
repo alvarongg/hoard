@@ -71,6 +71,15 @@ describe("NotificationBell", () => {
     expect(links[1]).toHaveAttribute("href", "/maintenance");
   });
 
+  it("pins the panel to the viewport edges on phones and scrolls long lists", async () => {
+    renderBell();
+    await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));
+    const panel = screen.getByRole("region", { name: "notifications.title" });
+    expect(panel.className).toMatch(/\bfixed inset-x-2\b/);
+    expect(panel.className).toContain("overflow-y-auto");
+    expect(panel.className).toContain("sm:absolute");
+  });
+
   it("closes with Escape and returns focus to the button", async () => {
     renderBell();
     const button = screen.getByRole("button", { name: /notifications\.bell/ });

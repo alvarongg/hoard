@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import type { ExpiryEvent } from "../../types/consumable";
 import type { MaintenanceEntry } from "../../types/maintenance";
-import { entryLink, entryTone, expiryLink, expiryTone } from "./MaintenanceCalendar";
+import { entryLink, entryTone, expiryLink, expiryTone } from "./calendarEvents";
 
 interface MaintenanceAgendaProps {
   title: string;

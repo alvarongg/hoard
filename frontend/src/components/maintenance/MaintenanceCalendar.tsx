@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { monthGrid, toIsoDate } from "../../lib/dates";
 import { MaintenanceAgenda } from "./MaintenanceAgenda";
+import { entryLink, entryTone, expiryLink, expiryTone } from "./calendarEvents";
 import { useIsPhone } from "../../hooks/useMediaQuery";
 
 import type { ExpiryEvent } from "../../types/consumable";
@@ -18,31 +19,11 @@ interface MaintenanceCalendarProps {
 const DAY_MS = 86400000;
 const REFERENCE_MONDAY = new Date(2024, 0, 1);
 
-export function entryTone(entry: MaintenanceEntry): string {
-  if (entry.isDone) return "bg-success-soft text-success-soft-fg line-through";
-  return entry.isOverdue ? "bg-danger-soft text-danger-soft-fg" : "bg-accent-soft text-accent-soft-fg";
-}
-
 function entryTitle(entry: MaintenanceEntry): string {
   const materials = (entry.materials ?? []).map((m) => `${m.name} × ${m.quantity} ${m.unit}`);
   return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...materials].join("\n");
 }
 
-export function expiryTone(event: ExpiryEvent): string {
-  return event.status === "expired"
-    ? "border border-dashed border-danger bg-surface text-danger-soft-fg"
-    : "border border-dashed border-orange-500 bg-surface text-warning-soft-fg";
-}
-
-export function expiryLink(event: ExpiryEvent): string {
-  return `/accessories?consumable=${encodeURIComponent(event.name)}`;
-}
-
-export function entryLink(entry: MaintenanceEntry): string {
-  return entry.collectionId
-    ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
-    : "/maintenance";
-}
 
 /** Month grid: each day lists the maintenance due that day (overdue in red). */
 export function MaintenanceCalendar({ year, month, entries, expiries = [] }: MaintenanceCalendarProps) {

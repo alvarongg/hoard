@@ -40,6 +40,13 @@ describe("ItemTabs", () => {
     expect(screen.getByText("general body")).toBeInTheDocument();
   });
 
+  it("scrolls the active tab into view so it is never cut off on phones", () => {
+    const spy = vi.fn();
+    Element.prototype.scrollIntoView = spy;
+    renderTabs("/x?tab=historial");
+    expect(spy).toHaveBeenCalledWith(expect.objectContaining({ inline: "center" }));
+  });
+
   it("opens the tab named in ?tab= and mounts only that panel", () => {
     renderTabs("/x?tab=precios");
     expect(screen.getByText("prices body")).toBeInTheDocument();

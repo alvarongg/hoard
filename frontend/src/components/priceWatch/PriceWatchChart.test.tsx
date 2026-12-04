@@ -46,7 +46,7 @@ describe("PriceWatchChart", () => {
     await userEvent.hover(point.parentElement as Element);
     const tip = await screen.findByRole("tooltip");
     expect(tip).toHaveTextContent("USD");
-    expect(tip).toHaveTextContent("01/11/26");
+    expect(tip).toHaveTextContent("01/11/2026");
     expect(tip).toHaveTextContent("priceWatch.tooltip.original");
     expect(tip).toHaveTextContent("globalPrice.conditions.cib");
     expect(tip).toHaveTextContent("pricecharting.com");
