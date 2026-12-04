@@ -2022,7 +2022,7 @@
       "value": "Geschätzter Wert",
       "gain": "Nicht realisierter Gewinn",
       "paidUnknown": "{{count, number}} ohne Kaufpreis",
-      "sources": "Wert: {{pc}} PriceCharting, {{obs}} beobachtet, {{paid}} = Kaufpreis",
+      "sources": "Geschätzter Wert: {{pc}} Artikel mit PriceCharting-Preis, {{obs}} mit beobachtetem Preis und {{paid}} zum Kaufpreis (noch kein Marktpreis).",
       "goals": "Fortschritt der Ziele",
       "noGoal_one": "{{count, number}} Objekt",
       "noGoal_other": "{{count, number}} Objekte",
@@ -2877,6 +2877,12 @@
     "purchase": "Kauf",
     "noPurchase": "Kein Kaufpreis erfasst.",
     "paid": "Bezahlt"
+  },
+  "r24c": {
+    "scrollHint": "Seitlich wischen, um weitere Spalten zu sehen →",
+    "valueDefinition": "Eigener Wert: der pro Artikel gespeicherte Preis.",
+    "valueDefinitionMissing": "Kein eigener Wert gespeichert. Die Startseite zeigt eine Schätzung mit PriceCharting und dem Kaufpreis.",
+    "dataCardLink": "Öffnen"
   },
   "r24a": {
     "navigation": {

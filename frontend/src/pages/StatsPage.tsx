@@ -61,6 +61,11 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalValue")}
+              hint={
+                amountOrDash(dashboard.data.currentValue) === "—"
+                  ? t("r24c.valueDefinitionMissing")
+                  : t("r24c.valueDefinition")
+              }
               value={amountOrDash(dashboard.data.currentValue, dashboard.data.currency)}
               numeric={
                 amountOrDash(dashboard.data.currentValue) === "—"
@@ -70,8 +75,12 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalInvested")}
-              value={`${dashboard.data.totalInvested} ${dashboard.data.currency}`}
-              numeric={withSuffix(decimalMetric(dashboard.data.totalInvested), dashboard.data.currency)}
+              value={amountOrDash(dashboard.data.totalInvested, dashboard.data.currency)}
+              numeric={
+                amountOrDash(dashboard.data.totalInvested) === "—"
+                  ? undefined
+                  : withSuffix(decimalMetric(dashboard.data.totalInvested), dashboard.data.currency)
+              }
             />
             <MetricCard
               label={t("stats.roi")}

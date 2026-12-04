@@ -2022,7 +2022,7 @@
       "value": "Valor estimado",
       "gain": "Ganho não realizado",
       "paidUnknown": "{{count, number}} sem preço de compra",
-      "sources": "Valor: {{pc}} PriceCharting, {{obs}} observado, {{paid}} = o pago",
+      "sources": "Valor estimado: {{pc}} itens com preço do PriceCharting, {{obs}} com preço observado e {{paid}} pelo preço que você pagou (ainda sem preço de mercado).",
       "goals": "Progresso das metas",
       "noGoal_one": "{{count, number}} item",
       "noGoal_other": "{{count, number}} itens",
@@ -2877,6 +2877,12 @@
     "purchase": "Compra",
     "noPurchase": "Nenhum preço de compra registrado.",
     "paid": "Pago"
+  },
+  "r24c": {
+    "scrollHint": "Deslize para os lados para ver mais colunas →",
+    "valueDefinition": "Valor próprio: o preço que você salvou em cada item.",
+    "valueDefinitionMissing": "Sem valor próprio salvo. O Início mostra uma estimativa com PriceCharting e o que você pagou.",
+    "dataCardLink": "Abrir"
   },
   "r24a": {
     "navigation": {

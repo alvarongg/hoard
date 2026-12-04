@@ -255,15 +255,15 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             </fieldset>
           ))}
 
-        <fieldset className="grid grid-cols-2 gap-2 text-sm">
+        <fieldset className="grid min-w-0 grid-cols-2 gap-2 text-sm">
           <legend className="mb-1 font-medium">{t("mySearch.ranges")}</legend>
           {RANGE_KEYS.map((k) => (
-            <label key={k} className="flex flex-col gap-0.5 text-xs">
+            <label key={k} className="flex min-w-0 flex-col gap-0.5 text-xs">
               {t(RANGE_LABEL[k])}
               <input
                 type={RANGE_TYPE[k]}
                 min={RANGE_TYPE[k] === "number" ? 0 : undefined}
-                className="rounded border border-border bg-surface px-2 py-1 text-sm"
+                className="w-full min-w-0 rounded border border-border bg-surface px-2 py-1 text-sm"
                 value={state.ranges[k]}
                 onChange={(e) => update({ ranges: { ...state.ranges, [k]: e.target.value } })}
               />

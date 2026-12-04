@@ -117,3 +117,14 @@ describe("ChartContainer", () => {
     expect(await axe(container)).toHaveNoViolations();
   });
 });
+
+describe("ChartContainer empty state", () => {
+  it("shows the no-data message when every value is zero", () => {
+    const zeros: ChartSeries[] = [
+      { key: "z", label: "Z", marker: "circle", points: [{ label: "a", value: 0 }, { label: "b", value: 0 }] },
+    ];
+    render(<ChartContainer title="T" description="D" data={zeros}><div>chart</div></ChartContainer>);
+    expect(screen.getByText("No data for the chart")).toBeInTheDocument();
+    expect(screen.queryByText("chart")).not.toBeInTheDocument();
+  });
+});

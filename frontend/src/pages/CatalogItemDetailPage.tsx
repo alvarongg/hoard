@@ -103,22 +103,14 @@ export function CatalogItemDetailPage() {
           ]}
         />
       </div>
-      <div className="flex flex-wrap items-start gap-6">
+      <div className="grid items-start gap-6 md:grid-cols-[minmax(12rem,20rem)_minmax(0,1fr)]">
         <PhotoGallery
           images={item.images ?? []}
           coverUrl={item.coverImageUrl}
           coverLocalUrl={item.coverLocalUrl}
           title={item.title}
         />
-        {!hasPhoto && isAdmin && (
-          <p className="text-sm text-warning-fg" data-testid="no-photo-hint">
-            {t("sources.noPhotoHint")}{" "}
-            <a href="#photo-editor" className="underline">
-              {t("sources.noPhotoAction")}
-            </a>
-          </p>
-        )}
-        <div>
+        <div className="min-w-0">
         <h1 className="text-2xl font-bold">{item.title}</h1>
         {item.subtitle && <p className="text-content-muted">{item.subtitle}</p>}
         <div className="mt-1 flex flex-wrap gap-2 text-sm">
@@ -134,6 +126,23 @@ export function CatalogItemDetailPage() {
               <Badge label={t("catalogUx.edited")} tone="warning" />
             )}
         </div>
+        {item.variation && (
+          <p className="text-sm">
+            <span className="font-medium">{t("catalogItemEdit.variation")}:</span>{" "}
+            {item.variation}
+            {item.variationDetails ? ` — ${item.variationDetails}` : ""}
+          </p>
+        )}
+
+        {item.description && <p className="mt-2">{item.description}</p>}
+        {!hasPhoto && isAdmin && (
+          <p className="text-sm text-warning-fg" data-testid="no-photo-hint">
+            {t("sources.noPhotoHint")}{" "}
+            <a href="#photo-editor" className="underline">
+              {t("sources.noPhotoAction")}
+            </a>
+          </p>
+        )}
         </div>
       </div>
 
@@ -170,15 +179,6 @@ export function CatalogItemDetailPage() {
         )}
       </div>
 
-      {item.variation && (
-        <p className="text-sm">
-          <span className="font-medium">{t("catalogItemEdit.variation")}:</span>{" "}
-          {item.variation}
-          {item.variationDetails ? ` — ${item.variationDetails}` : ""}
-        </p>
-      )}
-
-      {item.description && <p>{item.description}</p>}
 
       <GlobalPriceCard catalogItemId={item.id} />
 

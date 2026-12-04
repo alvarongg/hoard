@@ -37,3 +37,12 @@ describe("amountOrDash", () => {
     expect(amountOrDash("17.86")).toBe("17.86");
   });
 });
+
+describe("pnlOrDash", () => {
+  it("returns a dash for zero without ROI and the figure otherwise", async () => {
+    const { pnlOrDash } = await import("./format");
+    expect(pnlOrDash("0.00", null)).toBe("—");
+    expect(pnlOrDash("0.00", "0.0")).toBe("0.00");
+    expect(pnlOrDash("12.50", null)).toBe("12.50");
+  });
+});
