@@ -47,7 +47,10 @@ export function useAssignableItems(params: AssignableParams, enabled: boolean) {
 
 export function useLocationMutations() {
   const queryClient = useQueryClient();
-  const refresh = () => queryClient.invalidateQueries({ queryKey: KEY });
+  const refresh = () => {
+    queryClient.invalidateQueries({ queryKey: KEY });
+    queryClient.invalidateQueries({ queryKey: ["shelf"] });
+  };
 
   const create = useMutation<LocationNode, Error, LocationInput>({
     mutationFn: locationsApi.create,

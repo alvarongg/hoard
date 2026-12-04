@@ -8,13 +8,14 @@ from __future__ import annotations
 
 from typing import Any
 
-from sqlalchemy import func, select
+from sqlalchemy import case, func, literal_column, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
 from api.models.collection import CollectionItem, membership_filter
 from api.models.image import ItemImage
 from api.services.cover_resolver import apply_covers
+from api.services.location_service import LocationService
 from core.text_search import escape_like, tokenize
 
 GROUPS = ("none", "location", "platform", "kind", "condition")
@@ -24,7 +25,6 @@ UNASSIGNED = ""
 
 _TITLE = func.coalesce(CollectionItem.title_override, CatalogItem.title)
 _GROUP_EXPR = {
-    "location": func.coalesce(CollectionItem.storage_location, UNASSIGNED),
     "platform": func.coalesce(Catalog.platform, UNASSIGNED),
     "kind": func.coalesce(Catalog.kind, UNASSIGNED),
     "condition": func.coalesce(CollectionItem.condition, UNASSIGNED),
@@ -37,6 +37,19 @@ _PHOTO = (
     .correlate(CollectionItem)
     .scalar_subquery()
 )
+
+
+def location_expr(paths: dict[str, str]):
+    """SQL expression: tree path of ``location_id``, else the legacy free-text, else ``""``.
+
+    Single source of truth for "where is this copy": the structured location wins and the
+    legacy ``storage_location`` text is only a fallback for items never moved into the tree.
+    """
+    legacy = func.coalesce(func.nullif(CollectionItem.storage_location, ""), UNASSIGNED)
+    if not paths:
+        return legacy
+    by_tree = case(paths, value=CollectionItem.location_id, else_=None)
+    return func.coalesce(by_tree, legacy)
 
 
 def _order(sort: str) -> list:
@@ -82,11 +95,12 @@ class ShelfService:
         sort = sort if sort in SORTS else "title"
         limit = max(1, min(MAX_PAGE_SIZE, limit))
         conds = self._where(collection_id, q)
-        group = _GROUP_EXPR.get(group_by)
+        location = location_expr(await self._location_paths())
+        group = location if group_by == "location" else _GROUP_EXPR.get(group_by)
         cols = [
             CollectionItem.id, _TITLE.label("title"), Catalog.platform, Catalog.kind,
             CatalogItem.release_year, CollectionItem.condition,
-            CollectionItem.storage_location, CatalogItem.cover_image_url,
+            location, CatalogItem.cover_image_url,
             _PHOTO.label("photo_path"), CatalogItem.images,
         ]
         if group is not None:
@@ -112,13 +126,17 @@ class ShelfService:
             "groups": await self._groups(conds, group),
         }
 
+    async def _location_paths(self) -> dict[str, str]:
+        tree = await LocationService(self._db).tree()
+        return {loc_id: tree.path(loc_id) or "" for loc_id in tree.by_id}
+
     async def _groups(self, conds: list, group) -> list[dict[str, Any]]:
         if group is None:
             return []
         rows = (
             await self._db.execute(
                 self._from(select(group.label("g"), func.count(CollectionItem.id)))
-                .where(*conds).group_by(group).order_by(group)
+                .where(*conds).group_by(literal_column("g")).order_by(literal_column("g"))
             )
         ).all()
         return [{"label": r[0], "count": r[1]} for r in rows]
