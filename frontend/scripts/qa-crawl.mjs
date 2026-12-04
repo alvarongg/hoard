@@ -268,6 +268,9 @@ async function auditPage(page, route, theme, vpName, vp, shotDir) {
     const sev = b.status >= 500 || b.status === 0 ? "high" : "medium";
     add(sev, "network", `${b.status || "FAILED"} ${b.url}${b.failure ? ` (${b.failure})` : ""}`);
   }
+  if (vp.mobile && !(await page.evaluate(() => matchMedia("(pointer: coarse)").matches))) {
+    add("info", "crawler", "touch emulation lost: (pointer: coarse) does not match");
+  }
   const checks = await page.evaluate(pageChecks, {
     minTarget: MIN_TARGET_PX,
     maxItems: MAX_ITEMS_PER_CHECK,
@@ -378,14 +381,17 @@ async function main() {
         serviceWorkers: "block",
       });
       await context.addInitScript((t) => localStorage.setItem("hoard.theme", t), theme);
-      const page = await context.newPage();
       for (const route of routes) {
         pages += 1;
+        // New page per route: a full-page screenshot resets the device-metrics override and
+        // drops touch emulation, so a reused page stops matching (pointer: coarse).
+        const page = await context.newPage();
         try {
           findings.push(...(await auditPage(page, route, theme, vpName, vp, shotDir)));
         } catch (e) {
           findings.push({ severity: "high", check: "crawler", route, theme, viewport: vpName, message: String(e.message).split("\n")[0] });
         }
+        await page.close().catch(() => {});
       }
       await context.close();
       console.log(`done ${vpName}/${theme}: ${findings.length} findings so far`);
