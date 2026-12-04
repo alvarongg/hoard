@@ -12,9 +12,9 @@ vi.mock("react-i18next", () => ({ useTranslation: () => ({ t: (key: string) => k
 describe("NotFoundPage", () => {
   it("links to home and search", () => {
     render(<MemoryRouter><NotFoundPage /></MemoryRouter>);
-    expect(screen.getByRole("heading", { name: "errors.notFound.title" })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "errors.notFound.home" })).toHaveAttribute("href", "/");
-    expect(screen.getByRole("link", { name: "errors.notFound.search" })).toHaveAttribute("href", "/search");
+    expect(screen.getByRole("heading", { name: "errors.pageNotFound.title" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "errors.pageNotFound.home" })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("link", { name: "errors.pageNotFound.search" })).toHaveAttribute("href", "/search");
   });
 
   it("has no accessibility violations", async () => {

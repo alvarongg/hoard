@@ -650,6 +650,12 @@
       "description": "No pudimos mostrar esta pantalla. Puedes reintentar o volver al inicio.",
       "retry": "Reintentar",
       "home": "Volver al inicio"
+    },
+    "pageNotFound": {
+      "title": "Página no encontrada",
+      "description": "La dirección que buscas no existe o fue movida.",
+      "home": "Ir al inicio",
+      "search": "Buscar"
     }
   },
   "search": {

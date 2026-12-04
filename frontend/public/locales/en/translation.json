@@ -650,6 +650,12 @@
       "description": "We could not show this screen. You can retry or go back home.",
       "retry": "Retry",
       "home": "Back to home"
+    },
+    "pageNotFound": {
+      "title": "Page not found",
+      "description": "The address you are looking for does not exist or was moved.",
+      "home": "Go to home",
+      "search": "Search"
     }
   },
   "search": {

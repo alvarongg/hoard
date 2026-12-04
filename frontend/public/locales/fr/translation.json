@@ -650,6 +650,12 @@
       "description": "Impossible d'afficher cet écran. Réessayez ou retournez à l'accueil.",
       "retry": "Réessayer",
       "home": "Retour à l'accueil"
+    },
+    "pageNotFound": {
+      "title": "Page introuvable",
+      "description": "L'adresse recherchée n'existe pas ou a été déplacée.",
+      "home": "Aller à l'accueil",
+      "search": "Rechercher"
     }
   },
   "search": {

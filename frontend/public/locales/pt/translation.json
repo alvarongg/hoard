@@ -650,6 +650,12 @@
       "description": "Não foi possível mostrar esta tela. Tente novamente ou volte ao início.",
       "retry": "Tentar novamente",
       "home": "Voltar ao início"
+    },
+    "pageNotFound": {
+      "title": "Página não encontrada",
+      "description": "O endereço procurado não existe ou foi movido.",
+      "home": "Ir para o início",
+      "search": "Pesquisar"
     }
   },
   "search": {

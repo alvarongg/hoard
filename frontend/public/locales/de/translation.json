@@ -650,6 +650,12 @@
       "description": "Dieser Bildschirm konnte nicht angezeigt werden. Versuchen Sie es erneut oder gehen Sie zur Startseite.",
       "retry": "Erneut versuchen",
       "home": "Zurück zur Startseite"
+    },
+    "pageNotFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Die gesuchte Adresse existiert nicht oder wurde verschoben.",
+      "home": "Zur Startseite",
+      "search": "Suchen"
     }
   },
   "search": {
