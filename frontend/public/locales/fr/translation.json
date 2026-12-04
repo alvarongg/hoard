@@ -87,7 +87,8 @@
     "multiCategory": "Multi Catégories",
     "mixed": "Mixte",
     "items": "Articles",
-    "itemCount": "{{count, number}} articles",
+    "itemCount_one": "{{count, number}} article",
+    "itemCount_other": "{{count, number}} articles",
     "editLabel": "Modifier {{name}}",
     "deleteLabel": "Supprimer {{name}}",
     "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette collection ?",
@@ -132,7 +133,8 @@
     },
     "grouped": {
       "title": "Articles par Catégorie",
-      "itemCount": "{{count, number}} articles",
+      "itemCount_one": "{{count, number}} article",
+      "itemCount_other": "{{count, number}} articles",
       "uncategorized": "Sans Catégorie"
     },
     "emptyFirstItem": "Pas encore d'articles dans cette collection. Ajoutez votre premier article pour commencer.",
@@ -492,7 +494,8 @@
     "search": {
       "label": "Rechercher dans la liste de souhaits",
       "placeholder": "Titre, notes, étiquettes ou catégorie",
-      "count": "{{count, number}} résultats"
+      "count_one": "{{count, number}} résultat",
+      "count_other": "{{count, number}} résultats"
     },
     "list": {
       "cover": "Couverture",
@@ -667,7 +670,8 @@
     "placeholder": "Rechercher des articles du catalogue...",
     "results": "Résultats de la Recherche",
     "resultsLabel": "Résultats de la recherche",
-    "resultCount": "{{count, number}} résultats trouvés",
+    "resultCount_one": "{{count, number}} résultat trouvé",
+    "resultCount_other": "{{count, number}} résultats trouvés",
     "noResults": "Aucun résultat trouvé",
     "noResultsHint": "Essayez d'ajuster votre recherche ou vos filtres",
     "enterQuery": "Entrez un terme de recherche pour commencer",
@@ -765,7 +769,8 @@
     "timeline": "Chronologie",
     "empty": "Aucune donnée à afficher",
     "retry": "Réessayer",
-    "itemsWithoutRate": "{{count, number}} articles sans taux de change : exclus des totaux"
+    "itemsWithoutRate_one": "{{count, number}} article sans taux de change : exclu des totaux",
+    "itemsWithoutRate_other": "{{count, number}} articles sans taux de change : exclus des totaux"
   },
   "charts": {
     "valuationOverTime": "Valeur dans le temps",
@@ -1109,7 +1114,8 @@
       "addToWishlist": "Ajouter à la liste de souhaits"
     },
     "ownership": {
-      "owned": "Vous l'avez déjà dans {{count, number}} collection(s)",
+      "owned_one": "Vous l'avez déjà dans {{count, number}} collection",
+      "owned_other": "Vous l'avez déjà dans {{count, number}} collections",
       "notOwned": "Vous ne l'avez encore dans aucune collection."
     },
     "addToCollection": {
@@ -1551,7 +1557,8 @@
     "searchAll": "Rechercher dans tous les catalogues…",
     "searchInCatalog": "Rechercher dans ce catalogue…",
     "results": "Résultats",
-    "resultsCount": "{{count, number}} résultats",
+    "resultsCount_one": "{{count, number}} résultat",
+    "resultsCount_other": "{{count, number}} résultats",
     "catalogList": "Catalogues disponibles ({{count, number}})",
     "edited": "Modifié",
     "filters": {
@@ -1659,7 +1666,8 @@
     "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}",
     "regional": {
       "title": "Variantes par région et langue",
-      "hint": "Cette édition existe en {{count, number}} variantes. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
+      "hint_one": "Cette édition existe en {{count, number}} variante. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
+      "hint_other": "Cette édition existe en {{count, number}} variantes. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
       "compare": "Comparaison des variantes",
       "variant": "Variante",
       "current": "Actuelle",
@@ -2014,9 +2022,10 @@
       "value": "Valeur estimée",
       "gain": "Plus-value latente",
       "paidUnknown": "{{count, number}} sans prix d'achat",
-      "sources": "Valeur : {{pc}} PriceCharting, {{obs}} observé, {{paid}} = prix payé",
+      "sources": "Valeur estimée : {{pc}} articles au prix PriceCharting, {{obs}} à un prix observé et {{paid}} au prix payé (pas encore de prix du marché).",
       "goals": "Progression des objectifs",
-      "noGoal": "{{count, number}} objets",
+      "noGoal_one": "{{count, number}} objet",
+      "noGoal_other": "{{count, number}} objets",
       "completion": "Progression de {{name}}"
     },
     "wishlist": {
@@ -2047,7 +2056,8 @@
     "movers": {
       "title": "Mouvements de prix",
       "period": "Période",
-      "days": "{{count, number}} jours",
+      "days_one": "{{count, number}} jour",
+      "days_other": "{{count, number}} jours",
       "wishlist": "Liste de souhaits",
       "owned": "Ma collection (valeur)",
       "drops": "Plus fortes baisses",
@@ -2146,7 +2156,8 @@
       "grid": "Grille",
       "list": "Liste"
     },
-    "count": "{{count, number}} résultats",
+    "count_one": "{{count, number}} résultat",
+    "count_other": "{{count, number}} résultats",
     "empty": "Aucun objet correspondant.",
     "emptyHint": "Essayez de retirer un filtre.",
     "pagination": "Pagination",
@@ -2232,7 +2243,8 @@
     "status": "Statut",
     "onLoan": "Prêté",
     "returnedOn": "Rendu le {{date}}",
-    "overdueDays": "{{count, number}} jours de retard",
+    "overdueDays_one": "{{count, number}} jour de retard",
+    "overdueDays_other": "{{count, number}} jours de retard",
     "lend": "Prêter",
     "lendError": "Impossible de prêter cet objet. Il est peut-être déjà prêté.",
     "lentTo": "Prêté à {{name}}",
@@ -2264,7 +2276,8 @@
     "intervalDays": "Répéter tous les (jours)",
     "schedule": "Planifier",
     "nonePending": "Aucun entretien en attente.",
-    "everyDays": "tous les {{count, number}} jours",
+    "everyDays_one": "tous les {{count, number}} jour",
+    "everyDays_other": "tous les {{count, number}} jours",
     "dueToday": "À faire aujourd'hui",
     "dueUpcoming": "À venir",
     "overdue": "En retard",
@@ -2287,8 +2300,10 @@
       "deductYes": "Marquer fait et déduire",
       "deductNo": "Marquer fait sans déduire",
       "deducted": "stock déduit",
-      "count": "{{count, number}} matériaux",
-      "countShort": "{{count, number}} matériaux, stock insuffisant",
+      "count_one": "{{count, number}} matériau",
+      "count_other": "{{count, number}} matériaux",
+      "countShort_one": "{{count, number}} matériau, stock insuffisant",
+      "countShort_other": "{{count, number}} matériaux, stock insuffisant",
       "unit": "Unité",
       "reusable": "Réutilisable : non déduit",
       "toolUnavailable": "outil indisponible",
@@ -2584,7 +2599,8 @@
   },
   "capture": {
     "shoot": "Prendre une photo",
-    "taken": "{{count, number}} photos en file",
+    "taken_one": "{{count, number}} photo en file",
+    "taken_other": "{{count, number}} photos en file",
     "assigned": "Photo attribuée.",
     "assignError": "Impossible d'envoyer la photo.",
     "queue": "Photos en file ({{count, number}})",
@@ -2686,7 +2702,8 @@
     "totalPnl": "P&L total",
     "chartTitle": "Réalisé vs non réalisé par collection",
     "chartDescription": "Résultat déjà réalisé par les ventes face à la valorisation latente des objets conservés",
-    "incomplete": "{{count, number}} objets exclus : un montant n'a pas pu être converti (taux de change manquant)"
+    "incomplete_one": "{{count, number}} objet exclu : un montant n'a pas pu être converti (taux de change manquant)",
+    "incomplete_other": "{{count, number}} objets exclus : un montant n'a pas pu être converti (taux de change manquant)"
   },
   "insurance": {
     "title": "Rapport d'assurance",
@@ -2732,7 +2749,8 @@
     "covers": "Jaquettes",
     "spines": "Tranches",
     "zoom": "Zoom",
-    "count": "{{count, number}} éléments",
+    "count_one": "{{count, number}} élément",
+    "count_other": "{{count, number}} éléments",
     "empty": "Aucun élément sur cette étagère",
     "unassigned": "Non attribué",
     "group": {
@@ -2837,7 +2855,8 @@
     },
     "ownedDetail": "Collection : {{collection}} · État : {{condition}}",
     "noCollection": "aucune collection",
-    "copies": "{{count, number}} exemplaires dans vos collections",
+    "copies_one": "{{count, number}} exemplaire dans vos collections",
+    "copies_other": "{{count, number}} exemplaires dans vos collections",
     "alsoWanted": "Il est aussi dans votre wishlist.",
     "wantedPrice": "Wishlist · prix le plus bas vu {{price}}",
     "wantedNoPrice": "Wishlist · aucun prix vu pour l'instant",
@@ -2874,6 +2893,17 @@
     "search": {
       "yearMinPlaceholder": "ex. 1990",
       "yearMaxPlaceholder": "ex. 2010"
+    }
+  },
+  "r24c": {
+    "scrollHint": "Faites défiler sur le côté pour voir plus de colonnes →",
+    "valueDefinition": "Valeur propre : le prix enregistré pour chaque article.",
+    "valueDefinitionMissing": "Aucune valeur propre enregistrée. L'accueil affiche une estimation avec PriceCharting et le prix payé.",
+    "dataCardLink": "Ouvrir"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Souhaits"
     }
   }
 }

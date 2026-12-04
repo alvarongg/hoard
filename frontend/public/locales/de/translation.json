@@ -87,7 +87,8 @@
     "multiCategory": "Mehrere Kategorien",
     "mixed": "Gemischt",
     "items": "Artikel",
-    "itemCount": "{{count, number}} Artikel",
+    "itemCount_one": "{{count, number}} Artikel",
+    "itemCount_other": "{{count, number}} Artikel",
     "editLabel": "{{name}} bearbeiten",
     "deleteLabel": "{{name}} löschen",
     "deleteConfirm": "Sind Sie sicher, dass Sie diese Sammlung löschen möchten?",
@@ -132,7 +133,8 @@
     },
     "grouped": {
       "title": "Artikel nach Kategorie",
-      "itemCount": "{{count, number}} Artikel",
+      "itemCount_one": "{{count, number}} Artikel",
+      "itemCount_other": "{{count, number}} Artikel",
       "uncategorized": "Ohne Kategorie"
     },
     "emptyFirstItem": "Noch keine Artikel in dieser Sammlung. Fügen Sie Ihren ersten Artikel hinzu, um loszulegen.",
@@ -492,7 +494,8 @@
     "search": {
       "label": "Wunschliste durchsuchen",
       "placeholder": "Titel, Notizen, Tags oder Kategorie",
-      "count": "{{count, number}} Ergebnisse"
+      "count_one": "{{count, number}} Ergebnis",
+      "count_other": "{{count, number}} Ergebnisse"
     },
     "list": {
       "cover": "Cover",
@@ -667,7 +670,8 @@
     "placeholder": "Katalogartikel suchen...",
     "results": "Suchergebnisse",
     "resultsLabel": "Suchergebnisse",
-    "resultCount": "{{count, number}} Ergebnisse gefunden",
+    "resultCount_one": "{{count, number}} Ergebnis gefunden",
+    "resultCount_other": "{{count, number}} Ergebnisse gefunden",
     "noResults": "Keine Ergebnisse gefunden",
     "noResultsHint": "Versuchen Sie, Ihre Suche oder Filter anzupassen",
     "enterQuery": "Geben Sie einen Suchbegriff ein, um zu beginnen",
@@ -765,7 +769,8 @@
     "timeline": "Zeitleiste",
     "empty": "Keine Daten vorhanden",
     "retry": "Erneut versuchen",
-    "itemsWithoutRate": "{{count, number}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
+    "itemsWithoutRate_one": "{{count, number}} Artikel ohne Wechselkurs: nicht in den Summen enthalten",
+    "itemsWithoutRate_other": "{{count, number}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
   },
   "charts": {
     "valuationOverTime": "Wert im Zeitverlauf",
@@ -1109,7 +1114,8 @@
       "addToWishlist": "Zur Wunschliste hinzufügen"
     },
     "ownership": {
-      "owned": "Bereits in {{count, number}} Sammlung(en) vorhanden",
+      "owned_one": "Bereits in {{count, number}} Sammlung vorhanden",
+      "owned_other": "Bereits in {{count, number}} Sammlungen vorhanden",
       "notOwned": "Noch in keiner Sammlung vorhanden."
     },
     "addToCollection": {
@@ -1551,7 +1557,8 @@
     "searchAll": "In allen Katalogen suchen…",
     "searchInCatalog": "In diesem Katalog suchen…",
     "results": "Ergebnisse",
-    "resultsCount": "{{count, number}} Ergebnisse",
+    "resultsCount_one": "{{count, number}} Ergebnis",
+    "resultsCount_other": "{{count, number}} Ergebnisse",
     "catalogList": "Verfügbare Kataloge ({{count, number}})",
     "edited": "Bearbeitet",
     "filters": {
@@ -1659,7 +1666,8 @@
     "didYouMean": "Keine exakten Treffer. Ähnliche Ergebnisse zu: {{title}}",
     "regional": {
       "title": "Varianten nach Region und Sprache",
-      "hint": "Diese Edition gibt es in {{count, number}} Varianten. Wähle die konkrete Variante für Sammlung oder Wunschliste.",
+      "hint_one": "Diese Edition gibt es in {{count, number}} Variante. Wähle die konkrete Variante für Sammlung oder Wunschliste.",
+      "hint_other": "Diese Edition gibt es in {{count, number}} Varianten. Wähle die konkrete Variante für Sammlung oder Wunschliste.",
       "compare": "Variantenvergleich",
       "variant": "Variante",
       "current": "Aktuell",
@@ -2014,9 +2022,10 @@
       "value": "Geschätzter Wert",
       "gain": "Nicht realisierter Gewinn",
       "paidUnknown": "{{count, number}} ohne Kaufpreis",
-      "sources": "Wert: {{pc}} PriceCharting, {{obs}} beobachtet, {{paid}} = Kaufpreis",
+      "sources": "Geschätzter Wert: {{pc}} Artikel mit PriceCharting-Preis, {{obs}} mit beobachtetem Preis und {{paid}} zum Kaufpreis (noch kein Marktpreis).",
       "goals": "Fortschritt der Ziele",
-      "noGoal": "{{count, number}} Objekte",
+      "noGoal_one": "{{count, number}} Objekt",
+      "noGoal_other": "{{count, number}} Objekte",
       "completion": "Fortschritt von {{name}}"
     },
     "wishlist": {
@@ -2047,7 +2056,8 @@
     "movers": {
       "title": "Preisbewegungen",
       "period": "Zeitraum",
-      "days": "{{count, number}} Tage",
+      "days_one": "{{count, number}} Tag",
+      "days_other": "{{count, number}} Tage",
       "wishlist": "Wunschliste",
       "owned": "Meine Sammlung (Wert)",
       "drops": "Größte Rückgänge",
@@ -2146,7 +2156,8 @@
       "grid": "Raster",
       "list": "Liste"
     },
-    "count": "{{count, number}} Ergebnisse",
+    "count_one": "{{count, number}} Ergebnis",
+    "count_other": "{{count, number}} Ergebnisse",
     "empty": "Keine passenden Objekte.",
     "emptyHint": "Entfernen Sie einen Filter.",
     "pagination": "Seitennavigation",
@@ -2232,7 +2243,8 @@
     "status": "Status",
     "onLoan": "Verliehen",
     "returnedOn": "Zurück am {{date}}",
-    "overdueDays": "{{count, number}} Tage überfällig",
+    "overdueDays_one": "{{count, number}} Tag überfällig",
+    "overdueDays_other": "{{count, number}} Tage überfällig",
     "lend": "Verleihen",
     "lendError": "Objekt konnte nicht verliehen werden. Möglicherweise ist es schon verliehen.",
     "lentTo": "Verliehen an {{name}}",
@@ -2264,7 +2276,8 @@
     "intervalDays": "Wiederholen alle (Tage)",
     "schedule": "Planen",
     "nonePending": "Keine offene Wartung.",
-    "everyDays": "alle {{count, number}} Tage",
+    "everyDays_one": "alle {{count, number}} Tag",
+    "everyDays_other": "alle {{count, number}} Tage",
     "dueToday": "Heute fällig",
     "dueUpcoming": "Anstehend",
     "overdue": "Überfällig",
@@ -2287,8 +2300,10 @@
       "deductYes": "Als erledigt markieren und abziehen",
       "deductNo": "Als erledigt markieren ohne abzuziehen",
       "deducted": "Bestand abgezogen",
-      "count": "{{count, number}} Materialien",
-      "countShort": "{{count, number}} Materialien, Bestand reicht nicht",
+      "count_one": "{{count, number}} Material",
+      "count_other": "{{count, number}} Materialien",
+      "countShort_one": "{{count, number}} Material, Bestand reicht nicht",
+      "countShort_other": "{{count, number}} Materialien, Bestand reicht nicht",
       "unit": "Einheit",
       "reusable": "Wiederverwendbar: nicht abgezogen",
       "toolUnavailable": "Werkzeug nicht verfügbar",
@@ -2584,7 +2599,8 @@
   },
   "capture": {
     "shoot": "Foto aufnehmen",
-    "taken": "{{count, number}} Fotos in der Warteschlange",
+    "taken_one": "{{count, number}} Foto in der Warteschlange",
+    "taken_other": "{{count, number}} Fotos in der Warteschlange",
     "assigned": "Foto zugeordnet.",
     "assignError": "Foto konnte nicht hochgeladen werden.",
     "queue": "Fotos in der Warteschlange ({{count, number}})",
@@ -2686,7 +2702,8 @@
     "totalPnl": "Gesamt-G&V",
     "chartTitle": "Realisiert vs. nicht realisiert je Sammlung",
     "chartDescription": "Durch Verkäufe realisiertes Ergebnis gegenüber der nicht realisierten Bewertung gehaltener Objekte",
-    "incomplete": "{{count, number}} Objekte ausgeschlossen: ein Betrag konnte nicht umgerechnet werden (Wechselkurs fehlt)"
+    "incomplete_one": "{{count, number}} Objekt ausgeschlossen: ein Betrag konnte nicht umgerechnet werden (Wechselkurs fehlt)",
+    "incomplete_other": "{{count, number}} Objekte ausgeschlossen: ein Betrag konnte nicht umgerechnet werden (Wechselkurs fehlt)"
   },
   "insurance": {
     "title": "Versicherungsbericht",
@@ -2732,7 +2749,8 @@
     "covers": "Cover",
     "spines": "Buchrücken",
     "zoom": "Zoom",
-    "count": "{{count, number}} Einträge",
+    "count_one": "{{count, number}} Eintrag",
+    "count_other": "{{count, number}} Einträge",
     "empty": "Keine Einträge in diesem Regal",
     "unassigned": "Nicht zugewiesen",
     "group": {
@@ -2837,7 +2855,8 @@
     },
     "ownedDetail": "Sammlung: {{collection}} · Zustand: {{condition}}",
     "noCollection": "keine Sammlung",
-    "copies": "{{count, number}} Exemplare in deinen Sammlungen",
+    "copies_one": "{{count, number}} Exemplar in deinen Sammlungen",
+    "copies_other": "{{count, number}} Exemplare in deinen Sammlungen",
     "alsoWanted": "Steht auch auf deiner Wunschliste.",
     "wantedPrice": "Wunschliste · niedrigster gesehener Preis {{price}}",
     "wantedNoPrice": "Wunschliste · noch kein Preis gesehen",
@@ -2874,6 +2893,17 @@
     "search": {
       "yearMinPlaceholder": "z. B. 1990",
       "yearMaxPlaceholder": "z. B. 2010"
+    }
+  },
+  "r24c": {
+    "scrollHint": "Seitlich wischen, um weitere Spalten zu sehen →",
+    "valueDefinition": "Eigener Wert: der pro Artikel gespeicherte Preis.",
+    "valueDefinitionMissing": "Kein eigener Wert gespeichert. Die Startseite zeigt eine Schätzung mit PriceCharting und dem Kaufpreis.",
+    "dataCardLink": "Öffnen"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Wunschliste"
     }
   }
 }

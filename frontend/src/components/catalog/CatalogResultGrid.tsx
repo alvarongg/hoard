@@ -62,6 +62,7 @@ export function CatalogResultGrid({
                 src={item.coverLocalUrl ?? item.coverUrl}
                 fallbackSrc={item.coverLocalUrl ? item.coverUrl : null}
                 title={item.title}
+                kind={item.kind}
                 size="fluid"
               />
               <div className="flex min-w-0 flex-1 flex-col gap-1">

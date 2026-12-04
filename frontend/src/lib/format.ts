@@ -84,3 +84,9 @@ export function amountOrDash(amount: string | number | null | undefined, currenc
   }
   return currency ? `${amount} ${currency}` : String(amount);
 }
+
+/** A profit/loss figure, or "—" when it is zero and no ROI backs it (the data is missing, not zero). */
+export function pnlOrDash(pnl: string | null | undefined, roi: string | null | undefined): string {
+  const isZero = !Number.isFinite(Number(pnl)) || Number(pnl) === 0;
+  return isZero && (roi === null || roi === undefined) ? EMPTY_VALUE : String(pnl);
+}

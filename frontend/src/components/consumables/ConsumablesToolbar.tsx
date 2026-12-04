@@ -44,7 +44,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
   ];
   return (
     <div className="flex flex-wrap items-end gap-4">
-      <div className="min-w-[14rem] flex-1">
+      <div className="w-full sm:w-auto sm:min-w-[14rem] sm:flex-1">
         <Input
           label={t("consumables.search")}
           type="search"
@@ -52,7 +52,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, search: e.target.value })}
         />
       </div>
-      <div className="min-w-[12rem]">
+      <div className="w-full sm:w-auto sm:min-w-[12rem]">
         <Select
           label={t("consumables.category")}
           options={options}
@@ -60,7 +60,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, category: e.target.value })}
         />
       </div>
-      <div className="min-w-[10rem]">
+      <div className="w-full sm:w-auto sm:min-w-[10rem]">
         <Select
           label={t("consumables.expiryFilter")}
           options={EXPIRY_FILTERS.map((value) => ({ value, label: t(`consumables.expiryFilters.${value || "all"}`) }))}
@@ -68,7 +68,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, expiry: e.target.value as ExpiryFilter })}
         />
       </div>
-      <div className="min-w-[10rem]">
+      <div className="w-full sm:w-auto sm:min-w-[10rem]">
         <Select
           label={t("consumables.sortBy")}
           options={SORTS.map((value) => ({ value, label: t(`consumables.sorts.${value}`) }))}

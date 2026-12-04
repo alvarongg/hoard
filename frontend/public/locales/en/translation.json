@@ -87,7 +87,8 @@
     "multiCategory": "Multi Category",
     "mixed": "Mixed",
     "items": "Items",
-    "itemCount": "{{count, number}} items",
+    "itemCount_one": "{{count, number}} item",
+    "itemCount_other": "{{count, number}} items",
     "editLabel": "Edit {{name}}",
     "deleteLabel": "Delete {{name}}",
     "deleteConfirm": "Are you sure you want to delete this collection?",
@@ -132,7 +133,8 @@
     },
     "grouped": {
       "title": "Items by Category",
-      "itemCount": "{{count, number}} items",
+      "itemCount_one": "{{count, number}} item",
+      "itemCount_other": "{{count, number}} items",
       "uncategorized": "Uncategorized"
     },
     "emptyFirstItem": "No items in this collection yet. Add your first item to get started.",
@@ -492,7 +494,8 @@
     "search": {
       "label": "Search the wishlist",
       "placeholder": "Title, notes, tags or category",
-      "count": "{{count, number}} results"
+      "count_one": "{{count, number}} result",
+      "count_other": "{{count, number}} results"
     },
     "list": {
       "cover": "Cover",
@@ -667,7 +670,8 @@
     "placeholder": "Search catalog items...",
     "results": "Search Results",
     "resultsLabel": "Search results",
-    "resultCount": "{{count, number}} results found",
+    "resultCount_one": "{{count, number}} result found",
+    "resultCount_other": "{{count, number}} results found",
     "noResults": "No results found",
     "noResultsHint": "Try adjusting your search or filters",
     "enterQuery": "Enter a search term to begin",
@@ -765,7 +769,8 @@
     "timeline": "Timeline",
     "empty": "No data to show",
     "retry": "Retry",
-    "itemsWithoutRate": "{{count, number}} items left out of the totals: no exchange rate for their currency"
+    "itemsWithoutRate_one": "{{count, number}} item left out of the totals: no exchange rate for their currency",
+    "itemsWithoutRate_other": "{{count, number}} items left out of the totals: no exchange rate for their currency"
   },
   "charts": {
     "valuationOverTime": "Value over time",
@@ -1109,7 +1114,8 @@
       "addToWishlist": "Add to wishlist"
     },
     "ownership": {
-      "owned": "You already own it in {{count, number}} collection(s)",
+      "owned_one": "You already own it in {{count, number}} collection",
+      "owned_other": "You already own it in {{count, number}} collections",
       "notOwned": "You don't own this in any collection yet."
     },
     "addToCollection": {
@@ -1551,7 +1557,8 @@
     "searchAll": "Search all catalogs…",
     "searchInCatalog": "Search this catalog…",
     "results": "Results",
-    "resultsCount": "{{count, number}} results",
+    "resultsCount_one": "{{count, number}} result",
+    "resultsCount_other": "{{count, number}} results",
     "catalogList": "Available catalogs ({{count, number}})",
     "edited": "Edited",
     "filters": {
@@ -1659,7 +1666,8 @@
     "didYouMean": "No exact matches. Showing results similar to: {{title}}",
     "regional": {
       "title": "Region and language variants",
-      "hint": "This edition exists in {{count, number}} variants. Pick the specific one to add it to your collection or wishlist.",
+      "hint_one": "This edition exists in {{count, number}} variant. Pick the specific one to add it to your collection or wishlist.",
+      "hint_other": "This edition exists in {{count, number}} variants. Pick the specific one to add it to your collection or wishlist.",
       "compare": "Variant comparison",
       "variant": "Variant",
       "current": "Current",
@@ -2014,9 +2022,10 @@
       "value": "Estimated value",
       "gain": "Unrealized gain",
       "paidUnknown": "{{count, number}} without purchase price",
-      "sources": "Value: {{pc}} PriceCharting, {{obs}} observed, {{paid}} = amount paid",
+      "sources": "Estimated value: {{pc}} items at PriceCharting price, {{obs}} at an observed price, {{paid}} at what you paid (no market price yet).",
       "goals": "Goal progress",
-      "noGoal": "{{count, number}} items",
+      "noGoal_one": "{{count, number}} item",
+      "noGoal_other": "{{count, number}} items",
       "completion": "Progress of {{name}}"
     },
     "wishlist": {
@@ -2047,7 +2056,8 @@
     "movers": {
       "title": "Price movements",
       "period": "Period",
-      "days": "{{count, number}} days",
+      "days_one": "{{count, number}} day",
+      "days_other": "{{count, number}} days",
       "wishlist": "Wishlist",
       "owned": "My collection (value)",
       "drops": "Biggest drops",
@@ -2146,7 +2156,8 @@
       "grid": "Grid",
       "list": "List"
     },
-    "count": "{{count, number}} results",
+    "count_one": "{{count, number}} result",
+    "count_other": "{{count, number}} results",
     "empty": "No matching items.",
     "emptyHint": "Try removing a filter.",
     "pagination": "Pagination",
@@ -2232,7 +2243,8 @@
     "status": "Status",
     "onLoan": "On loan",
     "returnedOn": "Returned {{date}}",
-    "overdueDays": "{{count, number}} days overdue",
+    "overdueDays_one": "{{count, number}} day overdue",
+    "overdueDays_other": "{{count, number}} days overdue",
     "lend": "Lend",
     "lendError": "Could not lend this item. It may already be on loan.",
     "lentTo": "Lent to {{name}}",
@@ -2264,7 +2276,8 @@
     "intervalDays": "Repeat every (days)",
     "schedule": "Schedule",
     "nonePending": "No pending maintenance.",
-    "everyDays": "every {{count, number}} days",
+    "everyDays_one": "every {{count, number}} day",
+    "everyDays_other": "every {{count, number}} days",
     "dueToday": "Due today",
     "dueUpcoming": "Upcoming",
     "overdue": "Overdue",
@@ -2287,8 +2300,10 @@
       "deductYes": "Mark done and subtract",
       "deductNo": "Mark done without subtracting",
       "deducted": "stock subtracted",
-      "count": "{{count, number}} materials",
-      "countShort": "{{count, number}} materials, stock is short",
+      "count_one": "{{count, number}} material",
+      "count_other": "{{count, number}} materials",
+      "countShort_one": "{{count, number}} material, stock is short",
+      "countShort_other": "{{count, number}} materials, stock is short",
       "unit": "Unit",
       "reusable": "Reusable: not deducted",
       "toolUnavailable": "tool not available",
@@ -2584,7 +2599,8 @@
   },
   "capture": {
     "shoot": "Take photo",
-    "taken": "{{count, number}} photos queued",
+    "taken_one": "{{count, number}} photo queued",
+    "taken_other": "{{count, number}} photos queued",
     "assigned": "Photo assigned.",
     "assignError": "Could not upload the photo.",
     "queue": "Queued photos ({{count, number}})",
@@ -2686,7 +2702,8 @@
     "totalPnl": "Total P&L",
     "chartTitle": "Realized vs unrealized by collection",
     "chartDescription": "Profit or loss already realized by sales versus the unrealized valuation of items held",
-    "incomplete": "{{count, number}} items excluded: an amount could not be converted (missing exchange rate)"
+    "incomplete_one": "{{count, number}} item excluded: an amount could not be converted (missing exchange rate)",
+    "incomplete_other": "{{count, number}} items excluded: an amount could not be converted (missing exchange rate)"
   },
   "insurance": {
     "title": "Insurance report",
@@ -2732,7 +2749,8 @@
     "covers": "Covers",
     "spines": "Spines",
     "zoom": "Zoom",
-    "count": "{{count, number}} items",
+    "count_one": "{{count, number}} item",
+    "count_other": "{{count, number}} items",
     "empty": "No items on this shelf",
     "unassigned": "Unassigned",
     "group": {
@@ -2837,7 +2855,8 @@
     },
     "ownedDetail": "Collection: {{collection}} · Condition: {{condition}}",
     "noCollection": "no collection",
-    "copies": "{{count, number}} copies in your collections",
+    "copies_one": "{{count, number}} copy in your collections",
+    "copies_other": "{{count, number}} copies in your collections",
     "alsoWanted": "It is also on your wishlist.",
     "wantedPrice": "Wishlist · lowest sighted price {{price}}",
     "wantedNoPrice": "Wishlist · no price sighted yet",
@@ -2874,6 +2893,17 @@
     "search": {
       "yearMinPlaceholder": "e.g. 1990",
       "yearMaxPlaceholder": "e.g. 2010"
+    }
+  },
+  "r24c": {
+    "scrollHint": "Swipe sideways to see more columns →",
+    "valueDefinition": "Own value: price you saved for each item.",
+    "valueDefinitionMissing": "No own value saved. Home shows an estimate using PriceCharting and what you paid.",
+    "dataCardLink": "Open"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Wishlist"
     }
   }
 }

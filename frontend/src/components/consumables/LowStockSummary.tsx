@@ -8,25 +8,25 @@ export function LowStockSummary({ summary }: { summary: ConsumableSummary }) {
   const { t, i18n } = useTranslation();
   return (
     <section aria-label={t("consumables.summaryTitle")} className="grid gap-3 md:grid-cols-[auto_1fr]">
-      <dl className="grid grid-cols-5 gap-3 text-center">
-        <div className="rounded-lg border border-border bg-surface px-4 py-2">
-          <dt className="text-xs text-content-muted">{t("consumables.totalCount")}</dt>
+      <dl className="grid grid-cols-2 gap-3 text-center sm:grid-cols-5">
+        <div className="rounded-lg border border-border bg-surface px-3 py-2 sm:px-4">
+          <dt className="break-words text-xs text-content-muted">{t("consumables.totalCount")}</dt>
           <dd className="text-xl font-bold">{summary.total}</dd>
         </div>
-        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-4 py-2">
-          <dt className="text-xs text-content">{t("consumables.lowCount")}</dt>
+        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-3 py-2 sm:px-4">
+          <dt className="break-words text-xs text-content">{t("consumables.lowCount")}</dt>
           <dd className="text-xl font-bold">{summary.lowCount}</dd>
         </div>
-        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-4 py-2">
-          <dt className="text-xs text-content">{t("consumables.outCount")}</dt>
+        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-3 py-2 sm:px-4">
+          <dt className="break-words text-xs text-content">{t("consumables.outCount")}</dt>
           <dd className="text-xl font-bold">{summary.outCount}</dd>
         </div>
-        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-4 py-2">
-          <dt className="text-xs text-content">{t("consumables.expiringCount")}</dt>
+        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-3 py-2 sm:px-4">
+          <dt className="break-words text-xs text-content">{t("consumables.expiringCount")}</dt>
           <dd className="text-xl font-bold">{summary.expiringCount}</dd>
         </div>
-        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-4 py-2">
-          <dt className="text-xs text-content">{t("consumables.expiredCount")}</dt>
+        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-3 py-2 sm:px-4">
+          <dt className="break-words text-xs text-content">{t("consumables.expiredCount")}</dt>
           <dd className="text-xl font-bold">{summary.expiredCount}</dd>
         </div>
       </dl>

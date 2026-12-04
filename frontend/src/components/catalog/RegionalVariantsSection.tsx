@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useRegionalVariants } from "../../hooks/useCatalogSearch";
 import type { RegionalVariant } from "../../types/catalogSearch";
 import { Badge } from "../ui/Badge";
+import { groupRegionalVariants } from "../../lib/regionalVariants";
 
 const FIELD_LABELS: ReadonlyArray<keyof RegionalVariant> = [
   "region",
@@ -27,10 +28,6 @@ const FIELD_KEYS: Record<string, string> = {
   pricecharting_url: "pricechartingUrl",
 };
 
-function label(v: RegionalVariant): string {
-  return [v.region, v.country, v.language].filter(Boolean).join(" · ") || v.title;
-}
-
 /** Region/language variants of this exact edition, each linking to its own item. */
 export function RegionalVariantsSection({
   itemId,
@@ -45,7 +42,9 @@ export function RegionalVariantsSection({
   if (!data || data.variants.length < 2) return null;
   const from = (location.state as { from?: string } | null)?.from;
   const differing = new Set(data.differingFields.map((f) => FIELD_KEYS[f]).filter(Boolean));
-  const columns = FIELD_LABELS.filter((f) => differing.has(f));
+  const inLabel = new Set(["region", "country", "language"]);
+  const columns = FIELD_LABELS.filter((f) => differing.has(f) && !inLabel.has(f));
+  const groups = groupRegionalVariants(data.variants);
 
   return (
     <section aria-labelledby="regional-variants-title" className="mt-2">
@@ -56,7 +55,7 @@ export function RegionalVariantsSection({
         {t("catalogUx.regional.hint", { count: data.variants.length })}
       </p>
       <ul className="mt-2 flex flex-wrap gap-2" aria-label={t("catalogUx.regional.title")}>
-        {data.variants.map((v) => (
+        {groups.map(({ variant: v, count, label }) => (
           <li key={v.id}>
             <Link
               to={`/catalogs/${catalogId}/items/${v.id}`}
@@ -64,13 +63,14 @@ export function RegionalVariantsSection({
               aria-current={v.isCurrent ? "page" : undefined}
               className="inline-flex items-center rounded-full border border-border px-3 py-1 text-sm hover:border-accent max-sm:min-h-11 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent aria-[current=page]:border-accent aria-[current=page]:bg-accent/10"
             >
-              {label(v)}
+              {label}
+              {count > 1 && <span className="ml-1 text-content-muted">×{count}</span>}
             </Link>
           </li>
         ))}
       </ul>
       {columns.length > 0 && (
-        <div className="mt-3 overflow-x-auto">
+        <div className="mt-3 max-w-4xl overflow-x-auto">
           <table className="w-full text-left text-sm">
             <caption className="sr-only">{t("catalogUx.regional.compare")}</caption>
             <thead>
@@ -84,11 +84,12 @@ export function RegionalVariantsSection({
               </tr>
             </thead>
             <tbody>
-              {data.variants.map((v) => (
+              {groups.map(({ variant: v, count, label }) => (
                 <tr key={v.id} className="border-t border-border">
                   <th scope="row" className="py-1 pr-3 font-medium">
                     {v.isCurrent && <Badge label={t("catalogUx.regional.current")} tone="success" />}{" "}
-                    {label(v)}
+                    {label}
+                    {count > 1 && <span className="ml-1 text-content-muted">×{count}</span>}
                   </th>
                   {columns.map((c) => (
                     <td key={c} className="py-1 pr-3">
