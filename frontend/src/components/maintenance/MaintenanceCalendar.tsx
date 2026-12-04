@@ -62,7 +62,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
   }
   return (
     <table className="w-full table-fixed border-collapse text-sm">
-      <caption className="mb-2 text-left text-lg font-semibold capitalize">{title}</caption>
+      <caption className="mb-2 text-left text-lg font-semibold first-letter:uppercase">{title}</caption>
       <thead>
         <tr>
           {weekdays.map((day) => (

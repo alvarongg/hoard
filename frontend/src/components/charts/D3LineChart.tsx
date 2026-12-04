@@ -49,6 +49,8 @@ const ACTIVE_R = 6;
 const HIT_R = 10;
 const TOOLTIP_PCT_FLIP = 60;
 const DIMMED_OPACITY = 0.25;
+const DENSE_POINTS = 60;
+const DENSE_POINT_R = 1.5;
 const ACTIVE_SCALE = ACTIVE_R / POINT_R;
 
 interface Hit {
@@ -285,7 +287,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                         <motion.circle
                           cx={x(p.x)}
                           cy={y(p.y)}
-                          r={POINT_R}
+                          r={s.points.length > DENSE_POINTS ? DENSE_POINT_R : POINT_R}
                           fill={s.color}
                           stroke={isActive ? "currentColor" : "transparent"}
                           strokeWidth={isActive ? 1 : HIT_R * 2}

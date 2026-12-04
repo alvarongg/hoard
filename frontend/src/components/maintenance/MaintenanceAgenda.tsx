@@ -26,7 +26,7 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
 
   return (
     <section aria-label={title}>
-      <h2 className="mb-2 text-lg font-semibold capitalize">{title}</h2>
+      <h2 className="mb-2 text-lg font-semibold first-letter:uppercase">{title}</h2>
       {withEvents.length === 0 && <p className="text-sm text-content-muted">{t("maintenance.agendaEmpty")}</p>}
       <ol className="flex flex-col gap-3">
         {withEvents.map((d) => (
@@ -35,7 +35,7 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
             aria-current={d === today ? "date" : undefined}
             className={`rounded-lg border p-3 ${d === today ? "border-accent bg-accent-soft" : "border-border bg-surface"}`}
           >
-            <h3 className="text-sm font-semibold capitalize">
+            <h3 className="text-sm font-semibold first-letter:uppercase">
               {dayLabel(d)}
               {d === today && <span className="ml-2 text-xs text-accent-fg">· {t("maintenance.today")}</span>}
             </h3>

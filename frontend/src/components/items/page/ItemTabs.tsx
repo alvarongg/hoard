@@ -54,7 +54,7 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
     <Tabs value={current} onValueChange={select} className="mt-4">
       <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={`flex-nowrap overflow-x-auto ${MOBILE_FADE}`}>
         {ITEM_TABS.map((id) => (
-          <TabsTrigger key={id} value={id} className="whitespace-nowrap max-sm:min-h-11">
+          <TabsTrigger key={id} value={id} className="shrink-0 whitespace-nowrap max-sm:min-h-11">
             {t(ITEM_TAB_LABEL_KEYS[id])}
             {Boolean(counts[id]) && (
               <span
