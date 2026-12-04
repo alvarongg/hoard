@@ -475,13 +475,13 @@ function HitCard({
           </p>
         )}
         {options.length > 0 && (
-          <div className="flex items-center gap-2 pt-1">
+          <div className="flex flex-wrap items-center gap-2 pt-1">
             <label className="sr-only" htmlFor={`add-${hit.id}`}>
               {t("mySearch.addToLabel", { title: hit.title })}
             </label>
             <SelectControl
               id={`add-${hit.id}`}
-              className="min-w-0 flex-1 py-1 pl-2 text-xs"
+              className="min-w-[13rem] flex-1 py-1 pl-2 text-xs"
               value={target}
               onChange={(e) => setTarget(e.target.value)}
             >

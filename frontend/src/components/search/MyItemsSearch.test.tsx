@@ -91,6 +91,14 @@ describe("MyItemsSearch", () => {
     await waitFor(() => expect(collectionSearchApi.addToCollection).toHaveBeenCalledWith("i1", "c2"));
   });
 
+  it("lets the add-to select keep its placeholder width and wrap the button below", async () => {
+    renderSearch();
+    await screen.findByText("Tetris");
+    const select = screen.getByLabelText("mySearch.addToLabel");
+    expect(select.className).toContain("min-w-[13rem]");
+    expect(select.parentElement?.className).toContain("flex-wrap");
+  });
+
   it("shows value, paid and change of each hit", async () => {
     renderSearch();
     await screen.findByText("Tetris");

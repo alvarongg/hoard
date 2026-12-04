@@ -344,7 +344,7 @@ async function main() {
   const shotDir = path.join(OUT_DIR, "screenshots");
   fs.mkdirSync(shotDir, { recursive: true });
 
-  const browser = await chromium.launch();
+  let browser = await chromium.launch();
   const bootstrap = await browser.newContext();
   if (process.env.QA_SESSION_COOKIE) {
     await bootstrap.addCookies([{ name: SESSION_COOKIE, value: process.env.QA_SESSION_COOKIE, url: BASE_URL }]);
@@ -364,6 +364,10 @@ async function main() {
   let pages = 0;
   for (const vpName of vpNames) {
     const vp = VIEWPORTS[vpName];
+    // Fresh browser per viewport: Chromium keeps the first context's pointer/hover media
+    // features, so a touch viewport after a desktop one would not match (pointer: coarse).
+    await browser.close();
+    browser = await chromium.launch();
     for (const theme of themes) {
       const context = await browser.newContext({
         storageState: storage,
