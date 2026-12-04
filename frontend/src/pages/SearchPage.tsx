@@ -86,7 +86,7 @@ export function SearchPage() {
       </div>
 
       {/* Search mode notice */}
-      {searchMode === "degraded" && (
+      {Boolean(filters.q?.trim()) && data && searchMode === "degraded" && (
         <div className="mt-4">
           <SearchModeNotice mode={searchMode} />
         </div>

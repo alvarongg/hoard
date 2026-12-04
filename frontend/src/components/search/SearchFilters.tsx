@@ -228,7 +228,7 @@ export function SearchFilters({
             max={2200}
             value={filters.yearMin ?? ""}
             onChange={(e) => handleYearChange("yearMin", e.target.value)}
-            placeholder="1800"
+            placeholder={t("r24b.search.yearMinPlaceholder")}
             className="placeholder:text-content-muted mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
@@ -247,7 +247,7 @@ export function SearchFilters({
             max={2200}
             value={filters.yearMax ?? ""}
             onChange={(e) => handleYearChange("yearMax", e.target.value)}
-            placeholder={String(new Date().getFullYear())}
+            placeholder={t("r24b.search.yearMaxPlaceholder")}
             className="placeholder:text-content-muted mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>

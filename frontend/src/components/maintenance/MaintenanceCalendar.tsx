@@ -1,3 +1,5 @@
+import type { TFunction } from "i18next";
+import { formatDate } from "../../lib/format";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { monthGrid, toIsoDate } from "../../lib/dates";
@@ -19,9 +21,13 @@ interface MaintenanceCalendarProps {
 const DAY_MS = 86400000;
 const REFERENCE_MONDAY = new Date(2024, 0, 1);
 
-function entryTitle(entry: MaintenanceEntry): string {
+function entryTitle(entry: MaintenanceEntry, t: TFunction, language: string): string {
+  const dates =
+    entry.isDone && entry.doneDate
+      ? [t("r24b.maintenance.plannedDone", { planned: formatDate(entry.dueDate, language), done: formatDate(entry.doneDate, language) })]
+      : [];
   const materials = (entry.materials ?? []).map((m) => `${m.name} × ${m.quantity} ${m.unit}`);
-  return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...materials].join("\n");
+  return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...dates, ...materials].join("\n");
 }
 
 
@@ -91,9 +97,9 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
                       <Link
                         to={entryLink(entry)}
                         className={`block line-clamp-2 break-words rounded px-1 text-xs ${entryTone(entry)}`}
-                        title={entryTitle(entry)}
+                        title={entryTitle(entry, t, i18n.language)}
                       >
-                        {entry.isDone ? `✓ ${t("maintenance.entryDone")}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
+                        {entry.isDone ? `✓ ${t("maintenance.entryDone")}${entry.doneDate && entry.doneDate !== entry.dueDate ? ` (${formatDate(entry.doneDate, i18n.language)})` : ""}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
                         {entry.itemTitle} · {entry.maintenanceType}
                         {(entry.materials?.length ?? 0) > 0 && (
                           <span>

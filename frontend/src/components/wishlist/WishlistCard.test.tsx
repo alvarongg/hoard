@@ -98,10 +98,16 @@ describe("WishlistCard", () => {
     expect(screen.getByText("Urgency: High")).toBeInTheDocument();
   });
 
-  it("labels priority and urgency so equal values are distinguishable", () => {
+  it("hides the default priority and urgency (Medium) to reduce noise", () => {
     renderCard({ priority: 3, urgency: "medium" });
-    expect(screen.getByText("Priority: Medium")).toBeInTheDocument();
-    expect(screen.getByText("Urgency: Medium")).toBeInTheDocument();
+    expect(screen.queryByText("Priority: Medium")).not.toBeInTheDocument();
+    expect(screen.queryByText("Urgency: Medium")).not.toBeInTheDocument();
+  });
+
+  it("shows priority and urgency when they differ from the default", () => {
+    renderCard({ priority: 1, urgency: "high" });
+    expect(screen.getByText(/Priority:/)).toBeInTheDocument();
+    expect(screen.getByText("Urgency: High")).toBeInTheDocument();
   });
 
   it("shows the category path, region and year of the item", () => {

@@ -34,8 +34,9 @@ export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
 
   return (
     <fieldset className="rounded-md border border-border p-3">
-      <legend className="px-1 text-sm font-semibold text-content">{t("parts.title")}</legend>
-      <ul className="flex flex-col gap-3">
+      {/* Floated legend sits inside the box: a plain one straddles the top border and offsets the box ~10px. */}
+      <legend className="float-left mb-3 w-full p-0 text-sm font-semibold text-content">{t("parts.title")}</legend>
+      <ul className="clear-both flex flex-col gap-3">
         {template.map((tpl) => {
           const part = byKey.get(tpl.key) ?? { key: tpl.key, isPresent: false };
           const name = partName(t, tpl.key, tpl.nameEs);
@@ -43,7 +44,7 @@ export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
           return (
             <li
               key={tpl.key}
-              className="grid items-end gap-2 sm:grid-cols-[minmax(9rem,1fr)_10rem_minmax(8rem,1.5fr)]"
+              className="grid items-center gap-2 sm:grid-cols-[minmax(9rem,1fr)_10rem_minmax(8rem,1.5fr)]"
             >
               <label className="flex items-center gap-2 text-sm font-medium">
                 <input
@@ -64,7 +65,7 @@ export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
                 )}
               </label>
               <div className="flex flex-col gap-1">
-                <label htmlFor={`${base}-cond`} className="text-xs text-content-muted">
+                <label htmlFor={`${base}-cond`} className="sr-only">
                   {t("parts.conditionOf", { part: name })}
                 </label>
                 <SelectControl
@@ -85,7 +86,7 @@ export function PartsEditor({ template, value, onChange }: PartsEditorProps) {
                 </SelectControl>
               </div>
               <div className="flex flex-col gap-1">
-                <label htmlFor={`${base}-notes`} className="text-xs text-content-muted">
+                <label htmlFor={`${base}-notes`} className="sr-only">
                   {t("parts.notesOf", { part: name })}
                 </label>
                 <input

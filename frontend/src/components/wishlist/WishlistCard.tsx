@@ -14,6 +14,10 @@ import { OwnershipNotice } from "./OwnershipNotice";
 import { WishlistCollectionChips } from "./WishlistCollectionChips";
 import { LowestSightingSummary } from "./LowestSightingSummary";
 
+/** Defaults are not shown on cards: only values that differ carry information. */
+const DEFAULT_PRIORITY = 3;
+const DEFAULT_URGENCY = "medium";
+
 interface WishlistCardProps {
   item: WishlistItem;
   onEdit: (id: string) => void;
@@ -72,8 +76,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
           <ItemOriginChips origin={item.origin} className="mt-1" />
 
           <div className="mt-2 flex flex-wrap gap-2">
-            <PriorityBadge priority={item.priority} />
-            <UrgencyBadge urgency={item.urgency} />
+            {item.priority !== DEFAULT_PRIORITY && <PriorityBadge priority={item.priority} />}
+            {item.urgency !== DEFAULT_URGENCY && <UrgencyBadge urgency={item.urgency} />}
             {(item.pendingImages ?? 0) > 0 && item.catalogId && (
               <Link to={`/catalogs/${item.catalogId}/items/${item.catalogItemId}`}>
                 <Badge label={t("wishlist.pendingImages", { count: item.pendingImages })} tone="warning" />

@@ -117,10 +117,18 @@ describe("SearchPage", () => {
     ).toBeInTheDocument();
   });
 
-  it("shows the degraded search-mode notice", () => {
+  it("does not show the degraded notice when there is no text query", async () => {
     renderWithProviders(<SearchPage />);
+    await screen.findByRole("region", { name: "Results" });
+    expect(screen.queryByText("Search is running in degraded mode")).not.toBeInTheDocument();
+  });
+
+  it("shows the degraded search-mode notice for a text query answered in degraded mode", async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<SearchPage />);
+    await user.type(screen.getByRole("searchbox"), "zelda");
     expect(
-      screen.getByText("Search is running in degraded mode"),
+      await screen.findByText("Search is running in degraded mode"),
     ).toBeInTheDocument();
   });
 
