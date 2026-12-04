@@ -1088,7 +1088,8 @@
   "catalogLibrary": {
     "title": "Catálogos oficiales",
     "description": "Cargá catálogos publicados en el repositorio del proyecto.",
-    "items": "ítems",
+    "items_one": "{{count, number}} ítem",
+    "items_other": "{{count, number}} ítems",
     "load": "Cargar",
     "loading": "Cargando…",
     "loaded": "Cargado: {{created}} creados, {{updated}} actualizados, {{skipped}} omitidos.",
@@ -2299,7 +2300,9 @@
     "expirySoon": "Vence: {{name}}",
     "expiryExpired": "Vencido: {{name}}",
     "today": "Hoy",
-    "agendaEmpty": "No hay tareas ni vencimientos este mes."
+    "agendaEmpty": "No hay tareas ni vencimientos este mes.",
+    "agendaTodayEmpty": "Nada programado para hoy.",
+    "entryDone": "Hecho"
   },
   "tags": {
     "title": "Etiquetas",

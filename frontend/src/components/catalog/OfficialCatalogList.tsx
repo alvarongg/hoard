@@ -39,7 +39,7 @@ export function OfficialCatalogList() {
   return (
     <div>
       {data?.source && (
-        <p className="mb-2 text-xs text-content-muted">
+        <p className="mb-2 text-xs text-content-muted [overflow-wrap:anywhere]">
           {data.source.kind === "remote"
             ? t("catalogLibrary.sourceRemote", { url: data.source.location })
             : t("catalogLibrary.sourceLocal")}
@@ -63,13 +63,13 @@ export function OfficialCatalogList() {
         {catalogs.map((c) => (
           <li
             key={c.id}
-            className="flex items-center justify-between rounded-lg border border-border p-3"
+            className="flex items-center justify-between gap-3 rounded-lg border border-border p-3"
           >
             <div>
               <p className="font-medium text-content">{c.name}</p>
               <p className="text-sm text-content-muted">
-                {c.system} · v{c.version} · {c.itemCount ?? 0}{" "}
-                {t("catalogLibrary.items")}
+                {c.system} · v{c.version} ·
+                {t("catalogLibrary.items", { count: c.itemCount ?? 0 })}
               </p>
             </div>
             <button

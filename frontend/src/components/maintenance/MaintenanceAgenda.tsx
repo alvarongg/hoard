@@ -17,6 +17,9 @@ interface MaintenanceAgendaProps {
 export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesByDate }: MaintenanceAgendaProps) {
   const { t, i18n } = useTranslation();
   const withEvents = days.filter(
+    (d) => d === today || (entriesByDate.get(d)?.length ?? 0) + (expiriesByDate.get(d)?.length ?? 0) > 0,
+  );
+  const hasAnyEvent = days.some(
     (d) => (entriesByDate.get(d)?.length ?? 0) + (expiriesByDate.get(d)?.length ?? 0) > 0,
   );
   const dayLabel = (iso: string) =>
@@ -27,7 +30,7 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
   return (
     <section aria-label={title}>
       <h2 className="mb-2 text-lg font-semibold first-letter:uppercase">{title}</h2>
-      {withEvents.length === 0 && <p className="text-sm text-content-muted">{t("maintenance.agendaEmpty")}</p>}
+      {!hasAnyEvent && <p className="text-sm text-content-muted">{t("maintenance.agendaEmpty")}</p>}
       <ol className="flex flex-col gap-3">
         {withEvents.map((d) => (
           <li
@@ -40,12 +43,15 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
               {d === today && <span className="ml-2 text-xs text-accent-fg">· {t("maintenance.today")}</span>}
             </h3>
             <ul className="mt-2 flex flex-col gap-2">
+              {(entriesByDate.get(d)?.length ?? 0) + (expiriesByDate.get(d)?.length ?? 0) === 0 && (
+                <li className="text-sm text-content-muted">{t("maintenance.agendaTodayEmpty")}</li>
+              )}
               {(entriesByDate.get(d) ?? []).map((entry) => (
                 <li key={entry.id}>
                   <Link to={entryLink(entry)} className={`flex min-h-11 items-center gap-2 rounded px-2 py-1 text-sm ${entryTone(entry)}`}>
                     <span aria-hidden="true">🔧</span>
                     <span className="break-words">
-                      {entry.isOverdue && !entry.isDone ? `${t("maintenance.overdue")}: ` : ""}
+                      {entry.isDone ? `✓ ${t("maintenance.entryDone")}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
                       {entry.itemTitle} · {entry.maintenanceType}
                     </span>
                   </Link>

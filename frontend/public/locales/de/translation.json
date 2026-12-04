@@ -1088,7 +1088,8 @@
   "catalogLibrary": {
     "title": "Offizielle Kataloge",
     "description": "Lade Kataloge, die im Projekt-Repository veröffentlicht wurden.",
-    "items": "Einträge",
+    "items_one": "{{count, number}} Objekt",
+    "items_other": "{{count, number}} Objekte",
     "load": "Laden",
     "loading": "Wird geladen…",
     "loaded": "Geladen: {{created}} erstellt, {{updated}} aktualisiert, {{skipped}} übersprungen.",
@@ -2299,7 +2300,9 @@
     "expirySoon": "Läuft ab: {{name}}",
     "expiryExpired": "Abgelaufen: {{name}}",
     "today": "Heute",
-    "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat."
+    "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat.",
+    "agendaTodayEmpty": "Heute ist nichts geplant.",
+    "entryDone": "Erledigt"
   },
   "tags": {
     "title": "Tags",

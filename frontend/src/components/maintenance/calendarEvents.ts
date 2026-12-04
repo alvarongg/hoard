@@ -3,7 +3,7 @@ import type { MaintenanceEntry } from "../../types/maintenance";
 
 /** Shared styling and links of calendar and agenda events. */
 export function entryTone(entry: MaintenanceEntry): string {
-  if (entry.isDone) return "bg-success-soft text-success-soft-fg line-through";
+  if (entry.isDone) return "border border-success bg-surface text-content";
   return entry.isOverdue ? "bg-danger-soft text-danger-soft-fg" : "bg-accent-soft text-accent-soft-fg";
 }
 

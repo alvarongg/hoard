@@ -1088,7 +1088,8 @@
   "catalogLibrary": {
     "title": "Catalogues officiels",
     "description": "Chargez les catalogues publiés dans le dépôt du projet.",
-    "items": "éléments",
+    "items_one": "{{count, number}} objet",
+    "items_other": "{{count, number}} objets",
     "load": "Charger",
     "loading": "Chargement…",
     "loaded": "Chargé : {{created}} créés, {{updated}} mis à jour, {{skipped}} ignorés.",
@@ -2299,7 +2300,9 @@
     "expirySoon": "Expire : {{name}}",
     "expiryExpired": "Périmé : {{name}}",
     "today": "Aujourd'hui",
-    "agendaEmpty": "Aucune tâche ni échéance ce mois-ci."
+    "agendaEmpty": "Aucune tâche ni échéance ce mois-ci.",
+    "agendaTodayEmpty": "Rien de prévu aujourd'hui.",
+    "entryDone": "Terminé"
   },
   "tags": {
     "title": "Étiquettes",
