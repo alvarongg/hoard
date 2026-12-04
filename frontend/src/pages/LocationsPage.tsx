@@ -49,7 +49,7 @@ export function LocationsPage() {
         <div className="flex flex-col gap-3 rounded border border-border p-3">
           <Link
             to={`/locations/${UNASSIGNED_ID}`}
-            className="rounded border border-border px-2 py-2 text-sm font-medium hover:bg-surface-muted"
+            className="flex items-center rounded border border-border px-2 py-2 text-sm font-medium hover:bg-surface-muted max-sm:min-h-11"
           >
             {t("locations.viewUnassigned")}
           </Link>

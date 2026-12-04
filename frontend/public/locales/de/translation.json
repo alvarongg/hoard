@@ -2264,6 +2264,8 @@
     "schedule": "Planen",
     "nonePending": "Keine offene Wartung.",
     "everyDays": "alle {{count, number}} Tage",
+    "dueToday": "Heute fällig",
+    "dueUpcoming": "Anstehend",
     "overdue": "Überfällig",
     "done": "Erledigt",
     "markDone": "Als erledigt markieren",

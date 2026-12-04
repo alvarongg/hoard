@@ -62,7 +62,7 @@ export function RegionalVariantsSection({
               to={`/catalogs/${catalogId}/items/${v.id}`}
               state={{ from }}
               aria-current={v.isCurrent ? "page" : undefined}
-              className="rounded-full border border-border px-3 py-1 text-sm hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent aria-[current=page]:border-accent aria-[current=page]:bg-accent/10"
+              className="inline-flex items-center rounded-full border border-border px-3 py-1 text-sm hover:border-accent max-sm:min-h-11 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent aria-[current=page]:border-accent aria-[current=page]:bg-accent/10"
             >
               {label(v)}
             </Link>

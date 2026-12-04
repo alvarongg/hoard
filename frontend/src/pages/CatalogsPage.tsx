@@ -48,7 +48,7 @@ export function CatalogsPage() {
                 <Link
                   to={`/catalogs/${catalog.id}`}
                   aria-label={catalog.name}
-                  className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm hover:border-accent"
+                  className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm hover:border-accent max-sm:min-h-11"
                 >
                   <span>{catalog.name}</span>
                   <span className="text-content-muted">{catalog.totalItems}</span>
