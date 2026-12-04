@@ -188,7 +188,7 @@ export function InlineCatalogItemForm({
       {error && <ErrorMessage message={t("items.inline.createError")} />}
 
       <div className="flex gap-2">
-        <Button type="button" onClick={handleSubmit} isLoading={isSubmitting}>
+        <Button requiresWrite type="button" onClick={handleSubmit} isLoading={isSubmitting}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

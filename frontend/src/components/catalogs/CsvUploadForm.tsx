@@ -161,7 +161,7 @@ export function CsvUploadForm({
       {error && <ErrorMessage message={error.message} />}
 
       <div className="flex gap-2">
-        <Button
+        <Button requiresWrite
           type="button"
           onClick={handleUpload}
           isLoading={isPending}

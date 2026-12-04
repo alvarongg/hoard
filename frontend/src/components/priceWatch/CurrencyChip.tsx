@@ -50,7 +50,7 @@ export function CurrencyChip({ watch, saving, onChange }: CurrencyChipProps) {
           </Button>
         </>
       ) : (
-        <Button size="sm" variant="outline" onClick={() => setEditing(true)}>
+        <Button requiresWrite size="sm" variant="outline" onClick={() => setEditing(true)}>
           {missing ? t("priceWatch.currency.define") : t("priceWatch.currency.change")}
         </Button>
       )}

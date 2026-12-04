@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCanWrite } from "../hooks/useCanWrite";
 import { useParams, Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useWishlistItem } from "../hooks/useWishlist";
@@ -41,6 +42,7 @@ import type {
  * - "Ya lo conseguí" dialog (add to collection / link existing / only mark) and reopen
  */
 export function WishlistDetailPage() {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const { id } = useParams<{ id: string }>();
 
@@ -199,7 +201,7 @@ export function WishlistDetailPage() {
           </div>
 
           <div className="fixed inset-x-0 bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-30 flex gap-2 border-t border-border bg-surface p-2 sm:static sm:z-auto sm:flex-wrap sm:justify-end sm:border-0 sm:bg-transparent sm:p-0" role="group" aria-label={t("wishlist.detail.actions")}>
-            <button
+            <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
               type="button"
               onClick={() => setIsEditOpen(true)}
               className="min-h-11 flex-1 rounded-md border border-border-strong bg-surface px-4 py-2 text-base font-medium text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent sm:flex-none sm:text-sm"
@@ -253,7 +255,7 @@ export function WishlistDetailPage() {
 
         <div className="mt-6 flex items-center justify-between border-t border-border pt-4">
           <h2 className="text-base font-semibold text-content">{t("wishlist.detail.searchBlock")}</h2>
-          <button
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
             type="button"
             onClick={() => setIsEditOpen(true)}
             className="min-h-11 rounded-md px-2 py-1 text-base font-medium text-accent-fg hover:underline sm:min-h-0 sm:text-sm focus:outline-none focus:ring-2 focus:ring-accent"
@@ -313,7 +315,7 @@ export function WishlistDetailPage() {
       <section>
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-semibold text-content">{t("wishlist.sightings.title")}</h2>
-          <button
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
             onClick={handleCreateSighting}
             className="min-h-11 rounded-md bg-accent px-4 py-2 text-base font-medium text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent sm:text-sm"
           >

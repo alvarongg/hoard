@@ -63,7 +63,7 @@ export function RoiSection() {
             value={currency}
             onChange={(e) => setCurrency(e.target.value as ReportCurrency)}
           />
-          <Button variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
+          <Button requiresWrite variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
             {t("roi.exportCsv")}
           </Button>
         </div>

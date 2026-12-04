@@ -85,7 +85,7 @@ export function LoansPage() {
                   </td>
                   <td className="p-2">
                     {loan.status === "active" && (
-                      <Button
+                      <Button requiresWrite
                         type="button"
                         variant="secondary"
                         onClick={() => markReturned.mutate(loan.id)}

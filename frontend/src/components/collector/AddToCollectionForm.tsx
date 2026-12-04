@@ -225,7 +225,7 @@ export function AddToCollectionForm({
               ]}
             />
           </div>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             onClick={() => setShowSupplierQuickAdd(true)}
@@ -283,7 +283,7 @@ export function AddToCollectionForm({
       )}
 
       <div className="flex gap-2">
-        <Button type="submit" disabled={!canSubmit}>
+        <Button requiresWrite type="submit" disabled={!canSubmit}>
           {t("collector.addToCollection.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

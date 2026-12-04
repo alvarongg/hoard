@@ -90,7 +90,7 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
                         options={options}
                       />
                       <div className="flex flex-wrap gap-1">
-                        <Button
+                        <Button requiresWrite
                           variant="secondary"
                           type="button"
                           disabled={replace.isPending}
@@ -98,7 +98,7 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
                         >
                           {t("catalogUx.unassigned.makeCover")}
                         </Button>
-                        <Button
+                        <Button requiresWrite
                           variant="secondary"
                           type="button"
                           disabled={replace.isPending || i === 0}
@@ -107,7 +107,7 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
                         >
                           ↑
                         </Button>
-                        <Button
+                        <Button requiresWrite
                           variant="secondary"
                           type="button"
                           disabled={replace.isPending || i === unassigned.length - 1}
@@ -116,7 +116,7 @@ export function UnassignedImages({ itemId, images, canEdit }: UnassignedImagesPr
                         >
                           ↓
                         </Button>
-                        <Button
+                        <Button requiresWrite
                           variant="danger"
                           type="button"
                           disabled={replace.isPending}

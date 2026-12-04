@@ -120,7 +120,7 @@ export function CatalogItemEditForm({
         onChange={(e) => setPcLink(e.target.value)}
       />
       <div className="flex gap-2">
-        <Button type="submit" disabled={isLoading || !title.trim() || linkInvalid}>
+        <Button requiresWrite type="submit" disabled={isLoading || !title.trim() || linkInvalid}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

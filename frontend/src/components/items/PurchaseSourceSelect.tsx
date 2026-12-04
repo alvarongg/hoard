@@ -1,4 +1,5 @@
 import { useId, useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useSuppliers } from "../../hooks/useSuppliers";
 import { marketplaceById, type MarketplaceId } from "../../lib/marketplace";
@@ -46,6 +47,7 @@ function toSelectValue(v: PurchaseSourceValue): string {
 
 /** Purchase source: active suppliers + fixed options (marketplaces get their tag colours). */
 export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const id = useId();
   const suppliers = useSuppliers({ isActive: true });
@@ -147,7 +149,7 @@ export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectPr
             onChange={(e) => setNewName(e.target.value)}
             error={error ?? undefined}
           />
-          <Button type="button" onClick={quickAdd} isLoading={suppliers.create.isPending}>
+          <Button requiresWrite type="button" onClick={quickAdd} isLoading={suppliers.create.isPending}>
             {t("common.save")}
           </Button>
           <Button type="button" variant="secondary" onClick={() => setAdding(false)}>
@@ -155,7 +157,7 @@ export function PurchaseSourceSelect({ value, onChange }: PurchaseSourceSelectPr
           </Button>
         </div>
       ) : (
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           type="button"
           className="self-start text-sm text-accent-fg underline"
           onClick={() => setAdding(true)}

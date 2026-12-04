@@ -41,12 +41,12 @@ export function AccessoryCard({
       </dl>
       <div className="mt-3 flex gap-2">
         {onEdit && (
-          <Button variant="secondary" onClick={() => onEdit(accessory)}>
+          <Button requiresWrite variant="secondary" onClick={() => onEdit(accessory)}>
             {t("common.edit")}
           </Button>
         )}
         {onDelete && (
-          <Button variant="danger" onClick={() => onDelete(accessory.id)}>
+          <Button requiresWrite variant="danger" onClick={() => onDelete(accessory.id)}>
             {t("common.delete")}
           </Button>
         )}

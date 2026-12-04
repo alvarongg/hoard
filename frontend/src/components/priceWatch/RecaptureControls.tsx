@@ -29,7 +29,7 @@ export function RecaptureControls({ watch, url, withFields = false, onEditUrl }:
       <div className="space-y-1">
         <p className="text-xs text-content-muted">{t("priceWatch.recapture.priceCharting")}</p>
         {onEditUrl && (
-          <Button type="button" size="sm" variant="outline" onClick={onEditUrl}>
+          <Button requiresWrite type="button" size="sm" variant="outline" onClick={onEditUrl}>
             {t("priceWatch.recapture.editPriceChartingUrl")}
           </Button>
         )}
@@ -48,12 +48,12 @@ export function RecaptureControls({ watch, url, withFields = false, onEditUrl }:
   return (
     <div className="space-y-2">
       <div className="flex flex-wrap items-center gap-2">
-        <Button type="button" size="sm" variant="outline" disabled={busy} onClick={() => void start()}>
+        <Button requiresWrite type="button" size="sm" variant="outline" disabled={busy} onClick={() => void start()}>
           {t("priceWatch.recapture.button")}
         </Button>
         {withFields &&
           FIELDS.map((field) => (
-            <Button key={field} type="button" size="sm" variant="ghost" disabled={busy} onClick={() => void start(field)}>
+            <Button requiresWrite key={field} type="button" size="sm" variant="ghost" disabled={busy} onClick={() => void start(field)}>
               {t("priceWatch.recapture.pickField", { field: t(`priceWatch.edit.fields.${field}`) })}
             </Button>
           ))}

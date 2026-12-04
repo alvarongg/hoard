@@ -27,14 +27,14 @@ export function TrashPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-content">{t("trash.title")}</h1>
         {isAdmin && entries.length > 0 && !confirmEmpty && (
-          <Button variant="danger" onClick={() => setConfirmEmpty(true)}>
+          <Button requiresWrite variant="danger" onClick={() => setConfirmEmpty(true)}>
             {t("trash.empty")}
           </Button>
         )}
         {isAdmin && confirmEmpty && (
           <div className="flex items-center gap-2">
             <span className="text-sm text-danger-fg">{t("trash.emptyConfirm")}</span>
-            <Button
+            <Button requiresWrite
               variant="danger"
               onClick={() => trash.empty.mutate(undefined, { onSuccess: () => setConfirmEmpty(false) })}
             >

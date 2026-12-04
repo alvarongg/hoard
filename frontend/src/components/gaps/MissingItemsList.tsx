@@ -115,7 +115,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                         {t("gaps.inWishlist", { priority: item.priority ?? 3 })}
                       </span>
                     ) : (
-                      <Button
+                      <Button requiresWrite
                         type="button"
                         disabled={add.isPending}
                         aria-label={t("gaps.addToWishlistLabel", { title: item.title })}

@@ -62,10 +62,10 @@ export function ImportWizard() {
         <div>
           <ImportPreviewTable changes={preview.changes} />
           <div className="mt-4 flex gap-2">
-            <Button onClick={confirm} disabled={isExecuting}>
+            <Button requiresWrite onClick={confirm} disabled={isExecuting}>
               {t("import.confirm")}
             </Button>
-            <Button variant="secondary" onClick={cancel}>
+            <Button requiresWrite variant="secondary" onClick={cancel}>
               {t("import.cancel")}
             </Button>
           </div>
@@ -79,7 +79,7 @@ export function ImportWizard() {
       {step === "report" && report && (
         <div>
           <ImportReport report={report} />
-          <Button className="mt-4" variant="secondary" onClick={cancel}>
+          <Button requiresWrite className="mt-4" variant="secondary" onClick={cancel}>
             {t("import.done")}
           </Button>
         </div>

@@ -70,7 +70,7 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
                 {r.item.title}
               </Link>
               {r.item.catalogName && <span className="text-content-muted">{r.item.catalogName}</span>}
-              <Button
+              <Button requiresWrite
                 variant="secondary"
                 type="button"
                 onClick={() => relations.remove.mutate(r.id)}
@@ -118,7 +118,7 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
                   {h.title}
                   <span className="ml-2 text-content-muted">{h.catalogName}</span>
                 </span>
-                <Button
+                <Button requiresWrite
                   type="button"
                   onClick={() => void link(h.id)}
                   aria-label={t("itemExtras.relations.linkOf", { name: h.title })}
@@ -131,7 +131,7 @@ export function ItemRelations({ itemId }: ItemRelationsProps) {
         </div>
       ) : (
         <div className="mt-3">
-          <Button type="button" onClick={() => setAdding(true)}>
+          <Button requiresWrite type="button" onClick={() => setAdding(true)}>
             {t("itemExtras.relations.add")}
           </Button>
         </div>

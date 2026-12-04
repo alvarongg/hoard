@@ -36,7 +36,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
             <td>{t(`trash.types.${entry.entityType}`)}</td>
             <td>{new Date(entry.deletedAt).toLocaleString(i18n.language)}</td>
             <td className="flex justify-end gap-2 py-2">
-              <Button
+              <Button requiresWrite
                 variant="secondary"
                 type="button"
                 aria-label={t("trash.restoreLabel", { name: entry.label })}

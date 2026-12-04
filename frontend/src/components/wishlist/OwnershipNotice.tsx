@@ -30,7 +30,7 @@ export function OwnershipNotice({ item, onAddCopy, busy }: OwnershipNoticeProps)
       <div role="status" className="mt-2 rounded border border-accent-soft-border bg-accent-soft p-2 text-sm">
         <p>{t("wishlist.ownership.owned")}</p>
         {onAddCopy && own.collectionItemId && (
-          <Button
+          <Button requiresWrite
             type="button"
             className="mt-1"
             isLoading={busy}

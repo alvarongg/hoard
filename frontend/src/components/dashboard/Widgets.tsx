@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
@@ -364,6 +365,7 @@ export function MoversWidget({ data, full }: WidgetProps & { data: MoversByPerio
 // -- 5. Alertas --------------------------------------------------------------------------
 
 export function AlertsWidget({ data, full }: WidgetProps & { data: { items: DashboardAlert[]; count: number } }) {
+  const canWrite = useCanWrite();
   const { t, i18n } = useTranslation();
   const qc = useQueryClient();
   const refresh = () => {
@@ -401,7 +403,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
       seeAllTo={to("alerts", full)}
       actions={
         full ? (
-          <button type="button" className="text-sm text-accent-fg underline" onClick={() => restore.mutate()}>
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")} type="button" className="text-sm text-accent-fg underline" onClick={() => restore.mutate()}>
             {t("dashboard.alerts.restore")}
           </button>
         ) : undefined
@@ -430,7 +432,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
                 <span className="ml-2 text-xs text-content-muted">{when(a.at, i18n.language)}</span>
               </span>
               {!a.dismissed && (
-                <button
+                <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                   type="button"
                   className="shrink-0 rounded border border-border px-2 py-0.5 text-xs hover:bg-surface-muted"
                   onClick={() => dismiss.mutate(a.key)}

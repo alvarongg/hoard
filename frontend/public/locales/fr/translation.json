@@ -2783,7 +2783,8 @@
     "dismiss": "Fermer"
   },
   "readOnly": {
-    "banner": "Mode lecture seule : vous pouvez tout consulter, mais pas modifier les données."
+    "banner": "Mode lecture seule : vous pouvez tout consulter, mais pas modifier les données.",
+    "actionDisabled": "Compte en lecture seule : cette action n’est pas disponible"
   },
   "storeCheck": {
     "title": "Est-ce que je l'ai déjà ?",

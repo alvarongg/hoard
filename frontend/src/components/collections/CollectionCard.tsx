@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import type { Collection, CollectionType } from "../../types/collection";
 import {
@@ -28,6 +29,7 @@ export function CollectionCard({
   onDelete,
   onManageSubCategories,
 }: CollectionCardProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const headingId = `collection-${collection.id}`;
 
@@ -61,7 +63,7 @@ export function CollectionCard({
         <Link to={`/collections/${collection.id}`} className={CARD_ACTION.neutral}>
           {t("common.view")}
         </Link>
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onEdit(collection.id)}
           aria-label={t("collections.editLabel", { name: collection.name })}
           className={CARD_ACTION.primary}
@@ -77,7 +79,7 @@ export function CollectionCard({
             {t("collections.manageSubCategories")}
           </button>
         )}
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onDelete(collection.id)}
           aria-label={t("collections.deleteLabel", { name: collection.name })}
           className={CARD_ACTION.danger}

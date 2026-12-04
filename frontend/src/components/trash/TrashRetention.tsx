@@ -36,7 +36,7 @@ export function TrashRetention() {
       />
       <p className="text-sm text-content-muted">{t("trash.retention.hint")}</p>
       <div>
-        <Button type="submit" disabled={!valid || update.isPending}>
+        <Button requiresWrite type="submit" disabled={!valid || update.isPending}>
           {t("common.save")}
         </Button>
       </div>

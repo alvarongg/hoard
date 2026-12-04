@@ -47,7 +47,7 @@ export function SupplierQuickAdd({
           onChange={(e) => setCountry(e.target.value.toUpperCase())}
         />
         <div className="flex gap-2">
-          <Button
+          <Button requiresWrite
             type="button"
             onClick={handleCreate}
             disabled={!name.trim() || quickAdd.isPending}

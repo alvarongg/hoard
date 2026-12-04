@@ -1,12 +1,15 @@
 import { useTranslation } from "react-i18next";
 import { motion, type HTMLMotionProps } from "framer-motion";
 import { SPRING, TAP_SCALE } from "../../lib/motion";
+import { useCanWrite } from "../../hooks/useCanWrite";
 
 type ButtonVariant = "primary" | "secondary" | "danger";
 
 interface ButtonProps extends Omit<HTMLMotionProps<"button">, "children"> {
   variant?: ButtonVariant;
   isLoading?: boolean;
+  /** Writes data: disabled (with an explanatory tooltip) for read-only accounts. */
+  requiresWrite?: boolean;
   children: React.ReactNode;
 }
 
@@ -19,13 +22,16 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
 export function Button({
   variant = "primary",
   isLoading = false,
+  requiresWrite = false,
   disabled,
   children,
   className = "",
   ...props
 }: ButtonProps) {
   const { t } = useTranslation();
-  const isDisabled = disabled || isLoading;
+  const canWrite = useCanWrite();
+  const readOnlyBlocked = requiresWrite && !canWrite;
+  const isDisabled = disabled || isLoading || readOnlyBlocked;
 
   return (
     <motion.button
@@ -35,6 +41,7 @@ export function Button({
       disabled={isDisabled}
       aria-busy={isLoading}
       {...props}
+      title={readOnlyBlocked ? t("readOnly.actionDisabled") : props.title}
     >
       {isLoading ? (
         <>

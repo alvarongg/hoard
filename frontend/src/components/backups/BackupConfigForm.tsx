@@ -64,7 +64,7 @@ export function BackupConfigForm({
           <p className="text-sm text-danger-fg">{t("backups.lastRunFailed")}</p>
         )}
       </div>
-      <Button className="mt-4" type="submit" disabled={isLoading}>
+      <Button requiresWrite className="mt-4" type="submit" disabled={isLoading}>
         {isLoading ? t("common.saving") : t("common.save")}
       </Button>
     </form>

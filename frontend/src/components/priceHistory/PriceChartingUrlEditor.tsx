@@ -60,10 +60,10 @@ export function PriceChartingUrlEditor({ kind, targetId }: PriceChartingUrlEdito
           {data.origin ? t(`pricechartingUrl.origin.${data.origin}`) : t("pricechartingUrl.origin.none")}
         </p>
         <div className="flex flex-wrap gap-2">
-          <Button type="submit" isLoading={save.isPending}>
+          <Button requiresWrite type="submit" isLoading={save.isPending}>
             {t("pricechartingUrl.save")}
           </Button>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             disabled={!data.ownUrl || save.isPending}

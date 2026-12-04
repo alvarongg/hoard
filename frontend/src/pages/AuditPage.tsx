@@ -41,7 +41,7 @@ export function AuditPage() {
         <ErrorMessage message={t("common.error")} />
       )}
       {isOpen && (
-        <div><Button isLoading={audit.close.isPending} onClick={() => audit.close.mutate()}>{t("audit.close")}</Button></div>
+        <div><Button requiresWrite isLoading={audit.close.isPending} onClick={() => audit.close.mutate()}>{t("audit.close")}</Button></div>
       )}
       {!isOpen && !data.appliedAt && !audit.apply.isSuccess && (
         <div className="flex flex-wrap items-center gap-3 rounded border border-border p-3">
@@ -49,7 +49,7 @@ export function AuditPage() {
             <input type="checkbox" checked={unassignMissing} onChange={(e) => setUnassignMissing(e.target.checked)} />
             {t("audit.unassignMissing")}
           </label>
-          <Button isLoading={audit.apply.isPending} onClick={() => audit.apply.mutate(unassignMissing)}>
+          <Button requiresWrite isLoading={audit.apply.isPending} onClick={() => audit.apply.mutate(unassignMissing)}>
             {t("audit.apply")}
           </Button>
         </div>

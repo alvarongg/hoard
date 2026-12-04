@@ -46,10 +46,10 @@ export function ConsumableRow({ consumable, onMove, onHistory, onEdit, onDelete 
         <Button variant="secondary" onClick={() => onHistory(consumable)} aria-label={t("consumables.historyFor", { name: consumable.name })}>
           {t("consumables.history")}
         </Button>
-        <Button variant="secondary" onClick={() => onEdit(consumable)} aria-label={t("consumables.editFor", { name: consumable.name })}>
+        <Button requiresWrite variant="secondary" onClick={() => onEdit(consumable)} aria-label={t("consumables.editFor", { name: consumable.name })}>
           {t("common.edit")}
         </Button>
-        <Button variant="danger" onClick={() => onDelete(consumable)} aria-label={t("consumables.deleteFor", { name: consumable.name })}>
+        <Button requiresWrite variant="danger" onClick={() => onDelete(consumable)} aria-label={t("consumables.deleteFor", { name: consumable.name })}>
           {t("common.delete")}
         </Button>
       </div>

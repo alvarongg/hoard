@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -401,6 +402,7 @@ function HitCard({
   layout: "grid" | "list";
   lang: string;
 }) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const qc = useQueryClient();
   const collections = useCollections();
@@ -492,10 +494,10 @@ function HitCard({
                 </option>
               ))}
             </SelectControl>
-            <button
+            <button title={canWrite ? undefined : t("readOnly.actionDisabled")}
               type="button"
               className="rounded border border-border px-2 py-1 text-xs hover:bg-surface-muted disabled:opacity-50"
-              disabled={!target || add.isPending}
+              disabled={!canWrite || !target || add.isPending}
               onClick={() => add.mutate()}
               aria-label={t("mySearch.addConfirm", { title: hit.title })}
             >

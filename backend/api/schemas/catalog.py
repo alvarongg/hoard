@@ -7,6 +7,7 @@ from datetime import date, datetime
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from api.schemas._types import Barcode, StrUUID
+from core.text_clean import clean_optional_title, clean_title
 
 
 class ExternalLink(BaseModel):
@@ -201,7 +202,7 @@ class CatalogItemBase(BaseModel):
         """Reject titles made only of whitespace characters."""
         if not value.strip():
             raise ValueError("title must not be empty or whitespace-only")
-        return value
+        return clean_title(value) or value
 
 
 class CatalogItemCreate(CatalogItemBase):
@@ -303,6 +304,12 @@ class CatalogItemUpdate(BaseModel):
     external_links: list[ExternalLink] | None = Field(
         None, max_length=10, description="Admin-edited external links (kept on re-import)"
     )
+
+    @field_validator("title")
+    @classmethod
+    def _clean_title(cls, value: str | None) -> str | None:
+        """Strip residual wiki/HTML markup from the title."""
+        return clean_optional_title(value)
 
 
 class CatalogImageOut(BaseModel):

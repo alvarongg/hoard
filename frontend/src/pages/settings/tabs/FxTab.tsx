@@ -80,7 +80,7 @@ export function FxTab() {
           {user?.role === "admin" &&
             latest.data?.settings.onlineProvider !== "off" &&
             !latest.data?.offline && (
-            <Button variant="outline" size="sm" disabled={refresh.isPending} onClick={() => refresh.mutate()}>
+            <Button requiresWrite variant="outline" size="sm" disabled={refresh.isPending} onClick={() => refresh.mutate()}>
               {refresh.isPending ? t("fx.refreshing") : t("fx.refresh")}
             </Button>
           )}

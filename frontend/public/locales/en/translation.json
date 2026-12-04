@@ -2783,7 +2783,8 @@
     "dismiss": "Dismiss"
   },
   "readOnly": {
-    "banner": "Read-only mode: you can browse everything but cannot change data."
+    "banner": "Read-only mode: you can browse everything but cannot change data.",
+    "actionDisabled": "Read-only account: this action is not available"
   },
   "storeCheck": {
     "title": "Do I already have it?",

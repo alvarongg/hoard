@@ -28,14 +28,14 @@ export function ConvertToMultiCategory({ collectionId, onConverted }: ConvertToM
   return (
     <div className="flex flex-col gap-2 rounded-md border border-border p-3 text-sm">
       {!confirming && (
-        <Button type="button" variant="secondary" onClick={() => setConfirming(true)}>
+        <Button requiresWrite type="button" variant="secondary" onClick={() => setConfirming(true)}>
           {t("addItem.convert.button")}
         </Button>
       )}
       <AnimatedCollapse open={confirming}>
         <p>{t("addItem.convert.explain")}</p>
         <div className="mt-2 flex gap-2">
-          <Button type="button" isLoading={convert.isPending} onClick={() => convert.mutate()}>
+          <Button requiresWrite type="button" isLoading={convert.isPending} onClick={() => convert.mutate()}>
             {t("addItem.convert.confirm")}
           </Button>
           <Button type="button" variant="secondary" onClick={() => setConfirming(false)}>

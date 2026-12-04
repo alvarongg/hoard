@@ -41,7 +41,7 @@ export function RestoreConfirmDialog({
         />
       </div>
       <div className="mt-4 flex gap-2">
-        <Button variant="danger" onClick={onConfirm} disabled={!enabled || isLoading}>
+        <Button requiresWrite variant="danger" onClick={onConfirm} disabled={!enabled || isLoading}>
           {t("backups.restore")}
         </Button>
         <Button variant="secondary" onClick={onClose}>

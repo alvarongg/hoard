@@ -25,7 +25,7 @@ export function PriceHistorySection({ catalogItemId }: PriceHistorySectionProps)
         <h2 className="text-lg font-semibold text-content">
           {t("priceHistory.title")}
         </h2>
-        <Button onClick={() => setShowForm((s) => !s)}>
+        <Button requiresWrite onClick={() => setShowForm((s) => !s)}>
           {t("priceHistory.add")}
         </Button>
       </div>

@@ -38,7 +38,7 @@ export function CatalogQuickAdd({
           required
         />
         <div className="flex gap-2">
-          <Button
+          <Button requiresWrite
             type="button"
             onClick={() => onCreate(name.trim(), tematica.trim())}
             disabled={!name.trim() || !tematica.trim() || isLoading}

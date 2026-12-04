@@ -22,7 +22,7 @@ export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSe
   return (
     <div className="mt-4">
       <div className="flex items-center justify-between">
-        <Button onClick={() => setShowForm((s) => !s)}>
+        <Button requiresWrite onClick={() => setShowForm((s) => !s)}>
           {t("transactions.add")}
         </Button>
       </div>
@@ -41,7 +41,10 @@ export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSe
 
       {investment.data && (
         <div className="mt-4">
-          <InvestmentSummary investment={investment.data} />
+          <InvestmentSummary
+            investment={investment.data}
+            currency={data?.[0]?.currency}
+          />
         </div>
       )}
 

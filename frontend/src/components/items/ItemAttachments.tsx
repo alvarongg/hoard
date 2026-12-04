@@ -118,7 +118,7 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
               </a>
               {confirmId === a.id ? (
                 <span className="flex items-center gap-2">
-                  <Button
+                  <Button requiresWrite
                     variant="danger"
                     type="button"
                     onClick={() => attachments.remove.mutate(a.id, { onSuccess: () => setConfirmId(null) })}
@@ -130,7 +130,7 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
                   </Button>
                 </span>
               ) : (
-                <Button variant="danger" type="button" onClick={() => setConfirmId(a.id)}
+                <Button requiresWrite variant="danger" type="button" onClick={() => setConfirmId(a.id)}
                   aria-label={t("itemExtras.attachments.deleteOf", { name: a.title || a.fileName })}>
                   {t("itemExtras.attachments.delete")}
                 </Button>

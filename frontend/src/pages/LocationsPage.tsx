@@ -32,7 +32,7 @@ export function LocationsPage() {
           <Link to="/audits" className="rounded border border-border px-3 py-2 text-sm hover:bg-surface-muted">
             {t("audit.listTitle")}
           </Link>
-          <Button onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
+          <Button requiresWrite onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
         </div>
       </div>
       {adding && (

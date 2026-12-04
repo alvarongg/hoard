@@ -47,7 +47,7 @@ export function ItemLocationSection({ itemId, locationId }: ItemLocationSectionP
           {current ? t("locations.itemSection.change") : t("locations.itemSection.choose")}
         </Button>
         {current && (
-          <Button type="button" variant="secondary" isLoading={moveItems.isPending} onClick={() => assign(null)}>
+          <Button requiresWrite type="button" variant="secondary" isLoading={moveItems.isPending} onClick={() => assign(null)}>
             {t("locations.itemSection.remove")}
           </Button>
         )}

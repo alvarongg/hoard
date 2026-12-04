@@ -79,7 +79,7 @@ export function CollectionDetailPage() {
           </Link>
         </nav>
         <ManageSubCategoriesButton collection={collection.data} />
-        <Button
+        <Button requiresWrite
           onClick={() => setShowAddItemModal(true)}
           aria-label={t("items.add")}
         >

@@ -46,7 +46,7 @@ export function MoveItemsBar({
           ))}
         </SelectControl>
       </label>
-      <Button
+      <Button requiresWrite
         type="button"
         disabled={count === 0}
         isLoading={isPending}

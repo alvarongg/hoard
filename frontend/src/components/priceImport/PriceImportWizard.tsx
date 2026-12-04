@@ -1,3 +1,4 @@
+import { Money } from "../ui/Money";
 import { useId, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -177,10 +178,10 @@ export function PriceImportWizard() {
             </SelectControl>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
+            <Button requiresWrite variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
               {t("priceImport.preview")}
             </Button>
-            <Button disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
+            <Button requiresWrite disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
               {t("priceImport.commit")}
             </Button>
           </div>
@@ -231,7 +232,7 @@ function ReportCard({ report }: { report: PriceImportReport }) {
                 <td className="py-1 pr-3">{r.row}</td>
                 <td className="py-1 pr-3">{t(`priceImport.status.${r.status}`)}</td>
                 <td className="py-1 pr-3">{r.title ?? "—"}</td>
-                <td className="py-1 pr-3">{r.price ? `${r.price} ${r.currency ?? ""}` : "—"}</td>
+                <td className="py-1 pr-3">{r.price ? <Money amount={r.price} currency={r.currency ?? "USD"} /> : "—"}</td>
                 <td className="py-1">{r.error ?? (r.matchedBy ? t("priceImport.matchedBy", { by: r.matchedBy }) : "")}</td>
               </tr>
             ))}

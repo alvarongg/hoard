@@ -27,7 +27,7 @@ export function BackupsPage() {
         <h1 className="text-2xl font-bold text-content">
           {t("backups.title")}
         </h1>
-        <Button
+        <Button requiresWrite
           onClick={() => backups.create.mutate()}
           disabled={backups.create.isPending}
         >

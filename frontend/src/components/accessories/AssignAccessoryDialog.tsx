@@ -64,7 +64,7 @@ export function AssignAccessoryDialog({
           error={error}
         />
         <div className="flex gap-2">
-          <Button onClick={handleAssign} disabled={isLoading}>
+          <Button requiresWrite onClick={handleAssign} disabled={isLoading}>
             {t("accessories.assign")}
           </Button>
           <Button variant="secondary" onClick={onClose}>

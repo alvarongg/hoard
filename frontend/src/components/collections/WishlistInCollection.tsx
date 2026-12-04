@@ -56,7 +56,7 @@ export function WishlistInCollection({ collectionId, query }: WishlistInCollecti
           />
           {t("collectionWishlist.show", { count: entries.length })}
         </label>
-        <Button type="button" variant="secondary" onClick={() => setDialogOpen(true)}>
+        <Button requiresWrite type="button" variant="secondary" onClick={() => setDialogOpen(true)}>
           {t("collectionWishlist.add")}
         </Button>
       </div>

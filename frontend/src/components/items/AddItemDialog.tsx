@@ -286,7 +286,7 @@ function ItemFormStep({
               .join(" · ")}
           </p>
         </div>
-        <Button type="button" variant="secondary" onClick={onBack}>
+        <Button requiresWrite type="button" variant="secondary" onClick={onBack}>
           {t("addItem.change")}
         </Button>
       </div>
@@ -398,10 +398,10 @@ function ItemFormStep({
         <ConvertToMultiCategory collectionId={collectionId} onConverted={() => submit()} />
       )}
       <div className="flex justify-end gap-2">
-        <Button type="button" variant="secondary" onClick={onBack}>
+        <Button requiresWrite type="button" variant="secondary" onClick={onBack}>
           {t("addItem.change")}
         </Button>
-        <Button type="submit" isLoading={addItem.isPending}>
+        <Button requiresWrite type="submit" isLoading={addItem.isPending}>
           {t("addItem.submit")}
         </Button>
       </div>

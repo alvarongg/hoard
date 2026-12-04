@@ -66,7 +66,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           value={interval}
           onChange={(e) => setIntervalDays(e.target.value)}
         />
-        <Button type="submit" isLoading={create.isPending} disabled={!type.trim() || !due}>
+        <Button requiresWrite type="submit" isLoading={create.isPending} disabled={!type.trim() || !due}>
           {t("maintenance.schedule")}
         </Button>
         <div className="md:col-span-4">
