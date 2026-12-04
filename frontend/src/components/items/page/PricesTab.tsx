@@ -30,7 +30,7 @@ export function PricesTab({ item }: PricesTabProps) {
         <PriceChartingUrlEditor kind="collection" targetId={item.id} />
       </ItemColumn>
       <ItemPanel id="item-transactions" title={t("transactions.title")}>
-        <ItemTransactionsSection collectionItemId={item.id} />
+        <ItemTransactionsSection collectionItemId={item.id} currency={item.purchaseCurrency} />
       </ItemPanel>
     </div>
   );
