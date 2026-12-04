@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 
 interface FavoriteToggleProps {
   isFavorite: boolean;
@@ -20,6 +21,7 @@ export function FavoriteToggle({
   ariaLabel,
 }: FavoriteToggleProps) {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
 
   const label = isFavorite
     ? t("suppliers.unfavorite")
@@ -29,10 +31,11 @@ export function FavoriteToggle({
     <button
       type="button"
       onClick={onToggle}
+      disabled={!canWrite}
       aria-pressed={isFavorite}
       aria-label={ariaLabel ?? label}
-      className="rounded-md p-2 text-content-muted hover:text-warning-fg focus:outline-none focus:ring-2 focus:ring-warning focus:ring-offset-2 aria-pressed:text-warning-fg"
-      title={label}
+      className="rounded-md p-2 text-content-muted hover:text-warning-fg focus:outline-none focus:ring-2 focus:ring-warning focus:ring-offset-2 aria-pressed:text-warning-fg disabled:cursor-not-allowed disabled:opacity-50"
+      title={canWrite ? label : t("readOnly.actionDisabled")}
     >
       {isFavorite ? (
         <svg

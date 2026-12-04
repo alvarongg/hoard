@@ -10,7 +10,7 @@ import { describe, expect, it } from "vitest";
 
 const SRC = join(__dirname, "..", "..");
 const WRITE_WORDS =
-  /\b(add|create|new|edit|delete|remove|save|import|load|lend|schedule|restore|apply|merge|mark|got|sighting|upload|rename|assign|update|generate|revoke|reset|wipe|purge|sync|run)/i;
+  /\b(add|create|new|edit|delete|remove|save|import|load|lend|schedule|restore|apply|merge|mark|got|sighting|upload|rename|assign|favorite|favourite|update|generate|revoke|reset|wipe|purge|sync|run)/i;
 const GUARD = /canWrite|readOnly|requiresWrite|isViewer|!canEdit/;
 /** Files whose buttons are intentionally available to viewers (own password, exports, read probes). */
 const ALLOWED_FILES = [
