@@ -11,6 +11,9 @@ const SEVERITY_DOT: Record<NotificationItem["severity"], string> = {
   info: "bg-accent",
 };
 
+const PANEL_FALLBACK_TOP_PX = 64;
+const PANEL_GAP_PX = 8;
+
 function itemLink(n: NotificationItem): string {
   if (n.kind === "consumable_expiring" || n.kind === "consumable_expired")
     return `/accessories?consumable=${encodeURIComponent(n.itemTitle)}`;
@@ -21,6 +24,27 @@ function itemLink(n: NotificationItem): string {
   return n.kind.startsWith("loan") ? "/loans" : "/maintenance";
 }
 
+/** Phone panel sits under the header and banners (fixed, so it tracks their real height). */
+function usePanelTop(open: boolean): number {
+  const [top, setTop] = useState(PANEL_FALLBACK_TOP_PX);
+  useEffect(() => {
+    if (!open) return;
+    const update = (): void => {
+      const header = document.querySelector("header");
+      const bottom = header ? header.getBoundingClientRect().bottom : 0;
+      setTop(Math.max(bottom, 0) + PANEL_GAP_PX);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, [open]);
+  return top;
+}
+
 /** Header bell: overdue loans and upcoming maintenance computed by the backend. */
 export function NotificationBell() {
   const { t } = useTranslation();
@@ -29,6 +53,7 @@ export function NotificationBell() {
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const count = data?.count ?? 0;
+  const panelTop = usePanelTop(open);
 
   useEffect(() => {
     if (!open) return;
@@ -76,7 +101,8 @@ export function NotificationBell() {
         id="notification-panel"
         role="region"
         aria-label={t("notifications.title")}
-        className="fixed inset-x-2 top-16 z-30 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-lg border border-border bg-surface p-3 shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-96 sm:max-w-[90vw]"
+        style={{ ["--bell-top" as string]: `${panelTop}px` }}
+        className="fixed inset-x-2 top-[var(--bell-top)] z-50 max-h-[calc(100dvh-var(--bell-top)-4.5rem-env(safe-area-inset-bottom,0px))] overflow-y-auto sm:max-h-[80vh] sm:z-30 rounded-lg border border-border bg-surface p-3 shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-96 sm:max-w-[90vw]"
       >
         <h2 className="mb-2 text-sm font-semibold">
           {t("notifications.title")}

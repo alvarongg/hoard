@@ -87,7 +87,8 @@
     "multiCategory": "Multi Categoria",
     "mixed": "Mista",
     "items": "Itens",
-    "itemCount": "{{count, number}} itens",
+    "itemCount_one": "{{count, number}} item",
+    "itemCount_other": "{{count, number}} itens",
     "editLabel": "Editar {{name}}",
     "deleteLabel": "Excluir {{name}}",
     "deleteConfirm": "Tem certeza de que deseja excluir esta coleção?",
@@ -132,7 +133,8 @@
     },
     "grouped": {
       "title": "Itens por Categoria",
-      "itemCount": "{{count, number}} itens",
+      "itemCount_one": "{{count, number}} item",
+      "itemCount_other": "{{count, number}} itens",
       "uncategorized": "Sem Categoria"
     },
     "emptyFirstItem": "Ainda não há itens nesta coleção. Adicione seu primeiro item para começar.",
@@ -492,7 +494,8 @@
     "search": {
       "label": "Pesquisar na lista de desejos",
       "placeholder": "Título, notas, etiquetas ou categoria",
-      "count": "{{count, number}} resultados"
+      "count_one": "{{count, number}} resultado",
+      "count_other": "{{count, number}} resultados"
     },
     "list": {
       "cover": "Capa",
@@ -667,7 +670,8 @@
     "placeholder": "Pesquisar itens do catálogo...",
     "results": "Resultados da Pesquisa",
     "resultsLabel": "Resultados da pesquisa",
-    "resultCount": "{{count, number}} resultados encontrados",
+    "resultCount_one": "{{count, number}} resultado encontrado",
+    "resultCount_other": "{{count, number}} resultados encontrados",
     "noResults": "Nenhum resultado encontrado",
     "noResultsHint": "Tente ajustar sua pesquisa ou filtros",
     "enterQuery": "Digite um termo de pesquisa para começar",
@@ -765,7 +769,8 @@
     "timeline": "Linha do tempo",
     "empty": "Sem dados para mostrar",
     "retry": "Tentar novamente",
-    "itemsWithoutRate": "{{count, number}} itens sem taxa de câmbio: ficam fora dos totais"
+    "itemsWithoutRate_one": "{{count, number}} item sem taxa de câmbio: fica fora dos totais",
+    "itemsWithoutRate_other": "{{count, number}} itens sem taxa de câmbio: ficam fora dos totais"
   },
   "charts": {
     "valuationOverTime": "Valor ao longo do tempo",
@@ -1109,7 +1114,8 @@
       "addToWishlist": "Adicionar à lista de desejos"
     },
     "ownership": {
-      "owned": "Você já tem em {{count, number}} coleção(ões)",
+      "owned_one": "Você já tem em {{count, number}} coleção",
+      "owned_other": "Você já tem em {{count, number}} coleções",
       "notOwned": "Você ainda não tem isto em nenhuma coleção."
     },
     "addToCollection": {
@@ -1551,7 +1557,8 @@
     "searchAll": "Buscar em todos os catálogos…",
     "searchInCatalog": "Buscar neste catálogo…",
     "results": "Resultados",
-    "resultsCount": "{{count, number}} resultados",
+    "resultsCount_one": "{{count, number}} resultado",
+    "resultsCount_other": "{{count, number}} resultados",
     "catalogList": "Catálogos disponíveis ({{count, number}})",
     "edited": "Editado",
     "filters": {
@@ -1659,7 +1666,8 @@
     "didYouMean": "Sem correspondências exatas. Mostrando resultados parecidos com: {{title}}",
     "regional": {
       "title": "Variantes por região e idioma",
-      "hint": "Esta edição existe em {{count, number}} variantes. Escolha a específica para adicioná-la à coleção ou à wishlist.",
+      "hint_one": "Esta edição existe em {{count, number}} variante. Escolha a específica para adicioná-la à coleção ou à wishlist.",
+      "hint_other": "Esta edição existe em {{count, number}} variantes. Escolha a específica para adicioná-la à coleção ou à wishlist.",
       "compare": "Comparação de variantes",
       "variant": "Variante",
       "current": "Atual",
@@ -2016,7 +2024,8 @@
       "paidUnknown": "{{count, number}} sem preço de compra",
       "sources": "Valor estimado: {{pc}} itens com preço do PriceCharting, {{obs}} com preço observado e {{paid}} pelo preço que você pagou (ainda sem preço de mercado).",
       "goals": "Progresso das metas",
-      "noGoal": "{{count, number}} itens",
+      "noGoal_one": "{{count, number}} item",
+      "noGoal_other": "{{count, number}} itens",
       "completion": "Progresso de {{name}}"
     },
     "wishlist": {
@@ -2047,7 +2056,8 @@
     "movers": {
       "title": "Movimentos de preço",
       "period": "Período",
-      "days": "{{count, number}} dias",
+      "days_one": "{{count, number}} dia",
+      "days_other": "{{count, number}} dias",
       "wishlist": "Lista de desejos",
       "owned": "Minha coleção (valor)",
       "drops": "Maiores quedas",
@@ -2146,7 +2156,8 @@
       "grid": "Grade",
       "list": "Lista"
     },
-    "count": "{{count, number}} resultados",
+    "count_one": "{{count, number}} resultado",
+    "count_other": "{{count, number}} resultados",
     "empty": "Nenhum item corresponde.",
     "emptyHint": "Tente remover algum filtro.",
     "pagination": "Paginação",
@@ -2232,7 +2243,8 @@
     "status": "Estado",
     "onLoan": "Emprestado",
     "returnedOn": "Devolvido em {{date}}",
-    "overdueDays": "{{count, number}} dias de atraso",
+    "overdueDays_one": "{{count, number}} dia de atraso",
+    "overdueDays_other": "{{count, number}} dias de atraso",
     "lend": "Emprestar",
     "lendError": "Não foi possível emprestar este item. Talvez já esteja emprestado.",
     "lentTo": "Emprestado a {{name}}",
@@ -2264,7 +2276,8 @@
     "intervalDays": "Repetir a cada (dias)",
     "schedule": "Agendar",
     "nonePending": "Sem manutenção pendente.",
-    "everyDays": "a cada {{count, number}} dias",
+    "everyDays_one": "a cada {{count, number}} dia",
+    "everyDays_other": "a cada {{count, number}} dias",
     "dueToday": "Vence hoje",
     "dueUpcoming": "Próxima",
     "overdue": "Atrasada",
@@ -2287,8 +2300,10 @@
       "deductYes": "Marcar como feito e descontar",
       "deductNo": "Marcar como feito sem descontar",
       "deducted": "estoque descontado",
-      "count": "{{count, number}} materiais",
-      "countShort": "{{count, number}} materiais, falta estoque",
+      "count_one": "{{count, number}} material",
+      "count_other": "{{count, number}} materiais",
+      "countShort_one": "{{count, number}} material, falta estoque",
+      "countShort_other": "{{count, number}} materiais, falta estoque",
       "unit": "Unidade",
       "reusable": "Reutilizável: não é descontado",
       "toolUnavailable": "ferramenta indisponível",
@@ -2584,7 +2599,8 @@
   },
   "capture": {
     "shoot": "Tirar foto",
-    "taken": "{{count, number}} fotos na fila",
+    "taken_one": "{{count, number}} foto na fila",
+    "taken_other": "{{count, number}} fotos na fila",
     "assigned": "Foto atribuída.",
     "assignError": "Não foi possível enviar a foto.",
     "queue": "Fotos na fila ({{count, number}})",
@@ -2686,7 +2702,8 @@
     "totalPnl": "P&L total",
     "chartTitle": "Realizado vs não realizado por coleção",
     "chartDescription": "Resultado já realizado por vendas versus a avaliação não realizada dos itens mantidos",
-    "incomplete": "{{count, number}} itens excluídos: um valor não pôde ser convertido (falta taxa de câmbio)"
+    "incomplete_one": "{{count, number}} item excluído: um valor não pôde ser convertido (falta taxa de câmbio)",
+    "incomplete_other": "{{count, number}} itens excluídos: um valor não pôde ser convertido (falta taxa de câmbio)"
   },
   "insurance": {
     "title": "Relatório de seguro",
@@ -2732,7 +2749,8 @@
     "covers": "Capas",
     "spines": "Lombadas",
     "zoom": "Zoom",
-    "count": "{{count, number}} itens",
+    "count_one": "{{count, number}} item",
+    "count_other": "{{count, number}} itens",
     "empty": "Nenhum item nesta estante",
     "unassigned": "Sem atribuição",
     "group": {
@@ -2837,7 +2855,8 @@
     },
     "ownedDetail": "Coleção: {{collection}} · Estado: {{condition}}",
     "noCollection": "sem coleção",
-    "copies": "{{count, number}} cópias nas suas coleções",
+    "copies_one": "{{count, number}} cópia nas suas coleções",
+    "copies_other": "{{count, number}} cópias nas suas coleções",
     "alsoWanted": "Também está na sua wishlist.",
     "wantedPrice": "Wishlist · menor preço visto {{price}}",
     "wantedNoPrice": "Wishlist · ainda sem preço visto",
@@ -2864,5 +2883,10 @@
     "valueDefinition": "Valor próprio: o preço que você salvou em cada item.",
     "valueDefinitionMissing": "Sem valor próprio salvo. O Início mostra uma estimativa com PriceCharting e o que você pagou.",
     "dataCardLink": "Abrir"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Desejos"
+    }
   }
 }

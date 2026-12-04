@@ -4,16 +4,23 @@ import { useTranslation } from "react-i18next";
 import { Navigation } from "./Navigation";
 
 const TAB_CLASS = ({ isActive }: { isActive: boolean }): string =>
-  `flex min-h-[3.5rem] flex-1 flex-col items-center justify-center gap-0.5 px-1 text-sm ${
+  `flex min-h-[3.5rem] flex-1 flex-col items-center justify-center gap-0.5 px-1 min-w-0 text-sm ${
     isActive ? "font-semibold text-accent-fg" : "text-content-muted"
   }`;
 
-const KEY_LINKS = [
-  { to: "/wishlist", key: "navigation.wishlist" },
+interface KeyLink {
+  to: string;
+  key: string;
+  /** Shorter label for the narrow bottom bar (the full one stays as aria-label and title). */
+  shortKey?: string;
+}
+
+const KEY_LINKS: readonly KeyLink[] = [
+  { to: "/wishlist", key: "navigation.wishlist", shortKey: "r24a.navigation.wishlistShort" },
   { to: "/my-items", key: "navigation.myItems" },
   { to: "/collections", key: "navigation.collections" },
   { to: "/scan", key: "navigation.scan" },
-] as const;
+];
 
 /**
  * Phone-only bottom bar (hidden from `md` up) with the key shortcuts plus a
@@ -43,8 +50,16 @@ export function MobileNav() {
         className="fixed inset-x-0 bottom-0 z-40 flex border-t border-border bg-surface pb-[env(safe-area-inset-bottom)]"
       >
         {KEY_LINKS.map((link) => (
-          <NavLink key={link.to} to={link.to} className={TAB_CLASS}>
-            {t(link.key)}
+          <NavLink
+            key={link.to}
+            to={link.to}
+            className={TAB_CLASS}
+            aria-label={t(link.key)}
+            title={t(link.key)}
+          >
+            <span className="block w-full truncate text-center">
+              {t(link.shortKey ?? link.key)}
+            </span>
           </NavLink>
         ))}
         <button
