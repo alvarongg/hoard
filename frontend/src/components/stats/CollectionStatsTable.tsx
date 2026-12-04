@@ -30,7 +30,7 @@ export function CollectionStatsTable({ entries }: CollectionStatsTableProps) {
     {
       key: "totalInvested",
       header: t("stats.totalInvested"),
-      accessor: (r) => `${r.totalInvested} ${r.currency}`,
+      accessor: (r) => amountOrDash(r.totalInvested, r.currency),
     },
     {
       key: "currentValue",

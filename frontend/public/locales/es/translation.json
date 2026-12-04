@@ -2014,7 +2014,7 @@
       "value": "Valor estimado",
       "gain": "Ganancia no realizada",
       "paidUnknown": "{{count, number}} sin precio de compra",
-      "sources": "Valor: {{pc}} PriceCharting, {{obs}} observado, {{paid}} = lo pagado",
+      "sources": "Valor estimado: {{pc}} ítems con precio de PriceCharting, {{obs}} con precio observado y {{paid}} al precio que pagaste (aún sin precio de mercado).",
       "goals": "Avance de metas",
       "noGoal": "{{count, number}} ítems",
       "completion": "Avance de {{name}}"
@@ -2858,5 +2858,11 @@
     "purchase": "Compra",
     "noPurchase": "Sin precio de compra registrado.",
     "paid": "Pagado"
+  },
+  "r24c": {
+    "scrollHint": "Desliza hacia los lados para ver más columnas →",
+    "valueDefinition": "Valor propio: el precio que guardaste en cada ítem.",
+    "valueDefinitionMissing": "Sin valor propio guardado. Inicio muestra un estimado con PriceCharting y lo que pagaste.",
+    "dataCardLink": "Abrir"
   }
 }

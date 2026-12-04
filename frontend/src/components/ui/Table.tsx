@@ -82,7 +82,8 @@ export function Table<T>({
   const resolveRowKey = getRowKey ?? defaultGetRowKey;
 
   return (
-    <div tabIndex={0} className={`overflow-x-auto ${className}`}>
+    <div className={className}>
+    <div tabIndex={0} className="overflow-x-auto">
       <table className="min-w-full divide-y divide-border">
         <caption className="sr-only">{caption}</caption>
         <thead className="bg-surface-muted">
@@ -164,6 +165,10 @@ export function Table<T>({
           )}
         </tbody>
       </table>
+    </div>
+    <p className="mt-1 text-xs text-content-muted sm:hidden" aria-hidden="true">
+      {t("r24c.scrollHint")}
+    </p>
     </div>
   );
 }

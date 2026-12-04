@@ -34,7 +34,10 @@ export function ChartContainer({
 }: ChartContainerProps) {
   const { t } = useTranslation();
 
-  const isEmpty = data.length === 0 || data.every((s) => s.points.length === 0);
+  // Empty when there are no points, or every value is missing/zero (blank axes).
+  const isEmpty = data.every((s) =>
+    s.points.every((p) => !Number.isFinite(p.value) || p.value === 0),
+  );
 
   return (
     <figure className="min-w-0 rounded-lg border border-border p-4">

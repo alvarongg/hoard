@@ -2014,7 +2014,7 @@
       "value": "Estimated value",
       "gain": "Unrealized gain",
       "paidUnknown": "{{count, number}} without purchase price",
-      "sources": "Value: {{pc}} PriceCharting, {{obs}} observed, {{paid}} = amount paid",
+      "sources": "Estimated value: {{pc}} items at PriceCharting price, {{obs}} at an observed price, {{paid}} at what you paid (no market price yet).",
       "goals": "Goal progress",
       "noGoal": "{{count, number}} items",
       "completion": "Progress of {{name}}"
@@ -2858,5 +2858,11 @@
     "purchase": "Purchase",
     "noPurchase": "No purchase price recorded.",
     "paid": "Paid"
+  },
+  "r24c": {
+    "scrollHint": "Swipe sideways to see more columns →",
+    "valueDefinition": "Own value: price you saved for each item.",
+    "valueDefinitionMissing": "No own value saved. Home shows an estimate using PriceCharting and what you paid.",
+    "dataCardLink": "Open"
   }
 }

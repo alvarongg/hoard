@@ -71,9 +71,9 @@ export function SummaryWidget({ data, full }: WidgetProps & { data: DashboardSum
       </dl>
       <p className="mt-3 text-sm">
         {t("dashboard.summary.gain")}:{" "}
-        <strong className={gain === null ? "" : gain >= 0 ? "text-success-fg" : "text-danger-fg"}>{pct(gain)}</strong>
+        <strong className={gain === null || data.paidUnknown > 0 ? "text-content-muted" : gain >= 0 ? "text-success-fg" : "text-danger-fg"}>{pct(gain)}</strong>
         {data.paidUnknown > 0 && (
-          <span className="ml-2 text-content-muted">
+          <span className="ml-2 text-warning-fg" role="note">
             {t("dashboard.summary.paidUnknown", { count: data.paidUnknown })}
           </span>
         )}

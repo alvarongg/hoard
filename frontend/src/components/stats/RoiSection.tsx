@@ -4,6 +4,7 @@ import { Button } from "../ui/Button";
 import { Select } from "../ui/Select";
 import { ChartSkeleton } from "../motion/charts";
 import { decimalMetric, signedDecimalMetric, percentMetric, withSuffix } from "../../lib/metricFormat";
+import { amountOrDash, pnlOrDash } from "../../lib/format";
 import { formatPercent } from "../../lib/formatPercent";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { MetricCard } from "./MetricCard";
@@ -36,6 +37,8 @@ function pnlSeries(groups: GroupPnl[], realized: string, unrealized: string): Ch
     },
   ];
 }
+
+const noData = (pnl: string, roi: string | null) => pnlOrDash(pnl, roi) === "—";
 
 export function RoiSection() {
   const { t } = useTranslation();
@@ -82,16 +85,16 @@ export function RoiSection() {
             </p>
           )}
           <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
-            <MetricCard label={t("roi.cost")} value={`${data.total.cost} ${data.currency}`}
-              numeric={withSuffix(decimalMetric(data.total.cost), data.currency)} />
-            <MetricCard label={t("roi.realized")} value={`${data.total.realizedPnl} ${data.currency}`}
-              numeric={withSuffix(signedDecimalMetric(data.total.realizedPnl), data.currency)}
+            <MetricCard label={t("roi.cost")} value={amountOrDash(data.total.cost, data.currency)}
+              numeric={amountOrDash(data.total.cost) === "—" ? undefined : withSuffix(decimalMetric(data.total.cost), data.currency)} />
+            <MetricCard label={t("roi.realized")} value={noData(data.total.realizedPnl, data.total.realizedRoiPercentage) ? "—" : `${data.total.realizedPnl} ${data.currency}`}
+              numeric={noData(data.total.realizedPnl, data.total.realizedRoiPercentage) ? undefined : withSuffix(signedDecimalMetric(data.total.realizedPnl), data.currency)}
               hint={pct(data.total.realizedRoiPercentage)} />
-            <MetricCard label={t("roi.unrealized")} value={`${data.total.unrealizedPnl} ${data.currency}`}
-              numeric={withSuffix(signedDecimalMetric(data.total.unrealizedPnl), data.currency)}
+            <MetricCard label={t("roi.unrealized")} value={noData(data.total.unrealizedPnl, data.total.unrealizedRoiPercentage) ? "—" : `${data.total.unrealizedPnl} ${data.currency}`}
+              numeric={noData(data.total.unrealizedPnl, data.total.unrealizedRoiPercentage) ? undefined : withSuffix(signedDecimalMetric(data.total.unrealizedPnl), data.currency)}
               hint={pct(data.total.unrealizedRoiPercentage)} />
-            <MetricCard label={t("roi.totalPnl")} value={`${data.total.totalPnl} ${data.currency}`}
-              numeric={withSuffix(signedDecimalMetric(data.total.totalPnl), data.currency)} />
+            <MetricCard label={t("roi.totalPnl")} value={noData(data.total.totalPnl, data.total.roiPercentage) ? "—" : `${data.total.totalPnl} ${data.currency}`}
+              numeric={noData(data.total.totalPnl, data.total.roiPercentage) ? undefined : withSuffix(signedDecimalMetric(data.total.totalPnl), data.currency)} />
             <MetricCard label={t("stats.roi")} value={pct(data.total.roiPercentage)}
               numeric={data.total.roiPercentage == null ? undefined : percentMetric(data.total.roiPercentage)} />
           </div>

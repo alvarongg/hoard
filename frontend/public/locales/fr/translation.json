@@ -2014,7 +2014,7 @@
       "value": "Valeur estimée",
       "gain": "Plus-value latente",
       "paidUnknown": "{{count, number}} sans prix d'achat",
-      "sources": "Valeur : {{pc}} PriceCharting, {{obs}} observé, {{paid}} = prix payé",
+      "sources": "Valeur estimée : {{pc}} articles au prix PriceCharting, {{obs}} à un prix observé et {{paid}} au prix payé (pas encore de prix du marché).",
       "goals": "Progression des objectifs",
       "noGoal": "{{count, number}} objets",
       "completion": "Progression de {{name}}"
@@ -2858,5 +2858,11 @@
     "purchase": "Achat",
     "noPurchase": "Aucun prix d'achat enregistré.",
     "paid": "Payé"
+  },
+  "r24c": {
+    "scrollHint": "Faites défiler sur le côté pour voir plus de colonnes →",
+    "valueDefinition": "Valeur propre : le prix enregistré pour chaque article.",
+    "valueDefinitionMissing": "Aucune valeur propre enregistrée. L'accueil affiche une estimation avec PriceCharting et le prix payé.",
+    "dataCardLink": "Ouvrir"
   }
 }
