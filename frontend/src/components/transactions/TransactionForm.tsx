@@ -130,12 +130,12 @@ export function TransactionForm({
           onChange={(e) => setOtherFees(e.target.value)}
         />
         <div>
-          <span className="text-sm font-medium text-gray-700">
+          <span className="text-sm font-medium text-content">
             {t("transactions.totalAmount")}
           </span>
           <output
             aria-label={t("transactions.totalAmount")}
-            className="ml-2 text-sm font-semibold text-gray-900 dark:text-white"
+            className="ml-2 text-sm font-semibold text-content"
           >
             {liveTotal} {currency}
           </output>
@@ -148,7 +148,7 @@ export function TransactionForm({
         />
       </div>
       <div className="mt-4 flex gap-2">
-        <Button type="submit" disabled={isLoading}>
+        <Button requiresWrite type="submit" disabled={isLoading}>
           {isLoading ? t("common.saving") : t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

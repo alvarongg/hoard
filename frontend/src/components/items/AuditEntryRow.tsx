@@ -21,8 +21,8 @@ export function AuditEntryRow({ entry, showItem = false }: AuditEntryRowProps) {
   const empty = t("history.emptyValue");
 
   return (
-    <li className="rounded-md border border-gray-200 px-3 py-2 text-sm">
-      <p className="text-gray-600">
+    <li className="rounded-md border border-border px-3 py-2 text-sm">
+      <p className="text-content-muted">
         <time dateTime={entry.createdAt}>{when}</time> · {who}
         {showItem && entry.entityLabel ? ` · ${entry.entityLabel}` : ""}
       </p>

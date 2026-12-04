@@ -23,6 +23,9 @@ from api.services.collection_catalog_service import CollectionCatalogService
 from api.services.collection_item_service import CollectionItemService
 from api.services.collection_service import CollectionService
 from api.services.collection_stats_service import CollectionStatsService
+from api.services.consumable_photo_service import ConsumablePhotoService
+from api.services.consumable_service import ConsumableService
+from api.services.contributed_image_service import ContributedImageService
 from api.services.csv_import_service import CsvImportService
 from api.services.currency_adapter import CurrencyConverter
 from api.services.export_service import ExportService
@@ -358,3 +361,26 @@ def get_insurance_report_service(
 ) -> InsuranceReportService:
     """Provide an InsuranceReportService instance."""
     return InsuranceReportService(db, settings.UPLOAD_DIR, converter)
+
+
+def get_contributed_image_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> ContributedImageService:
+    """Provide the service that stores pictures uploaded by the extension."""
+    return ContributedImageService(
+        db, settings.UPLOAD_DIR, settings.EXTENSION_IMAGE_MAX_MB * 1024 * 1024
+    )
+
+
+def get_consumable_service(db: AsyncSession = Depends(get_db)) -> ConsumableService:
+    """Provide a ConsumableService instance."""
+    return ConsumableService(db)
+
+
+def get_consumable_photo_service(
+    db: AsyncSession = Depends(get_db),
+    settings: Settings = Depends(get_settings),
+) -> ConsumablePhotoService:
+    """Provide a ConsumablePhotoService (photos under ``UPLOAD_DIR/_private``)."""
+    return ConsumablePhotoService(db, settings.UPLOAD_DIR)

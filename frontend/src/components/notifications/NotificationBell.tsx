@@ -1,17 +1,23 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { MenuItem, MenuList, PopoverPanel } from "../motion";
 import { useNotifications } from "../../hooks/useNotifications";
 import type { NotificationItem } from "../../types/notification";
 
 const SEVERITY_DOT: Record<NotificationItem["severity"], string> = {
-  critical: "bg-red-600",
-  warning: "bg-yellow-500",
-  info: "bg-blue-500",
+  critical: "bg-danger",
+  warning: "bg-warning",
+  info: "bg-accent",
 };
 
 function itemLink(n: NotificationItem): string {
-  if (n.collectionId) return `/collections/${n.collectionId}/items/${n.collectionItemId}`;
+  if (n.kind === "consumable_expiring" || n.kind === "consumable_expired")
+    return `/accessories?consumable=${encodeURIComponent(n.itemTitle)}`;
+  if (n.kind.startsWith("consumable_")) return "/accessories";
+  if (n.kind.startsWith("stock_") && n.wishlistItemId) return `/wishlist/${n.wishlistItemId}`;
+  if (n.collectionId && n.collectionItemId)
+    return `/collections/${n.collectionId}/items/${n.collectionItemId}`;
   return n.kind.startsWith("loan") ? "/loans" : "/maintenance";
 }
 
@@ -32,7 +38,8 @@ export function NotificationBell() {
       buttonRef.current?.focus();
     };
     const onPointer = (event: MouseEvent) => {
-      if (rootRef.current && !rootRef.current.contains(event.target as Node)) setOpen(false);
+      if (rootRef.current && !rootRef.current.contains(event.target as Node))
+        setOpen(false);
     };
     document.addEventListener("keydown", onKey);
     document.addEventListener("mousedown", onPointer);
@@ -52,57 +59,76 @@ export function NotificationBell() {
         aria-controls="notification-panel"
         aria-label={t("notifications.bell", { count })}
         onClick={() => setOpen((value) => !value)}
-        className="rounded border border-border px-2 py-1 text-sm text-content hover:bg-surface-muted"
+        className="min-h-11 rounded border border-border px-3 py-1 text-base text-content sm:min-h-0 sm:px-2 sm:text-sm hover:bg-surface-muted"
       >
         <span aria-hidden="true">🔔</span>
         {count > 0 && (
           <span
             aria-hidden="true"
-            className="ml-1 rounded-full bg-red-600 px-1.5 text-xs font-semibold text-white"
+            className="ml-1 rounded-full bg-danger px-1.5 text-xs font-semibold text-white"
           >
             {count}
           </span>
         )}
       </button>
-      {open && (
-        <div
-          id="notification-panel"
-          role="region"
-          aria-label={t("notifications.title")}
-          className="absolute right-0 z-30 mt-2 w-96 max-w-[90vw] rounded-lg border border-border bg-surface p-3 shadow-lg"
-        >
-          <h2 className="mb-2 text-sm font-semibold">{t("notifications.title")}</h2>
-          {count === 0 ? (
-            <p className="text-sm text-content-muted">{t("notifications.empty")}</p>
-          ) : (
-            <ul className="flex max-h-96 flex-col gap-2 overflow-y-auto">
-              {data?.items.map((n) => (
-                <li key={n.key} className="flex items-start gap-2 text-sm">
-                  <span
-                    aria-hidden="true"
-                    className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${SEVERITY_DOT[n.severity]}`}
-                  />
-                  <Link to={itemLink(n)} onClick={() => setOpen(false)} className="hover:underline">
-                    {t(`notifications.kind.${n.kind}`, {
-                      title: n.itemTitle,
-                      detail: n.detail ?? "",
-                      days: Math.abs(n.days),
-                    })}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          )}
-          <div className="mt-3 flex gap-4 border-t border-border pt-2 text-sm">
-            <Link to="/loans" onClick={() => setOpen(false)} className="text-accent hover:underline">
-              {t("navigation.loans")}
-            </Link>
-            <Link to="/maintenance" onClick={() => setOpen(false)} className="text-accent hover:underline">
-              {t("navigation.maintenance")}
-            </Link>
-          </div>
+      <PopoverPanel
+        open={open}
+        id="notification-panel"
+        role="region"
+        aria-label={t("notifications.title")}
+        className="absolute right-0 z-30 mt-2 w-96 max-w-[90vw] rounded-lg border border-border bg-surface p-3 shadow-lg"
+      >
+        <h2 className="mb-2 text-sm font-semibold">
+          {t("notifications.title")}
+        </h2>
+        {count === 0 ? (
+          <p className="text-sm text-content-muted">
+            {t("notifications.empty")}
+          </p>
+        ) : (
+          <MenuList className="flex max-h-96 flex-col gap-2 overflow-y-auto">
+            {data?.items.map((n, index) => (
+              <MenuItem
+                key={n.key}
+                index={index}
+                className="flex items-start gap-2 text-sm"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${SEVERITY_DOT[n.severity]}`}
+                />
+                <Link
+                  to={itemLink(n)}
+                  onClick={() => setOpen(false)}
+                  className="hover:underline"
+                >
+                  {t(`notifications.kind.${n.kind}`, {
+                    title: n.itemTitle,
+                    detail: n.detail ?? "",
+                    days: Math.abs(n.days),
+                  })}
+                </Link>
+              </MenuItem>
+            ))}
+          </MenuList>
+        )}
+        <div className="mt-3 flex gap-4 border-t border-border pt-2 text-sm">
+          <Link
+            to="/loans"
+            onClick={() => setOpen(false)}
+            className="text-accent-fg hover:underline"
+          >
+            {t("navigation.loans")}
+          </Link>
+          <Link
+            to="/maintenance"
+            onClick={() => setOpen(false)}
+            className="text-accent-fg hover:underline"
+          >
+            {t("navigation.maintenance")}
+          </Link>
         </div>
-      )}
+      </PopoverPanel>
     </div>
   );
 }

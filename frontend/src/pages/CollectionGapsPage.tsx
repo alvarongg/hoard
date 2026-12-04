@@ -21,8 +21,8 @@ export function CollectionGapsPage() {
   const selected = chosen ?? catalogs.find((c) => c.missing > 0)?.catalogId ?? catalogs[0]?.catalogId ?? null;
 
   return (
-    <main>
-      <Link to={`/collections/${id}`} className="text-sm text-accent underline">
+    <div>
+      <Link to={`/collections/${id}`} className="text-sm text-accent-fg underline">
         ← {collection.data?.name ?? t("navigation.collections")}
       </Link>
       <h1 className="mt-1 text-2xl font-bold text-content">{t("gaps.title")}</h1>
@@ -43,7 +43,7 @@ export function CollectionGapsPage() {
               cost: formatCurrency(overview.data.totals.estimatedCostUsd, "USD"),
             })}
           </p>
-          <div className="mt-6 grid gap-6 lg:grid-cols-[22rem_minmax(0,1fr)] 2xl:grid-cols-[26rem_minmax(0,1fr)]">
+          <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[22rem_minmax(0,1fr)] 2xl:grid-cols-[26rem_minmax(0,1fr)]">
             <ul
               aria-label={t("gaps.catalogs")}
               className="flex flex-col gap-3 lg:sticky lg:top-4 lg:max-h-[80vh] lg:self-start lg:overflow-y-auto"
@@ -63,6 +63,6 @@ export function CollectionGapsPage() {
           </div>
         </>
       )}
-    </main>
+    </div>
   );
 }

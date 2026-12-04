@@ -354,3 +354,55 @@ async def test_unassigned_items_lists_only_items_without_location(client: AsyncC
     assert all(r["location_id"] is None for r in rows)
     none = (await client.get("/api/locations/unassigned/items", params={"q": "zzzzqqq"})).json()
     assert none == []
+
+
+# --- assignable items (picker) ---------------------------------------------
+
+
+async def test_assignable_items_show_current_location_and_collection_name(
+    client: AsyncClient,
+) -> None:
+    a = await _loc(client, "Casa")
+    b = await _loc(client, "Caja 2", a["id"])
+    i1, i2, i3 = await _items(client, 3)
+    await client.post("/api/locations/move-items", json={"item_ids": [i1], "location_id": b["id"]})
+    rows = (await client.get("/api/locations/assignable/items")).json()
+    by_id = {r["id"]: r for r in rows}
+    assert set(by_id) == {i1, i2, i3}
+    assert by_id[i1]["location_path"] == "Casa > Caja 2"
+    assert by_id[i2]["location_path"] is None
+    assert by_id[i1]["collection_name"] == "C"
+
+
+async def test_assignable_items_exclude_target_location_and_filter(client: AsyncClient) -> None:
+    a = await _loc(client, "A")
+    i1, i2, _ = await _items(client, 3)
+    await client.post("/api/locations/move-items", json={"item_ids": [i1], "location_id": a["id"]})
+    rows = (
+        await client.get("/api/locations/assignable/items", params={"exclude_location_id": a["id"]})
+    ).json()
+    assert i1 not in {r["id"] for r in rows} and i2 in {r["id"] for r in rows}
+    none = (await client.get("/api/locations/assignable/items", params={"q": "zzzz-no"})).json()
+    assert none == []
+    other = (
+        await client.get(
+            "/api/locations/assignable/items",
+            params={"collection_id": "00000000-0000-0000-0000-0000000000aa"},
+        )
+    ).json()
+    assert other == []
+
+
+async def test_location_counts_stay_consistent_after_unassign(
+    client: AsyncClient,
+) -> None:
+    a = await _loc(client, "A")
+    i1, i2 = (await _items(client, 2))[:2]
+    await client.post(
+        "/api/locations/move-items", json={"item_ids": [i1, i2], "location_id": a["id"]}
+    )
+    assert (await client.get(f"/api/locations/{a['id']}")).json()["item_count"] == 2
+    await client.post("/api/locations/move-items", json={"item_ids": [i1], "location_id": None})
+    detail = (await client.get(f"/api/locations/{a['id']}")).json()
+    tree = (await client.get("/api/locations")).json()
+    assert detail["item_count"] == 1 == tree[0]["item_count"] == tree[0]["total_item_count"]

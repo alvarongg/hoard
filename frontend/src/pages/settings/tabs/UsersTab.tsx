@@ -17,6 +17,7 @@ import { useAuth } from "../../../hooks/useAuth";
 import { authApi } from "../../../services/authApi";
 import { ApiError } from "../../../services/api";
 import type { UserRole } from "../../../types/auth";
+import { SelectControl } from "../../../components/ui/Select";
 
 const USERS_KEY = ["users"] as const;
 
@@ -117,21 +118,22 @@ export function UsersTab() {
             </label>
             <label className="text-sm">
               <span className="mb-1 block font-medium">{t("users.role")}</span>
-              <select
+              <SelectControl
                 value={role}
                 onChange={(e) => setRole(e.target.value as UserRole)}
                 className="w-full rounded-md border border-border bg-surface px-2 py-2"
               >
                 <option value="user">{t("users.roles.user")}</option>
                 <option value="admin">{t("users.roles.admin")}</option>
-              </select>
+                <option value="viewer">{t("users.roles.viewer")}</option>
+              </SelectControl>
             </label>
-            <Button type="submit" disabled={create.isPending}>
+            <Button requiresWrite type="submit" disabled={create.isPending}>
               {t("users.create")}
             </Button>
           </form>
           {error && (
-            <p role="alert" className="mt-3 text-sm text-danger">
+            <p role="alert" className="mt-3 text-sm text-danger-fg">
               {error}
             </p>
           )}
@@ -164,7 +166,7 @@ export function UsersTab() {
                     )}
                   </TableCell>
                   <TableCell>
-                    <select
+                    <SelectControl
                       aria-label={`${t("users.role")} ${u.username}`}
                       value={u.role}
                       onChange={(e) =>
@@ -174,7 +176,8 @@ export function UsersTab() {
                     >
                       <option value="user">{t("users.roles.user")}</option>
                       <option value="admin">{t("users.roles.admin")}</option>
-                    </select>
+                      <option value="viewer">{t("users.roles.viewer")}</option>
+                    </SelectControl>
                   </TableCell>
                   <TableCell>
                     <Switch
@@ -189,7 +192,7 @@ export function UsersTab() {
                   </TableCell>
                   <TableCell>
                     <div className="flex gap-2">
-                      <Button
+                      <Button requiresWrite
                         size="sm"
                         variant="outline"
                         onClick={() => {
@@ -200,7 +203,7 @@ export function UsersTab() {
                       >
                         {t("users.resetPassword")}
                       </Button>
-                      <Button
+                      <Button requiresWrite
                         size="sm"
                         variant="ghost"
                         disabled={u.id === me?.id}

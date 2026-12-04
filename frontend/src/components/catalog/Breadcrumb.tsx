@@ -23,7 +23,7 @@ export function Breadcrumb({ items }: { items: Crumb[] }) {
                   {crumb.label}
                 </span>
               ) : (
-                <Link to={crumb.to} state={crumb.state} className="text-accent hover:underline">
+                <Link to={crumb.to} state={crumb.state} className="text-accent-fg hover:underline">
                   {crumb.label}
                 </Link>
               )}

@@ -60,6 +60,15 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
 
   const titleId = "modal-title";
 
+  // The native `close` event is queued asynchronously. Under React StrictMode (dev)
+  // a modal mounted already open runs showModal -> close() -> showModal, and the
+  // stale event of that first close() arrives while the dialog is open again.
+  // Treat it as noise; only a dialog that really is closed asks the parent to close.
+  const handleClose = (event: React.SyntheticEvent<HTMLDialogElement>) => {
+    if (event.currentTarget.open) return;
+    onClose();
+  };
+
   const handleCancel = (event: React.SyntheticEvent<HTMLDialogElement>) => {
     event.preventDefault();
     onClose();
@@ -72,7 +81,7 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
       aria-labelledby={titleId}
       className={`rounded-lg border-none p-0 shadow-xl backdrop:bg-black/50 ${wide ? "w-[min(96vw,84rem)] max-w-none" : ""}`}
       onCancel={handleCancel}
-      onClose={onClose}
+      onClose={handleClose}
     >
       <motion.div className="min-w-80 p-6" variants={scaleIn} initial="hidden" animate="visible">
         <div className="mb-4 flex items-center justify-between">
@@ -82,7 +91,7 @@ export function Modal({ isOpen, onClose, title, children, wide = false }: ModalP
           <button
             onClick={onClose}
             aria-label={t("ui.close")}
-            className="rounded-md p-1 text-gray-400 hover:text-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="rounded-md p-1 text-content-muted hover:text-content focus:outline-none focus:ring-2 focus:ring-accent"
           >
             ✕
           </button>

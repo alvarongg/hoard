@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import require_admin
+from api.services.currency_recalc_service import MODE_ASSUMED, CurrencyRecalcService
 from api.services.fx_service import PROVIDERS, RATE_TYPES, FxService, since_days
 from core.database import get_async_session
 from core.exceptions import DomainError
@@ -29,6 +30,8 @@ class FxSettings(BaseModel):
     display: Literal["usd", "ars", "both"] | None = None
     base_currency: str | None = Field(None, min_length=3, max_length=3)
     online_provider: Literal[*PROVIDERS] | None = None  # type: ignore[valid-type]
+    # "" clears it (automatic); otherwise the ISO code a bare "$" stands for.
+    dollar_sign_currency: str | None = Field(None, max_length=3)
 
 
 class ManualRateIn(BaseModel):
@@ -88,8 +91,18 @@ async def get_settings(svc: FxService = Depends(get_fx_service)) -> dict:
 
 
 @router.put("/settings", dependencies=[Depends(require_admin)])
-async def put_settings(body: FxSettings, svc: FxService = Depends(get_fx_service)) -> dict:
-    return await svc.update_settings(body.model_dump(exclude_none=True))
+async def put_settings(
+    body: FxSettings,
+    svc: FxService = Depends(get_fx_service),
+    session: AsyncSession = Depends(get_async_session),
+) -> dict:
+    before = await svc.get_settings()
+    after = await svc.update_settings(body.model_dump(exclude_none=True))
+    if any(before[k] != after[k] for k in ("dollar_sign_currency", "base_currency")):
+        recalc = CurrencyRecalcService(session)  # readings that were a guess follow the setting
+        for watch_id in await recalc.watch_ids_with_assumptions():
+            await recalc.recompute_watch(watch_id, MODE_ASSUMED)
+    return after
 
 
 @router.get("/manual", response_model=list[ManualRateOut])

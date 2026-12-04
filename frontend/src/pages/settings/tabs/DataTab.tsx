@@ -21,7 +21,7 @@ export function DataTab() {
         <Card key={l.to}>
           <CardHeader>
             <CardTitle>
-              <NavLink to={l.to} className="text-accent underline">
+              <NavLink to={l.to} className="text-accent-fg underline">
                 {t(l.key)}
               </NavLink>
             </CardTitle>

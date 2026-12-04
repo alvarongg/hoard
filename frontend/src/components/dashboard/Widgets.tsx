@@ -1,10 +1,12 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Badge } from "../ui/shadcn/badge";
 import { VerdictBadge } from "../priceWatch/VerdictBadge";
 import { dashboardApi } from "../../services/dashboardApi";
+import { AnimatedStat } from "../motion";
 import { DashboardWidget, EmptyLine } from "./DashboardWidget";
 import { Sparkline } from "./Sparkline";
 import { ValueHistoryChart } from "./ValueHistoryChart";
@@ -29,7 +31,7 @@ interface WidgetProps {
 }
 
 const COMPACT = 5;
-const link = "text-accent underline hover:text-accent-hover";
+const link = "text-accent-fg underline hover:text-accent-hover";
 const to = (key: string, full?: boolean) => (full ? undefined : `/dashboard/${key}`);
 
 function Stat({ label, children }: { label: string; children: React.ReactNode }) {
@@ -51,8 +53,12 @@ export function SummaryWidget({ data, full }: WidgetProps & { data: DashboardSum
   return (
     <DashboardWidget widget="summary" title={t("dashboard.summary.title")} seeAllTo={to("summary", full)} className="lg:col-span-2">
       <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        <Stat label={t("dashboard.summary.items")}>{data.itemsOwned}</Stat>
-        <Stat label={t("dashboard.summary.collections")}>{data.collectionsCount}</Stat>
+        <Stat label={t("dashboard.summary.items")}>
+          <AnimatedStat text={String(data.itemsOwned)} value={data.itemsOwned} />
+        </Stat>
+        <Stat label={t("dashboard.summary.collections")}>
+          <AnimatedStat text={String(data.collectionsCount)} value={data.collectionsCount} />
+        </Stat>
         <Stat label={t("dashboard.summary.paid")}>
           {usd(data.paidUsd)}
           <span className="block text-xs font-normal text-content-muted">{ars(data.paidArs)}</span>
@@ -64,7 +70,7 @@ export function SummaryWidget({ data, full }: WidgetProps & { data: DashboardSum
       </dl>
       <p className="mt-3 text-sm">
         {t("dashboard.summary.gain")}:{" "}
-        <strong className={gain === null ? "" : gain >= 0 ? "text-success" : "text-danger"}>{pct(gain)}</strong>
+        <strong className={gain === null ? "" : gain >= 0 ? "text-success-fg" : "text-danger-fg"}>{pct(gain)}</strong>
         {data.paidUnknown > 0 && (
           <span className="ml-2 text-content-muted">
             {t("dashboard.summary.paidUnknown", { count: data.paidUnknown })}
@@ -223,7 +229,7 @@ export function ScansWidget({ data, full }: WidgetProps & { data: DashboardScans
                 {s.ok ? (
                   <strong className="text-content">{money(s.price, s.currency)}</strong>
                 ) : (
-                  <span className="text-danger">{t("dashboard.scans.error")}</span>
+                  <span className="text-danger-fg">{t("dashboard.scans.error")}</span>
                 )}
                 {s.stockChange && (
                   <>
@@ -340,16 +346,16 @@ export function MoversWidget({ data, full }: WidgetProps & { data: MoversByPerio
         <EmptyLine>{t("dashboard.movers.none")}</EmptyLine>
       ) : (
         <div className="grid gap-6 md:grid-cols-2">
-          <section aria-label={t("dashboard.movers.wishlist")} className="space-y-4">
+          <div role="group" aria-label={t("dashboard.movers.wishlist")} className="space-y-4">
             <h3 className="text-sm font-medium">{t("dashboard.movers.wishlist")}</h3>
             <MoverList title={t("dashboard.movers.drops")} rows={cur.wishlist.drops} href={wishHref} n={n} />
             <MoverList title={t("dashboard.movers.rises")} rows={cur.wishlist.rises} href={wishHref} n={n} />
-          </section>
-          <section aria-label={t("dashboard.movers.owned")} className="space-y-4">
+          </div>
+          <div role="group" aria-label={t("dashboard.movers.owned")} className="space-y-4">
             <h3 className="text-sm font-medium">{t("dashboard.movers.owned")}</h3>
             <MoverList title={t("dashboard.movers.drops")} rows={cur.owned.drops} href={ownedHref} n={n} />
             <MoverList title={t("dashboard.movers.rises")} rows={cur.owned.rises} href={ownedHref} n={n} />
-          </section>
+          </div>
         </div>
       )}
     </DashboardWidget>
@@ -359,6 +365,7 @@ export function MoversWidget({ data, full }: WidgetProps & { data: MoversByPerio
 // -- 5. Alertas --------------------------------------------------------------------------
 
 export function AlertsWidget({ data, full }: WidgetProps & { data: { items: DashboardAlert[]; count: number } }) {
+  const canWrite = useCanWrite();
   const { t, i18n } = useTranslation();
   const qc = useQueryClient();
   const refresh = () => {
@@ -396,7 +403,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
       seeAllTo={to("alerts", full)}
       actions={
         full ? (
-          <button type="button" className="text-sm text-accent underline" onClick={() => restore.mutate()}>
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")} type="button" className="text-sm text-accent-fg underline" onClick={() => restore.mutate()}>
             {t("dashboard.alerts.restore")}
           </button>
         ) : undefined
@@ -425,7 +432,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
                 <span className="ml-2 text-xs text-content-muted">{when(a.at, i18n.language)}</span>
               </span>
               {!a.dismissed && (
-                <button
+                <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                   type="button"
                   className="shrink-0 rounded border border-border px-2 py-0.5 text-xs hover:bg-surface-muted"
                   onClick={() => dismiss.mutate(a.key)}

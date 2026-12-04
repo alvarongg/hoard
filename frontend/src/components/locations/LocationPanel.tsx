@@ -4,16 +4,18 @@ import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
 import { ErrorMessage } from "../ui/ErrorMessage";
+import { MutationError } from "../ui/MutationError";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { LocationForm } from "./LocationForm";
 import { LocationItemsTable } from "./LocationItemsTable";
+import { AssignItemsPanel } from "./AssignItemsPanel";
 import { MoveItemsBar } from "./MoveItemsBar";
 import { useLocationDetail, useLocationItems, useLocationMutations } from "../../hooks/useLocations";
 import { useAuditCreate } from "../../hooks/useInventoryAudit";
 import { flattenLocations } from "../../lib/locationTree";
 import type { LocationNode } from "../../types/location";
 
-type Mode = "view" | "edit" | "addChild";
+type Mode = "view" | "edit" | "addChild" | "assign";
 
 interface LocationPanelProps {
   locationId: string;
@@ -70,10 +72,11 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           {loc.kind && <span className="ml-2 text-sm font-normal text-content-muted">({loc.kind})</span>}
         </h2>
         <div className="flex flex-wrap gap-2">
-          <Button variant="secondary" onClick={() => setMode("addChild")}>{t("locations.addChild")}</Button>
-          <Button variant="secondary" onClick={() => setMode("edit")}>{t("common.edit")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("assign")}>{t("locations.assign.open")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("addChild")}>{t("locations.addChild")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("edit")}>{t("common.edit")}</Button>
           <Button variant="secondary" onClick={() => labelsFor("l", [loc.id])}>{t("labels.printLocation")}</Button>
-          <Button
+          <Button requiresWrite
             variant="secondary"
             isLoading={startAudit.isPending}
             onClick={() =>
@@ -85,7 +88,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           >
             {t("audit.start")}
           </Button>
-          <Button
+          <Button requiresWrite
             variant="danger"
             onClick={() => {
               if (window.confirm(t("locations.deleteConfirm", { name: loc.name })))
@@ -117,10 +120,14 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           }
         />
       )}
+      {mode === "assign" && (
+        <AssignItemsPanel locationId={loc.id} locationName={loc.name} onDone={() => setMode("view")} />
+      )}
       {(update.isError || create.isError || remove.isError) && (
         <ErrorMessage message={t("common.error")} />
       )}
 
+      <MutationError error={moveItems.error} />
       <h3 className="text-lg font-semibold">{t("locations.whatIsHere")}</h3>
       <label className="flex items-center gap-2 text-sm">
         <input type="checkbox" checked={deep} onChange={(e) => { setDeep(e.target.checked); setSelected(new Set()); }} />
@@ -141,6 +148,19 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
               moveItems.mutate({ itemIds: [...selected], locationId: target }, { onSuccess: () => setSelected(new Set()) })
             }
           />
+          <div>
+            <Button requiresWrite
+              type="button"
+              variant="secondary"
+              disabled={selected.size === 0}
+              isLoading={moveItems.isPending}
+              onClick={() =>
+                moveItems.mutate({ itemIds: [...selected], locationId: null }, { onSuccess: () => setSelected(new Set()) })
+              }
+            >
+              {t("locations.removeFromHere")}
+            </Button>
+          </div>
           <LocationItemsTable
             items={rows}
             selected={selected}

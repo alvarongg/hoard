@@ -34,7 +34,7 @@ export function AuditTab() {
       </div>
       {isLoading && <LoadingSpinner />}
       {isError && <ErrorMessage message={t("errors.loadFailed")} onRetry={() => refetch()} />}
-      {data && data.length === 0 && <p className="text-sm text-gray-500">{t("history.empty")}</p>}
+      {data && data.length === 0 && <p className="text-sm text-content-muted">{t("history.empty")}</p>}
       {data && data.length > 0 && (
         <ol className="flex flex-col gap-2" aria-label={t("history.adminTitle")}>
           {data.map((entry) => (

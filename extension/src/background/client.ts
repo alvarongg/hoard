@@ -2,11 +2,16 @@
 import { getSettings, normalizeBackend } from "@/shared/settings";
 import type {
   ApiErrorKind,
+  CollectionOption,
+  ImageMeta,
+  ImageTarget,
   ApiResult,
   ObservationBody,
   PingResponse,
+  PreviewResponse,
   Watch,
   WatchCreate,
+  WatchPatch,
   WishlistOption,
 } from "@/types";
 
@@ -65,12 +70,45 @@ export class HoardClient {
     return this.request(`/extension/wishlist?q=${encodeURIComponent(q)}`);
   }
 
+  imageTargets(q: string, collectionId: string): Promise<ApiResult<ImageTarget[]>> {
+    const params = new URLSearchParams({ q });
+    if (collectionId) params.set("collection_id", collectionId);
+    return this.request(`/extension/image-targets?${params}`);
+  }
+
+  imageCollections(): Promise<ApiResult<CollectionOption[]>> {
+    return this.request("/extension/image-collections");
+  }
+
+  /** Sube los bytes de una imagen al catálogo del ítem de wishlist (queda sin clasificar). */
+  uploadImage(itemId: string, blob: Blob, fileName: string, meta: ImageMeta): Promise<ApiResult<unknown>> {
+    const form = new FormData();
+    form.append("file", blob, fileName);
+    if (meta.originUrl) form.append("origin_url", meta.originUrl);
+    if (meta.pageUrl) form.append("page_url", meta.pageUrl);
+    return this.request(`/extension/wishlist/${encodeURIComponent(itemId)}/images`, { method: "POST", body: form });
+  }
+
   watches(): Promise<ApiResult<Watch[]>> {
     return this.request("/extension/watches");
   }
 
   createWatch(body: WatchCreate): Promise<ApiResult<Watch>> {
     return this.post("/extension/watches", body);
+  }
+
+  /** Edita un watch existente; si cambia qué significa una lectura, el backend pide releer ya. */
+  updateWatch(watchId: string, patch: WatchPatch): Promise<ApiResult<Watch>> {
+    return this.request(`/extension/watches/${encodeURIComponent(watchId)}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(patch),
+    });
+  }
+
+  /** Cómo interpreta la app un precio/stock leído (no guarda nada). */
+  preview(body: object): Promise<ApiResult<PreviewResponse>> {
+    return this.post("/extension/preview", body);
   }
 
   observation(watchId: string, body: ObservationBody): Promise<ApiResult<unknown>> {

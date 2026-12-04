@@ -1,9 +1,11 @@
 // Content script de selección (se inyecta a pedido, no corre en todas las webs).
 // Overlay en Shadow DOM. Modo solo lectura: durante la selección se bloquean
 // los eventos de la página y nunca se hace clic ni se envía nada a la web.
+import { registerCapture } from "./captureEntry";
 import { buildFieldSelector } from "@/shared/selector";
 import { suggestFields, type Suggestions } from "@/shared/suggest";
-import type { FieldName } from "@/types";
+import { chromeEnv, openRecapturePanel } from "./recapturePanel";
+import type { RecaptureInit } from "@/types";
 import {
   canSkip,
   capture,
@@ -88,7 +90,7 @@ function button(label: string, onClickFn: () => void, primary = false): HTMLButt
   return b;
 }
 
-function useSuggestion(step: FieldName): void {
+function useSuggestion(step: "name" | "price" | "stock"): void {
   const s = suggestions[step as "name" | "price"];
   if (!s) return;
   flow = capture(flow, buildFieldSelector(s.el));
@@ -185,7 +187,10 @@ function start(itemTitle: string): void {
 
 if (!window.__hoardPriceWatchLoaded) {
   window.__hoardPriceWatchLoaded = true;
-  chrome.runtime.onMessage.addListener((msg: { type?: string; title?: string }, sender) => {
-    if (sender.id === chrome.runtime.id && msg?.type === "startPick") start(msg.title ?? "");
+  registerCapture();
+  chrome.runtime.onMessage.addListener((msg: { type?: string; title?: string; init?: RecaptureInit }, sender) => {
+    if (sender.id !== chrome.runtime.id) return;
+    if (msg?.type === "startPick") start(msg.title ?? "");
+    if (msg?.type === "startRecapture" && msg.init) void openRecapturePanel(msg.init, chromeEnv());
   });
 }

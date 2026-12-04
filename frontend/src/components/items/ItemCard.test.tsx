@@ -52,6 +52,42 @@ const mockItem: CollectionItem = {
 };
 
 describe("ItemCard", () => {
+  it("shows the category path and region chips of the item", () => {
+    render(
+      <ItemCard
+        item={{
+          ...mockItem,
+          catalogTitle: "Ocarina of Time",
+          origin: {
+            category: "Videojuegos", subCategory: "Nintendo 64", catalogId: "c",
+            catalogName: "N64 Games", platform: "Nintendo 64", region: "NA",
+            language: null, year: 1998,
+          },
+        }}
+      />,
+    );
+    const group = screen.getByRole("group", { name: "itemOrigin.label" });
+    expect(group).toHaveTextContent("Videojuegos › Nintendo 64");
+    expect(group).toHaveTextContent("N64 Games");
+    expect(group).toHaveTextContent("NA");
+  });
+
+  it("shows the offline catalog cover when there is no own photo", () => {
+    render(
+      <ItemCard
+        item={{
+          ...mockItem,
+          catalogTitle: "Ocarina of Time",
+          catalogCoverImageUrl: "/uploads/catalog/cb/cb.webp",
+          catalogCoverFallbackUrl: "https://raw.example/Zelda%20%28USA%29.png",
+        }}
+      />,
+    );
+    expect(screen.getByRole("img", { name: "Ocarina of Time" })).toHaveAttribute(
+      "src", "/uploads/catalog/cb/cb.webp",
+    );
+  });
+
   it("renders item condition", () => {
     render(<ItemCard item={mockItem} />);
     expect(screen.getByText(/Condition.*Excellent/)).toBeInTheDocument();

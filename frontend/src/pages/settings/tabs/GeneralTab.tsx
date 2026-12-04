@@ -5,10 +5,12 @@ import { ThemeToggle } from "../../../components/ui/ThemeToggle";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/shadcn/card";
 import { Button } from "../../../components/ui/shadcn/button";
 import { useMotionPreference } from "../../../components/motion";
+import { VariantPrefsCard } from "../VariantPrefsCard";
 import { useAuth } from "../../../hooks/useAuth";
 import { useFx } from "../../../hooks/useFx";
 import { fxApi } from "../../../services/fxApi";
 import { FX_RATE_TYPES, type FxDisplay, type FxRateType, type FxSide } from "../../../types/fx";
+import { SelectControl } from "../../../components/ui/Select";
 
 const DISPLAYS: FxDisplay[] = ["usd", "ars", "both"];
 
@@ -57,6 +59,8 @@ export function GeneralTab() {
         </CardContent>
       </Card>
 
+      <VariantPrefsCard />
+
       <Card>
         <CardHeader>
           <CardTitle>{t("fx.displayTitle")}</CardTitle>
@@ -80,7 +84,7 @@ export function GeneralTab() {
             <div className="grid gap-3 sm:grid-cols-2">
               <label className="text-sm">
                 <span className="mb-1 block font-medium">{t("fx.rateType")}</span>
-                <select
+                <SelectControl
                   value={settings.rateType}
                   onChange={(e) => save.mutate({ rateType: e.target.value as FxRateType })}
                   className="w-full rounded-md border border-border bg-surface px-2 py-1.5"
@@ -90,18 +94,18 @@ export function GeneralTab() {
                       {t(`fx.types.${r}`)}
                     </option>
                   ))}
-                </select>
+                </SelectControl>
               </label>
               <label className="text-sm">
                 <span className="mb-1 block font-medium">{t("fx.side")}</span>
-                <select
+                <SelectControl
                   value={settings.side}
                   onChange={(e) => save.mutate({ side: e.target.value as FxSide })}
                   className="w-full rounded-md border border-border bg-surface px-2 py-1.5"
                 >
                   <option value="sell">{t("fx.sell")}</option>
                   <option value="buy">{t("fx.buy")}</option>
-                </select>
+                </SelectControl>
               </label>
             </div>
           )}

@@ -7,6 +7,8 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog
 from api.models.collection import Collection, CollectionCatalog
+from api.services.collection_auto_assign_service import CollectionAutoAssignService
+from api.services.collection_sub_category_service import allowed_sub_category_ids
 from core.exceptions import NotFoundError
 
 
@@ -32,23 +34,20 @@ class CollectionCatalogService:
     async def associate(
         self, collection_id: str, catalog_id: str, is_primary: bool = False
     ) -> CollectionCatalog:
-        await self._get_collection(collection_id)
-        await self._get_catalog(catalog_id)
-        existing = await self._db.get(
-            CollectionCatalog, (collection_id, catalog_id)
+        """Link a catalog; a single_category collection also takes its sub-category.
+
+        Raises:
+            ValidationError: Single-category collection and the catalog is of
+                another main category.
+        """
+        collection = await self._get_collection(collection_id)
+        catalog = await self._get_catalog(catalog_id)
+        await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog
         )
-        if existing is not None:
-            if is_primary and not existing.is_primary:
-                existing.is_primary = True
-                await self._db.commit()
-                await self._db.refresh(existing)
-            return existing
-        link = CollectionCatalog(
-            collection_id=collection_id,
-            catalog_id=catalog_id,
-            is_primary=is_primary,
-        )
-        self._db.add(link)
+        link = await self._db.get(CollectionCatalog, (collection_id, catalog_id))
+        if is_primary and not link.is_primary:
+            link.is_primary = True
         await self._db.commit()
         await self._db.refresh(link)
         return link
@@ -80,27 +79,28 @@ class CollectionCatalogService:
 
 async def resolve_catalog_ids(db: AsyncSession, collection_id: str) -> tuple[str, ...]:
     """Catalogs a collection draws from; falls back to its sub-category's catalogs."""
-    linked = tuple(
-        (
-            await db.execute(
-                select(CollectionCatalog.catalog_id).where(
-                    CollectionCatalog.collection_id == collection_id
-                )
-            )
-        ).scalars()
-    )
-    if linked:
-        return linked
     collection = await db.get(Collection, collection_id)
     if collection is None:
         raise NotFoundError(f"Collection '{collection_id}' not found")
-    if collection.restricted_to_sub_category_id:
+    sub_ids = allowed_sub_category_ids(collection)
+    restrict = collection.collection_type == "single_category" and bool(sub_ids)
+    linked_query = select(CollectionCatalog.catalog_id).where(
+        CollectionCatalog.collection_id == collection_id
+    )
+    if restrict:
+        # Catalogs linked from other sub-categories (older data) would offer items
+        # that ``add_item`` rejects with 422.
+        linked_query = linked_query.join(
+            Catalog, Catalog.id == CollectionCatalog.catalog_id
+        ).where(Catalog.sub_category_id.in_(sub_ids))
+    linked = tuple((await db.execute(linked_query)).scalars())
+    if linked:
+        return linked
+    if sub_ids:
         return tuple(
             (
                 await db.execute(
-                    select(Catalog.id).where(
-                        Catalog.sub_category_id == collection.restricted_to_sub_category_id
-                    )
+                    select(Catalog.id).where(Catalog.sub_category_id.in_(sub_ids))
                 )
             ).scalars()
         )

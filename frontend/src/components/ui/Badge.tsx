@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { motion } from "framer-motion";
+import { SPRING } from "../../lib/motion";
 
 type BadgeTone = "neutral" | "success" | "warning" | "danger";
 
@@ -7,13 +9,15 @@ interface BadgeProps {
   tone: BadgeTone;
   icon?: ReactNode;
   className?: string;
+  /** Pop-in entrance (opt-in: keep off in long lists). */
+  pop?: boolean;
 }
 
 const TONE_CLASSES: Record<BadgeTone, string> = {
-  neutral: "bg-gray-100 text-gray-800 border-gray-200",
-  success: "bg-green-100 text-green-800 border-green-200",
-  warning: "bg-yellow-100 text-yellow-800 border-yellow-200",
-  danger: "bg-red-100 text-red-800 border-red-200",
+  neutral: "bg-surface-muted text-content border-border",
+  success: "bg-success-soft text-success-soft-fg border-success-soft-border",
+  warning: "bg-warning-soft text-warning-soft-fg border-warning-soft-border",
+  danger: "bg-danger-soft text-danger-soft-fg border-danger-soft-border",
 };
 
 /**
@@ -28,14 +32,30 @@ const TONE_CLASSES: Record<BadgeTone, string> = {
  * @param icon - Optional icon that reinforces the meaning
  * @param className - Optional additional CSS classes
  */
-export function Badge({ label, tone, icon, className = "" }: BadgeProps) {
+export function Badge({
+  label,
+  tone,
+  icon,
+  className = "",
+  pop = false,
+}: BadgeProps) {
+  const Tag = pop ? motion.span : "span";
+  const popProps = pop
+    ? {
+        initial: { opacity: 0, scale: 0.85 },
+        animate: { opacity: 1, scale: 1 },
+        transition: SPRING,
+      }
+    : {};
+
   return (
-    <span
+    <Tag
+      {...popProps}
       className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium ${TONE_CLASSES[tone]} ${className}`}
       role="status"
     >
       {icon && <span aria-hidden="true">{icon}</span>}
       <span>{label}</span>
-    </span>
+    </Tag>
   );
 }

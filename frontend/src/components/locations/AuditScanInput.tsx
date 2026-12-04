@@ -52,7 +52,7 @@ export function AuditScanInput({ onScan }: AuditScanInputProps) {
             placeholder={t("audit.codePlaceholder")}
           />
         </label>
-        <Button type="submit" isLoading={pending}>
+        <Button requiresWrite type="submit" isLoading={pending}>
           {t("audit.addCode")}
         </Button>
         <Button
@@ -66,7 +66,7 @@ export function AuditScanInput({ onScan }: AuditScanInputProps) {
           <p
             id="audit-scan-error"
             role="alert"
-            className="w-full text-sm text-red-600"
+            className="w-full text-sm text-danger-fg"
           >
             {error}
           </p>

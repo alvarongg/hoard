@@ -78,6 +78,18 @@ async def unassigned_items(
     return await service.unassigned_items(q)
 
 
+@router.get("/assignable/items", response_model=list[LocationItem])
+async def assignable_items(
+    q: str | None = Query(None, max_length=200),
+    collection_id: str | None = Query(None),
+    exclude_location_id: str | None = Query(None),
+    limit: int = Query(200, ge=1, le=500),
+    service: LocationService = Depends(get_location_service),
+):
+    """Collection items to put in a location, with the one they have now."""
+    return await service.assignable_items(q, collection_id, exclude_location_id, limit)
+
+
 @router.get("/{location_id}", response_model=LocationDetail)
 async def get_location(
     location_id: str, service: LocationService = Depends(get_location_service)

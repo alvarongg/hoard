@@ -59,23 +59,27 @@ class CollectionBase(BaseModel):
         description="Whether the collection is publicly visible",
     )
 
+
+class CollectionCreate(CollectionBase):
+    """Schema for creating a new collection."""
+
+    sub_category_ids: list[str] = Field(
+        default_factory=list,
+        description="Sub-categories of a single_category collection (all of one category)",
+    )
+
     @model_validator(mode="after")
-    def validate_single_category_restriction(self) -> CollectionBase:
-        """If type=single_category, restricted_to_sub_category_id is required."""
+    def validate_single_category_restriction(self) -> CollectionCreate:
+        """single_category needs at least one sub-category (legacy single id or list)."""
         if (
             self.collection_type == "single_category"
             and self.restricted_to_sub_category_id is None
+            and not self.sub_category_ids
         ):
             raise ValueError(
                 "restricted_to_sub_category_id is required for single_category collections"
             )
         return self
-
-
-class CollectionCreate(CollectionBase):
-    """Schema for creating a new collection."""
-
-    pass
 
 
 class CollectionUpdate(BaseModel):
@@ -122,6 +126,14 @@ class CollectionUpdate(BaseModel):
         None,
         description="Whether the collection is active",
     )
+    sub_category_ids: list[str] | None = Field(
+        None,
+        description="Replace the sub-categories of a single_category collection",
+    )
+    collection_type: Literal["multi_category", "mixed"] | None = Field(
+        None,
+        description="Widen a single_category collection to multi_category or mixed",
+    )
 
 
 class CollectionResponse(CollectionBase):
@@ -131,6 +143,24 @@ class CollectionResponse(CollectionBase):
     is_active: bool = Field(..., description="Whether the collection is active")
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
+    sub_category_ids: list[str] = Field(
+        default_factory=list, description="Sub-categories linked to the collection"
+    )
+    main_category_id: str | None = Field(
+        None, description="Category shared by the collection's sub-categories"
+    )
+    auto_assigned_catalog_ids: list[str] = Field(
+        default_factory=list,
+        description="Catalogs linked automatically by the last create/update",
+    )
+    orphaned_item_count: int = Field(
+        0,
+        description="Items kept although their sub-category was removed (last update)",
+    )
+    item_count: int = Field(0, description="Items held (list endpoint only)")
+    wishlist_count: int = Field(
+        0, description="Pending wishlist entries linked to the collection (list only)"
+    )
 
     model_config = ConfigDict(from_attributes=True)
 

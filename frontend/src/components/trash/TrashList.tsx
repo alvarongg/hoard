@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
 import type { TrashEntry } from "../../types/trash";
@@ -20,7 +21,7 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
     <table className="w-full text-left text-sm">
       <caption className="sr-only">{t("trash.title")}</caption>
       <thead>
-        <tr className="border-b border-gray-200">
+        <tr className="border-b border-border">
           <th scope="col" className="py-2">{t("trash.item")}</th>
           <th scope="col">{t("trash.type")}</th>
           <th scope="col">{t("trash.deletedAt")}</th>
@@ -28,13 +29,14 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
         </tr>
       </thead>
       <tbody>
-        {entries.map((entry) => (
-          <tr key={`${entry.entityType}-${entry.entityId}`} className="border-b border-gray-100">
+        <RowList count={entries.length}>
+{entries.map((entry, index) => (
+          <RowItem as="tr" key={`${entry.entityType}-${entry.entityId}`} index={index} count={entries.length} className="hoard-row border-b border-border">
             <td className="py-2 font-medium">{entry.label}</td>
             <td>{t(`trash.types.${entry.entityType}`)}</td>
             <td>{new Date(entry.deletedAt).toLocaleString(i18n.language)}</td>
             <td className="flex justify-end gap-2 py-2">
-              <Button
+              <Button requiresWrite
                 variant="secondary"
                 type="button"
                 aria-label={t("trash.restoreLabel", { name: entry.label })}
@@ -53,8 +55,9 @@ export function TrashList({ entries, isAdmin, onRestore, onPurge }: TrashListPro
                 </Button>
               )}
             </td>
-          </tr>
+          </RowItem>
         ))}
+</RowList>
       </tbody>
     </table>
   );

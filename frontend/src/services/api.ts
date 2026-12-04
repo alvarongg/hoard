@@ -1,3 +1,4 @@
+import { notifyAutoAssigned } from "../lib/autoAssignNotice";
 import { enqueueIfOffline } from "../offline/offlineMutation";
 
 export const API_BASE_URL = import.meta.env.VITE_API_URL || "/api";
@@ -7,22 +8,50 @@ export class ApiError extends Error {
     public readonly status: number,
     public readonly statusText: string,
     public readonly detail: string,
+    /** Per-field messages of a FastAPI request-validation 422, keyed by field name. */
+    public readonly fieldErrors: Record<string, string> = {},
   ) {
     super(detail);
     this.name = "ApiError";
   }
 }
 
-interface ApiErrorBody {
-  detail?: string;
+interface ValidationIssue {
+  loc: (string | number)[];
+  msg: string;
 }
 
-function isApiErrorBody(value: unknown): value is ApiErrorBody {
+function isValidationIssue(value: unknown): value is ValidationIssue {
   return (
     typeof value === "object" &&
     value !== null &&
-    ("detail" in value ? typeof (value as ApiErrorBody).detail === "string" : true)
+    Array.isArray((value as ValidationIssue).loc) &&
+    typeof (value as ValidationIssue).msg === "string"
   );
+}
+
+/** Message and per-field errors from a ``{detail}`` body (string or FastAPI issue list). */
+export function parseErrorDetail(body: unknown): {
+  detail: string | null;
+  fieldErrors: Record<string, string>;
+} {
+  if (typeof body !== "object" || body === null || !("detail" in body)) {
+    return { detail: null, fieldErrors: {} };
+  }
+  const raw = (body as { detail: unknown }).detail;
+  if (typeof raw === "string") return { detail: raw, fieldErrors: {} };
+  if (!Array.isArray(raw)) return { detail: null, fieldErrors: {} };
+  const fieldErrors: Record<string, string> = {};
+  for (const issue of raw.filter(isValidationIssue)) {
+    // ["body", "sub_category_ids", 0] -> "sub_category_ids" (skip list indexes).
+    const names = issue.loc.filter((part): part is string => typeof part === "string");
+    const field = names[names.length - 1] ?? "body";
+    fieldErrors[field] ??= issue.msg;
+  }
+  const detail = Object.entries(fieldErrors)
+    .map(([field, msg]) => `${field}: ${msg}`)
+    .join("; ");
+  return { detail: detail || null, fieldErrors };
 }
 
 function snakeToCamel(str: string): string {
@@ -93,15 +122,15 @@ export async function fetchApi<T>(
       window.dispatchEvent(new Event("hoard:unauthorized"));
     }
     let detail = response.statusText;
+    let fieldErrors: Record<string, string> = {};
     try {
-      const body: unknown = await response.json();
-      if (isApiErrorBody(body) && body.detail) {
-        detail = body.detail;
-      }
+      const parsed = parseErrorDetail(await response.json());
+      detail = parsed.detail ?? detail;
+      fieldErrors = parsed.fieldErrors;
     } catch {
-      // Use statusText as fallback
+      // Not JSON: use statusText as fallback
     }
-    throw new ApiError(response.status, response.statusText, detail);
+    throw new ApiError(response.status, response.statusText, detail, fieldErrors);
   }
 
   if (response.status === 204) {
@@ -109,5 +138,7 @@ export async function fetchApi<T>(
   }
 
   const data: unknown = await response.json();
-  return toCamelCase<T>(data);
+  const camel = toCamelCase<T>(data);
+  notifyAutoAssigned(camel);
+  return camel;
 }

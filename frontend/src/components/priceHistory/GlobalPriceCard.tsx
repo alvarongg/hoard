@@ -46,7 +46,16 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
       const key = HISTORY_KEY[h.condition];
       if (!key) continue;
       const pts = groups.get(key) ?? [];
-      pts.push({ x: new Date(h.date), y: h.price });
+      pts.push({
+        x: new Date(h.date),
+        y: h.price,
+        details: [
+          `${t("priceWatch.tooltip.currency")}: USD`,
+          `${t("priceWatch.tooltip.condition")}: ${t(`globalPrice.conditions.${key}`)}`,
+          `${t("priceWatch.tooltip.source")}: PriceCharting`,
+          ...(h.previousUrl ? [t("priceWatch.tooltip.previousPage")] : []),
+        ],
+      });
       groups.set(key, pts);
     }
     return [...groups.entries()].map(([key, points]) => ({
@@ -63,7 +72,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
   if (isError || !data) {
     return (
       <Card title={t("globalPrice.title")}>
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("globalPrice.loadError")}
         </p>
       </Card>
@@ -94,7 +103,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
           <p className="text-sm text-content-muted">{t("globalPrice.notTracked")}</p>
         ) : (
           <p
-            className={`text-sm ${data.state === "error" ? "text-red-600" : "text-content-muted"}`}
+            className={`text-sm ${data.state === "error" ? "text-danger-fg" : "text-content-muted"}`}
             role={data.state === "error" ? "alert" : "status"}
             data-testid="global-price-state"
           >

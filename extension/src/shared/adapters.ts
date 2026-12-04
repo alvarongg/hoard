@@ -93,7 +93,7 @@ export function fallbackFor(url: string, selectors: Selectors): Selectors {
   return { ...a.selectors, ...(selectors.extra ? { extra: selectors.extra } : {}), adapter: a.id };
 }
 
-const TRACKING = /^(utm_[a-z]+|fbclid|gclid|msclkid|igshid|mc_[a-z]+|_ga|ref|ref_|tag|tracking_id|matt_[a-z_]+|polycard_client|searchVariation|position|search_layout|_trk[a-z]*|trk)$/i;
+const TRACKING = /^(utm_[a-z]+|fbclid|gclid|msclkid|igshid|mc_[a-z]+|_ga|ref|ref_|tag|tracking_id|matt_[a-z_]+|polycard_client|searchVariation|position|search_layout|_trk[a-z]*|trk|entry_path)$/i;
 
 /** Quita parámetros de tracking y fragmento, conserva los de variante (color, talle, sku…). */
 export function cleanWatchUrl(raw: string): string {

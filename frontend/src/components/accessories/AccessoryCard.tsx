@@ -18,14 +18,14 @@ export function AccessoryCard({
   const { t } = useTranslation();
 
   return (
-    <Card title={accessory.name}>
+    <Card title={accessory.name} className="h-full">
       <div className="mb-2">
         <StockBadge
           quantityAvailable={accessory.quantityAvailable}
           isLowStock={accessory.isLowStock}
         />
       </div>
-      <dl className="text-sm text-gray-600 dark:text-gray-300">
+      <dl className="text-sm text-content-muted">
         <div className="flex justify-between">
           <dt>{t("accessories.quantityTotal")}</dt>
           <dd>{accessory.quantityTotal}</dd>
@@ -41,12 +41,12 @@ export function AccessoryCard({
       </dl>
       <div className="mt-3 flex gap-2">
         {onEdit && (
-          <Button variant="secondary" onClick={() => onEdit(accessory)}>
+          <Button requiresWrite variant="secondary" onClick={() => onEdit(accessory)}>
             {t("common.edit")}
           </Button>
         )}
         {onDelete && (
-          <Button variant="danger" onClick={() => onDelete(accessory.id)}>
+          <Button requiresWrite variant="danger" onClick={() => onDelete(accessory.id)}>
             {t("common.delete")}
           </Button>
         )}

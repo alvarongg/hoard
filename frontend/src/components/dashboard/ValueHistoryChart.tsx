@@ -4,6 +4,7 @@ import { scaleLinear, scaleTime } from "d3-scale";
 import { area as d3area, line as d3line } from "d3-shape";
 import { timeFormat } from "d3-time-format";
 import { useTranslation } from "react-i18next";
+import { DrawLine, RevealArea } from "../motion/charts";
 import { formatCurrency } from "../../lib/money";
 import type { ValuePoint } from "../../types/dashboard";
 
@@ -98,10 +99,10 @@ export function ValueHistoryChart({ points, currency }: Props) {
             {fmtDate(d)}
           </text>
         ))}
-        <path d={model.valueArea} fill="var(--color-accent)" fillOpacity={0.2} />
-        <path d={model.paidArea} fill="var(--color-content-muted)" fillOpacity={0.2} />
-        <path d={model.valueLine} fill="none" stroke="var(--color-accent)" strokeWidth={2} />
-        <path d={model.paidLine} fill="none" stroke="var(--color-content-muted)" strokeWidth={2} />
+        <RevealArea d={model.valueArea} fill="var(--color-accent)" fillOpacity={0.2} />
+        <RevealArea d={model.paidArea} fill="var(--color-content-muted)" fillOpacity={0.2} />
+        <DrawLine d={model.valueLine} stroke="var(--color-accent)" />
+        <DrawLine d={model.paidLine} stroke="var(--color-content-muted)" />
       </svg>
       <figcaption className="mt-1 flex flex-wrap gap-4 text-xs text-content-muted">
         <span>
@@ -113,7 +114,8 @@ export function ValueHistoryChart({ points, currency }: Props) {
           {t("dashboard.valueChart.paid")}
         </span>
       </figcaption>
-      <table className="sr-only">
+      <div className="sr-only">
+      <table>
         <caption>{t("dashboard.valueChart.title")}</caption>
         <thead>
           <tr>
@@ -132,6 +134,7 @@ export function ValueHistoryChart({ points, currency }: Props) {
           ))}
         </tbody>
       </table>
+      </div>
     </figure>
   );
 }

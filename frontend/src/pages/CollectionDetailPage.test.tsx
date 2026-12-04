@@ -5,6 +5,7 @@ import { axe, toHaveNoViolations } from "jest-axe";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { CollectionDetailPage } from "./CollectionDetailPage";
+import { AnnouncementProvider } from "../hooks/useAnnouncement";
 
 
 expect.extend(toHaveNoViolations);
@@ -60,14 +61,16 @@ function renderWithRoute(collectionId: string) {
   });
   return render(
     <QueryClientProvider client={queryClient}>
-      <MemoryRouter initialEntries={[`/collections/${collectionId}`]}>
-        <Routes>
-          <Route
-            path="/collections/:id"
-            element={<CollectionDetailPage />}
-          />
-        </Routes>
-      </MemoryRouter>
+      <AnnouncementProvider>
+        <MemoryRouter initialEntries={[`/collections/${collectionId}`]}>
+          <Routes>
+            <Route
+              path="/collections/:id"
+              element={<CollectionDetailPage />}
+            />
+          </Routes>
+        </MemoryRouter>
+      </AnnouncementProvider>
     </QueryClientProvider>,
   );
 }

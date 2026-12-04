@@ -11,6 +11,7 @@ from sqlalchemy import Text, and_, case, cast, distinct, exists, func, or_, sele
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import Catalog, CatalogItem
+from api.models.category import MainCategory, SubCategory
 from api.models.collection import (
     Collection,
     CollectionItem,
@@ -19,6 +20,7 @@ from api.models.collection import (
 )
 from api.models.image import ItemImage
 from api.models.supplier import Supplier
+from api.services.cover_resolver import CoverResolver
 from api.services.valuation_service import Valuation, as_date
 from core.text_search import correct_tokens, highlight_ranges, tokenize, vocabulary
 
@@ -333,15 +335,20 @@ class CollectionSearchService:
         ids = [r.id for r in rows]
         cat_ids = sorted({r.catalog_item_id for r in rows})
         cat = {
-            ci.id: (ci, c)
-            for ci, c in (
+            ci.id: (ci, c, sub, main)
+            for ci, c, sub, main in (
                 await self._db.execute(
-                    select(CatalogItem, Catalog)
+                    select(CatalogItem, Catalog, SubCategory.name, MainCategory.name)
                     .join(Catalog, Catalog.id == CatalogItem.catalog_id)
+                    .outerjoin(SubCategory, SubCategory.id == Catalog.sub_category_id)
+                    .outerjoin(MainCategory, MainCategory.id == SubCategory.main_category_id)
                     .where(CatalogItem.id.in_(cat_ids))
                 )
             ).all()
         }
+        covers = await CoverResolver(self._db).resolve(
+            {k: (v[0].cover_image_url, v[0].images) for k, v in cat.items()}
+        )
         members: dict[str, set[str]] = {r.id: {r.collection_id} for r in rows}
         for item_id, coll_id in (
             await self._db.execute(
@@ -383,7 +390,8 @@ class CollectionSearchService:
         }
         out = []
         for r in rows:
-            ci, c = cat[r.catalog_item_id]
+            ci, c, sub_name, main_name = cat[r.catalog_item_id]
+            cover = covers[ci.id]
             val = v.value(r)
             paid = v.paid_usd(r)
             out.append(
@@ -397,6 +405,7 @@ class CollectionSearchService:
                     "title": r.title_override or ci.title,
                     "edition": r.variant_description or ci.version_name or ci.variation,
                     "catalog_id": c.id,
+                    "catalog_item_id": ci.id,
                     "catalog_name": c.name,
                     "kind": c.kind,
                     "platform": c.platform,
@@ -422,7 +431,9 @@ class CollectionSearchService:
                     "value_source": val.source,
                     "change_pct": _change_pct(paid, val.usd),
                     "photo_path": photos.get(r.id),
-                    "cover_image_url": ci.cover_image_url,
+                    "cover_image_url": cover.url,
+                    "cover_fallback_url": cover.fallback_url,
+                    "origin": _origin(ci, c, sub_name, main_name),
                     "created_at": r.created_at,
                 }
             )
@@ -484,3 +495,12 @@ def _change_pct(paid: float | None, value: float | None) -> float | None:
     if not paid or value is None:
         return None
     return (value - paid) / paid * 100.0
+
+
+def _origin(ci: CatalogItem, c: Catalog, sub: str | None, main: str | None) -> dict[str, Any]:
+    """Same shape as :class:`api.schemas.item_origin.ItemOrigin`."""
+    return {
+        "category": main, "sub_category": sub, "catalog_id": c.id, "catalog_name": c.name,
+        "platform": c.platform, "region": ci.region, "language": ci.language,
+        "year": ci.release_year,
+    }

@@ -32,7 +32,7 @@ export const manifest = {
   options_ui: { page: "options.html", open_in_tab: true },
   background: { service_worker: "background.js", type: "module" },
   externally_connectable: { matches: ALLOWED_APP_ORIGINS.map((o) => `${o}/*`) },
-  permissions: ["storage", "alarms", "scripting", "tabs", "activeTab"],
+  permissions: ["storage", "alarms", "scripting", "tabs", "activeTab", "contextMenus"],
   host_permissions: [`${BACKEND_URL}/*`],
   optional_host_permissions: ["https://*/*", "http://*/*"],
 };

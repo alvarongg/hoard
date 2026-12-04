@@ -10,6 +10,7 @@ import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Select } from "../components/ui/Select";
 import { useCatalogItems } from "../hooks/useCatalogItems";
 import { useCatalogs } from "../hooks/useCatalogs";
+import { CARD_GRID } from "../lib/layout";
 
 const PAGE_SIZE = 20;
 
@@ -40,22 +41,22 @@ export function CatalogManagementPage() {
 
   if (catalogs.isLoading) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
 
   if (catalogs.error) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => catalogs.refetch()}
         />
-      </main>
+      </div>
     );
   }
 
@@ -63,10 +64,10 @@ export function CatalogManagementPage() {
 
   if (availableCatalogs.length === 0) {
     return (
-      <main>
+      <div>
         <PageHeading title={t("catalogs.management.title")} />
         <EmptyState title={t("catalogs.management.noCatalogs")} />
-      </main>
+      </div>
     );
   }
 
@@ -79,7 +80,7 @@ export function CatalogManagementPage() {
   );
 
   return (
-    <main>
+    <div>
       <PageHeading title={t("catalogs.management.title")} />
 
       <div className="mt-4 max-w-sm">
@@ -95,14 +96,14 @@ export function CatalogManagementPage() {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2">
-        <Button
+        <Button requiresWrite
           type="button"
           onClick={() => setActivePanel("createItem")}
           disabled={activePanel === "createItem"}
         >
           {t("catalogs.management.addItem")}
         </Button>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={() => setActivePanel("importCsv")}
@@ -134,10 +135,10 @@ export function CatalogManagementPage() {
       )}
 
       <section aria-label={t("catalogs.items")} className="mt-6">
-        <h2 className="text-lg font-semibold text-gray-900">
+        <h2 className="text-lg font-semibold text-content">
           {t("catalogs.items")}
         </h2>
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("catalogs.management.itemCount", { count: allItems.length })}
         </p>
 
@@ -157,15 +158,15 @@ export function CatalogManagementPage() {
 
           {!items.isLoading && !items.error && allItems.length > 0 && (
             <>
-              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className={CARD_GRID}>
                 {visibleItems.map((item) => (
-                  <li key={item.id}>
-                    <Card title={item.title}>
+                  <li key={item.id} className="h-full">
+                    <Card title={item.title} className="h-full">
                       {item.subtitle && (
-                        <p className="text-sm text-gray-600">{item.subtitle}</p>
+                        <p className="text-sm text-content-muted">{item.subtitle}</p>
                       )}
                       {item.manufacturer && (
-                        <p className="mt-1 text-sm text-gray-500">
+                        <p className="mt-1 text-sm text-content-muted">
                           {item.manufacturer}
                         </p>
                       )}
@@ -187,7 +188,7 @@ export function CatalogManagementPage() {
                   >
                     {t("catalogs.management.previousPage")}
                   </Button>
-                  <p aria-live="polite" className="text-sm text-gray-600">
+                  <p aria-live="polite" className="text-sm text-content-muted">
                     {t("catalogs.management.pageStatus", {
                       current: currentPage + 1,
                       total: totalPages,
@@ -207,10 +208,10 @@ export function CatalogManagementPage() {
           )}
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 
 function PageHeading({ title }: { title: string }) {
-  return <h1 className="text-2xl font-bold text-gray-900">{title}</h1>;
+  return <h1 className="text-2xl font-bold text-content">{title}</h1>;
 }

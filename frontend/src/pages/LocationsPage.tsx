@@ -32,7 +32,7 @@ export function LocationsPage() {
           <Link to="/audits" className="rounded border border-border px-3 py-2 text-sm hover:bg-surface-muted">
             {t("audit.listTitle")}
           </Link>
-          <Button onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
+          <Button requiresWrite onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
         </div>
       </div>
       {adding && (
@@ -46,7 +46,7 @@ export function LocationsPage() {
         />
       )}
       <div className="grid gap-6 lg:grid-cols-[22rem_1fr]">
-        <aside className="flex flex-col gap-3 rounded border border-border p-3">
+        <div className="flex flex-col gap-3 rounded border border-border p-3">
           <Link
             to={`/locations/${UNASSIGNED_ID}`}
             className="rounded px-2 py-1 text-sm font-medium hover:bg-surface-muted"
@@ -58,7 +58,7 @@ export function LocationsPage() {
           ) : (
             <LocationTreeNav nodes={tree.data} />
           )}
-        </aside>
+        </div>
         <div>
           {locationId === UNASSIGNED_ID ? (
             <UnassignedPanel tree={tree.data} />

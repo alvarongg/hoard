@@ -14,7 +14,7 @@ export function MirrorCard() {
   if (status.isLoading) return <p role="status">{t("common.loading")}</p>;
   if (status.isError || !s) {
     return (
-      <p role="alert" className="text-red-600">
+      <p role="alert" className="text-danger-fg">
         {t("catalogUx.mirror.loadError")}
       </p>
     );
@@ -68,21 +68,21 @@ export function MirrorCard() {
         </p>
       )}
       {s.job.error && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {s.job.error}
         </p>
       )}
       {start.isError && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("catalogUx.mirror.startError")}
         </p>
       )}
       <div className="flex flex-wrap gap-2">
-        <Button type="button" disabled={running || start.isPending} onClick={() => start.mutate(false)}>
+        <Button requiresWrite type="button" disabled={running || start.isPending} onClick={() => start.mutate(false)}>
           {s.done > 0 ? t("catalogUx.mirror.resume") : t("catalogUx.mirror.start")}
         </Button>
         {s.failed > 0 && (
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             disabled={running || start.isPending}
@@ -92,7 +92,7 @@ export function MirrorCard() {
           </Button>
         )}
         {running && (
-          <Button type="button" variant="secondary" onClick={() => stop.mutate()}>
+          <Button requiresWrite type="button" variant="secondary" onClick={() => stop.mutate()}>
             {t("catalogUx.mirror.stop")}
           </Button>
         )}

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 import { EmptyState } from "../ui/EmptyState";
 import type { LowStockEntry } from "../../types/accessory";
 
@@ -17,22 +18,24 @@ export function LowStockList({ entries }: LowStockListProps) {
     <section aria-labelledby="low-stock-heading">
       <h3
         id="low-stock-heading"
-        className="mb-2 text-sm font-semibold text-gray-900 dark:text-white"
+        className="mb-2 text-sm font-semibold text-content"
       >
         {t("accessories.lowStockTitle")}
       </h3>
       <ul className="space-y-1" role="list">
-        {entries.map((e) => (
-          <li key={e.id} className="flex items-center justify-between text-sm">
-            <span className="text-gray-700 dark:text-gray-300">{e.name}</span>
-            <span className="font-medium text-yellow-700 dark:text-yellow-400">
+        <RowList count={entries.length}>
+{entries.map((e, index) => (
+          <RowItem key={e.id} index={index} count={entries.length} className="flex items-center justify-between text-sm">
+            <span className="text-content">{e.name}</span>
+            <span className="font-medium text-warning-fg">
               {t("accessories.suggestedReorder", {
                 available: e.quantityAvailable,
                 reorder: e.reorderQuantity ?? "—",
               })}
             </span>
-          </li>
+          </RowItem>
         ))}
+</RowList>
       </ul>
     </section>
   );

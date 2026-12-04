@@ -1,31 +1,37 @@
 import { useTranslation } from "react-i18next";
 import { motion, type HTMLMotionProps } from "framer-motion";
 import { SPRING, TAP_SCALE } from "../../lib/motion";
+import { useCanWrite } from "../../hooks/useCanWrite";
 
 type ButtonVariant = "primary" | "secondary" | "danger";
 
 interface ButtonProps extends Omit<HTMLMotionProps<"button">, "children"> {
   variant?: ButtonVariant;
   isLoading?: boolean;
+  /** Writes data: disabled (with an explanatory tooltip) for read-only accounts. */
+  requiresWrite?: boolean;
   children: React.ReactNode;
 }
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  primary: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500",
-  secondary: "bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-400",
-  danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
+  primary: "bg-accent text-white hover:bg-accent-hover focus:ring-accent",
+  secondary: "bg-surface-strong text-content hover:bg-surface-strong focus:ring-accent",
+  danger: "bg-danger text-white hover:bg-danger-hover focus:ring-danger",
 };
 
 export function Button({
   variant = "primary",
   isLoading = false,
+  requiresWrite = false,
   disabled,
   children,
   className = "",
   ...props
 }: ButtonProps) {
   const { t } = useTranslation();
-  const isDisabled = disabled || isLoading;
+  const canWrite = useCanWrite();
+  const readOnlyBlocked = requiresWrite && !canWrite;
+  const isDisabled = disabled || isLoading || readOnlyBlocked;
 
   return (
     <motion.button
@@ -35,6 +41,7 @@ export function Button({
       disabled={isDisabled}
       aria-busy={isLoading}
       {...props}
+      title={readOnlyBlocked ? t("readOnly.actionDisabled") : props.title}
     >
       {isLoading ? (
         <>

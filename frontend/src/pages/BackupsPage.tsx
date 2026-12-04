@@ -1,6 +1,6 @@
 import { useState } from "react";
+import { ListSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { Button } from "../components/ui/Button";
 import { BackupList } from "../components/backups/BackupList";
@@ -22,12 +22,12 @@ export function BackupsPage() {
     createError?.message?.includes("503");
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-2xl font-bold text-content">
           {t("backups.title")}
         </h1>
-        <Button
+        <Button requiresWrite
           onClick={() => backups.create.mutate()}
           disabled={backups.create.isPending}
         >
@@ -42,7 +42,7 @@ export function BackupsPage() {
       )}
 
       <section aria-label={t("backups.title")} className="mt-6">
-        {backups.isLoading && <LoadingSpinner />}
+        {backups.isLoading && <ListSkeleton />}
         {backups.isError && (
           <ErrorMessage
             message={t("errors.loadFailed")}
@@ -60,7 +60,7 @@ export function BackupsPage() {
       </section>
 
       <section aria-label={t("backups.config")} className="mt-8 max-w-md">
-        <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+        <h2 className="mb-2 text-lg font-semibold text-content">
           {t("backups.config")}
         </h2>
         {config.data && (
@@ -85,6 +85,6 @@ export function BackupsPage() {
           }
         }}
       />
-    </main>
+    </div>
   );
 }

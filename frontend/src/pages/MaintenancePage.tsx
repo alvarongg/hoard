@@ -1,12 +1,15 @@
 import { useState } from "react";
+import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
+import { MaterialsList } from "../components/maintenance/MaterialsList";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { useExpiryEvents } from "../hooks/useConsumables";
 import { useMaintenancePlanner } from "../hooks/useMaintenancePlanner";
 import { monthGrid } from "../lib/dates";
 import type { MaintenanceRange, MaintenanceState } from "../types/maintenance";
@@ -29,6 +32,11 @@ export function MaintenancePage() {
       ? { state: "all", start: grid[0]?.date, end: grid[grid.length - 1]?.date }
       : { state };
   const { data: entries = [], isLoading, isError, complete } = useMaintenancePlanner(range);
+
+  const expiries = useExpiryEvents(
+    view === "calendar" ? grid[0]?.date : undefined,
+    view === "calendar" ? grid[grid.length - 1]?.date : undefined,
+  );
 
   const shiftMonth = (delta: number) => {
     const next = new Date(cursor.year, cursor.month + delta, 1);
@@ -77,21 +85,24 @@ export function MaintenancePage() {
           </div>
         )}
       </div>
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
       {view === "calendar" && !isLoading && (
-        <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} />
+        <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} expiries={expiries.data} />
       )}
       {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
       {view === "list" && entries.length > 0 && (
-        <ul className="flex flex-col divide-y divide-gray-200">
-          {entries.map((entry) => (
-            <li
+        <ul className="flex flex-col divide-y divide-border">
+          <RowList count={entries.length}>
+{entries.map((entry, index) => (
+            <RowItem
               key={entry.id}
-              className={`flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-red-50" : ""}`}
+              index={index}
+              count={entries.length}
+              className={`hoard-row flex flex-wrap items-center gap-3 py-2 text-sm ${entry.isOverdue ? "bg-danger-soft" : ""}`}
             >
               <Link
-                className="font-medium text-blue-700 hover:underline"
+                className="font-medium text-accent-fg hover:underline"
                 to={
                   entry.collectionId
                     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
@@ -105,18 +116,20 @@ export function MaintenancePage() {
               {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
+              <MaterialsList materials={entry.materials} />
               {!entry.isDone && (
-                <Button
-                  type="button"
-                  variant="secondary"
-                  onClick={() => complete.mutate(entry.id)}
-                  aria-label={t("maintenance.markDoneFor", { title: entry.itemTitle })}
-                >
-                  {t("maintenance.markDone")}
-                </Button>
+                <CompleteMaintenanceButton
+                  scheduleId={entry.id}
+                  materials={entry.materials}
+                  stockDeductedAt={entry.stockDeductedAt}
+                  label={t("maintenance.markDone")}
+                  ariaLabel={t("maintenance.markDoneFor", { title: entry.itemTitle })}
+                  onComplete={complete.mutate}
+                />
               )}
-            </li>
+            </RowItem>
           ))}
+</RowList>
         </ul>
       )}
     </div>

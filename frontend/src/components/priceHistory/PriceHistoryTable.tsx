@@ -58,7 +58,7 @@ export function PriceHistoryTable({ entries, onDelete }: PriceHistoryTableProps)
       key: "actions",
       header: t("common.actions"),
       accessor: (row) => (
-        <Button
+        <Button requiresWrite
           variant="danger"
           onClick={() => onDelete(row.id)}
           aria-label={t("priceHistory.deleteEntry", { date: row.priceDate })}

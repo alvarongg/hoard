@@ -112,7 +112,7 @@ export function CollectionItemEditForm({
         onChange={(e) => setConditionNotes(e.target.value)}
       />
       <div className="flex gap-2">
-        <Button type="submit" disabled={isLoading}>
+        <Button requiresWrite type="submit" disabled={isLoading}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

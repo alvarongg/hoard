@@ -4,13 +4,13 @@ from __future__ import annotations
 
 from datetime import date, datetime
 
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
 
 from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem, membership_filter
 from api.models.wishlist import WishlistItem, WishlistSighting
+from api.schemas.item_origin import catalog_display_fields
 from api.schemas.wishlist import (
     PriceAggregates,
     SightingCreate,
@@ -22,10 +22,16 @@ from api.schemas.wishlist import (
     WishlistItemUpdate,
 )
 from api.services.audit_service import AuditService, snapshot
+from api.services.collection_auto_assign_service import reports_to_dicts
 from api.services.collection_item_service import CollectionItemService
+from api.services.cover_resolver import decorate_covers, origin_loader
 from api.services.trash_service import TrashService
+from api.services.wishlist_collections_service import WishlistCollectionLinks, unique_ids
+from api.services.wishlist_lowest_sighting import decorate_lowest_sightings
+from api.services.wishlist_offers import decorate_best_offers
 from core.dialect import supports_views
 from core.exceptions import DuplicateError, NotFoundError, ValidationError
+from core.image_roles import count_unassigned
 
 VALID_URGENCY = frozenset({"low", "medium", "high", "critical"})
 VALID_DECISIONS = frozenset({"buy", "pass", "wait", "negotiate"})
@@ -36,6 +42,7 @@ class WishlistService:
 
     def __init__(self, db: AsyncSession) -> None:
         self._db = db
+        self._links = WishlistCollectionLinks(db)
 
     # ------------------------------------------------------------------
     # WishlistItem operations
@@ -53,10 +60,15 @@ class WishlistService:
         limit: int = 100,
     ) -> list[WishlistItem]:
         """Return wishlist items filtered by optional criteria, with pagination."""
-        query = select(WishlistItem).options(selectinload(WishlistItem.catalog_item))
+        query = select(WishlistItem).options(origin_loader(WishlistItem.catalog_item))
 
         if collection_id is not None:
-            query = query.where(WishlistItem.collection_id == collection_id)
+            query = query.where(
+                or_(
+                    WishlistItem.collection_id == collection_id,
+                    WishlistItem.id.in_(self._links.item_ids_for_collection(collection_id)),
+                )
+            )
         if priority is not None:
             query = query.where(WishlistItem.priority == priority)
         if urgency is not None:
@@ -75,6 +87,8 @@ class WishlistService:
         result = await self._db.execute(query)
         items = list(result.scalars().all())
         await self.decorate_ownership(items)
+        await decorate_best_offers(self._db, items)
+        await decorate_lowest_sightings(self._db, items)
         return items
 
     async def ownership_for(self, collection_id: str, catalog_item_id: str) -> dict:
@@ -135,11 +149,13 @@ class WishlistService:
         return {"state": "none"}
 
     async def decorate_ownership(self, items: list[WishlistItem]) -> None:
-        """Attach ``ownership`` to every wishlist item (read-only attribute)."""
+        """Attach ``ownership`` and the resolved cover to every wishlist item."""
         for item in items:
             item.ownership = await self.ownership_for(  # type: ignore[attr-defined]
                 item.collection_id, item.catalog_item_id
             )
+        await self._links.decorate(items)
+        await decorate_covers(self._db, items)
 
     async def acquire_existing(
         self, wishlist_item_id: str, collection_item_id: str
@@ -171,13 +187,14 @@ class WishlistService:
         item = (
             await self._db.execute(
                 select(WishlistItem)
-                .options(selectinload(WishlistItem.catalog_item))
+                .options(origin_loader(WishlistItem.catalog_item))
                 .where(WishlistItem.id == wishlist_item_id)
             )
         ).scalar_one_or_none()
         if item is None:
             raise NotFoundError(f"Wishlist item '{wishlist_item_id}' not found")
         await self.decorate_ownership([item])
+        await decorate_lowest_sightings(self._db, [item])
         return item
 
     async def get_with_price_aggregates(
@@ -195,6 +212,8 @@ class WishlistService:
                 "id": item.id,
                 "collection_id": item.collection_id,
                 "catalog_item_id": item.catalog_item_id,
+                "collection_ids": getattr(item, "collection_ids", []),
+                "collections": getattr(item, "collections", []),
                 "desired_condition": item.desired_condition,
                 "desired_condition_min": item.desired_condition_min,
                 "must_be_complete": item.must_be_complete,
@@ -213,8 +232,12 @@ class WishlistService:
                 "acquired_date": item.acquired_date,
                 "acquired_collection_item_id": item.acquired_collection_item_id,
                 "ownership": getattr(item, "ownership", None),
+                "lowest_sighting": getattr(item, "lowest_sighting", None),
+                "pricecharting_reference": getattr(item, "pricecharting_reference", None),
                 "catalog_title": getattr(item.catalog_item, "title", None),
-                "catalog_cover_image_url": getattr(item.catalog_item, "cover_image_url", None),
+                **catalog_display_fields(item, item.catalog_item),
+                "catalog_id": getattr(item.catalog_item, "catalog_id", None),
+                "pending_images": count_unassigned(getattr(item.catalog_item, "images", None)),
                 "created_at": item.created_at,
                 "updated_at": item.updated_at,
                 "price_aggregates": aggregates,
@@ -242,7 +265,13 @@ class WishlistService:
             allowed = ", ".join(sorted(VALID_URGENCY))
             raise ValidationError(f"urgency must be one of: {allowed}")
 
-        item = WishlistItem(**data.model_dump())
+        extra_ids = unique_ids(data.collection_ids or [])
+        existing = await self._find_open_entry(data.catalog_item_id)
+        if existing is not None:
+            return await self._merge_into(
+                existing, [data.collection_id, *extra_ids]
+            )
+        item = WishlistItem(**data.model_dump(exclude={"collection_ids"}))
         # Already holding a copy in this collection: it is "Adquirido" at once.
         held = (
             await self._db.execute(
@@ -257,10 +286,38 @@ class WishlistService:
             item.acquired_date = date.today()
             item.acquired_collection_item_id = held
         self._db.add(item)
+        await self._db.flush()
+        reports = await self._links.add(item, [data.collection_id, *extra_ids])
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
         await self.decorate_ownership([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
+        return item
+
+    async def _find_open_entry(self, catalog_item_id: str) -> WishlistItem | None:
+        """The not-yet-acquired entry already registered for this catalog item."""
+        return (
+            await self._db.execute(
+                select(WishlistItem)
+                .where(
+                    WishlistItem.catalog_item_id == catalog_item_id,
+                    WishlistItem.is_acquired.is_(False),
+                    WishlistItem.is_active.is_(True),
+                )
+                .order_by(WishlistItem.created_at)
+            )
+        ).scalars().first()
+
+    async def _merge_into(
+        self, item: WishlistItem, collection_ids: list[str]
+    ) -> WishlistItem:
+        """Register once: reuse the open entry and just add the collections."""
+        reports = await self._links.add(item, collection_ids)
+        await self._db.commit()
+        await self._db.refresh(item)
+        await self.decorate_ownership([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
         return item
 
     async def update(
@@ -275,6 +332,7 @@ class WishlistService:
         item = await self.get(wishlist_item_id)
         before = snapshot(item)
         update_data = data.model_dump(exclude_unset=True)
+        collection_ids = update_data.pop("collection_ids", None)
 
         if "urgency" in update_data and update_data["urgency"] is not None:
             if update_data["urgency"] not in VALID_URGENCY:
@@ -283,6 +341,9 @@ class WishlistService:
 
         for field, value in update_data.items():
             setattr(item, field, value)
+        reports = []
+        if collection_ids is not None:
+            reports = await self._links.replace(item, collection_ids)
 
         AuditService(self._db).record_changes(
             "wishlist_item", item.id, before, snapshot(item), item.catalog_item.title
@@ -290,6 +351,8 @@ class WishlistService:
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
+        await self._links.decorate([item])
+        item.auto_assigned = reports_to_dicts(reports)  # type: ignore[attr-defined]
         return item
 
     async def _sync_global_price(self, item: WishlistItem) -> None:
@@ -326,17 +389,38 @@ class WishlistService:
                 f"Wishlist item '{wishlist_item_id}' is already acquired"
             )
 
-        # Validate collection item exists
-        collection_item = await self._db.get(CollectionItem, data.acquired_collection_item_id)
-        if collection_item is None:
-            raise NotFoundError(
-                f"Collection item '{data.acquired_collection_item_id}' not found"
+        if data.acquired_collection_item_id is not None:
+            collection_item = await self._db.get(
+                CollectionItem, data.acquired_collection_item_id
             )
+            if collection_item is None:
+                raise NotFoundError(
+                    f"Collection item '{data.acquired_collection_item_id}' not found"
+                )
 
         item.is_acquired = True
         item.acquired_date = date.today()
         item.acquired_collection_item_id = data.acquired_collection_item_id
 
+        await self._db.commit()
+        await self._db.refresh(item)
+        await self._sync_global_price(item)
+        return item
+
+    async def reopen(self, wishlist_item_id: str) -> WishlistItem:
+        """Undo "acquired": the search is open again (the collection item is kept).
+
+        Raises:
+            NotFoundError: If the wishlist item does not exist.
+            ValidationError: If the item is not marked as acquired.
+        """
+        item = await self.get(wishlist_item_id)
+        if not item.is_acquired:
+            raise ValidationError("Wishlist item is not marked as acquired")
+        item.is_acquired = False
+        item.acquired_date = None
+        item.acquired_collection_item_id = None
+        item.is_active = True
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
@@ -361,13 +445,15 @@ class WishlistService:
                 f"Wishlist item '{wishlist_item_id}' is already acquired"
             )
 
-        # Force the catalog item + collection from the wishlist item.
+        target_id = await self._resolve_target(item, data.collection_id)
         create = data.collection_item.model_copy(
             update={"catalog_item_id": item.catalog_item_id}
         )
         collection_item = await CollectionItemService(self._db).add_item(
-            item.collection_id, create
+            target_id, create
         )
+        item.collection_id = target_id
+        added = list(getattr(collection_item, "auto_assigned", None) or [])
 
         item.is_acquired = True
         item.acquired_date = date.today()
@@ -378,7 +464,18 @@ class WishlistService:
         await self._db.commit()
         await self._db.refresh(item)
         await self._sync_global_price(item)
+        item.auto_assigned = added  # type: ignore[attr-defined]
         return item
+
+    async def _resolve_target(
+        self, item: WishlistItem, requested: str | None
+    ) -> str:
+        """The collection the acquired copy goes to (one of the entry's)."""
+        if requested is None:
+            return str(item.collection_id)
+        if str(requested) not in await self._links.current_ids(item.id):
+            raise ValidationError("The collection is not a destination of this item")
+        return str(requested)
 
     # ------------------------------------------------------------------
     # Sighting operations

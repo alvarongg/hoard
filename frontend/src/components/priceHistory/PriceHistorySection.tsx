@@ -22,16 +22,16 @@ export function PriceHistorySection({ catalogItemId }: PriceHistorySectionProps)
   return (
     <section aria-label={t("priceHistory.title")} className="mt-8">
       <div className="flex items-center justify-between">
-        <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
+        <h2 className="text-lg font-semibold text-content">
           {t("priceHistory.title")}
         </h2>
-        <Button onClick={() => setShowForm((s) => !s)}>
+        <Button requiresWrite onClick={() => setShowForm((s) => !s)}>
           {t("priceHistory.add")}
         </Button>
       </div>
 
       {showForm && (
-        <div className="mt-3 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <div className="mt-3 rounded-lg border border-border p-4">
           <PriceHistoryForm
             isLoading={create.isPending}
             onCancel={() => setShowForm(false)}

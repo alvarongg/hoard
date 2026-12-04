@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     # Air-gapped switch: when true, every feature that needs the internet
     # (rate providers, remote catalog library, image mirror, price lookups) is blocked.
     OFFLINE_MODE: bool = False
+    # IANA zone that defines "a day" for the daily price entry of each price watch.
+    PRICE_TIMEZONE: str = "America/Argentina/Buenos_Aires"
     DATABASE_URL: str = "postgresql+asyncpg://hoard:changeme@db:5432/hoard"
     SECRET_KEY: str = "change-this"
     CORS_ORIGINS: str = "http://localhost,http://localhost:3000"
@@ -45,6 +47,8 @@ class Settings(BaseSettings):
     IMAGE_MIRROR_ALLOW_PRIVATE: bool = False
     # Document attachments (invoice, manual, grading certificate) per item.
     ATTACHMENT_MAX_MB: int = 20
+    # Pictures the browser extension uploads to a catalog item (per file).
+    EXTENSION_IMAGE_MAX_MB: int = 15
     # Base URL encoded in QR labels (e.g. http://192.168.0.9:8085). When empty the
     # URL of the incoming request is used. Labels always point to /l/<id> or /i/<id>.
     PUBLIC_BASE_URL: str = ""

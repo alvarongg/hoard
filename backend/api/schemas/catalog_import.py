@@ -6,7 +6,9 @@ master product catalog and its items, distinct from a user's collection export.
 
 from __future__ import annotations
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
+
+from core.text_clean import clean_title
 
 
 class CatalogTargetSubCategory(BaseModel):
@@ -123,6 +125,12 @@ class CatalogItemPayload(BaseModel):
     custom_fields: dict = Field(default_factory=dict)
 
     model_config = ConfigDict(extra="ignore")
+
+    @field_validator("title")
+    @classmethod
+    def _clean_title(cls, value: str) -> str:
+        """Strip residual wiki/HTML markup (e.g. a stray ``]]``) from imported titles."""
+        return clean_title(value) or value
 
 
 class CatalogEnvelope(BaseModel):

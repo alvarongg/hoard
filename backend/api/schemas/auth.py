@@ -30,13 +30,13 @@ class UserCreate(BaseModel):
     username: str = Field(min_length=3, max_length=64, pattern=r"^[A-Za-z0-9_.-]+$")
     display_name: str | None = Field(default=None, max_length=120)
     password: str = Field(min_length=8, max_length=256)
-    role: Literal["admin", "user"] = "user"
+    role: Literal["admin", "user", "viewer"] = "user"
     must_change_password: bool = False
 
 
 class UserUpdate(BaseModel):
     display_name: str | None = Field(default=None, max_length=120)
-    role: Literal["admin", "user"] | None = None
+    role: Literal["admin", "user", "viewer"] | None = None
     is_active: bool | None = None
     password: str | None = Field(default=None, min_length=8, max_length=256)
     must_change_password: bool | None = None

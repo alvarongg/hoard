@@ -78,7 +78,7 @@ const tx: Transaction = {
 describe("TransactionList", () => {
   it("renders rows with total", () => {
     render(<TransactionList transactions={[tx]} />);
-    expect(screen.getByText("110.00 USD")).toBeInTheDocument();
+    expect(screen.getByText("$110.00")).toBeInTheDocument();
     expect(screen.getByText("Purchase")).toBeInTheDocument();
   });
 

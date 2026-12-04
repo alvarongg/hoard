@@ -6,6 +6,7 @@ import {
   useCollectionCatalogs,
 } from "../../hooks/useCollectorWorkflow";
 import { useCatalogs } from "../../hooks/useCatalogs";
+import { describeApiError } from "../../lib/apiErrors";
 import { Button } from "../ui/Button";
 import { Card } from "../ui/Card";
 import { Select } from "../ui/Select";
@@ -26,16 +27,20 @@ export function CollectionCatalogsSection({
   const [selected, setSelected] = useState("");
   const [showQuickAdd, setShowQuickAdd] = useState(false);
 
+  const failure = associate.error ?? dissociate.error ?? quickAdd.error;
+
   const linkedIds = new Set(linked.map((c) => c.id));
+  // Linking a catalog also adds its sub-category to a single-category collection;
+  // the backend rejects only catalogs of another main category (with a clear message).
   const available = allCatalogs.filter((c) => !linkedIds.has(c.id));
 
   return (
     <Card>
-      <h2 className="mb-2 text-lg font-semibold text-gray-900">
+      <h2 className="mb-2 text-lg font-semibold text-content">
         {t("collector.collectionCatalogs.title")}
       </h2>
       {linked.length === 0 ? (
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("collector.collectionCatalogs.empty")}
         </p>
       ) : (
@@ -46,7 +51,7 @@ export function CollectionCatalogsSection({
               className="flex items-center justify-between text-sm"
             >
               <span>{c.name}</span>
-              <Button
+              <Button requiresWrite
                 type="button"
                 variant="secondary"
                 onClick={() => dissociate.mutate(c.id)}
@@ -56,6 +61,12 @@ export function CollectionCatalogsSection({
             </li>
           ))}
         </ul>
+      )}
+
+      {failure && (
+        <p role="alert" className="mb-2 text-sm text-danger-fg">
+          {describeApiError(failure, t, t("errors.saveFailed"))}
+        </p>
       )}
 
       {showQuickAdd ? (
@@ -70,8 +81,8 @@ export function CollectionCatalogsSection({
           onCancel={() => setShowQuickAdd(false)}
         />
       ) : (
-        <div className="flex items-end gap-2">
-          <div className="flex-1">
+        <div className="flex flex-wrap items-end gap-2">
+          <div className="min-w-0 flex-1 basis-full sm:basis-0">
             <Select
               label={t("collector.collectionCatalogs.associate")}
               value={selected}
@@ -82,7 +93,7 @@ export function CollectionCatalogsSection({
               ]}
             />
           </div>
-          <Button
+          <Button requiresWrite
             type="button"
             disabled={!selected}
             onClick={() =>
@@ -94,7 +105,7 @@ export function CollectionCatalogsSection({
           >
             {t("collector.collectionCatalogs.add")}
           </Button>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             onClick={() => setShowQuickAdd(true)}

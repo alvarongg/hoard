@@ -137,7 +137,7 @@ async def _create_collection_item(
     collection = Collection(
         id=str(uuid4()),
         name=f"Collection {unique_id}",
-        collection_type="single_category",
+        collection_type="mixed",
     )
     db_session.add(collection)
     await db_session.commit()

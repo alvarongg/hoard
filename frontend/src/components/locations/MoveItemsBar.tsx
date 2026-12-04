@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import type { LocationOption } from "../../lib/locationTree";
+import { SelectControl } from "../ui/Select";
 
 interface MoveItemsBarProps {
   count: number;
@@ -32,7 +33,7 @@ export function MoveItemsBar({
       </span>
       <label className="flex flex-col gap-1 text-sm">
         {t("locations.moveTo")}
-        <select
+        <SelectControl
           value={target}
           onChange={(e) => setTarget(e.target.value)}
           className="rounded border border-border bg-surface px-2 py-1"
@@ -43,9 +44,9 @@ export function MoveItemsBar({
               {o.label}
             </option>
           ))}
-        </select>
+        </SelectControl>
       </label>
-      <Button
+      <Button requiresWrite
         type="button"
         disabled={count === 0}
         isLoading={isPending}

@@ -9,6 +9,8 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from api.schemas._types import Barcode, StrUUID
+from api.schemas.auto_assign import AutoAssigned
+from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 from api.schemas.smart_list import normalize_tags
 
 # ---------------------------------------------------------------------------
@@ -301,7 +303,17 @@ class CollectionItemResponse(BaseModel):
         None, description="Name of the catalog the item belongs to"
     )
     catalog_cover_image_url: str | None = Field(
-        None, description="Cover image URL of the linked catalog item"
+        None, description="Cover of the linked catalog item (offline copy when mirrored)"
+    )
+    catalog_cover_fallback_url: str | None = Field(
+        None, description="Remote original of a mirrored cover (retry on error)"
+    )
+    origin: ItemOrigin | None = Field(
+        None, description="Category, platform, region and year of the catalog item"
+    )
+    auto_assigned: list[AutoAssigned] = Field(
+        default_factory=list,
+        description="Catalogs / sub-categories linked to the collection by this call",
     )
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")
@@ -324,11 +336,11 @@ class CollectionItemResponse(BaseModel):
         fields = {
             c: getattr(data, c)
             for c in cls.model_fields
-            if c not in ("catalog_title", "catalog_name", "catalog_cover_image_url")
+            if c not in ("catalog_title", "catalog_name", *DISPLAY_FIELDS)
             and hasattr(data, c)
         }
         fields["catalog_title"] = getattr(catalog_item, "title", None)
         catalog = getattr(catalog_item, "catalog", None)
         fields["catalog_name"] = getattr(catalog, "name", None) if catalog else None
-        fields["catalog_cover_image_url"] = getattr(catalog_item, "cover_image_url", None)
+        fields.update(catalog_display_fields(data, catalog_item))
         return fields

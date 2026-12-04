@@ -1,3 +1,5 @@
+import type { ItemOrigin } from "./itemOrigin";
+
 export interface DashboardCollection {
   id: string;
   name: string;
@@ -208,6 +210,7 @@ export interface SearchHit {
   title: string;
   edition: string | null;
   catalogId: string;
+  catalogItemId?: string;
   catalogName: string;
   kind: string | null;
   platform: string | null;
@@ -233,6 +236,8 @@ export interface SearchHit {
   changePct: number | null;
   photoPath: string | null;
   coverImageUrl: string | null;
+  coverFallbackUrl?: string | null;
+  origin?: ItemOrigin | null;
   createdAt: string;
 }
 

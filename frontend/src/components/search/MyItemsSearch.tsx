@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -6,6 +7,8 @@ import { collectionSearchApi } from "../../services/collectionSearchApi";
 import { uploadUrl } from "../../services/imagesApi";
 import { useCollections } from "../../hooks/useCollections";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "../items/ItemOriginChips";
+import { RowItem, RowList } from "../motion";
 import { SmartLists } from "./SmartLists";
 import { useTags } from "../../hooks/useSmartLists";
 import { Badge } from "../ui/shadcn/badge";
@@ -29,12 +32,18 @@ import {
 } from "../../lib/collectionSearchState";
 import { pct, usd } from "../dashboard/format";
 import { Highlighted } from "../catalog/Highlighted";
+import { HitCopies } from "./HitCopies";
+import { groupHits } from "../../lib/groupHits";
 import type { FacetName, FacetValue, SearchHit } from "../../types/dashboard";
 import type { ItemCondition, PartsSummaryCode } from "../../types/item";
+import { HORIZONTAL_CARD_GRID, HORIZONTAL_CARD_OWNED } from "../../lib/layout";
+import { SelectControl } from "../ui/Select";
 
 interface Props {
   /** Scope the search to one collection (embedded in its page; state stays local). */
   collectionId?: string;
+  /** Extra block rendered in the results column (e.g. wishlist cards); gets the search text. */
+  renderExtra?: (query: string) => ReactNode;
 }
 
 const RANGE_LABEL: Record<RangeKey, string> = {
@@ -66,7 +75,7 @@ function useSearchState(scoped: boolean): [MyItemsState, (next: MyItemsState) =>
   return [urlState, (next) => setSp(toParams(next), { replace: true })];
 }
 
-export function MyItemsSearch({ collectionId }: Props) {
+export function MyItemsSearch({ collectionId, renderExtra }: Props) {
   const { t, i18n } = useTranslation();
   const [state, setState] = useSearchState(Boolean(collectionId));
   const [qDraft, setQDraft] = useState(state.q);
@@ -129,13 +138,13 @@ export function MyItemsSearch({ collectionId }: Props) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
-      <aside aria-label={t("mySearch.filters")} className="space-y-4">
+      <div role="group" aria-label={t("mySearch.filters")} className="space-y-4">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-semibold">{t("mySearch.filters")}</h2>
           {filterCount > 0 && (
             <button
               type="button"
-              className="text-sm text-accent underline"
+              className="text-sm text-accent-fg underline"
               onClick={() => setState({ ...emptyState(), q: state.q, sort: state.sort, view: state.view })}
             >
               {t("mySearch.clear", { count: filterCount })}
@@ -169,7 +178,7 @@ export function MyItemsSearch({ collectionId }: Props) {
           </label>
           <label className="mt-2 flex flex-col gap-1">
             {t("mySearch.photos")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-1"
               value={state.hasPhotos}
               onChange={(e) => update({ hasPhotos: e.target.value as TriState })}
@@ -177,11 +186,11 @@ export function MyItemsSearch({ collectionId }: Props) {
               <option value="">{t("mySearch.any")}</option>
               <option value="true">{t("mySearch.withPhotos")}</option>
               <option value="false">{t("mySearch.withoutPhotos")}</option>
-            </select>
+            </SelectControl>
           </label>
           <label className="mt-2 flex flex-col gap-1">
             {t("mySearch.price")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-1"
               value={state.hasPrice}
               onChange={(e) => update({ hasPrice: e.target.value as TriState })}
@@ -189,7 +198,7 @@ export function MyItemsSearch({ collectionId }: Props) {
               <option value="">{t("mySearch.any")}</option>
               <option value="true">{t("mySearch.withPrice")}</option>
               <option value="false">{t("mySearch.withoutPrice")}</option>
-            </select>
+            </SelectControl>
           </label>
         </fieldset>
 
@@ -257,7 +266,7 @@ export function MyItemsSearch({ collectionId }: Props) {
             </label>
           ))}
         </fieldset>
-      </aside>
+      </div>
 
       <section aria-label={t("mySearch.results")} className="min-w-0">
         <form
@@ -282,7 +291,7 @@ export function MyItemsSearch({ collectionId }: Props) {
           </label>
           <label className="flex flex-col gap-1 text-sm">
             {t("mySearch.sort")}
-            <select
+            <SelectControl
               className="rounded border border-border bg-surface px-2 py-2"
               value={state.sort}
               onChange={(e) => update({ sort: e.target.value as SortKey })}
@@ -292,7 +301,7 @@ export function MyItemsSearch({ collectionId }: Props) {
                   {t(`mySearch.sorts.${s}`)}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </label>
           <div role="group" aria-label={t("mySearch.view")} className="flex gap-1">
             {(["grid", "list"] as const).map((v) => (
@@ -320,6 +329,8 @@ export function MyItemsSearch({ collectionId }: Props) {
           {data ? t("mySearch.count", { count: data.total }) : ""}
         </p>
 
+        {renderExtra?.(state.q)}
+
         {query.isLoading && <LoadingSpinner />}
         {query.error && !data && (
           <ErrorMessage message={t("errors.loadFailed")} onRetry={() => void query.refetch()} />
@@ -330,13 +341,23 @@ export function MyItemsSearch({ collectionId }: Props) {
             data-testid="search-results"
             className={
               state.view === "grid"
-                ? "mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3"
+                ? `mt-3 ${HORIZONTAL_CARD_GRID}`
                 : "mt-3 divide-y divide-border rounded-lg border border-border"
             }
           >
-            {data.items.map((hit) => (
-              <HitCard key={hit.id} hit={hit} layout={state.view} lang={i18n.language} />
+            <RowList count={groupHits(data.items).length}>
+            {groupHits(data.items).map((copies, index, groups) => (
+              <HitCard
+                key={copies[0]!.id}
+                index={index}
+                count={groups.length}
+                hit={copies[0]!}
+                copies={copies}
+                layout={state.view}
+                lang={i18n.language}
+              />
             ))}
+            </RowList>
           </ul>
         )}
 
@@ -366,7 +387,22 @@ export function MyItemsSearch({ collectionId }: Props) {
   );
 }
 
-function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list"; lang: string }) {
+function HitCard({
+  hit,
+  copies,
+  layout,
+  lang,
+  index,
+  count,
+}: {
+  index: number;
+  count: number;
+  hit: SearchHit;
+  copies: SearchHit[];
+  layout: "grid" | "list";
+  lang: string;
+}) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const qc = useQueryClient();
   const collections = useCollections();
@@ -384,22 +420,30 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
   const itemPath = `/collections/${hit.collectionId}/items/${hit.id}`;
   const rowClass =
     layout === "grid"
-      ? "flex gap-3 rounded-lg border border-border bg-surface p-3"
+      ? HORIZONTAL_CARD_OWNED
       : "flex gap-3 p-3";
   return (
-    <li className={rowClass}>
-      <ItemCover src={photo} fallbackSrc={hit.coverImageUrl} title={hit.title} size="md" />
-      <div className="min-w-0 flex-1 space-y-1">
+    <RowItem className={rowClass} index={index} count={count}>
+      <ItemCover
+        src={photo ?? hit.coverImageUrl}
+        fallbackSrc={photo ? hit.coverImageUrl : hit.coverFallbackUrl}
+        title={hit.title}
+        size="md"
+      />
+      <div className="flex min-w-0 flex-1 flex-col space-y-1">
         <h3 className="truncate font-semibold">
-          <Link to={itemPath} className="text-accent underline hover:text-accent-hover">
+          <Link to={itemPath} className="text-accent-fg underline hover:text-accent-hover">
             <Highlighted text={hit.title} ranges={hit.highlight?.title} />
           </Link>
         </h3>
         <p className="truncate text-xs text-content-muted">
-          {[hit.catalogName, hit.edition, hit.region, hit.year, hit.serialNumber && `S/N ${hit.serialNumber}`]
+          {(hit.origin
+            ? [hit.edition, hit.serialNumber && `S/N ${hit.serialNumber}`]
+            : [hit.catalogName, hit.edition, hit.region, hit.year, hit.serialNumber && `S/N ${hit.serialNumber}`])
             .filter(Boolean)
             .join(" · ")}
         </p>
+        <ItemOriginChips origin={hit.origin} />
         <div className="flex flex-wrap gap-1">
           <Badge variant="secondary">{t(CONDITION_KEYS[hit.condition as ItemCondition] ?? "", { defaultValue: hit.condition })}</Badge>
           {hit.partsCode && (
@@ -414,11 +458,12 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
           )}
         </div>
         <p className="text-xs text-content-muted">{hit.collections.map((c) => c.name).join(", ")}</p>
+        {copies.length > 1 && <HitCopies copies={copies} />}
         <p className="text-sm">
           {t("mySearch.paid")}: <strong>{usd(hit.paidUsd)}</strong> · {t("mySearch.value")}:{" "}
           <strong>{usd(hit.valueUsd)}</strong>
           {hit.changePct !== null && (
-            <span className={hit.changePct >= 0 ? "ml-1 text-success" : "ml-1 text-danger"}>
+            <span className={hit.changePct >= 0 ? "ml-1 text-success-fg" : "ml-1 text-danger-fg"}>
               {pct(hit.changePct)}
             </span>
           )}
@@ -432,13 +477,13 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
           </p>
         )}
         {options.length > 0 && (
-          <div className="flex items-center gap-2 pt-1">
+          <div className="flex flex-wrap items-center gap-2 pt-1">
             <label className="sr-only" htmlFor={`add-${hit.id}`}>
               {t("mySearch.addToLabel", { title: hit.title })}
             </label>
-            <select
+            <SelectControl
               id={`add-${hit.id}`}
-              className="min-w-0 flex-1 rounded border border-border bg-surface px-2 py-1 text-xs"
+              className="min-w-[13rem] flex-1 py-1 pl-2 text-xs"
               value={target}
               onChange={(e) => setTarget(e.target.value)}
             >
@@ -448,11 +493,11 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
                   {c.name}
                 </option>
               ))}
-            </select>
-            <button
+            </SelectControl>
+            <button title={canWrite ? undefined : t("readOnly.actionDisabled")}
               type="button"
               className="rounded border border-border px-2 py-1 text-xs hover:bg-surface-muted disabled:opacity-50"
-              disabled={!target || add.isPending}
+              disabled={!canWrite || !target || add.isPending}
               onClick={() => add.mutate()}
               aria-label={t("mySearch.addConfirm", { title: hit.title })}
             >
@@ -461,6 +506,6 @@ function HitCard({ hit, layout, lang }: { hit: SearchHit; layout: "grid" | "list
           </div>
         )}
       </div>
-    </li>
+    </RowItem>
   );
 }

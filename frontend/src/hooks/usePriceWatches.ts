@@ -1,5 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { priceWatchApi } from "../services/priceWatchApi";
+import type { WatchEditPatch } from "../types/priceWatch";
 
 const KEY = ["price-watches"] as const;
 
@@ -18,6 +19,11 @@ export function usePriceWatches(wishlistItemId: string) {
       priceWatchApi.update(id, { enabled }),
     onSuccess: invalidate,
   });
+  const edit = useMutation({
+    mutationFn: ({ id, patch }: { id: string; patch: WatchEditPatch }) =>
+      priceWatchApi.update(id, patch),
+    onSuccess: invalidate,
+  });
   const check = useMutation({
     mutationFn: (id: string) => priceWatchApi.requestCheck(id),
     onSuccess: invalidate,
@@ -26,7 +32,7 @@ export function usePriceWatches(wishlistItemId: string) {
     mutationFn: (id: string) => priceWatchApi.remove(id),
     onSuccess: invalidate,
   });
-  return { list, toggle, check, remove };
+  return { list, toggle, edit, check, remove };
 }
 
 export function usePriceWatchDetail(id: string | null) {
@@ -40,5 +46,27 @@ export function usePriceWatchDetail(id: string | null) {
     queryFn: () => priceWatchApi.analysis(id as string),
     enabled: !!id,
   });
-  return { observations, analysis };
+  const daily = useQuery({
+    queryKey: [...KEY, "daily", id],
+    queryFn: () => priceWatchApi.daily(id as string),
+    enabled: !!id,
+  });
+  return { observations, analysis, daily };
+}
+
+export function useWatchConfigHistory(id: string | null) {
+  return useQuery({
+    queryKey: [...KEY, "config-history", id],
+    queryFn: () => priceWatchApi.configHistory(id as string),
+    enabled: !!id,
+  });
+}
+
+/** Heartbeat of the browser extension (last time it called the API). */
+export function useExtensionStatus() {
+  return useQuery({
+    queryKey: [...KEY, "extension-status"],
+    queryFn: priceWatchApi.extensionStatus,
+    refetchInterval: 60_000,
+  });
 }

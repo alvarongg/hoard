@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useCatalogPhotos } from "../../hooks/useCatalogSearch";
+import { mergeImages, splitImages } from "../../lib/catalogImages";
 import { IMAGE_TYPES, type CatalogImage } from "../../types/catalogSearch";
 import type { ImageInput } from "../../services/catalogSearchApi";
 import { Button } from "../ui/Button";
@@ -20,7 +21,8 @@ const toInput = (img: CatalogImage): ImageInput => ({
 });
 
 /** Admin-only photo manager: upload (file or camera), reorder, primary, type, delete. */
-export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
+export function PhotoEditor({ itemId, images: allImages }: PhotoEditorProps) {
+  const { classified: images, unassigned } = splitImages(allImages);
   const { t } = useTranslation();
   const { upload, replace } = useCatalogPhotos(itemId);
   const [uploadType, setUploadType] = useState("photo");
@@ -31,7 +33,7 @@ export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
 
   const apply = (next: CatalogImage[]) => {
     setError(null);
-    replace.mutate(next.map(toInput), {
+    replace.mutate(mergeImages(next, unassigned).map(toInput), {
       onSuccess: () => setMessage(t("catalogUx.photos.saved")),
       onError: () => setError(t("catalogUx.photos.error")),
     });
@@ -73,7 +75,7 @@ export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
           options={typeOptions}
         />
         <div className="flex flex-col gap-1">
-          <label htmlFor="photo-upload" className="text-sm font-medium text-gray-700">
+          <label htmlFor="photo-upload" className="text-sm font-medium text-content">
             {t("catalogUx.photos.upload")}
           </label>
           <input
@@ -92,9 +94,9 @@ export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
       <p className="mt-1 text-xs text-content-muted">{t("catalogUx.photos.uploadHint")}</p>
 
       <div aria-live="polite">
-        {message && !error && <p className="mt-2 text-sm text-green-700">{message}</p>}
+        {message && !error && <p className="mt-2 text-sm text-success-fg">{message}</p>}
         {error && (
-          <p role="alert" className="mt-2 text-sm text-red-600">
+          <p role="alert" className="mt-2 text-sm text-danger-fg">
             {error}
           </p>
         )}
@@ -153,7 +155,7 @@ export function PhotoEditor({ itemId, images }: PhotoEditorProps) {
                   >
                     ↓
                   </Button>
-                  <Button
+                  <Button requiresWrite
                     variant="danger"
                     type="button"
                     disabled={busy}

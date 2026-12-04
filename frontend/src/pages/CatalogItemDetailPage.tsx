@@ -6,8 +6,10 @@ import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItem } from "../hooks/useCatalogItem";
 import { useAuth } from "../hooks/useAuth";
 import { Breadcrumb } from "../components/catalog/Breadcrumb";
+import { UnassignedImages } from "../components/catalog/UnassignedImages";
 import { PhotoEditor } from "../components/catalog/PhotoEditor";
 import { PhotoGallery } from "../components/catalog/PhotoGallery";
+import { RegionalVariantsSection } from "../components/catalog/RegionalVariantsSection";
 import { VariantsSection } from "../components/catalog/VariantsSection";
 import { PriceHistorySection } from "../components/priceHistory/PriceHistorySection";
 import { useCollections } from "../hooks/useCollections";
@@ -29,6 +31,7 @@ import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Modal } from "../components/ui/Modal";
 import { Select } from "../components/ui/Select";
+import { describeApiError } from "../lib/apiErrors";
 
 export function CatalogItemDetailPage() {
   const { t } = useTranslation();
@@ -71,8 +74,8 @@ export function CatalogItemDetailPage() {
         await collectorCreateMaintenance(created.id, result.maintenance);
       }
       setShowAdd(false);
-    } catch {
-      setAddError(t("collector.addToCollection.error"));
+    } catch (err) {
+      setAddError(describeApiError(err, t, t("collector.addToCollection.error")));
     }
   };
 
@@ -108,7 +111,7 @@ export function CatalogItemDetailPage() {
           title={item.title}
         />
         {!hasPhoto && isAdmin && (
-          <p className="text-sm text-amber-700" data-testid="no-photo-hint">
+          <p className="text-sm text-warning-fg" data-testid="no-photo-hint">
             {t("sources.noPhotoHint")}{" "}
             <a href="#photo-editor" className="underline">
               {t("sources.noPhotoAction")}
@@ -117,7 +120,7 @@ export function CatalogItemDetailPage() {
         )}
         <div>
         <h1 className="text-2xl font-bold">{item.title}</h1>
-        {item.subtitle && <p className="text-gray-600">{item.subtitle}</p>}
+        {item.subtitle && <p className="text-content-muted">{item.subtitle}</p>}
         <div className="mt-1 flex flex-wrap gap-2 text-sm">
           {item.region && <Badge label={item.region} tone="neutral" />}
           {item.manufacturer && (
@@ -136,7 +139,7 @@ export function CatalogItemDetailPage() {
 
       {ownership?.owned ? (
         <Card>
-          <p className="font-medium text-green-700">
+          <p className="font-medium text-success-fg">
             {t("collector.ownership.owned", { count: ownership.count })}
           </p>
           <ul className="mt-1 list-disc pl-5 text-sm">
@@ -148,20 +151,20 @@ export function CatalogItemDetailPage() {
           </ul>
         </Card>
       ) : (
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-content-muted">
           {t("collector.ownership.notOwned")}
         </p>
       )}
 
       <div className="flex flex-wrap gap-2">
-        <Button onClick={() => setShowAdd(true)}>
+        <Button requiresWrite onClick={() => setShowAdd(true)}>
           {t("collector.actions.addToCollection")}
         </Button>
-        <Button variant="secondary" onClick={() => setShowWishlist(true)}>
+        <Button requiresWrite variant="secondary" onClick={() => setShowWishlist(true)}>
           {t("collector.actions.addToWishlist")}
         </Button>
         {isAdmin && (
-          <Button variant="secondary" onClick={() => setShowEdit(true)}>
+          <Button requiresWrite variant="secondary" onClick={() => setShowEdit(true)}>
             {t("catalogItemEdit.edit")}
           </Button>
         )}
@@ -179,9 +182,13 @@ export function CatalogItemDetailPage() {
 
       <GlobalPriceCard catalogItemId={item.id} />
 
+      <UnassignedImages itemId={item.id} images={item.images ?? []} canEdit={isAdmin} />
+
       <PriceChartingUrlEditor kind="catalog" targetId={item.id} />
 
       <ItemSources item={item} />
+
+      <RegionalVariantsSection itemId={item.id} catalogId={item.catalogId} />
 
       <VariantsSection itemId={item.id} />
 
@@ -198,7 +205,7 @@ export function CatalogItemDetailPage() {
       <PriceHistorySection catalogItemId={item.id} />
 
       <p className="text-sm">
-        <Link to={listUrl} className="text-accent hover:underline">
+        <Link to={listUrl} className="text-accent-fg hover:underline">
           ← {t("catalogUx.backToResults")}
         </Link>
       </p>
@@ -231,8 +238,13 @@ export function CatalogItemDetailPage() {
               ...collections.map((c) => ({ value: c.id, label: c.name })),
             ]}
           />
+          {wishlist.create.error && (
+            <p role="alert" className="text-sm text-danger-fg">
+              {describeApiError(wishlist.create.error, t, t("errors.saveFailed"))}
+            </p>
+          )}
           <div className="flex gap-2">
-            <Button
+            <Button requiresWrite
               type="button"
               disabled={!wishlistCollection || wishlist.create.isPending}
               onClick={() =>

@@ -1,6 +1,6 @@
 # Extensión de Chrome — HOARD Price Watch
 
-Extensión MV3 (v0.2.0, Chrome 116 o superior) que vigila **precio y stock** de los ítems de tu wishlist. Abre las páginas que asociaste en una pestaña inactiva de **tu** navegador (con tus cookies y sesiones), lee tres textos (nombre, precio y stock) y los envía al backend, que los interpreta y guarda el historial. El servidor nunca visita las tiendas ni PriceCharting.
+Extensión MV3 (v0.4.0, Chrome 116 o superior) que vigila **precio y stock** de los ítems de tu wishlist. Abre las páginas que asociaste en una pestaña inactiva de **tu** navegador (con tus cookies y sesiones), lee tres textos (nombre, precio y stock) y los envía al backend, que los interpreta y guarda el historial. El servidor nunca visita las tiendas ni PriceCharting.
 
 Código en [`extension/`](../extension/); resumen técnico en [`extension/README.md`](../extension/README.md) y revisión de diseño en [`extension/docs/REVIEW.md`](../extension/docs/REVIEW.md).
 
@@ -64,6 +64,21 @@ Los selectores de los adaptadores se escribieron contra la estructura documentad
 
 **PriceCharting** usa selectores predefinidos (sin selección manual): lee los precios por estado (suelto, CIB, nuevo, graduado, solo caja, solo manual) como `extra_texts`; si la página es una lista de resultados, abre la mejor coincidencia (título + consola) y reporta `resolved_url`, con lo que el backend corrige y verifica el enlace del ítem. Se lee una vez por día.
 
+## Recapturar los campos de un watch
+
+Cuando una tienda cambia su diseño o un selector quedó frágil, no hace falta borrar el watch:
+
+1. En la app (ficha del ítem de wishlist → página vigilada, o diálogo **Editar**) pulsá **Recapturar en la extensión** (o **Elegir precio / nombre / stock**). También podés hacerlo desde el popup: **Editar** → **Recapturar en la página** / **Elegir …**.
+2. La extensión abre o enfoca una pestaña con la URL del watch y muestra el **panel de recaptura** (Shadow DOM, siempre visible, arrastrable con el mouse o con las flechas del teclado desde la cabecera, minimizable). No se cierra al hacer clic en la página.
+3. Por cada campo (nombre, precio, moneda/separadores, stock, extras) ves estado, selector, valor leído e interpretación de la app. **Elegir elemento** activa el modo de selección de ESE campo: resalta con etiqueta y tamaño, clic marca, `Esc` cancela. **▲ / ▼** suben o bajan por el DOM antes de **Usar este elemento**. **Probar** relee y **Restablecer** descarta el cambio.
+4. **Guardar y releer** guarda con el historial de configuración y muestra el resultado real; **Cancelar** descarta todo.
+
+Se guarda además un XPath y un segundo selector (`css2`) que la lectura usa si el principal deja de funcionar; un selector basado solo en posiciones se marca **frágil**. Los borradores se guardan en `chrome.storage.local` (`recaptureDraft:<watchId>`) y la pestaña reabre el panel si recarga.
+
+La app habla con la extensión por `externally_connectable` con `{type:"recapture", watchId, url?, field?}`; el service worker valida el origen (solo `APP_ORIGIN` y `http://localhost:5173`), que `watchId` sea un UUID de un watch de tu cuenta, que `url` sea http(s) de hasta 2000 caracteres y que `field` sea `name`, `price`, `stock` o `extra:<clave>`. Si falta el permiso del sitio (una página externa no puede otorgarlo) la pestaña queda abierta y el popup muestra **Permitir sitio y empezar**. Los watches de PriceCharting no se recapturan por selector.
+
+Las cadenas del panel están en español e inglés (según el idioma del navegador); la app web tiene los cinco idiomas.
+
 ## Revisión periódica
 
 - Alarma cada 15 minutos, al iniciar el navegador y con **Revisar ahora**. El backend decide qué watches están vencidos (`due`) según su frecuencia (por defecto 360 min; mín. 15 min).
@@ -98,6 +113,7 @@ Los selectores de los adaptadores se escribieron contra la estructura documentad
 | "sin permiso para <origen>" | Falta el permiso del sitio. Popup → **Permitir sitio**. |
 | "selector de precio no encontrado" | La tienda cambió su HTML, o es muy lenta (espera fija de 15 s). Volvé a marcar el precio. |
 | "requiere verificación del navegador" / "iniciar sesión" | Captcha o login. Abrí la tienda en tu navegador, resolvelo, y usá **Revisar ahora**. |
+| "La extensión instalada es anterior a la 0.4.0" al recapturar | Descargá el zip nuevo desde Configuración → Extensión, reemplazá la carpeta y pulsá **Recargar** en `chrome://extensions`. |
 | "No detectada" en Configuración → Extensión | No está instalada, o la app corre en un origen distinto de `APP_ORIGIN`: reconstruí con el origen correcto. |
 | "No se pudo vincular" | Mismo caso (origen no permitido) o token revocado. Creá otra clave. |
 | 401 al probar conexión | Token mal pegado o revocado. |
@@ -105,7 +121,7 @@ Los selectores de los adaptadores se escribieron contra la estructura documentad
 | Contenido dentro de iframes o Shadow DOM cerrado | No se puede seleccionar; usá datos estructurados si la página los tiene. |
 | "Revisar ahora" no revisa un watch | En el popup, "Revisar ahora" por watch fuerza la lectura; el botón global respeta `due`. |
 
-Limitaciones: sin iconos propios, textos de interfaz solo en español, y no hay adaptador específico para Facebook Marketplace.
+Limitaciones: sin iconos propios, textos de interfaz en español (el panel de recaptura, también en inglés), y no hay adaptador específico para Facebook Marketplace.
 
 ## Desarrollo
 

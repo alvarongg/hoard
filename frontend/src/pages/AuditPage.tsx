@@ -24,7 +24,7 @@ export function AuditPage() {
     <div className="flex flex-col gap-4">
       <div>
         <h1 className="text-2xl font-bold">{t("audit.title", { path: data.locationPath })}</h1>
-        <Link to={`/locations/${data.locationId}`} className="text-sm text-accent hover:underline">
+        <Link to={`/locations/${data.locationId}`} className="text-sm text-accent-fg hover:underline">
           {t("audit.backToLocation")}
         </Link>
       </div>
@@ -41,7 +41,7 @@ export function AuditPage() {
         <ErrorMessage message={t("common.error")} />
       )}
       {isOpen && (
-        <div><Button isLoading={audit.close.isPending} onClick={() => audit.close.mutate()}>{t("audit.close")}</Button></div>
+        <div><Button requiresWrite isLoading={audit.close.isPending} onClick={() => audit.close.mutate()}>{t("audit.close")}</Button></div>
       )}
       {!isOpen && !data.appliedAt && !audit.apply.isSuccess && (
         <div className="flex flex-wrap items-center gap-3 rounded border border-border p-3">
@@ -49,7 +49,7 @@ export function AuditPage() {
             <input type="checkbox" checked={unassignMissing} onChange={(e) => setUnassignMissing(e.target.checked)} />
             {t("audit.unassignMissing")}
           </label>
-          <Button isLoading={audit.apply.isPending} onClick={() => audit.apply.mutate(unassignMissing)}>
+          <Button requiresWrite isLoading={audit.apply.isPending} onClick={() => audit.apply.mutate(unassignMissing)}>
             {t("audit.apply")}
           </Button>
         </div>

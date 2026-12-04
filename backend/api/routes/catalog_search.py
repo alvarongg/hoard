@@ -60,6 +60,10 @@ async def search_items(
     price_min: float | None = Query(None, ge=0, description="Latest USD price, minimum"),
     price_max: float | None = Query(None, ge=0, description="Latest USD price, maximum"),
     sort: str | None = Query(None, description="relevance (default with q) or title"),
+    group_variants: bool = Query(
+        False, description="One result per product, regions/languages as variants"),
+    prefer_region: str | None = Query(None, max_length=20),
+    prefer_language: str | None = Query(None, max_length=20),
     skip: int = Query(0, ge=0),
     limit: int = Query(48, ge=1, le=120),
     facets: str | None = Query(
@@ -89,6 +93,9 @@ async def search_items(
             "label": label, "format": format,
         },
         sort=sort if sort in SORTS else ("relevance" if q.strip() else "title"),
+        group_variants=group_variants,
+        prefer_region=prefer_region,
+        prefer_language=prefer_language,
         skip=skip,
         limit=limit,
         facets=wanted or DEFAULT_FACETS,

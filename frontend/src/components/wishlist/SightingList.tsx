@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
+import { RowItem, RowList } from "../motion";
 import { Money } from "../ui/Money";
 import { MarketplaceLink } from "../ui/MarketplaceTag";
 import type { Sighting } from "../../types/wishlist";
@@ -19,11 +21,12 @@ interface SightingListProps {
  * - Edit and delete actions
  */
 export function SightingList({ sightings, onEdit, onDelete }: SightingListProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
 
   if (sightings.length === 0) {
     return (
-      <p className="text-sm text-gray-500 italic">
+      <p className="text-sm text-content-muted italic">
         {t("wishlist.sightings.empty")}
       </p>
     );
@@ -43,15 +46,18 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
 
   return (
     <ul className="space-y-3" role="list">
-      {sortedSightings.map((sighting) => (
-        <li
+      <RowList count={sortedSightings.length}>
+{sortedSightings.map((sighting, index) => (
+        <RowItem
           key={sighting.id}
-          className="rounded-lg border border-gray-200 bg-white p-4"
+          index={index}
+          count={sortedSightings.length}
+          className="rounded-lg border border-border bg-surface p-4"
         >
           <div className="flex items-start justify-between">
             <div className="flex-1">
               <div className="flex items-center gap-2">
-                <span className="text-lg font-semibold text-gray-900">
+                <span className="text-lg font-semibold text-content">
                   <Money
                     amount={sighting.price}
                     currency={sighting.currency}
@@ -66,7 +72,7 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
               </div>
 
               {sighting.condition && (
-                <p className="mt-1 text-sm text-gray-600">
+                <p className="mt-1 text-sm text-content-muted">
                   {t("wishlist.sightings.condition")}: {sighting.condition}
                 </p>
               )}
@@ -79,7 +85,7 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
                 </p>
               )}
 
-              <div className="mt-2 flex flex-wrap gap-2 text-xs text-gray-500">
+              <div className="mt-2 flex flex-wrap gap-2 text-xs text-content-muted">
                 {sighting.sightedAt && (
                   <span>{t("wishlist.sightings.sighted")}: {formatDate(sighting.sightedAt)}</span>
                 )}
@@ -101,24 +107,25 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
             </div>
 
             <div className="flex gap-2">
-              <button
+              <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => onEdit(sighting)}
-                className="rounded-md bg-gray-100 px-2 py-1 text-sm text-gray-700 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-gray-500"
+                className="rounded-md bg-surface-muted px-2 py-1 text-sm text-content hover:bg-surface-strong focus:outline-none focus:ring-2 focus:ring-accent"
                 aria-label={t("wishlist.sightings.edit")}
               >
                 {t("common.edit")}
               </button>
-              <button
+              <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => onDelete(sighting.id)}
-                className="rounded-md bg-red-100 px-2 py-1 text-sm text-red-700 hover:bg-red-200 focus:outline-none focus:ring-2 focus:ring-red-500"
+                className="rounded-md bg-danger-soft px-2 py-1 text-sm text-danger-fg hover:bg-danger-soft focus:outline-none focus:ring-2 focus:ring-danger"
                 aria-label={t("wishlist.sightings.delete")}
               >
                 {t("common.delete")}
               </button>
             </div>
           </div>
-        </li>
+        </RowItem>
       ))}
+</RowList>
     </ul>
   );
 }

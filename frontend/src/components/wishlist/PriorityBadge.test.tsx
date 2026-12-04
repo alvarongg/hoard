@@ -27,31 +27,31 @@ describe("PriorityBadge", () => {
   it("renders critical priority (1) with correct tone", () => {
     render(<PriorityBadge priority={1} />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-red-100");
+    expect(badge).toHaveClass("bg-danger-soft");
   });
 
   it("renders high priority (2) with correct tone", () => {
     render(<PriorityBadge priority={2} />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-yellow-100");
+    expect(badge).toHaveClass("bg-warning-soft");
   });
 
   it("renders medium priority (3) with correct tone", () => {
     render(<PriorityBadge priority={3} />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-gray-100");
+    expect(badge).toHaveClass("bg-surface-muted");
   });
 
   it("renders low priority (4) with correct tone", () => {
     render(<PriorityBadge priority={4} />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-gray-100");
+    expect(badge).toHaveClass("bg-surface-muted");
   });
 
   it("renders lowest priority (5) with correct tone", () => {
     render(<PriorityBadge priority={5} />);
     const badge = screen.getByRole("status");
-    expect(badge).toHaveClass("bg-gray-100");
+    expect(badge).toHaveClass("bg-surface-muted");
   });
 
   it("accepts additional className", () => {

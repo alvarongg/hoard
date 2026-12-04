@@ -1,3 +1,4 @@
+import { Money } from "../ui/Money";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
 import { Button } from "../ui/Button";
@@ -35,7 +36,9 @@ export function TransactionList({
     {
       key: "totalAmount",
       header: t("transactions.totalAmount"),
-      accessor: (row) => `${row.totalAmount} ${row.currency}`,
+      accessor: (row) => (
+        <Money amount={row.totalAmount} currency={row.currency} date={row.transactionDate} />
+      ),
     },
   ];
 
@@ -44,7 +47,7 @@ export function TransactionList({
       key: "actions",
       header: t("common.actions"),
       accessor: (row) => (
-        <Button
+        <Button requiresWrite
           variant="danger"
           onClick={() => onDelete(row.id)}
           aria-label={t("transactions.deleteEntry", {

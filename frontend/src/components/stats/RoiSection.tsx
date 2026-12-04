@@ -2,7 +2,8 @@ import { lazy, Suspense, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import { Select } from "../ui/Select";
-import { LoadingSpinner } from "../ui/LoadingSpinner";
+import { ChartSkeleton } from "../motion/charts";
+import { decimalMetric, signedDecimalMetric, percentMetric, withSuffix } from "../../lib/metricFormat";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { MetricCard } from "./MetricCard";
 import { RoiGroupTable } from "./RoiGroupTable";
@@ -54,7 +55,7 @@ export function RoiSection() {
   return (
     <section aria-label={t("roi.title")} className="mt-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h2 className="text-lg font-semibold text-gray-900 dark:text-white">{t("roi.title")}</h2>
+        <h2 className="text-lg font-semibold text-content">{t("roi.title")}</h2>
         <div className="flex items-end gap-3">
           <Select
             label={t("roi.currency")}
@@ -62,33 +63,38 @@ export function RoiSection() {
             value={currency}
             onChange={(e) => setCurrency(e.target.value as ReportCurrency)}
           />
-          <Button variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
+          <Button requiresWrite variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
             {t("roi.exportCsv")}
           </Button>
         </div>
       </div>
-      {report.isLoading && <LoadingSpinner />}
+      {report.isLoading && <ChartSkeleton />}
       {report.isError && (
         <ErrorMessage message={t("errors.loadFailed")} onRetry={() => report.refetch()} />
       )}
-      {csv.isError && <p role="alert" className="mt-2 text-sm text-red-600">{t("roi.exportFailed")}</p>}
+      {csv.isError && <p role="alert" className="mt-2 text-sm text-danger-fg">{t("roi.exportFailed")}</p>}
       {data && (
         <>
           {data.incompleteItems > 0 && (
-            <p role="status" className="mt-2 text-sm text-amber-700">
+            <p role="status" className="mt-2 text-sm text-warning-fg">
               {t("roi.incomplete", { count: data.incompleteItems })}
             </p>
           )}
           <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
-            <MetricCard label={t("roi.cost")} value={`${data.total.cost} ${data.currency}`} />
+            <MetricCard label={t("roi.cost")} value={`${data.total.cost} ${data.currency}`}
+              numeric={withSuffix(decimalMetric(data.total.cost), data.currency)} />
             <MetricCard label={t("roi.realized")} value={`${data.total.realizedPnl} ${data.currency}`}
+              numeric={withSuffix(signedDecimalMetric(data.total.realizedPnl), data.currency)}
               hint={pct(data.total.realizedRoiPercentage)} />
             <MetricCard label={t("roi.unrealized")} value={`${data.total.unrealizedPnl} ${data.currency}`}
+              numeric={withSuffix(signedDecimalMetric(data.total.unrealizedPnl), data.currency)}
               hint={pct(data.total.unrealizedRoiPercentage)} />
-            <MetricCard label={t("roi.totalPnl")} value={`${data.total.totalPnl} ${data.currency}`} />
-            <MetricCard label={t("stats.roi")} value={pct(data.total.roiPercentage)} />
+            <MetricCard label={t("roi.totalPnl")} value={`${data.total.totalPnl} ${data.currency}`}
+              numeric={withSuffix(signedDecimalMetric(data.total.totalPnl), data.currency)} />
+            <MetricCard label={t("stats.roi")} value={pct(data.total.roiPercentage)}
+              numeric={data.total.roiPercentage == null ? undefined : percentMetric(data.total.roiPercentage)} />
           </div>
-          <div className="mt-4 grid gap-4 xl:grid-cols-2">
+          <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4 xl:grid-cols-2">
             <ChartContainer
               title={t("roi.chartTitle")}
               description={t("roi.chartDescription")}

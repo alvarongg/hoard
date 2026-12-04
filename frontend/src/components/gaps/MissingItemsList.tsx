@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { Plus, Check } from "lucide-react";
@@ -11,6 +12,7 @@ import { ErrorMessage } from "../ui/ErrorMessage";
 import { EmptyState } from "../ui/EmptyState";
 import { Pagination } from "../catalog/Pagination";
 import type { MissingSort } from "../../types/gaps";
+import { SelectControl } from "../ui/Select";
 
 const SORTS: MissingSort[] = ["title", "price_asc", "price_desc", "year", "priority"];
 
@@ -45,7 +47,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
         </label>
         <label className="flex flex-col gap-1 text-sm">
           {t("catalogUx.sort.label")}
-          <select
+          <SelectControl
             className="rounded border border-border bg-surface px-2 py-1.5"
             value={sort}
             onChange={(e) => {
@@ -58,7 +60,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                 {t(`gaps.sort.${s}`)}
               </option>
             ))}
-          </select>
+          </SelectControl>
         </label>
       </div>
 
@@ -77,17 +79,25 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
           {missing.data.items.length === 0 ? (
             <EmptyState title={t("gaps.nothingMissing")} />
           ) : (
-            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
-              {missing.data.items.map((item) => (
-                <li
+            <ul className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+              <RowList count={missing.data.items.length}>
+{missing.data.items.map((item, index) => (
+                <RowItem
                   key={item.id}
-                  className="flex gap-3 rounded-lg border border-border bg-surface p-3"
+                  index={index}
+                  count={missing.data.items.length}
+                  className="flex h-full min-w-0 gap-3 rounded-lg border border-border bg-surface p-3"
                 >
-                  <ItemCover src={item.coverUrl} title={item.title} size="md" />
+                  <ItemCover
+                    src={item.coverUrl}
+                    fallbackSrc={item.coverFallbackUrl}
+                    title={item.title}
+                    size="md"
+                  />
                   <div className="flex min-w-0 flex-1 flex-col gap-1">
                     <Link
                       to={`/catalogs/${catalogId}/items/${item.id}`}
-                      className="truncate font-semibold text-accent underline"
+                      className="truncate font-semibold text-accent-fg underline"
                     >
                       {item.title}
                     </Link>
@@ -105,7 +115,7 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                         {t("gaps.inWishlist", { priority: item.priority ?? 3 })}
                       </span>
                     ) : (
-                      <Button
+                      <Button requiresWrite
                         type="button"
                         disabled={add.isPending}
                         aria-label={t("gaps.addToWishlistLabel", { title: item.title })}
@@ -116,8 +126,9 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
                       </Button>
                     )}
                   </div>
-                </li>
+                </RowItem>
               ))}
+</RowList>
             </ul>
           )}
           <Pagination

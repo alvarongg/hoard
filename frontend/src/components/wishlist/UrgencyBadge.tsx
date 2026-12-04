@@ -57,6 +57,6 @@ export function UrgencyBadge({ urgency, className = "" }: UrgencyBadgeProps) {
   const config = getUrgencyConfig(urgency);
 
   return (
-    <Badge label={config.label} tone={config.tone} icon={config.icon} className={className} />
+    <Badge label={t("wishlist.urgencyBadge", { value: config.label })} tone={config.tone} icon={config.icon} className={className} />
   );
 }

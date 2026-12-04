@@ -5,6 +5,7 @@ import { useItemPartsOverride, usePartTypes } from "../../hooks/usePartTypes";
 import { partName } from "../../lib/parts";
 import { PART_ROLES, type PartEntry, type PartRole } from "../../types/partType";
 import { Button } from "../ui/Button";
+import { SelectControl } from "../ui/Select";
 
 interface CatalogItemPartsEditorProps {
   itemId: string;
@@ -155,7 +156,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
   if (effective.isLoading || types.isLoading) return <p role="status">{t("common.loading")}</p>;
   if (effective.isError || !effective.data) {
     return (
-      <p role="alert" className="text-sm text-red-600">
+      <p role="alert" className="text-sm text-danger-fg">
         {t("partsEditor.loadError")}
       </p>
     );
@@ -226,7 +227,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
                 </button>
                 <button
                   type="button"
-                  className="rounded border px-2 py-0.5 text-sm text-red-700"
+                  className="rounded border px-2 py-0.5 text-sm text-danger-fg"
                   onClick={() => change(parts.filter((x) => x.key !== p.key))}
                   aria-label={t("partsEditor.remove", { part: name })}
                 >
@@ -254,7 +255,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
                 addFromSearch();
               }
             }}
-            className="rounded-md border border-gray-300 px-3 py-2 text-sm"
+            className="rounded-md border border-border-strong px-3 py-2 text-sm"
             placeholder={t("partsEditor.searchPlaceholder")}
           />
           <datalist id={`${listId}-types`}>
@@ -263,7 +264,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
             ))}
           </datalist>
         </div>
-        <Button type="button" variant="secondary" onClick={addFromSearch} disabled={!search.trim()}>
+        <Button requiresWrite type="button" variant="secondary" onClick={addFromSearch} disabled={!search.trim()}>
           {t("partsEditor.add")}
         </Button>
       </div>
@@ -278,27 +279,27 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
             id={`${listId}-new`}
             value={newName}
             onChange={(e) => setNewName(e.target.value)}
-            className="rounded-md border border-gray-300 px-3 py-2 text-sm"
+            className="rounded-md border border-border-strong px-3 py-2 text-sm"
           />
         </div>
         <div className="flex flex-col gap-1">
           <label htmlFor={`${listId}-role`} className="text-xs text-content-muted">
             {t("partsEditor.role")}
           </label>
-          <select
+          <SelectControl
             id={`${listId}-role`}
             value={newRole}
             onChange={(e) => setNewRole(e.target.value as PartRole)}
-            className="rounded-md border border-gray-300 px-2 py-2 text-sm"
+            className="rounded-md border border-border-strong px-2 py-2 text-sm"
           >
             {PART_ROLES.filter((r) => r !== "primary").map((r) => (
               <option key={r} value={r}>
                 {t(`partsEditor.roles.${r}`)}
               </option>
             ))}
-          </select>
+          </SelectControl>
         </div>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={createType}
@@ -309,26 +310,26 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
       </fieldset>
 
       {!hasPrimary && (
-        <p role="alert" className="mt-2 text-sm text-red-600">
+        <p role="alert" className="mt-2 text-sm text-danger-fg">
           {t("partsEditor.needPrimary")}
         </p>
       )}
       {error && (
-        <p role="alert" className="mt-2 text-sm text-red-600">
+        <p role="alert" className="mt-2 text-sm text-danger-fg">
           {error}
         </p>
       )}
       {message && (
-        <p role="status" className="mt-2 text-sm text-green-700">
+        <p role="status" className="mt-2 text-sm text-success-fg">
           {message}
         </p>
       )}
 
       <div className="mt-3 flex flex-wrap gap-2">
-        <Button type="button" onClick={onSave} disabled={busy || !dirty || !hasPrimary || parts.length > 40}>
+        <Button requiresWrite type="button" onClick={onSave} disabled={busy || !dirty || !hasPrimary || parts.length > 40}>
           {t("partsEditor.save")}
         </Button>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={onReset}
@@ -336,7 +337,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
         >
           {t("partsEditor.reset")}
         </Button>
-        <Button type="button" variant="secondary" onClick={onApplyAll} disabled={busy || !hasPrimary}>
+        <Button requiresWrite type="button" variant="secondary" onClick={onApplyAll} disabled={busy || !hasPrimary}>
           {t("partsEditor.applyToCatalog")}
         </Button>
       </div>

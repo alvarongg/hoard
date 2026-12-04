@@ -94,3 +94,45 @@ describe("NotificationBell", () => {
     expect(await axe(container)).toHaveNoViolations();
   });
 });
+
+describe("NotificationBell stock alerts", () => {
+  it("links last-one and back-in-stock alerts to the wishlist item", async () => {
+    mockUse.mockReturnValue({
+      data: {
+        count: 2,
+        criticalCount: 0,
+        items: [
+          { key: "s1", kind: "stock_last_one", severity: "warning", itemTitle: "Zelda II", wishlistItemId: "w9", watchId: "x", relatedId: "x", days: 0, detail: "shop.example.com" },
+          { key: "s2", kind: "stock_back", severity: "info", itemTitle: "Mario", wishlistItemId: "w8", watchId: "y", relatedId: "y", days: 1, detail: "otra.example.com" },
+        ],
+      },
+    });
+    renderBell();
+    await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));
+    const links = screen.getAllByRole("link");
+    expect(links[0]).toHaveAttribute("href", "/wishlist/w9");
+    expect(links[0]).toHaveTextContent("notifications.kind.stock_last_one");
+    expect(links[1]).toHaveAttribute("href", "/wishlist/w8");
+  });
+});
+
+describe("NotificationBell consumable alerts", () => {
+  it("links low and out-of-stock consumables to the stock page", async () => {
+    mockUse.mockReturnValue({
+      data: {
+        count: 2,
+        criticalCount: 1,
+        items: [
+          { key: "c1", kind: "consumable_out", severity: "critical", itemTitle: "CR2032", relatedId: "c1", days: 0, detail: "0/5 u" },
+          { key: "c2", kind: "consumable_low", severity: "warning", itemTitle: "Alcohol", relatedId: "c2", days: 0, detail: "1/2 l" },
+        ],
+      },
+    });
+    renderBell();
+    await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));
+    const links = screen.getAllByRole("link");
+    expect(links[0]).toHaveAttribute("href", "/accessories");
+    expect(links[0]).toHaveTextContent("notifications.kind.consumable_out");
+    expect(links[1]).toHaveAttribute("href", "/accessories");
+  });
+});

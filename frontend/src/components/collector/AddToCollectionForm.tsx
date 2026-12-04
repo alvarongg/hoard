@@ -32,6 +32,8 @@ interface AddToCollectionFormProps {
   catalogItemId: string;
   /** Pre-set collection (wishlist flow); when set the selector is hidden. */
   fixedCollectionId?: string;
+  /** Restrict the selector to these collections (wishlist entry destinations). */
+  allowedCollections?: { id: string; name: string }[];
   /** Show the "remove from wishlist" toggle (wishlist "ya lo conseguí"). */
   showWishlistToggle?: boolean;
   onSubmit: (result: AddToCollectionResult) => void;
@@ -42,6 +44,7 @@ interface AddToCollectionFormProps {
 export function AddToCollectionForm({
   catalogItemId,
   fixedCollectionId,
+  allowedCollections,
   showWishlistToggle = false,
   onSubmit,
   onCancel,
@@ -51,7 +54,7 @@ export function AddToCollectionForm({
   const { data: collections = [] } = useCollections();
   const { data: suppliers = [] } = useSuppliers();
 
-  const [collectionId, setCollectionId] = useState(fixedCollectionId ?? "");
+  const [collectionId, setCollectionId] = useState(fixedCollectionId ?? allowedCollections?.[0]?.id ?? "");
   const [condition, setCondition] = useState<ItemCondition>("good");
   const [isAuthentic, setIsAuthentic] = useState(true);
   const [countryOfOrigin, setCountryOfOrigin] = useState("");
@@ -119,7 +122,7 @@ export function AddToCollectionForm({
           onChange={(e) => setCollectionId(e.target.value)}
           options={[
             { value: "", label: t("collector.addToCollection.chooseCollection") },
-            ...collections.map((c) => ({ value: c.id, label: c.name })),
+            ...(allowedCollections ?? collections).map((c) => ({ value: c.id, label: c.name })),
           ]}
           required
         />
@@ -222,7 +225,7 @@ export function AddToCollectionForm({
               ]}
             />
           </div>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             onClick={() => setShowSupplierQuickAdd(true)}
@@ -280,7 +283,7 @@ export function AddToCollectionForm({
       )}
 
       <div className="flex gap-2">
-        <Button type="submit" disabled={!canSubmit}>
+        <Button requiresWrite type="submit" disabled={!canSubmit}>
           {t("collector.addToCollection.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>
