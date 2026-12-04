@@ -10,9 +10,11 @@ import { TransactionList } from "./TransactionList";
 
 interface ItemTransactionsSectionProps {
   collectionItemId: string;
+  /** Currency of the item (used for investment amounts when there are no transactions). */
+  currency?: string;
 }
 
-export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSectionProps) {
+export function ItemTransactionsSection({ collectionItemId, currency }: ItemTransactionsSectionProps) {
   const { t } = useTranslation();
   const { data, isLoading, error, refetch, create, remove } =
     useTransactions(collectionItemId);
@@ -43,7 +45,7 @@ export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSe
         <div className="mt-4">
           <InvestmentSummary
             investment={investment.data}
-            currency={data?.[0]?.currency}
+            currency={data?.[0]?.currency ?? currency}
           />
         </div>
       )}
