@@ -53,6 +53,17 @@ const DENSE_POINTS = 60;
 const DENSE_POINT_R = 1.5;
 const ACTIVE_SCALE = ACTIVE_R / POINT_R;
 
+/** One tick per calendar day: sub-day ticks would repeat the same "dd/mm" label. */
+export function uniqueDayTicks(ticks: Date[]): Date[] {
+  const seen = new Set<string>();
+  return ticks.filter((tick) => {
+    const day = formatShortDate(tick);
+    if (seen.has(day)) return false;
+    seen.add(day);
+    return true;
+  });
+}
+
 interface Hit {
   seriesIndex: number;
   pointIndex: number;
@@ -202,7 +213,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 strokeOpacity={0.1}
               />
             ))}
-            {x.ticks(Math.max(2, Math.floor(W / PX_PER_X_TICK))).map((tick) => (
+            {uniqueDayTicks(x.ticks(Math.max(2, Math.floor(W / PX_PER_X_TICK)))).map((tick) => (
               <text
                 key={+tick}
                 x={x(tick)}

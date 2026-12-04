@@ -15,7 +15,7 @@ interface Chip {
 }
 
 const TONES: Record<Chip["tone"], string> = {
-  path: "border-accent/30 bg-accent/10 text-content",
+  path: "border-transparent bg-accent/10 text-content",
   region: "border-accent-soft-border bg-accent-soft font-semibold text-accent-soft-fg",
   plain: "border-border bg-surface-muted text-content-muted",
 };
@@ -62,10 +62,10 @@ export function ItemOriginChips({ origin, className = "" }: ItemOriginChipsProps
         {chips.map((chip) => (
           <StaggerItem
             key={chip.key}
-            className={`rounded-full border px-2 py-0.5 text-sm sm:text-xs ${TONES[chip.tone]}`}
+            className={`max-w-full rounded-xl border px-2 py-0.5 text-sm sm:text-xs ${TONES[chip.tone]}`}
           >
             <span className="sr-only">{chip.srLabel}: </span>
-            {chip.text}
+            <span className="block truncate" title={chip.text}>{chip.text}</span>
           </StaggerItem>
         ))}
       </StaggerList>

@@ -64,3 +64,10 @@ describe("Input", () => {
     expect(results).toHaveNoViolations();
   });
 });
+
+describe("Input date hint", () => {
+  it("shows the locale-formatted date next to a date input value", () => {
+    render(<Input label="Due" type="date" value="2026-12-10" onChange={() => {}} />);
+    expect(screen.getByText("10/12/2026")).toBeInTheDocument();
+  });
+});

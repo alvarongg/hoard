@@ -674,7 +674,7 @@
     "clearSearch": "Limpiar búsqueda",
     "searching": "Buscando...",
     "searchHint": "Introduce un término de búsqueda",
-    "degradedMode": "Modo de búsqueda básica: el índice de búsqueda no está disponible, así que los resultados se buscan solo por texto exacto. Sin orden por relevancia ni tolerancia a errores.",
+    "degradedMode": "Esta búsqueda usa coincidencia de texto básica, por lo que el orden por relevancia y la tolerancia a errores están desactivados.",
     "fuzzyMode": "Usando búsqueda difusa para encontrar coincidencias cercanas.",
     "pagination": "Paginación de resultados de búsqueda",
     "pageStatus": "Página {{current}} de {{total, number}}",
@@ -1171,7 +1171,7 @@
     "description": "Datos faltantes que podés completar cuando quieras.",
     "empty": "No hay pendientes.",
     "missing": "Faltan",
-    "markDone": "Completé: {{field}}",
+    "markDone": "Completar {{field}}",
     "entity": {
       "supplier": "Proveedores",
       "catalog": "Catálogos",
@@ -2858,5 +2858,22 @@
     "purchase": "Compra",
     "noPurchase": "Sin precio de compra registrado.",
     "paid": "Pagado"
+  },
+  "r24b": {
+    "interval": {
+      "days_one": "cada {{count, number}} día",
+      "days_other": "cada {{count, number}} días",
+      "months_one": "cada {{count, number}} mes",
+      "months_other": "cada {{count, number}} meses",
+      "years_one": "cada {{count, number}} año",
+      "years_other": "cada {{count, number}} años"
+    },
+    "maintenance": {
+      "plannedDone": "Prevista {{planned}} · Hecha {{done}}"
+    },
+    "search": {
+      "yearMinPlaceholder": "p. ej. 1990",
+      "yearMaxPlaceholder": "p. ej. 2010"
+    }
   }
 }

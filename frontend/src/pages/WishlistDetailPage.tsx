@@ -159,7 +159,7 @@ export function WishlistDetailPage() {
   if (!item) return <ErrorMessage message={t("errors.wishlist.notFound")} />;
 
   return (
-    <div className="space-y-6 pb-20 lg:pb-0">
+    <div className="space-y-6 pb-[calc(8rem+env(safe-area-inset-bottom))] lg:pb-0">
       <div className="flex items-center gap-2">
         <Link
           to="/wishlist"

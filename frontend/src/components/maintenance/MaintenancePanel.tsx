@@ -1,3 +1,4 @@
+import { formatInterval } from "../../lib/intervalLabel";
 import { useState, type FormEvent } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
@@ -88,7 +89,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
             <RowItem key={s.id} index={index} count={pending.length} className="flex flex-wrap items-center gap-3 text-sm">
               <span className="font-medium">{s.maintenanceType}</span>
               <span>{formatDate(s.dueDate)}</span>
-              {s.intervalDays ? <span>{t("maintenance.everyDays", { count: s.intervalDays })}</span> : null}
+              {s.intervalDays ? <span>{formatInterval(t, s.intervalDays)}</span> : null}
               {s.dueDate < today && <Badge tone="danger" label={t("maintenance.overdue")} icon="⚠" />}
               <MaterialsList materials={s.materials} />
               <CompleteMaintenanceButton

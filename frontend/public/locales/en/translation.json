@@ -674,7 +674,7 @@
     "clearSearch": "Clear search",
     "searching": "Searching...",
     "searchHint": "Enter a search term",
-    "degradedMode": "Basic search mode: the search index is unavailable, so results are matched by plain text only. Ranking and typo tolerance are off.",
+    "degradedMode": "This search uses basic text matching, so ranking and typo tolerance are off.",
     "fuzzyMode": "Using fuzzy search to find close matches.",
     "pagination": "Search results pagination",
     "pageStatus": "Page {{current}} of {{total, number}}",
@@ -1171,7 +1171,7 @@
     "description": "Missing data you can complete whenever you want.",
     "empty": "No pending items.",
     "missing": "Missing",
-    "markDone": "Completed: {{field}}",
+    "markDone": "Fill in {{field}}",
     "entity": {
       "supplier": "Suppliers",
       "catalog": "Catalogs",
@@ -2858,5 +2858,22 @@
     "purchase": "Purchase",
     "noPurchase": "No purchase price recorded.",
     "paid": "Paid"
+  },
+  "r24b": {
+    "interval": {
+      "days_one": "every {{count, number}} day",
+      "days_other": "every {{count, number}} days",
+      "months_one": "every {{count, number}} month",
+      "months_other": "every {{count, number}} months",
+      "years_one": "every {{count, number}} year",
+      "years_other": "every {{count, number}} years"
+    },
+    "maintenance": {
+      "plannedDone": "Planned {{planned}} · Done {{done}}"
+    },
+    "search": {
+      "yearMinPlaceholder": "e.g. 1990",
+      "yearMaxPlaceholder": "e.g. 2010"
+    }
   }
 }

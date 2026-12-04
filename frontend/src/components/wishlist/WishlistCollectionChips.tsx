@@ -17,12 +17,12 @@ export function WishlistCollectionChips({ collections }: WishlistCollectionChips
       className="mt-2 flex list-none flex-wrap gap-1.5 p-0"
     >
       {collections.map((c) => (
-        <li key={c.id}>
+        <li key={c.id} className="max-w-full">
           <Link
             to={`/collections/${c.id}`}
-            className="inline-flex min-h-11 items-center rounded-full border border-border bg-surface-muted px-3 py-0.5 text-sm font-medium sm:min-h-0 sm:px-2.5 sm:text-xs text-content hover:bg-surface focus:outline-none focus:ring-2 focus:ring-accent"
+            className="inline-flex max-w-full items-center rounded-xl border border-border bg-surface-muted px-2 py-0.5 text-sm font-medium sm:text-xs text-content hover:bg-surface focus:outline-none focus:ring-2 focus:ring-accent"
           >
-            {c.name}
+            <span className="truncate" title={c.name}>{c.name}</span>
           </Link>
         </li>
       ))}

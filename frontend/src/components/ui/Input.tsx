@@ -1,4 +1,5 @@
 import { forwardRef, useId } from "react";
+import { formatDate } from "../../lib/format";
 
 interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   label: string;
@@ -28,6 +29,11 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
         aria-describedby={error ? errorId : undefined}
         {...props}
       />
+      {props.type === "date" && typeof props.value === "string" && props.value && (
+        <span aria-hidden="true" className="text-xs text-content-muted">
+          {formatDate(props.value)}
+        </span>
+      )}
       {error && (
         <p id={errorId} className="text-sm text-danger-fg" role="alert">
           {error}

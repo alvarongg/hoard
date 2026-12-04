@@ -1,3 +1,4 @@
+import { formatInterval } from "../lib/intervalLabel";
 import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
@@ -125,7 +126,7 @@ export function MaintenancePage() {
                 <Badge tone="neutral" label={t("maintenance.dueUpcoming")} />
               )}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
-              {entry.intervalDays ? <span className="text-content-muted">{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
+              {entry.intervalDays ? <span className="text-content-muted">{formatInterval(t, entry.intervalDays)}</span> : null}
               <MaterialsList materials={entry.materials} />
               {!entry.isDone && (
                 <CompleteMaintenanceButton
