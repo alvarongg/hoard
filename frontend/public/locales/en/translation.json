@@ -2417,6 +2417,8 @@
     "unassignedHint": "Items that have no location yet. Select them and move them into a location.",
     "filterItems": "Filter by title",
     "noUnassigned": "Every item has a location",
+    "treeTitle": "Location tree",
+    "viewUnassigned": "View items without a location",
     "addRoot": "New location",
     "emptyTree": "No locations yet. Create your first one (for example, your house).",
     "pickOne": "Pick a location",

@@ -15,6 +15,14 @@ function decimalsOf(raw: string): number {
   return dot === -1 ? 0 : raw.length - dot - 1;
 }
 
+/** "+1.23" / "-1.23" glued to the number; zero (including -0 and -0.001) has no sign. */
+export function formatSignedDecimal(n: number, places: number): string {
+  const text = n.toFixed(places);
+  const magnitude = Number(text);
+  if (magnitude === 0) return (0).toFixed(places);
+  return magnitude > 0 ? `+${text}` : text;
+}
+
 /** Counter spec that keeps the decimal places of the API string (e.g. "12.50"). */
 export function decimalMetric(raw: string): AnimatedMetricSpec | undefined {
   const value = Number(raw);
@@ -41,6 +49,8 @@ export function withSuffix(
 
 /** Same as `decimalMetric` but colour/arrow follow the sign (profit and loss). */
 export function signedDecimalMetric(raw: string): AnimatedMetricSpec | undefined {
-  const spec = decimalMetric(raw);
-  return spec ? { ...spec, signed: true } : undefined;
+  const value = Number(raw);
+  if (!Number.isFinite(value)) return undefined;
+  const places = decimalsOf(raw);
+  return { value, format: (n) => formatSignedDecimal(n, places), signed: true };
 }

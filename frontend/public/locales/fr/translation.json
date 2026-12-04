@@ -2417,6 +2417,8 @@
     "unassignedHint": "Objets sans emplacement. Sélectionnez-les et déplacez-les vers un emplacement.",
     "filterItems": "Filtrer par titre",
     "noUnassigned": "Tous les objets ont un emplacement",
+    "treeTitle": "Arborescence des emplacements",
+    "viewUnassigned": "Voir les objets sans emplacement",
     "addRoot": "Nouvel emplacement",
     "emptyTree": "Aucun emplacement. Créez le premier (par exemple, votre maison).",
     "pickOne": "Choisissez un emplacement",

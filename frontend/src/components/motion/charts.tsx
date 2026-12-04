@@ -114,20 +114,23 @@ export function TrendValue({ value, format, className = "" }: TrendValueProps) {
       : direction === "down"
         ? "text-danger-fg"
         : "text-content-muted";
-  const arrow = direction === "up" ? "▲" : direction === "down" ? "▼" : "-";
+  // Flat values show no glyph: a lone dash next to "0.00" read as a negative zero.
+  const arrow = direction === "up" ? "▲" : direction === "down" ? "▼" : null;
   return (
     <span
       className={`inline-flex items-center gap-1 transition-colors duration-200 ${tone} ${className}`}
     >
-      <motion.span
-        key={direction}
-        aria-hidden="true"
-        initial={{ opacity: 0, y: direction === "down" ? -4 : 4 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: DURATION.fast }}
-      >
-        {arrow}
-      </motion.span>
+      {arrow && (
+        <motion.span
+          key={direction}
+          aria-hidden="true"
+          initial={{ opacity: 0, y: direction === "down" ? -4 : 4 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: DURATION.fast }}
+        >
+          {arrow}
+        </motion.span>
+      )}
       <AnimatedNumber value={value} format={format} />
     </span>
   );

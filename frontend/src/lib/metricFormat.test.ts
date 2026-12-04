@@ -33,5 +33,10 @@ describe("metricFormat suffix and sign", () => {
     expect(withSuffix(undefined, "USD")).toBeUndefined();
     expect(signedDecimalMetric("-1.5")?.signed).toBe(true);
     expect(signedDecimalMetric("x")).toBeUndefined();
+    const fmt = signedDecimalMetric("0.00")!.format;
+    expect(fmt(1.234)).toBe("+1.23");
+    expect(fmt(-1.234)).toBe("-1.23");
+    expect(fmt(-0)).toBe("0.00");
+    expect(fmt(-0.001)).toBe("0.00");
   });
 });

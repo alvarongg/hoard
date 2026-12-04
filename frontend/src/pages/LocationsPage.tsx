@@ -49,10 +49,13 @@ export function LocationsPage() {
         <div className="flex flex-col gap-3 rounded border border-border p-3">
           <Link
             to={`/locations/${UNASSIGNED_ID}`}
-            className="rounded px-2 py-1 text-sm font-medium hover:bg-surface-muted"
+            className="rounded border border-border px-2 py-2 text-sm font-medium hover:bg-surface-muted"
           >
-            {t("locations.unassigned")}
+            {t("locations.viewUnassigned")}
           </Link>
+          <h2 className="px-2 text-sm font-semibold uppercase tracking-wide text-content-muted">
+            {t("locations.treeTitle")}
+          </h2>
           {tree.data.length === 0 ? (
             <p className="text-sm text-content-muted">{t("locations.emptyTree")}</p>
           ) : (

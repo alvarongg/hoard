@@ -2417,6 +2417,8 @@
     "unassignedHint": "Ítems que todavía no tienen ubicación. Seleccionalos y movelos a una ubicación.",
     "filterItems": "Filtrar por título",
     "noUnassigned": "Todos los ítems tienen ubicación",
+    "treeTitle": "Árbol de ubicaciones",
+    "viewUnassigned": "Ver ítems sin ubicación",
     "addRoot": "Nueva ubicación",
     "emptyTree": "Todavía no hay ubicaciones. Creá la primera (por ejemplo, tu casa).",
     "pickOne": "Elegí una ubicación",

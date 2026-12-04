@@ -2417,6 +2417,8 @@
     "unassignedHint": "Itens que ainda não têm local. Selecione-os e mova para um local.",
     "filterItems": "Filtrar por título",
     "noUnassigned": "Todos os itens têm local",
+    "treeTitle": "Árvore de locais",
+    "viewUnassigned": "Ver itens sem local",
     "addRoot": "Novo local",
     "emptyTree": "Ainda não há locais. Crie o primeiro (por exemplo, sua casa).",
     "pickOne": "Escolha um local",

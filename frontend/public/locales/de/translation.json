@@ -2417,6 +2417,8 @@
     "unassignedHint": "Objekte ohne Standort. Auswählen und an einen Standort verschieben.",
     "filterItems": "Nach Titel filtern",
     "noUnassigned": "Alle Objekte haben einen Standort",
+    "treeTitle": "Standortbaum",
+    "viewUnassigned": "Objekte ohne Standort anzeigen",
     "addRoot": "Neuer Standort",
     "emptyTree": "Noch keine Standorte. Lege den ersten an (z. B. dein Haus).",
     "pickOne": "Wähle einen Standort",
