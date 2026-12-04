@@ -28,6 +28,12 @@ describe("InvestmentSummary", () => {
     expect(screen.queryByText("30000.00")).not.toBeInTheDocument();
   });
 
+  it("labels amounts with the investment's own (display) currency, not the item's", () => {
+    render(<InvestmentSummary investment={investment} currency="ARS" />);
+    expect(screen.getAllByText("$30,000.00").length).toBeGreaterThan(0);
+    expect(screen.queryByText(/ARS/)).not.toBeInTheDocument();
+  });
+
   it("has no accessibility violations", async () => {
     const { container } = render(<InvestmentSummary investment={investment} />);
     expect(await axe(container)).toHaveNoViolations();

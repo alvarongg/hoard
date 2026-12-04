@@ -5,14 +5,14 @@ import { Money } from "../ui/Money";
 
 interface InvestmentSummaryProps {
   investment: ItemInvestment;
-  /** ISO currency of the item amounts (defaults to the investment's own currency). */
+  /** Fallback ISO currency, used only when the investment carries none. */
   currency?: string;
 }
 
 /** InvestmentSummary - shows invested / ROI, with null ROI rendered as text. */
 export function InvestmentSummary({ investment, currency }: InvestmentSummaryProps) {
   const { t } = useTranslation();
-  const money = currency ?? investment.currency ?? "USD";
+  const money = investment.currency ?? currency ?? "USD";
 
   const rows: Array<{ label: string; value: React.ReactNode }> = [
     {
