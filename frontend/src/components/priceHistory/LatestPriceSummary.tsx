@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Money } from "../ui/Money";
 import type { LatestPriceEntry } from "../../types/priceHistory";
 
 interface LatestPriceSummaryProps {
@@ -42,7 +43,7 @@ export function LatestPriceSummary({ entries }: LatestPriceSummaryProps) {
               )}
             </span>
             <span className="font-medium text-content">
-              {entry.price} {entry.currency}
+              <Money amount={entry.price} currency={entry.currency} />
             </span>
           </li>
         ))}

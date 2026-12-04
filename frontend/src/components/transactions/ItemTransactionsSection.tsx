@@ -41,7 +41,10 @@ export function ItemTransactionsSection({ collectionItemId }: ItemTransactionsSe
 
       {investment.data && (
         <div className="mt-4">
-          <InvestmentSummary investment={investment.data} />
+          <InvestmentSummary
+            investment={investment.data}
+            currency={data?.[0]?.currency}
+          />
         </div>
       )}
 

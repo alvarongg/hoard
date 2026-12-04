@@ -1,26 +1,29 @@
 import { useTranslation } from "react-i18next";
 import type { ItemInvestment } from "../../types/transaction";
+import { Money } from "../ui/Money";
 
 interface InvestmentSummaryProps {
   investment: ItemInvestment;
+  /** ISO currency of the item amounts (defaults to USD). */
+  currency?: string;
 }
 
 /** InvestmentSummary - shows invested / ROI, with null ROI rendered as text. */
-export function InvestmentSummary({ investment }: InvestmentSummaryProps) {
+export function InvestmentSummary({ investment, currency = "USD" }: InvestmentSummaryProps) {
   const { t } = useTranslation();
 
-  const rows: Array<{ label: string; value: string }> = [
+  const rows: Array<{ label: string; value: React.ReactNode }> = [
     {
       label: t("transactions.investment.realInvested"),
-      value: investment.realInvested,
+      value: <Money amount={investment.realInvested} currency={currency} />,
     },
     {
       label: t("transactions.investment.totalOutflow"),
-      value: investment.totalOutflow,
+      value: <Money amount={investment.totalOutflow} currency={currency} />,
     },
     {
       label: t("transactions.investment.totalInflow"),
-      value: investment.totalInflow,
+      value: <Money amount={investment.totalInflow} currency={currency} />,
     },
     {
       label: t("transactions.investment.roi"),
