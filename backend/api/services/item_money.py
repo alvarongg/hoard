@@ -77,7 +77,9 @@ def summarize(rows: list[ItemMoney], currency: str) -> MoneyTotals:
         if invested is not None and invested > ZERO and row.value is not None:
             basis_cost += invested
             basis_value += row.value
-    totals.gain = basis_value - basis_cost
+    totals.invested = totals.invested.quantize(CENT)
+    totals.value = totals.value.quantize(CENT)
+    totals.gain = (basis_value - basis_cost).quantize(CENT)
     roi = roi_percentage(basis_cost, basis_value) if basis_cost > ZERO else None
     totals.roi_percentage = None if roi is None else roi.quantize(CENT)
     return totals

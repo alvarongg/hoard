@@ -124,7 +124,7 @@ class StatsService:
             TimelineEntry(
                 period=k,
                 item_count=int(v["item_count"]),
-                invested=Decimal(str(v["invested"])),
+                invested=Decimal(str(v["invested"])).quantize(Decimal("0.01")),
                 currency=money.currency,
             )
             for k, v in sorted(buckets.items())

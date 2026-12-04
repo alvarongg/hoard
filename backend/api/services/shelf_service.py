@@ -48,7 +48,7 @@ def location_expr(paths: dict[str, str]):
     legacy = func.coalesce(func.nullif(CollectionItem.storage_location, ""), UNASSIGNED)
     if not paths:
         return legacy
-    by_tree = case(paths, value=CollectionItem.location_id, else_=None)
+    by_tree = case(*[(CollectionItem.location_id == k, v) for k, v in paths.items()], else_=None)
     return func.coalesce(by_tree, legacy)
 
 
