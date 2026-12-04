@@ -48,8 +48,24 @@ describe("RegionalVariantsSection", () => {
     const link = await screen.findByRole("link", { name: "JP · Ja" });
     expect(link).toHaveAttribute("href", "/catalogs/c1/items/b");
     expect(screen.getByRole("link", { name: "NA" })).toHaveAttribute("aria-current", "page");
-    expect(screen.getByRole("columnheader", { name: "catalogUx.regional.fields.language" }))
-      .toBeInTheDocument();
+    // Region/language already live in the variant label: no repeated columns.
+    expect(screen.queryByRole("columnheader", { name: "catalogUx.regional.fields.language" }))
+      .not.toBeInTheDocument();
+  });
+
+  it("shows identical variants once with a counter and tells same-region ones apart", async () => {
+    vi.mocked(catalogSearchApi.regionalVariants).mockResolvedValue({
+      variants: [
+        { ...variant("a", "PAL", null, true), releaseDate: "2000-05-01", sku: "S1" },
+        { ...variant("b", "PAL", null), releaseDate: "2001-05-01", sku: "S2" },
+        { ...variant("c", "PAL", null), releaseDate: "2001-05-01", sku: "S2" },
+      ],
+      differingFields: ["release_date", "sku"],
+    });
+    renderSection();
+    expect(await screen.findByRole("link", { name: /PAL · 2000 · S1/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /PAL · 2001 · S2 ×2/ })).toBeInTheDocument();
+    expect(screen.getAllByRole("link")).toHaveLength(2);
   });
 
   it("renders nothing for a single variant", async () => {
@@ -64,7 +80,7 @@ describe("RegionalVariantsSection", () => {
   it("has no accessibility violations", async () => {
     vi.mocked(catalogSearchApi.regionalVariants).mockResolvedValue({
       variants: [variant("a", "NA", null, true), variant("b", "JP", "Ja")],
-      differingFields: ["region"],
+      differingFields: ["release_date"],
     });
     const { container } = renderSection();
     await screen.findByRole("table");

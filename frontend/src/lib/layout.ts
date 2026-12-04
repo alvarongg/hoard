@@ -26,7 +26,7 @@ export const HORIZONTAL_CARD_GRID =
 
 /** Surface of a horizontal card (own and wishlist share size and padding). */
 export const HORIZONTAL_CARD =
-  "relative flex h-full min-h-[13rem] min-w-0 gap-3 rounded-lg border p-3";
+  "relative flex h-full min-h-[10rem] min-w-0 gap-3 rounded-lg border p-3";
 export const HORIZONTAL_CARD_OWNED = `${HORIZONTAL_CARD} border-border bg-surface`;
 export const HORIZONTAL_CARD_WISHLIST = `${HORIZONTAL_CARD} border-border-strong bg-surface-strong text-content`;
 
