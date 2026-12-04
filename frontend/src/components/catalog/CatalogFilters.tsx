@@ -1,3 +1,4 @@
+import { formatNumber } from "../../lib/format";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
@@ -57,8 +58,8 @@ function FacetGroup({ name, legend, values, selected, format, onToggle }: GroupP
               />
               <label htmlFor={id} className="flex min-w-0 flex-1 justify-between gap-2">
                 <span className="truncate">{format ? format(v.value) : v.value}</span>
-                <span className="text-content-muted" aria-label={`${v.count}`}>
-                  {v.count}
+                <span className="text-content-muted" aria-label={formatNumber(v.count)}>
+                  {formatNumber(v.count)}
                 </span>
               </label>
             </li>

@@ -761,7 +761,7 @@
     "timeline": "Línea de tiempo",
     "empty": "Sin datos para mostrar",
     "retry": "Reintentar",
-    "itemsWithoutRate": "{{count}} ítems sin tasa de cambio: no se incluyen en los totales"
+    "itemsWithoutRate": "{{count, number}} ítems sin tasa de cambio: no se incluyen en los totales"
   },
   "charts": {
     "valuationOverTime": "Valor en el tiempo",

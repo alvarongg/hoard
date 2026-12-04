@@ -1,3 +1,4 @@
+import { formatNumber } from "../../lib/format";
 import { formatDate } from "../../lib/format";
 import { MobileFiltersPanel } from "../ui/MobileFiltersPanel";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
@@ -224,7 +225,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
                       }
                     />
                     <span className="min-w-0 flex-1 truncate">{k.tag}</span>
-                    <span className="text-xs text-content-muted">{k.count}</span>
+                    <span className="text-xs text-content-muted">{formatNumber(k.count)}</span>
                   </label>
                 </li>
               ))}
@@ -246,7 +247,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
                         onChange={() => toggleFacet(name, f.value)}
                       />
                       <span className="min-w-0 flex-1 truncate">{facetLabel(name, f)}</span>
-                      <span className="text-xs text-content-muted">{f.count}</span>
+                      <span className="text-xs text-content-muted">{formatNumber(f.count)}</span>
                     </label>
                   </li>
                 ))}

@@ -761,7 +761,7 @@
     "timeline": "Chronologie",
     "empty": "Aucune donnée à afficher",
     "retry": "Réessayer",
-    "itemsWithoutRate": "{{count}} articles sans taux de change : exclus des totaux"
+    "itemsWithoutRate": "{{count, number}} articles sans taux de change : exclus des totaux"
   },
   "charts": {
     "valuationOverTime": "Valeur dans le temps",

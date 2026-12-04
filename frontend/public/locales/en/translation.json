@@ -761,7 +761,7 @@
     "timeline": "Timeline",
     "empty": "No data to show",
     "retry": "Retry",
-    "itemsWithoutRate": "{{count}} items left out of the totals: no exchange rate for their currency"
+    "itemsWithoutRate": "{{count, number}} items left out of the totals: no exchange rate for their currency"
   },
   "charts": {
     "valuationOverTime": "Value over time",

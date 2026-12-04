@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Badge } from "../ui/shadcn/badge";
 import { VerdictBadge } from "../priceWatch/VerdictBadge";
@@ -386,7 +387,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
       case "warranty_expiring":
         return t("dashboard.alerts.warranty", {
           title: a.title,
-          date: a.expiresOn,
+          date: formatDate(a.expiresOn, i18n.language),
           count: a.daysLeft ?? 0,
         });
       case "back_in_stock":

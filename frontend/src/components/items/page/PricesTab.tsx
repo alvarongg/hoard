@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../../lib/format";
 import type { CollectionItem } from "../../../types/item";
 import { GlobalPriceCard } from "../../priceHistory/GlobalPriceCard";
 import { PriceChartingUrlEditor } from "../../priceHistory/PriceChartingUrlEditor";
@@ -12,7 +13,7 @@ interface PricesTabProps {
 
 /** Purchase, market value (PriceCharting) and transactions / ROI of the copy. */
 export function PricesTab({ item }: PricesTabProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
     <div className="grid grid-cols-1 items-start gap-4 xl:grid-cols-2">
       <ItemColumn>
@@ -22,7 +23,7 @@ export function PricesTab({ item }: PricesTabProps) {
           ) : (
             <p className="text-sm">
               {t("itemTabs.paid")}: <Money amount={item.purchasePrice} currency={item.purchaseCurrency} />
-              {item.purchaseDate ? ` · ${item.purchaseDate}` : ""}
+              {item.purchaseDate ? ` · ${formatDate(item.purchaseDate, i18n.language)}` : ""}
             </p>
           )}
         </ItemPanel>

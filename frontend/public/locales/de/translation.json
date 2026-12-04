@@ -761,7 +761,7 @@
     "timeline": "Zeitleiste",
     "empty": "Keine Daten vorhanden",
     "retry": "Erneut versuchen",
-    "itemsWithoutRate": "{{count}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
+    "itemsWithoutRate": "{{count, number}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
   },
   "charts": {
     "valuationOverTime": "Wert im Zeitverlauf",

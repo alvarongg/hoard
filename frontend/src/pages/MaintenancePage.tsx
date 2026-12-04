@@ -2,6 +2,7 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../lib/format";
 import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
 import { MaterialsList } from "../components/maintenance/MaterialsList";
@@ -20,7 +21,7 @@ const VIEWS: View[] = ["list", "calendar"];
 
 /** Planner of scheduled maintenance: list view and month calendar. */
 export function MaintenancePage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const now = new Date();
   const [view, setView] = useState<View>("list");
   const [state, setState] = useState<MaintenanceState>("pending");
@@ -112,7 +113,7 @@ export function MaintenancePage() {
                 {entry.itemTitle}
               </Link>
               <span>{entry.maintenanceType}</span>
-              <span>{entry.dueDate}</span>
+              <span>{formatDate(entry.dueDate, i18n.language)}</span>
               {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { formatDateTime } from "../../lib/format";
 import { Select } from "../ui/Select";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
@@ -20,7 +21,7 @@ export function BackupConfigForm({
   onSubmit,
   isLoading,
 }: BackupConfigFormProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [frequency, setFrequency] = useState<BackupFrequency>(
     config.frequency,
   );
@@ -57,7 +58,7 @@ export function BackupConfigForm({
         />
         {config.nextRunAt && (
           <p className="text-sm text-content-muted">
-            {t("backups.nextRun")}: {config.nextRunAt}
+            {t("backups.nextRun")}: {formatDateTime(config.nextRunAt, i18n.language)}
           </p>
         )}
         {config.lastRunStatus === "failed" && (

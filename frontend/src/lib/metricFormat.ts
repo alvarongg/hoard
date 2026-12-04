@@ -1,3 +1,4 @@
+import { formatNumber } from "./format";
 import { formatPercent } from "./formatPercent";
 
 export interface AnimatedMetricSpec {
@@ -7,7 +8,7 @@ export interface AnimatedMetricSpec {
 }
 
 export function formatInteger(n: number): string {
-  return String(Math.round(n));
+  return formatNumber(Math.round(n));
 }
 
 function decimalsOf(raw: string): number {

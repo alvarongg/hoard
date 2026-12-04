@@ -2,6 +2,7 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../lib/format";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
@@ -12,19 +13,19 @@ import type { LoanEntry, LoanFilter } from "../types/loan";
 const FILTERS: LoanFilter[] = ["active", "overdue", "returned"];
 
 function StatusBadge({ loan }: { loan: LoanEntry }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   if (loan.isOverdue) {
     return <Badge tone="danger" icon="⚠" label={t("loans.overdueDays", { count: loan.daysOverdue })} />;
   }
   if (loan.status === "returned") {
-    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ?? "" })} />;
+    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ? formatDate(loan.returnedAt, i18n.language) : "" })} />;
   }
   return <Badge tone="neutral" label={t("loans.onLoan")} />;
 }
 
 /** Everything lent out right now, overdue loans highlighted, plus returned history. */
 export function LoansPage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [filter, setFilter] = useState<LoanFilter>("active");
   const { data: loans = [], isLoading, isError, markReturned } = useLoans(filter);
 
@@ -78,8 +79,8 @@ export function LoansPage() {
                     )}
                   </td>
                   <td className="p-2">{loan.borrowerName}</td>
-                  <td className="p-2">{loan.loanedAt}</td>
-                  <td className="p-2">{loan.expectedReturn ?? "—"}</td>
+                  <td className="p-2">{formatDate(loan.loanedAt, i18n.language)}</td>
+                  <td className="p-2">{loan.expectedReturn ? formatDate(loan.expectedReturn, i18n.language) : "—"}</td>
                   <td className="p-2">
                     <StatusBadge loan={loan} />
                   </td>

@@ -1,6 +1,7 @@
 import { useId, useState, type FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { Button } from "../../components/ui/shadcn/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../components/ui/shadcn/card";
 import { fxApi } from "../../services/fxApi";
@@ -22,7 +23,7 @@ interface Props {
 
 /** Manual exchange rates for any currency pair, base currency and online-provider switch. */
 export function FxManualCard({ isAdmin }: Props) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const uid = useId();
   const qc = useQueryClient();
   const latest = useQuery({ queryKey: ["fx", "latest"], queryFn: fxApi.latest });
@@ -119,7 +120,7 @@ export function FxManualCard({ isAdmin }: Props) {
               <tbody>
                 {manual.data.map((r) => (
                   <tr key={r.id} className="border-b border-border/50">
-                    <td className="py-1 pr-3">{r.rateDate}</td>
+                    <td className="py-1 pr-3">{formatDate(r.rateDate, i18n.language)}</td>
                     <td className="py-1 pr-3">{`1 ${r.base} = ${Number(r.rate)} ${r.quote}`}</td>
                     <td className="py-1 pr-3">{Number(r.rate)}</td>
                     <td className="py-1 pr-3">{r.source ?? "—"}</td>

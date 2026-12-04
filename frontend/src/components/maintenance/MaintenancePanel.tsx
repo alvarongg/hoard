@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { useMaintenance } from "../../hooks/useCollectorWorkflow";
 import { useCompleteMaintenance } from "../../hooks/useMaintenancePlanner";
 import { toIsoDate } from "../../lib/dates";
@@ -19,7 +20,7 @@ interface MaintenancePanelProps {
 
 /** Schedule (optionally recurring) maintenance for an owned copy and see its history. */
 export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { data: schedules = [], create } = useMaintenance(collectionItemId);
   const complete = useCompleteMaintenance();
   const [type, setType] = useState("");
@@ -82,7 +83,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
 {pending.map((s, index) => (
             <RowItem key={s.id} index={index} count={pending.length} className="flex flex-wrap items-center gap-3 text-sm">
               <span className="font-medium">{s.maintenanceType}</span>
-              <span>{s.dueDate}</span>
+              <span>{formatDate(s.dueDate, i18n.language)}</span>
               {s.intervalDays ? <span>{t("maintenance.everyDays", { count: s.intervalDays })}</span> : null}
               {s.dueDate < today && <Badge tone="danger" label={t("maintenance.overdue")} icon="⚠" />}
               <MaterialsList materials={s.materials} />

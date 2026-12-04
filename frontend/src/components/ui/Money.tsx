@@ -1,4 +1,5 @@
 import { useFx } from "../../hooks/useFx";
+import { formatDate } from "../../lib/format";
 import { formatCurrency } from "../../lib/money";
 
 interface MoneyProps {
@@ -33,7 +34,7 @@ export function Money({ amount, currency, date, className }: MoneyProps) {
   }
   const title =
     conv.rate !== null
-      ? `${settings.rateType} (${settings.side}) ${conv.rate.toLocaleString()} · ${date ?? "hoy"}`
+      ? `${settings.rateType} (${settings.side}) ${conv.rate.toLocaleString()} · ${formatDate(date ?? new Date())}`
       : undefined;
 
   return (
