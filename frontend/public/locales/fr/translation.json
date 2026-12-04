@@ -78,6 +78,7 @@
     "detail": "Détail de la Collection",
     "create": "Créer une Collection",
     "edit": "Modifier la Collection",
+    "emptyHint": "Créez une collection pour commencer à organiser vos objets.",
     "empty": "Pas encore de collections",
     "name": "Nom",
     "description": "Description",
@@ -157,6 +158,7 @@
     "title": "Catalogues",
     "detail": "Détail du Catalogue",
     "create": "Créer un Catalogue",
+    "emptyHint": "Créez un catalogue ou importez un catalogue officiel pour commencer.",
     "empty": "Pas encore de catalogues",
     "name": "Nom",
     "description": "Description",
@@ -355,6 +357,7 @@
     "viewDetails": "Voir les détails",
     "backToList": "← Retour à la Liste de Souhaits",
     "itemTitle": "Article Souhaité #{{id}}",
+    "emptyHint": "Ajoutez les objets que vous cherchez et notez où vous les voyez.",
     "empty": "Pas encore d'articles dans la liste de souhaits",
     "acquired": "Acquis",
     "inactive": "Inactif",
@@ -705,6 +708,7 @@
     "latest": "Derniers prix",
     "refreshValue": "Actualiser la valeur marchande",
     "noCompatiblePrice": "Aucun prix compatible pour mettre à jour la valeur",
+    "emptyHint": "Les prix que vous enregistrez pour cet objet apparaîtront ici.",
     "empty": "Aucun historique de prix",
     "incompleteShort": "incomplet",
     "deleteEntry": "Supprimer le prix du {{date}}"
@@ -884,6 +888,7 @@
     "lowCount": "Stock bas",
     "outCount": "Rupture",
     "lowListTitle": "Bientôt épuisé",
+    "emptyHint": "Ajoutez un consommable ou un outil pour suivre le stock et les péremptions.",
     "empty": "Aucun consommable ici.",
     "listLabel": "Consommables",
     "errors": {
@@ -1282,6 +1287,7 @@
   "priceWatch": {
     "title": "Suivi des prix",
     "description": "Pages que l'extension vérifie périodiquement pour cet article.",
+    "emptyHint": "Ajoutez une surveillance de prix depuis un objet de la liste de souhaits ou l’onglet Prix d’un objet.",
     "empty": "Aucune page suivie pour l'instant.",
     "setupExtension": "Configurer l'extension",
     "inStock": "En stock",
@@ -2215,6 +2221,7 @@
       "overdue": "En retard",
       "returned": "Rendus"
     },
+    "emptyHint": "Prêtez un objet depuis son onglet Prêt pour savoir qui l’a et quand il revient.",
     "empty": "Aucun prêt ici.",
     "item": "Objet",
     "borrower": "Prêté à",
@@ -2249,6 +2256,7 @@
       "overdue": "En retard",
       "done": "Faits"
     },
+    "emptyHint": "Planifiez une tâche depuis l’onglet Entretien d’un objet et elle apparaîtra ici.",
     "empty": "Aucun entretien ici.",
     "type": "Type (ex. pile)",
     "dueDate": "Date limite",

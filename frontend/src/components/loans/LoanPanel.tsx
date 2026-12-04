@@ -13,7 +13,7 @@ interface LoanPanelProps {
 
 /** Lend an owned copy, mark it returned and see who had it before. */
 export function LoanPanel({ collectionItemId }: LoanPanelProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const { data: loans = [], lend, markReturned } = useItemLoans(collectionItemId);
   const [borrower, setBorrower] = useState("");
   const [contact, setContact] = useState("");
@@ -89,7 +89,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
           <RowList count={loans.length}>
 {loans.map((loan, index) => (
             <RowItem key={loan.id} index={index} count={loans.length}>
-              {loan.borrowerName} · {formatDate(loan.loanedAt, i18n.language)} → {loan.returnedAt ? formatDate(loan.returnedAt, i18n.language) : t("loans.stillOut")}
+              {loan.borrowerName} · {formatDate(loan.loanedAt)} → {loan.returnedAt ? formatDate(loan.returnedAt) : t("loans.stillOut")}
             </RowItem>
           ))}
 </RowList>

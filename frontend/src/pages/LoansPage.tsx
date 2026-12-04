@@ -13,19 +13,19 @@ import type { LoanEntry, LoanFilter } from "../types/loan";
 const FILTERS: LoanFilter[] = ["active", "overdue", "returned"];
 
 function StatusBadge({ loan }: { loan: LoanEntry }) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   if (loan.isOverdue) {
     return <Badge tone="danger" icon="⚠" label={t("loans.overdueDays", { count: loan.daysOverdue })} />;
   }
   if (loan.status === "returned") {
-    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ? formatDate(loan.returnedAt, i18n.language) : "" })} />;
+    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ? formatDate(loan.returnedAt) : "" })} />;
   }
   return <Badge tone="neutral" label={t("loans.onLoan")} />;
 }
 
 /** Everything lent out right now, overdue loans highlighted, plus returned history. */
 export function LoansPage() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [filter, setFilter] = useState<LoanFilter>("active");
   const { data: loans = [], isLoading, isError, markReturned } = useLoans(filter);
 
@@ -47,7 +47,7 @@ export function LoansPage() {
       </div>
       {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
-      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} />}
+      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} description={t("loans.emptyHint")} />}
       {loans.length > 0 && (
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
@@ -79,8 +79,8 @@ export function LoansPage() {
                     )}
                   </td>
                   <td className="p-2">{loan.borrowerName}</td>
-                  <td className="p-2">{formatDate(loan.loanedAt, i18n.language)}</td>
-                  <td className="p-2">{loan.expectedReturn ? formatDate(loan.expectedReturn, i18n.language) : "—"}</td>
+                  <td className="p-2">{formatDate(loan.loanedAt)}</td>
+                  <td className="p-2">{loan.expectedReturn ? formatDate(loan.expectedReturn) : "—"}</td>
                   <td className="p-2">
                     <StatusBadge loan={loan} />
                   </td>

@@ -78,6 +78,7 @@
     "detail": "Detalhe da Coleção",
     "create": "Criar Coleção",
     "edit": "Editar Coleção",
+    "emptyHint": "Crie uma coleção para começar a organizar seus itens.",
     "empty": "Ainda não há coleções",
     "name": "Nome",
     "description": "Descrição",
@@ -157,6 +158,7 @@
     "title": "Catálogos",
     "detail": "Detalhe do Catálogo",
     "create": "Criar Catálogo",
+    "emptyHint": "Crie um catálogo ou importe um oficial para começar.",
     "empty": "Ainda não há catálogos",
     "name": "Nome",
     "description": "Descrição",
@@ -355,6 +357,7 @@
     "viewDetails": "Ver detalhes",
     "backToList": "← Voltar à Lista de Desejos",
     "itemTitle": "Item Desejado #{{id}}",
+    "emptyHint": "Adicione os itens que procura e registre onde os encontra.",
     "empty": "Ainda não há itens na lista de desejos",
     "acquired": "Adquirido",
     "inactive": "Inativo",
@@ -705,6 +708,7 @@
     "latest": "Preços mais recentes",
     "refreshValue": "Atualizar valor de mercado",
     "noCompatiblePrice": "Nenhum preço compatível para atualizar o valor",
+    "emptyHint": "Os preços que você registrar para este item aparecerão aqui.",
     "empty": "Sem histórico de preços",
     "incompleteShort": "incompleto",
     "deleteEntry": "Excluir preço de {{date}}"
@@ -884,6 +888,7 @@
     "lowCount": "Estoque baixo",
     "outCount": "Sem estoque",
     "lowListTitle": "Acabando",
+    "emptyHint": "Adicione um consumível ou ferramenta para controlar estoque e validade.",
     "empty": "Nenhum consumível aqui.",
     "listLabel": "Consumíveis",
     "errors": {
@@ -1282,6 +1287,7 @@
   "priceWatch": {
     "title": "Vigilância de preço",
     "description": "Páginas que a extensão verifica periodicamente para este item.",
+    "emptyHint": "Adicione um monitor de preço a partir de um item da wishlist ou da aba Preços de um item.",
     "empty": "Ainda não há páginas vigiadas.",
     "setupExtension": "Configurar a extensão",
     "inStock": "Em estoque",
@@ -2215,6 +2221,7 @@
       "overdue": "Atrasados",
       "returned": "Devolvidos"
     },
+    "emptyHint": "Empreste um item na aba Empréstimo para saber quem está com ele e quando volta.",
     "empty": "Nenhum empréstimo aqui.",
     "item": "Item",
     "borrower": "Emprestado a",
@@ -2249,6 +2256,7 @@
       "overdue": "Atrasadas",
       "done": "Feitas"
     },
+    "emptyHint": "Agende uma tarefa na aba Manutenção de um item e ela aparecerá aqui.",
     "empty": "Nenhuma manutenção aqui.",
     "type": "Tipo (ex.: bateria)",
     "dueDate": "Data limite",

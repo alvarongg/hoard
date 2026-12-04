@@ -37,7 +37,7 @@ interface GlobalPriceCardProps {
  * PriceCharting: the browser extension reads it from the user's own browser.
  */
 export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const { data, isLoading, isError } = useGlobalPrice(catalogItemId);
 
   const series = useMemo<ChartSeries[]>(() => {
@@ -112,7 +112,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
             {data.state === "verifying" && t("globalPrice.states.verifying")}
             {data.state === "error" &&
               t("globalPrice.states.error", { reason: data.error ?? t("globalPrice.unknownError") })}
-            {data.state === "ok" && t("globalPrice.states.ok", { date: day ? formatDate(day, i18n.language) : "" })}
+            {data.state === "ok" && t("globalPrice.states.ok", { date: day ? formatDate(day) : "" })}
           </p>
         )}
 

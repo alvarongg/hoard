@@ -21,7 +21,7 @@ export function BackupConfigForm({
   onSubmit,
   isLoading,
 }: BackupConfigFormProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [frequency, setFrequency] = useState<BackupFrequency>(
     config.frequency,
   );
@@ -58,7 +58,7 @@ export function BackupConfigForm({
         />
         {config.nextRunAt && (
           <p className="text-sm text-content-muted">
-            {t("backups.nextRun")}: {formatDateTime(config.nextRunAt, i18n.language)}
+            {t("backups.nextRun")}: {formatDateTime(config.nextRunAt)}
           </p>
         )}
         {config.lastRunStatus === "failed" && (

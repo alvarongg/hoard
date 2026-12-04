@@ -34,7 +34,7 @@ export function CollectionList({
   }
 
   if (collections.length === 0) {
-    return <EmptyState title={t("collections.empty")} />;
+    return <EmptyState title={t("collections.empty")} description={t("collections.emptyHint")} />;
   }
 
   return (

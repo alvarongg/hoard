@@ -387,7 +387,7 @@ export function AlertsWidget({ data, full }: WidgetProps & { data: { items: Dash
       case "warranty_expiring":
         return t("dashboard.alerts.warranty", {
           title: a.title,
-          date: formatDate(a.expiresOn, i18n.language),
+          date: formatDate(a.expiresOn),
           count: a.daysLeft ?? 0,
         });
       case "back_in_stock":

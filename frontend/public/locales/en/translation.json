@@ -78,6 +78,7 @@
     "detail": "Collection Detail",
     "create": "Create Collection",
     "edit": "Edit Collection",
+    "emptyHint": "Create a collection to start organizing your items.",
     "empty": "No collections yet",
     "name": "Name",
     "description": "Description",
@@ -157,6 +158,7 @@
     "title": "Catalogs",
     "detail": "Catalog Detail",
     "create": "Create Catalog",
+    "emptyHint": "Create a catalog or import an official one to start.",
     "empty": "No catalogs yet",
     "name": "Name",
     "description": "Description",
@@ -355,6 +357,7 @@
     "viewDetails": "View details",
     "backToList": "← Back to Wishlist",
     "itemTitle": "Wishlist Item #{{id}}",
+    "emptyHint": "Add the items you are hunting for and track where you see them.",
     "empty": "No wishlist items yet",
     "acquired": "Acquired",
     "inactive": "Inactive",
@@ -705,6 +708,7 @@
     "latest": "Latest prices",
     "refreshValue": "Refresh market value",
     "noCompatiblePrice": "No compatible price to update the value",
+    "emptyHint": "Prices you record for this item will appear here.",
     "empty": "No price history",
     "incompleteShort": "incomplete",
     "deleteEntry": "Delete price from {{date}}"
@@ -884,6 +888,7 @@
     "lowCount": "Low stock",
     "outCount": "Out of stock",
     "lowListTitle": "Running low",
+    "emptyHint": "Add a consumable or tool to track stock and expiry dates.",
     "empty": "No consumables here.",
     "listLabel": "Consumables",
     "errors": {
@@ -1282,6 +1287,7 @@
   "priceWatch": {
     "title": "Price watch",
     "description": "Pages the extension checks periodically for this item.",
+    "emptyHint": "Add a price watch from a wishlist item or an item's Prices tab.",
     "empty": "No watched pages yet.",
     "setupExtension": "Set up the extension",
     "inStock": "In stock",
@@ -2215,6 +2221,7 @@
       "overdue": "Overdue",
       "returned": "Returned"
     },
+    "emptyHint": "Lend an item from its Loan tab to track who has it and when it is due back.",
     "empty": "No loans here.",
     "item": "Item",
     "borrower": "Lent to",
@@ -2249,6 +2256,7 @@
       "overdue": "Overdue",
       "done": "Done"
     },
+    "emptyHint": "Schedule a task from an item's Maintenance tab and it will show up here.",
     "empty": "No maintenance here.",
     "type": "Type (e.g. battery)",
     "dueDate": "Due date",

@@ -21,7 +21,7 @@ const VIEWS: View[] = ["list", "calendar"];
 
 /** Planner of scheduled maintenance: list view and month calendar. */
 export function MaintenancePage() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const now = new Date();
   const [view, setView] = useState<View>("list");
   const [state, setState] = useState<MaintenanceState>("pending");
@@ -91,7 +91,7 @@ export function MaintenancePage() {
       {view === "calendar" && !isLoading && (
         <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} expiries={expiries.data} />
       )}
-      {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
+      {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} description={t("maintenance.emptyHint")} />}
       {view === "list" && entries.length > 0 && (
         <ul className="flex flex-col divide-y divide-border">
           <RowList count={entries.length}>
@@ -113,7 +113,7 @@ export function MaintenancePage() {
                 {entry.itemTitle}
               </Link>
               <span>{entry.maintenanceType}</span>
-              <span>{formatDate(entry.dueDate, i18n.language)}</span>
+              <span>{formatDate(entry.dueDate)}</span>
               {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
