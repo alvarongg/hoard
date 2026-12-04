@@ -116,7 +116,7 @@ export function ConsumablesTab() {
       )}
       {list.isLoading && <CardGridSkeleton />}
       {list.error && <ErrorMessage message={t("errors.loadFailed")} onRetry={() => list.refetch()} />}
-      {!list.isLoading && !list.error && items.length === 0 && <EmptyState title={t("consumables.empty")} />}
+      {!list.isLoading && !list.error && items.length === 0 && <EmptyState title={t("consumables.empty")} description={t("consumables.emptyHint")} />}
       {items.length > 0 && (
         <ConsumableList
           items={items}

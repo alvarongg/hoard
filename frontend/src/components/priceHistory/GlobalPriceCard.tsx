@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { useGlobalPrice } from "../../hooks/useGlobalPrice";
 import { formatCurrency } from "../../lib/money";
 import { GLOBAL_PRICE_KEYS, type GlobalPriceKey } from "../../types/globalPrice";
@@ -111,7 +112,7 @@ export function GlobalPriceCard({ catalogItemId }: GlobalPriceCardProps) {
             {data.state === "verifying" && t("globalPrice.states.verifying")}
             {data.state === "error" &&
               t("globalPrice.states.error", { reason: data.error ?? t("globalPrice.unknownError") })}
-            {data.state === "ok" && t("globalPrice.states.ok", { date: day ?? "" })}
+            {data.state === "ok" && t("globalPrice.states.ok", { date: day ? formatDate(day) : "" })}
           </p>
         )}
 

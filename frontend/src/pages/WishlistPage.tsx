@@ -1,3 +1,4 @@
+import { EmptyState } from "../components/ui/EmptyState";
 import { useCanWrite } from "../hooks/useCanWrite";
 import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -249,9 +250,7 @@ export function WishlistPage() {
       {error && <ErrorMessage message={error.message} />}
 
       {allItems && items.length === 0 && (
-        <p className="rounded-lg border border-border bg-surface p-6 text-center text-content-muted">
-          {t("wishlist.empty")}
-        </p>
+        <EmptyState title={t("wishlist.empty")} description={t("wishlist.emptyHint")} />
       )}
 
       {items.length > 0 && viewMode === "list" && (

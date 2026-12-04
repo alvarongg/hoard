@@ -78,6 +78,7 @@
     "detail": "Sammlungsdetails",
     "create": "Sammlung erstellen",
     "edit": "Sammlung bearbeiten",
+    "emptyHint": "Lege eine Sammlung an, um deine Objekte zu ordnen.",
     "empty": "Noch keine Sammlungen",
     "name": "Name",
     "description": "Beschreibung",
@@ -157,6 +158,7 @@
     "title": "Kataloge",
     "detail": "Katalogdetails",
     "create": "Katalog erstellen",
+    "emptyHint": "Lege einen Katalog an oder importiere einen offiziellen, um zu starten.",
     "empty": "Noch keine Kataloge",
     "name": "Name",
     "description": "Beschreibung",
@@ -294,6 +296,7 @@
     "noResultsHint": "Keine Ergebnisse. Versuchen Sie andere Begriffe oder setzen Sie die Filter zurück.",
     "clearFilters": "Filter zurücksetzen",
     "filtersToggle": "Filter ({{count}})",
+    "moreActions": "Weitere Aktionen",
     "tabsScrollHint": "Scrollen für weitere Tabs"
   },
   "suppliers": {
@@ -354,6 +357,7 @@
     "viewDetails": "Details anzeigen",
     "backToList": "← Zurück zur Wunschliste",
     "itemTitle": "Gewünschter Artikel #{{id}}",
+    "emptyHint": "Füge die gesuchten Objekte hinzu und halte fest, wo du sie siehst.",
     "empty": "Noch keine Artikel in der Wunschliste",
     "acquired": "Erworben",
     "inactive": "Inaktiv",
@@ -704,6 +708,7 @@
     "latest": "Neueste Preise",
     "refreshValue": "Marktwert aktualisieren",
     "noCompatiblePrice": "Kein kompatibler Preis zum Aktualisieren des Werts",
+    "emptyHint": "Preise, die du für dieses Objekt erfasst, erscheinen hier.",
     "empty": "Kein Preisverlauf",
     "incompleteShort": "unvollständig",
     "deleteEntry": "Preis vom {{date}} löschen"
@@ -760,7 +765,7 @@
     "timeline": "Zeitleiste",
     "empty": "Keine Daten vorhanden",
     "retry": "Erneut versuchen",
-    "itemsWithoutRate": "{{count}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
+    "itemsWithoutRate": "{{count, number}} Artikel ohne Wechselkurs: nicht in den Summen enthalten"
   },
   "charts": {
     "valuationOverTime": "Wert im Zeitverlauf",
@@ -883,6 +888,7 @@
     "lowCount": "Bestand niedrig",
     "outCount": "Nicht vorrätig",
     "lowListTitle": "Wird knapp",
+    "emptyHint": "Füge ein Verbrauchsmaterial oder Werkzeug hinzu, um Bestand und Ablaufdaten zu verfolgen.",
     "empty": "Kein Verbrauchsmaterial vorhanden.",
     "listLabel": "Verbrauchsmaterial",
     "errors": {
@@ -1281,6 +1287,7 @@
   "priceWatch": {
     "title": "Preisüberwachung",
     "description": "Seiten, die die Erweiterung regelmäßig für diesen Artikel prüft.",
+    "emptyHint": "Füge eine Preisüberwachung über einen Wunschlisten-Eintrag oder den Tab Preise eines Objekts hinzu.",
     "empty": "Noch keine überwachten Seiten.",
     "setupExtension": "Erweiterung einrichten",
     "inStock": "Auf Lager",
@@ -2214,6 +2221,7 @@
       "overdue": "Überfällig",
       "returned": "Zurückgegeben"
     },
+    "emptyHint": "Verleihe ein Objekt im Tab Verleih, um zu sehen, wer es hat und wann es zurückkommt.",
     "empty": "Hier gibt es keinen Verleih.",
     "item": "Objekt",
     "borrower": "Verliehen an",
@@ -2248,6 +2256,7 @@
       "overdue": "Überfällig",
       "done": "Erledigt"
     },
+    "emptyHint": "Plane eine Aufgabe im Tab Wartung eines Objekts, dann erscheint sie hier.",
     "empty": "Hier gibt es keine Wartung.",
     "type": "Art (z. B. Batterie)",
     "dueDate": "Fälligkeitsdatum",
@@ -2417,6 +2426,8 @@
     "unassignedHint": "Objekte ohne Standort. Auswählen und an einen Standort verschieben.",
     "filterItems": "Nach Titel filtern",
     "noUnassigned": "Alle Objekte haben einen Standort",
+    "treeTitle": "Standortbaum",
+    "viewUnassigned": "Objekte ohne Standort anzeigen",
     "addRoot": "Neuer Standort",
     "emptyTree": "Noch keine Standorte. Lege den ersten an (z. B. dein Haus).",
     "pickOne": "Wähle einen Standort",

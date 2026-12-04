@@ -6,6 +6,7 @@ import { useCollection } from "../hooks/useCollection";
 import { useCollectionItems } from "../hooks/useCollectionItems";
 import { CollectionCatalogsSection } from "../components/collector/CollectionCatalogsSection";
 import { MyItemsSearch } from "../components/search/MyItemsSearch";
+import { MoreActionsMenu } from "../components/ui/MoreActionsMenu";
 import { WishlistInCollection } from "../components/collections/WishlistInCollection";
 import { ManageSubCategoriesButton } from "../components/collections/ManageSubCategoriesButton";
 import { ItemTransactionsSection } from "../components/transactions/ItemTransactionsSection";
@@ -72,6 +73,7 @@ export function CollectionDetailPage() {
           )}
         </div>
         <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+        <MoreActionsMenu>
         <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
           <Link to={`/collections/${id}/gaps`} className="inline-flex min-h-11 items-center text-sm text-accent-fg underline sm:min-h-0">
             {t("gaps.title")}
@@ -81,6 +83,7 @@ export function CollectionDetailPage() {
           </Link>
         </nav>
         <ManageSubCategoriesButton collection={collection.data} />
+        </MoreActionsMenu>
         <Button requiresWrite
           onClick={() => setShowAddItemModal(true)}
           aria-label={t("items.add")}
@@ -90,15 +93,15 @@ export function CollectionDetailPage() {
         </div>
       </div>
 
-      <section aria-label={t("collector.collectionCatalogs.title")} className="mt-6">
+      <section aria-label={t("collector.collectionCatalogs.title")} className="mt-6 max-sm:mt-3">
         <MobileFiltersPanel count={0} label={t("collector.collectionCatalogs.title")}>
           <CollectionCatalogsSection collectionId={id!} />
         </MobileFiltersPanel>
       </section>
 
-      <div className="mt-6">
-        <h2 className="text-lg font-semibold text-content">{t("collections.items")}</h2>
-        <div className="mt-3">
+      <div className="mt-6 max-sm:mt-3">
+        <h2 className="text-lg font-semibold text-content max-sm:sr-only">{t("collections.items")}</h2>
+        <div className="mt-3 max-sm:mt-0">
           <MyItemsSearch
             collectionId={id}
             renderExtra={(q) => <WishlistInCollection collectionId={id!} query={q} />}

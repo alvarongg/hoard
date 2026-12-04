@@ -72,8 +72,11 @@ describe("chart motion", () => {
         <TrendValue value={0} format={(n) => `${n}%`} />
       </MotionProvider>,
     );
-    // Flat values use an ASCII dash: the old "▬" glyph rendered as a white block.
-    expect(await screen.findByText("-")).toBeInTheDocument();
+    // Flat values render no glyph (a lone dash read as a negative zero).
+    expect(await screen.findByText("0%")).toBeInTheDocument();
+    expect(screen.queryByText("-")).not.toBeInTheDocument();
+    expect(screen.queryByText("▲")).not.toBeInTheDocument();
+    expect(screen.queryByText("▼")).not.toBeInTheDocument();
   });
 
   it("keeps the final text for assistive technology while the counter runs", async () => {

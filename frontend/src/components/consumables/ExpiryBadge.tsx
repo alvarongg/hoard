@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { Badge } from "../ui/Badge";
 import type { Consumable } from "../../types/consumable";
 
@@ -8,12 +9,12 @@ export function ExpiryBadge({ consumable }: { consumable: Pick<Consumable, "expi
   const { expiryStatus, expiresOn, daysToExpiry } = consumable;
   if (expiryStatus === "none" || !expiresOn) return null;
   if (expiryStatus === "expired") {
-    return <Badge tone="danger" icon="⌛" label={t("consumables.expiry.expired", { date: expiresOn })} pop />;
+    return <Badge tone="danger" icon="⌛" label={t("consumables.expiry.expired", { date: formatDate(expiresOn) })} pop />;
   }
   if (expiryStatus === "soon") {
-    return <Badge tone="warning" icon="⏳" label={t("consumables.expiry.soon", { date: expiresOn, days: daysToExpiry ?? 0 })} pop />;
+    return <Badge tone="warning" icon="⏳" label={t("consumables.expiry.soon", { date: formatDate(expiresOn), days: daysToExpiry ?? 0 })} pop />;
   }
-  return <Badge tone="neutral" icon="📅" label={t("consumables.expiry.ok", { date: expiresOn })} />;
+  return <Badge tone="neutral" icon="📅" label={t("consumables.expiry.ok", { date: formatDate(expiresOn) })} />;
 }
 
 /** "Reusable: not deducted" chip for tools. */

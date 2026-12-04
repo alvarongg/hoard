@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { RowItem, RowList } from "../motion";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../lib/format";
 import { useItemLoans } from "../../hooks/useLoans";
 import { Badge } from "../ui/Badge";
 import { Button } from "../ui/Button";
@@ -88,7 +89,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
           <RowList count={loans.length}>
 {loans.map((loan, index) => (
             <RowItem key={loan.id} index={index} count={loans.length}>
-              {loan.borrowerName} · {loan.loanedAt} → {loan.returnedAt ?? t("loans.stillOut")}
+              {loan.borrowerName} · {formatDate(loan.loanedAt)} → {loan.returnedAt ? formatDate(loan.returnedAt) : t("loans.stillOut")}
             </RowItem>
           ))}
 </RowList>

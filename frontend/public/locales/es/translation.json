@@ -78,6 +78,7 @@
     "detail": "Detalle de Colección",
     "create": "Crear Colección",
     "edit": "Editar Colección",
+    "emptyHint": "Creá una colección para empezar a organizar tus ítems.",
     "empty": "Aún no hay colecciones",
     "name": "Nombre",
     "description": "Descripción",
@@ -157,6 +158,7 @@
     "title": "Catálogos",
     "detail": "Detalle de Catálogo",
     "create": "Crear Catálogo",
+    "emptyHint": "Creá un catálogo o importá uno oficial para empezar.",
     "empty": "Aún no hay catálogos",
     "name": "Nombre",
     "description": "Descripción",
@@ -294,6 +296,7 @@
     "noResultsHint": "Sin resultados. Prueba otros términos o limpia los filtros.",
     "clearFilters": "Limpiar filtros",
     "filtersToggle": "Filtros ({{count}})",
+    "moreActions": "Más acciones",
     "tabsScrollHint": "Desliza para ver más pestañas"
   },
   "suppliers": {
@@ -354,6 +357,7 @@
     "viewDetails": "Ver detalles",
     "backToList": "← Volver a la lista de deseos",
     "itemTitle": "Artículo deseado #{{id}}",
+    "emptyHint": "Agregá los ítems que buscás y registrá dónde los ves.",
     "empty": "Aún no hay artículos en la lista de deseos",
     "acquired": "Adquirido",
     "inactive": "Inactivo",
@@ -704,6 +708,7 @@
     "latest": "Precios más recientes",
     "refreshValue": "Actualizar valor de mercado",
     "noCompatiblePrice": "No hay precio compatible para actualizar el valor",
+    "emptyHint": "Los precios que registres para este ítem aparecerán acá.",
     "empty": "Sin historial de precios",
     "incompleteShort": "incompleto",
     "deleteEntry": "Eliminar precio del {{date}}"
@@ -760,7 +765,7 @@
     "timeline": "Línea de tiempo",
     "empty": "Sin datos para mostrar",
     "retry": "Reintentar",
-    "itemsWithoutRate": "{{count}} ítems sin tasa de cambio: no se incluyen en los totales"
+    "itemsWithoutRate": "{{count, number}} ítems sin tasa de cambio: no se incluyen en los totales"
   },
   "charts": {
     "valuationOverTime": "Valor en el tiempo",
@@ -883,6 +888,7 @@
     "lowCount": "Stock bajo",
     "outCount": "Sin stock",
     "lowListTitle": "Por agotarse",
+    "emptyHint": "Agregá un consumible o herramienta para controlar el stock y los vencimientos.",
     "empty": "No hay consumibles.",
     "listLabel": "Consumibles",
     "errors": {
@@ -1281,6 +1287,7 @@
   "priceWatch": {
     "title": "Vigilancia de precio",
     "description": "Páginas que la extensión revisa periódicamente para este ítem.",
+    "emptyHint": "Agregá un seguimiento de precio desde un ítem de la wishlist o la pestaña Precios de un ítem.",
     "empty": "Todavía no hay páginas vigiladas.",
     "setupExtension": "Configurar la extensión",
     "inStock": "En stock",
@@ -2214,6 +2221,7 @@
       "overdue": "Vencidos",
       "returned": "Devueltos"
     },
+    "emptyHint": "Prestá un ítem desde su pestaña Préstamo para saber quién lo tiene y cuándo vuelve.",
     "empty": "No hay préstamos aquí.",
     "item": "Ítem",
     "borrower": "Prestado a",
@@ -2248,6 +2256,7 @@
       "overdue": "Vencidos",
       "done": "Hechos"
     },
+    "emptyHint": "Programá una tarea desde la pestaña Mantenimiento de un ítem y aparecerá acá.",
     "empty": "No hay mantenimiento aquí.",
     "type": "Tipo (p. ej. batería)",
     "dueDate": "Fecha límite",
@@ -2417,6 +2426,8 @@
     "unassignedHint": "Ítems que todavía no tienen ubicación. Seleccionalos y movelos a una ubicación.",
     "filterItems": "Filtrar por título",
     "noUnassigned": "Todos los ítems tienen ubicación",
+    "treeTitle": "Árbol de ubicaciones",
+    "viewUnassigned": "Ver ítems sin ubicación",
     "addRoot": "Nueva ubicación",
     "emptyTree": "Todavía no hay ubicaciones. Creá la primera (por ejemplo, tu casa).",
     "pickOne": "Elegí una ubicación",

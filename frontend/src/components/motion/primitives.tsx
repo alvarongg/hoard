@@ -1,3 +1,4 @@
+import { formatNumber } from "../../lib/format";
 import { useEffect, type ReactNode } from "react";
 import {
   AnimatePresence,
@@ -128,7 +129,7 @@ export function HoverLift({
 /** Counts up to `value`; renders the final value immediately under reduced motion. */
 export function AnimatedNumber({
   value,
-  format = (n: number) => String(Math.round(n)),
+  format = (n: number) => formatNumber(Math.round(n)),
   className,
 }: {
   value: number;

@@ -140,7 +140,7 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
         {watches.length > 0 && <ExtensionHeartbeat />}
         {watches.length === 0 ? (
           <p className="text-sm text-content-muted">
-            {t("priceWatch.empty")}{" "}
+            {t("priceWatch.empty")} {t("priceWatch.emptyHint")}{" "}
             <Link to="/settings/extension" className="text-accent-fg underline">
               {t("priceWatch.setupExtension")}
             </Link>

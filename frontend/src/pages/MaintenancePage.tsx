@@ -2,6 +2,7 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../lib/format";
 import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
 import { MaterialsList } from "../components/maintenance/MaterialsList";
@@ -90,7 +91,7 @@ export function MaintenancePage() {
       {view === "calendar" && !isLoading && (
         <MaintenanceCalendar year={cursor.year} month={cursor.month} entries={entries} expiries={expiries.data} />
       )}
-      {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} />}
+      {view === "list" && !isLoading && entries.length === 0 && <EmptyState title={t("maintenance.empty")} description={t("maintenance.emptyHint")} />}
       {view === "list" && entries.length > 0 && (
         <ul className="flex flex-col divide-y divide-border">
           <RowList count={entries.length}>
@@ -112,7 +113,7 @@ export function MaintenancePage() {
                 {entry.itemTitle}
               </Link>
               <span>{entry.maintenanceType}</span>
-              <span>{entry.dueDate}</span>
+              <span>{formatDate(entry.dueDate)}</span>
               {entry.intervalDays ? <span>{t("maintenance.everyDays", { count: entry.intervalDays })}</span> : null}
               {entry.isOverdue && <Badge tone="danger" icon="⚠" label={t("maintenance.overdue")} />}
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}

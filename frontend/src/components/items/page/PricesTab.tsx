@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../../../lib/format";
 import type { CollectionItem } from "../../../types/item";
 import { GlobalPriceCard } from "../../priceHistory/GlobalPriceCard";
 import { PriceChartingUrlEditor } from "../../priceHistory/PriceChartingUrlEditor";
@@ -22,7 +23,7 @@ export function PricesTab({ item }: PricesTabProps) {
           ) : (
             <p className="text-sm">
               {t("itemTabs.paid")}: <Money amount={item.purchasePrice} currency={item.purchaseCurrency} />
-              {item.purchaseDate ? ` · ${item.purchaseDate}` : ""}
+              {item.purchaseDate ? ` · ${formatDate(item.purchaseDate)}` : ""}
             </p>
           )}
         </ItemPanel>

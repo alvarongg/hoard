@@ -2,6 +2,7 @@ import { useState } from "react";
 import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../lib/format";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
@@ -17,7 +18,7 @@ function StatusBadge({ loan }: { loan: LoanEntry }) {
     return <Badge tone="danger" icon="⚠" label={t("loans.overdueDays", { count: loan.daysOverdue })} />;
   }
   if (loan.status === "returned") {
-    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ?? "" })} />;
+    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ? formatDate(loan.returnedAt) : "" })} />;
   }
   return <Badge tone="neutral" label={t("loans.onLoan")} />;
 }
@@ -46,7 +47,7 @@ export function LoansPage() {
       </div>
       {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
-      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} />}
+      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} description={t("loans.emptyHint")} />}
       {loans.length > 0 && (
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
@@ -78,8 +79,8 @@ export function LoansPage() {
                     )}
                   </td>
                   <td className="p-2">{loan.borrowerName}</td>
-                  <td className="p-2">{loan.loanedAt}</td>
-                  <td className="p-2">{loan.expectedReturn ?? "—"}</td>
+                  <td className="p-2">{formatDate(loan.loanedAt)}</td>
+                  <td className="p-2">{loan.expectedReturn ? formatDate(loan.expectedReturn) : "—"}</td>
                   <td className="p-2">
                     <StatusBadge loan={loan} />
                   </td>

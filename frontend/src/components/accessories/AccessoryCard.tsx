@@ -1,3 +1,4 @@
+import { formatNumber } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { Card } from "../ui/Card";
 import { Button } from "../ui/Button";
@@ -28,7 +29,7 @@ export function AccessoryCard({
       <dl className="text-sm text-content-muted">
         <div className="flex justify-between">
           <dt>{t("accessories.quantityTotal")}</dt>
-          <dd>{accessory.quantityTotal}</dd>
+          <dd>{formatNumber(accessory.quantityTotal)}</dd>
         </div>
         <div className="flex justify-between">
           <dt>{t("accessories.quantityInUse")}</dt>
