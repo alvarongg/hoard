@@ -4,6 +4,7 @@ import { Button } from "../ui/Button";
 import { Select } from "../ui/Select";
 import { ChartSkeleton } from "../motion/charts";
 import { decimalMetric, signedDecimalMetric, percentMetric, withSuffix } from "../../lib/metricFormat";
+import { formatPercent } from "../../lib/formatPercent";
 import { ErrorMessage } from "../ui/ErrorMessage";
 import { MetricCard } from "./MetricCard";
 import { RoiGroupTable } from "./RoiGroupTable";
@@ -43,7 +44,7 @@ export function RoiSection() {
   const csv = useRoiCsvDownload();
   const data = report.data;
   const pct = (v: string | null | undefined) =>
-    v == null ? t("stats.roiUnavailable") : `${v}%`;
+    formatPercent(v) ?? t("stats.roiUnavailable");
 
   const series = data ? pnlSeries(data.byCollection, t("roi.realized"), t("roi.unrealized")) : [];
   const chartData = (data?.byCollection ?? []).map((g) => ({

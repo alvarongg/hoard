@@ -2,16 +2,15 @@
 
 from __future__ import annotations
 
-from decimal import Decimal
-
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.models.catalog import CatalogItem
 from api.models.collection import Collection, CollectionItem, membership_filter
 from api.schemas.collection import CollectionStats
+from api.services.currency_adapter import CurrencyConverter
+from api.services.item_money import ItemMoneyService, summarize
 from core.dialect import supports_views
-from utils.computations import roi_percentage
 
 
 class CollectionStatsService:
@@ -72,32 +71,17 @@ class CollectionStatsService:
         cat_result = await self._db.execute(cat_stmt)
         different_categories_count = cat_result.scalar() or 0
 
-        # Total invested (sum of purchase_price)
-        invest_stmt = select(
-            func.coalesce(func.sum(CollectionItem.purchase_price), 0)
-        ).where(membership_filter(collection_id))
-        invest_result = await self._db.execute(invest_stmt)
-        total_invested_raw = invest_result.scalar() or 0
-        total_invested = float(total_invested_raw) if total_invested_raw else None
-
-        # Current value (sum of current_market_value)
-        value_stmt = select(
-            func.coalesce(func.sum(CollectionItem.current_market_value), 0)
-        ).where(membership_filter(collection_id))
-        value_result = await self._db.execute(value_stmt)
-        current_value_raw = value_result.scalar() or 0
-        current_value = float(current_value_raw) if current_value_raw else None
-
-        # Value gain
-        value_gain: float | None = None
-        if total_invested is not None and current_value is not None:
-            value_gain = current_value - total_invested
-
-        # ROI percentage
-        roi: float | None = None
-        if total_invested is not None and current_value is not None:
-            roi = roi_percentage(Decimal(str(total_invested)), Decimal(str(current_value)))
-            roi = float(roi) if roi is not None else None
+        # Money: converted to the display currency item by item (never mixes currencies).
+        money = ItemMoneyService(self._db, await CurrencyConverter.for_display(self._db))
+        rows = await money.load(membership_filter(collection_id))
+        totals = summarize(rows, money.currency)
+        has_cost = any(r.invested is not None and r.invested > 0 for r in rows)
+        total_invested = float(totals.invested) if has_cost else None
+        current_value = float(totals.value) if totals.valued_items else None
+        value_gain = (
+            float(totals.gain) if has_cost and totals.valued_items else None
+        )
+        roi = float(totals.roi_percentage) if totals.roi_percentage is not None else None
 
         # Complete items
         complete_stmt = select(func.count(CollectionItem.id)).where(
@@ -124,4 +108,7 @@ class CollectionStatsService:
             roi_percentage=roi,
             complete_items=complete_items,
             graded_items=graded_items,
+            currency=totals.currency,
+            items_without_rate=totals.items_without_rate,
+            assumed_currency_items=totals.assumed_currency_items,
         )

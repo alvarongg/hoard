@@ -13,7 +13,8 @@ import {
   ValuationOverTimeChart,
   AcquisitionTimelineChart,
 } from "../components/charts/StatsCharts";
-import { decimalMetric, formatInteger, percentMetric } from "../lib/metricFormat";
+import { formatPercent } from "../lib/formatPercent";
+import { decimalMetric, formatInteger, percentMetric, withSuffix } from "../lib/metricFormat";
 import {
   useDashboardStats,
   useCollectionStatsList,
@@ -45,6 +46,11 @@ export function StatsPage() {
             onRetry={() => dashboard.refetch()}
           />
         )}
+        {dashboard.data && !globalEmpty && dashboard.data.itemsWithoutRate > 0 && (
+          <p role="status" className="mb-3 text-sm text-warning-fg">
+            {t("stats.itemsWithoutRate", { count: dashboard.data.itemsWithoutRate })}
+          </p>
+        )}
         {dashboard.data && !globalEmpty && (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <MetricCard
@@ -54,13 +60,13 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalValue")}
-              value={dashboard.data.currentValue}
-              numeric={decimalMetric(dashboard.data.currentValue)}
+              value={`${dashboard.data.currentValue} ${dashboard.data.currency}`}
+              numeric={withSuffix(decimalMetric(dashboard.data.currentValue), dashboard.data.currency)}
             />
             <MetricCard
               label={t("stats.totalInvested")}
-              value={dashboard.data.totalInvested}
-              numeric={decimalMetric(dashboard.data.totalInvested)}
+              value={`${dashboard.data.totalInvested} ${dashboard.data.currency}`}
+              numeric={withSuffix(decimalMetric(dashboard.data.totalInvested), dashboard.data.currency)}
             />
             <MetricCard
               label={t("stats.roi")}
@@ -72,7 +78,7 @@ export function StatsPage() {
               value={
                 dashboard.data.roiPercentage === null
                   ? t("stats.roiUnavailable")
-                  : `${dashboard.data.roiPercentage}%`
+                  : formatPercent(dashboard.data.roiPercentage) ?? t("stats.roiUnavailable")
               }
             />
           </div>

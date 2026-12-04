@@ -54,4 +54,6 @@ export interface ItemInvestment {
   currentMarketValue: string | null;
   roiPercentage: string | null;
   source: string;
+  currency: string;
+  incomplete: boolean;
 }

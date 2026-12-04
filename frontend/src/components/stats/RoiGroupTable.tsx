@@ -1,3 +1,4 @@
+import { PercentValue } from "../ui/PercentValue";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
 import { EmptyState } from "../ui/EmptyState";
@@ -13,7 +14,9 @@ export function RoiGroupTable({ caption, groupHeader, rows }: RoiGroupTableProps
   const { t } = useTranslation();
   if (rows.length === 0) return <EmptyState title={t("stats.empty")} />;
 
-  const pct = (v: string | null) => (v === null ? t("stats.roiUnavailable") : `${v}%`);
+  const pct = (v: string | null) => (
+    <PercentValue value={v} unavailable={t("stats.roiUnavailable")} />
+  );
   const columns: TableColumn<GroupPnl>[] = [
     { key: "groupName", header: groupHeader, accessor: (r) => r.groupName },
     { key: "cost", header: t("roi.cost"), accessor: (r) => r.cost },

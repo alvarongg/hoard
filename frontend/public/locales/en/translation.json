@@ -727,7 +727,8 @@
       "totalOutflow": "Outflow",
       "totalInflow": "Inflow",
       "roi": "ROI",
-      "roiUnavailable": "no data"
+      "roiUnavailable": "no data",
+      "incomplete": "Some amounts have no exchange rate and are not counted."
     }
   },
   "stats": {
@@ -742,7 +743,8 @@
     "byCategory": "By category",
     "timeline": "Timeline",
     "empty": "No data to show",
-    "retry": "Retry"
+    "retry": "Retry",
+    "itemsWithoutRate": "{{count}} items left out of the totals: no exchange rate for their currency"
   },
   "charts": {
     "valuationOverTime": "Value over time",

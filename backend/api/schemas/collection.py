@@ -215,5 +215,12 @@ class CollectionStats(BaseModel):
     graded_items: int = Field(
         ..., description="Number of graded items"
     )
+    currency: str = Field("USD", description="Currency of the money fields")
+    items_without_rate: int = Field(
+        0, description="Items left out of the money totals for lack of an exchange rate"
+    )
+    assumed_currency_items: int = Field(
+        0, description="Items whose currency was missing and the display one was assumed"
+    )
 
     model_config = ConfigDict(from_attributes=True)

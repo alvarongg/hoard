@@ -1,41 +1,50 @@
 import { useTranslation } from "react-i18next";
 import type { ItemInvestment } from "../../types/transaction";
+import { PercentValue } from "../ui/PercentValue";
 import { Money } from "../ui/Money";
 
 interface InvestmentSummaryProps {
   investment: ItemInvestment;
-  /** ISO currency of the item amounts (defaults to USD). */
+  /** ISO currency of the item amounts (defaults to the investment's own currency). */
   currency?: string;
 }
 
 /** InvestmentSummary - shows invested / ROI, with null ROI rendered as text. */
-export function InvestmentSummary({ investment, currency = "USD" }: InvestmentSummaryProps) {
+export function InvestmentSummary({ investment, currency }: InvestmentSummaryProps) {
   const { t } = useTranslation();
+  const money = currency ?? investment.currency ?? "USD";
 
   const rows: Array<{ label: string; value: React.ReactNode }> = [
     {
       label: t("transactions.investment.realInvested"),
-      value: <Money amount={investment.realInvested} currency={currency} />,
+      value: <Money amount={investment.realInvested} currency={money} />,
     },
     {
       label: t("transactions.investment.totalOutflow"),
-      value: <Money amount={investment.totalOutflow} currency={currency} />,
+      value: <Money amount={investment.totalOutflow} currency={money} />,
     },
     {
       label: t("transactions.investment.totalInflow"),
-      value: <Money amount={investment.totalInflow} currency={currency} />,
+      value: <Money amount={investment.totalInflow} currency={money} />,
     },
     {
       label: t("transactions.investment.roi"),
-      value:
-        investment.roiPercentage === null
-          ? t("transactions.investment.roiUnavailable")
-          : `${investment.roiPercentage}%`,
+      value: (
+        <PercentValue
+          value={investment.roiPercentage}
+          unavailable={t("transactions.investment.roiUnavailable")}
+        />
+      ),
     },
   ];
 
   return (
     <section aria-labelledby="investment-heading">
+      {investment.incomplete && (
+        <p role="status" className="mb-1 text-xs text-warning-fg">
+          {t("transactions.investment.incomplete")}
+        </p>
+      )}
       <h3
         id="investment-heading"
         className="mb-2 text-sm font-semibold text-content"

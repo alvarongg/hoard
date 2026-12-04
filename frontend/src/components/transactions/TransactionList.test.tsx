@@ -112,9 +112,11 @@ describe("InvestmentSummary", () => {
       currentMarketValue: "150.00",
       roiPercentage: "50.00",
       source: "transactions",
+      currency: "USD",
+      incomplete: false,
     };
     render(<InvestmentSummary investment={inv} />);
-    expect(screen.getByText("50.00%")).toBeInTheDocument();
+    expect(screen.getByText(/\+50[.,]0\s?%/)).toBeInTheDocument();
   });
 
   it("renders null ROI as explanatory text, not 0", () => {
@@ -125,6 +127,8 @@ describe("InvestmentSummary", () => {
       currentMarketValue: "150.00",
       roiPercentage: null,
       source: "transactions",
+      currency: "USD",
+      incomplete: false,
     };
     render(<InvestmentSummary investment={inv} />);
     expect(screen.getByText("no data")).toBeInTheDocument();
@@ -138,6 +142,8 @@ describe("InvestmentSummary", () => {
       currentMarketValue: null,
       roiPercentage: null,
       source: "purchase_price",
+      currency: "USD",
+      incomplete: false,
     };
     const { container } = render(<InvestmentSummary investment={inv} />);
     expect(await axe(container)).toHaveNoViolations();

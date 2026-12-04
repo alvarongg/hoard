@@ -406,3 +406,56 @@ async def test_location_counts_stay_consistent_after_unassign(
     detail = (await client.get(f"/api/locations/{a['id']}")).json()
     tree = (await client.get("/api/locations")).json()
     assert detail["item_count"] == 1 == tree[0]["item_count"] == tree[0]["total_item_count"]
+
+
+# --- one source of truth for "where is it" ---------------------------------
+
+
+async def _shelf(client: AsyncClient, collection_id: str) -> dict:
+    r = await client.get(f"/api/collections/{collection_id}/shelf", params={"group_by": "location"})
+    assert r.status_code == 200, r.text
+    return r.json()
+
+
+async def test_shelf_groups_by_location_tree_path_not_legacy_text(client: AsyncClient) -> None:
+    house = await _loc(client, "Casa")
+    box = await _loc(client, "Caja tupper 1", house["id"], kind="box")
+    ids = await _items(client, 2)
+    await client.post("/api/locations/move-items", json={"item_ids": ids[:1], "location_id": box["id"]})
+    cid = (await client.get("/api/collections")).json()[0]["id"]
+
+    shelf = await _shelf(client, cid)
+
+    labels = {g["label"]: g["count"] for g in shelf["groups"]}
+    assert labels == {"": 1, "Casa > Caja tupper 1": 1}
+    by_id = {i["id"]: i for i in shelf["items"]}
+    assert by_id[ids[0]]["group"] == "Casa > Caja tupper 1"
+    assert by_id[ids[0]]["location"] == "Casa > Caja tupper 1"
+    assert by_id[ids[1]]["group"] == ""
+
+
+async def test_shelf_falls_back_to_legacy_storage_text_without_location_id(
+    client: AsyncClient,
+) -> None:
+    ids = await _items(client, 1)
+    r = await client.put(f"/api/items/{ids[0]}", json={"storage_location": "Cajón"})
+    assert r.status_code == 200, r.text
+    cid = (await client.get("/api/collections")).json()[0]["id"]
+
+    shelf = await _shelf(client, cid)
+
+    assert [g["label"] for g in shelf["groups"]] == ["Cajón"]
+
+
+async def test_shelf_and_unassigned_list_agree_on_unplaced_items(client: AsyncClient) -> None:
+    box = await _loc(client, "Caja tupper 1")
+    ids = await _items(client, 3)
+    await client.post("/api/locations/move-items", json={"item_ids": ids[:1], "location_id": box["id"]})
+    cid = (await client.get("/api/collections")).json()[0]["id"]
+
+    unassigned = {i["id"] for i in (await client.get("/api/locations/unassigned/items")).json()}
+    shelf_unassigned = {
+        i["id"] for i in (await _shelf(client, cid))["items"] if i["group"] == ""
+    }
+
+    assert unassigned == shelf_unassigned == set(ids[1:])

@@ -727,7 +727,8 @@
       "totalOutflow": "Egresos",
       "totalInflow": "Ingresos",
       "roi": "ROI",
-      "roiUnavailable": "sin datos"
+      "roiUnavailable": "sin datos",
+      "incomplete": "Algunos importes no tienen tasa de cambio y no se cuentan."
     }
   },
   "stats": {
@@ -742,7 +743,8 @@
     "byCategory": "Por categoría",
     "timeline": "Línea de tiempo",
     "empty": "Sin datos para mostrar",
-    "retry": "Reintentar"
+    "retry": "Reintentar",
+    "itemsWithoutRate": "{{count}} ítems sin tasa de cambio: no se incluyen en los totales"
   },
   "charts": {
     "valuationOverTime": "Valor en el tiempo",

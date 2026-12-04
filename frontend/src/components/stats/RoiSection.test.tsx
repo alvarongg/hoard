@@ -55,7 +55,7 @@ describe("RoiSection", () => {
 
   it("shows totals and the ROI percentage", () => {
     render(<RoiSection />);
-    expect(screen.getAllByText("50.00%").length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/\+50[.,]0\s?%/).length).toBeGreaterThan(0);
     expect(screen.getByText("40.00 USD")).toBeInTheDocument();
   });
 
