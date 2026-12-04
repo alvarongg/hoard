@@ -46,7 +46,9 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         className={cn(buttonVariants({ variant, size }), className)}
         ref={ref}
         {...props}
-        {...(blocked ? { disabled: true, title: t("readOnly.actionDisabled") } : {})}
+        {...(blocked
+          ? { disabled: true, "aria-disabled": true, title: t("readOnly.actionDisabled") }
+          : {})}
       />
     );
   },

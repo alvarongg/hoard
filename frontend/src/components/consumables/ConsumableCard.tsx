@@ -62,7 +62,7 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
       </dl>
       <p className="line-clamp-2 min-h-[2.5rem] text-sm text-content-muted">{consumable.notes}</p>
       <div className="mt-auto flex flex-wrap gap-2">
-        <Button variant="primary" onClick={() => onMove(consumable)} aria-label={t("consumables.moveFor", { name: consumable.name })}>
+        <Button variant="primary" requiresWrite onClick={() => onMove(consumable)} aria-label={t("consumables.moveFor", { name: consumable.name })}>
           {t("consumables.move")}
         </Button>
         <Button variant="secondary" onClick={() => onHistory(consumable)} aria-label={t("consumables.historyFor", { name: consumable.name })}>
