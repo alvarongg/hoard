@@ -114,9 +114,9 @@ function SearchStep({
         <SearchBar state={state} placeholder={t("catalogUx.searchInCatalog")} onChange={onState} />
       </div>
       <div className="mt-4 grid gap-4 lg:grid-cols-[15rem_minmax(0,1fr)]">
-        <aside aria-label={t("catalogUx.filters.title")} className="max-h-[60vh] overflow-y-auto">
+        <div role="group" aria-label={t("catalogUx.filters.title")} className="max-h-[60vh] overflow-y-auto">
           <CatalogFilters state={state} data={search.data} mode="global" onChange={onState} />
-        </aside>
+        </div>
         <section aria-label={t("addItem.results")} aria-busy={search.isFetching}>
           {search.isLoading && <LoadingSpinner />}
           {search.error && (

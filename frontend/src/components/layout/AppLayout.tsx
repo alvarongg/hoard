@@ -35,7 +35,7 @@ export function AppLayout() {
         <header className="border-b border-border bg-surface shadow-sm">
           <div className="mx-auto flex max-w-[120rem] items-center justify-between px-4 py-3">
             <div className="flex min-w-0 items-center gap-6">
-              <NavLink to="/" className="inline-flex min-h-11 items-center text-xl font-bold text-accent">
+              <NavLink to="/" className="inline-flex min-h-11 items-center text-xl font-bold text-accent-fg">
                 H.O.A.R.D.
               </NavLink>
               <div className="hidden lg:block">

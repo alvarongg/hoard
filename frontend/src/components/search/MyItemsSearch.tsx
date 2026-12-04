@@ -137,7 +137,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
-      <aside aria-label={t("mySearch.filters")} className="space-y-4">
+      <div role="group" aria-label={t("mySearch.filters")} className="space-y-4">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-semibold">{t("mySearch.filters")}</h2>
           {filterCount > 0 && (
@@ -265,7 +265,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             </label>
           ))}
         </fieldset>
-      </aside>
+      </div>
 
       <section aria-label={t("mySearch.results")} className="min-w-0">
         <form

@@ -79,14 +79,14 @@ export function MissingItemsList({ collectionId, catalogId }: MissingItemsListPr
           {missing.data.items.length === 0 ? (
             <EmptyState title={t("gaps.nothingMissing")} />
           ) : (
-            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+            <ul className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
               <RowList count={missing.data.items.length}>
 {missing.data.items.map((item, index) => (
                 <RowItem
                   key={item.id}
                   index={index}
                   count={missing.data.items.length}
-                  className="flex h-full gap-3 rounded-lg border border-border bg-surface p-3"
+                  className="flex h-full min-w-0 gap-3 rounded-lg border border-border bg-surface p-3"
                 >
                   <ItemCover
                     src={item.coverUrl}

@@ -5,7 +5,7 @@ import { Navigation } from "./Navigation";
 
 const TAB_CLASS = ({ isActive }: { isActive: boolean }): string =>
   `flex min-h-[3.5rem] flex-1 flex-col items-center justify-center gap-0.5 px-1 text-sm ${
-    isActive ? "font-semibold text-accent" : "text-content-muted"
+    isActive ? "font-semibold text-accent-fg" : "text-content-muted"
   }`;
 
 const KEY_LINKS = [

@@ -82,7 +82,7 @@ export function Table<T>({
   const resolveRowKey = getRowKey ?? defaultGetRowKey;
 
   return (
-    <div className={`overflow-x-auto ${className}`}>
+    <div role="region" aria-label={caption} tabIndex={0} className={`overflow-x-auto ${className}`}>
       <table className="min-w-full divide-y divide-border">
         <caption className="sr-only">{caption}</caption>
         <thead className="bg-surface-muted">

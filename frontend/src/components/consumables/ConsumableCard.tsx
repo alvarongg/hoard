@@ -37,9 +37,9 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
       <div className="flex items-start gap-3">
         <ConsumablePhoto consumable={consumable} />
         <div className="min-w-0 flex-1">
-          <h3 id={titleId} className="truncate text-base font-semibold text-content" title={consumable.name}>
+          <h2 id={titleId} className="truncate text-base font-semibold text-content" title={consumable.name}>
             {consumable.name}
-          </h3>
+          </h2>
           <div className="mt-1 flex flex-wrap gap-1">
             <CategoryBadge category={consumable.category} />
             <StockStatusBadge consumable={consumable} />
