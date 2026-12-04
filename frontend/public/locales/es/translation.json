@@ -2278,7 +2278,9 @@
     },
     "expiryEventTitle": "Vencimiento de {{name}}",
     "expirySoon": "Vence: {{name}}",
-    "expiryExpired": "Vencido: {{name}}"
+    "expiryExpired": "Vencido: {{name}}",
+    "today": "Hoy",
+    "agendaEmpty": "No hay tareas ni vencimientos este mes."
   },
   "tags": {
     "title": "Etiquetas",

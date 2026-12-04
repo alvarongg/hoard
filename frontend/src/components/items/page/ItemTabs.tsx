@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router-dom";
 import {
@@ -19,6 +19,13 @@ interface ItemTabsProps {
 
 /** Height reserved for the panel so switching tabs does not make the page jump. */
 const PANEL_MIN_HEIGHT = "min-h-[28rem]";
+/** Edge fades on phones hint that the tab strip scrolls horizontally. */
+const MOBILE_FADE =
+  "max-sm:px-6 max-sm:[mask-image:linear-gradient(to_right,transparent,black_1.5rem,black_calc(100%-1.5rem),transparent)]";
+
+function prefersReducedMotion(): boolean {
+  return typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
 
 /**
  * Tabs of the owned-copy page. The active tab lives in the URL (`?tab=precios`) so links
@@ -29,6 +36,13 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
   const { t } = useTranslation();
   const [params, setParams] = useSearchParams();
   const current = parseItemTab(params.get(ITEM_TAB_PARAM));
+  const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const active = listRef.current?.querySelector<HTMLElement>('[data-state="active"]');
+    if (typeof active?.scrollIntoView !== "function") return;
+    active.scrollIntoView({ block: "nearest", inline: "center", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+  }, [current]);
 
   const select = (value: string) => {
     const next = new URLSearchParams(params);
@@ -38,13 +52,13 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
 
   return (
     <Tabs value={current} onValueChange={select} className="mt-4">
-      <TabsList aria-label={t("itemTabs.label")} className="flex-nowrap overflow-x-auto">
+      <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={`flex-nowrap overflow-x-auto ${MOBILE_FADE}`}>
         {ITEM_TABS.map((id) => (
-          <TabsTrigger key={id} value={id} className="whitespace-nowrap">
+          <TabsTrigger key={id} value={id} className="whitespace-nowrap max-sm:min-h-11">
             {t(ITEM_TAB_LABEL_KEYS[id])}
             {Boolean(counts[id]) && (
               <span
-                className="ml-2 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-semibold text-content"
+                className="ml-1.5 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-semibold text-content"
                 aria-label={t("itemTabs.count", { count: counts[id] })}
               >
                 {counts[id]}

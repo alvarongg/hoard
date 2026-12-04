@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { monthGrid } from "../../lib/dates";
+import { monthGrid, toIsoDate } from "../../lib/dates";
+import { MaintenanceAgenda } from "./MaintenanceAgenda";
+import { useIsPhone } from "../../hooks/useMediaQuery";
+
 import type { ExpiryEvent } from "../../types/consumable";
 import type { MaintenanceEntry } from "../../types/maintenance";
 
@@ -15,7 +18,7 @@ interface MaintenanceCalendarProps {
 const DAY_MS = 86400000;
 const REFERENCE_MONDAY = new Date(2024, 0, 1);
 
-function entryTone(entry: MaintenanceEntry): string {
+export function entryTone(entry: MaintenanceEntry): string {
   if (entry.isDone) return "bg-success-soft text-success-soft-fg line-through";
   return entry.isOverdue ? "bg-danger-soft text-danger-soft-fg" : "bg-accent-soft text-accent-soft-fg";
 }
@@ -25,17 +28,17 @@ function entryTitle(entry: MaintenanceEntry): string {
   return [`${entry.itemTitle} · ${entry.maintenanceType}`, ...materials].join("\n");
 }
 
-function expiryTone(event: ExpiryEvent): string {
+export function expiryTone(event: ExpiryEvent): string {
   return event.status === "expired"
     ? "border border-dashed border-danger bg-surface text-danger-soft-fg"
     : "border border-dashed border-orange-500 bg-surface text-warning-soft-fg";
 }
 
-function expiryLink(event: ExpiryEvent): string {
+export function expiryLink(event: ExpiryEvent): string {
   return `/accessories?consumable=${encodeURIComponent(event.name)}`;
 }
 
-function entryLink(entry: MaintenanceEntry): string {
+export function entryLink(entry: MaintenanceEntry): string {
   return entry.collectionId
     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
     : "/maintenance";
@@ -45,6 +48,8 @@ function entryLink(entry: MaintenanceEntry): string {
 export function MaintenanceCalendar({ year, month, entries, expiries = [] }: MaintenanceCalendarProps) {
   const { t, i18n } = useTranslation();
   const cells = monthGrid(year, month);
+  const today = toIsoDate(new Date());
+  const isPhone = useIsPhone();
   const byDate = new Map<string, MaintenanceEntry[]>();
   for (const entry of entries) {
     byDate.set(entry.dueDate, [...(byDate.get(entry.dueDate) ?? []), entry]);
@@ -63,6 +68,17 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
     year: "numeric",
   });
 
+  if (isPhone) {
+    return (
+    <MaintenanceAgenda
+      title={title}
+      days={cells.filter((c) => c.inMonth).map((c) => c.date)}
+      today={today}
+      entriesByDate={byDate}
+      expiriesByDate={expiriesByDate}
+    />
+    );
+  }
   return (
     <table className="w-full table-fixed border-collapse text-sm">
       <caption className="mb-2 text-left text-lg font-semibold capitalize">{title}</caption>
@@ -81,9 +97,13 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
             {cells.slice(week * 7, week * 7 + 7).map((cell) => (
               <td
                 key={cell.date}
-                className={`h-24 border border-border p-1 align-top ${cell.inMonth ? "" : "bg-surface-muted text-content-muted"}`}
+                aria-current={cell.date === today ? "date" : undefined}
+                className={`h-24 border border-border p-1 align-top ${cell.inMonth ? "" : "bg-surface-muted text-content-muted"} ${cell.date === today ? "bg-accent-soft ring-2 ring-inset ring-accent" : ""}`}
               >
-                <span className="block text-xs">{Number(cell.date.slice(8))}</span>
+                <span className={`block text-xs ${cell.date === today ? "font-bold text-accent-fg" : ""}`}>
+                  {Number(cell.date.slice(8))}
+                  {cell.date === today && <span className="sr-only"> ({t("maintenance.today")})</span>}
+                </span>
                 <ul className="flex flex-col gap-0.5">
                   {(byDate.get(cell.date) ?? []).map((entry) => (
                     <li key={entry.id}>

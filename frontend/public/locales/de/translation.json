@@ -2278,7 +2278,9 @@
     },
     "expiryEventTitle": "Ablauf von {{name}}",
     "expirySoon": "Läuft ab: {{name}}",
-    "expiryExpired": "Abgelaufen: {{name}}"
+    "expiryExpired": "Abgelaufen: {{name}}",
+    "today": "Heute",
+    "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat."
   },
   "tags": {
     "title": "Tags",

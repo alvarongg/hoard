@@ -2278,7 +2278,9 @@
     },
     "expiryEventTitle": "Péremption de {{name}}",
     "expirySoon": "Expire : {{name}}",
-    "expiryExpired": "Périmé : {{name}}"
+    "expiryExpired": "Périmé : {{name}}",
+    "today": "Aujourd'hui",
+    "agendaEmpty": "Aucune tâche ni échéance ce mois-ci."
   },
   "tags": {
     "title": "Étiquettes",

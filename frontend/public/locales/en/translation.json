@@ -2278,7 +2278,9 @@
     },
     "expiryEventTitle": "Expiry of {{name}}",
     "expirySoon": "Expires: {{name}}",
-    "expiryExpired": "Expired: {{name}}"
+    "expiryExpired": "Expired: {{name}}",
+    "today": "Today",
+    "agendaEmpty": "No tasks or expiries this month."
   },
   "tags": {
     "title": "Tags",
