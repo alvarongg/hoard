@@ -5,12 +5,23 @@ import { ItemCover } from "../ui/ItemCover";
 import { Badge } from "../ui/Badge";
 import { PHOTO_GRID } from "../../lib/layout";
 
+function groupSummaries<T extends { title: string; region: string | null; country: string | null; language: string | null; releaseYear?: number | null; variation?: string | null; platform?: string | null }>(
+  items: T[],
+): Array<{ item: T; count: number }> {
+  const groups = new Map<string, Array<T>>();
+  for (const v of items) {
+    const key = [v.title, v.region, v.country, v.language, v.releaseYear, v.variation, v.platform].join("|");
+    groups.set(key, [...(groups.get(key) ?? []), v]);
+  }
+  return [...groups.values()].flatMap((m) => (m[0] ? [{ item: m[0], count: m.length }] : []));
+}
+
 /** "Otras ediciones": every item sharing the same ``related_items_group``. */
 export function VariantsSection({ itemId }: { itemId: string }) {
   const { t } = useTranslation();
   const location = useLocation();
   const { data } = useVariants(itemId);
-  const others = (data ?? []).filter((v) => !v.isCurrent);
+  const others = groupSummaries((data ?? []).filter((v) => !v.isCurrent));
   if (others.length === 0) return null;
   const from = (location.state as { from?: string } | null)?.from;
 
@@ -20,7 +31,7 @@ export function VariantsSection({ itemId }: { itemId: string }) {
         {t("catalogUx.variants.title")}
       </h2>
       <ul className={`mt-3 ${PHOTO_GRID}`}>
-        {others.map((v) => (
+        {others.map(({ item: v, count }) => (
           <li key={v.id} className="h-full">
             <Link
               to={`/catalogs/${v.catalogId}/items/${v.id}`}
@@ -39,6 +50,7 @@ export function VariantsSection({ itemId }: { itemId: string }) {
                 {v.country && <Badge label={v.country} tone="neutral" />}
                 {v.language && <Badge label={v.language} tone="neutral" />}
                 {v.releaseYear && <Badge label={String(v.releaseYear)} tone="neutral" />}
+                {count > 1 && <Badge label={`×${count}`} tone="warning" />}
               </span>
               {(v.variation || v.platform) && (
                 <span className="truncate text-xs text-content-muted">
