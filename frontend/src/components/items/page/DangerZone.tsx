@@ -16,7 +16,7 @@ export function DangerZone({ onDelete }: DangerZoneProps) {
       {confirming ? (
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-sm text-danger-soft-fg">{t("itemPage.deleteConfirm")}</span>
-          <Button variant="danger" onClick={onDelete}>
+          <Button requiresWrite variant="danger" onClick={onDelete}>
             {t("itemPage.deleteYes")}
           </Button>
           <Button variant="secondary" onClick={() => setConfirming(false)}>
@@ -24,7 +24,7 @@ export function DangerZone({ onDelete }: DangerZoneProps) {
           </Button>
         </div>
       ) : (
-        <Button variant="danger" onClick={() => setConfirming(true)}>
+        <Button requiresWrite variant="danger" onClick={() => setConfirming(true)}>
           {t("itemPage.deleteCopy")}
         </Button>
       )}

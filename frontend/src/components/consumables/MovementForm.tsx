@@ -62,7 +62,7 @@ export function MovementForm({ consumable, isLoading, serverError, onSubmit, onC
       )}
       {serverError && <p role="alert" className="text-sm text-danger-fg">{serverError}</p>}
       <div className="flex gap-2">
-        <Button type="submit" isLoading={isLoading} disabled={invalid}>{t("consumables.register")}</Button>
+        <Button requiresWrite type="submit" isLoading={isLoading} disabled={invalid}>{t("consumables.register")}</Button>
         <Button type="button" variant="secondary" onClick={onCancel}>{t("common.cancel")}</Button>
       </div>
     </form>

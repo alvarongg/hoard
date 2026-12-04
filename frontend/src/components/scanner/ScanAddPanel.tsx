@@ -107,7 +107,7 @@ export function ScanAddPanel({
                     </span>
                   )}
                 </span>
-                <Button
+                <Button requiresWrite
                   type="button"
                   isLoading={quickAdd.isPending}
                   onClick={() => addMatch(match)}
@@ -139,7 +139,7 @@ export function ScanAddPanel({
           <p className="text-sm text-content-muted">{t("scanner.noCatalogs")}</p>
         )}
         <div>
-          <Button
+          <Button requiresWrite
             type="button"
             disabled={!title.trim() || !catalogId}
             isLoading={quickAdd.isPending}

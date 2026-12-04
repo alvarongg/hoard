@@ -169,7 +169,7 @@ export function SuppliersPage() {
           {t("suppliers.title")}
         </h1>
         {canWrite && (
-          <Button onClick={handleCreate}>
+          <Button requiresWrite onClick={handleCreate}>
             {t("suppliers.create")}
           </Button>
         )}
@@ -193,7 +193,7 @@ export function SuppliersPage() {
         {!suppliers || suppliers.length === 0 ? (
           <EmptyState
             title={t("suppliers.empty")}
-            action={canWrite ? <Button onClick={handleCreate}>{t("suppliers.create")}</Button> : undefined}
+            action={canWrite ? <Button requiresWrite onClick={handleCreate}>{t("suppliers.create")}</Button> : undefined}
           />
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -248,7 +248,7 @@ export function SuppliersPage() {
             </p>
           )}
           <div className="flex gap-2">
-            <Button
+            <Button requiresWrite
               variant="danger"
               onClick={handleConfirmDelete}
               isLoading={remove.isPending}

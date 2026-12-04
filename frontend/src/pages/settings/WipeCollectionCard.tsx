@@ -221,7 +221,7 @@ export function WipeCollectionCard() {
               <Button type="button" variant="outline" onClick={close}>
                 {t("common.cancel")}
               </Button>
-              <Button type="submit" variant="destructive" disabled={!phraseOk || !answerOk}>
+              <Button requiresWrite type="submit" variant="destructive" disabled={!phraseOk || !answerOk}>
                 {t("wipe.next")}
               </Button>
             </div>
@@ -266,7 +266,7 @@ export function WipeCollectionCard() {
               <Button variant="outline" onClick={close} disabled={busy}>
                 {t("wipe.noKeep")}
               </Button>
-              <Button variant="destructive" onClick={() => void wipe()} disabled={busy || !downloaded}>
+              <Button requiresWrite variant="destructive" onClick={() => void wipe()} disabled={busy || !downloaded}>
                 {busy && downloaded ? t("wipe.deleting") : t("wipe.yesDelete")}
               </Button>
             </div>

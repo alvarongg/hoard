@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { ItemCover } from "../ui/ItemCover";
 import { ItemOriginChips } from "../items/ItemOriginChips";
 import { Money } from "../ui/Money";
@@ -32,6 +33,7 @@ interface WishlistCardProps {
  * - Acquired status indicator
  */
 export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, busy }: WishlistCardProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const headingId = `wishlist-item-${item.id}`;
 
@@ -132,14 +134,14 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
         >
           {t("common.view")}
         </Link>
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onEdit(item.id)}
           className={CARD_ACTION.primary}
           aria-label={t("wishlist.edit")}
         >
           {t("common.edit")}
         </button>
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onDelete(item.id)}
           className={CARD_ACTION.danger}
           aria-label={t("wishlist.delete")}

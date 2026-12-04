@@ -51,7 +51,7 @@ export function WatchConditionFields({ condition, completeness, suggestion, onCh
                   : "",
             })}
           </span>
-          <Button
+          <Button requiresWrite
             type="button"
             size="sm"
             variant="outline"

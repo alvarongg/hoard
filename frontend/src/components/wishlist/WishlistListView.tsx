@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useNavigate } from "react-router-dom";
 import { RowItem, RowList } from "../motion";
 import { ItemCover } from "../ui/ItemCover";
@@ -118,6 +119,7 @@ interface ListRowProps {
 }
 
 function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const title = item.catalogTitle ?? t("wishlist.itemTitle", { id: item.id.slice(0, 8) });
   const offer = item.bestOffer;
@@ -193,7 +195,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
         )}
       </td>
       <td className="whitespace-nowrap px-3 py-2">
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           type="button"
           onClick={() => onEdit(item.id)}
           aria-label={`${t("wishlist.edit")}: ${title}`}
@@ -201,7 +203,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
         >
           {t("common.edit")}
         </button>
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           type="button"
           onClick={() => onDelete(item.id)}
           aria-label={`${t("wishlist.delete")}: ${title}`}

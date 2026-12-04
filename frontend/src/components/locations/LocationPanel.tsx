@@ -72,11 +72,11 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           {loc.kind && <span className="ml-2 text-sm font-normal text-content-muted">({loc.kind})</span>}
         </h2>
         <div className="flex flex-wrap gap-2">
-          <Button variant="secondary" onClick={() => setMode("assign")}>{t("locations.assign.open")}</Button>
-          <Button variant="secondary" onClick={() => setMode("addChild")}>{t("locations.addChild")}</Button>
-          <Button variant="secondary" onClick={() => setMode("edit")}>{t("common.edit")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("assign")}>{t("locations.assign.open")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("addChild")}>{t("locations.addChild")}</Button>
+          <Button requiresWrite variant="secondary" onClick={() => setMode("edit")}>{t("common.edit")}</Button>
           <Button variant="secondary" onClick={() => labelsFor("l", [loc.id])}>{t("labels.printLocation")}</Button>
-          <Button
+          <Button requiresWrite
             variant="secondary"
             isLoading={startAudit.isPending}
             onClick={() =>
@@ -88,7 +88,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
           >
             {t("audit.start")}
           </Button>
-          <Button
+          <Button requiresWrite
             variant="danger"
             onClick={() => {
               if (window.confirm(t("locations.deleteConfirm", { name: loc.name })))
@@ -149,7 +149,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
             }
           />
           <div>
-            <Button
+            <Button requiresWrite
               type="button"
               variant="secondary"
               disabled={selected.size === 0}

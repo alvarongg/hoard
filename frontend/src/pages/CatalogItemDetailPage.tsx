@@ -157,14 +157,14 @@ export function CatalogItemDetailPage() {
       )}
 
       <div className="flex flex-wrap gap-2">
-        <Button onClick={() => setShowAdd(true)}>
+        <Button requiresWrite onClick={() => setShowAdd(true)}>
           {t("collector.actions.addToCollection")}
         </Button>
-        <Button variant="secondary" onClick={() => setShowWishlist(true)}>
+        <Button requiresWrite variant="secondary" onClick={() => setShowWishlist(true)}>
           {t("collector.actions.addToWishlist")}
         </Button>
         {isAdmin && (
-          <Button variant="secondary" onClick={() => setShowEdit(true)}>
+          <Button requiresWrite variant="secondary" onClick={() => setShowEdit(true)}>
             {t("catalogItemEdit.edit")}
           </Button>
         )}
@@ -244,7 +244,7 @@ export function CatalogItemDetailPage() {
             </p>
           )}
           <div className="flex gap-2">
-            <Button
+            <Button requiresWrite
               type="button"
               disabled={!wishlistCollection || wishlist.create.isPending}
               onClick={() =>

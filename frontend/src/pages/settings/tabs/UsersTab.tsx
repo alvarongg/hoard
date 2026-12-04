@@ -128,7 +128,7 @@ export function UsersTab() {
                 <option value="viewer">{t("users.roles.viewer")}</option>
               </SelectControl>
             </label>
-            <Button type="submit" disabled={create.isPending}>
+            <Button requiresWrite type="submit" disabled={create.isPending}>
               {t("users.create")}
             </Button>
           </form>
@@ -192,7 +192,7 @@ export function UsersTab() {
                   </TableCell>
                   <TableCell>
                     <div className="flex gap-2">
-                      <Button
+                      <Button requiresWrite
                         size="sm"
                         variant="outline"
                         onClick={() => {
@@ -203,7 +203,7 @@ export function UsersTab() {
                       >
                         {t("users.resetPassword")}
                       </Button>
-                      <Button
+                      <Button requiresWrite
                         size="sm"
                         variant="ghost"
                         disabled={u.id === me?.id}

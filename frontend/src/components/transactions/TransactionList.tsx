@@ -47,7 +47,7 @@ export function TransactionList({
       key: "actions",
       header: t("common.actions"),
       accessor: (row) => (
-        <Button
+        <Button requiresWrite
           variant="danger"
           onClick={() => onDelete(row.id)}
           aria-label={t("transactions.deleteEntry", {

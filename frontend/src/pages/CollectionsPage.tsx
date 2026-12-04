@@ -114,7 +114,7 @@ export function CollectionsPage() {
           {t("collections.title")}
         </h1>
         {canWrite && (
-          <Button
+          <Button requiresWrite
             onClick={() => setShowCreateModal(true)}
             aria-label={t("collections.create")}
           >

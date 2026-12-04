@@ -83,7 +83,7 @@ export function AddToWishlistDialog({ collectionId, isOpen, onClose }: AddToWish
           <Button type="button" variant="secondary" onClick={close}>
             {t("common.cancel")}
           </Button>
-          <Button type="submit" disabled={!selectedId || create.isPending}>
+          <Button requiresWrite type="submit" disabled={!selectedId || create.isPending}>
             {t("collectionWishlist.submit")}
           </Button>
         </div>

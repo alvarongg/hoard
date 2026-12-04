@@ -124,7 +124,7 @@ export function ImageUpload({ onUpload, isLoading }: ImageUploadProps) {
             alt={t("images.preview")}
             className="h-40 w-auto rounded-md object-cover"
           />
-          <Button onClick={handleUploadClick} isLoading={isLoading}>
+          <Button requiresWrite onClick={handleUploadClick} isLoading={isLoading}>
             {t("images.upload")}
           </Button>
         </div>

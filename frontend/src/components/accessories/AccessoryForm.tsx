@@ -76,7 +76,7 @@ export function AccessoryForm({
         />
       </div>
       <div className="mt-4 flex gap-2">
-        <Button type="submit" disabled={isLoading}>
+        <Button requiresWrite type="submit" disabled={isLoading}>
           {isLoading ? t("common.saving") : t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import type { Supplier } from "../../types/supplier";
 import { Badge } from "../ui/Badge";
 import { FavoriteToggle } from "./FavoriteToggle";
@@ -33,6 +34,7 @@ export function SupplierCard({
   onDelete,
   onToggleFavorite,
 }: SupplierCardProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const headingId = `supplier-${supplier.id}`;
 
@@ -102,14 +104,14 @@ export function SupplierCard({
       )}
 
       <div className="mt-4 flex gap-2">
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onEdit(supplier.id)}
           aria-label={t("suppliers.edit")}
           className="rounded-md bg-accent px-3 py-1.5 text-sm text-white hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2"
         >
           {t("common.edit")}
         </button>
-        <button
+        <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onDelete(supplier.id)}
           aria-label={t("suppliers.delete")}
           className="rounded-md bg-danger px-3 py-1.5 text-sm text-white hover:bg-danger-hover focus:outline-none focus:ring-2 focus:ring-danger focus:ring-offset-2"

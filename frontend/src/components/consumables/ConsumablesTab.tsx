@@ -106,7 +106,7 @@ export function ConsumablesTab() {
             onView={setView}
           />
         </div>
-        <Button onClick={() => setDialog({ kind: "form", consumable: null })}>{t("consumables.add")}</Button>
+        <Button requiresWrite onClick={() => setDialog({ kind: "form", consumable: null })}>{t("consumables.add")}</Button>
       </div>
 
       {photoError !== undefined && (
@@ -162,7 +162,7 @@ export function ConsumablesTab() {
           <p className="text-sm text-content">{t("consumables.deleteHint")}</p>
           <MutationError error={list.remove.error} />
           <div className="mt-4 flex gap-2">
-            <Button variant="danger" isLoading={list.remove.isPending} onClick={() => list.remove.mutate(dialog.consumable.id, { onSuccess: close })}>
+            <Button requiresWrite variant="danger" isLoading={list.remove.isPending} onClick={() => list.remove.mutate(dialog.consumable.id, { onSuccess: close })}>
               {t("common.delete")}
             </Button>
             <Button variant="secondary" onClick={close}>{t("common.cancel")}</Button>

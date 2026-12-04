@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { RowItem, RowList } from "../motion";
 import { Money } from "../ui/Money";
 import { MarketplaceLink } from "../ui/MarketplaceTag";
@@ -20,6 +21,7 @@ interface SightingListProps {
  * - Edit and delete actions
  */
 export function SightingList({ sightings, onEdit, onDelete }: SightingListProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
 
   if (sightings.length === 0) {
@@ -105,14 +107,14 @@ export function SightingList({ sightings, onEdit, onDelete }: SightingListProps)
             </div>
 
             <div className="flex gap-2">
-              <button
+              <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => onEdit(sighting)}
                 className="rounded-md bg-surface-muted px-2 py-1 text-sm text-content hover:bg-surface-strong focus:outline-none focus:ring-2 focus:ring-accent"
                 aria-label={t("wishlist.sightings.edit")}
               >
                 {t("common.edit")}
               </button>
-              <button
+              <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => onDelete(sighting.id)}
                 className="rounded-md bg-danger-soft px-2 py-1 text-sm text-danger-fg hover:bg-danger-soft focus:outline-none focus:ring-2 focus:ring-danger"
                 aria-label={t("wishlist.sightings.delete")}

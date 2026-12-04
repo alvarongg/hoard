@@ -31,7 +31,7 @@ export function ProtectionTab() {
         <h2 className="text-xl font-semibold text-content">
           {t("accessories.title")}
         </h2>
-        <Button onClick={() => setShowForm(true)}>{t("accessories.add")}</Button>
+        <Button requiresWrite onClick={() => setShowForm(true)}>{t("accessories.add")}</Button>
       </div>
 
       {lowStock.data && lowStock.data.length > 0 && (

@@ -110,7 +110,7 @@ export function ExtensionTab() {
                 className="rounded-md border border-border bg-surface px-3 py-2"
               />
             </label>
-            <Button type="submit" disabled={create.isPending}>
+            <Button requiresWrite type="submit" disabled={create.isPending}>
               {t("extension.createToken")}
             </Button>
           </form>
@@ -127,7 +127,7 @@ export function ExtensionTab() {
                 >
                   {t("extension.copy")}
                 </Button>
-                <Button size="sm" onClick={() => void link()}>
+                <Button requiresWrite size="sm" onClick={() => void link()}>
                   {t("extension.linkOneClick")}
                 </Button>
                 {linkResult === "ok" && <span className="text-success-fg">{t("extension.linkedOk")}</span>}
@@ -152,7 +152,7 @@ export function ExtensionTab() {
                       : t("extension.neverUsed")}
                   </span>
                 </span>
-                <Button size="sm" variant="ghost" onClick={() => revoke.mutate(tk.id)}>
+                <Button requiresWrite size="sm" variant="ghost" onClick={() => revoke.mutate(tk.id)}>
                   {t("extension.revoke")}
                 </Button>
               </li>

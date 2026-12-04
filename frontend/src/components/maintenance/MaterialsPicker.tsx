@@ -68,7 +68,7 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
               disabled={unitOptions.length <= 1}
               onChange={(e) => update(index, { unit: e.target.value })}
             />
-            <Button
+            <Button requiresWrite
               type="button"
               variant="secondary"
               onClick={() => onChange(value.filter((_, i) => i !== index))}
@@ -93,7 +93,7 @@ export function MaterialsPicker({ value, onChange }: MaterialsPickerProps) {
         );
       })}
       <div>
-        <Button type="button" variant="secondary" onClick={add} disabled={consumables.every((c) => taken.has(c.id))}>
+        <Button requiresWrite type="button" variant="secondary" onClick={add} disabled={consumables.every((c) => taken.has(c.id))}>
           {t("maintenance.materials.add")}
         </Button>
       </div>

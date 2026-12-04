@@ -89,7 +89,7 @@ export function FxManualCard({ isAdmin }: Props) {
               </div>
             ))}
             <div className="flex items-end">
-              <Button type="submit" disabled={add.isPending}>
+              <Button requiresWrite type="submit" disabled={add.isPending}>
                 {t("fxManual.add")}
               </Button>
             </div>
@@ -125,7 +125,7 @@ export function FxManualCard({ isAdmin }: Props) {
                     <td className="py-1 pr-3">{r.source ?? "—"}</td>
                     <td className="py-1">
                       {isAdmin && (
-                        <Button
+                        <Button requiresWrite
                           variant="ghost"
                           size="sm"
                           onClick={() => remove.mutate(r.id)}

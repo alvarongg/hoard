@@ -107,7 +107,7 @@ describe("LatestPriceSummary", () => {
 
   it("renders latest prices", () => {
     render(<LatestPriceSummary entries={latest} />);
-    expect(screen.getByText("50.00 USD")).toBeInTheDocument();
+    expect(screen.getByText("$50.00")).toBeInTheDocument();
   });
 
   it("shows empty state", () => {

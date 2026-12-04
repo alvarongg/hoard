@@ -178,7 +178,7 @@ export function CollectionForm({
       )}
 
       <div className="flex gap-2 pt-2">
-        <Button type="submit" isLoading={isLoading}>
+        <Button requiresWrite type="submit" isLoading={isLoading}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

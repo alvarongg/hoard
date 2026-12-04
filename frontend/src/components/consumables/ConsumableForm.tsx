@@ -120,13 +120,13 @@ export function ConsumableForm({ initialData, categories, isLoading, onSubmit, o
           onChange={(e) => setPhoto(e.target.files?.[0] ?? undefined)}
         />
         {initialData?.hasPhoto && photo !== null && (
-          <Button type="button" variant="secondary" onClick={() => setPhoto(null)}>
+          <Button requiresWrite type="button" variant="secondary" onClick={() => setPhoto(null)}>
             {t("consumables.removePhoto")}
           </Button>
         )}
       </div>
       <div className="mt-2 flex gap-2">
-        <Button type="submit" isLoading={isLoading}>{t("common.save")}</Button>
+        <Button requiresWrite type="submit" isLoading={isLoading}>{t("common.save")}</Button>
         <Button type="button" variant="secondary" onClick={onCancel}>{t("common.cancel")}</Button>
       </div>
     </form>

@@ -59,7 +59,7 @@ export function LocationForm({
           ))}
         </datalist>
       </label>
-      <Button type="submit" isLoading={isPending}>
+      <Button requiresWrite type="submit" isLoading={isPending}>
         {submitLabel}
       </Button>
       <Button type="button" variant="secondary" onClick={onCancel}>

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import type { ItemImage } from "../../types/image";
 import { EmptyState } from "../ui/EmptyState";
@@ -9,6 +10,7 @@ interface ImageGalleryProps {
 }
 
 export function ImageGallery({ images, onDelete }: ImageGalleryProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
@@ -48,7 +50,7 @@ export function ImageGallery({ images, onDelete }: ImageGalleryProps) {
               </span>
             )}
             {onDelete && (
-              <button
+              <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                 onClick={() => onDelete(image.id)}
                 aria-label={t("images.delete")}
                 className="absolute right-1 top-1 rounded bg-danger px-1.5 py-0.5 text-xs text-white hover:bg-danger-hover focus:outline-none focus:ring-2 focus:ring-danger"

@@ -109,7 +109,7 @@ export function BatchCapture({ collectionId }: BatchCaptureProps) {
         />
       )}
       <div>
-        <Button type="button" onClick={() => void shoot()} disabled={cameraFailed}>
+        <Button requiresWrite type="button" onClick={() => void shoot()} disabled={cameraFailed}>
           {t("capture.shoot")}
         </Button>
       </div>
@@ -136,10 +136,10 @@ export function BatchCapture({ collectionId }: BatchCaptureProps) {
                   }
                 />
                 <div className="flex gap-2">
-                  <Button type="button" disabled={!targets[photo.id]} onClick={() => void assign(photo)}>
+                  <Button requiresWrite type="button" disabled={!targets[photo.id]} onClick={() => void assign(photo)}>
                     {t("capture.assign")}
                   </Button>
-                  <Button type="button" variant="secondary" onClick={() => void removeCapture(photo.id)}>
+                  <Button requiresWrite type="button" variant="secondary" onClick={() => void removeCapture(photo.id)}>
                     {t("capture.discard")}
                   </Button>
                 </div>

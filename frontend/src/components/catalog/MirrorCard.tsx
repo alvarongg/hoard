@@ -78,11 +78,11 @@ export function MirrorCard() {
         </p>
       )}
       <div className="flex flex-wrap gap-2">
-        <Button type="button" disabled={running || start.isPending} onClick={() => start.mutate(false)}>
+        <Button requiresWrite type="button" disabled={running || start.isPending} onClick={() => start.mutate(false)}>
           {s.done > 0 ? t("catalogUx.mirror.resume") : t("catalogUx.mirror.start")}
         </Button>
         {s.failed > 0 && (
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             disabled={running || start.isPending}
@@ -92,7 +92,7 @@ export function MirrorCard() {
           </Button>
         )}
         {running && (
-          <Button type="button" variant="secondary" onClick={() => stop.mutate()}>
+          <Button requiresWrite type="button" variant="secondary" onClick={() => stop.mutate()}>
             {t("catalogUx.mirror.stop")}
           </Button>
         )}

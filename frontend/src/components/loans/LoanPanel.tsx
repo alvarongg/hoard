@@ -51,7 +51,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
           {active.isOverdue && (
             <Badge tone="danger" label={t("loans.overdueDays", { count: active.daysOverdue })} icon="⚠" />
           )}
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             isLoading={markReturned.isPending}
@@ -70,7 +70,7 @@ export function LoanPanel({ collectionItemId }: LoanPanelProps) {
             value={expected}
             onChange={(e) => setExpected(e.target.value)}
           />
-          <Button type="submit" isLoading={lend.isPending} disabled={!borrower.trim()}>
+          <Button requiresWrite type="submit" isLoading={lend.isPending} disabled={!borrower.trim()}>
             {t("loans.lend")}
           </Button>
         </form>

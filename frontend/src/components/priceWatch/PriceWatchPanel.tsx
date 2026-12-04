@@ -220,20 +220,20 @@ export function PriceWatchPanel({ wishlistItemId }: { wishlistItemId: string }) 
                   >
                     {openId === w.id ? t("priceWatch.hideHistory") : t("priceWatch.showHistory")}
                   </Button>
-                  <Button size="sm" variant="outline" onClick={() => setEditingId(w.id)}>
+                  <Button requiresWrite size="sm" variant="outline" onClick={() => setEditingId(w.id)}>
                     {t("priceWatch.edit.button")}
                   </Button>
-                  <Button size="sm" variant="outline" onClick={() => check.mutate(w.id)}>
+                  <Button requiresWrite size="sm" variant="outline" onClick={() => check.mutate(w.id)}>
                     {t("priceWatch.checkNow")}
                   </Button>
-                  <Button
+                  <Button requiresWrite
                     size="sm"
                     variant="outline"
                     onClick={() => toggle.mutate({ id: w.id, enabled: !w.enabled })}
                   >
                     {w.enabled ? t("priceWatch.pause") : t("priceWatch.resume")}
                   </Button>
-                  <Button size="sm" variant="ghost" onClick={() => remove.mutate(w.id)}>
+                  <Button requiresWrite size="sm" variant="ghost" onClick={() => remove.mutate(w.id)}>
                     {t("common.delete")}
                   </Button>
                 </div>

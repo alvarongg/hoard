@@ -23,7 +23,7 @@ export function CollectionsPanel({ holding, others, onRemove, onAdd }: Collectio
           <li key={c.id} className="flex items-center gap-3 text-sm">
             <span>{c.name}</span>
             {holding.length > 1 && (
-              <Button
+              <Button requiresWrite
                 variant="secondary"
                 type="button"
                 onClick={() => onRemove(c.id)}
@@ -44,7 +44,7 @@ export function CollectionsPanel({ holding, others, onRemove, onAdd }: Collectio
             placeholder="—"
             options={others.map((c) => ({ value: c.id, label: c.name }))}
           />
-          <Button type="button" disabled={!target} onClick={() => onAdd(target, () => setTarget(""))}>
+          <Button requiresWrite type="button" disabled={!target} onClick={() => onAdd(target, () => setTarget(""))}>
             {t("itemPage.add")}
           </Button>
         </div>

@@ -155,7 +155,7 @@ export function PhotoEditor({ itemId, images: allImages }: PhotoEditorProps) {
                   >
                     ↓
                   </Button>
-                  <Button
+                  <Button requiresWrite
                     variant="danger"
                     type="button"
                     disabled={busy}

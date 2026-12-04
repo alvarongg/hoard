@@ -146,7 +146,7 @@ export function ItemPhotoManager({ itemId, partKeys }: ItemPhotoManagerProps) {
                       {tagOptions}
                     </SelectControl>
                     <div className="flex flex-wrap gap-1">
-                      <Button
+                      <Button requiresWrite
                         variant="secondary"
                         type="button"
                         disabled={busy || img.isPrimary}
@@ -173,7 +173,7 @@ export function ItemPhotoManager({ itemId, partKeys }: ItemPhotoManagerProps) {
                       >
                         ↓
                       </Button>
-                      <Button
+                      <Button requiresWrite
                         variant="danger"
                         type="button"
                         disabled={busy}

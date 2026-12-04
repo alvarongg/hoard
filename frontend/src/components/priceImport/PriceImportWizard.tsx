@@ -178,10 +178,10 @@ export function PriceImportWizard() {
             </SelectControl>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
+            <Button requiresWrite variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
               {t("priceImport.preview")}
             </Button>
-            <Button disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
+            <Button requiresWrite disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
               {t("priceImport.commit")}
             </Button>
           </div>

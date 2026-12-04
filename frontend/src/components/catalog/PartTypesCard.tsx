@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { usePartTypes } from "../../hooks/usePartTypes";
 import { partName } from "../../lib/parts";
@@ -8,6 +9,7 @@ import { SelectControl } from "../ui/Select";
 
 /** Settings › Catálogos › Partes: the library of part types (box, manual, warranty...). */
 export function PartTypesCard() {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const { data, isLoading, isError, create, update, remove } = usePartTypes();
   const [name, setName] = useState("");
@@ -76,7 +78,7 @@ export function PartTypesCard() {
             ))}
           </SelectControl>
         </div>
-        <Button type="submit" disabled={!name.trim() || create.isPending}>
+        <Button requiresWrite type="submit" disabled={!name.trim() || create.isPending}>
           {t("partTypes.add")}
         </Button>
       </form>
@@ -107,7 +109,7 @@ export function PartTypesCard() {
                   onChange={(e) => setEditName(e.target.value)}
                   className="rounded-md border border-border-strong px-2 py-1 text-sm"
                 />
-                <Button
+                <Button requiresWrite
                   type="button"
                   variant="secondary"
                   disabled={!editName.trim()}
@@ -131,7 +133,7 @@ export function PartTypesCard() {
                   {t(`partsEditor.roles.${p.role}`)}
                   {p.isBuiltin ? ` · ${t("partTypes.builtin")}` : ""}
                 </span>
-                <button
+                <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                   type="button"
                   className="rounded border px-2 py-0.5 text-xs"
                   onClick={() => {
@@ -143,7 +145,7 @@ export function PartTypesCard() {
                   {t("partTypes.rename")}
                 </button>
                 {!p.isBuiltin && (
-                  <button
+                  <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
                     type="button"
                     className="rounded border px-2 py-0.5 text-xs text-danger-fg"
                     onClick={() => {

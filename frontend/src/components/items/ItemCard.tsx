@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import type { CollectionItem, ItemCondition } from "../../types/item";
 import { uploadUrl } from "../../services/imagesApi";
@@ -45,6 +46,7 @@ export function ItemCard({
   collectionId,
   className,
 }: ItemCardProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const headingId = `item-${item.id}`;
 
@@ -105,7 +107,7 @@ export function ItemCard({
       </div>
       {onEdit && (
         <div className={CARD_FOOTER}>
-          <button
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
             onClick={() => onEdit(item.id)}
             aria-label={t("items.edit")}
             className={CARD_ACTION.primary}

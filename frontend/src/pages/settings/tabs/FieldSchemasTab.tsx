@@ -134,7 +134,7 @@ export function FieldSchemasTab() {
               {t("customFields.required")}
             </label>
             <div className="md:col-span-2">
-              <Button type="submit" disabled={!canCreate || schemas.create.isPending}>
+              <Button requiresWrite type="submit" disabled={!canCreate || schemas.create.isPending}>
                 {t("customFields.create")}
               </Button>
             </div>

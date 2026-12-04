@@ -50,7 +50,7 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
             <input type="checkbox" checked={required} onChange={(e) => setRequired(e.target.checked)} />
             {t("customFields.required")}
           </label>
-          <Button type="submit" disabled={!canSave}>
+          <Button requiresWrite type="submit" disabled={!canSave}>
             {t("common.save")}
           </Button>
           <Button type="button" variant="secondary" onClick={() => setEditing(false)}>
@@ -69,7 +69,7 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
       {field.isRequired && <span className="text-warning-fg">{t("customFields.required")}</span>}
       {isSelect && <span className="text-content-muted">{(field.fieldOptions?.values ?? []).join(", ")}</span>}
       <span className="ml-auto flex gap-2">
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           aria-label={t("customFields.editLabel", { name: field.fieldLabel })}
@@ -79,7 +79,7 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
         </Button>
         {confirmDelete ? (
           <>
-            <Button type="button" variant="danger" onClick={onDelete}>
+            <Button requiresWrite type="button" variant="danger" onClick={onDelete}>
               {t("customFields.deleteYes")}
             </Button>
             <Button type="button" variant="secondary" onClick={() => setConfirmDelete(false)}>
@@ -87,7 +87,7 @@ export function FieldSchemaRow({ field, onSave, onDelete }: FieldSchemaRowProps)
             </Button>
           </>
         ) : (
-          <Button
+          <Button requiresWrite
             type="button"
             variant="danger"
             aria-label={t("customFields.deleteLabel", { name: field.fieldLabel })}

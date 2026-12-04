@@ -96,14 +96,14 @@ export function CatalogManagementPage() {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2">
-        <Button
+        <Button requiresWrite
           type="button"
           onClick={() => setActivePanel("createItem")}
           disabled={activePanel === "createItem"}
         >
           {t("catalogs.management.addItem")}
         </Button>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={() => setActivePanel("importCsv")}

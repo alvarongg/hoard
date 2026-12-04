@@ -49,7 +49,7 @@ export function PendingPage() {
                     </span>
                     <div className="flex flex-wrap gap-1">
                       {p.missingFields.map((field) => (
-                        <Button
+                        <Button requiresWrite
                           key={field}
                           type="button"
                           variant="secondary"

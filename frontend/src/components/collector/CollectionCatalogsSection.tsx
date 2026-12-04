@@ -51,7 +51,7 @@ export function CollectionCatalogsSection({
               className="flex items-center justify-between text-sm"
             >
               <span>{c.name}</span>
-              <Button
+              <Button requiresWrite
                 type="button"
                 variant="secondary"
                 onClick={() => dissociate.mutate(c.id)}
@@ -93,7 +93,7 @@ export function CollectionCatalogsSection({
               ]}
             />
           </div>
-          <Button
+          <Button requiresWrite
             type="button"
             disabled={!selected}
             onClick={() =>
@@ -105,7 +105,7 @@ export function CollectionCatalogsSection({
           >
             {t("collector.collectionCatalogs.add")}
           </Button>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             onClick={() => setShowQuickAdd(true)}

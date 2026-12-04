@@ -117,7 +117,7 @@ export function AssignItemsPanel({ locationId, locationName, onDone }: AssignIte
             {t("locations.assign.moveWarning", { count: willMove })}
           </span>
         )}
-        <Button type="button" disabled={selected.size === 0} isLoading={moveItems.isPending} onClick={submit}>
+        <Button requiresWrite type="button" disabled={selected.size === 0} isLoading={moveItems.isPending} onClick={submit}>
           {t("locations.assign.submit", { count: selected.size })}
         </Button>
         <Button type="button" variant="secondary" onClick={onDone}>{t("common.cancel")}</Button>

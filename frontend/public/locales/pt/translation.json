@@ -2783,7 +2783,8 @@
     "dismiss": "Fechar"
   },
   "readOnly": {
-    "banner": "Modo somente leitura: você pode navegar por tudo, mas não alterar dados."
+    "banner": "Modo somente leitura: você pode navegar por tudo, mas não alterar dados.",
+    "actionDisabled": "Conta somente leitura: esta ação não está disponível"
   },
   "storeCheck": {
     "title": "Eu já tenho?",

@@ -67,7 +67,7 @@ export function CollectionSubCategoriesEditor({
         </p>
       )}
       <div className="flex gap-2">
-        <Button type="submit" isLoading={isSaving}>
+        <Button requiresWrite type="submit" isLoading={isSaving}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

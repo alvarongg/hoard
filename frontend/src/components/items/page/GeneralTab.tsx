@@ -52,7 +52,7 @@ export function GeneralTab(props: GeneralTabProps) {
               <>
                 <PartsEditor template={template} value={form.partState} onChange={form.setPartState} />
                 <div className="mt-3">
-                  <Button onClick={props.onSaveParts} isLoading={props.isSavingParts}>
+                  <Button requiresWrite onClick={props.onSaveParts} isLoading={props.isSavingParts}>
                     {t("itemPage.saveParts")}
                   </Button>
                 </div>

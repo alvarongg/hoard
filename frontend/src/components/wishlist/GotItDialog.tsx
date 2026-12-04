@@ -144,7 +144,7 @@ export function GotItDialog({
                 <Button type="button" variant="secondary" onClick={onClose}>
                   {t("common.cancel")}
                 </Button>
-                <Button
+                <Button requiresWrite
                   type="button"
                   disabled={!copyId}
                   isLoading={isLoading}
@@ -168,7 +168,7 @@ export function GotItDialog({
                 <Button type="button" variant="secondary" onClick={onClose}>
                   {t("common.cancel")}
                 </Button>
-                <Button
+                <Button requiresWrite
                   type="button"
                   isLoading={isLoading}
                   onClick={onMarkOnly}

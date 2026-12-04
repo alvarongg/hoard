@@ -264,7 +264,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
             ))}
           </datalist>
         </div>
-        <Button type="button" variant="secondary" onClick={addFromSearch} disabled={!search.trim()}>
+        <Button requiresWrite type="button" variant="secondary" onClick={addFromSearch} disabled={!search.trim()}>
           {t("partsEditor.add")}
         </Button>
       </div>
@@ -299,7 +299,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
             ))}
           </SelectControl>
         </div>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={createType}
@@ -326,10 +326,10 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
       )}
 
       <div className="mt-3 flex flex-wrap gap-2">
-        <Button type="button" onClick={onSave} disabled={busy || !dirty || !hasPrimary || parts.length > 40}>
+        <Button requiresWrite type="button" onClick={onSave} disabled={busy || !dirty || !hasPrimary || parts.length > 40}>
           {t("partsEditor.save")}
         </Button>
-        <Button
+        <Button requiresWrite
           type="button"
           variant="secondary"
           onClick={onReset}
@@ -337,7 +337,7 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
         >
           {t("partsEditor.reset")}
         </Button>
-        <Button type="button" variant="secondary" onClick={onApplyAll} disabled={busy || !hasPrimary}>
+        <Button requiresWrite type="button" variant="secondary" onClick={onApplyAll} disabled={busy || !hasPrimary}>
           {t("partsEditor.applyToCatalog")}
         </Button>
       </div>

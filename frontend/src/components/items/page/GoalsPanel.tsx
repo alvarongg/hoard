@@ -79,7 +79,7 @@ export function GoalsPanel({ form, template, onSave, isSaving }: GoalsPanelProps
         </ul>
       )}
       <div className="mt-3">
-        <Button onClick={onSave} isLoading={isSaving}>
+        <Button requiresWrite onClick={onSave} isLoading={isSaving}>
           {t("common.save")}
         </Button>
       </div>

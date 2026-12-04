@@ -123,7 +123,7 @@ export function WatchEditDialog({ watch, isOpen, saving, onClose, onSave }: Watc
             <Button type="button" variant="outline" onClick={onClose}>
               {t("common.cancel")}
             </Button>
-            <Button type="submit" disabled={saving}>
+            <Button requiresWrite type="submit" disabled={saving}>
               {t("common.save")}
             </Button>
           </div>

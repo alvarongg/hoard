@@ -2783,7 +2783,8 @@
     "dismiss": "Schließen"
   },
   "readOnly": {
-    "banner": "Schreibgeschützter Modus: Sie können alles ansehen, aber keine Daten ändern."
+    "banner": "Schreibgeschützter Modus: Sie können alles ansehen, aber keine Daten ändern.",
+    "actionDisabled": "Schreibgeschütztes Konto: Diese Aktion ist nicht verfügbar"
   },
   "storeCheck": {
     "title": "Habe ich es schon?",
