@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useNavigate } from "react-router-dom";
@@ -182,7 +183,7 @@ function ListRow({ item, index, count, onOpen, onEdit, onDelete }: ListRowProps)
         )}
       </td>
       <td className="whitespace-nowrap px-3 py-2 text-xs text-content-muted">
-        {item.lastReadAt ? new Date(`${item.lastReadAt}Z`).toLocaleString() : "—"}
+        {item.lastReadAt ? formatDateTime(item.lastReadAt) : "—"}
       </td>
       <td className="px-3 py-2">
         {item.isAcquired ? (

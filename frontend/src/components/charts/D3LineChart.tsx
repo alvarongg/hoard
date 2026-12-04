@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { DURATION, SPRING } from "../../lib/motion";
 import { DrawLine } from "../motion/charts";
@@ -7,7 +7,7 @@ import { useTranslation } from "react-i18next";
 import { extent, max, min } from "d3-array";
 import { scaleLinear, scaleTime } from "d3-scale";
 import { line as d3line } from "d3-shape";
-import { timeFormat } from "d3-time-format";
+import { formatShortDate, formatDate } from "../../lib/format";
 
 export interface ChartPoint {
   x: Date;
@@ -33,21 +33,23 @@ interface D3LineChartProps {
   height?: number;
 }
 
-const W = 720;
+const DEFAULT_WIDTH = 720;
+const MIN_WIDTH = 280;
+const AXIS_FONT = 11;
+const PX_PER_X_TICK = 90;
 const TICKS = 5;
 const MARGIN_MIN = 36;
-const CHAR_WIDTH = 6;
+const CHAR_WIDTH = 7;
 const AXIS_GAP = 14;
 const M_TOP = 12;
 const M_BOTTOM = 28;
 const M_SIDE_X = 20;
-const POINT_R = 3;
+const POINT_R = 3.5;
 const ACTIVE_R = 6;
 const HIT_R = 10;
 const TOOLTIP_PCT_FLIP = 60;
 const DIMMED_OPACITY = 0.25;
 const ACTIVE_SCALE = ACTIVE_R / POINT_R;
-const fmtDate = timeFormat("%d/%m/%y");
 
 interface Hit {
   seriesIndex: number;
@@ -68,9 +70,22 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
   const allowMotion = useMotionAllowed();
   const { t } = useTranslation();
   const titleId = useId();
+  const [W, setWidth] = useState(DEFAULT_WIDTH);
+  const boxRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState<Hit | null>(null);
   const [highlight, setHighlight] = useState<string | null>(null);
   const innerH = height - M_TOP - M_BOTTOM;
+
+  useEffect(() => {
+    const node = boxRef.current;
+    if (!node || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(([entry]) => {
+      const next = Math.round(entry?.contentRect.width ?? 0);
+      if (next >= MIN_WIDTH) setWidth(next);
+    });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
 
   const model = useMemo(() => {
     const all = series.flatMap((s) => s.points);
@@ -111,7 +126,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
       )
       .range([0, innerW]);
     return { x, left, right, ml, innerW };
-  }, [series, innerH]);
+  }, [series, innerH, W]);
 
   const hits = useMemo<Hit[]>(
     () =>
@@ -134,7 +149,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
     activeSeries && activePoint
       ? [
           `${activeSeries.label}: ${activeSeries.format?.(activePoint.y) ?? activePoint.y}`,
-          fmtDate(activePoint.x),
+          formatDate(activePoint.x),
           ...(activePoint.details ?? []),
         ]
       : [];
@@ -165,12 +180,12 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
 
   return (
     <figure className="w-full" onMouseLeave={() => setActive(null)}>
-      <div className="relative">
+      <div ref={boxRef} className="relative">
         <svg
           viewBox={`0 0 ${W} ${height}`}
           role="img"
           aria-labelledby={titleId}
-          className="h-auto w-full overflow-visible"
+          className="block w-full overflow-visible" style={{ height }}
         >
           <title id={titleId}>{title}</title>
           <g transform={`translate(${ml},${M_TOP})`}>
@@ -185,16 +200,16 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 strokeOpacity={0.1}
               />
             ))}
-            {x.ticks(6).map((tick) => (
+            {x.ticks(Math.max(2, Math.floor(W / PX_PER_X_TICK))).map((tick) => (
               <text
                 key={+tick}
                 x={x(tick)}
                 y={innerH + 18}
                 textAnchor="middle"
-                fontSize={10}
+                fontSize={AXIS_FONT}
                 fill="currentColor"
               >
-                {fmtDate(tick)}
+                {formatShortDate(tick)}
               </text>
             ))}
             {left?.ticks.map((k) => (
@@ -204,7 +219,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 y={left.scale(k.value)}
                 textAnchor="end"
                 dominantBaseline="middle"
-                fontSize={10}
+                fontSize={AXIS_FONT}
                 fill="currentColor"
               >
                 {k.label}
@@ -217,7 +232,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
                 y={right.scale(k.value)}
                 textAnchor="start"
                 dominantBaseline="middle"
-                fontSize={10}
+                fontSize={AXIS_FONT}
                 fill="currentColor"
               >
                 {k.label}
@@ -381,7 +396,7 @@ export function D3LineChart({ series, title, height = 260 }: D3LineChartProps) {
         <tbody>
           {(series[0]?.points ?? []).map((p, i) => (
             <tr key={+p.x}>
-              <td>{fmtDate(p.x)}</td>
+              <td>{formatDate(p.x)}</td>
               {series.map((s) => (
                 <td key={s.key}>
                   {s.points[i]

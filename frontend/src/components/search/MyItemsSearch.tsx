@@ -1,3 +1,4 @@
+import { formatDate } from "../../lib/format";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link, useSearchParams } from "react-router-dom";
@@ -473,7 +474,7 @@ function HitCard({
         </p>
         {hit.acquiredAt && (
           <p className="text-xs text-content-muted">
-            {t("mySearch.acquired")}: {new Date(`${hit.acquiredAt}T00:00:00`).toLocaleDateString(lang)}
+            {t("mySearch.acquired")}: {formatDate(hit.acquiredAt, lang)}
           </p>
         )}
         {options.length > 0 && (

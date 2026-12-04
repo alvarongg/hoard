@@ -1,0 +1,23 @@
+import { describe, expect, it } from "vitest";
+import { formatDate, formatDateTime, formatNumber, parseApiDate } from "./format";
+
+describe("format helpers", () => {
+  it("formats date-only strings as dd/mm/yyyy in Spanish", () => {
+    expect(formatDate("2026-12-03", "es")).toBe("03/12/2026");
+  });
+  it("uses the language locale for numbers", () => {
+    expect(formatNumber(58146, "en")).toBe("58,146");
+    expect(formatNumber(58146, "de")).toBe("58.146");
+  });
+  it("returns a dash for empty or invalid values", () => {
+    expect(formatDate(null)).toBe("—");
+    expect(formatDateTime("nope", "es")).toBe("—");
+    expect(formatNumber(undefined)).toBe("—");
+  });
+  it("reads naive timestamps as UTC", () => {
+    expect(parseApiDate("2026-12-03T10:00:00")?.toISOString()).toBe("2026-12-03T10:00:00.000Z");
+  });
+  it("includes the time in formatDateTime", () => {
+    expect(formatDateTime("2026-12-03T10:05:00Z", "es")).toMatch(/^03\/12\/2026,? \d{2}:\d{2}$/);
+  });
+});

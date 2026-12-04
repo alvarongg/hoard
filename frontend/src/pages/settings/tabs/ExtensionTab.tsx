@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../../lib/format";
 import { useEffect, useState, type FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -148,7 +149,7 @@ export function ExtensionTab() {
                   <code className="text-content-muted">{tk.tokenPrefix}…</code>{" "}
                   <span className="text-content-muted">
                     {tk.lastUsedAt
-                      ? t("extension.lastUsed", { when: new Date(tk.lastUsedAt).toLocaleString() })
+                      ? t("extension.lastUsed", { when: formatDateTime(tk.lastUsedAt) })
                       : t("extension.neverUsed")}
                   </span>
                 </span>

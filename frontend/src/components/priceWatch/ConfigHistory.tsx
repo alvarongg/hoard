@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { useWatchConfigHistory } from "../../hooks/usePriceWatches";
 
@@ -14,7 +15,7 @@ export function ConfigHistory({ watchId }: { watchId: string }) {
           <li key={entry.version}>
             {t("priceWatch.edit.history.entry", {
               version: entry.version,
-              when: new Date(entry.createdAt + "Z").toLocaleString(),
+              when: formatDateTime(entry.createdAt),
               fields: (entry.changedFields ?? []).map((f) => t(`priceWatch.edit.fields.${f}`, { defaultValue: f })).join(", "),
             })}
           </li>

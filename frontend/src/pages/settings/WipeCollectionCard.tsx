@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -237,7 +238,7 @@ export function WipeCollectionCard() {
                 {challenge.latestBackup
                   ? t("wipe.backupExisting", {
                       file: challenge.latestBackup.filename,
-                      date: new Date(challenge.latestBackup.createdAt).toLocaleString(),
+                      date: formatDateTime(challenge.latestBackup.createdAt),
                     })
                   : t("wipe.backupNone")}
               </p>

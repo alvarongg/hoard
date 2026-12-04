@@ -1,4 +1,5 @@
 import { formatCurrency } from "../../lib/money";
+import { formatDate, formatDateTime } from "../../lib/format";
 
 export function usd(value: number | null | undefined): string {
   return value === null || value === undefined ? "—" : formatCurrency(value, "USD");
@@ -21,14 +22,9 @@ export function pct(value: number | null | undefined, digits = 1): string {
 
 /** Locale-aware date/time of an API timestamp (naive UTC strings are read as UTC). */
 export function when(iso: string | null | undefined, lang: string): string {
-  if (!iso) return "—";
-  const d = new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(iso) ? iso : `${iso}Z`);
-  if (Number.isNaN(d.getTime())) return "—";
-  return d.toLocaleString(lang, { dateStyle: "short", timeStyle: "short" });
+  return formatDateTime(iso, lang);
 }
 
 export function day(iso: string | null | undefined, lang: string): string {
-  if (!iso) return "—";
-  const d = new Date(iso.length === 10 ? `${iso}T00:00:00` : iso);
-  return Number.isNaN(d.getTime()) ? "—" : d.toLocaleDateString(lang);
+  return formatDate(iso, lang);
 }
