@@ -272,7 +272,9 @@ textarea {
     :where(button, [role="button"], [role="tab"]) {
       min-width: 2.75rem;
     }
-    :where(a[href]:not(.sr-only)) {
+    /* Only links that are plain inline text: links styled as flex/grid/block cards keep
+       their own layout (align-items here would collapse card columns). */
+    :where(a[href]:not(.sr-only, [class~="flex"], [class~="inline-flex"], [class~="grid"], [class~="block"], [class~="inline-block"])) {
       display: inline-flex;
       align-items: center;
       min-height: 2.75rem;
