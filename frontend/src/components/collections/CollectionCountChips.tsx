@@ -12,7 +12,7 @@ interface CollectionCountChipsProps {
 }
 
 const CHIP =
-  "inline-flex h-7 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-1";
+  "inline-flex h-7 items-center justify-center gap-1.5 rounded-full max-md:h-11 max-md:min-w-11 border px-2.5 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-1";
 
 /** Item and wishlist counters of a collection card; each links to its section. */
 export function CollectionCountChips({

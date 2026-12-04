@@ -294,6 +294,7 @@
     "noResultsHint": "Keine Ergebnisse. Versuchen Sie andere Begriffe oder setzen Sie die Filter zurück.",
     "clearFilters": "Filter zurücksetzen",
     "filtersToggle": "Filter ({{count}})",
+    "moreActions": "Weitere Aktionen",
     "tabsScrollHint": "Scrollen für weitere Tabs"
   },
   "suppliers": {

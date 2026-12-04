@@ -273,6 +273,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
       </MobileFiltersPanel>
 
       <section aria-label={t("mySearch.results")} className="min-w-0">
+        <h2 className="sr-only">{t("mySearch.results")}</h2>
         <form
           role="search"
           aria-label={t("mySearch.title")}
@@ -284,7 +285,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
           }}
         >
           <label className="flex min-w-[14rem] flex-1 flex-col gap-1 text-sm">
-            {t("mySearch.query")}
+            <span className="max-sm:sr-only">{t("mySearch.query")}</span>
             <input
               type="search"
               value={qDraft}
@@ -294,7 +295,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             />
           </label>
           <label className="flex flex-col gap-1 text-sm">
-            {t("mySearch.sort")}
+            <span className="max-sm:sr-only">{t("mySearch.sort")}</span>
             <SelectControl
               className="rounded border border-border bg-surface px-2 py-2"
               value={state.sort}
@@ -325,7 +326,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
         </form>
 
         <p
-          className="mt-3 text-sm text-content-muted"
+          className="mt-3 text-sm text-content-muted max-sm:mt-2"
           role="status"
           aria-live="polite"
           data-testid="search-count"

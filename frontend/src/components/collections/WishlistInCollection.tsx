@@ -45,7 +45,7 @@ export function WishlistInCollection({ collectionId, query }: WishlistInCollecti
       id={COLLECTION_WISHLIST_HASH}
       role="group"
       aria-label={t("collectionWishlist.title")}
-      className="mt-4 scroll-mt-4"
+      className="mt-4 scroll-mt-4 max-sm:mt-2"
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
         <label className="flex items-center gap-2 text-sm">

@@ -294,6 +294,7 @@
     "noResultsHint": "No results. Try other terms or clear the filters.",
     "clearFilters": "Clear filters",
     "filtersToggle": "Filters ({{count}})",
+    "moreActions": "More actions",
     "tabsScrollHint": "Scroll to see more tabs"
   },
   "suppliers": {
