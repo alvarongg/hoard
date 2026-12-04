@@ -10,7 +10,8 @@ import { Pagination } from "../components/catalog/Pagination";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
-import { PAGE_SIZE, emptyState } from "../lib/catalogSearchState";
+import { PAGE_SIZE, activeFilterCount, emptyState } from "../lib/catalogSearchState";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
 import { useScrollRestore } from "../lib/scrollRestore";
 
 /** Global catalog search (all catalogs) with facet filters and a photo grid. */
@@ -60,7 +61,9 @@ export function CatalogsPage() {
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
         <div role="group" aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
-          <CatalogFilters state={state} data={search.data} mode="global" onChange={setState} />
+          <MobileFiltersPanel count={activeFilterCount(state)}>
+            <CatalogFilters state={state} data={search.data} mode="global" onChange={setState} />
+          </MobileFiltersPanel>
         </div>
 
         <section aria-label={t("catalogUx.results")} aria-busy={search.isFetching}>
