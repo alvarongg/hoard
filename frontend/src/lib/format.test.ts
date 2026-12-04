@@ -19,5 +19,6 @@ describe("format helpers", () => {
   });
   it("includes the time in formatDateTime", () => {
     expect(formatDateTime("2026-12-03T10:05:00Z", "es")).toMatch(/^03\/12\/2026,? \d{2}:\d{2}$/);
+    expect(formatDateTime("2026-12-03T10:05:00Z", "es")).not.toMatch(/m\./);
   });
 });

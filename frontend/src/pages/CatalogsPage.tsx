@@ -10,7 +10,7 @@ import { Pagination } from "../components/catalog/Pagination";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
-import { PAGE_SIZE } from "../lib/catalogSearchState";
+import { PAGE_SIZE, emptyState } from "../lib/catalogSearchState";
 import { useScrollRestore } from "../lib/scrollRestore";
 
 /** Global catalog search (all catalogs) with facet filters and a photo grid. */
@@ -79,7 +79,19 @@ export function CatalogsPage() {
                 {t("catalogUx.resultsCount", { count: search.data.total })}
               </p>
               {search.data.items.length === 0 ? (
-                <EmptyState title={t("common.noResults")} />
+                <EmptyState
+                  title={t("common.noResults")}
+                  description={t("ui.noResultsHint")}
+                  action={
+                    <button
+                      type="button"
+                      className="min-h-11 rounded border border-border px-4 py-2 text-sm hover:bg-surface-muted"
+                      onClick={() => setState({ ...emptyState(), q: state.q })}
+                    >
+                      {t("ui.clearFilters")}
+                    </button>
+                  }
+                />
               ) : (
                 <CatalogResultGrid items={search.data.items} />
               )}

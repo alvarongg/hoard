@@ -1,4 +1,4 @@
-import { i18n } from "../i18n/config";
+import i18n from "i18next";
 
 const LOCALES: Record<string, string> = {
   es: "es-AR",
@@ -49,7 +49,7 @@ export function formatDateTime(value: string | Date | null | undefined, language
   const date = parseApiDate(value);
   if (!date) return EMPTY_VALUE;
   return new Intl.DateTimeFormat(resolveLocale(language), {
-    day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit",
+    day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
   }).format(date);
 }
 

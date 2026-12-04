@@ -76,7 +76,7 @@ export function NotificationBell() {
         id="notification-panel"
         role="region"
         aria-label={t("notifications.title")}
-        className="absolute right-0 z-30 mt-2 w-96 max-w-[90vw] rounded-lg border border-border bg-surface p-3 shadow-lg"
+        className="fixed inset-x-2 top-16 z-30 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-lg border border-border bg-surface p-3 shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-96 sm:max-w-[90vw]"
       >
         <h2 className="mb-2 text-sm font-semibold">
           {t("notifications.title")}
@@ -86,12 +86,12 @@ export function NotificationBell() {
             {t("notifications.empty")}
           </p>
         ) : (
-          <MenuList className="flex max-h-96 flex-col gap-2 overflow-y-auto">
+          <MenuList className="flex flex-col gap-2">
             {data?.items.map((n, index) => (
               <MenuItem
                 key={n.key}
                 index={index}
-                className="flex items-start gap-2 text-sm"
+                className="flex min-w-0 items-start gap-2 text-sm"
               >
                 <span
                   aria-hidden="true"
@@ -100,7 +100,7 @@ export function NotificationBell() {
                 <Link
                   to={itemLink(n)}
                   onClick={() => setOpen(false)}
-                  className="hover:underline"
+                  className="min-w-0 break-words hover:underline"
                 >
                   {t(`notifications.kind.${n.kind}`, {
                     title: n.itemTitle,
