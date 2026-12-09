@@ -83,7 +83,7 @@ describe("SupplierCard", () => {
 
   it("renders the combined location when city and country are present", () => {
     renderCard({ city: "New York", country: "US" });
-    expect(screen.getByText("New York, US")).toBeInTheDocument();
+    expect(screen.getByText("New York, United States")).toBeInTheDocument();
   });
 
   it("renders the rating when provided", () => {

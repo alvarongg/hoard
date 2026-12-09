@@ -12,6 +12,7 @@ import { SupplierForm } from "../components/suppliers/SupplierForm";
 import { SupplierFilters } from "../components/suppliers/SupplierFilters";
 import { Button } from "../components/ui/Button";
 import type { Supplier, SupplierCreate, SupplierUpdate } from "../types/supplier";
+import { CARD_GRID } from "../lib/layout";
 
 /**
  * SuppliersPage - Page for managing suppliers.
@@ -196,7 +197,7 @@ export function SuppliersPage() {
             action={canWrite ? <Button requiresWrite onClick={handleCreate}>{t("suppliers.create")}</Button> : undefined}
           />
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className={CARD_GRID}>
             <CardGrid count={suppliers.length}>
               {suppliers.map((supplier, index) => (
                 <CardItem

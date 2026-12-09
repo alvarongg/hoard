@@ -82,6 +82,7 @@ export function CatalogDetailPage() {
           sources={catalogSources(catalog.data)}
           note={t("sources.attribution")}
           testId="catalog-sources"
+          collapsible
         />
       </div>
 

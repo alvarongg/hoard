@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import type { SupplierType } from "../../types/supplier";
 import { Select } from "../ui/Select";
+import { formatCountryName } from "../../lib/format";
 
 interface SupplierFiltersProps {
   typeFilter: string;
@@ -64,7 +65,7 @@ export function SupplierFilters({
     { value: "", label: t("suppliers.filters.all") },
     ...countries.map((country) => ({
       value: country,
-      label: country,
+      label: formatCountryName(country),
     })),
   ];
 
