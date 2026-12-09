@@ -2209,7 +2209,6 @@
   },
   "notifications": {
     "title": "Reminders",
-    "bell": "Reminders: {{count, number}}",
     "empty": "Nothing needs your attention.",
     "kind": {
       "loan_overdue": "{{title}} is {{days}} days overdue (lent to {{detail}})",
@@ -2222,7 +2221,10 @@
       "consumable_out": "{{title}}: out of stock ({{detail}})",
       "consumable_expiring": "{{title}}: expires soon ({{detail}})",
       "consumable_expired": "{{title}}: expired ({{detail}})"
-    }
+    },
+    "bell_one": "Reminders, {{count}} unread",
+    "bell_other": "Reminders, {{count}} unread",
+    "bell_many": "Reminders, {{count}} unread"
   },
   "loans": {
     "title": "Loans",
@@ -2906,5 +2908,8 @@
     "navigation": {
       "wishlistShort": "Wishlist"
     }
+  },
+  "r26c": {
+    "changePasswordButton": "Change password"
   }
 }

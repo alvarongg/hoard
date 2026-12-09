@@ -118,7 +118,7 @@ const ALLOWED_NAME =
   /^(cancel|cancelar|annuler|abbrechen|close|cerrar|fermer|schlie|fechar|view|ver|voir|ansehen|open|abrir|ouvrir|öffnen|back|volver|retour|zurück|voltar|clear|limpiar|effacer|reset filters|filter|filtr|search|buscar|rechercher|suche|pesquis|sort|ordenar|trier|sortier|ordenar|grid|list|lista|liste|tabla|table|tabelle|cards|tarjetas|cartes|karten|cartões|theme|tema|thème|design|language|idioma|langue|sprache|english|espa|fran|deutsch|portugu|log ?out|cerrar sesión|déconnex|abmeld|sair|sign out|show|mostrar|afficher|anzeigen|hide|ocultar|masquer|ausblenden|ocultar|next|siguiente|suivant|weiter|próxim|previous|anterior|précédent|zurück|more|más|plus|mehr|mais|expand|collapse|today|hoy|aujourd|heute|hoje|export|exportar|exporter|dismiss|descartar|ignorer|verwerfen|dispensar|skip|stock history|retry|reintentar|réessayer|erneut|tentar|manage|light|dark|auto|collections)/i;
 
 /** Extra per-page allowances: the viewer own account form. */
-const PAGE_EXTRA: Record<string, RegExp> = { "settings/account": /^(save|guardar|enregistrer|speichern|salvar)$/i };
+const PAGE_EXTRA: Record<string, RegExp> = { "settings/account": /^(change password|cambiar contraseña|changer le mot de passe|passwort ändern|alterar senha|save|guardar|enregistrer|speichern|salvar)$/i };
 
 function pageUnderTest(path: string, element: React.ReactElement, route = path) {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });

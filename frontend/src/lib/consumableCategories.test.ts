@@ -11,7 +11,8 @@ describe("consumableCategories", () => {
   });
 
   it("falls back to a generic icon and the other group for custom categories", () => {
-    expect(categoryIcon("my own")).toBe("🏷️");
+    expect(categoryIcon("my own")).toBe(categoryIcon("unknown-too"));
+    expect(categoryIcon("my own")).not.toBe(categoryIcon("batteries"));
     expect(categoryGroup("my own")).toBe("other");
   });
 

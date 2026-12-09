@@ -1,3 +1,4 @@
+import { Package } from "lucide-react";
 import { consumablePhotoUrl } from "../../services/consumablesApi";
 import type { Consumable } from "../../types/consumable";
 
@@ -14,7 +15,7 @@ export function ConsumablePhoto({ consumable, className = "h-14 w-14" }: Consuma
         aria-hidden="true"
         className={`flex shrink-0 items-center justify-center rounded-md bg-surface-muted text-xl text-content-muted ${className}`}
       >
-        ▢
+        <Package className="h-6 w-6" />
       </span>
     );
   }

@@ -3,32 +3,46 @@ import { formatQuantity } from "../../lib/consumables";
 import { FadeIn } from "../motion";
 import type { ConsumableSummary } from "../../types/consumable";
 
+const COUNTER_TONES = {
+  neutral: "border-border bg-surface",
+  warning: "border-warning-soft-border bg-warning-soft",
+  danger: "border-danger-soft-border bg-danger-soft",
+} as const;
+
+interface CounterProps {
+  label: string;
+  value: number;
+  alert?: keyof typeof COUNTER_TONES;
+  className?: string;
+}
+
+/** Counter tile: alert colours only apply while the value is above zero. */
+function Counter({ label, value, alert = "neutral", className = "" }: CounterProps) {
+  const tone = value > 0 ? alert : "neutral";
+  return (
+    <div className={`rounded-lg border px-3 py-2 sm:px-4 ${COUNTER_TONES[tone]} ${className}`}>
+      <dt className="break-words text-xs text-content-muted">{label}</dt>
+      <dd className="text-xl font-bold">{value}</dd>
+    </div>
+  );
+}
+
 /** Counters plus the list of consumables at or below their minimum. */
 export function LowStockSummary({ summary }: { summary: ConsumableSummary }) {
   const { t, i18n } = useTranslation();
   return (
     <section aria-label={t("consumables.summaryTitle")} className="grid gap-3 md:grid-cols-[auto_1fr]">
       <dl className="grid grid-cols-2 gap-3 text-center sm:grid-cols-5">
-        <div className="rounded-lg border border-border bg-surface px-3 py-2 sm:px-4">
-          <dt className="break-words text-xs text-content-muted">{t("consumables.totalCount")}</dt>
-          <dd className="text-xl font-bold">{summary.total}</dd>
-        </div>
-        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-3 py-2 sm:px-4">
-          <dt className="break-words text-xs text-content">{t("consumables.lowCount")}</dt>
-          <dd className="text-xl font-bold">{summary.lowCount}</dd>
-        </div>
-        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-3 py-2 sm:px-4">
-          <dt className="break-words text-xs text-content">{t("consumables.outCount")}</dt>
-          <dd className="text-xl font-bold">{summary.outCount}</dd>
-        </div>
-        <div className="rounded-lg border border-warning-soft-border bg-warning-soft px-3 py-2 sm:px-4">
-          <dt className="break-words text-xs text-content">{t("consumables.expiringCount")}</dt>
-          <dd className="text-xl font-bold">{summary.expiringCount}</dd>
-        </div>
-        <div className="rounded-lg border border-danger-soft-border bg-danger-soft px-3 py-2 sm:px-4">
-          <dt className="break-words text-xs text-content">{t("consumables.expiredCount")}</dt>
-          <dd className="text-xl font-bold">{summary.expiredCount}</dd>
-        </div>
+        <Counter label={t("consumables.totalCount")} value={summary.total} />
+        <Counter label={t("consumables.lowCount")} value={summary.lowCount} alert="warning" />
+        <Counter label={t("consumables.outCount")} value={summary.outCount} alert="danger" />
+        <Counter label={t("consumables.expiringCount")} value={summary.expiringCount} alert="warning" />
+        <Counter
+          label={t("consumables.expiredCount")}
+          value={summary.expiredCount}
+          alert="danger"
+          className="col-span-2 sm:col-span-1"
+        />
       </dl>
       {summary.low.length > 0 && (
         <FadeIn className="rounded-lg border border-warning-soft-border bg-warning-soft p-3 text-sm">

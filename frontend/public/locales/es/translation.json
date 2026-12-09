@@ -2209,7 +2209,6 @@
   },
   "notifications": {
     "title": "Avisos",
-    "bell": "Avisos: {{count, number}}",
     "empty": "Nada requiere tu atención.",
     "kind": {
       "loan_overdue": "{{title}} lleva {{days}} días vencido (prestado a {{detail}})",
@@ -2222,7 +2221,10 @@
       "consumable_out": "{{title}}: sin stock ({{detail}})",
       "consumable_expiring": "{{title}}: vence pronto ({{detail}})",
       "consumable_expired": "{{title}}: vencido ({{detail}})"
-    }
+    },
+    "bell_one": "Avisos, {{count}} sin leer",
+    "bell_other": "Avisos, {{count}} sin leer",
+    "bell_many": "Avisos, {{count}} sin leer"
   },
   "loans": {
     "title": "Préstamos",
@@ -2906,5 +2908,8 @@
     "navigation": {
       "wishlistShort": "Deseos"
     }
+  },
+  "r26c": {
+    "changePasswordButton": "Cambiar contraseña"
   }
 }

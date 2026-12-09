@@ -86,7 +86,7 @@ export function AccountTab() {
                 {message.text}
               </p>
             )}
-            <Button type="submit">{t("account.save")}</Button>
+            <Button type="submit">{t("r26c.changePasswordButton")}</Button>
           </form>
         </CardContent>
       </Card>
