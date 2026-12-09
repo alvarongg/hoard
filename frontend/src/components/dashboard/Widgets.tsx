@@ -509,7 +509,7 @@ export function ValueHistoryWidget({ data, full }: WidgetProps & { data: { point
       title={t("dashboard.valueChart.title")}
       seeAllTo={to("value-history", full)}
       actions={toggle}
-      className="lg:col-span-2"
+      className="lg:col-span-2 2xl:row-span-2"
     >
       {data.points.length === 0 ? (
         <EmptyLine>{t("dashboard.valueChart.empty")}</EmptyLine>

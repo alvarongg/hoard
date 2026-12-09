@@ -20,9 +20,8 @@ interface ItemTabsProps {
 
 /** Height reserved for the panel so switching tabs does not make the page jump. */
 const PANEL_MIN_HEIGHT = "min-h-[28rem]";
-/** Edge fades on phones hint that the tab strip scrolls horizontally. */
-const MOBILE_FADE =
-  "max-sm:px-6 max-sm:[mask-image:linear-gradient(to_right,transparent,black_1.5rem,black_calc(100%-1.5rem),transparent)]";
+/** Phones: the tabs wrap onto two rows so no label is ever cut; from sm up the strip scrolls. */
+const STRIP = "relative sm:flex-nowrap sm:overflow-x-auto sm:overscroll-x-contain";
 
 function prefersReducedMotion(): boolean {
   return typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -54,7 +53,7 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
 
   return (
     <Tabs value={current} onValueChange={select} className="mt-4">
-      <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={`relative flex-nowrap overflow-x-auto overscroll-x-contain scroll-px-6 [scrollbar-width:none] ${MOBILE_FADE}`}>
+      <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={STRIP}>
         {ITEM_TABS.map((id) => (
           <TabsTrigger key={id} value={id} className="shrink-0 whitespace-nowrap max-sm:min-h-11">
             {t(ITEM_TAB_LABEL_KEYS[id])}

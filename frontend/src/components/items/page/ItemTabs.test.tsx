@@ -48,6 +48,13 @@ describe("ItemTabs", () => {
     expect(spy).toHaveBeenCalledWith(expect.objectContaining({ left: expect.any(Number) }));
   });
 
+  it("wraps the tab strip on phones instead of cutting labels", () => {
+    renderTabs("/x?tab=precios");
+    const list = screen.getByRole("tablist");
+    expect(list).toHaveClass("flex-wrap", "sm:flex-nowrap", "sm:overflow-x-auto");
+    expect(list.className).not.toContain("mask-image");
+  });
+
   it("centres the active tab and clamps to the scrollable range", () => {
     const list = { clientWidth: 300, scrollWidth: 600 } as HTMLElement;
     const tab = (left: number) => ({ offsetLeft: left, offsetWidth: 100 }) as HTMLElement;

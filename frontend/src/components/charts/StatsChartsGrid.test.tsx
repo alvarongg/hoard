@@ -6,7 +6,9 @@ import { StatsChartsGrid } from "./StatsChartsGrid";
 expect.extend(toHaveNoViolations);
 
 vi.mock("react-i18next", () => ({
-  useTranslation: () => ({ t: (key: string) => key }),
+  useTranslation: () => ({
+    t: (key: string, opts?: Record<string, unknown>) => (opts?.charts ? `${key}:${String(opts.charts)}` : key),
+  }),
 }));
 
 interface FakeQuery {
@@ -49,6 +51,11 @@ describe("StatsChartsGrid", () => {
     render(<StatsChartsGrid />);
     expect(screen.queryByText("r26b.stats.chartsEmpty")).not.toBeInTheDocument();
     expect(screen.getAllByText("charts.investmentVsValue").length).toBeGreaterThan(0);
+    // The three empty charts collapse into one row that names them.
+    expect(screen.getByRole("status")).toHaveTextContent(
+      "r26b.stats.chartsEmptySome:charts.categoryDistribution, charts.valuationOverTime, charts.acquisitionTimeline",
+    );
+    expect(screen.queryByText("charts.noData")).not.toBeInTheDocument();
   });
 
   it("does not collapse while data is still loading", () => {

@@ -2913,7 +2913,8 @@
     },
     "stats": {
       "noValueData": "keine Daten",
-      "chartsEmpty": "Noch keine Diagrammdaten. Diagramme erscheinen, sobald deine Artikel einen Kaufpreis oder Wert haben."
+      "chartsEmpty": "Noch keine Diagrammdaten. Diagramme erscheinen, sobald deine Artikel einen Kaufpreis oder Wert haben.",
+      "chartsEmptySome": "Noch keine Daten für: {{charts}}."
     }
   }
 }
