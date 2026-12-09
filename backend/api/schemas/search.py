@@ -53,6 +53,9 @@ class CatalogSearchResultItem(BaseModel):
     subtitle: str | None = None
     catalog_id: str
     cover_image_url: str | None = None
+    platform: str | None = None
+    region: str | None = None
+    release_year: int | None = None
 
 
 class CatalogSearchResult(BaseModel):
