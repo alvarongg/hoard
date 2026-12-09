@@ -251,9 +251,7 @@ select optgroup {
   background-color: var(--color-surface);
   color: var(--color-content);
 }
-select:disabled {
-  opacity: 0.6;
-}
+
 /* Text-like fields follow the tokens (the forms plugin hardcodes white). */
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]):not([type="submit"]):not([type="button"]),
 textarea {
@@ -326,8 +324,9 @@ input:disabled:not([type="checkbox"]):not([type="radio"]),
 textarea:disabled,
 select:disabled {
   background-color: var(--color-disabled-bg) !important;
-  color: var(--color-disabled-fg) !important;
-  opacity: 0.7;
+  color: var(--color-content-muted) !important;
+  -webkit-text-fill-color: var(--color-content-muted);
+  opacity: 1;
   cursor: not-allowed;
 }
 input[type="checkbox"]:disabled,
