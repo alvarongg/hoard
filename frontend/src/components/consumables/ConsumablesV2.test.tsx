@@ -145,3 +145,33 @@ describe("LowStockSummary expiry counters", () => {
     expect(await axe(container)).toHaveNoViolations();
   });
 });
+
+describe("LowStockSummary counter tones", () => {
+  const tile = (label: string) => screen.getByText(label).parentElement as HTMLElement;
+
+  it("keeps zero counters neutral and highlights only the ones above zero", () => {
+    const summary: ConsumableSummary = { total: 4, lowCount: 0, outCount: 0, expiredCount: 0, expiringCount: 2, low: [] };
+    render(<LowStockSummary summary={summary} />);
+    for (const key of ["lowCount", "outCount", "expiredCount"]) {
+      expect(tile(`consumables.${key}`).className).not.toMatch(/warning|danger/);
+    }
+    expect(tile("consumables.expiringCount").className).toMatch(/warning-soft/);
+  });
+
+  it("makes the last counter span both columns on phones so it is not orphaned", () => {
+    const summary: ConsumableSummary = { total: 1, lowCount: 0, outCount: 0, expiredCount: 1, expiringCount: 0, low: [] };
+    render(<LowStockSummary summary={summary} />);
+    expect(tile("consumables.expiredCount").className).toContain("col-span-2");
+    expect(tile("consumables.expiredCount").className).toMatch(/danger-soft/);
+  });
+});
+
+describe("ConsumablesToolbar phone layout", () => {
+  it("lets search and category fill the full width", () => {
+    const filters = { search: "", category: "", lowOnly: false, expiry: "" as const, sort: "name" as const };
+    render(<ConsumablesToolbar filters={filters} categories={CATEGORIES} view="cards" onFilters={vi.fn()} onView={vi.fn()} />);
+    for (const label of ["consumables.search", "consumables.category"]) {
+      expect(screen.getByLabelText(label).closest("div.col-span-2")).not.toBeNull();
+    }
+  });
+});

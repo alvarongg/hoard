@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { categoryGroup, categoryIcon, totalCount } from "../../lib/consumableCategories";
+import { categoryGroup, totalCount } from "../../lib/consumableCategories";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
@@ -38,13 +38,13 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
     },
     ...categories.map((value) => ({
       value,
-      label: `${categoryIcon(value)} ${t(`consumables.categories.${value}`, { defaultValue: value })} (${counts[value] ?? 0})`,
+      label: `${t(`consumables.categories.${value}`, { defaultValue: value })} (${counts[value] ?? 0})`,
       group: t(`consumables.categoryGroups.${categoryGroup(value)}`),
     })),
   ];
   return (
-    <div className="flex flex-wrap items-end gap-4">
-      <div className="w-full sm:w-auto sm:min-w-[14rem] sm:flex-1">
+    <div className="grid grid-cols-2 items-end gap-3 sm:flex sm:flex-wrap sm:gap-4">
+      <div className="col-span-2 w-full sm:w-auto sm:min-w-[14rem] sm:flex-1">
         <Input
           label={t("consumables.search")}
           type="search"
@@ -52,7 +52,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, search: e.target.value })}
         />
       </div>
-      <div className="w-full sm:w-auto sm:min-w-[12rem]">
+      <div className="col-span-2 w-full sm:w-auto sm:min-w-[12rem]">
         <Select
           label={t("consumables.category")}
           options={options}
@@ -60,7 +60,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, category: e.target.value })}
         />
       </div>
-      <div className="w-full sm:w-auto sm:min-w-[10rem]">
+      <div className="w-full min-w-0 sm:w-auto sm:min-w-[10rem]">
         <Select
           label={t("consumables.expiryFilter")}
           options={EXPIRY_FILTERS.map((value) => ({ value, label: t(`consumables.expiryFilters.${value || "all"}`) }))}
@@ -68,7 +68,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, expiry: e.target.value as ExpiryFilter })}
         />
       </div>
-      <div className="w-full sm:w-auto sm:min-w-[10rem]">
+      <div className="w-full min-w-0 sm:w-auto sm:min-w-[10rem]">
         <Select
           label={t("consumables.sortBy")}
           options={SORTS.map((value) => ({ value, label: t(`consumables.sorts.${value}`) }))}
@@ -76,7 +76,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
           onChange={(e) => onFilters({ ...filters, sort: e.target.value as ConsumableSort })}
         />
       </div>
-      <label className="flex items-center gap-2 pb-2 text-sm">
+      <label className="col-span-2 flex items-center gap-2 pb-2 text-sm sm:col-span-1">
         <input
           type="checkbox"
           checked={filters.lowOnly}
@@ -84,7 +84,7 @@ export function ConsumablesToolbar({ filters, categories, counts = {}, view, onF
         />
         {t("consumables.lowOnly")}
       </label>
-      <div role="group" aria-label={t("consumables.view")} className="flex gap-2">
+      <div role="group" aria-label={t("consumables.view")} className="col-span-2 flex gap-2 sm:col-span-1">
         {VIEWS.map((option) => (
           <Button
             key={option}

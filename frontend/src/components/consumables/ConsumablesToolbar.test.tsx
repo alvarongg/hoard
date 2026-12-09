@@ -67,7 +67,8 @@ describe("CategoryBadge", () => {
   it("shows the translated name with an icon for built-in categories", () => {
     render(<CategoryBadge category="packaging" />);
     expect(screen.getByRole("status")).toHaveTextContent("consumables.categories.packaging");
-    expect(screen.getByText("📦")).toHaveAttribute("aria-hidden", "true");
+    const icon = screen.getByRole("status").querySelector("svg");
+    expect(icon).toHaveAttribute("aria-hidden", "true");
   });
 
   it("falls back to the raw text for custom categories", () => {
