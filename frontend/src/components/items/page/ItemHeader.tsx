@@ -15,7 +15,7 @@ interface ItemHeaderProps {
   message: string | null;
 }
 
-const FACT = "rounded-md border border-border bg-surface-muted px-2 py-0.5 text-xs text-content";
+const FACT = "flex h-7 min-w-0 max-w-full items-center rounded-md border border-border bg-surface-muted px-2 text-xs text-content";
 
 /** Fixed head of the page: cover, title, origin chips, status and location. */
 export function ItemHeader({ item, message }: ItemHeaderProps) {
@@ -41,8 +41,12 @@ export function ItemHeader({ item, message }: ItemHeaderProps) {
           </li>
           {place && item.locationId && (
             <li className={FACT}>
-              {t("locations.itemSection.title")}:{" "}
-              <Link className="text-accent-fg hover:underline" to={`/locations/${item.locationId}`}>
+              <span className="shrink-0">{t("locations.itemSection.title")}:&nbsp;</span>
+              <Link
+                className="min-w-0 truncate text-accent-fg hover:underline"
+                to={`/locations/${item.locationId}`}
+                title={place.label}
+              >
                 {place.label}
               </Link>
             </li>

@@ -1264,6 +1264,7 @@
     "refresh": "Kurse aktualisieren",
     "refreshing": "Aktualisiere…",
     "refreshError": "Der Kursanbieter ist nicht erreichbar.",
+    "scrollHint": "Die Tabelle seitlich wischen, um alle Spalten zu sehen.",
     "chartTitle": "Dollar {{type}}, letztes Jahr (ARS)",
     "noData": "Noch keine Daten. Aktualisiere die Kurse."
   },
@@ -2874,6 +2875,7 @@
     "loan": "Verleih",
     "prices": "Preise",
     "history": "Verlauf und Einstellungen",
+    "historyShort": "Verlauf",
     "facts": "Objektübersicht",
     "count": "{{count, number}} offen",
     "danger": "Gefahrenbereich",

@@ -1264,6 +1264,7 @@
     "refresh": "Refresh rates",
     "refreshing": "Refreshing…",
     "refreshError": "Could not reach the rate provider.",
+    "scrollHint": "Swipe the table sideways to see every column.",
     "chartTitle": "{{type}} dollar, last year (ARS)",
     "noData": "No data yet. Refresh the rates."
   },
@@ -2874,6 +2875,7 @@
     "loan": "Loan",
     "prices": "Prices",
     "history": "History and settings",
+    "historyShort": "History",
     "facts": "Item summary",
     "count": "{{count, number}} pending",
     "danger": "Danger zone",

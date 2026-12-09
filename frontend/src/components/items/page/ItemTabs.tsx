@@ -20,8 +20,8 @@ interface ItemTabsProps {
 
 /** Height reserved for the panel so switching tabs does not make the page jump. */
 const PANEL_MIN_HEIGHT = "min-h-[28rem]";
-/** Phones: the tabs wrap onto two rows so no label is ever cut; from sm up the strip scrolls. */
-const STRIP = "relative sm:flex-nowrap sm:overflow-x-auto sm:overscroll-x-contain";
+/** One row at every width; the strip scrolls sideways and the active tab is centred. */
+const STRIP = "relative flex-nowrap overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden";
 
 function prefersReducedMotion(): boolean {
   return typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -55,7 +55,13 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
     <Tabs value={current} onValueChange={select} className="mt-4">
       <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={STRIP}>
         {ITEM_TABS.map((id) => (
-          <TabsTrigger key={id} value={id} className="shrink-0 whitespace-nowrap max-sm:min-h-11">
+          <TabsTrigger
+            key={id}
+            value={id}
+            className="shrink-0 whitespace-nowrap max-sm:min-h-11"
+            title={id === "historial" ? t("itemTabs.history") : undefined}
+            aria-label={id === "historial" ? t("itemTabs.history") : undefined}
+          >
             {t(ITEM_TAB_LABEL_KEYS[id])}
             {Boolean(counts[id]) && (
               <span

@@ -36,6 +36,10 @@ export interface CatalogSearchResultItem {
   subtitle: string | null;
   catalogId: string;
   coverImageUrl?: string | null;
+  catalogName?: string | null;
+  platform?: string | null;
+  region?: string | null;
+  releaseYear?: number | null;
 }
 
 /**
