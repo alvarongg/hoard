@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { monthGrid, toIsoDate } from "../../lib/dates";
 import { MaintenanceAgenda } from "./MaintenanceAgenda";
-import { entryLink, entryTone, expiryLink, expiryTone } from "./calendarEvents";
+import { entryLink, entryPrefix, entryTone, expiryLink, expiryTone, groupEntriesByDate } from "./calendarEvents";
 import { useIsPhone } from "../../hooks/useMediaQuery";
 
 import type { ExpiryEvent } from "../../types/consumable";
@@ -37,10 +37,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
   const cells = monthGrid(year, month);
   const today = toIsoDate(new Date());
   const isPhone = useIsPhone();
-  const byDate = new Map<string, MaintenanceEntry[]>();
-  for (const entry of entries) {
-    byDate.set(entry.dueDate, [...(byDate.get(entry.dueDate) ?? []), entry]);
-  }
+  const byDate = groupEntriesByDate(entries);
   const expiriesByDate = new Map<string, ExpiryEvent[]>();
   for (const event of expiries) {
     expiriesByDate.set(event.expiresOn, [...(expiriesByDate.get(event.expiresOn) ?? []), event]);
@@ -99,7 +96,7 @@ export function MaintenanceCalendar({ year, month, entries, expiries = [] }: Mai
                         className={`block line-clamp-2 break-words rounded px-1 text-xs ${entryTone(entry)}`}
                         title={entryTitle(entry, t, i18n.language)}
                       >
-                        {entry.isDone ? `✓ ${t("maintenance.entryDone")}${entry.doneDate && entry.doneDate !== entry.dueDate ? ` (${formatDate(entry.doneDate, i18n.language)})` : ""}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
+                        {entryPrefix(entry, t)}
                         {entry.itemTitle} · {entry.maintenanceType}
                         {(entry.materials?.length ?? 0) > 0 && (
                           <span>

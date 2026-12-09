@@ -2317,7 +2317,8 @@
     "today": "Today",
     "agendaEmpty": "No tasks or expiries this month.",
     "agendaTodayEmpty": "Nothing scheduled today.",
-    "entryDone": "Done"
+    "entryDone": "Done",
+    "entryNext": "Next"
   },
   "tags": {
     "title": "Tags",

@@ -272,7 +272,7 @@ textarea {
 /* Native date pickers need room for "mm/dd/yyyy" plus the picker icon. */
 input[type="date"],
 input[type="datetime-local"] {
-  min-width: 11rem;
+  min-width: min(11rem, 100%);
   max-width: 100%;
 }
 

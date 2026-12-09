@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import type { ExpiryEvent } from "../../types/consumable";
 import type { MaintenanceEntry } from "../../types/maintenance";
-import { entryLink, entryTone, expiryLink, expiryTone } from "./calendarEvents";
+import { entryLink, entryPrefix, entryTone, expiryLink, expiryTone } from "./calendarEvents";
 
 interface MaintenanceAgendaProps {
   title: string;
@@ -52,7 +52,7 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
                   <Link to={entryLink(entry)} className={`flex min-h-11 items-center gap-2 rounded px-2 py-1 text-sm ${entryTone(entry)}`}>
                     <span aria-hidden="true">🔧</span>
                     <span className="break-words">
-                      {entry.isDone ? `✓ ${t("maintenance.entryDone")}${entry.doneDate && entry.doneDate !== entry.dueDate ? ` (${formatDate(entry.doneDate, i18n.language)})` : ""}: ` : entry.isOverdue ? `${t("maintenance.overdue")}: ` : ""}
+                      {entryPrefix(entry, t)}
                       {entry.itemTitle} · {entry.maintenanceType}
                     </span>
                   </Link>

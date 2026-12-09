@@ -14,8 +14,8 @@ describe("index.css form controls", () => {
     expect(css).toMatch(/border-color: var\(--color-border-strong\)/);
   });
 
-  it("gives native date inputs a minimum width", () => {
-    expect(css).toMatch(/input\[type="date"\][\s\S]*?min-width: 11rem/);
+  it("gives native date inputs a minimum width that never exceeds their container", () => {
+    expect(css).toMatch(/input\[type="date"\][\s\S]*?min-width: min\(11rem, 100%\)/);
   });
 });
 
