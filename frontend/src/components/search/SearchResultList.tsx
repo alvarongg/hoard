@@ -24,6 +24,13 @@ interface SearchResultListProps {
   onClearFilters?: () => void;
 }
 
+/** Platform, region and year of a result; never the internal id. */
+function meta(item: CatalogSearchResultItem): string {
+  return [item.platform ?? item.catalogName, item.region, item.releaseYear]
+    .filter((v) => v !== null && v !== undefined && v !== "")
+    .join(" · ");
+}
+
 /**
  * Accessible list of search results.
  */
@@ -120,9 +127,11 @@ export function SearchResultList({
                   </p>
                 )}
               </div>
-              <span className="ml-3 shrink-0 text-xs text-content-muted">
-                {item.catalogId}
-              </span>
+              {meta(item) && (
+                <span className="ml-3 shrink-0 text-right text-xs text-content-muted">
+                  {meta(item)}
+                </span>
+              )}
             </div>
           </button>
         </RowItem>

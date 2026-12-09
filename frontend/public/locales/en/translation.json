@@ -2874,6 +2874,7 @@
     "loan": "Loan",
     "prices": "Prices",
     "history": "History and settings",
+    "historyShort": "History",
     "facts": "Item summary",
     "count": "{{count, number}} pending",
     "danger": "Danger zone",

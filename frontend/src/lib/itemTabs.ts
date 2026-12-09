@@ -13,7 +13,7 @@ export const ITEM_TAB_LABEL_KEYS: Record<ItemTabId, string> = {
   mantenimiento: "itemTabs.maintenance",
   prestamo: "itemTabs.loan",
   precios: "itemTabs.prices",
-  historial: "itemTabs.history",
+  historial: "itemTabs.historyShort",
 };
 
 /** Falls back to the default tab for a missing or unknown `?tab=` value. */

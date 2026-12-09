@@ -2874,6 +2874,7 @@
     "loan": "Prêt",
     "prices": "Prix",
     "history": "Historique et réglages",
+    "historyShort": "Historique",
     "facts": "Résumé de l'objet",
     "count": "{{count, number}} en attente",
     "danger": "Zone de danger",

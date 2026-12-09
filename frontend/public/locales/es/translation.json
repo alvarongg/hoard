@@ -2874,6 +2874,7 @@
     "loan": "Préstamo",
     "prices": "Precios",
     "history": "Historial y configuración",
+    "historyShort": "Historial",
     "facts": "Resumen del ítem",
     "count": "{{count, number}} pendientes",
     "danger": "Zona de peligro",

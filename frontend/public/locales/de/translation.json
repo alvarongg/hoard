@@ -2874,6 +2874,7 @@
     "loan": "Verleih",
     "prices": "Preise",
     "history": "Verlauf und Einstellungen",
+    "historyShort": "Verlauf",
     "facts": "Objektübersicht",
     "count": "{{count, number}} offen",
     "danger": "Gefahrenbereich",

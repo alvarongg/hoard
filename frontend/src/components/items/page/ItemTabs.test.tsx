@@ -48,10 +48,11 @@ describe("ItemTabs", () => {
     expect(spy).toHaveBeenCalledWith(expect.objectContaining({ left: expect.any(Number) }));
   });
 
-  it("wraps the tab strip on phones instead of cutting labels", () => {
+  it("keeps the tab strip on one scrollable row", () => {
     renderTabs("/x?tab=precios");
     const list = screen.getByRole("tablist");
-    expect(list).toHaveClass("flex-wrap", "sm:flex-nowrap", "sm:overflow-x-auto");
+    expect(list).toHaveClass("flex-nowrap", "overflow-x-auto");
+    expect(list).not.toHaveClass("flex-wrap");
     expect(list.className).not.toContain("mask-image");
   });
 

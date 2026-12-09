@@ -67,12 +67,17 @@ describe("SearchResultList", () => {
     expect(screen.getByText("First-person shooter")).toBeInTheDocument();
   });
 
-  it("displays catalog ID for each item", () => {
-    render(<SearchResultList items={mockItems} />);
+  it("shows platform, region and year and hides the raw id", () => {
+    render(
+      <SearchResultList
+        items={[
+          { ...mockItems[0], platform: "Nintendo 64", region: "PAL", releaseYear: 1998 },
+        ]}
+      />,
+    );
 
-    expect(screen.getByText("N64-001")).toBeInTheDocument();
-    expect(screen.getByText("N64-002")).toBeInTheDocument();
-    expect(screen.getByText("N64-003")).toBeInTheDocument();
+    expect(screen.getByText("Nintendo 64 · PAL · 1998")).toBeInTheDocument();
+    expect(screen.queryByText("N64-001")).not.toBeInTheDocument();
   });
 
   it("calls onSelect when clicking an item", async () => {
