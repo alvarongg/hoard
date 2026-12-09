@@ -67,7 +67,7 @@ export function StatsChartsGrid() {
   return (
     <div className="space-y-4">
       {withData.length > 0 && (
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
+        <div className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${withData.length > 1 ? "lg:grid-cols-2" : ""}`}>
           {withData.map(({ key, Chart }) => (
             <Chart key={key} />
           ))}
