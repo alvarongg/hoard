@@ -12,8 +12,8 @@ export interface Crumb {
 export function Breadcrumb({ items }: { items: Crumb[] }) {
   const { t } = useTranslation();
   return (
-    <nav aria-label={t("catalogUx.breadcrumb")} className="text-sm">
-      <ol className="flex min-w-0 flex-nowrap items-center gap-1 text-content-muted">
+    <nav aria-label={t("catalogUx.breadcrumb")} className="min-w-0 max-w-full overflow-hidden text-sm">
+      <ol className="flex w-full min-w-0 flex-nowrap items-center gap-1 text-content-muted">
         {items.map((crumb, i) => {
           const last = i === items.length - 1;
           return (
