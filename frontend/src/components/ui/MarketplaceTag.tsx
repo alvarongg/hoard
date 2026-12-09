@@ -44,7 +44,7 @@ export function MarketplaceLink({ url, children }: { url: string; children?: Rea
         href={url}
         target="_blank"
         rel="noopener noreferrer"
-        className="break-all text-accent underline"
+        className="break-all text-accent-fg underline"
       >
         {children ?? url}
       </a>

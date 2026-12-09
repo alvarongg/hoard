@@ -46,6 +46,12 @@ describe("SupplierFilters", () => {
     expect(screen.getByLabelText("By country")).toBeInTheDocument();
   });
 
+  it("makes the whole favorites label a 44px hit area", () => {
+    render(<SupplierFilters {...defaultProps} />);
+    const label = screen.getByLabelText("Favorites only").closest("label");
+    expect(label).toHaveClass("min-h-11");
+  });
+
   it("renders favorites checkbox", () => {
     render(<SupplierFilters {...defaultProps} />);
     expect(screen.getByLabelText("Favorites only")).toBeInTheDocument();
@@ -95,9 +101,9 @@ describe("SupplierFilters", () => {
     const countrySelect = screen.getByLabelText("By country");
 
     expect(countrySelect).toHaveDisplayValue("All");
-    expect(screen.getByRole("option", { name: "US" })).toBeInTheDocument();
-    expect(screen.getByRole("option", { name: "ES" })).toBeInTheDocument();
-    expect(screen.getByRole("option", { name: "MX" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "United States" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "Spain" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "Mexico" })).toBeInTheDocument();
   });
 
   it("shows checkbox as checked when favoritesOnly is true", () => {

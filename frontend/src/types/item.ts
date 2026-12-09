@@ -1,3 +1,5 @@
+import type { AutoAssigned } from "./autoAssign";
+import type { ItemOrigin } from "./itemOrigin";
 import type { CatalogImage, ExternalLink, SourceEntry } from "./catalogSearch";
 
 export type ItemCondition =
@@ -80,6 +82,8 @@ export interface ItemParts {
 }
 
 export interface CollectionItem {
+  /** Catalogs / sub-categories linked to the collection by the call that returned this. */
+  autoAssigned?: AutoAssigned[];
   id: string;
   collectionId: string;
   catalogItemId: string;
@@ -92,6 +96,7 @@ export interface CollectionItem {
   purchaseDate: string | null;
   acquisitionType: AcquisitionType | null;
   storageLocation: string | null;
+  locationId?: string | null;
   supplierId: string | null;
   isAuthentic: boolean;
   authenticity?: Authenticity;
@@ -119,6 +124,9 @@ export interface CollectionItem {
   catalogTitle: string | null;
   catalogName: string | null;
   catalogCoverImageUrl?: string | null;
+  /** Remote original of a mirrored cover, tried when the local copy fails. */
+  catalogCoverFallbackUrl?: string | null;
+  origin?: ItemOrigin | null;
   createdAt: string;
   updatedAt: string;
 }

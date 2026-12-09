@@ -56,11 +56,11 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
   };
 
   return (
-    <section aria-labelledby="item-attachments" className="rounded-lg border border-gray-200 p-4">
+    <section aria-labelledby="item-attachments" className="rounded-lg border border-border p-4">
       <h2 id="item-attachments" className="text-lg font-semibold">
         {t("itemExtras.attachments.title")}
       </h2>
-      <p className="text-sm text-gray-600">{t("itemExtras.attachments.hint")}</p>
+      <p className="text-sm text-content-muted">{t("itemExtras.attachments.hint")}</p>
       <div className="mt-3 flex flex-wrap items-end gap-3">
         <Select
           label={t("itemExtras.attachments.kind")}
@@ -75,7 +75,7 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
           onChange={(e) => setTitle(e.target.value)}
         />
         <div className="flex flex-col gap-1">
-          <label htmlFor="attachment-file" className="text-sm font-medium text-gray-700">
+          <label htmlFor="attachment-file" className="text-sm font-medium text-content">
             {t("itemExtras.attachments.upload")}
           </label>
           <input
@@ -90,18 +90,18 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
         </div>
       </div>
       {error && (
-        <p role="alert" className="mt-2 text-sm text-red-700">
+        <p role="alert" className="mt-2 text-sm text-danger-fg">
           {error}
         </p>
       )}
       {list.length === 0 ? (
-        <p className="mt-3 text-sm text-gray-500">{t("itemExtras.attachments.empty")}</p>
+        <p className="mt-3 text-sm text-content-muted">{t("itemExtras.attachments.empty")}</p>
       ) : (
         <ul className="mt-3 flex flex-col gap-2">
           {list.map((a) => (
             <li key={a.id} className="flex flex-wrap items-center gap-3 text-sm">
               <span className="font-medium">{a.title || a.fileName}</span>
-              <span className="text-gray-500">
+              <span className="text-content-muted">
                 {t(`itemExtras.attachments.kinds.${a.kind}`)} · {formatBytes(a.fileSize)}
               </span>
               <Button variant="secondary" type="button" onClick={() => setPreview(a)}
@@ -111,14 +111,14 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
               <a
                 href={attachmentUrl(a.id)}
                 download={a.fileName}
-                className="text-accent underline"
+                className="text-accent-fg underline"
                 aria-label={t("itemExtras.attachments.downloadOf", { name: a.title || a.fileName })}
               >
                 {t("itemExtras.attachments.download")}
               </a>
               {confirmId === a.id ? (
                 <span className="flex items-center gap-2">
-                  <Button
+                  <Button requiresWrite
                     variant="danger"
                     type="button"
                     onClick={() => attachments.remove.mutate(a.id, { onSuccess: () => setConfirmId(null) })}
@@ -130,7 +130,7 @@ export function ItemAttachments({ itemId }: ItemAttachmentsProps) {
                   </Button>
                 </span>
               ) : (
-                <Button variant="danger" type="button" onClick={() => setConfirmId(a.id)}
+                <Button requiresWrite variant="danger" type="button" onClick={() => setConfirmId(a.id)}
                   aria-label={t("itemExtras.attachments.deleteOf", { name: a.title || a.fileName })}>
                   {t("itemExtras.attachments.delete")}
                 </Button>

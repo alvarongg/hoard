@@ -1,3 +1,4 @@
+import { Money } from "../ui/Money";
 import { useId, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -12,6 +13,7 @@ import {
   type PriceImportOptions,
   type PriceImportReport,
 } from "../../types/priceImport";
+import { SelectControl } from "../ui/Select";
 
 function readFileText(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -93,7 +95,7 @@ export function PriceImportWizard() {
                     <label htmlFor={`${uid}-${field}`} className="block text-xs text-content-muted">
                       {t(`priceImport.fields.${field}`)}
                     </label>
-                    <select
+                    <SelectControl
                       id={`${uid}-${field}`}
                       className={FIELD_CLASS}
                       value={mapping[field] ?? ""}
@@ -105,7 +107,7 @@ export function PriceImportWizard() {
                           {c}
                         </option>
                       ))}
-                    </select>
+                    </SelectControl>
                   </div>
                 ))}
               </div>
@@ -165,7 +167,7 @@ export function PriceImportWizard() {
             <label htmlFor={`${uid}-dup`} className="block text-xs text-content-muted">
               {t("priceImport.onDuplicate")}
             </label>
-            <select
+            <SelectControl
               id={`${uid}-dup`}
               className={FIELD_CLASS}
               value={onDuplicate}
@@ -173,18 +175,18 @@ export function PriceImportWizard() {
             >
               <option value="skip">{t("priceImport.dupSkip")}</option>
               <option value="update">{t("priceImport.dupUpdate")}</option>
-            </select>
+            </SelectControl>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
+            <Button requiresWrite variant="outline" disabled={!ready || run.isPending} onClick={() => run.mutate(false)}>
               {t("priceImport.preview")}
             </Button>
-            <Button disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
+            <Button requiresWrite disabled={!canCommit || run.isPending} onClick={() => run.mutate(true)}>
               {t("priceImport.commit")}
             </Button>
           </div>
           {run.isError && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {run.error instanceof Error ? run.error.message : t("priceImport.error")}
             </p>
           )}
@@ -230,7 +232,7 @@ function ReportCard({ report }: { report: PriceImportReport }) {
                 <td className="py-1 pr-3">{r.row}</td>
                 <td className="py-1 pr-3">{t(`priceImport.status.${r.status}`)}</td>
                 <td className="py-1 pr-3">{r.title ?? "—"}</td>
-                <td className="py-1 pr-3">{r.price ? `${r.price} ${r.currency ?? ""}` : "—"}</td>
+                <td className="py-1 pr-3">{r.price ? <Money amount={r.price} currency={r.currency ?? "USD"} /> : "—"}</td>
                 <td className="py-1">{r.error ?? (r.matchedBy ? t("priceImport.matchedBy", { by: r.matchedBy }) : "")}</td>
               </tr>
             ))}

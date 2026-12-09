@@ -48,7 +48,7 @@
     "wishlist": "Wishlist",
     "search": "Search",
     "stats": "Statistics",
-    "accessories": "Accessories",
+    "accessories": "Stock",
     "export": "Export",
     "import": "Import",
     "backups": "Backups",
@@ -59,7 +59,9 @@
     "maintenance": "Maintenance",
     "trash": "Trash",
     "locations": "Locations",
-    "scan": "Scan"
+    "scan": "Scan",
+    "quick": "Quick access",
+    "more": "More"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",
@@ -76,6 +78,7 @@
     "detail": "Collection Detail",
     "create": "Create Collection",
     "edit": "Edit Collection",
+    "emptyHint": "Create a collection to start organizing your items.",
     "empty": "No collections yet",
     "name": "Name",
     "description": "Description",
@@ -84,7 +87,8 @@
     "multiCategory": "Multi Category",
     "mixed": "Mixed",
     "items": "Items",
-    "itemCount": "{{count}} items",
+    "itemCount_one": "{{count, number}} item",
+    "itemCount_other": "{{count, number}} items",
     "editLabel": "Edit {{name}}",
     "deleteLabel": "Delete {{name}}",
     "deleteConfirm": "Are you sure you want to delete this collection?",
@@ -95,7 +99,13 @@
       "subCategory": "Sub-category",
       "subCategoryRequired": "Sub-category is required for single category collections",
       "mainCategory": "Main Category",
-      "selectMainCategory": "Select main category"
+      "selectMainCategory": "Select main category",
+      "subCategories": "Sub-categories",
+      "subCategoriesHint": "Pick several from the same category, for example Famicom and Famicom Disk System.",
+      "autoCatalogsTitle": "Catalogs that will be assigned automatically",
+      "autoCatalogsNone": "There are no catalogs for these sub-categories yet.",
+      "removeSubCategoryWarning_one": "You are removing {{count, number}} sub-category. Items already added are kept.",
+      "removeSubCategoryWarning_other": "You are removing {{count, number}} sub-categories. Items already added are kept."
     },
     "stats": {
       "title": "Collection Statistics",
@@ -123,19 +133,34 @@
     },
     "grouped": {
       "title": "Items by Category",
-      "itemCount": "{{count}} items",
+      "itemCount_one": "{{count, number}} item",
+      "itemCount_other": "{{count, number}} items",
       "uncategorized": "Uncategorized"
     },
     "emptyFirstItem": "No items in this collection yet. Add your first item to get started.",
     "announceCreated": "{{name}} created",
     "announceCreateError": "Failed to create",
     "announceDeleted": "Deleted",
-    "announceDeleteError": "Failed to delete"
+    "announceDeleteError": "Failed to delete",
+    "manageSubCategories": "Sub-categories",
+    "manageSubCategoriesLabel": "Manage sub-categories and catalogs of {{name}}",
+    "manageSubCategoriesTitle": "Sub-categories and catalogs: {{name}}",
+    "announceSubCategoriesSaved": "Sub-categories saved. Catalogs assigned: {{catalogs}}. Items kept outside the sub-categories: {{items}}.",
+    "announceSubCategoriesError": "Could not save the sub-categories",
+    "subCategoriesSavedSummary": "Saved. Catalogs assigned automatically: {{catalogs}}. Items still in the collection although their sub-category was removed: {{items}}.",
+    "counts": {
+      "label": "Collection totals",
+      "items_one": "{{count, number}} item in the collection",
+      "items_other": "{{count, number}} items in the collection",
+      "wishlist_one": "{{count, number}} wishlist entry",
+      "wishlist_other": "{{count, number}} wishlist entries"
+    }
   },
   "catalogs": {
     "title": "Catalogs",
     "detail": "Catalog Detail",
     "create": "Create Catalog",
+    "emptyHint": "Create a catalog or import an official one to start.",
     "empty": "No catalogs yet",
     "name": "Name",
     "description": "Description",
@@ -148,22 +173,22 @@
       "noItems": "This catalog has no items yet",
       "addItem": "Add item",
       "importCsv": "Import CSV",
-      "itemCount_one": "{{count}} item",
-      "itemCount_other": "{{count}} items",
+      "itemCount_one": "{{count, number}} item",
+      "itemCount_other": "{{count, number}} items",
       "pagination": "Catalog items pagination",
       "previousPage": "Previous page",
       "nextPage": "Next page",
-      "pageStatus": "Page {{current}} of {{total}}"
+      "pageStatus": "Page {{current}} of {{total, number}}"
     },
     "csv": {
       "upload": "Import CSV",
       "selectFile": "CSV file",
       "importing": "Importing file...",
       "importComplete": "Import complete",
-      "createdCount_one": "{{count}} item created",
-      "createdCount_other": "{{count}} items created",
-      "errorCount_one": "{{count}} row with errors",
-      "errorCount_other": "{{count}} rows with errors",
+      "createdCount_one": "{{count, number}} item created",
+      "createdCount_other": "{{count, number}} items created",
+      "errorCount_one": "{{count, number}} row with errors",
+      "errorCount_other": "{{count, number}} rows with errors",
       "errorDetail": "Row {{row}}: {{message}}",
       "fileTooLarge": "The file exceeds the 5 MB limit",
       "invalidFileType": "Only .csv files are allowed",
@@ -269,7 +294,12 @@
     "loading": "Loading",
     "close": "Close",
     "emptyTitle": "Nothing here yet",
-    "emptyDescription": "Get started by creating your first item"
+    "emptyDescription": "Get started by creating your first item",
+    "noResultsHint": "No results. Try other terms or clear the filters.",
+    "clearFilters": "Clear filters",
+    "filtersToggle": "Filters ({{count}})",
+    "moreActions": "More actions",
+    "tabsScrollHint": "Scroll to see more tabs"
   },
   "suppliers": {
     "title": "Suppliers",
@@ -307,8 +337,8 @@
     },
     "purchases": {
       "title": "Purchases",
-      "count_one": "{{count}} purchase",
-      "count_other": "{{count}} purchases",
+      "count_one": "{{count, number}} purchase",
+      "count_other": "{{count, number}} purchases",
       "totalSpent": "Total spent"
     },
     "empty": "No suppliers yet",
@@ -329,6 +359,7 @@
     "viewDetails": "View details",
     "backToList": "← Back to Wishlist",
     "itemTitle": "Wishlist Item #{{id}}",
+    "emptyHint": "Add the items you are hunting for and track where you see them.",
     "empty": "No wishlist items yet",
     "acquired": "Acquired",
     "inactive": "Inactive",
@@ -367,7 +398,10 @@
       "searchNotes": "Search Notes",
       "status": "Status",
       "active": "Active",
-      "inactive": "Inactive"
+      "inactive": "Inactive",
+      "collections": "Collections I am looking for it in",
+      "tags": "Tags",
+      "tagsHint": "Comma separated"
     },
     "filters": {
       "priority": "Priority",
@@ -375,7 +409,8 @@
       "status": "Status",
       "activeOnly": "Active only",
       "inactiveOnly": "Inactive only",
-      "includeAcquired": "Include acquired items"
+      "includeAcquired": "Include acquired items",
+      "collection": "Collection"
     },
     "acquire": {
       "title": "Mark as Acquired",
@@ -393,7 +428,7 @@
       "minimum": "Minimum Price",
       "maximum": "Maximum Price",
       "totalSightings": "Total Sightings",
-      "availableCount": "{{count}} currently available",
+      "availableCount": "{{count, number}} currently available",
       "noData": "No data"
     },
     "sightings": {
@@ -443,6 +478,97 @@
     },
     "goals": {
       "title": "Copies to complete or improve"
+    },
+    "collections": {
+      "label": "Target collections"
+    },
+    "priorityBadge": "Priority: {{value}}",
+    "urgencyBadge": "Urgency: {{value}}",
+    "pendingImages_one": "{{count, number}} image to classify",
+    "pendingImages_other": "{{count, number}} images to classify",
+    "view": {
+      "label": "Wishlist view",
+      "cards": "Cards",
+      "list": "List"
+    },
+    "search": {
+      "label": "Search the wishlist",
+      "placeholder": "Title, notes, tags or category",
+      "count_one": "{{count, number}} result",
+      "count_other": "{{count, number}} results"
+    },
+    "list": {
+      "cover": "Cover",
+      "title": "Title",
+      "category": "Category",
+      "collections": "Collections",
+      "priority": "Priority",
+      "urgency": "Urgency",
+      "maxPrice": "Max price",
+      "bestPrice": "Best price",
+      "lastRead": "Last reading",
+      "status": "Status",
+      "actions": "Actions",
+      "active": "Active"
+    },
+    "gotIt": {
+      "title": "I got it",
+      "question": "What do you want to do with this search?",
+      "options": {
+        "add": {
+          "label": "Add it to my collection now",
+          "help": "Creates the item in the collection you pick (condition, price paid, date) and marks the search as acquired."
+        },
+        "link": {
+          "label": "Already loaded: link it to an existing item",
+          "help": "Creates nothing new: uses a copy already in your collection (same catalog) and marks the search as acquired."
+        },
+        "only": {
+          "label": "Only mark as acquired (no item in my collection)",
+          "help": "Closes the search and nothing else."
+        }
+      },
+      "onlyWarning": "Note: the item will not appear in your collection. You can reopen the search later.",
+      "noCopies": "There are no copies of this item in your collections. Pick the first option to create it.",
+      "pickCopy": "Item in your collection",
+      "pickCopyPlaceholder": "Pick a copy",
+      "confirmLink": "Link and mark acquired",
+      "confirmOnly": "Mark as acquired"
+    },
+    "reopen": {
+      "button": "Reopen search",
+      "confirm": "Reopen the search? The acquired mark is removed; the item in your collection, if any, is not deleted."
+    },
+    "detail": {
+      "actions": "Search actions",
+      "editSearch": "Edit search",
+      "searchBlock": "Search"
+    },
+    "acquiredNotice": {
+      "linked": "Acquired on {{date}}.",
+      "viewItem": "View the item in the collection",
+      "unlinked": "Marked as acquired on {{date}}, with no item in your collection."
+    },
+    "lowest": {
+      "title": "Lowest sighted price",
+      "noState": "State not set",
+      "outOfStock": "Out of stock",
+      "allOut": "Out of stock in every shop",
+      "readOn": "Read {{date}}",
+      "viewWatch": "Open the price watch of {{store}}",
+      "assumedCurrency": "Currency assumed",
+      "vsPriceCharting": "{{pct}}% vs PriceCharting",
+      "pcOnly": "PriceCharting reference, not sighted in any shop",
+      "pcOnlyAria": "PriceCharting reference {{price}} ({{condition}}), not sighted in any shop",
+      "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filters",
+      "showMore": "Show {{count, number}} more",
+      "owned": "Have it",
+      "ownedElsewhere": "Have it",
+      "seeking": "Seeking",
+      "offlineNotice": "No connection: showing the last saved wishlist. Prices may be out of date."
     }
   },
   "errors": {
@@ -514,6 +640,29 @@
       "toolUnavailable": "PostgreSQL client unavailable",
       "invalidFrequency": "Invalid frequency",
       "invalidRetention": "Invalid retention"
+    },
+    "saveFailed": "Could not save",
+    "api": {
+      "subCategoryNotFound": "The selected sub-category no longer exists. Reload the page and pick another one.",
+      "subCategoriesSameCategory": "All sub-categories must belong to the same category.",
+      "subCategoryRequired": "Pick at least one sub-category.",
+      "duplicateName": "An active collection with that name already exists.",
+      "server": "The server could not complete the operation. Try again; if it keeps happening, check the logs.",
+      "validationFields": "Check these fields: {{fields}}",
+      "itemOtherCategory": "This item is from another category ({{item}}). This collection is single-category ({{collection}}). Change the collection type to multi-category or pick another item."
+    },
+    "actionFailed": "The action failed: {{message}}",
+    "render": {
+      "title": "Something went wrong",
+      "description": "We could not show this screen. You can retry or go back home.",
+      "retry": "Retry",
+      "home": "Back to home"
+    },
+    "pageNotFound": {
+      "title": "Page not found",
+      "description": "The address you are looking for does not exist or was moved.",
+      "home": "Go to home",
+      "search": "Search"
     }
   },
   "search": {
@@ -521,17 +670,18 @@
     "placeholder": "Search catalog items...",
     "results": "Search Results",
     "resultsLabel": "Search results",
-    "resultCount": "{{count}} results found",
+    "resultCount_one": "{{count, number}} result found",
+    "resultCount_other": "{{count, number}} results found",
     "noResults": "No results found",
     "noResultsHint": "Try adjusting your search or filters",
     "enterQuery": "Enter a search term to begin",
     "clearSearch": "Clear search",
     "searching": "Searching...",
     "searchHint": "Enter a search term",
-    "degradedMode": "Using basic search mode. Some features may be limited.",
+    "degradedMode": "This search uses basic text matching, so ranking and typo tolerance are off.",
     "fuzzyMode": "Using fuzzy search to find close matches.",
     "pagination": "Search results pagination",
-    "pageStatus": "Page {{current}} of {{total}}",
+    "pageStatus": "Page {{current}} of {{total, number}}",
     "filters": {
       "title": "Filters",
       "mainCategory": "Main Category",
@@ -562,6 +712,7 @@
     "latest": "Latest prices",
     "refreshValue": "Refresh market value",
     "noCompatiblePrice": "No compatible price to update the value",
+    "emptyHint": "Prices you record for this item will appear here.",
     "empty": "No price history",
     "incompleteShort": "incomplete",
     "deleteEntry": "Delete price from {{date}}"
@@ -601,7 +752,8 @@
       "totalOutflow": "Outflow",
       "totalInflow": "Inflow",
       "roi": "ROI",
-      "roiUnavailable": "no data"
+      "roiUnavailable": "no data",
+      "incomplete": "Some amounts have no exchange rate and are not counted."
     }
   },
   "stats": {
@@ -616,7 +768,9 @@
     "byCategory": "By category",
     "timeline": "Timeline",
     "empty": "No data to show",
-    "retry": "Retry"
+    "retry": "Retry",
+    "itemsWithoutRate_one": "{{count, number}} item left out of the totals: no exchange rate for their currency",
+    "itemsWithoutRate_other": "{{count, number}} items left out of the totals: no exchange rate for their currency"
   },
   "charts": {
     "valuationOverTime": "Value over time",
@@ -632,7 +786,9 @@
       "investmentVsValue": "Comparison of invested vs. current value",
       "categoryDistribution": "Accumulated current value per category",
       "acquisitionTimeline": "Number of items acquired per period"
-    }
+    },
+    "prevPoint": "Previous point",
+    "nextPoint": "Next point"
   },
   "accessories": {
     "title": "Accessories",
@@ -646,8 +802,8 @@
     "reorderQuantity": "Reorder quantity",
     "unitCost": "Unit cost",
     "supplier": "Supplier",
-    "lowStock": "Low stock: {{count}}",
-    "inStock": "In stock: {{count}}",
+    "lowStock": "Low stock: {{count, number}}",
+    "inStock": "In stock: {{count, number}}",
     "lowStockTitle": "Low stock",
     "noLowStock": "No stock alerts",
     "suggestedReorder": "Avail. {{available}} · reorder {{reorder}}",
@@ -655,6 +811,155 @@
     "unassign": "Remove",
     "quantityUsed": "Quantity used",
     "empty": "No accessories"
+  },
+  "consumables": {
+    "title": "Stock",
+    "sections": "Stock sections",
+    "tabs": {
+      "consumables": "Consumables",
+      "protection": "Protection (cases, sleeves)"
+    },
+    "add": "Add consumable",
+    "edit": "Edit consumable",
+    "name": "Name",
+    "category": "Category",
+    "categories": {
+      "batteries": "Batteries",
+      "rechargeable": "Rechargeable batteries",
+      "button_cell": "Coin & backup cells (CR2032)",
+      "chargers": "Chargers & cables",
+      "lighting": "Lighting",
+      "cleaning": "Cleaning (alcohol, contact cleaner)",
+      "cloths": "Cloths & swabs",
+      "preservation": "Preservation (silica gel, anti-yellowing, grease)",
+      "adhesives": "Adhesives & chemicals",
+      "tools": "Tools (screwdrivers, tweezers, soldering)",
+      "spare_parts": "Spare parts (belts, rubbers, lenses)",
+      "packaging": "Protection & packaging",
+      "storage": "Storage & organization",
+      "stationery": "Stationery & labeling",
+      "printing": "Printing (ink, paper)",
+      "other": "Other"
+    },
+    "allCategories": "All categories",
+    "unit": "Unit",
+    "initialQuantity": "Initial quantity",
+    "quantity": "Quantity",
+    "minStock": "Minimum stock",
+    "location": "Location",
+    "noLocation": "No location",
+    "notes": "Notes",
+    "photo": "Photo",
+    "removePhoto": "Remove photo",
+    "search": "Search",
+    "lowOnly": "Low stock only",
+    "view": "View",
+    "views": {
+      "cards": "Cards",
+      "list": "List"
+    },
+    "status": {
+      "out": "Out of stock",
+      "low": "Low stock",
+      "ok": "In stock"
+    },
+    "move": "Move stock",
+    "moveFor": "Register a movement for {{name}}",
+    "history": "History",
+    "historyFor": "Stock history of {{name}}",
+    "editFor": "Edit {{name}}",
+    "deleteFor": "Delete {{name}}",
+    "moveTitle": "Stock movement: {{name}}",
+    "historyTitle": "History: {{name}}",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteHint": "It disappears from the stock. Maintenance tasks that use it keep its name.",
+    "kind": "Type",
+    "kinds": {
+      "in": "Entry",
+      "out": "Exit",
+      "adjust": "Adjustment"
+    },
+    "newLevel": "New stock level",
+    "reason": "Reason",
+    "date": "Date",
+    "register": "Register",
+    "currentStock": "Current stock: {{quantity}} {{unit}}",
+    "change": "Change",
+    "balance": "Balance",
+    "noMovements": "No movements yet.",
+    "fromMaintenance": "maintenance",
+    "summaryTitle": "Stock summary",
+    "totalCount": "Consumables",
+    "lowCount": "Low stock",
+    "outCount": "Out of stock",
+    "lowListTitle": "Running low",
+    "emptyHint": "Add a consumable or tool to track stock and expiry dates.",
+    "empty": "No consumables here.",
+    "listLabel": "Consumables",
+    "errors": {
+      "nameRequired": "Name is required",
+      "negative": "Quantities cannot be negative",
+      "photoFailed": "Saved, but the photo could not be uploaded: {{message}}",
+      "categoryUnitRequired": "Choose a category and a unit"
+    },
+    "categoryGroups": {
+      "power": "Power",
+      "care": "Cleaning & preservation",
+      "workshop": "Workshop",
+      "organization": "Packaging & organization",
+      "other": "Other"
+    },
+    "allCategoriesCount": "All categories ({{count, number}})",
+    "customCategory": "Other category...",
+    "customCategoryName": "Name of your own category",
+    "customUnit": "Other unit...",
+    "customUnitName": "Name of your own unit",
+    "units": {
+      "u": "u (units)",
+      "par": "pair",
+      "caja": "box",
+      "paquete": "pack",
+      "rollo": "roll",
+      "mg": "mg (milligrams)",
+      "g": "g (grams)",
+      "kg": "kg (kilograms)",
+      "ml": "ml (millilitres)",
+      "l": "l (litres)",
+      "mm": "mm (millimetres)",
+      "cm": "cm (centimetres)",
+      "m": "m (metres)"
+    },
+    "unitGroups": {
+      "count": "Units",
+      "mass": "Mass",
+      "volume": "Volume",
+      "length": "Length"
+    },
+    "reusable": "Reusable (not used up)",
+    "reusableHint": "Tools are linked to maintenance tasks as needed, but are never deducted from stock.",
+    "reusableBadge": "Reusable: not deducted",
+    "expiresOn": "Expires on",
+    "expiryWarnDays": "Warn (days before)",
+    "newExpiry": "New expiry date",
+    "expiry": {
+      "expired": "Expired on {{date}}",
+      "soon": "Expires {{date}} (in {{days}} d)",
+      "ok": "Expires {{date}}"
+    },
+    "expiryFilter": "Expiry",
+    "expiryFilters": {
+      "all": "All",
+      "expiring": "Expiring soon",
+      "expired": "Expired",
+      "any": "With a date"
+    },
+    "sortBy": "Sort by",
+    "sorts": {
+      "name": "Name",
+      "expiry": "Expiry"
+    },
+    "expiringCount": "Expiring soon",
+    "expiredCount": "Expired"
   },
   "export": {
     "title": "Export",
@@ -776,12 +1081,20 @@
       "audit": "Change log"
     },
     "reduceMotion": "Reduce animations",
-    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting."
+    "reduceMotionHint": "Turns off most interface animations. Also follows your system setting.",
+    "variants": {
+      "title": "Variants in search",
+      "hint": "The same edition that only differs by region or language shows up once.",
+      "group": "Group regional/language variants in search",
+      "region": "Preferred region",
+      "language": "Preferred language"
+    }
   },
   "catalogLibrary": {
     "title": "Official catalogs",
     "description": "Load catalogs published in the project repository.",
-    "items": "items",
+    "items_one": "{{count, number}} item",
+    "items_other": "{{count, number}} items",
     "load": "Load",
     "loading": "Loading…",
     "loaded": "Loaded: {{created}} created, {{updated}} updated, {{skipped}} skipped.",
@@ -801,7 +1114,8 @@
       "addToWishlist": "Add to wishlist"
     },
     "ownership": {
-      "owned": "You already own it in {{count}} collection(s)",
+      "owned_one": "You already own it in {{count, number}} collection",
+      "owned_other": "You already own it in {{count, number}} collections",
       "notOwned": "You don't own this in any collection yet."
     },
     "addToCollection": {
@@ -863,7 +1177,7 @@
     "description": "Missing data you can complete whenever you want.",
     "empty": "No pending items.",
     "missing": "Missing",
-    "markDone": "Completed: {{field}}",
+    "markDone": "Fill in {{field}}",
     "entity": {
       "supplier": "Suppliers",
       "catalog": "Catalogs",
@@ -912,7 +1226,8 @@
     "role": "Role",
     "roles": {
       "admin": "Administrator",
-      "user": "User"
+      "user": "User",
+      "viewer": "Read-only"
     },
     "active": "Active",
     "lastLogin": "Last sign-in",
@@ -949,6 +1264,7 @@
     "refresh": "Refresh rates",
     "refreshing": "Refreshing…",
     "refreshError": "Could not reach the rate provider.",
+    "scrollHint": "Swipe the table sideways to see every column.",
     "chartTitle": "{{type}} dollar, last year (ARS)",
     "noData": "No data yet. Refresh the rates."
   },
@@ -973,11 +1289,13 @@
     "linkFailed": "Could not link. Is it installed and is this origin allowed?",
     "lastUsed": "used {{when}}",
     "neverUsed": "never used",
-    "revoke": "Revoke"
+    "revoke": "Revoke",
+    "outdated": "The installed extension (v{{version}}) is older than {{minimum}}: to recapture fields from the app, download the new zip, replace the folder and press “Reload” in chrome://extensions."
   },
   "priceWatch": {
     "title": "Price watch",
     "description": "Pages the extension checks periodically for this item.",
+    "emptyHint": "Add a price watch from a wishlist item or an item's Prices tab.",
     "empty": "No watched pages yet.",
     "setupExtension": "Set up the extension",
     "inStock": "In stock",
@@ -989,12 +1307,12 @@
     "dueNext": "will be checked next cycle",
     "showHistory": "Show history",
     "hideHistory": "Hide history",
-    "checkNow": "Check now",
+    "checkNow": "Scan now",
     "pause": "Pause",
     "resume": "Resume",
     "nominal": "Change in its own currency:",
-    "needMoreReadings": "At least 2 readings with an exchange rate are needed to compare.",
-    "noReadings": "No readings with an exchange rate yet.",
+    "needMoreReadings": "At least 2 readings are needed to compare.",
+    "noReadings": "No readings with a price yet.",
     "chartTitle": "Price in dollars (left) and pesos (right)",
     "verdict": {
       "insufficient_data": "Not enough data",
@@ -1005,6 +1323,211 @@
       "fx_driven_up": "Up only because of the dollar",
       "fx_driven_down": "Down only because of the dollar",
       "mixed": "Mixed move"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "Due",
+      "pending": "Pending first scan",
+      "error": "Error",
+      "paused": "Paused"
+    },
+    "nextCheck": "Next scan: {{when}}",
+    "errorReason": "Last scan failed: {{reason}}",
+    "unknownError": "unknown reason",
+    "extensionSeen": "Extension last seen: {{when}} ({{minutes}} min ago).",
+    "extensionStale": "The extension has not contacted the server for {{minutes}} min (last: {{when}}). Open Chrome and check the extension popup (permissions, link, pause).",
+    "extensionNever": "The extension has never contacted this server. Install it and link it in Settings > Extension.",
+    "checkRequested": "Scan requested. The extension picks it up within {{minutes}} minutes.",
+    "activity": {
+      "title": "Recent activity",
+      "read": "Reading saved",
+      "failed": "Failed: {{reason}}"
+    },
+    "tooltip": {
+      "original": "Original price",
+      "condition": "Condition",
+      "source": "Source",
+      "currency": "Currency",
+      "previousPage": "Reading from a previous page",
+      "stock": "Stock",
+      "equivalent": "Equivalent"
+    },
+    "daily": {
+      "title": "Daily price",
+      "day": "Day",
+      "price": "Price",
+      "status": "Status",
+      "statuses": {
+        "first": "First reading",
+        "changed": "Changed",
+        "unchanged": "Unchanged",
+        "no_reading": "No reading",
+        "error": "Error"
+      },
+      "stock": "Stock"
+    },
+    "stock": {
+      "status": {
+        "in_stock": "In stock",
+        "low": "Low stock",
+        "last_one": "Last one",
+        "out_of_stock": "Out of stock",
+        "preorder": "Pre-order"
+      },
+      "withQuantity": "{{status}} ({{count, number}})",
+      "detected": "Detected from {{why}}",
+      "source": {
+        "sel": "Selected element",
+        "ld": "Structured data",
+        "inv": "Inventory",
+        "meta": "Page meta",
+        "attr": "Page attribute",
+        "text": "Text",
+        "dom": "Buy button",
+        "custom": "Custom pattern"
+      }
+    },
+    "otherCurrencyExcluded": "{{count, number}} reading(s) in another currency than {{currency}} are left out of the analysis.",
+    "edit": {
+      "button": "Edit",
+      "title": "Edit price watch",
+      "url": "Page URL",
+      "label": "Name",
+      "interval": "Check every (minutes)",
+      "currency": "Currency of the prices on this page",
+      "currencyAuto": "Detect automatically",
+      "currencyHelp": "Detection uses the symbol or code in the text, then the page data. Pick a currency to force it.",
+      "numberFormat": "Number format",
+      "formats": {
+        "auto": "Automatic",
+        "eu": "1.234,56 (comma decimal)",
+        "us": "1,234.56 (dot decimal)"
+      },
+      "fields": {
+        "name": "Name",
+        "price": "Price",
+        "stock": "Stock",
+        "url": "URL",
+        "selectors": "Selectors",
+        "currency_override": "Currency",
+        "number_format": "Number format",
+        "interval_minutes": "Interval",
+        "enabled": "Enabled",
+        "label": "Name",
+        "currency_hint": "Currency hint"
+      },
+      "css": "CSS selector",
+      "xpath": "XPath",
+      "stockPattern": "Stock pattern (regex)",
+      "regex": "Regular expression",
+      "regexStatus": "Status when it matches",
+      "regexStatusAuto": "From the quantity",
+      "regexGroup": "Quantity group",
+      "pickHelp": "To pick an element on the page again use “Recapture in the extension”: it opens the page with a panel that lists every field (name, price, currency, stock), shows the value it reads and lets you mark it with a click. If you changed the URL here, that URL is opened.",
+      "rereadNote": "Saving hides the old readings and asks the extension to read this page again right away.",
+      "errors": {
+        "url": "Enter a valid http(s) URL.",
+        "interval": "The interval must be a whole number of at least 15 minutes.",
+        "regex": "The regular expression is invalid or longer than 200 characters.",
+        "noChanges": "There is nothing to save."
+      },
+      "test": {
+        "title": "Test the reading",
+        "help": "Paste the texts the shop shows to see how they are read with this setup.",
+        "priceText": "Price text",
+        "stockText": "Stock text",
+        "run": "Test",
+        "failed": "The test could not run.",
+        "noPrice": "No price could be read from that text.",
+        "noStock": "No stock information in that text.",
+        "price": "Price: {{value}} (currency: {{source}})"
+      },
+      "currencySource": {
+        "manual": "manual",
+        "structured": "page data",
+        "detected": "symbol in text",
+        "hint": "shop default",
+        "override": "set by hand",
+        "symbol": "symbol in the text",
+        "jsonld": "page data",
+        "setting": "$ symbol setting",
+        "assumed": "assumed"
+      },
+      "history": {
+        "title": "Configuration history",
+        "entry": "Version {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "Recapture in the extension",
+      "pickField": "Pick {{field}}",
+      "started": "The page opened with the extension panel: mark each field there, test it and press “Save and re-read”.",
+      "openExtensionSettings": "Go to Settings → Extension",
+      "priceCharting": "This watch reads PriceCharting with built-in selectors, so it is not recaptured by selector. Fix the PriceCharting URL instead.",
+      "editPriceChartingUrl": "Edit the PriceCharting URL",
+      "errors": {
+        "not_installed": "The extension was not detected. Install and link it to recapture.",
+        "outdated": "The installed extension is older than 0.4.0 and does not understand recapture. Update it (download the new zip and reload it).",
+        "forbidden": "The extension does not allow this origin. Rebuild it with this app's origin.",
+        "no_link": "The extension is not linked to your account. Link it in Settings.",
+        "not_found": "The extension did not find this watch in your account.",
+        "pricecharting": "PriceCharting watches are not recaptured by selector.",
+        "needs_permission": "The tab was opened but the site permission is missing. Open the extension popup and press “Allow site and start”.",
+        "cannot_inject": "The panel could not be opened in that tab (chrome:// pages, Chrome Web Store, or no site permission).",
+        "bad_request": "The extension rejected the request. Check the URL."
+      }
+    },
+    "reasons": {
+      "noCurrency": "Cannot compare: the price has no currency defined. Pick this watch's currency.",
+      "noFxRate": "No {{currency}}->USD rate: set it in Settings -> Currencies. The price in {{currency}} is still shown.",
+      "fewReadings": "At least 2 readings are needed to compare (there are {{count, number}})."
+    },
+    "currency": {
+      "assumedChip": "Assumed currency: {{currency}} (the $ symbol is ambiguous)",
+      "undefinedChip": "Currency not defined",
+      "undefinedShort": "currency not defined",
+      "change": "Change",
+      "define": "Define",
+      "selectLabel": "Currency of this watch",
+      "saved": "Currency set: existing readings are being recalculated.",
+      "automatic": "Automatic",
+      "nativeChart": "Price in {{currency}} (no rate to convert)",
+      "assumedTitle": "Assumed currency"
+    },
+    "condition": {
+      "title": "State in this shop",
+      "condition": "Condition",
+      "completeness": "Completeness",
+      "unset": "Not set",
+      "conditions": {
+        "sealed": "New / sealed",
+        "used": "Used",
+        "graded": "Graded"
+      },
+      "completenessOptions": {
+        "complete": "Complete (CIB)",
+        "loose": "Loose (no box)",
+        "box_only": "Box only",
+        "manual_only": "Manual only"
+      },
+      "help": "Pick the state the item has in this shop. It is compared with the PriceCharting price of the same state.",
+      "suggestion": "Suggested from the shop text: {{condition}} {{completeness}}",
+      "apply": "Use suggestion"
+    },
+    "compare": {
+      "no_condition": "Set the item's state in this shop to compare it with PriceCharting.",
+      "no_price": "No shop price read yet, so there is nothing to compare.",
+      "no_reference": "No PriceCharting reference for this condition ({{condition}}).",
+      "no_fx": "No exchange rate {{currency}} to USD: cannot compare.",
+      "editUrl": "Edit the PriceCharting URL",
+      "verdict": {
+        "below": "{{pct}}% below PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}}% above PriceCharting ({{condition}}, {{price}})",
+        "match": "Matches PriceCharting ({{condition}}, {{price}}, ±{{tolerance}}%)"
+      },
+      "referenceOn": "Reference from {{date}}",
+      "referenceStale": "Old reference: {{date}} ({{days}} days)",
+      "assumedCurrency": "Assumed shop currency: {{currency}}"
     }
   },
   "catalogUx": {
@@ -1026,20 +1549,23 @@
       "screenshot": "Screenshot",
       "console": "Console",
       "photo": "Photo",
-      "other": "Other"
+      "other": "Other",
+      "insert": "Insert",
+      "unassigned": "Unclassified"
     },
     "breadcrumb": "Breadcrumb",
     "backToResults": "Back to results",
     "searchAll": "Search all catalogs…",
     "searchInCatalog": "Search this catalog…",
     "results": "Results",
-    "resultsCount": "{{count}} results",
-    "catalogList": "Available catalogs ({{count}})",
+    "resultsCount_one": "{{count, number}} result",
+    "resultsCount_other": "{{count, number}} results",
+    "catalogList": "Available catalogs ({{count, number}})",
     "edited": "Edited",
     "filters": {
       "title": "Filters",
       "clear": "Clear filters",
-      "showMore": "Show {{count}} more",
+      "showMore": "Show {{count, number}} more",
       "showLess": "Show less",
       "year": "Year",
       "yearFrom": "Year from",
@@ -1078,7 +1604,7 @@
       "label": "Results pagination",
       "prev": "Previous",
       "next": "Next",
-      "status": "Page {{current}} of {{total}}"
+      "status": "Page {{current}} of {{total, number}}"
     },
     "variants": {
       "title": "Other editions"
@@ -1104,7 +1630,7 @@
     "mirror": {
       "title": "Offline images",
       "description": "Downloads catalog images to the server so the app works without internet.",
-      "progress": "Offline images: {{done}}/{{total}}",
+      "progress": "Offline images: {{done}}/{{total, number}}",
       "disk": "Using {{used}}; {{free}} free",
       "counts": "Pending: {{pending}} · Failed: {{failed}}",
       "running": "downloading",
@@ -1112,11 +1638,11 @@
       "resume": "Resume download",
       "retryFailed": "Retry failed",
       "stop": "Stop",
-      "failures": "Failed ({{count}})",
+      "failures": "Failed ({{count, number}})",
       "loadError": "Could not read the status",
       "startError": "Could not start the download",
       "missing": "No image at the source: {{missing}}",
-      "retrying": "Automatic retry pending: {{count}}",
+      "retrying": "Automatic retry pending: {{count, number}}",
       "reasonsTitle": "Reasons",
       "status": {
         "failed": "Failed",
@@ -1138,7 +1664,45 @@
         "not_found": "no image at the source"
       }
     },
-    "didYouMean": "No exact matches. Showing results similar to: {{title}}"
+    "didYouMean": "No exact matches. Showing results similar to: {{title}}",
+    "regional": {
+      "title": "Region and language variants",
+      "hint_one": "This edition exists in {{count, number}} variant. Pick the specific one to add it to your collection or wishlist.",
+      "hint_other": "This edition exists in {{count, number}} variants. Pick the specific one to add it to your collection or wishlist.",
+      "compare": "Variant comparison",
+      "variant": "Variant",
+      "current": "Current",
+      "count_one": "{{count, number}} variant",
+      "count_other": "{{count, number}} variants",
+      "fields": {
+        "region": "Region",
+        "country": "Country",
+        "language": "Language",
+        "releaseDate": "Release",
+        "barcode": "Barcode",
+        "sku": "SKU",
+        "publisher": "Publisher",
+        "coverImageUrl": "Cover",
+        "pricechartingUrl": "PriceCharting"
+      }
+    },
+    "unassigned": {
+      "title": "Unclassified images",
+      "hint": "Pictures brought from the web with the browser extension. Choose which part each one shows.",
+      "badge_one": "{{count, number}} pending",
+      "badge_other": "{{count, number}} pending",
+      "assign": "Which part is it?",
+      "choose": "Choose part…",
+      "makeCover": "Use as cover",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Delete",
+      "saved": "Changes saved",
+      "error": "The change could not be saved",
+      "readOnly": "An administrator must classify these images.",
+      "pageSource": "Web page",
+      "imageSource": "Original image"
+    }
   },
   "parts": {
     "title": "Parts",
@@ -1219,7 +1783,7 @@
       "extras": "Extras"
     },
     "choose": "Choose parts",
-    "chosenCount": "{{held}} of {{total}}",
+    "chosenCount": "{{held}} of {{total, number}}",
     "retired": "part removed from the catalog"
   },
   "addItem": {
@@ -1235,7 +1799,13 @@
     "country": "Country (ISO-2)",
     "purchaseDate": "Purchase date",
     "submit": "Add to collection",
-    "error": "Could not add the item"
+    "error": "Could not add the item",
+    "otherCategory": "Belongs to another category ({{category}}); this collection is single-category.",
+    "convert": {
+      "button": "Convert the collection to multi-category and add",
+      "explain": "The collection will no longer be limited to one category and can hold items of any category. This cannot be reverted automatically.",
+      "confirm": "Convert and add"
+    }
   },
   "photos": {
     "title": "Photos",
@@ -1281,9 +1851,9 @@
       "purchaseDate": "Purchase date",
       "warrantyExpires": "Warranty expires",
       "warranty": {
-        "active": "Warranty active · {{count}} d left",
-        "expiringSoon": "Warranty ends soon · {{count}} d left",
-        "expired": "Warranty expired {{count}} d ago"
+        "active": "Warranty active · {{count, number}} d left",
+        "expiringSoon": "Warranty ends soon · {{count, number}} d left",
+        "expired": "Warranty expired {{count, number}} d ago"
       }
     },
     "attachments": {
@@ -1452,10 +2022,11 @@
       "paid": "Paid",
       "value": "Estimated value",
       "gain": "Unrealized gain",
-      "paidUnknown": "{{count}} without purchase price",
-      "sources": "Value: {{pc}} PriceCharting, {{obs}} observed, {{paid}} = amount paid",
+      "paidUnknown": "{{count, number}} without purchase price",
+      "sources": "Estimated value: {{pc}} items at PriceCharting price, {{obs}} at an observed price, {{paid}} at what you paid (no market price yet).",
       "goals": "Goal progress",
-      "noGoal": "{{count}} items",
+      "noGoal_one": "{{count, number}} item",
+      "noGoal_other": "{{count, number}} items",
       "completion": "Progress of {{name}}"
     },
     "wishlist": {
@@ -1486,7 +2057,8 @@
     "movers": {
       "title": "Price movements",
       "period": "Period",
-      "days": "{{count}} days",
+      "days_one": "{{count, number}} day",
+      "days_other": "{{count, number}} days",
       "wishlist": "Wishlist",
       "owned": "My collection (value)",
       "drops": "Biggest drops",
@@ -1503,7 +2075,7 @@
       "underTarget": "{{title}}: {{price}} at {{shop}} (target {{target}})",
       "backInStock": "{{title}} is back in stock at {{shop}}",
       "newLow": "{{title}}: new low {{price}} at {{shop}}",
-      "failing": "{{title}}: {{shop}} failed {{count}} times in a row",
+      "failing": "{{title}}: {{shop}} failed {{count, number}} times in a row",
       "kind": {
         "under_target": "Under target",
         "back_in_stock": "Back in stock",
@@ -1511,7 +2083,7 @@
         "watch_failing": "Watch failing",
         "warranty_expiring": "Warranty expiring"
       },
-      "warranty": "{{title}}: warranty ends on {{date}} ({{count}} d left)"
+      "warranty": "{{title}}: warranty ends on {{date}} ({{count, number}} d left)"
     },
     "activity": {
       "title": "Recent activity",
@@ -1543,7 +2115,7 @@
     "header": "Search my items",
     "headerPlaceholder": "Search my items…",
     "filters": "Filters",
-    "clear": "Clear ({{count}})",
+    "clear": "Clear ({{count, number}})",
     "goals": "Status",
     "photos": "Photos",
     "any": "Any",
@@ -1585,7 +2157,8 @@
       "grid": "Grid",
       "list": "List"
     },
-    "count": "{{count}} results",
+    "count_one": "{{count, number}} result",
+    "count_other": "{{count, number}} results",
     "empty": "No matching items.",
     "emptyHint": "Try removing a filter.",
     "pagination": "Pagination",
@@ -1637,14 +2210,22 @@
   },
   "notifications": {
     "title": "Reminders",
-    "bell": "Reminders: {{count}}",
     "empty": "Nothing needs your attention.",
     "kind": {
       "loan_overdue": "{{title}} is {{days}} days overdue (lent to {{detail}})",
       "loan_due_soon": "{{title}} is due back in {{days}} days (lent to {{detail}})",
       "maintenance_overdue": "{{title}}: {{detail}} is {{days}} days overdue",
-      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days"
-    }
+      "maintenance_due_soon": "{{title}}: {{detail}} due in {{days}} days",
+      "stock_last_one": "{{title}}: last unit available at {{detail}}",
+      "stock_back": "{{title}} is back in stock at {{detail}}",
+      "consumable_low": "{{title}}: low stock ({{detail}})",
+      "consumable_out": "{{title}}: out of stock ({{detail}})",
+      "consumable_expiring": "{{title}}: expires soon ({{detail}})",
+      "consumable_expired": "{{title}}: expired ({{detail}})"
+    },
+    "bell_one": "Reminders, {{count}} unread",
+    "bell_other": "Reminders, {{count}} unread",
+    "bell_many": "Reminders, {{count}} unread"
   },
   "loans": {
     "title": "Loans",
@@ -1655,6 +2236,7 @@
       "overdue": "Overdue",
       "returned": "Returned"
     },
+    "emptyHint": "Lend an item from its Loan tab to track who has it and when it is due back.",
     "empty": "No loans here.",
     "item": "Item",
     "borrower": "Lent to",
@@ -1664,7 +2246,8 @@
     "status": "Status",
     "onLoan": "On loan",
     "returnedOn": "Returned {{date}}",
-    "overdueDays": "{{count}} days overdue",
+    "overdueDays_one": "{{count, number}} day overdue",
+    "overdueDays_other": "{{count, number}} days overdue",
     "lend": "Lend",
     "lendError": "Could not lend this item. It may already be on loan.",
     "lentTo": "Lent to {{name}}",
@@ -1689,18 +2272,56 @@
       "overdue": "Overdue",
       "done": "Done"
     },
+    "emptyHint": "Schedule a task from an item's Maintenance tab and it will show up here.",
     "empty": "No maintenance here.",
     "type": "Type (e.g. battery)",
     "dueDate": "Due date",
     "intervalDays": "Repeat every (days)",
     "schedule": "Schedule",
     "nonePending": "No pending maintenance.",
-    "everyDays": "every {{count}} days",
+    "everyDays_one": "every {{count, number}} day",
+    "everyDays_other": "every {{count, number}} days",
+    "dueToday": "Due today",
+    "dueUpcoming": "Upcoming",
     "overdue": "Overdue",
     "done": "Done",
     "markDone": "Mark done",
     "markDoneFor": "Mark maintenance of {{title}} as done",
-    "history": "Maintenance history"
+    "history": "Maintenance history",
+    "materials": {
+      "title": "Materials",
+      "none": "No materials needed.",
+      "consumable": "Consumable",
+      "quantity": "Quantity needed",
+      "shortage": "Only {{available}} {{unit}} in stock",
+      "remove": "Remove material {{name}}",
+      "add": "Add material",
+      "deleted": "deleted",
+      "short": "short (stock {{available}})",
+      "deductTitle": "Use up the materials?",
+      "deductQuestion": "Subtract these materials from the stock?",
+      "deductYes": "Mark done and subtract",
+      "deductNo": "Mark done without subtracting",
+      "deducted": "stock subtracted",
+      "count_one": "{{count, number}} material",
+      "count_other": "{{count, number}} materials",
+      "countShort_one": "{{count, number}} material, stock is short",
+      "countShort_other": "{{count, number}} materials, stock is short",
+      "unit": "Unit",
+      "reusable": "Reusable: not deducted",
+      "toolUnavailable": "tool not available",
+      "expired": "expired material ({{date}})",
+      "willDeduct": "Will be deducted from stock",
+      "wontDeduct": "Not deducted (reusable)"
+    },
+    "expiryEventTitle": "Expiry of {{name}}",
+    "expirySoon": "Expires: {{name}}",
+    "expiryExpired": "Expired: {{name}}",
+    "today": "Today",
+    "agendaEmpty": "No tasks or expiries this month.",
+    "agendaTodayEmpty": "Nothing scheduled today.",
+    "entryDone": "Done",
+    "entryNext": "Next"
   },
   "tags": {
     "title": "Tags",
@@ -1792,8 +2413,8 @@
   "locations": {
     "title": "Locations",
     "treeLabel": "Location tree",
-    "itemsCount_one": "{{count}} item",
-    "itemsCount_other": "{{count}} items",
+    "itemsCount_one": "{{count, number}} item",
+    "itemsCount_other": "{{count, number}} items",
     "name": "Name",
     "kind": "Type (house, room, box...)",
     "kinds": {
@@ -1810,8 +2431,8 @@
     "condition": "Condition",
     "where": "Location",
     "batchActions": "Actions on selected items",
-    "selectedCount_one": "{{count}} selected",
-    "selectedCount_other": "{{count}} selected",
+    "selectedCount_one": "{{count, number}} selected",
+    "selectedCount_other": "{{count, number}} selected",
     "moveTo": "Move to",
     "noLocation": "No location",
     "moveSelected": "Move selected",
@@ -1821,18 +2442,51 @@
     "create": "Create",
     "deleteConfirm": "Delete \"{{name}}\"? Its items and sub-locations move up to the parent.",
     "whatIsHere": "What is here",
-    "includeDescendants_one": "Include sub-locations ({{count}} item in total)",
-    "includeDescendants_other": "Include sub-locations ({{count}} items in total)",
+    "includeDescendants_one": "Include sub-locations ({{count, number}} item in total)",
+    "includeDescendants_other": "Include sub-locations ({{count, number}} items in total)",
     "emptyHere": "Nothing here yet",
     "emptyHereHint": "Assign items from the \"Unassigned\" list.",
     "unassigned": "Unassigned items",
     "unassignedHint": "Items that have no location yet. Select them and move them into a location.",
     "filterItems": "Filter by title",
     "noUnassigned": "Every item has a location",
+    "treeTitle": "Location tree",
+    "viewUnassigned": "View items without a location",
     "addRoot": "New location",
     "emptyTree": "No locations yet. Create your first one (for example, your house).",
     "pickOne": "Pick a location",
-    "pickOneHint": "Select one from the tree to see what is in it."
+    "pickOneHint": "Select one from the tree to see what is in it.",
+    "removeFromHere": "Remove from location",
+    "picker": {
+      "search": "Search location",
+      "results_one": "{{count, number}} location",
+      "results_other": "{{count, number}} locations",
+      "none": "No location matches",
+      "parent": "Inside",
+      "createAndUse": "Create and use",
+      "createNew": "Create new location"
+    },
+    "itemSection": {
+      "title": "Location",
+      "current": "Stored in:",
+      "none": "No location assigned",
+      "change": "Change location",
+      "choose": "Choose location",
+      "remove": "Remove location"
+    },
+    "assign": {
+      "open": "Add items",
+      "title": "Add items to {{name}}",
+      "collection": "Collection",
+      "allCollections": "All collections",
+      "none": "No items to add",
+      "willMove": "Will move from: {{path}}",
+      "unassignedBadge": "No location",
+      "moveWarning_one": "{{count, number}} item already has another location and will be moved.",
+      "moveWarning_other": "{{count, number}} items already have another location and will be moved.",
+      "submit_one": "Add {{count, number}} item",
+      "submit_other": "Add {{count, number}} items"
+    }
   },
   "labels": {
     "title": "QR labels",
@@ -1865,8 +2519,8 @@
     "noneHint": "Start one from a location.",
     "title": "Audit: {{path}}",
     "backToLocation": "Back to the location",
-    "summary": "Expected {{expected}}, found {{found}}, missing {{missing}}, surplus {{surplus}}.",
-    "summaryShort": "{{found}} found, {{missing}} missing, {{surplus}} surplus",
+    "summary": "Expected {{expected, number}}, found {{found, number}}, missing {{missing}}, surplus {{surplus, number}}.",
+    "summaryShort": "{{found, number}} found, {{missing}} missing, {{surplus, number}} surplus",
     "status": {
       "pending": "To check",
       "found": "Found",
@@ -1931,7 +2585,7 @@
     "added": "Added: {{title}}",
     "matches": "Matches in your catalog",
     "noMatches": "No local matches. You can create the item below.",
-    "owned": "You own {{count}}",
+    "owned": "You own {{count, number}}",
     "add": "Add",
     "addMatch": "Add {{title}}",
     "condition": "Condition",
@@ -1949,10 +2603,11 @@
   },
   "capture": {
     "shoot": "Take photo",
-    "taken": "{{count}} photos queued",
+    "taken_one": "{{count, number}} photo queued",
+    "taken_other": "{{count, number}} photos queued",
     "assigned": "Photo assigned.",
     "assignError": "Could not upload the photo.",
-    "queue": "Queued photos ({{count}})",
+    "queue": "Queued photos ({{count, number}})",
     "empty": "No photos queued.",
     "photoAlt": "Photo {{number}}",
     "assignTo": "Assign to item",
@@ -2035,7 +2690,10 @@
     "providerOff": "Off (manual only)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optional: reaches the internet. Off by default.",
-    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked."
+    "offlineMode": "The server runs in offline mode (OFFLINE_MODE): online sources are blocked.",
+    "dollarCurrency": "Currency the $ symbol stands for",
+    "dollarAuto": "Automatic",
+    "dollarHint": "Used when a shop price says only \"$\", which can be pesos, dollars or another currency. Automatic assumes the app's local currency."
   },
   "roi": {
     "title": "Profit & loss (ROI)",
@@ -2048,7 +2706,8 @@
     "totalPnl": "Total P&L",
     "chartTitle": "Realized vs unrealized by collection",
     "chartDescription": "Profit or loss already realized by sales versus the unrealized valuation of items held",
-    "incomplete": "{{count}} items excluded: an amount could not be converted (missing exchange rate)"
+    "incomplete_one": "{{count, number}} item excluded: an amount could not be converted (missing exchange rate)",
+    "incomplete_other": "{{count, number}} items excluded: an amount could not be converted (missing exchange rate)"
   },
   "insurance": {
     "title": "Insurance report",
@@ -2065,13 +2724,13 @@
     "catalogs": "Catalogs of the collection",
     "noCatalogs": "This collection has no linked catalogs yet",
     "completeness": "Completeness of {{name}}",
-    "ownedOfTotal": "{{owned}} of {{total}}",
-    "missingCount": "{{count}} missing",
+    "ownedOfTotal": "{{owned, number}} of {{total, number}}",
+    "missingCount": "{{count, number}} missing",
     "costToComplete": "~{{cost}} to complete",
-    "wishlisted": "{{count}} in wishlist",
-    "totals": "{{percent}}% complete, {{missing}} missing, about {{cost}} to complete",
+    "wishlisted": "{{count, number}} in wishlist",
+    "totals": "{{percent}}% complete, {{missing, number}} missing, about {{cost}} to complete",
     "missingTitle": "Missing items",
-    "missingSummary": "{{count}} missing, about {{cost}}",
+    "missingSummary": "{{count, number}} missing, about {{cost}}",
     "nothingMissing": "Nothing missing here",
     "noPrice": "No price",
     "inWishlist": "In wishlist (priority {{priority}})",
@@ -2094,7 +2753,8 @@
     "covers": "Covers",
     "spines": "Spines",
     "zoom": "Zoom",
-    "count": "{{count}} items",
+    "count_one": "{{count, number}} item",
+    "count_other": "{{count, number}} items",
     "empty": "No items on this shelf",
     "unassigned": "Unassigned",
     "group": {
@@ -2129,6 +2789,147 @@
       "catalog_manual": "Source: manual (catalog)",
       "catalog": "Source: catalog",
       "none": "No URL: search is used"
+    }
+  },
+  "collectionWishlist": {
+    "title": "Collection wishlist",
+    "badge": "Wishlist",
+    "show": "Show wishlist ({{count, number}})",
+    "add": "Add to wishlist",
+    "addTitle": "Add to this collection's wishlist",
+    "search": "Search the collection's catalogs",
+    "choose": "Catalog item",
+    "noMatches": "No results",
+    "submit": "Add"
+  },
+  "copies": {
+    "duplicateTitle": "You already own this item",
+    "alreadyHere": "Already in this collection: {{count, number}}. A new copy will be copy #{{next}}.",
+    "alreadyElsewhere": "Also in other collections: {{count, number}}. You can reuse it instead of creating a new one.",
+    "existingCopy": "In {{where}} ({{condition}})",
+    "useExisting": "Use the existing copy",
+    "orNewCopy": "Or keep going below to register a new, separate copy.",
+    "copyN": "Copy {{n}}",
+    "countLabel": "Copies: {{count, number}}",
+    "show": "Show copies ({{count, number}})",
+    "hide": "Hide copies",
+    "title": "Compare copies ({{count, number}})",
+    "caption": "Condition of each copy and of each of its parts",
+    "attribute": "Attribute",
+    "current": "this one",
+    "differs": "Differs",
+    "differences": "Rows with differences: {{count, number}}",
+    "identical": "All copies are in the same state.",
+    "conditionOf": "Condition of {{copy}}",
+    "partOf": "{{part}} of {{copy}}",
+    "missing": "Missing"
+  },
+  "itemOrigin": {
+    "label": "Item origin",
+    "category": "Category",
+    "platform": "Platform",
+    "catalog": "Catalog",
+    "region": "Region",
+    "language": "Language",
+    "year": "Year"
+  },
+  "autoAssign": {
+    "catalogOnly": "Catalog “{{catalogs}}” was assigned to collection “{{collection}}”.",
+    "withSub": "Catalog “{{catalogs}}” (and sub-category “{{subs}}”) was assigned to collection “{{collection}}”.",
+    "subOnly": "Sub-category “{{subs}}” was assigned to collection “{{collection}}”.",
+    "view": "View collection",
+    "dismiss": "Dismiss"
+  },
+  "readOnly": {
+    "banner": "Read-only mode: you can browse everything but cannot change data.",
+    "actionDisabled": "Read-only account: this action is not available"
+  },
+  "storeCheck": {
+    "title": "Do I already have it?",
+    "placeholder": "Title, platform or region",
+    "clear": "Clear search",
+    "scan": "Scan",
+    "hint": "Type at least 2 letters to check your collections and your wishlist.",
+    "loading": "Checking…",
+    "verdict": {
+      "owned": "You already have it",
+      "wanted": "You are looking for it",
+      "none": "Not on your lists",
+      "unknown": "Could not check your collections"
+    },
+    "ownedDetail": "Collection: {{collection}} · Condition: {{condition}}",
+    "noCollection": "no collection",
+    "copies_one": "{{count, number}} copy in your collections",
+    "copies_other": "{{count, number}} copies in your collections",
+    "alsoWanted": "It is also on your wishlist.",
+    "wantedPrice": "Wishlist · lowest sighted price {{price}}",
+    "wantedNoPrice": "Wishlist · no price sighted yet",
+    "unknownHint": "Your collections could not be searched (offline?). Only the wishlist was checked, so do not rely on this.",
+    "rowOwned": "Owned: {{title}}",
+    "rowWanted": "Wishlist: {{title}}"
+  },
+  "itemTabs": {
+    "label": "Item sections",
+    "general": "General",
+    "maintenance": "Maintenance",
+    "loan": "Loan",
+    "prices": "Prices",
+    "history": "History and settings",
+    "historyShort": "History",
+    "facts": "Item summary",
+    "count": "{{count, number}} pending",
+    "danger": "Danger zone",
+    "purchase": "Purchase",
+    "noPurchase": "No purchase price recorded.",
+    "paid": "Paid"
+  },
+  "r24b": {
+    "interval": {
+      "days_one": "every {{count, number}} day",
+      "days_other": "every {{count, number}} days",
+      "months_one": "every {{count, number}} month",
+      "months_other": "every {{count, number}} months",
+      "years_one": "every {{count, number}} year",
+      "years_other": "every {{count, number}} years"
+    },
+    "maintenance": {
+      "plannedDone": "Planned {{planned}} · Done {{done}}"
+    },
+    "search": {
+      "yearMinPlaceholder": "e.g. 1990",
+      "yearMaxPlaceholder": "e.g. 2010"
+    }
+  },
+  "r24c": {
+    "scrollHint": "Swipe sideways to see more columns →",
+    "valueDefinition": "Own value: price you saved for each item.",
+    "valueDefinitionMissing": "No own value saved. Home shows an estimate using PriceCharting and what you paid.",
+    "dataCardLink": "Open"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Wishlist"
+    }
+  },
+  "r26b": {
+    "search": {
+      "start": "Start by typing a search term"
+    },
+    "stats": {
+      "noValueData": "no data",
+      "chartsEmpty": "No chart data yet. Charts appear once your items have a purchase price or a value.",
+      "chartsEmptySome": "No data yet for: {{charts}}."
+    }
+  },
+  "r26c": {
+    "changePasswordButton": "Change password"
+  },
+  "r26a": {
+    "variants": {
+      "code": "Code (EAN/SKU)",
+      "link": "Link",
+      "open": "Open",
+      "openNamed": "Open {{name}}"
     }
   }
 }

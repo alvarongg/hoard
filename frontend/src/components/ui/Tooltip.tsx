@@ -12,8 +12,16 @@
  * @see https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/
  */
 
-import { useState, useCallback, useRef, useEffect, ReactElement, cloneElement } from "react";
+import {
+  useState,
+  useCallback,
+  useRef,
+  useEffect,
+  ReactElement,
+  cloneElement,
+} from "react";
 import { useTranslation } from "react-i18next";
+import { TooltipSurface } from "../motion";
 
 interface TooltipProps {
   /** The content to display inside the tooltip */
@@ -30,7 +38,6 @@ export function Tooltip({ content, children }: TooltipProps) {
   const [isVisible, setIsVisible] = useState(false);
   const [position, setPosition] = useState({ top: 0, left: 0 });
   const triggerRef = useRef<HTMLElement>(null);
-  const tooltipRef = useRef<HTMLDivElement>(null);
   const [tooltipId] = useState(() => `tooltip-${++tooltipIdCounter}`);
 
   // Calculate tooltip position based on trigger element
@@ -110,19 +117,20 @@ export function Tooltip({ content, children }: TooltipProps) {
     <>
       {triggerWithProps}
       {isVisible && (
-        <div
-          ref={tooltipRef}
+        <TooltipSurface
           id={tooltipId}
           role="tooltip"
-          className="fixed z-50 max-w-xs rounded-md bg-gray-900 px-3 py-2 text-sm text-white shadow-lg"
+          className="fixed z-50 max-w-xs rounded-md bg-content px-3 py-2 text-sm text-surface shadow-lg"
           style={{ top: position.top, left: position.left }}
           aria-hidden="false"
         >
           {content}
           <span className="sr-only">
-            {t("a11y.pressEscapeToClose", { defaultValue: "Press Escape to close" })}
+            {t("a11y.pressEscapeToClose", {
+              defaultValue: "Press Escape to close",
+            })}
           </span>
-        </div>
+        </TooltipSurface>
       )}
     </>
   );

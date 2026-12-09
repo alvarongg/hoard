@@ -25,7 +25,7 @@ export function PriceChartingUrlEditor({ kind, targetId }: PriceChartingUrlEdito
   if (isLoading) return <p role="status">{t("common.loading")}</p>;
   if (isError || !data) {
     return (
-      <p role="alert" className="text-sm text-red-600">
+      <p role="alert" className="text-sm text-danger-fg">
         {t("pricechartingUrl.loadError")}
       </p>
     );
@@ -36,7 +36,7 @@ export function PriceChartingUrlEditor({ kind, targetId }: PriceChartingUrlEdito
   const commit = (url: string | null) => save.mutate(url, { onSuccess: () => setDraft(null) });
 
   return (
-    <section aria-labelledby={`pcu-${kind}`} className="flex flex-col gap-3 rounded-lg border border-gray-200 p-4" data-origin={data.origin ?? "none"}>
+    <section aria-labelledby={`pcu-${kind}`} className="flex flex-col gap-3 rounded-lg border border-border p-4" data-origin={data.origin ?? "none"}>
       <h3 id={`pcu-${kind}`} className="text-sm font-semibold">
         {t("pricechartingUrl.title")}
       </h3>
@@ -60,10 +60,10 @@ export function PriceChartingUrlEditor({ kind, targetId }: PriceChartingUrlEdito
           {data.origin ? t(`pricechartingUrl.origin.${data.origin}`) : t("pricechartingUrl.origin.none")}
         </p>
         <div className="flex flex-wrap gap-2">
-          <Button type="submit" isLoading={save.isPending}>
+          <Button requiresWrite type="submit" isLoading={save.isPending}>
             {t("pricechartingUrl.save")}
           </Button>
-          <Button
+          <Button requiresWrite
             type="button"
             variant="secondary"
             disabled={!data.ownUrl || save.isPending}
@@ -83,7 +83,7 @@ export function PriceChartingUrlEditor({ kind, targetId }: PriceChartingUrlEdito
             {t("pricechartingUrl.pageName", { name: data.pageName ?? "" })}
           </p>
           {data.nameMismatch && (
-            <p role="alert" className="text-sm text-amber-700">
+            <p role="alert" className="text-sm text-warning-fg">
               {t("pricechartingUrl.mismatch")}
             </p>
           )}

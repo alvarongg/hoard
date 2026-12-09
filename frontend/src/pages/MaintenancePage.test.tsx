@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { MemoryRouter } from "react-router-dom";
-import { describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 
 expect.extend(toHaveNoViolations);
 
@@ -18,6 +18,11 @@ const complete = { mutate: vi.fn() };
 const mockPlanner = vi.fn();
 vi.mock("../hooks/useMaintenancePlanner", () => ({
   useMaintenancePlanner: (range: unknown) => mockPlanner(range),
+}));
+
+const mockExpiries = vi.fn();
+vi.mock("../hooks/useConsumables", () => ({
+  useExpiryEvents: (start?: string, end?: string) => mockExpiries(start, end),
 }));
 
 import { MaintenancePage } from "./MaintenancePage";
@@ -46,6 +51,8 @@ function renderPage() {
 }
 
 describe("MaintenancePage", () => {
+  beforeEach(() => mockExpiries.mockReturnValue({ data: [] }));
+
   it("lists pending maintenance and marks one done", async () => {
     mockPlanner.mockReturnValue({ data: [ENTRY], isLoading: false, isError: false, complete });
     renderPage();
@@ -77,5 +84,46 @@ describe("MaintenancePage", () => {
     expect(await axe(container)).toHaveNoViolations();
     await userEvent.click(screen.getByRole("button", { name: "maintenance.views.calendar" }));
     expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("lists the materials of a task and asks before deducting stock when marking it done", async () => {
+    HTMLDialogElement.prototype.showModal ||= function (this: HTMLDialogElement) {
+      this.setAttribute("open", "");
+    };
+    HTMLDialogElement.prototype.close ||= function (this: HTMLDialogElement) {
+      this.removeAttribute("open");
+    };
+    const withMaterials = {
+      ...ENTRY,
+      hasShortage: true,
+      materials: [
+        { consumableId: "c1", name: "CR2032", unit: "u", quantity: 2, available: 1, shortage: true, consumableDeleted: false },
+      ],
+    };
+    complete.mutate.mockClear();
+    mockPlanner.mockReturnValue({ data: [withMaterials], isLoading: false, isError: false, complete });
+    renderPage();
+    expect(screen.getByText(/CR2032 × 2 u/)).toBeInTheDocument();
+    expect(screen.getByText(/maintenance\.materials\.short/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /maintenance\.markDoneFor/ }));
+    expect(complete.mutate).not.toHaveBeenCalled();
+    await userEvent.click(screen.getByRole("button", { name: "maintenance.materials.deductYes" }));
+    expect(complete.mutate).toHaveBeenCalledWith({ id: "m1", deductStock: true });
+  });
+
+  it("asks for the expiry dates only in the calendar view and draws them", async () => {
+    mockPlanner.mockReturnValue({ data: [ENTRY], isLoading: false, isError: false, complete });
+    mockExpiries.mockImplementation((start?: string) =>
+      start
+        ? { data: [{ consumableId: "g", name: "Glue", expiresOn: iso, status: "soon", daysToExpiry: 3 }] }
+        : { data: undefined },
+    );
+    renderPage();
+    expect(screen.queryByText(/maintenance.expirySoon/)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /maintenance.views.calendar/ }));
+    expect(screen.getByRole("link", { name: /maintenance.expirySoon/ })).toHaveAttribute(
+      "href",
+      "/accessories?consumable=Glue",
+    );
   });
 });

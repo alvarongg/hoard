@@ -115,14 +115,17 @@ export function useAcquireAndAdd(wishlistItemId: string) {
     mutationFn: ({
       collectionItem,
       removeFromWishlist,
+      collectionId,
     }: {
       collectionItem: CollectionItemCreate;
       removeFromWishlist: boolean;
+      collectionId?: string;
     }) =>
       collectorWorkflowApi.acquireAndAdd(
         wishlistItemId,
         collectionItem,
         removeFromWishlist,
+        collectionId,
       ),
     onSuccess: () => {
       void qc.invalidateQueries({ queryKey: ["wishlist"] });

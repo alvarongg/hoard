@@ -4,9 +4,13 @@
  * Requirements: 6.7, 6.8, 6.10
  */
 
+import { useEffect, useMemo } from "react";
 import { useTranslation } from "react-i18next";
+import { useSearchParams } from "react-router-dom";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
+import { filtersFromParams, filtersToParams, countActiveFilters } from "../lib/searchUrlState";
 import { LiveRegion } from "../components/ui/LiveRegion";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
+import { ListSkeleton } from "../components/motion";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { SearchBar } from "../components/search/SearchBar";
 import { SearchFilters } from "../components/search/SearchFilters";
@@ -19,6 +23,8 @@ const PAGE_SIZE = 20;
 
 export function SearchPage() {
   const { t } = useTranslation();
+  const [params, setParams] = useSearchParams();
+  const initialFilters = useMemo(() => filtersFromParams(params), []); // eslint-disable-line react-hooks/exhaustive-deps
   const {
     filters,
     updateFilters,
@@ -29,7 +35,17 @@ export function SearchPage() {
     isLoading,
     isError,
     refetch,
-  } = useSearchState({}, PAGE_SIZE);
+  } = useSearchState(initialFilters, PAGE_SIZE);
+
+  // Keep the URL in sync with the filters (replace: no history spam while typing).
+  const serialized = filtersToParams(filters).toString();
+  useEffect(() => {
+    if (serialized !== params.toString()) setParams(new URLSearchParams(serialized), { replace: true });
+  }, [serialized]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const hasTerm = Boolean(filters.q?.trim());
+  const activeCount = countActiveFilters(filters);
+  const hasCriteria = hasTerm || activeCount > 0;
 
   // Handle search query change
   const handleQueryChange = (q: string) => {
@@ -48,7 +64,7 @@ export function SearchPage() {
   // Derive the screen-reader announcement from current state (no effect needed):
   // once results settle, announce the count or the empty-state message.
   const announcement =
-    !isLoading && data
+    !isLoading && data && hasCriteria
       ? data.total === 0
         ? t("search.noResults")
         : t("search.resultCount", { count: data.total })
@@ -57,21 +73,26 @@ export function SearchPage() {
   const handleClearFilters = () => {
     clearFilters();
   };
+  // Empty-state action: drop the filters but keep what the user typed.
+  const handleClearOnlyFilters = () => {
+    clearFilters();
+    if (filters.q) updateFilters({ q: filters.q });
+  };
 
   if (isError) {
     return (
-      <main>
+      <div>
         <ErrorMessage
           message={t("errors.searchFailed")}
           onRetry={() => refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   return (
-    <main>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+    <div>
+      <h1 className="text-2xl font-bold text-content">
         {t("search.title")}
       </h1>
 
@@ -86,14 +107,14 @@ export function SearchPage() {
       </div>
 
       {/* Search mode notice */}
-      {searchMode === "degraded" && (
+      {Boolean(filters.q?.trim()) && data && searchMode === "degraded" && (
         <div className="mt-4">
           <SearchModeNotice mode={searchMode} />
         </div>
       )}
 
       {/* Filters */}
-      <div className="mt-6">
+      <MobileFiltersPanel count={activeCount} className="mt-6">
         <SearchFilters
           filters={filters}
           onFiltersChange={updateFilters}
@@ -101,11 +122,11 @@ export function SearchPage() {
         <button
           type="button"
           onClick={handleClearFilters}
-          className="mt-2 text-sm font-medium text-blue-600 hover:text-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded dark:text-blue-400"
+          className="mt-2 text-sm font-medium text-accent-fg hover:text-accent-soft-fg focus:outline-none focus:ring-2 focus:ring-accent rounded"
         >
           {t("search.clearFilters")}
         </button>
-      </div>
+      </MobileFiltersPanel>
 
       {/* Results */}
       <section aria-labelledby="results-heading" className="mt-6">
@@ -114,17 +135,15 @@ export function SearchPage() {
         </h2>
 
         {isLoading ? (
-          <LoadingSpinner />
+          <ListSkeleton rows={6} />
         ) : (
           <>
             <SearchResultList
               items={data?.items ?? []}
               onSelect={handleItemSelect}
-              emptyMessage={
-                filters.q || Object.keys(filters).length > 1
-                  ? t("search.noResults")
-                  : t("search.enterQuery")
-              }
+              emptyMessage={hasCriteria ? t("search.noResults") : t("r26b.search.start")}
+              emptyHint={hasCriteria ? t("search.noResultsHint") : null}
+              onClearFilters={activeCount > 0 ? handleClearOnlyFilters : undefined}
             />
 
             {/* Pagination */}
@@ -137,12 +156,12 @@ export function SearchPage() {
                   type="button"
                   onClick={() => setPage((p) => Math.max(0, p - 1))}
                   disabled={page === 0}
-                  className="rounded-md border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800"
+                  className="rounded-md border border-border-strong px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   {t("common.previous")}
                 </button>
 
-                <span className="text-sm text-gray-700 dark:text-gray-300">
+                <span className="text-sm text-content">
                   {t("search.pageStatus", {
                     current: page + 1,
                     total: Math.ceil(resultCount / PAGE_SIZE),
@@ -153,7 +172,7 @@ export function SearchPage() {
                   type="button"
                   onClick={() => setPage((p) => p + 1)}
                   disabled={(page + 1) * PAGE_SIZE >= resultCount}
-                  className="rounded-md border border-gray-300 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800"
+                  className="rounded-md border border-border-strong px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   {t("common.next")}
                 </button>
@@ -165,6 +184,6 @@ export function SearchPage() {
 
       {/* Live region for announcements */}
       {announcement && <LiveRegion message={announcement} />}
-    </main>
+    </div>
   );
 }

@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import type { SupplierType } from "../../types/supplier";
 import { Select } from "../ui/Select";
+import { formatCountryName } from "../../lib/format";
 
 interface SupplierFiltersProps {
   typeFilter: string;
@@ -64,12 +65,12 @@ export function SupplierFilters({
     { value: "", label: t("suppliers.filters.all") },
     ...countries.map((country) => ({
       value: country,
-      label: country,
+      label: formatCountryName(country),
     })),
   ];
 
   return (
-    <div className="flex flex-wrap items-end gap-4 rounded-lg border border-gray-200 bg-gray-50 p-4">
+    <div className="flex flex-wrap items-end gap-4 rounded-lg border border-border bg-surface-muted p-4">
       <div className="min-w-[150px] flex-1">
         <Select
           label={t("suppliers.filters.byType")}
@@ -89,18 +90,18 @@ export function SupplierFilters({
         />
       </div>
 
-      <div className="flex items-center gap-2 pb-1">
+      <div className="flex items-center pb-1">
+        <label
+          htmlFor="favorites-only"
+          className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm font-medium text-content"
+        >
         <input
           type="checkbox"
           id="favorites-only"
           checked={favoritesOnly}
           onChange={(e) => onFavoritesChange(e.target.checked)}
-          className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-2 focus:ring-blue-500"
+          className="h-5 w-5 shrink-0 rounded border-border-strong text-accent-fg focus:ring-2 focus:ring-accent"
         />
-        <label
-          htmlFor="favorites-only"
-          className="text-sm font-medium text-gray-700"
-        >
           {t("suppliers.filters.favorites")}
         </label>
       </div>

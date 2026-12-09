@@ -17,6 +17,7 @@ export interface WishlistFilters {
   urgency?: string;
   isActive?: boolean;
   includeAcquired?: boolean;
+  limit?: number;
 }
 
 export const wishlistApi = {
@@ -61,6 +62,10 @@ export const wishlistApi = {
       method: "POST",
       body: JSON.stringify(toSnakeCase(data)),
     }),
+
+  /** Undo an acquisition: the search is open again (no collection item is deleted). */
+  reopen: (id: string): Promise<WishlistItem> =>
+    fetchApi<WishlistItem>(`/wishlist/${id}/reopen`, { method: "POST" }),
 
   ownership: (collectionId: string, catalogItemId: string): Promise<WishlistOwnership> =>
     fetchApi<WishlistOwnership>(

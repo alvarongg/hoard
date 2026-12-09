@@ -6,12 +6,14 @@ from datetime import date
 
 from fastapi import APIRouter, Depends, Query
 
-from api.dependencies import get_maintenance_service
+from api.dependencies import get_consumable_service, get_maintenance_service
+from api.schemas.consumable import ExpiryEvent
 from api.schemas.maintenance import (
     MaintenanceComplete,
     MaintenanceCompleteResult,
     MaintenanceEntry,
 )
+from api.services.consumable_service import ConsumableService
 from api.services.maintenance_service import MaintenanceService
 
 router = APIRouter(tags=["maintenance"])
@@ -26,6 +28,16 @@ async def list_maintenance_entries(
 ) -> list[MaintenanceEntry]:
     """Maintenance across all items, for the list and calendar views."""
     return await service.list_entries(state, start, end)
+
+
+@router.get("/maintenance/expiries", response_model=list[ExpiryEvent])
+async def list_expiry_events(
+    start: date = Query(..., description="First day of the window"),
+    end: date = Query(..., description="Last day of the window"),
+    service: ConsumableService = Depends(get_consumable_service),
+) -> list[ExpiryEvent]:
+    """Consumable expiry dates inside the window, shown on the maintenance calendar."""
+    return await service.expiry_events(start, end)
 
 
 @router.post("/maintenance/{schedule_id}/complete", response_model=MaintenanceCompleteResult)

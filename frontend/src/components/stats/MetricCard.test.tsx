@@ -38,6 +38,17 @@ describe("MetricCard", () => {
     expect(screen.getByText("no data")).toBeInTheDocument();
   });
 
+  it("renders a missing value smaller and muted than real data", () => {
+    render(<MetricCard label="ROI" value="no data" empty />);
+    expect(screen.getByText("no data")).toHaveClass("text-base", "text-content-muted");
+    expect(screen.getByText("no data")).not.toHaveClass("text-2xl");
+  });
+
+  it("renders real data in the large figure style", () => {
+    render(<MetricCard label="Items" value="5" />);
+    expect(screen.getByText("5")).toHaveClass("text-2xl");
+  });
+
   it("has no accessibility violations", async () => {
     const { container } = render(<MetricCard label="Items" value="5" />);
     expect(await axe(container)).toHaveNoViolations();
@@ -53,13 +64,17 @@ describe("CollectionStatsTable", () => {
       totalInvested: "100.00",
       currentValue: "150.00",
       roiPercentage: "50.00",
+      currency: "USD",
+      valuedItems: 3,
+      itemsWithoutRate: 0,
+      assumedCurrencyItems: 0,
     },
   ];
 
   it("renders rows and ROI", () => {
     render(<CollectionStatsTable entries={entries} />);
     expect(screen.getByText("Games")).toBeInTheDocument();
-    expect(screen.getByText("50.00%")).toBeInTheDocument();
+    expect(screen.getByText(/\+50[.,]0\s?%/)).toBeInTheDocument();
   });
 
   it("renders null ROI as text", () => {
@@ -91,6 +106,8 @@ describe("CategoryStatsTable", () => {
       subCategoryName: "N64",
       itemCount: 2,
       currentValue: "80.00",
+      currency: "USD",
+      itemsWithoutRate: 0,
     },
   ];
 

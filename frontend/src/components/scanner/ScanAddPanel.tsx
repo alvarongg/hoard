@@ -89,25 +89,25 @@ export function ScanAddPanel({
           {t("scanner.matches")}
         </h3>
         {matches.length === 0 ? (
-          <p className="text-sm text-gray-600">{t("scanner.noMatches")}</p>
+          <p className="text-sm text-content-muted">{t("scanner.noMatches")}</p>
         ) : (
           <ul className="grid gap-2 md:grid-cols-2 xl:grid-cols-3">
             {matches.map((match) => (
               <li
                 key={match.catalogItemId}
-                className="flex items-center justify-between gap-2 rounded border border-gray-200 p-3"
+                className="flex items-center justify-between gap-2 rounded border border-border p-3"
               >
                 <span className="text-sm">
                   <strong>{match.title}</strong>
                   <br />
-                  <span className="text-gray-600">{match.catalogName}</span>
+                  <span className="text-content-muted">{match.catalogName}</span>
                   {match.ownedCount > 0 && (
-                    <span className="ml-2 rounded bg-amber-100 px-1 text-amber-900">
+                    <span className="ml-2 rounded bg-warning-soft px-1 text-warning-soft-fg">
                       {t("scanner.owned", { count: match.ownedCount })}
                     </span>
                   )}
                 </span>
-                <Button
+                <Button requiresWrite
                   type="button"
                   isLoading={quickAdd.isPending}
                   onClick={() => addMatch(match)}
@@ -121,7 +121,7 @@ export function ScanAddPanel({
         )}
       </section>
 
-      <fieldset className="flex flex-col gap-2 rounded border border-gray-300 p-3">
+      <fieldset className="flex flex-col gap-2 rounded border border-border-strong p-3">
         <legend className="px-1 text-sm font-medium">{t("scanner.newItem")}</legend>
         <Input
           label={t("scanner.titleLabel")}
@@ -136,10 +136,10 @@ export function ScanAddPanel({
           onChange={(event) => setCatalogId(event.target.value)}
         />
         {catalogs.length === 0 && (
-          <p className="text-sm text-gray-600">{t("scanner.noCatalogs")}</p>
+          <p className="text-sm text-content-muted">{t("scanner.noCatalogs")}</p>
         )}
         <div>
-          <Button
+          <Button requiresWrite
             type="button"
             disabled={!title.trim() || !catalogId}
             isLoading={quickAdd.isPending}
@@ -150,7 +150,7 @@ export function ScanAddPanel({
         </div>
       </fieldset>
       {quickAdd.isError && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {t("scanner.addError")}
         </p>
       )}

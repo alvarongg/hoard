@@ -30,7 +30,7 @@ export function RestoreConfirmDialog({
 
   return (
     <Modal isOpen={isOpen} onClose={onClose} title={t("backups.restore")}>
-      <p className="text-sm text-red-700 dark:text-red-400">
+      <p className="text-sm text-danger-fg">
         {t("backups.restoreWarning", { filename })}
       </p>
       <div className="mt-3">
@@ -41,7 +41,7 @@ export function RestoreConfirmDialog({
         />
       </div>
       <div className="mt-4 flex gap-2">
-        <Button variant="danger" onClick={onConfirm} disabled={!enabled || isLoading}>
+        <Button requiresWrite variant="danger" onClick={onConfirm} disabled={!enabled || isLoading}>
           {t("backups.restore")}
         </Button>
         <Button variant="secondary" onClick={onClose}>

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
 import { useLocation, useParams } from "react-router-dom";
 import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItemSearch } from "../hooks/useCatalogSearch";
@@ -11,7 +12,7 @@ import type { Catalog } from "../types/catalog";
 import type { SourceEntry } from "../types/catalogSearch";
 import { SearchBar } from "../components/catalog/SearchBar";
 import { useUrlSearchState } from "../components/catalog/useUrlSearchState";
-import { PAGE_SIZE } from "../lib/catalogSearchState";
+import { PAGE_SIZE, activeFilterCount } from "../lib/catalogSearchState";
 import { useScrollRestore } from "../lib/scrollRestore";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -36,44 +37,44 @@ export function CatalogDetailPage() {
 
   if (catalog.isLoading) {
     return (
-      <main>
+      <div>
         <LoadingSpinner />
-      </main>
+      </div>
     );
   }
 
   if (catalog.error) {
     return (
-      <main>
+      <div>
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => catalog.refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   if (!catalog.data) {
     return (
-      <main>
+      <div>
         <ErrorMessage message={t("errors.notFound")} />
-      </main>
+      </div>
     );
   }
 
   return (
-    <main>
+    <div>
       <Breadcrumb
         items={[
           { label: t("navigation.catalogs"), to: "/catalogs" },
           { label: catalog.data.name },
         ]}
       />
-      <h1 className="mt-1 text-2xl font-bold text-gray-900">
+      <h1 className="mt-1 text-2xl font-bold text-content">
         {catalog.data.name}
       </h1>
       {catalog.data.description && (
-        <p className="mt-1 text-gray-600">{catalog.data.description}</p>
+        <p className="mt-1 text-content-muted">{catalog.data.description}</p>
       )}
       <div className="mt-3">
         <SourcesList
@@ -81,6 +82,7 @@ export function CatalogDetailPage() {
           sources={catalogSources(catalog.data)}
           note={t("sources.attribution")}
           testId="catalog-sources"
+          collapsible
         />
       </div>
 
@@ -89,12 +91,14 @@ export function CatalogDetailPage() {
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
-        <aside aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
-          <CatalogFilters state={state} data={search.data} mode="catalog" onChange={setState} />
-        </aside>
+        <MobileFiltersPanel count={activeFilterCount(state)} className="lg:sticky lg:top-4 lg:self-start">
+          <div role="group" aria-label={t("catalogUx.filters.title")}>
+            <CatalogFilters state={state} data={search.data} mode="catalog" onChange={setState} />
+          </div>
+        </MobileFiltersPanel>
 
         <section aria-label={t("catalogs.items")} aria-busy={search.isFetching}>
-          <h2 className="text-lg font-semibold text-gray-900">
+          <h2 className="text-lg font-semibold text-content">
             {t("catalogs.items")}
           </h2>
 
@@ -130,6 +134,6 @@ export function CatalogDetailPage() {
         </section>
       </div>
 
-    </main>
+    </div>
   );
 }

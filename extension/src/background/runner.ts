@@ -1,5 +1,6 @@
 // Ciclo de revisión con dependencias inyectadas (testeable sin Chrome).
-import type { ApiResult, ObservationBody, PageReading, ReadLogEntry, Watch } from "@/types";
+import { buildStockText } from "@/shared/stockText";
+import type { ApiResult, ObservationBody, PageReading, ReadLogEntry, StockParts, Watch } from "@/types";
 import {
   CHALLENGE_BACKOFF_MS,
   detectLoginWall,
@@ -36,6 +37,10 @@ export interface RunnerDeps {
 
 export interface CycleSummary {
   skipped?: "paused" | "api_error";
+  /** Motivo cuando el ciclo no pudo empezar (sin token, red, 401...). */
+  error?: string;
+  /** Watches en espera por fallos repetidos o desafío anti-bot. */
+  blocked?: number;
   processed: number;
   ok: number;
   failed: number;
@@ -45,15 +50,18 @@ export interface CycleSummary {
 export const PRICE_NOT_FOUND = "selector de precio no encontrado";
 export const LOGIN_REQUIRED = "requiere iniciar sesión";
 export const CHALLENGE = "requiere verificación del navegador";
-
-const STOCK_BY_HINT = { in: "In stock", out: "Out of stock" } as const;
+export const NO_PERMISSION = "sin permiso para";
 
 /** Convierte la lectura en el cuerpo de la observación (la extensión no interpreta precios). */
 export function toObservation(watch: Watch, r: PageReading): ObservationBody {
   if (r.challenge && !r.priceFound) return { ok: false, error: CHALLENGE };
   const wall = detectLoginWall(watch.url, r.finalUrl, r.hasPassword, r.priceFound);
   if (wall) return { ok: false, error: LOGIN_REQUIRED };
-  if (!r.priceFound) return { ok: false, error: PRICE_NOT_FOUND };
+  if (!r.priceFound) {
+    // Una página agotada suele no mostrar precio: el stock se informa igual.
+    const soldOut = buildStockText(stockPartsOf(r, true));
+    return soldOut ? { ok: false, error: PRICE_NOT_FOUND, stock_text: soldOut } : { ok: false, error: PRICE_NOT_FOUND };
+  }
 
   // Datos estructurados primero; si la página ofrece varios precios distintos
   // (variantes) no se pueden asociar a la variante vigilada y manda el elemento marcado.
@@ -65,12 +73,26 @@ export function toObservation(watch: Watch, r: PageReading): ObservationBody {
   if (structuredText) body.structured_price_text = structuredText.slice(0, 200);
   if (r.priceText) body.picked_price_text = r.priceText.slice(0, 200);
 
-  const hint = !st?.availability && !r.stockText && r.stockHint ? STOCK_BY_HINT[r.stockHint] : "";
-  const stock = [st?.availability, r.stockText, hint].filter(Boolean).join(" | ").slice(0, 300);
+  const stock = buildStockText(stockPartsOf(r, Boolean(st)), { useLd: Boolean(st) });
   if (stock) body.stock_text = stock;
   if (r.extraTexts && Object.keys(r.extraTexts).length) body.extra_texts = r.extraTexts;
   if (r.resolvedUrl) body.resolved_url = r.resolvedUrl;
   return body;
+}
+
+/** Señales de stock de la lectura (compatibles con lecturas sin `stockParts`). */
+function stockPartsOf(r: PageReading, useStructured: boolean): StockParts {
+  const parts: StockParts = { ...(r.stockParts ?? {}) };
+  if (!r.stockParts) {
+    parts.sel = r.stockText;
+    parts.ld = r.structured?.availability ?? "";
+    parts.dom = r.stockHint === "out" ? "Out of stock" : r.stockHint === "in" ? "In stock" : "";
+  }
+  if (!useStructured) {
+    parts.ld = "";
+    parts.inv = "";
+  }
+  return parts;
 }
 
 function errorText(e: unknown): string {
@@ -81,11 +103,16 @@ export async function runCycle(deps: RunnerDeps): Promise<CycleSummary> {
   const summary: CycleSummary = { processed: 0, ok: 0, failed: 0, deferred: 0 };
   if (await deps.isPaused()) return { ...summary, skipped: "paused" };
   const listed = await deps.client.watches();
-  if (!listed.ok) return { ...summary, skipped: "api_error" };
+  if (!listed.ok) {
+    const error = `${listed.error}${listed.status ? ` (${listed.status})` : ""}${listed.detail ? `: ${listed.detail}` : ""}`.slice(0, 300);
+    await deps.log({ at: new Date(deps.now()).toISOString(), domain: "(ciclo)", ok: false, price: "", error: `no se pudo leer la lista de watches: ${error}` });
+    return { ...summary, skipped: "api_error", error };
+  }
 
   const state = await deps.loadState();
   const { run, deferred } = selectForCycle(listed.data, state.failures, deps.now());
   summary.deferred = deferred.length;
+  summary.blocked = listed.data.filter((w) => w.enabled && w.due && (state.failures[w.id]?.until ?? 0) > deps.now()).length;
   const queue = [...run];
 
   while (queue.length) {
@@ -121,7 +148,8 @@ async function processOne(deps: RunnerDeps, state: RunnerState, watch: Watch, su
     state.failures = recordSuccess(state.failures, watch.id);
   } else {
     summary.failed++;
-    state.failures = recordFailure(state.failures, watch.id, deps.now(), {
+    // Sin permiso no cuenta como fallo: se arregla en el popup y no debe bloquear el watch.
+    if (!body.error?.startsWith(NO_PERMISSION)) state.failures = recordFailure(state.failures, watch.id, deps.now(), {
       immediate: body.error === LOGIN_REQUIRED || body.error === CHALLENGE,
       ...(body.error === CHALLENGE ? { backoffMs: CHALLENGE_BACKOFF_MS } : {}),
     });

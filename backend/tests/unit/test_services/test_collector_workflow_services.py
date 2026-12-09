@@ -34,7 +34,6 @@ from api.services.ownership_service import OwnershipService
 from api.services.pending_service import PendingService
 from api.services.quick_add_service import QuickAddService
 from api.services.wishlist_service import WishlistService
-from core.exceptions import ValidationError
 
 pytestmark = pytest.mark.asyncio
 
@@ -157,20 +156,20 @@ async def test_quick_add_item_creates_catalog_and_collection_item(
     assert len(pendings) == 1
 
 
-async def test_quick_add_item_requires_linked_catalog(db: AsyncSession) -> None:
+async def test_quick_add_item_links_unlinked_catalog(db: AsyncSession) -> None:
     collection, catalog, _ = await _seed(db)
     svc = QuickAddService(db)
-    with pytest.raises(ValidationError):
-        await svc.quick_add_catalog_item_and_collection_item(
-            collection.id,
-            CatalogItemQuickAdd(
-                catalog_id=catalog.id,
-                title="X",
-                collection_item=CollectionItemCreate(
-                    catalog_item_id="ignored", condition="good"
-                ),
+    item = await svc.quick_add_catalog_item_and_collection_item(
+        collection.id,
+        CatalogItemQuickAdd(
+            catalog_id=catalog.id,
+            title="X",
+            collection_item=CollectionItemCreate(
+                catalog_item_id="ignored", condition="good"
             ),
-        )
+        ),
+    )
+    assert item.auto_assigned[0]["catalog_ids"] == [str(catalog.id)]
 
 
 # --- Ownership -------------------------------------------------------------

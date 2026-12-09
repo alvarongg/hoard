@@ -10,7 +10,8 @@ import { Pagination } from "../components/catalog/Pagination";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
-import { PAGE_SIZE } from "../lib/catalogSearchState";
+import { PAGE_SIZE, activeFilterCount, emptyState } from "../lib/catalogSearchState";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
 import { useScrollRestore } from "../lib/scrollRestore";
 
 /** Global catalog search (all catalogs) with facet filters and a photo grid. */
@@ -29,7 +30,7 @@ export function CatalogsPage() {
   );
 
   return (
-    <main>
+    <div>
       <h1 className="text-2xl font-bold text-content">{t("catalogs.title")}</h1>
 
       <div className="mt-4">
@@ -47,7 +48,7 @@ export function CatalogsPage() {
                 <Link
                   to={`/catalogs/${catalog.id}`}
                   aria-label={catalog.name}
-                  className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm hover:border-accent"
+                  className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm hover:border-accent max-sm:min-h-11"
                 >
                   <span>{catalog.name}</span>
                   <span className="text-content-muted">{catalog.totalItems}</span>
@@ -59,9 +60,11 @@ export function CatalogsPage() {
       )}
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]">
-        <aside aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
-          <CatalogFilters state={state} data={search.data} mode="global" onChange={setState} />
-        </aside>
+        <div role="group" aria-label={t("catalogUx.filters.title")} className="lg:sticky lg:top-4 lg:self-start">
+          <MobileFiltersPanel count={activeFilterCount(state)}>
+            <CatalogFilters state={state} data={search.data} mode="global" onChange={setState} />
+          </MobileFiltersPanel>
+        </div>
 
         <section aria-label={t("catalogUx.results")} aria-busy={search.isFetching}>
           {search.isLoading && <LoadingSpinner />}
@@ -79,7 +82,19 @@ export function CatalogsPage() {
                 {t("catalogUx.resultsCount", { count: search.data.total })}
               </p>
               {search.data.items.length === 0 ? (
-                <EmptyState title={t("common.noResults")} />
+                <EmptyState
+                  title={t("common.noResults")}
+                  description={t("ui.noResultsHint")}
+                  action={
+                    <button
+                      type="button"
+                      className="min-h-11 rounded border border-border px-4 py-2 text-sm hover:bg-surface-muted"
+                      onClick={() => setState({ ...emptyState(), q: state.q })}
+                    >
+                      {t("ui.clearFilters")}
+                    </button>
+                  }
+                />
               ) : (
                 <CatalogResultGrid items={search.data.items} />
               )}
@@ -93,6 +108,6 @@ export function CatalogsPage() {
           )}
         </section>
       </div>
-    </main>
+    </div>
   );
 }

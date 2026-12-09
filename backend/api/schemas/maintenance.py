@@ -9,6 +9,34 @@ from pydantic import BaseModel, ConfigDict, Field
 from api.schemas._types import StrUUID
 
 
+class MaterialInput(BaseModel):
+    """A consumable needed by a maintenance task, with the quantity."""
+
+    consumable_id: StrUUID
+    quantity: float = Field(..., gt=0, le=1_000_000)
+    unit: str | None = Field(
+        None, min_length=1, max_length=30,
+        description="Unit of the requested quantity; must be convertible to the stock unit",
+    )
+
+
+class MaterialResponse(BaseModel):
+    """A material of a task. ``available`` is the current stock (None if deleted)."""
+
+    model_config = ConfigDict(from_attributes=True)
+
+    consumable_id: StrUUID | None = None
+    name: str
+    unit: str
+    quantity: float
+    available: float | None = None
+    shortage: bool = False
+    consumable_deleted: bool = False
+    reusable: bool = Field(False, description="Tool: needed, but never deducted from stock")
+    expires_on: date | None = None
+    expired: bool = Field(False, description="Expired (or expires before the task is due)")
+
+
 class MaintenanceCreate(BaseModel):
     """Schedule a maintenance review for a collection item."""
 
@@ -18,6 +46,7 @@ class MaintenanceCreate(BaseModel):
     interval_days: int | None = Field(
         None, ge=1, le=3650, description="Repeat every N days once completed"
     )
+    materials: list[MaterialInput] = Field(default_factory=list)
 
 
 class MaintenanceUpdate(BaseModel):
@@ -30,6 +59,9 @@ class MaintenanceUpdate(BaseModel):
     is_done: bool | None = None
     done_date: date | None = None
     done_notes: str | None = None
+    materials: list[MaterialInput] | None = Field(
+        None, description="Replaces the task's materials when given"
+    )
 
 
 class MaintenanceComplete(BaseModel):
@@ -37,6 +69,9 @@ class MaintenanceComplete(BaseModel):
 
     done_date: date | None = Field(None, description="Defaults to today")
     done_notes: str | None = None
+    deduct_stock: bool = Field(
+        False, description="Subtract the task's materials from the consumables stock"
+    )
 
 
 class MaintenanceResponse(BaseModel):
@@ -49,6 +84,10 @@ class MaintenanceResponse(BaseModel):
     is_done: bool
     done_date: date | None = None
     done_notes: str | None = None
+    stock_deducted_at: datetime | None = None
+    materials: list[MaterialResponse] = Field(default_factory=list)
+    has_shortage: bool = False
+    has_expired_material: bool = False
     created_at: datetime
     updated_at: datetime
 
@@ -64,6 +103,37 @@ class MaintenanceEntry(MaintenanceResponse):
     days_until_due: int = 0
 
 
+class DeductedMaterial(BaseModel):
+    consumable_id: StrUUID
+    name: str
+    unit: str
+    requested: float
+    quantity: float = Field(..., description="Actually deducted (never below zero stock)")
+
+
+class SkippedMaterial(BaseModel):
+    name: str
+    unit: str
+    requested: float
+    reason: str = Field(..., description="deleted | no_stock")
+
+
+class ReusableMaterial(BaseModel):
+    """A tool needed by the task: nothing is deducted from its stock."""
+
+    name: str
+    unit: str
+    quantity: float
+    available: bool = Field(True, description="False when the tool has no stock (0)")
+
+
+class StockDeduction(BaseModel):
+    deducted: list[DeductedMaterial] = Field(default_factory=list)
+    skipped: list[SkippedMaterial] = Field(default_factory=list)
+    reusable: list[ReusableMaterial] = Field(default_factory=list)
+
+
 class MaintenanceCompleteResult(BaseModel):
     completed: MaintenanceResponse
     next: MaintenanceResponse | None = None
+    deduction: StockDeduction | None = None

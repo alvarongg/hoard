@@ -197,6 +197,7 @@ def clean_text(text: str) -> str:
             break
         text = new
     text = _LINK.sub(lambda m: (m.group(2) if m.group(2) is not None else m.group(1)).strip(), text)
+    text = re.sub(r"\[\[|\]\]", "", text)  # unresolved nested links leave a stray marker
     text = re.sub(r"'{2,}", "", text)
     text = html.unescape(text).replace("\xa0", " ")
     text = re.sub(r"\s+", " ", text)

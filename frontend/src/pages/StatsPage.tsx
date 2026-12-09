@@ -1,3 +1,4 @@
+import { amountOrDash } from "../lib/format";
 import { useTranslation } from "react-i18next";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -7,12 +8,9 @@ import { RoiSection } from "../components/stats/RoiSection";
 import { InsuranceReportPanel } from "../components/stats/InsuranceReportPanel";
 import { CollectionStatsTable } from "../components/stats/CollectionStatsTable";
 import { CategoryStatsTable } from "../components/stats/CategoryStatsTable";
-import {
-  InvestmentVsValueChart,
-  CategoryDistributionChart,
-  ValuationOverTimeChart,
-  AcquisitionTimelineChart,
-} from "../components/charts/StatsCharts";
+import { StatsChartsGrid } from "../components/charts/StatsChartsGrid";
+import { formatPercent } from "../lib/formatPercent";
+import { decimalMetric, formatInteger, percentMetric, withSuffix } from "../lib/metricFormat";
 import {
   useDashboardStats,
   useCollectionStatsList,
@@ -30,8 +28,8 @@ export function StatsPage() {
     dashboard.data?.totalCollections === 0;
 
   return (
-    <main>
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+    <div>
+      <h1 className="text-2xl font-bold text-content">
         {t("stats.title")}
       </h1>
 
@@ -44,26 +42,55 @@ export function StatsPage() {
             onRetry={() => dashboard.refetch()}
           />
         )}
+        {dashboard.data && !globalEmpty && dashboard.data.itemsWithoutRate > 0 && (
+          <p role="status" className="mb-3 text-sm text-warning-fg">
+            {t("stats.itemsWithoutRate", { count: dashboard.data.itemsWithoutRate })}
+          </p>
+        )}
         {dashboard.data && !globalEmpty && (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <MetricCard
               label={t("stats.totalItems")}
               value={String(dashboard.data.totalItems)}
+              numeric={{ value: dashboard.data.totalItems, format: formatInteger }}
             />
             <MetricCard
               label={t("stats.totalValue")}
-              value={dashboard.data.currentValue}
+              empty={amountOrDash(dashboard.data.currentValue) === "—"}
+              hint={
+                amountOrDash(dashboard.data.currentValue) === "—"
+                  ? t("r24c.valueDefinitionMissing")
+                  : t("r24c.valueDefinition")
+              }
+              value={amountOrDash(dashboard.data.currentValue, dashboard.data.currency)}
+              numeric={
+                amountOrDash(dashboard.data.currentValue) === "—"
+                  ? undefined
+                  : withSuffix(decimalMetric(dashboard.data.currentValue), dashboard.data.currency)
+              }
             />
             <MetricCard
               label={t("stats.totalInvested")}
-              value={dashboard.data.totalInvested}
+              empty={amountOrDash(dashboard.data.totalInvested) === "—"}
+              value={amountOrDash(dashboard.data.totalInvested, dashboard.data.currency)}
+              numeric={
+                amountOrDash(dashboard.data.totalInvested) === "—"
+                  ? undefined
+                  : withSuffix(decimalMetric(dashboard.data.totalInvested), dashboard.data.currency)
+              }
             />
             <MetricCard
               label={t("stats.roi")}
+              empty={dashboard.data.roiPercentage === null}
+              numeric={
+                dashboard.data.roiPercentage === null
+                  ? undefined
+                  : percentMetric(dashboard.data.roiPercentage)
+              }
               value={
                 dashboard.data.roiPercentage === null
                   ? t("stats.roiUnavailable")
-                  : `${dashboard.data.roiPercentage}%`
+                  : formatPercent(dashboard.data.roiPercentage) ?? t("stats.roiUnavailable")
               }
             />
           </div>
@@ -76,7 +103,7 @@ export function StatsPage() {
       {/* By collection */}
       {!globalEmpty && (
         <section aria-label={t("stats.byCollection")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.byCollection")}
           </h2>
           {collections.isLoading && <LoadingSpinner />}
@@ -95,7 +122,7 @@ export function StatsPage() {
       {/* By category */}
       {!globalEmpty && (
         <section aria-label={t("stats.byCategory")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.byCategory")}
           </h2>
           {categories.isLoading && <LoadingSpinner />}
@@ -113,19 +140,14 @@ export function StatsPage() {
 
       {!globalEmpty && (
         <section aria-label={t("stats.timeline")} className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+          <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.timeline")}
           </h2>
-          <div className="grid gap-4 lg:grid-cols-2">
-            <InvestmentVsValueChart />
-            <CategoryDistributionChart />
-            <ValuationOverTimeChart />
-            <AcquisitionTimelineChart />
-          </div>
+          <StatsChartsGrid />
         </section>
       )}
       <RoiSection />
       <InsuranceReportPanel />
-    </main>
+    </div>
   );
 }

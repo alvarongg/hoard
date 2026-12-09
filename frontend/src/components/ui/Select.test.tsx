@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
-import { Select } from "./Select";
+import { Select, SelectControl } from "./Select";
 
 expect.extend(toHaveNoViolations);
 
@@ -54,5 +54,62 @@ describe("Select", () => {
     const { container } = render(<Select label="Condition" options={OPTIONS} />);
     const results = await axe(container);
     expect(results).toHaveNoViolations();
+  });
+});
+
+describe("Select grouping", () => {
+  it("renders consecutive options with the same group inside one optgroup", () => {
+    render(
+      <Select
+        label="Category"
+        options={[
+          { value: "a", label: "A", group: "G1" },
+          { value: "b", label: "B", group: "G1" },
+          { value: "c", label: "C", group: "G2" },
+        ]}
+      />,
+    );
+    const groups = screen.getAllByRole("group");
+    expect(groups.map((g) => g.getAttribute("label"))).toEqual(["G1", "G2"]);
+    expect(screen.getAllByRole("option")).toHaveLength(3);
+  });
+});
+
+describe("SelectControl", () => {
+  it("renders a themed select that keeps room for the arrow", () => {
+    render(
+      <label>
+        Sort
+        <SelectControl defaultValue="a">
+          <option value="a">A very long option label that must be ellipsized</option>
+        </SelectControl>
+      </label>,
+    );
+    const select = screen.getByRole("combobox", { name: "Sort" });
+    expect(select).toHaveClass("hoard-select", "bg-surface", "text-content");
+  });
+
+  it("has no accessibility violations", async () => {
+    const { container } = render(
+      <label>
+        Sort
+        <SelectControl defaultValue="a">
+          <option value="a">A</option>
+        </SelectControl>
+      </label>,
+    );
+    expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("forwards refs and change events", async () => {
+    const onChange = vi.fn();
+    render(
+      <SelectControl aria-label="Pick" onChange={onChange}>
+        <option value="a">A</option>
+        <option value="b">B</option>
+      </SelectControl>,
+    );
+    await userEvent.selectOptions(screen.getByLabelText("Pick"), "b");
+    expect(onChange).toHaveBeenCalled();
   });
 });

@@ -101,3 +101,5 @@ class ItemInvestment(BaseModel):
     current_market_value: Decimal | None = None
     roi_percentage: Decimal | None = None
     source: str
+    currency: str = "USD"
+    incomplete: bool = False

@@ -22,8 +22,12 @@ from api.schemas.quick_add import (
     CatalogQuickAdd,
     SupplierQuickAdd,
 )
+from api.services.collection_auto_assign_service import (
+    CollectionAutoAssignService,
+    reports_to_dicts,
+)
 from api.services.pending_service import PendingService
-from core.exceptions import NotFoundError, ValidationError
+from core.exceptions import NotFoundError
 
 # Main category under which quick-created themed catalogs are filed.
 _QUICK_MAIN_CATEGORY_NAME = "General"
@@ -72,6 +76,20 @@ class QuickAddService:
     # Catalog
     # ------------------------------------------------------------------
 
+    async def _quick_catalog_sub_category(
+        self, collection: Collection, tematica: str
+    ) -> SubCategory:
+        """A single_category collection files the catalog under its own sub-category.
+
+        Otherwise the new catalog would sit in a generic sub-category whose items
+        the collection rejects (422) when the collector tries to add them.
+        """
+        if collection.collection_type == "single_category":
+            sub = await self._db.get(SubCategory, collection.restricted_to_sub_category_id)
+            if sub is not None:
+                return sub
+        return await self._resolve_quick_sub_category(tematica)
+
     async def _resolve_quick_sub_category(self, tematica: str) -> SubCategory:
         """Find or create a sub-category for the given theme."""
         main = (
@@ -113,7 +131,7 @@ class QuickAddService:
         if collection is None:
             raise NotFoundError(f"Collection '{collection_id}' not found")
 
-        sub = await self._resolve_quick_sub_category(data.tematica)
+        sub = await self._quick_catalog_sub_category(collection, data.tematica)
         # Enforce catalog name uniqueness within the sub-category.
         existing = (
             await self._db.execute(
@@ -164,26 +182,17 @@ class QuickAddService:
         catalog = await self._db.get(Catalog, data.catalog_id)
         if catalog is None:
             raise NotFoundError(f"Catalog '{data.catalog_id}' not found")
-        # The catalog must be associated with the collection.
-        link = await self._db.get(
-            CollectionCatalog, (collection_id, data.catalog_id)
+        report = await CollectionAutoAssignService(self._db).ensure_catalog_accepted(
+            collection, catalog
         )
-        if link is None and data.catalog_item_id is not None:
-            # A catalog item proposed by /lookup: link its catalog on the fly.
-            self._db.add(CollectionCatalog(collection_id=collection_id, catalog_id=catalog.id))
-        elif link is None:
-            raise ValidationError(
-                "El catálogo no está asociado a la colección; "
-                "asocialo o creá uno rápido primero"
-            )
-
-        catalog_item = await self._resolve_catalog_item(catalog, data)
 
         from api.models.collection import CollectionItemMembership
         from api.services.collection_item_service import (
             CollectionItemService,
             sync_authenticity,
         )
+
+        catalog_item = await self._resolve_catalog_item(catalog, data)
         from api.services.item_parts_service import ItemPartsService
 
         src = data.collection_item
@@ -232,7 +241,9 @@ class QuickAddService:
             )
             .where(CollectionItem.id == collection_item.id)
         )
-        return result.scalar_one()
+        created = result.scalar_one()
+        created.auto_assigned = reports_to_dicts([report])  # type: ignore[attr-defined]
+        return created
 
     async def _resolve_catalog_item(
         self, catalog: Catalog, data: CatalogItemQuickAdd

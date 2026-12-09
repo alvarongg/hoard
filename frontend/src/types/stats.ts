@@ -5,6 +5,10 @@ export interface ValuationStats {
   currentValue: string;
   valueGain: string;
   roiPercentage: string | null;
+  currency: string;
+  valuedItems: number;
+  itemsWithoutRate: number;
+  assumedCurrencyItems: number;
 }
 
 export interface DashboardStats {
@@ -16,6 +20,10 @@ export interface DashboardStats {
   roiPercentage: string | null;
   completeItems: number;
   gradedItems: number;
+  currency: string;
+  valuedItems: number;
+  itemsWithoutRate: number;
+  assumedCurrencyItems: number;
 }
 
 export interface CollectionStatsEntry {
@@ -25,6 +33,10 @@ export interface CollectionStatsEntry {
   totalInvested: string;
   currentValue: string;
   roiPercentage: string | null;
+  currency: string;
+  valuedItems: number;
+  itemsWithoutRate: number;
+  assumedCurrencyItems: number;
 }
 
 export interface CategoryStatsEntry {
@@ -32,10 +44,13 @@ export interface CategoryStatsEntry {
   subCategoryName: string;
   itemCount: number;
   currentValue: string;
+  currency: string;
+  itemsWithoutRate: number;
 }
 
 export interface TimelineEntry {
   period: string;
   itemCount: number;
   invested: string;
+  currency: string;
 }

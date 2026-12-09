@@ -48,7 +48,7 @@
     "wishlist": "Liste de souhaits",
     "search": "Rechercher",
     "stats": "Statistiques",
-    "accessories": "Accessoires",
+    "accessories": "Stock",
     "export": "Exporter",
     "import": "Importer",
     "backups": "Sauvegardes",
@@ -59,7 +59,9 @@
     "maintenance": "Entretien",
     "trash": "Corbeille",
     "locations": "Emplacements",
-    "scan": "Scanner"
+    "scan": "Scanner",
+    "quick": "Accès rapide",
+    "more": "Plus"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
@@ -76,6 +78,7 @@
     "detail": "Détail de la Collection",
     "create": "Créer une Collection",
     "edit": "Modifier la Collection",
+    "emptyHint": "Créez une collection pour commencer à organiser vos objets.",
     "empty": "Pas encore de collections",
     "name": "Nom",
     "description": "Description",
@@ -84,7 +87,8 @@
     "multiCategory": "Multi Catégories",
     "mixed": "Mixte",
     "items": "Articles",
-    "itemCount": "{{count}} articles",
+    "itemCount_one": "{{count, number}} article",
+    "itemCount_other": "{{count, number}} articles",
     "editLabel": "Modifier {{name}}",
     "deleteLabel": "Supprimer {{name}}",
     "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette collection ?",
@@ -95,7 +99,13 @@
       "subCategory": "Sous-catégorie",
       "subCategoryRequired": "La sous-catégorie est obligatoire pour les collections à catégorie unique",
       "mainCategory": "Catégorie Principale",
-      "selectMainCategory": "Sélectionnez la catégorie principale"
+      "selectMainCategory": "Sélectionnez la catégorie principale",
+      "subCategories": "Sous-catégories",
+      "subCategoriesHint": "Vous pouvez en choisir plusieurs de la même catégorie, par exemple Famicom et Famicom Disk System.",
+      "autoCatalogsTitle": "Catalogues qui seront assignés automatiquement",
+      "autoCatalogsNone": "Il n'y a pas encore de catalogue pour ces sous-catégories.",
+      "removeSubCategoryWarning_one": "Vous retirez {{count, number}} sous-catégorie. Les éléments déjà ajoutés sont conservés.",
+      "removeSubCategoryWarning_other": "Vous retirez {{count, number}} sous-catégories. Les éléments déjà ajoutés sont conservés."
     },
     "stats": {
       "title": "Statistiques de la Collection",
@@ -123,19 +133,34 @@
     },
     "grouped": {
       "title": "Articles par Catégorie",
-      "itemCount": "{{count}} articles",
+      "itemCount_one": "{{count, number}} article",
+      "itemCount_other": "{{count, number}} articles",
       "uncategorized": "Sans Catégorie"
     },
     "emptyFirstItem": "Pas encore d'articles dans cette collection. Ajoutez votre premier article pour commencer.",
     "announceCreated": "{{name}} créé",
     "announceCreateError": "Échec de la création",
     "announceDeleted": "Supprimé",
-    "announceDeleteError": "Échec de la suppression"
+    "announceDeleteError": "Échec de la suppression",
+    "manageSubCategories": "Sous-catégories",
+    "manageSubCategoriesLabel": "Gérer les sous-catégories et catalogues de {{name}}",
+    "manageSubCategoriesTitle": "Sous-catégories et catalogues : {{name}}",
+    "announceSubCategoriesSaved": "Sous-catégories enregistrées. Catalogues assignés : {{catalogs}}. Éléments conservés hors des sous-catégories : {{items}}.",
+    "announceSubCategoriesError": "Impossible d'enregistrer les sous-catégories",
+    "subCategoriesSavedSummary": "Enregistré. Catalogues assignés automatiquement : {{catalogs}}. Éléments toujours dans la collection bien que leur sous-catégorie ait été retirée : {{items}}.",
+    "counts": {
+      "label": "Totaux de la collection",
+      "items_one": "{{count, number}} objet dans la collection",
+      "items_other": "{{count, number}} objets dans la collection",
+      "wishlist_one": "{{count, number}} objet dans la wishlist",
+      "wishlist_other": "{{count, number}} objets dans la wishlist"
+    }
   },
   "catalogs": {
     "title": "Catalogues",
     "detail": "Détail du Catalogue",
     "create": "Créer un Catalogue",
+    "emptyHint": "Créez un catalogue ou importez un catalogue officiel pour commencer.",
     "empty": "Pas encore de catalogues",
     "name": "Nom",
     "description": "Description",
@@ -148,22 +173,22 @@
       "noItems": "Ce catalogue n'a pas encore d'articles",
       "addItem": "Ajouter un article",
       "importCsv": "Importer CSV",
-      "itemCount_one": "{{count}} article",
-      "itemCount_other": "{{count}} articles",
+      "itemCount_one": "{{count, number}} article",
+      "itemCount_other": "{{count, number}} articles",
       "pagination": "Pagination des articles du catalogue",
       "previousPage": "Page précédente",
       "nextPage": "Page suivante",
-      "pageStatus": "Page {{current}} sur {{total}}"
+      "pageStatus": "Page {{current}} sur {{total, number}}"
     },
     "csv": {
       "upload": "Importer CSV",
       "selectFile": "Fichier CSV",
       "importing": "Importation du fichier...",
       "importComplete": "Importation terminée",
-      "createdCount_one": "{{count}} article créé",
-      "createdCount_other": "{{count}} articles créés",
-      "errorCount_one": "{{count}} ligne avec erreurs",
-      "errorCount_other": "{{count}} lignes avec erreurs",
+      "createdCount_one": "{{count, number}} article créé",
+      "createdCount_other": "{{count, number}} articles créés",
+      "errorCount_one": "{{count, number}} ligne avec erreurs",
+      "errorCount_other": "{{count, number}} lignes avec erreurs",
       "errorDetail": "Ligne {{row}} : {{message}}",
       "fileTooLarge": "Le fichier dépasse la limite de 5 Mo",
       "invalidFileType": "Seuls les fichiers .csv sont autorisés",
@@ -269,7 +294,12 @@
     "loading": "Chargement",
     "close": "Fermer",
     "emptyTitle": "Rien ici pour l'instant",
-    "emptyDescription": "Commencez par créer votre premier article"
+    "emptyDescription": "Commencez par créer votre premier article",
+    "noResultsHint": "Aucun résultat. Essayez d'autres termes ou effacez les filtres.",
+    "clearFilters": "Effacer les filtres",
+    "filtersToggle": "Filtres ({{count}})",
+    "moreActions": "Plus d’actions",
+    "tabsScrollHint": "Faites défiler pour voir plus d'onglets"
   },
   "suppliers": {
     "title": "Fournisseurs",
@@ -307,8 +337,8 @@
     },
     "purchases": {
       "title": "Achats",
-      "count_one": "{{count}} achat",
-      "count_other": "{{count}} achats",
+      "count_one": "{{count, number}} achat",
+      "count_other": "{{count, number}} achats",
       "totalSpent": "Total dépensé"
     },
     "empty": "Pas encore de fournisseurs",
@@ -329,6 +359,7 @@
     "viewDetails": "Voir les détails",
     "backToList": "← Retour à la Liste de Souhaits",
     "itemTitle": "Article Souhaité #{{id}}",
+    "emptyHint": "Ajoutez les objets que vous cherchez et notez où vous les voyez.",
     "empty": "Pas encore d'articles dans la liste de souhaits",
     "acquired": "Acquis",
     "inactive": "Inactif",
@@ -367,7 +398,10 @@
       "searchNotes": "Notes de recherche",
       "status": "Statut",
       "active": "Actif",
-      "inactive": "Inactif"
+      "inactive": "Inactif",
+      "collections": "Collections pour lesquelles je le cherche",
+      "tags": "Étiquettes",
+      "tagsHint": "Séparées par des virgules"
     },
     "filters": {
       "priority": "Priorité",
@@ -375,7 +409,8 @@
       "status": "Statut",
       "activeOnly": "Actifs uniquement",
       "inactiveOnly": "Inactifs uniquement",
-      "includeAcquired": "Inclure les articles acquis"
+      "includeAcquired": "Inclure les articles acquis",
+      "collection": "Collection"
     },
     "acquire": {
       "title": "Marquer comme acquis",
@@ -393,7 +428,7 @@
       "minimum": "Prix minimum",
       "maximum": "Prix maximum",
       "totalSightings": "Total des observations",
-      "availableCount": "{{count}} disponibles actuellement",
+      "availableCount": "{{count, number}} disponibles actuellement",
       "noData": "Pas de données"
     },
     "sightings": {
@@ -443,6 +478,97 @@
     },
     "goals": {
       "title": "Exemplaires à compléter ou améliorer"
+    },
+    "collections": {
+      "label": "Collections cibles"
+    },
+    "priorityBadge": "Priorité : {{value}}",
+    "urgencyBadge": "Urgence : {{value}}",
+    "pendingImages_one": "{{count, number}} image à classer",
+    "pendingImages_other": "{{count, number}} images à classer",
+    "view": {
+      "label": "Affichage de la liste de souhaits",
+      "cards": "Cartes",
+      "list": "Liste"
+    },
+    "search": {
+      "label": "Rechercher dans la liste de souhaits",
+      "placeholder": "Titre, notes, étiquettes ou catégorie",
+      "count_one": "{{count, number}} résultat",
+      "count_other": "{{count, number}} résultats"
+    },
+    "list": {
+      "cover": "Couverture",
+      "title": "Titre",
+      "category": "Catégorie",
+      "collections": "Collections",
+      "priority": "Priorité",
+      "urgency": "Urgence",
+      "maxPrice": "Prix max.",
+      "bestPrice": "Meilleur prix",
+      "lastRead": "Dernier relevé",
+      "status": "Statut",
+      "actions": "Actions",
+      "active": "Actif"
+    },
+    "gotIt": {
+      "title": "Je l'ai obtenu",
+      "question": "Que voulez-vous faire de cette recherche ?",
+      "options": {
+        "add": {
+          "label": "L'ajouter maintenant à ma collection",
+          "help": "Crée l'objet dans la collection choisie (état, prix payé, date) et marque la recherche comme acquise."
+        },
+        "link": {
+          "label": "Déjà saisi : le lier à un objet existant",
+          "help": "Ne crée rien : utilise un exemplaire déjà présent dans votre collection (même catalogue) et marque la recherche comme acquise."
+        },
+        "only": {
+          "label": "Seulement marquer comme acquis (sans créer d'objet)",
+          "help": "Clôt la recherche, rien d'autre."
+        }
+      },
+      "onlyWarning": "Attention : l'objet n'apparaîtra pas dans votre collection. Vous pourrez rouvrir la recherche plus tard.",
+      "noCopies": "Aucun exemplaire de cet objet dans vos collections. Choisissez la première option pour le créer.",
+      "pickCopy": "Objet de votre collection",
+      "pickCopyPlaceholder": "Choisissez un exemplaire",
+      "confirmLink": "Lier et marquer acquis",
+      "confirmOnly": "Marquer comme acquis"
+    },
+    "reopen": {
+      "button": "Rouvrir la recherche",
+      "confirm": "Rouvrir la recherche ? La marque « acquis » est retirée ; l'objet de votre collection, s'il existe, n'est pas supprimé."
+    },
+    "detail": {
+      "actions": "Actions de la recherche",
+      "editSearch": "Modifier la recherche",
+      "searchBlock": "Recherche"
+    },
+    "acquiredNotice": {
+      "linked": "Acquis le {{date}}.",
+      "viewItem": "Voir l'objet dans la collection",
+      "unlinked": "Marqué comme acquis le {{date}}, sans objet dans votre collection."
+    },
+    "lowest": {
+      "title": "Prix le plus bas observé",
+      "noState": "État non défini",
+      "outOfStock": "Rupture de stock",
+      "allOut": "Rupture de stock dans toutes les boutiques",
+      "readOn": "Relevé le {{date}}",
+      "viewWatch": "Ouvrir le suivi de prix de {{store}}",
+      "assumedCurrency": "Devise supposée",
+      "vsPriceCharting": "{{pct}} % vs PriceCharting",
+      "pcOnly": "Référence PriceCharting, non observé dans une boutique",
+      "pcOnlyAria": "Référence PriceCharting {{price}} ({{condition}}), non observé dans une boutique",
+      "pcIconAlt": "PriceCharting"
+    },
+    "mobile": {
+      "filters": "Filtres",
+      "showMore": "Afficher {{count, number}} de plus",
+      "owned": "Je l'ai",
+      "ownedElsewhere": "Je l'ai",
+      "seeking": "Recherché",
+      "offlineNotice": "Hors ligne : dernière wishlist enregistrée affichée. Les prix peuvent être périmés."
     }
   },
   "errors": {
@@ -514,6 +640,29 @@
       "toolUnavailable": "Client PostgreSQL indisponible",
       "invalidFrequency": "Fréquence invalide",
       "invalidRetention": "Rétention invalide"
+    },
+    "saveFailed": "Échec de l'enregistrement",
+    "api": {
+      "subCategoryNotFound": "La sous-catégorie choisie n'existe plus. Rechargez la page et choisissez-en une autre.",
+      "subCategoriesSameCategory": "Toutes les sous-catégories doivent appartenir à la même catégorie.",
+      "subCategoryRequired": "Choisissez au moins une sous-catégorie.",
+      "duplicateName": "Une collection active porte déjà ce nom.",
+      "server": "Le serveur n'a pas pu terminer l'opération. Réessayez ; si cela continue, consultez les journaux.",
+      "validationFields": "Vérifiez ces champs : {{fields}}",
+      "itemOtherCategory": "Cet article est d'une autre catégorie ({{item}}). Cette collection est mono-catégorie ({{collection}}). Passez la collection en multi-catégorie ou choisissez un autre article."
+    },
+    "actionFailed": "L'action a échoué : {{message}}",
+    "render": {
+      "title": "Une erreur est survenue",
+      "description": "Impossible d'afficher cet écran. Réessayez ou retournez à l'accueil.",
+      "retry": "Réessayer",
+      "home": "Retour à l'accueil"
+    },
+    "pageNotFound": {
+      "title": "Page introuvable",
+      "description": "L'adresse recherchée n'existe pas ou a été déplacée.",
+      "home": "Aller à l'accueil",
+      "search": "Rechercher"
     }
   },
   "search": {
@@ -521,17 +670,18 @@
     "placeholder": "Rechercher des articles du catalogue...",
     "results": "Résultats de la Recherche",
     "resultsLabel": "Résultats de la recherche",
-    "resultCount": "{{count}} résultats trouvés",
+    "resultCount_one": "{{count, number}} résultat trouvé",
+    "resultCount_other": "{{count, number}} résultats trouvés",
     "noResults": "Aucun résultat trouvé",
     "noResultsHint": "Essayez d'ajuster votre recherche ou vos filtres",
     "enterQuery": "Entrez un terme de recherche pour commencer",
     "clearSearch": "Effacer la recherche",
     "searching": "Recherche en cours...",
     "searchHint": "Entrez un terme de recherche",
-    "degradedMode": "Utilisation du mode de recherche basique. Certaines fonctionnalités peuvent être limitées.",
+    "degradedMode": "Cette recherche utilise une correspondance de texte simple : le classement par pertinence et la tolérance aux fautes sont désactivés.",
     "fuzzyMode": "Utilisation de la recherche floue pour trouver des correspondances proches.",
     "pagination": "Pagination des résultats de recherche",
-    "pageStatus": "Page {{current}} sur {{total}}",
+    "pageStatus": "Page {{current}} sur {{total, number}}",
     "filters": {
       "title": "Filtres",
       "mainCategory": "Catégorie Principale",
@@ -562,6 +712,7 @@
     "latest": "Derniers prix",
     "refreshValue": "Actualiser la valeur marchande",
     "noCompatiblePrice": "Aucun prix compatible pour mettre à jour la valeur",
+    "emptyHint": "Les prix que vous enregistrez pour cet objet apparaîtront ici.",
     "empty": "Aucun historique de prix",
     "incompleteShort": "incomplet",
     "deleteEntry": "Supprimer le prix du {{date}}"
@@ -601,7 +752,8 @@
       "totalOutflow": "Sorties",
       "totalInflow": "Entrées",
       "roi": "ROI",
-      "roiUnavailable": "aucune donnée"
+      "roiUnavailable": "aucune donnée",
+      "incomplete": "Certains montants n'ont pas de taux de change et ne sont pas comptés."
     }
   },
   "stats": {
@@ -616,7 +768,9 @@
     "byCategory": "Par catégorie",
     "timeline": "Chronologie",
     "empty": "Aucune donnée à afficher",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "itemsWithoutRate_one": "{{count, number}} article sans taux de change : exclu des totaux",
+    "itemsWithoutRate_other": "{{count, number}} articles sans taux de change : exclus des totaux"
   },
   "charts": {
     "valuationOverTime": "Valeur dans le temps",
@@ -632,7 +786,9 @@
       "investmentVsValue": "Comparaison entre investi et valeur actuelle",
       "categoryDistribution": "Valeur actuelle cumulée par catégorie",
       "acquisitionTimeline": "Nombre d'articles acquis par période"
-    }
+    },
+    "prevPoint": "Point précédent",
+    "nextPoint": "Point suivant"
   },
   "accessories": {
     "title": "Accessoires",
@@ -646,8 +802,8 @@
     "reorderQuantity": "Quantité de réapprovisionnement",
     "unitCost": "Coût unitaire",
     "supplier": "Fournisseur",
-    "lowStock": "Stock faible : {{count}}",
-    "inStock": "En stock : {{count}}",
+    "lowStock": "Stock faible : {{count, number}}",
+    "inStock": "En stock : {{count, number}}",
     "lowStockTitle": "Stock faible",
     "noLowStock": "Aucune alerte de stock",
     "suggestedReorder": "Dispo. {{available}} · réappro. {{reorder}}",
@@ -655,6 +811,155 @@
     "unassign": "Retirer",
     "quantityUsed": "Quantité utilisée",
     "empty": "Aucun accessoire"
+  },
+  "consumables": {
+    "title": "Stock",
+    "sections": "Sections du stock",
+    "tabs": {
+      "consumables": "Consommables",
+      "protection": "Protection (boîtiers, pochettes)"
+    },
+    "add": "Ajouter un consommable",
+    "edit": "Modifier le consommable",
+    "name": "Nom",
+    "category": "Catégorie",
+    "categories": {
+      "batteries": "Piles",
+      "rechargeable": "Batteries rechargeables",
+      "button_cell": "Piles bouton et de secours (CR2032)",
+      "chargers": "Chargeurs et câbles",
+      "lighting": "Éclairage",
+      "cleaning": "Nettoyage (alcool, nettoyant contacts)",
+      "cloths": "Chiffons et cotons-tiges",
+      "preservation": "Conservation (silice, anti-jaunissement, graisse)",
+      "adhesives": "Adhésifs et produits chimiques",
+      "tools": "Outils (tournevis, pinces, soudure)",
+      "spare_parts": "Pièces de rechange (courroies, gommes, lentilles)",
+      "packaging": "Protection et emballage",
+      "storage": "Rangement et organisation",
+      "stationery": "Papeterie et étiquetage",
+      "printing": "Impression (encre, papier)",
+      "other": "Autres"
+    },
+    "allCategories": "Toutes les catégories",
+    "unit": "Unité",
+    "initialQuantity": "Quantité initiale",
+    "quantity": "Quantité",
+    "minStock": "Stock minimum",
+    "location": "Emplacement",
+    "noLocation": "Sans emplacement",
+    "notes": "Notes",
+    "photo": "Photo",
+    "removePhoto": "Retirer la photo",
+    "search": "Rechercher",
+    "lowOnly": "Stock bas uniquement",
+    "view": "Affichage",
+    "views": {
+      "cards": "Cartes",
+      "list": "Liste"
+    },
+    "status": {
+      "out": "Rupture",
+      "low": "Stock bas",
+      "ok": "En stock"
+    },
+    "move": "Mouvement de stock",
+    "moveFor": "Enregistrer un mouvement pour {{name}}",
+    "history": "Historique",
+    "historyFor": "Historique du stock de {{name}}",
+    "editFor": "Modifier {{name}}",
+    "deleteFor": "Supprimer {{name}}",
+    "moveTitle": "Mouvement de stock : {{name}}",
+    "historyTitle": "Historique : {{name}}",
+    "deleteTitle": "Supprimer {{name}} ?",
+    "deleteHint": "Il disparaît du stock. Les entretiens qui l'utilisent gardent son nom.",
+    "kind": "Type",
+    "kinds": {
+      "in": "Entrée",
+      "out": "Sortie",
+      "adjust": "Ajustement"
+    },
+    "newLevel": "Nouveau niveau de stock",
+    "reason": "Motif",
+    "date": "Date",
+    "register": "Enregistrer",
+    "currentStock": "Stock actuel : {{quantity}} {{unit}}",
+    "change": "Variation",
+    "balance": "Solde",
+    "noMovements": "Aucun mouvement pour l'instant.",
+    "fromMaintenance": "entretien",
+    "summaryTitle": "Résumé du stock",
+    "totalCount": "Consommables",
+    "lowCount": "Stock bas",
+    "outCount": "Rupture",
+    "lowListTitle": "Bientôt épuisé",
+    "emptyHint": "Ajoutez un consommable ou un outil pour suivre le stock et les péremptions.",
+    "empty": "Aucun consommable ici.",
+    "listLabel": "Consommables",
+    "errors": {
+      "nameRequired": "Le nom est obligatoire",
+      "negative": "Les quantités ne peuvent pas être négatives",
+      "photoFailed": "Enregistré, mais la photo n'a pas pu être envoyée : {{message}}",
+      "categoryUnitRequired": "Choisissez une catégorie et une unité"
+    },
+    "categoryGroups": {
+      "power": "Énergie",
+      "care": "Nettoyage et conservation",
+      "workshop": "Atelier",
+      "organization": "Emballage et organisation",
+      "other": "Autres"
+    },
+    "allCategoriesCount": "Toutes les catégories ({{count, number}})",
+    "customCategory": "Autre catégorie...",
+    "customCategoryName": "Nom de votre catégorie",
+    "customUnit": "Autre unité...",
+    "customUnitName": "Nom de votre unité",
+    "units": {
+      "u": "u (unités)",
+      "par": "paire",
+      "caja": "boîte",
+      "paquete": "paquet",
+      "rollo": "rouleau",
+      "mg": "mg (milligrammes)",
+      "g": "g (grammes)",
+      "kg": "kg (kilogrammes)",
+      "ml": "ml (millilitres)",
+      "l": "l (litres)",
+      "mm": "mm (millimètres)",
+      "cm": "cm (centimètres)",
+      "m": "m (mètres)"
+    },
+    "unitGroups": {
+      "count": "Unités",
+      "mass": "Masse",
+      "volume": "Volume",
+      "length": "Longueur"
+    },
+    "reusable": "Réutilisable (ne se consomme pas)",
+    "reusableHint": "Les outils sont associés aux entretiens comme nécessaires, mais ne sont jamais déduits du stock.",
+    "reusableBadge": "Réutilisable : non déduit",
+    "expiresOn": "Expire le",
+    "expiryWarnDays": "Prévenir (jours avant)",
+    "newExpiry": "Nouvelle date de péremption",
+    "expiry": {
+      "expired": "Périmé le {{date}}",
+      "soon": "Expire le {{date}} (dans {{days}} j)",
+      "ok": "Expire le {{date}}"
+    },
+    "expiryFilter": "Péremption",
+    "expiryFilters": {
+      "all": "Tous",
+      "expiring": "Bientôt périmés",
+      "expired": "Périmés",
+      "any": "Avec date"
+    },
+    "sortBy": "Trier par",
+    "sorts": {
+      "name": "Nom",
+      "expiry": "Péremption"
+    },
+    "expiringCount": "Bientôt périmés",
+    "expiredCount": "Périmés"
   },
   "export": {
     "title": "Exporter",
@@ -776,12 +1081,20 @@
       "audit": "Journal des modifications"
     },
     "reduceMotion": "Réduire les animations",
-    "reduceMotionHint": "Désactive la plupart des animations. Respecte aussi le réglage du système."
+    "reduceMotionHint": "Désactive la plupart des animations. Respecte aussi le réglage du système.",
+    "variants": {
+      "title": "Variantes dans la recherche",
+      "hint": "Une même édition qui ne change que de région ou de langue n'apparaît qu'une fois.",
+      "group": "Regrouper les variantes régionales/linguistiques dans la recherche",
+      "region": "Région préférée",
+      "language": "Langue préférée"
+    }
   },
   "catalogLibrary": {
     "title": "Catalogues officiels",
     "description": "Chargez les catalogues publiés dans le dépôt du projet.",
-    "items": "éléments",
+    "items_one": "{{count, number}} objet",
+    "items_other": "{{count, number}} objets",
     "load": "Charger",
     "loading": "Chargement…",
     "loaded": "Chargé : {{created}} créés, {{updated}} mis à jour, {{skipped}} ignorés.",
@@ -801,7 +1114,8 @@
       "addToWishlist": "Ajouter à la liste de souhaits"
     },
     "ownership": {
-      "owned": "Vous l'avez déjà dans {{count}} collection(s)",
+      "owned_one": "Vous l'avez déjà dans {{count, number}} collection",
+      "owned_other": "Vous l'avez déjà dans {{count, number}} collections",
       "notOwned": "Vous ne l'avez encore dans aucune collection."
     },
     "addToCollection": {
@@ -863,7 +1177,7 @@
     "description": "Données manquantes que vous pouvez compléter quand vous voulez.",
     "empty": "Aucun élément en attente.",
     "missing": "Manquant",
-    "markDone": "Complété : {{field}}",
+    "markDone": "Renseigner {{field}}",
     "entity": {
       "supplier": "Fournisseurs",
       "catalog": "Catalogues",
@@ -912,7 +1226,8 @@
     "role": "Rôle",
     "roles": {
       "admin": "Administrateur",
-      "user": "Utilisateur"
+      "user": "Utilisateur",
+      "viewer": "Lecture seule"
     },
     "active": "Actif",
     "lastLogin": "Dernière connexion",
@@ -949,6 +1264,7 @@
     "refresh": "Actualiser les taux",
     "refreshing": "Actualisation…",
     "refreshError": "Impossible de joindre le fournisseur de taux.",
+    "scrollHint": "Faites défiler le tableau latéralement pour voir toutes les colonnes.",
     "chartTitle": "Dollar {{type}}, dernière année (ARS)",
     "noData": "Pas encore de données. Actualisez les taux."
   },
@@ -973,11 +1289,13 @@
     "linkFailed": "Échec de la liaison. Est-elle installée et cette origine autorisée ?",
     "lastUsed": "utilisée {{when}}",
     "neverUsed": "jamais utilisée",
-    "revoke": "Révoquer"
+    "revoke": "Révoquer",
+    "outdated": "L'extension installée (v{{version}}) est antérieure à la {{minimum}} : pour recapturer des champs depuis l'application, téléchargez le nouveau zip, remplacez le dossier et cliquez sur « Recharger » dans chrome://extensions."
   },
   "priceWatch": {
     "title": "Suivi des prix",
     "description": "Pages que l'extension vérifie périodiquement pour cet article.",
+    "emptyHint": "Ajoutez une surveillance de prix depuis un objet de la liste de souhaits ou l’onglet Prix d’un objet.",
     "empty": "Aucune page suivie pour l'instant.",
     "setupExtension": "Configurer l'extension",
     "inStock": "En stock",
@@ -989,12 +1307,12 @@
     "dueNext": "sera vérifiée au prochain cycle",
     "showHistory": "Voir l'historique",
     "hideHistory": "Masquer l'historique",
-    "checkNow": "Vérifier maintenant",
+    "checkNow": "Analyser maintenant",
     "pause": "Mettre en pause",
     "resume": "Reprendre",
     "nominal": "Variation dans sa devise :",
-    "needMoreReadings": "Il faut au moins 2 relevés avec taux de change pour comparer.",
-    "noReadings": "Pas encore de relevés avec taux.",
+    "needMoreReadings": "Il faut au moins 2 relevés pour comparer.",
+    "noReadings": "Pas encore de relevés avec prix.",
     "chartTitle": "Prix en dollars (gauche) et pesos (droite)",
     "verdict": {
       "insufficient_data": "Pas assez de données",
@@ -1005,6 +1323,211 @@
       "fx_driven_up": "Hausse due au dollar uniquement",
       "fx_driven_down": "Baisse due au dollar uniquement",
       "mixed": "Mouvement mixte"
+    },
+    "state": {
+      "ok": "OK",
+      "due": "À faire",
+      "pending": "Première analyse en attente",
+      "error": "Erreur",
+      "paused": "En pause"
+    },
+    "nextCheck": "Prochaine analyse : {{when}}",
+    "errorReason": "La dernière analyse a échoué : {{reason}}",
+    "unknownError": "raison inconnue",
+    "extensionSeen": "Extension vue pour la dernière fois : {{when}} (il y a {{minutes}} min).",
+    "extensionStale": "L'extension n'a pas contacté le serveur depuis {{minutes}} min (dernier contact : {{when}}). Ouvrez Chrome et vérifiez la fenêtre de l'extension (autorisations, liaison, pause).",
+    "extensionNever": "L'extension n'a jamais contacté ce serveur. Installez-la et liez-la dans Paramètres > Extension.",
+    "checkRequested": "Analyse demandée. L'extension la prend en charge en moins de {{minutes}} minutes.",
+    "activity": {
+      "title": "Activité récente",
+      "read": "Relevé enregistré",
+      "failed": "Échec : {{reason}}"
+    },
+    "tooltip": {
+      "original": "Prix d'origine",
+      "condition": "État",
+      "source": "Source",
+      "currency": "Devise",
+      "previousPage": "Relevé d'une page précédente",
+      "stock": "Stock",
+      "equivalent": "Équivalent"
+    },
+    "daily": {
+      "title": "Prix quotidien",
+      "day": "Jour",
+      "price": "Prix",
+      "status": "Statut",
+      "statuses": {
+        "first": "Premier relevé",
+        "changed": "Modifié",
+        "unchanged": "Inchangé",
+        "no_reading": "Pas de relevé",
+        "error": "Erreur"
+      },
+      "stock": "Stock"
+    },
+    "stock": {
+      "status": {
+        "in_stock": "En stock",
+        "low": "Stock faible",
+        "last_one": "Dernier exemplaire",
+        "out_of_stock": "Épuisé",
+        "preorder": "Précommande"
+      },
+      "withQuantity": "{{status}} ({{count, number}})",
+      "detected": "Détecté via {{why}}",
+      "source": {
+        "sel": "Élément choisi",
+        "ld": "Données structurées",
+        "inv": "Inventaire",
+        "meta": "Méta de la page",
+        "attr": "Attribut de la page",
+        "text": "Texte",
+        "dom": "Bouton d'achat",
+        "custom": "Motif personnalisé"
+      }
+    },
+    "otherCurrencyExcluded": "{{count, number}} relevé(s) dans une autre devise que {{currency}} sont exclus de l'analyse.",
+    "edit": {
+      "button": "Modifier",
+      "title": "Modifier le suivi de prix",
+      "url": "URL de la page",
+      "label": "Nom",
+      "interval": "Vérifier toutes les (minutes)",
+      "currency": "Devise des prix de cette page",
+      "currencyAuto": "Détecter automatiquement",
+      "currencyHelp": "La détection utilise le symbole ou le code du texte, puis les données de la page. Choisissez une devise pour la forcer.",
+      "numberFormat": "Format des nombres",
+      "formats": {
+        "auto": "Automatique",
+        "eu": "1.234,56 (virgule décimale)",
+        "us": "1,234.56 (point décimal)"
+      },
+      "fields": {
+        "name": "Nom",
+        "price": "Prix",
+        "stock": "Stock",
+        "url": "URL",
+        "selectors": "Sélecteurs",
+        "currency_override": "Devise",
+        "number_format": "Format des nombres",
+        "interval_minutes": "Intervalle",
+        "enabled": "Actif",
+        "label": "Nom",
+        "currency_hint": "Devise suggérée"
+      },
+      "css": "Sélecteur CSS",
+      "xpath": "XPath",
+      "stockPattern": "Motif de stock (regex)",
+      "regex": "Expression régulière",
+      "regexStatus": "Statut en cas de correspondance",
+      "regexStatusAuto": "Selon la quantité",
+      "regexGroup": "Groupe de la quantité",
+      "pickHelp": "Pour choisir à nouveau un élément de la page, utilisez « Recapturer dans l'extension » : la page s'ouvre avec un panneau listant chaque champ (nom, prix, devise, stock), affichant la valeur lue et permettant de la marquer d'un clic. Si vous avez modifié l'URL ici, cette URL est ouverte.",
+      "rereadNote": "L'enregistrement masque les anciens relevés et demande à l'extension de relire cette page immédiatement.",
+      "errors": {
+        "url": "Saisissez une URL http(s) valide.",
+        "interval": "L'intervalle doit être un entier d'au moins 15 minutes.",
+        "regex": "L'expression régulière est invalide ou dépasse 200 caractères.",
+        "noChanges": "Rien à enregistrer."
+      },
+      "test": {
+        "title": "Tester la lecture",
+        "help": "Collez les textes affichés par la boutique pour voir comment ils sont lus avec ce réglage.",
+        "priceText": "Texte du prix",
+        "stockText": "Texte du stock",
+        "run": "Tester",
+        "failed": "Le test n'a pas pu s'exécuter.",
+        "noPrice": "Aucun prix n'a pu être lu dans ce texte.",
+        "noStock": "Ce texte n'indique pas de stock.",
+        "price": "Prix : {{value}} (devise : {{source}})"
+      },
+      "currencySource": {
+        "manual": "manuelle",
+        "structured": "données de la page",
+        "detected": "symbole du texte",
+        "hint": "valeur par défaut de la boutique",
+        "override": "fixée à la main",
+        "symbol": "symbole du texte",
+        "jsonld": "données de la page",
+        "setting": "réglage du symbole $",
+        "assumed": "supposée"
+      },
+      "history": {
+        "title": "Historique de configuration",
+        "entry": "Version {{version}} · {{when}} · {{fields}}"
+      }
+    },
+    "recapture": {
+      "button": "Recapturer dans l'extension",
+      "pickField": "Choisir {{field}}",
+      "started": "La page s'est ouverte avec le panneau de l'extension : marquez chaque champ, testez-le et cliquez sur « Enregistrer et relire ».",
+      "openExtensionSettings": "Aller à Réglages → Extension",
+      "priceCharting": "Ce suivi lit PriceCharting avec ses propres sélecteurs : il n'est pas recapturé par sélecteur. Corrigez l'URL PriceCharting.",
+      "editPriceChartingUrl": "Modifier l'URL PriceCharting",
+      "errors": {
+        "not_installed": "L'extension n'est pas détectée. Installez-la et liez-la pour recapturer.",
+        "outdated": "L'extension installée est antérieure à la 0.4.0 et ne comprend pas la recapture. Mettez-la à jour (téléchargez le nouveau zip et rechargez-la).",
+        "forbidden": "L'extension n'autorise pas cette origine. Reconstruisez-la avec l'origine de cette application.",
+        "no_link": "L'extension n'est pas liée à votre compte. Liez-la dans les Réglages.",
+        "not_found": "L'extension n'a pas trouvé ce suivi dans votre compte.",
+        "pricecharting": "Les suivis PriceCharting ne sont pas recapturés par sélecteur.",
+        "needs_permission": "L'onglet est ouvert mais l'autorisation du site manque. Ouvrez le popup de l'extension et cliquez sur « Autoriser le site et commencer ».",
+        "cannot_inject": "Impossible d'ouvrir le panneau dans cet onglet (pages chrome://, Chrome Web Store ou sans autorisation du site).",
+        "bad_request": "L'extension a refusé la demande. Vérifiez l'URL."
+      }
+    },
+    "reasons": {
+      "noCurrency": "Comparaison impossible : le prix n'a pas de devise définie. Choisissez la devise de ce suivi.",
+      "noFxRate": "Pas de taux {{currency}}->USD : configurez-le dans Réglages -> Devises. Le prix en {{currency}} reste affiché.",
+      "fewReadings": "Il faut au moins 2 relevés pour comparer ({{count, number}} disponible(s))."
+    },
+    "currency": {
+      "assumedChip": "Devise supposée : {{currency}} (le symbole $ est ambigu)",
+      "undefinedChip": "Devise non définie",
+      "undefinedShort": "devise non définie",
+      "change": "Changer",
+      "define": "Définir",
+      "selectLabel": "Devise de ce suivi",
+      "saved": "Devise fixée : les relevés existants sont recalculés.",
+      "automatic": "Automatique",
+      "nativeChart": "Prix en {{currency}} (pas de taux de conversion)",
+      "assumedTitle": "Devise supposée"
+    },
+    "condition": {
+      "title": "État dans cette boutique",
+      "condition": "Condition",
+      "completeness": "Complétude",
+      "unset": "Non défini",
+      "conditions": {
+        "sealed": "Neuf / scellé",
+        "used": "Occasion",
+        "graded": "Gradé (graded)"
+      },
+      "completenessOptions": {
+        "complete": "Complet (CIB)",
+        "loose": "Seul (sans boîte)",
+        "box_only": "Boîte seule",
+        "manual_only": "Notice seule"
+      },
+      "help": "Choisissez l'état de l'article dans cette boutique. Il est comparé au prix PriceCharting du même état.",
+      "suggestion": "Suggéré par le texte de la boutique : {{condition}} {{completeness}}",
+      "apply": "Utiliser la suggestion"
+    },
+    "compare": {
+      "no_condition": "Définissez l'état de l'article dans cette boutique pour le comparer à PriceCharting.",
+      "no_price": "Aucun prix de la boutique lu pour l'instant : rien à comparer.",
+      "no_reference": "Pas de référence PriceCharting pour cette condition ({{condition}}).",
+      "no_fx": "Pas de taux de change {{currency}} vers USD : comparaison impossible.",
+      "editUrl": "Modifier l'URL PriceCharting",
+      "verdict": {
+        "below": "{{pct}} % sous PriceCharting ({{condition}}, {{price}})",
+        "above": "{{pct}} % au-dessus de PriceCharting ({{condition}}, {{price}})",
+        "match": "Correspond à PriceCharting ({{condition}}, {{price}}, ±{{tolerance}} %)"
+      },
+      "referenceOn": "Référence du {{date}}",
+      "referenceStale": "Référence ancienne : {{date}} ({{days}} jours)",
+      "assumedCurrency": "Devise de la boutique supposée : {{currency}}"
     }
   },
   "catalogUx": {
@@ -1026,20 +1549,23 @@
       "screenshot": "Capture",
       "console": "Console",
       "photo": "Photo",
-      "other": "Autre"
+      "other": "Autre",
+      "insert": "Encart",
+      "unassigned": "Non classée"
     },
     "breadcrumb": "Fil d'Ariane",
     "backToResults": "Retour aux résultats",
     "searchAll": "Rechercher dans tous les catalogues…",
     "searchInCatalog": "Rechercher dans ce catalogue…",
     "results": "Résultats",
-    "resultsCount": "{{count}} résultats",
-    "catalogList": "Catalogues disponibles ({{count}})",
+    "resultsCount_one": "{{count, number}} résultat",
+    "resultsCount_other": "{{count, number}} résultats",
+    "catalogList": "Catalogues disponibles ({{count, number}})",
     "edited": "Modifié",
     "filters": {
       "title": "Filtres",
       "clear": "Effacer les filtres",
-      "showMore": "Voir {{count}} de plus",
+      "showMore": "Voir {{count, number}} de plus",
       "showLess": "Voir moins",
       "year": "Année",
       "yearFrom": "Année de",
@@ -1078,7 +1604,7 @@
       "label": "Pagination des résultats",
       "prev": "Précédent",
       "next": "Suivant",
-      "status": "Page {{current}} sur {{total}}"
+      "status": "Page {{current}} sur {{total, number}}"
     },
     "variants": {
       "title": "Autres éditions"
@@ -1104,7 +1630,7 @@
     "mirror": {
       "title": "Images hors ligne",
       "description": "Télécharge les images des catalogues sur le serveur pour utiliser l'app sans internet.",
-      "progress": "Images hors ligne : {{done}}/{{total}}",
+      "progress": "Images hors ligne : {{done}}/{{total, number}}",
       "disk": "{{used}} utilisés ; {{free}} libres",
       "counts": "En attente : {{pending}} · Échecs : {{failed}}",
       "running": "téléchargement",
@@ -1112,11 +1638,11 @@
       "resume": "Reprendre le téléchargement",
       "retryFailed": "Réessayer les échecs",
       "stop": "Arrêter",
-      "failures": "Échecs ({{count}})",
+      "failures": "Échecs ({{count, number}})",
       "loadError": "Impossible de lire l'état",
       "startError": "Impossible de lancer le téléchargement",
       "missing": "Sans image à la source : {{missing}}",
-      "retrying": "Nouvelle tentative automatique en attente : {{count}}",
+      "retrying": "Nouvelle tentative automatique en attente : {{count, number}}",
       "reasonsTitle": "Motifs",
       "status": {
         "failed": "Échecs",
@@ -1138,7 +1664,45 @@
         "not_found": "pas d'image à la source"
       }
     },
-    "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}"
+    "didYouMean": "Aucune correspondance exacte. Résultats proches de : {{title}}",
+    "regional": {
+      "title": "Variantes par région et langue",
+      "hint_one": "Cette édition existe en {{count, number}} variante. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
+      "hint_other": "Cette édition existe en {{count, number}} variantes. Choisissez la variante exacte pour l'ajouter à votre collection ou wishlist.",
+      "compare": "Comparaison des variantes",
+      "variant": "Variante",
+      "current": "Actuelle",
+      "count_one": "{{count, number}} variante",
+      "count_other": "{{count, number}} variantes",
+      "fields": {
+        "region": "Région",
+        "country": "Pays",
+        "language": "Langue",
+        "releaseDate": "Sortie",
+        "barcode": "Code-barres",
+        "sku": "SKU",
+        "publisher": "Éditeur",
+        "coverImageUrl": "Jaquette",
+        "pricechartingUrl": "PriceCharting"
+      }
+    },
+    "unassigned": {
+      "title": "Images non classées",
+      "hint": "Images ramenées du web avec l'extension du navigateur. Choisissez la partie que montre chacune.",
+      "badge_one": "{{count, number}} en attente",
+      "badge_other": "{{count, number}} en attente",
+      "assign": "Quelle partie est-ce ?",
+      "choose": "Choisir la partie…",
+      "makeCover": "Utiliser comme couverture",
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Supprimer",
+      "saved": "Modifications enregistrées",
+      "error": "La modification n'a pas pu être enregistrée",
+      "readOnly": "Un administrateur doit classer ces images.",
+      "pageSource": "Page web",
+      "imageSource": "Image d'origine"
+    }
   },
   "parts": {
     "title": "Éléments",
@@ -1219,7 +1783,7 @@
       "extras": "Extras"
     },
     "choose": "Choisir les parties",
-    "chosenCount": "{{held}} sur {{total}}",
+    "chosenCount": "{{held}} sur {{total, number}}",
     "retired": "partie retirée du catalogue"
   },
   "addItem": {
@@ -1235,7 +1799,13 @@
     "country": "Pays (ISO-2)",
     "purchaseDate": "Date d'achat",
     "submit": "Ajouter à la collection",
-    "error": "Impossible d'ajouter l'article"
+    "error": "Impossible d'ajouter l'article",
+    "otherCategory": "D'une autre catégorie ({{category}}) ; cette collection est mono-catégorie.",
+    "convert": {
+      "button": "Convertir la collection en multi-catégorie et ajouter",
+      "explain": "La collection ne sera plus limitée à une catégorie et pourra contenir des articles de toute catégorie. Ce n'est pas réversible automatiquement.",
+      "confirm": "Convertir et ajouter"
+    }
   },
   "photos": {
     "title": "Photos",
@@ -1281,9 +1851,9 @@
       "purchaseDate": "Date d'achat",
       "warrantyExpires": "Fin de la garantie",
       "warranty": {
-        "active": "Garantie valide · encore {{count}} j",
-        "expiringSoon": "Garantie bientôt expirée · encore {{count}} j",
-        "expired": "Garantie expirée depuis {{count}} j"
+        "active": "Garantie valide · encore {{count, number}} j",
+        "expiringSoon": "Garantie bientôt expirée · encore {{count, number}} j",
+        "expired": "Garantie expirée depuis {{count, number}} j"
       }
     },
     "attachments": {
@@ -1452,10 +2022,11 @@
       "paid": "Payé",
       "value": "Valeur estimée",
       "gain": "Plus-value latente",
-      "paidUnknown": "{{count}} sans prix d'achat",
-      "sources": "Valeur : {{pc}} PriceCharting, {{obs}} observé, {{paid}} = prix payé",
+      "paidUnknown": "{{count, number}} sans prix d'achat",
+      "sources": "Valeur estimée : {{pc}} articles au prix PriceCharting, {{obs}} à un prix observé et {{paid}} au prix payé (pas encore de prix du marché).",
       "goals": "Progression des objectifs",
-      "noGoal": "{{count}} objets",
+      "noGoal_one": "{{count, number}} objet",
+      "noGoal_other": "{{count, number}} objets",
       "completion": "Progression de {{name}}"
     },
     "wishlist": {
@@ -1486,7 +2057,8 @@
     "movers": {
       "title": "Mouvements de prix",
       "period": "Période",
-      "days": "{{count}} jours",
+      "days_one": "{{count, number}} jour",
+      "days_other": "{{count, number}} jours",
       "wishlist": "Liste de souhaits",
       "owned": "Ma collection (valeur)",
       "drops": "Plus fortes baisses",
@@ -1503,7 +2075,7 @@
       "underTarget": "{{title}} : {{price}} chez {{shop}} (objectif {{target}})",
       "backInStock": "{{title}} est de retour en stock chez {{shop}}",
       "newLow": "{{title}} : nouveau minimum {{price}} chez {{shop}}",
-      "failing": "{{title}} : {{shop}} a échoué {{count}} fois de suite",
+      "failing": "{{title}} : {{shop}} a échoué {{count, number}} fois de suite",
       "kind": {
         "under_target": "Sous l'objectif",
         "back_in_stock": "De retour",
@@ -1511,7 +2083,7 @@
         "watch_failing": "Lecture en échec",
         "warranty_expiring": "Garantie bientôt expirée"
       },
-      "warranty": "{{title}} : la garantie se termine le {{date}} (encore {{count}} j)"
+      "warranty": "{{title}} : la garantie se termine le {{date}} (encore {{count, number}} j)"
     },
     "activity": {
       "title": "Activité récente",
@@ -1543,7 +2115,7 @@
     "header": "Rechercher mes objets",
     "headerPlaceholder": "Mes objets…",
     "filters": "Filtres",
-    "clear": "Effacer ({{count}})",
+    "clear": "Effacer ({{count, number}})",
     "goals": "État",
     "photos": "Photos",
     "any": "Toutes",
@@ -1585,7 +2157,8 @@
       "grid": "Grille",
       "list": "Liste"
     },
-    "count": "{{count}} résultats",
+    "count_one": "{{count, number}} résultat",
+    "count_other": "{{count, number}} résultats",
     "empty": "Aucun objet correspondant.",
     "emptyHint": "Essayez de retirer un filtre.",
     "pagination": "Pagination",
@@ -1637,14 +2210,22 @@
   },
   "notifications": {
     "title": "Rappels",
-    "bell": "Rappels : {{count}}",
     "empty": "Rien ne demande votre attention.",
     "kind": {
       "loan_overdue": "{{title}} est en retard de {{days}} jours (prêté à {{detail}})",
       "loan_due_soon": "{{title}} doit revenir dans {{days}} jours (prêté à {{detail}})",
       "maintenance_overdue": "{{title}} : {{detail}} est en retard de {{days}} jours",
-      "maintenance_due_soon": "{{title}} : {{detail}} à faire dans {{days}} jours"
-    }
+      "maintenance_due_soon": "{{title}} : {{detail}} à faire dans {{days}} jours",
+      "stock_last_one": "{{title}} : dernier exemplaire disponible chez {{detail}}",
+      "stock_back": "{{title}} est de nouveau en stock chez {{detail}}",
+      "consumable_low": "{{title}} : stock bas ({{detail}})",
+      "consumable_out": "{{title}} : rupture de stock ({{detail}})",
+      "consumable_expiring": "{{title}} : expire bientôt ({{detail}})",
+      "consumable_expired": "{{title}} : périmé ({{detail}})"
+    },
+    "bell_one": "Rappels, {{count}} non lu",
+    "bell_other": "Rappels, {{count}} non lus",
+    "bell_many": "Rappels, {{count}} non lus"
   },
   "loans": {
     "title": "Prêts",
@@ -1655,6 +2236,7 @@
       "overdue": "En retard",
       "returned": "Rendus"
     },
+    "emptyHint": "Prêtez un objet depuis son onglet Prêt pour savoir qui l’a et quand il revient.",
     "empty": "Aucun prêt ici.",
     "item": "Objet",
     "borrower": "Prêté à",
@@ -1664,7 +2246,8 @@
     "status": "Statut",
     "onLoan": "Prêté",
     "returnedOn": "Rendu le {{date}}",
-    "overdueDays": "{{count}} jours de retard",
+    "overdueDays_one": "{{count, number}} jour de retard",
+    "overdueDays_other": "{{count, number}} jours de retard",
     "lend": "Prêter",
     "lendError": "Impossible de prêter cet objet. Il est peut-être déjà prêté.",
     "lentTo": "Prêté à {{name}}",
@@ -1689,18 +2272,56 @@
       "overdue": "En retard",
       "done": "Faits"
     },
+    "emptyHint": "Planifiez une tâche depuis l’onglet Entretien d’un objet et elle apparaîtra ici.",
     "empty": "Aucun entretien ici.",
     "type": "Type (ex. pile)",
     "dueDate": "Date limite",
     "intervalDays": "Répéter tous les (jours)",
     "schedule": "Planifier",
     "nonePending": "Aucun entretien en attente.",
-    "everyDays": "tous les {{count}} jours",
+    "everyDays_one": "tous les {{count, number}} jour",
+    "everyDays_other": "tous les {{count, number}} jours",
+    "dueToday": "À faire aujourd'hui",
+    "dueUpcoming": "À venir",
     "overdue": "En retard",
     "done": "Fait",
     "markDone": "Marquer fait",
     "markDoneFor": "Marquer l'entretien de {{title}} comme fait",
-    "history": "Historique d'entretien"
+    "history": "Historique d'entretien",
+    "materials": {
+      "title": "Matériaux",
+      "none": "Aucun matériau nécessaire.",
+      "consumable": "Consommable",
+      "quantity": "Quantité nécessaire",
+      "shortage": "Seulement {{available}} {{unit}} en stock",
+      "remove": "Retirer le matériau {{name}}",
+      "add": "Ajouter un matériau",
+      "deleted": "supprimé",
+      "short": "insuffisant (stock {{available}})",
+      "deductTitle": "Utiliser les matériaux ?",
+      "deductQuestion": "Déduire ces matériaux du stock ?",
+      "deductYes": "Marquer fait et déduire",
+      "deductNo": "Marquer fait sans déduire",
+      "deducted": "stock déduit",
+      "count_one": "{{count, number}} matériau",
+      "count_other": "{{count, number}} matériaux",
+      "countShort_one": "{{count, number}} matériau, stock insuffisant",
+      "countShort_other": "{{count, number}} matériaux, stock insuffisant",
+      "unit": "Unité",
+      "reusable": "Réutilisable : non déduit",
+      "toolUnavailable": "outil indisponible",
+      "expired": "matériel périmé ({{date}})",
+      "willDeduct": "Sera déduit du stock",
+      "wontDeduct": "Non déduit (réutilisable)"
+    },
+    "expiryEventTitle": "Péremption de {{name}}",
+    "expirySoon": "Expire : {{name}}",
+    "expiryExpired": "Périmé : {{name}}",
+    "today": "Aujourd'hui",
+    "agendaEmpty": "Aucune tâche ni échéance ce mois-ci.",
+    "agendaTodayEmpty": "Rien de prévu aujourd'hui.",
+    "entryDone": "Terminé",
+    "entryNext": "Prochaine"
   },
   "tags": {
     "title": "Étiquettes",
@@ -1792,8 +2413,8 @@
   "locations": {
     "title": "Emplacements",
     "treeLabel": "Arbre des emplacements",
-    "itemsCount_one": "{{count}} objet",
-    "itemsCount_other": "{{count}} objets",
+    "itemsCount_one": "{{count, number}} objet",
+    "itemsCount_other": "{{count, number}} objets",
     "name": "Nom",
     "kind": "Type (maison, pièce, boîte...)",
     "kinds": {
@@ -1810,8 +2431,8 @@
     "condition": "État",
     "where": "Emplacement",
     "batchActions": "Actions sur les objets sélectionnés",
-    "selectedCount_one": "{{count}} sélectionné",
-    "selectedCount_other": "{{count}} sélectionnés",
+    "selectedCount_one": "{{count, number}} sélectionné",
+    "selectedCount_other": "{{count, number}} sélectionnés",
     "moveTo": "Déplacer vers",
     "noLocation": "Sans emplacement",
     "moveSelected": "Déplacer la sélection",
@@ -1821,18 +2442,51 @@
     "create": "Créer",
     "deleteConfirm": "Supprimer « {{name}} » ? Ses objets et sous-emplacements remontent au parent.",
     "whatIsHere": "Ce qui se trouve ici",
-    "includeDescendants_one": "Inclure les sous-emplacements ({{count}} objet au total)",
-    "includeDescendants_other": "Inclure les sous-emplacements ({{count}} objets au total)",
+    "includeDescendants_one": "Inclure les sous-emplacements ({{count, number}} objet au total)",
+    "includeDescendants_other": "Inclure les sous-emplacements ({{count, number}} objets au total)",
     "emptyHere": "Rien ici pour l'instant",
     "emptyHereHint": "Affectez des objets depuis la liste « Non affectés ».",
     "unassigned": "Objets sans emplacement",
     "unassignedHint": "Objets sans emplacement. Sélectionnez-les et déplacez-les vers un emplacement.",
     "filterItems": "Filtrer par titre",
     "noUnassigned": "Tous les objets ont un emplacement",
+    "treeTitle": "Arborescence des emplacements",
+    "viewUnassigned": "Voir les objets sans emplacement",
     "addRoot": "Nouvel emplacement",
     "emptyTree": "Aucun emplacement. Créez le premier (par exemple, votre maison).",
     "pickOne": "Choisissez un emplacement",
-    "pickOneHint": "Sélectionnez-en un dans l'arbre pour voir son contenu."
+    "pickOneHint": "Sélectionnez-en un dans l'arbre pour voir son contenu.",
+    "removeFromHere": "Retirer de l'emplacement",
+    "picker": {
+      "search": "Rechercher un emplacement",
+      "results_one": "{{count, number}} emplacement",
+      "results_other": "{{count, number}} emplacements",
+      "none": "Aucun emplacement ne correspond",
+      "parent": "Dans",
+      "createAndUse": "Créer et utiliser",
+      "createNew": "Créer un nouvel emplacement"
+    },
+    "itemSection": {
+      "title": "Emplacement",
+      "current": "Rangé dans :",
+      "none": "Aucun emplacement attribué",
+      "change": "Changer d'emplacement",
+      "choose": "Choisir un emplacement",
+      "remove": "Retirer l'emplacement"
+    },
+    "assign": {
+      "open": "Ajouter des objets",
+      "title": "Ajouter des objets à {{name}}",
+      "collection": "Collection",
+      "allCollections": "Toutes les collections",
+      "none": "Aucun objet à ajouter",
+      "willMove": "Sera déplacé depuis : {{path}}",
+      "unassignedBadge": "Sans emplacement",
+      "moveWarning_one": "{{count, number}} objet a déjà un autre emplacement et sera déplacé.",
+      "moveWarning_other": "{{count, number}} objets ont déjà un autre emplacement et seront déplacés.",
+      "submit_one": "Ajouter {{count, number}} objet",
+      "submit_other": "Ajouter {{count, number}} objets"
+    }
   },
   "labels": {
     "title": "Étiquettes QR",
@@ -1865,8 +2519,8 @@
     "noneHint": "Démarrez-en un depuis un emplacement.",
     "title": "Inventaire : {{path}}",
     "backToLocation": "Retour à l'emplacement",
-    "summary": "Attendus {{expected}}, trouvés {{found}}, manquants {{missing}}, en trop {{surplus}}.",
-    "summaryShort": "{{found}} trouvés, {{missing}} manquants, {{surplus}} en trop",
+    "summary": "Attendus {{expected, number}}, trouvés {{found, number}}, manquants {{missing}}, en trop {{surplus, number}}.",
+    "summaryShort": "{{found, number}} trouvés, {{missing}} manquants, {{surplus, number}} en trop",
     "status": {
       "pending": "À vérifier",
       "found": "Trouvés",
@@ -1931,7 +2585,7 @@
     "added": "Ajouté : {{title}}",
     "matches": "Correspondances dans votre catalogue",
     "noMatches": "Aucune correspondance locale. Vous pouvez créer l'objet ci-dessous.",
-    "owned": "Vous en avez {{count}}",
+    "owned": "Vous en avez {{count, number}}",
     "add": "Ajouter",
     "addMatch": "Ajouter {{title}}",
     "condition": "État",
@@ -1949,10 +2603,11 @@
   },
   "capture": {
     "shoot": "Prendre une photo",
-    "taken": "{{count}} photos en file",
+    "taken_one": "{{count, number}} photo en file",
+    "taken_other": "{{count, number}} photos en file",
     "assigned": "Photo attribuée.",
     "assignError": "Impossible d'envoyer la photo.",
-    "queue": "Photos en file ({{count}})",
+    "queue": "Photos en file ({{count, number}})",
     "empty": "Aucune photo en file.",
     "photoAlt": "Photo {{number}}",
     "assignTo": "Attribuer à l'objet",
@@ -2035,7 +2690,10 @@
     "providerOff": "Désactivée (manuel seulement)",
     "providerDolarapi": "dolarapi.com / argentinadatos.com",
     "providerHint": "Optionnel : accède à internet. Désactivée par défaut.",
-    "offlineMode": "Le serveur est en mode hors ligne (OFFLINE_MODE) : les sources en ligne sont bloquées."
+    "offlineMode": "Le serveur est en mode hors ligne (OFFLINE_MODE) : les sources en ligne sont bloquées.",
+    "dollarCurrency": "Devise que représente le symbole $",
+    "dollarAuto": "Automatique",
+    "dollarHint": "Utilisée quand un prix de boutique indique seulement « $ » (pesos, dollars ou autre devise). En automatique, la devise locale de l'app est supposée."
   },
   "roi": {
     "title": "Profits et pertes (ROI)",
@@ -2048,7 +2706,8 @@
     "totalPnl": "P&L total",
     "chartTitle": "Réalisé vs non réalisé par collection",
     "chartDescription": "Résultat déjà réalisé par les ventes face à la valorisation latente des objets conservés",
-    "incomplete": "{{count}} objets exclus : un montant n'a pas pu être converti (taux de change manquant)"
+    "incomplete_one": "{{count, number}} objet exclu : un montant n'a pas pu être converti (taux de change manquant)",
+    "incomplete_other": "{{count, number}} objets exclus : un montant n'a pas pu être converti (taux de change manquant)"
   },
   "insurance": {
     "title": "Rapport d'assurance",
@@ -2065,13 +2724,13 @@
     "catalogs": "Catalogues de la collection",
     "noCatalogs": "Cette collection n'a pas encore de catalogue lié",
     "completeness": "Complétude de {{name}}",
-    "ownedOfTotal": "{{owned}} sur {{total}}",
-    "missingCount": "{{count}} manquants",
+    "ownedOfTotal": "{{owned, number}} sur {{total, number}}",
+    "missingCount": "{{count, number}} manquants",
     "costToComplete": "~{{cost}} pour compléter",
-    "wishlisted": "{{count}} dans la wishlist",
-    "totals": "{{percent}} % complet, {{missing}} manquants, environ {{cost}} pour compléter",
+    "wishlisted": "{{count, number}} dans la wishlist",
+    "totals": "{{percent}} % complet, {{missing, number}} manquants, environ {{cost}} pour compléter",
     "missingTitle": "Éléments manquants",
-    "missingSummary": "{{count}} manquants, environ {{cost}}",
+    "missingSummary": "{{count, number}} manquants, environ {{cost}}",
     "nothingMissing": "Rien ne manque ici",
     "noPrice": "Pas de prix",
     "inWishlist": "Dans la wishlist (priorité {{priority}})",
@@ -2094,7 +2753,8 @@
     "covers": "Jaquettes",
     "spines": "Tranches",
     "zoom": "Zoom",
-    "count": "{{count}} éléments",
+    "count_one": "{{count, number}} élément",
+    "count_other": "{{count, number}} éléments",
     "empty": "Aucun élément sur cette étagère",
     "unassigned": "Non attribué",
     "group": {
@@ -2129,6 +2789,147 @@
       "catalog_manual": "Origine : manuelle (catalogue)",
       "catalog": "Origine : catalogue",
       "none": "Aucune URL : la recherche est utilisée"
+    }
+  },
+  "collectionWishlist": {
+    "title": "Wishlist de la collection",
+    "badge": "Wishlist",
+    "show": "Afficher la wishlist ({{count, number}})",
+    "add": "Ajouter à la wishlist",
+    "addTitle": "Ajouter à la wishlist de cette collection",
+    "search": "Rechercher dans les catalogues de la collection",
+    "choose": "Élément du catalogue",
+    "noMatches": "Aucun résultat",
+    "submit": "Ajouter"
+  },
+  "copies": {
+    "duplicateTitle": "Vous possédez déjà cet objet",
+    "alreadyHere": "Déjà dans cette collection : {{count, number}}. La nouvelle sera l'exemplaire n° {{next}}.",
+    "alreadyElsewhere": "Aussi dans d'autres collections : {{count, number}}. Vous pouvez le réutiliser au lieu d'en créer un nouveau.",
+    "existingCopy": "Dans {{where}} ({{condition}})",
+    "useExisting": "Utiliser l'exemplaire existant",
+    "orNewCopy": "Ou continuez ci-dessous pour enregistrer un nouvel exemplaire distinct.",
+    "copyN": "Exemplaire {{n}}",
+    "countLabel": "Exemplaires : {{count, number}}",
+    "show": "Voir les exemplaires ({{count, number}})",
+    "hide": "Masquer les exemplaires",
+    "title": "Comparer les exemplaires ({{count, number}})",
+    "caption": "État de chaque exemplaire et de chacune de ses parties",
+    "attribute": "Attribut",
+    "current": "celui-ci",
+    "differs": "Diffère",
+    "differences": "Lignes avec différences : {{count, number}}",
+    "identical": "Tous les exemplaires sont dans le même état.",
+    "conditionOf": "État de {{copy}}",
+    "partOf": "{{part}} de {{copy}}",
+    "missing": "Manquant"
+  },
+  "itemOrigin": {
+    "label": "Origine de l'article",
+    "category": "Catégorie",
+    "platform": "Plateforme",
+    "catalog": "Catalogue",
+    "region": "Région",
+    "language": "Langue",
+    "year": "Année"
+  },
+  "autoAssign": {
+    "catalogOnly": "Le catalogue « {{catalogs}} » a été assigné à la collection « {{collection}} ».",
+    "withSub": "Le catalogue « {{catalogs}} » (et la sous-catégorie « {{subs}} ») a été assigné à la collection « {{collection}} ».",
+    "subOnly": "La sous-catégorie « {{subs}} » a été assignée à la collection « {{collection}} ».",
+    "view": "Voir la collection",
+    "dismiss": "Fermer"
+  },
+  "readOnly": {
+    "banner": "Mode lecture seule : vous pouvez tout consulter, mais pas modifier les données.",
+    "actionDisabled": "Compte en lecture seule : cette action n’est pas disponible"
+  },
+  "storeCheck": {
+    "title": "Est-ce que je l'ai déjà ?",
+    "placeholder": "Titre, plateforme ou région",
+    "clear": "Effacer la recherche",
+    "scan": "Scanner",
+    "hint": "Saisissez au moins 2 lettres pour vérifier vos collections et votre wishlist.",
+    "loading": "Vérification…",
+    "verdict": {
+      "owned": "Vous l'avez déjà",
+      "wanted": "Vous le cherchez",
+      "none": "Pas dans vos listes",
+      "unknown": "Impossible de vérifier vos collections"
+    },
+    "ownedDetail": "Collection : {{collection}} · État : {{condition}}",
+    "noCollection": "aucune collection",
+    "copies_one": "{{count, number}} exemplaire dans vos collections",
+    "copies_other": "{{count, number}} exemplaires dans vos collections",
+    "alsoWanted": "Il est aussi dans votre wishlist.",
+    "wantedPrice": "Wishlist · prix le plus bas vu {{price}}",
+    "wantedNoPrice": "Wishlist · aucun prix vu pour l'instant",
+    "unknownHint": "Vos collections n'ont pas pu être interrogées (hors ligne ?). Seule la wishlist a été vérifiée, ne vous fiez pas à ce résultat.",
+    "rowOwned": "Vous l'avez : {{title}}",
+    "rowWanted": "Wishlist : {{title}}"
+  },
+  "itemTabs": {
+    "label": "Sections de l'objet",
+    "general": "Général",
+    "maintenance": "Entretien",
+    "loan": "Prêt",
+    "prices": "Prix",
+    "history": "Historique et réglages",
+    "historyShort": "Historique",
+    "facts": "Résumé de l'objet",
+    "count": "{{count, number}} en attente",
+    "danger": "Zone de danger",
+    "purchase": "Achat",
+    "noPurchase": "Aucun prix d'achat enregistré.",
+    "paid": "Payé"
+  },
+  "r24b": {
+    "interval": {
+      "days_one": "tous les {{count, number}} jour",
+      "days_other": "tous les {{count, number}} jours",
+      "months_one": "tous les {{count, number}} mois",
+      "months_other": "tous les {{count, number}} mois",
+      "years_one": "tous les {{count, number}} an",
+      "years_other": "tous les {{count, number}} ans"
+    },
+    "maintenance": {
+      "plannedDone": "Prévue {{planned}} · Faite {{done}}"
+    },
+    "search": {
+      "yearMinPlaceholder": "ex. 1990",
+      "yearMaxPlaceholder": "ex. 2010"
+    }
+  },
+  "r24c": {
+    "scrollHint": "Faites défiler sur le côté pour voir plus de colonnes →",
+    "valueDefinition": "Valeur propre : le prix enregistré pour chaque article.",
+    "valueDefinitionMissing": "Aucune valeur propre enregistrée. L'accueil affiche une estimation avec PriceCharting et le prix payé.",
+    "dataCardLink": "Ouvrir"
+  },
+  "r24a": {
+    "navigation": {
+      "wishlistShort": "Souhaits"
+    }
+  },
+  "r26b": {
+    "search": {
+      "start": "Commencez par saisir un terme de recherche"
+    },
+    "stats": {
+      "noValueData": "aucune donnée",
+      "chartsEmpty": "Pas encore de données pour les graphiques. Ils apparaîtront lorsque vos objets auront un prix d’achat ou une valeur.",
+      "chartsEmptySome": "Pas encore de données pour : {{charts}}."
+    }
+  },
+  "r26c": {
+    "changePasswordButton": "Changer le mot de passe"
+  },
+  "r26a": {
+    "variants": {
+      "code": "Code (EAN/SKU)",
+      "link": "Lien",
+      "open": "Ouvrir",
+      "openNamed": "Ouvrir {{name}}"
     }
   }
 }

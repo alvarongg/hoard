@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import type { AuditEntry } from "../../types/audit";
 
@@ -16,13 +17,13 @@ interface AuditEntryRowProps {
 /** One history line: actor, time, action and (for edits) field old -> new. */
 export function AuditEntryRow({ entry, showItem = false }: AuditEntryRowProps) {
   const { t, i18n } = useTranslation();
-  const when = new Date(entry.createdAt).toLocaleString(i18n.language);
+  const when = formatDateTime(entry.createdAt, i18n.language);
   const who = entry.actorName ?? t("history.system");
   const empty = t("history.emptyValue");
 
   return (
-    <li className="rounded-md border border-gray-200 px-3 py-2 text-sm">
-      <p className="text-gray-600">
+    <li className="rounded-md border border-border px-3 py-2 text-sm">
+      <p className="text-content-muted">
         <time dateTime={entry.createdAt}>{when}</time> · {who}
         {showItem && entry.entityLabel ? ` · ${entry.entityLabel}` : ""}
       </p>

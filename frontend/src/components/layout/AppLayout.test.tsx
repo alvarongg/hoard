@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
@@ -75,9 +75,17 @@ describe("AppLayout", () => {
     renderWithRouter();
 
     expect(screen.getByText("H.O.A.R.D.")).toBeInTheDocument();
-    expect(screen.getByText("Home")).toBeInTheDocument();
-    expect(screen.getByText("Collections")).toBeInTheDocument();
-    expect(screen.getByText("Catalogs")).toBeInTheDocument();
+    const main = within(screen.getByRole("navigation", { name: "Main navigation" }));
+    expect(main.getByText("Home")).toBeInTheDocument();
+    expect(main.getByText("Collections")).toBeInTheDocument();
+    expect(main.getByText("Catalogs")).toBeInTheDocument();
+  });
+
+  it("adds the phone quick-access bar next to the main navigation", () => {
+    renderWithRouter();
+
+    const quick = screen.getByRole("navigation", { name: "navigation.quick" });
+    expect(within(quick).getByRole("link", { name: "Wishlist" })).toHaveAttribute("href", "/wishlist");
   });
 
   it("keeps theme and language out of the header (they live in Settings)", () => {

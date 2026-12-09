@@ -1,3 +1,4 @@
+import { ReadOnlyFieldset } from "../components/ui/ReadOnlyFieldset";
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -32,7 +33,7 @@ export function LocationsPage() {
           <Link to="/audits" className="rounded border border-border px-3 py-2 text-sm hover:bg-surface-muted">
             {t("audit.listTitle")}
           </Link>
-          <Button onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
+          <Button requiresWrite onClick={() => setAdding(true)}>{t("locations.addRoot")}</Button>
         </div>
       </div>
       {adding && (
@@ -46,22 +47,25 @@ export function LocationsPage() {
         />
       )}
       <div className="grid gap-6 lg:grid-cols-[22rem_1fr]">
-        <aside className="flex flex-col gap-3 rounded border border-border p-3">
+        <div className="flex flex-col gap-3 rounded border border-border p-3">
           <Link
             to={`/locations/${UNASSIGNED_ID}`}
-            className="rounded px-2 py-1 text-sm font-medium hover:bg-surface-muted"
+            className="flex items-center rounded border border-border px-2 py-2 text-sm font-medium hover:bg-surface-muted max-sm:min-h-11"
           >
-            {t("locations.unassigned")}
+            {t("locations.viewUnassigned")}
           </Link>
+          <h2 className="px-2 text-sm font-semibold uppercase tracking-wide text-content-muted">
+            {t("locations.treeTitle")}
+          </h2>
           {tree.data.length === 0 ? (
             <p className="text-sm text-content-muted">{t("locations.emptyTree")}</p>
           ) : (
             <LocationTreeNav nodes={tree.data} />
           )}
-        </aside>
+        </div>
         <div>
           {locationId === UNASSIGNED_ID ? (
-            <UnassignedPanel tree={tree.data} />
+            <ReadOnlyFieldset><UnassignedPanel tree={tree.data} /></ReadOnlyFieldset>
           ) : locationId ? (
             <LocationPanel key={locationId} locationId={locationId} tree={tree.data} />
           ) : (

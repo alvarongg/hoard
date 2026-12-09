@@ -221,7 +221,7 @@ export function SupplierForm({
       />
 
       <div className="flex flex-col gap-1">
-        <label htmlFor={`${formId}-notes`} className="text-sm font-medium text-gray-700">
+        <label htmlFor={`${formId}-notes`} className="text-sm font-medium text-content">
           {t("suppliers.notes")}
         </label>
         <textarea
@@ -229,7 +229,7 @@ export function SupplierForm({
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
           rows={3}
-          className="rounded-md border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="rounded-md border border-border-strong px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accent"
         />
       </div>
 
@@ -239,15 +239,15 @@ export function SupplierForm({
           id={`${formId}-active`}
           checked={isActive}
           onChange={(e) => setIsActive(e.target.checked)}
-          className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-2 focus:ring-blue-500"
+          className="h-4 w-4 rounded border-border-strong text-accent-fg focus:ring-2 focus:ring-accent"
         />
-        <label htmlFor={`${formId}-active`} className="text-sm font-medium text-gray-700">
+        <label htmlFor={`${formId}-active`} className="text-sm font-medium text-content">
           {t("suppliers.active")}
         </label>
       </div>
 
       <div className="flex gap-2 pt-2">
-        <Button type="submit" isLoading={isLoading}>
+        <Button requiresWrite type="submit" isLoading={isLoading}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

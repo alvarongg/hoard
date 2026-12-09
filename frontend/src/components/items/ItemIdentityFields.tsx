@@ -27,7 +27,7 @@ export function ItemIdentityFields({ values, onChange }: ItemIdentityFieldsProps
   const status = warrantyStatus(values.warrantyExpiresOn || null);
 
   return (
-    <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+    <div className="grid grid-cols-[repeat(auto-fit,minmax(11rem,1fr))] gap-3">
       <Input
         label={t("itemExtras.identity.serial")}
         value={values.serialNumber}

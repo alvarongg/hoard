@@ -1,9 +1,11 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
+import { ApiError } from "../../services/api";
 import { CollectionForm } from "./CollectionForm";
 import type { MainCategory, SubCategory } from "../../types/category";
+import type { Catalog } from "../../types/catalog";
 
 expect.extend(toHaveNoViolations);
 
@@ -21,6 +23,10 @@ vi.mock("react-i18next", () => ({
         "collections.form.mainCategory": "Main Category",
         "collections.form.selectMainCategory": "Select main category",
         "collections.form.subCategory": "Sub-category",
+        "collections.form.subCategories": "Sub-categories",
+        "collections.form.subCategoriesHint": "Pick several",
+        "collections.form.autoCatalogsTitle": "Catalogs to assign",
+        "collections.form.autoCatalogsNone": "No catalogs yet",
         "collections.form.selectSubCategory": "Select sub-category",
         "collections.form.subCategoryRequired":
           "Sub-category is required for single category collections",
@@ -106,7 +112,9 @@ describe("CollectionForm", () => {
   it("shows main category and sub-category selectors for single_category type", () => {
     render(<CollectionForm {...defaultProps} />);
     expect(screen.getByLabelText("Main Category")).toBeInTheDocument();
-    expect(screen.getByLabelText("Sub-category")).toBeInTheDocument();
+    expect(
+      screen.getByRole("group", { name: "Sub-categories" }),
+    ).toBeInTheDocument();
   });
 
   it("hides category selectors for multi_category type", async () => {
@@ -116,7 +124,9 @@ describe("CollectionForm", () => {
     await user.selectOptions(screen.getByLabelText("Type"), "multi_category");
 
     expect(screen.queryByLabelText("Main Category")).not.toBeInTheDocument();
-    expect(screen.queryByLabelText("Sub-category")).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole("group", { name: "Sub-categories" }),
+    ).not.toBeInTheDocument();
   });
 
   it("calls onMainCategoryChange when main category is selected", async () => {
@@ -153,7 +163,7 @@ describe("CollectionForm", () => {
 
     await user.type(screen.getByLabelText("Name"), "My Collection");
     await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
-    await user.selectOptions(screen.getByLabelText("Sub-category"), "sub-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
     await user.click(screen.getByRole("button", { name: "Save" }));
 
     expect(onSubmit).toHaveBeenCalledWith(
@@ -161,8 +171,57 @@ describe("CollectionForm", () => {
         name: "My Collection",
         collectionType: "single_category",
         restrictedToSubCategoryId: "sub-1",
+        subCategoryIds: ["sub-1"],
       }),
     );
+  });
+
+  it("submits several sub-categories of one category", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Nintendo");
+    await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+    await user.click(screen.getByRole("checkbox", { name: "PlayStation" }));
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).toHaveBeenCalledWith(
+      expect.objectContaining({
+        restrictedToSubCategoryId: "sub-1",
+        subCategoryIds: ["sub-1", "sub-2"],
+      }),
+    );
+  });
+
+  it("unchecking the only sub-category blocks submit", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Nintendo");
+    await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).not.toHaveBeenCalled();
+  });
+
+  it("previews the catalogs that will be assigned to the selected sub-categories", async () => {
+    const user = userEvent.setup();
+    const catalogs = [
+      { id: "c1", subCategoryId: "sub-1", name: "N64 Games", isActive: true },
+      { id: "c2", subCategoryId: "sub-2", name: "PS1 Games", isActive: true },
+    ] as unknown as Catalog[];
+    render(<CollectionForm {...defaultProps} catalogs={catalogs} />);
+
+    await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+
+    expect(screen.getByText("N64 Games")).toBeInTheDocument();
+    expect(screen.queryByText("PS1 Games")).not.toBeInTheDocument();
   });
 
   it("calls onCancel when cancel button is clicked", async () => {
@@ -172,6 +231,62 @@ describe("CollectionForm", () => {
 
     await user.click(screen.getByRole("button", { name: "Cancel" }));
     expect(onCancel).toHaveBeenCalledOnce();
+  });
+
+  it("does not send sub-categories chosen before switching to multi_category", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Zelda");
+    await user.selectOptions(screen.getByLabelText("Main Category"), "main-1");
+    await user.click(screen.getByRole("checkbox", { name: "Nintendo 64" }));
+    await user.selectOptions(screen.getByLabelText("Type"), "multi_category");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).toHaveBeenCalledWith(
+      expect.objectContaining({
+        collectionType: "multi_category",
+        restrictedToSubCategoryId: "",
+        subCategoryIds: [],
+      }),
+    );
+  });
+
+  it("submits a mixed collection with only a name", async () => {
+    const onSubmit = vi.fn();
+    const user = userEvent.setup();
+    render(<CollectionForm {...defaultProps} onSubmit={onSubmit} />);
+
+    await user.type(screen.getByLabelText("Name"), "Varios");
+    await user.selectOptions(screen.getByLabelText("Type"), "mixed");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(onSubmit).toHaveBeenCalledWith(
+      expect.objectContaining({ name: "Varios", collectionType: "mixed", subCategoryIds: [] }),
+    );
+  });
+
+  it("keeps the initial sub-categories on the first render", () => {
+    render(
+      <CollectionForm {...defaultProps} initialData={{ subCategoryIds: ["sub-2"] }} />,
+    );
+    expect(screen.getByRole("checkbox", { name: "PlayStation" })).toBeChecked();
+  });
+
+  it("shows a backend sub-category error under the sub-categories", () => {
+    const error = new ApiError(422, "", "Sub-category 'sub-9' does not exist");
+    render(<CollectionForm {...defaultProps} submitError={error} />);
+    expect(
+      within(screen.getByRole("group", { name: "Sub-categories" })).getByRole("alert"),
+    ).toHaveTextContent("errors.api.subCategoryNotFound");
+  });
+
+  it("shows a server failure as a general alert", async () => {
+    const error = new ApiError(500, "Internal Server Error", "Internal Server Error");
+    const { container } = render(<CollectionForm {...defaultProps} submitError={error} />);
+    expect(screen.getByRole("alert")).toHaveTextContent("errors.api.server");
+    expect(await axe(container)).toHaveNoViolations();
   });
 
   it("has no accessibility violations", async () => {

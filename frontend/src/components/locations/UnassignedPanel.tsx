@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { EmptyState } from "../ui/EmptyState";
+import { MutationError } from "../ui/MutationError";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { LocationItemsTable } from "./LocationItemsTable";
 import { MoveItemsBar } from "./MoveItemsBar";
@@ -28,6 +29,7 @@ export function UnassignedPanel({ tree }: { tree: LocationNode[] }) {
         {t("locations.filterItems")}
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} className="rounded border border-border bg-surface px-2 py-1" />
       </label>
+      <MutationError error={moveItems.error} />
       {items.isLoading ? (
         <LoadingSpinner />
       ) : rows.length === 0 ? (

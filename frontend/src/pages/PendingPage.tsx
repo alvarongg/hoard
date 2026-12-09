@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { RowItem, RowList } from "../components/motion";
 import { usePending } from "../hooks/useCollectorWorkflow";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
@@ -24,7 +25,7 @@ export function PendingPage() {
   return (
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-bold">{t("pending.title")}</h1>
-      <p className="text-sm text-gray-600">{t("pending.description")}</p>
+      <p className="text-sm text-content-muted">{t("pending.description")}</p>
 
       {pendings.length === 0 ? (
         <EmptyState title={t("pending.empty")} />
@@ -35,17 +36,20 @@ export function PendingPage() {
           return (
             <Card key={type} title={t(`pending.entity.${type}`)}>
               <ul className="flex flex-col gap-3">
-                {group.map((p) => (
-                  <li
+                <RowList count={group.length}>
+{group.map((p, index) => (
+                  <RowItem
                     key={p.id}
-                    className="flex flex-col gap-2 border-b border-gray-200 pb-2"
+                    index={index}
+                    count={group.length}
+                    className="flex flex-col gap-2 border-b border-border pb-2"
                   >
-                    <span className="text-sm text-gray-600">
+                    <span className="text-sm text-content-muted">
                       {t("pending.missing")}: {p.missingFields.join(", ")}
                     </span>
                     <div className="flex flex-wrap gap-1">
                       {p.missingFields.map((field) => (
-                        <Button
+                        <Button requiresWrite
                           key={field}
                           type="button"
                           variant="secondary"
@@ -60,8 +64,9 @@ export function PendingPage() {
                         </Button>
                       ))}
                     </div>
-                  </li>
+                  </RowItem>
                 ))}
+</RowList>
               </ul>
             </Card>
           );

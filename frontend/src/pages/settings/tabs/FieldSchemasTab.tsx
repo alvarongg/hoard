@@ -88,7 +88,7 @@ export function FieldSchemasTab() {
           <section aria-label={t("customFields.title")}>
             {schemas.isError && <ErrorMessage message={t("errors.loadFailed")} />}
             {(schemas.data ?? []).length === 0 ? (
-              <p className="text-sm text-gray-500">{t("customFields.empty")}</p>
+              <p className="text-sm text-content-muted">{t("customFields.empty")}</p>
             ) : (
               <ul className="flex flex-col gap-2">
                 {(schemas.data ?? []).map((f) => (
@@ -103,7 +103,7 @@ export function FieldSchemasTab() {
             )}
           </section>
 
-          <form onSubmit={submit} className="grid max-w-3xl gap-3 rounded-lg border border-gray-200 p-4 md:grid-cols-2">
+          <form onSubmit={submit} className="grid max-w-3xl gap-3 rounded-lg border border-border p-4 md:grid-cols-2">
             <h2 className="text-lg font-semibold md:col-span-2">{t("customFields.add")}</h2>
             <Input
               label={t("customFields.key")}
@@ -134,12 +134,12 @@ export function FieldSchemasTab() {
               {t("customFields.required")}
             </label>
             <div className="md:col-span-2">
-              <Button type="submit" disabled={!canCreate || schemas.create.isPending}>
+              <Button requiresWrite type="submit" disabled={!canCreate || schemas.create.isPending}>
                 {t("customFields.create")}
               </Button>
             </div>
             {schemas.create.isError && (
-              <p role="alert" className="text-sm text-red-600 md:col-span-2">
+              <p role="alert" className="text-sm text-danger-fg md:col-span-2">
                 {schemas.create.error.message}
               </p>
             )}

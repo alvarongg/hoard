@@ -110,7 +110,7 @@ export function ScannerView({ onScan }: ScannerViewProps) {
   return (
     <div className="flex flex-col gap-3">
       {error ? (
-        <div role="alert" className="rounded border border-amber-400 bg-amber-50 p-3 text-sm text-amber-900">
+        <div role="alert" className="rounded border border-warning-soft-border bg-warning-soft p-3 text-sm text-warning-soft-fg">
           <p>{t(`scanner.error.${error}`)}</p>
           {error === "insecure" && <p className="mt-1">{t("scanner.secureContextHint")}</p>}
         </div>
@@ -129,7 +129,7 @@ export function ScannerView({ onScan }: ScannerViewProps) {
           />
         </div>
       )}
-      <p className="text-sm text-gray-600" role="status">
+      <p className="text-sm text-content-muted" role="status">
         {error ? t("scanner.manualOnly") : t("scanner.aim")}
       </p>
       {torchAvailable && (

@@ -80,16 +80,16 @@ export function CsvUploadForm({
   return (
     <section
       aria-labelledby={headingId}
-      className="space-y-4 rounded-md border border-gray-200 bg-gray-50 p-4"
+      className="space-y-4 rounded-md border border-border bg-surface-muted p-4"
     >
-      <h3 id={headingId} className="text-sm font-semibold text-gray-800">
+      <h3 id={headingId} className="text-sm font-semibold text-content">
         {t("catalogs.csv.upload")}
       </h3>
 
       <div className="space-y-1">
         <label
           htmlFor={fileInputId}
-          className="block text-sm font-medium text-gray-700"
+          className="block text-sm font-medium text-content"
         >
           {t("catalogs.csv.selectFile")}
         </label>
@@ -101,10 +101,10 @@ export function CsvUploadForm({
           disabled={isPending}
           aria-invalid={fileError ? true : undefined}
           aria-describedby={fileError ? fileErrorId : undefined}
-          className="block w-full rounded-md border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-50"
+          className="block w-full rounded-md border border-border-strong p-2 text-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent disabled:cursor-not-allowed disabled:opacity-50"
         />
         {fileError && (
-          <p id={fileErrorId} role="alert" className="text-sm text-red-600">
+          <p id={fileErrorId} role="alert" className="text-sm text-danger-fg">
             {fileError}
           </p>
         )}
@@ -112,20 +112,20 @@ export function CsvUploadForm({
 
       <div aria-live="polite" className="space-y-3">
         {isPending && (
-          <p className="text-sm text-gray-600">{t("catalogs.csv.importing")}</p>
+          <p className="text-sm text-content-muted">{t("catalogs.csv.importing")}</p>
         )}
 
         {result && !isPending && (
           <div className="space-y-2">
-            <p className="text-sm font-medium text-gray-800">
+            <p className="text-sm font-medium text-content">
               {t("catalogs.csv.importComplete")}
             </p>
             {isEmptyResult ? (
-              <p className="text-sm text-gray-600">
+              <p className="text-sm text-content-muted">
                 {t("catalogs.csv.noData")}
               </p>
             ) : (
-              <ul className="text-sm text-gray-700">
+              <ul className="text-sm text-content">
                 <li>
                   {t("catalogs.csv.createdCount", {
                     count: result.createdCount,
@@ -142,7 +142,7 @@ export function CsvUploadForm({
                 aria-label={t("catalogs.csv.errorCount", {
                   count: result.errorCount,
                 })}
-                className="space-y-1 text-sm text-red-700"
+                className="space-y-1 text-sm text-danger-fg"
               >
                 {result.errors.map((rowError) => (
                   <li key={`${rowError.row}-${rowError.message}`}>
@@ -161,7 +161,7 @@ export function CsvUploadForm({
       {error && <ErrorMessage message={error.message} />}
 
       <div className="flex gap-2">
-        <Button
+        <Button requiresWrite
           type="button"
           onClick={handleUpload}
           isLoading={isPending}

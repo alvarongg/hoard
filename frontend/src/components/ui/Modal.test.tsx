@@ -1,6 +1,7 @@
-import { render, screen } from "@testing-library/react";
+import { StrictMode } from "react";
+import { act, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, it, expect, vi, beforeAll } from "vitest";
+import { describe, it, expect, vi, beforeAll, afterAll } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { Modal } from "./Modal";
 
@@ -152,5 +153,53 @@ describe("Modal", () => {
     );
     const results = await axe(container);
     expect(results).toHaveNoViolations();
+  });
+
+  describe("native close event", () => {
+    const showModal = HTMLDialogElement.prototype.showModal;
+    const close = HTMLDialogElement.prototype.close;
+    beforeAll(() => {
+      HTMLDialogElement.prototype.showModal = function (this: HTMLDialogElement) {
+        this.setAttribute("open", "");
+      };
+      HTMLDialogElement.prototype.close = function (this: HTMLDialogElement) {
+        if (!this.hasAttribute("open")) return;
+        this.removeAttribute("open");
+        setTimeout(() => this.dispatchEvent(new Event("close")), 0);
+      };
+    });
+    afterAll(() => {
+      HTMLDialogElement.prototype.showModal = showModal;
+      HTMLDialogElement.prototype.close = close;
+    });
+
+    it("does not report a close when mounted open under StrictMode", async () => {
+      const onClose = vi.fn();
+      render(
+        <StrictMode>
+          <Modal isOpen onClose={onClose} title="Test">
+            Content
+          </Modal>
+        </StrictMode>,
+      );
+      await act(() => new Promise((resolve) => setTimeout(resolve, 20)));
+      expect(onClose).not.toHaveBeenCalled();
+      expect(screen.getByRole("dialog")).toHaveAttribute("open");
+    });
+
+    it("reports a close when the dialog really closes", async () => {
+      const onClose = vi.fn();
+      render(
+        <Modal isOpen onClose={onClose} title="Test">
+          Content
+        </Modal>,
+      );
+      const dialog = screen.getByRole("dialog");
+      dialog.removeAttribute("open");
+      act(() => {
+        dialog.dispatchEvent(new Event("close"));
+      });
+      expect(onClose).toHaveBeenCalledTimes(1);
+    });
   });
 });

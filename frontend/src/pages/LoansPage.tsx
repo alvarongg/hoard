@@ -1,11 +1,12 @@
 import { useState } from "react";
+import { RowItem, RowList, ListSkeleton } from "../components/motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { formatDate } from "../lib/format";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { useLoans } from "../hooks/useLoans";
 import type { LoanEntry, LoanFilter } from "../types/loan";
 
@@ -17,7 +18,7 @@ function StatusBadge({ loan }: { loan: LoanEntry }) {
     return <Badge tone="danger" icon="⚠" label={t("loans.overdueDays", { count: loan.daysOverdue })} />;
   }
   if (loan.status === "returned") {
-    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ?? "" })} />;
+    return <Badge tone="success" label={t("loans.returnedOn", { date: loan.returnedAt ? formatDate(loan.returnedAt) : "" })} />;
   }
   return <Badge tone="neutral" label={t("loans.onLoan")} />;
 }
@@ -44,15 +45,15 @@ export function LoansPage() {
           </Button>
         ))}
       </div>
-      {isLoading && <LoadingSpinner />}
+      {isLoading && <ListSkeleton />}
       {isError && <ErrorMessage message={t("common.error")} />}
-      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} />}
+      {!isLoading && !isError && loans.length === 0 && <EmptyState title={t("loans.empty")} description={t("loans.emptyHint")} />}
       {loans.length > 0 && (
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
             <caption className="sr-only">{t("loans.pageTitle")}</caption>
             <thead>
-              <tr className="border-b border-gray-300">
+              <tr className="border-b border-border-strong">
                 <th scope="col" className="p-2">{t("loans.item")}</th>
                 <th scope="col" className="p-2">{t("loans.borrower")}</th>
                 <th scope="col" className="p-2">{t("loans.loanedAt")}</th>
@@ -62,12 +63,13 @@ export function LoansPage() {
               </tr>
             </thead>
             <tbody>
-              {loans.map((loan) => (
-                <tr key={loan.id} className={`border-b border-gray-200 ${loan.isOverdue ? "bg-red-50" : ""}`}>
+              <RowList count={loans.length}>
+{loans.map((loan, index) => (
+                <RowItem as="tr" key={loan.id} index={index} count={loans.length} className={`hoard-row border-b border-border ${loan.isOverdue ? "bg-danger-soft" : ""}`}>
                   <td className="p-2">
                     {loan.collectionId ? (
                       <Link
-                        className="text-blue-700 hover:underline"
+                        className="text-accent-fg hover:underline"
                         to={`/collections/${loan.collectionId}/items/${loan.collectionItemId}`}
                       >
                         {loan.itemTitle}
@@ -77,14 +79,14 @@ export function LoansPage() {
                     )}
                   </td>
                   <td className="p-2">{loan.borrowerName}</td>
-                  <td className="p-2">{loan.loanedAt}</td>
-                  <td className="p-2">{loan.expectedReturn ?? "—"}</td>
+                  <td className="p-2">{formatDate(loan.loanedAt)}</td>
+                  <td className="p-2">{loan.expectedReturn ? formatDate(loan.expectedReturn) : "—"}</td>
                   <td className="p-2">
                     <StatusBadge loan={loan} />
                   </td>
                   <td className="p-2">
                     {loan.status === "active" && (
-                      <Button
+                      <Button requiresWrite
                         type="button"
                         variant="secondary"
                         onClick={() => markReturned.mutate(loan.id)}
@@ -94,8 +96,9 @@ export function LoansPage() {
                       </Button>
                     )}
                   </td>
-                </tr>
+                </RowItem>
               ))}
+</RowList>
             </tbody>
           </table>
         </div>

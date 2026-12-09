@@ -8,6 +8,7 @@
 
 import { useTranslation } from "react-i18next";
 import type { CatalogSearchFilters } from "../../types/search";
+import { SelectControl } from "../ui/Select";
 
 interface SearchFiltersProps {
   /** Current filter values */
@@ -75,7 +76,7 @@ export function SearchFilters({
           <button
             type="button"
             onClick={clearFilters}
-            className="text-sm text-primary-600 hover:text-primary-700 focus:outline-none focus:underline dark:text-primary-400"
+            className="text-sm text-accent-fg hover:text-accent-fg focus:outline-none focus:underline"
           >
             {t("common.clearFilters")}
           </button>
@@ -88,17 +89,17 @@ export function SearchFilters({
           <div>
             <label
               htmlFor="filter-main-category"
-              className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+              className="block text-sm font-medium text-content"
             >
               {t("search.filters.mainCategory")}
             </label>
-            <select
+            <SelectControl
               id="filter-main-category"
               value={filters.mainCategoryId ?? ""}
               onChange={(e) =>
                 handleFilterChange("mainCategoryId", e.target.value)
               }
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {options.mainCategories.map((cat) => (
@@ -106,7 +107,7 @@ export function SearchFilters({
                   {cat.name}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
@@ -115,17 +116,17 @@ export function SearchFilters({
           <div>
             <label
               htmlFor="filter-sub-category"
-              className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+              className="block text-sm font-medium text-content"
             >
               {t("search.filters.subCategory")}
             </label>
-            <select
+            <SelectControl
               id="filter-sub-category"
               value={filters.subCategoryId ?? ""}
               onChange={(e) =>
                 handleFilterChange("subCategoryId", e.target.value)
               }
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {options.subCategories.map((cat) => (
@@ -133,7 +134,7 @@ export function SearchFilters({
                   {cat.name}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
@@ -142,15 +143,15 @@ export function SearchFilters({
           <div>
             <label
               htmlFor="filter-language"
-              className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+              className="block text-sm font-medium text-content"
             >
               {t("search.filters.language")}
             </label>
-            <select
+            <SelectControl
               id="filter-language"
               value={filters.language ?? ""}
               onChange={(e) => handleFilterChange("language", e.target.value)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {options.languages.map((lang) => (
@@ -158,7 +159,7 @@ export function SearchFilters({
                   {lang}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
@@ -167,15 +168,15 @@ export function SearchFilters({
           <div>
             <label
               htmlFor="filter-region"
-              className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+              className="block text-sm font-medium text-content"
             >
               {t("search.filters.region")}
             </label>
-            <select
+            <SelectControl
               id="filter-region"
               value={filters.region ?? ""}
               onChange={(e) => handleFilterChange("region", e.target.value)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {options.regions.map((reg) => (
@@ -183,7 +184,7 @@ export function SearchFilters({
                   {reg}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
@@ -192,15 +193,15 @@ export function SearchFilters({
           <div>
             <label
               htmlFor="filter-rarity"
-              className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+              className="block text-sm font-medium text-content"
             >
               {t("search.filters.rarity")}
             </label>
-            <select
+            <SelectControl
               id="filter-rarity"
               value={filters.rarity ?? ""}
               onChange={(e) => handleFilterChange("rarity", e.target.value)}
-              className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+              className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
             >
               <option value="">{t("common.all")}</option>
               {options.rarities.map((rar) => (
@@ -208,7 +209,7 @@ export function SearchFilters({
                   {rar}
                 </option>
               ))}
-            </select>
+            </SelectControl>
           </div>
         )}
 
@@ -216,7 +217,7 @@ export function SearchFilters({
         <div>
           <label
             htmlFor="filter-year-min"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.yearMin")}
           </label>
@@ -227,15 +228,15 @@ export function SearchFilters({
             max={2200}
             value={filters.yearMin ?? ""}
             onChange={(e) => handleYearChange("yearMin", e.target.value)}
-            placeholder="1800"
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            placeholder={t("r24b.search.yearMinPlaceholder")}
+            className="placeholder:text-content-muted mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
 
         <div>
           <label
             htmlFor="filter-year-max"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.yearMax")}
           </label>
@@ -246,8 +247,8 @@ export function SearchFilters({
             max={2200}
             value={filters.yearMax ?? ""}
             onChange={(e) => handleYearChange("yearMax", e.target.value)}
-            placeholder={String(new Date().getFullYear())}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            placeholder={t("r24b.search.yearMaxPlaceholder")}
+            className="placeholder:text-content-muted mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
 
@@ -255,7 +256,7 @@ export function SearchFilters({
         <div>
           <label
             htmlFor="filter-manufacturer"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.manufacturer")}
           </label>
@@ -266,14 +267,14 @@ export function SearchFilters({
             onChange={(e) =>
               handleFilterChange("manufacturer", e.target.value)
             }
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
 
         <div>
           <label
             htmlFor="filter-publisher"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.publisher")}
           </label>
@@ -282,14 +283,14 @@ export function SearchFilters({
             type="text"
             value={filters.publisher ?? ""}
             onChange={(e) => handleFilterChange("publisher", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
 
         <div>
           <label
             htmlFor="filter-developer"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.developer")}
           </label>
@@ -298,14 +299,14 @@ export function SearchFilters({
             type="text"
             value={filters.developer ?? ""}
             onChange={(e) => handleFilterChange("developer", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
 
         <div>
           <label
             htmlFor="filter-brand"
-            className="block text-sm font-medium text-gray-700 dark:text-gray-300"
+            className="block text-sm font-medium text-content"
           >
             {t("search.filters.brand")}
           </label>
@@ -314,7 +315,7 @@ export function SearchFilters({
             type="text"
             value={filters.brand ?? ""}
             onChange={(e) => handleFilterChange("brand", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
+            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
         </div>
       </div>

@@ -19,13 +19,24 @@
       section { margin-top: 10px; }
       .watch { border-top: 1px solid #3a322b; padding: 6px 0; font-size: 12px; }
       .watch b { font-size: 13px; }
+      .badge { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 8px; font-size: 11px; border: 1px solid currentColor; }
+      .badge.ok { color: #7bd88f; } .badge.error, .badge.no_permission { color: #ff8a80; } .badge.pending { color: #d4a017; } .badge.paused { color: #b8ad95; }
+      #perm { border: 1px solid #ff8a80; border-radius: 4px; padding: 6px; }
+      #activityLog { padding-left: 18px; max-height: 120px; overflow: auto; margin: 4px 0; }
+      details { margin-top: 8px; font-size: 12px; }
       .watch button { font-size: 12px; margin-top: 4px; margin-right: 4px; }
-      #watchlist { max-height: 220px; overflow: auto; }
+      #watchlist { max-height: 320px; overflow: auto; }
+      .edit-panel { margin-top: 6px; padding: 6px; border: 1px solid #3a322b; border-radius: 4px; }
+      .edit-field { display: block; font-size: 12px; margin-top: 4px; }
+      .edit-panel textarea { width: 100%; box-sizing: border-box; font: 11px monospace; background: #2a2420; color: #f5ecd7; }
     </style>
   </head>
   <body>
     <h1>HOARD Price Watch</h1>
     <div id="status" role="status" aria-live="polite" class="muted">Conectando…</div>
+    <section id="diag" class="muted" aria-label="Estado del escaneo"></section>
+    <section id="perm" hidden></section>
+    <section id="recap" hidden style="border:1px solid #d4a017;border-radius:4px;padding:6px"></section>
     <section id="pending" hidden></section>
     <section id="watchlist" aria-label="Watches"></section>
     <section id="picker" hidden>
@@ -35,10 +46,15 @@
     </section>
     <div class="row">
       <button id="watch" class="primary" type="button">Vigilar esta página</button>
+      <button id="capture" type="button">Capturar imagen</button>
       <button id="check" type="button">Revisar ahora</button>
       <button id="pause" type="button" aria-pressed="false">Pausar</button>
       <button id="options" type="button">Opciones</button>
     </div>
+    <details id="activity">
+      <summary>Actividad reciente</summary>
+      <ol id="activityLog" class="muted"></ol>
+    </details>
     <div id="msg" role="status" aria-live="polite" class="muted"></div>
     <script type="module" src="./popup.ts"></script>
   </body>

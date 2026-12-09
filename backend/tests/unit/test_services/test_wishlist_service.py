@@ -76,7 +76,7 @@ async def sample_collection(db_session: AsyncSession) -> Collection:
     collection = Collection(
         id=str(uuid4()),
         name="Test Collection",
-        collection_type="single_category",
+        collection_type="mixed",
     )
     db_session.add(collection)
     await db_session.commit()

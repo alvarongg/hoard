@@ -137,7 +137,14 @@ export function facetsFor(state: SearchState, catalogId: string | undefined): st
 /** Query-string for the API. */
 export function toApiQuery(
   state: SearchState,
-  opts: { catalogId?: string; collectionId?: string; facets?: boolean } = {},
+  opts: {
+    catalogId?: string;
+    collectionId?: string;
+    facets?: boolean;
+    group?: boolean;
+    preferRegion?: string;
+    preferLanguage?: string;
+  } = {},
 ): string {
   const sp = new URLSearchParams();
   if (state.q) sp.set("q", state.q);
@@ -150,6 +157,11 @@ export function toApiQuery(
   if (state.hasPhoto !== null) sp.set("has_photo", String(state.hasPhoto));
   if (state.priceMin !== null) sp.set("price_min", String(state.priceMin));
   if (state.priceMax !== null) sp.set("price_max", String(state.priceMax));
+  if (opts.group) {
+    sp.set("group_variants", "true");
+    if (opts.preferRegion) sp.set("prefer_region", opts.preferRegion);
+    if (opts.preferLanguage) sp.set("prefer_language", opts.preferLanguage);
+  }
   sp.set("sort", state.sort);
   sp.set("skip", String((state.page - 1) * PAGE_SIZE));
   sp.set("limit", String(PAGE_SIZE));

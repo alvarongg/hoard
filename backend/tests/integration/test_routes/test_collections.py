@@ -691,3 +691,56 @@ class TestCreateMultiCategoryCollection:
             },
         )
         assert response.status_code == 422
+
+
+class TestMultipleSubCategories:
+    """A single_category collection can hold several sub-categories of one category."""
+
+    async def _second_sub_same_category(self, client: AsyncClient, first_sub: str) -> str:
+        subs = await client.get("/api/categories")
+        main_id = subs.json()[0]["id"]
+        resp = await client.post(
+            f"/api/categories/{main_id}/subcategories",
+            json={"name": "Disk System", "slug": "fds", "main_category_id": main_id},
+        )
+        return resp.json()["id"]
+
+    async def test_create_with_sub_category_ids_returns_all_ids(self, client: AsyncClient):
+        first = await _seed_subcategory(client)
+        second = await self._second_sub_same_category(client, first)
+        response = await client.post(
+            "/api/collections",
+            json={
+                "name": "Famicom",
+                "collection_type": "single_category",
+                "sub_category_ids": [first, second],
+            },
+        )
+        assert response.status_code == 201
+        assert set(response.json()["sub_category_ids"]) == {first, second}
+
+    async def test_create_with_sub_categories_of_different_categories_returns_422(
+        self, client: AsyncClient
+    ):
+        first = await _seed_subcategory(client)
+        other = await _seed_second_subcategory(client)
+        response = await client.post(
+            "/api/collections",
+            json={
+                "name": "Bad",
+                "collection_type": "single_category",
+                "sub_category_ids": [first, other],
+            },
+        )
+        assert response.status_code == 422
+
+    async def test_update_sub_category_ids_returns_new_list(self, client: AsyncClient):
+        first = await _seed_subcategory(client)
+        second = await self._second_sub_same_category(client, first)
+        created = await _create_collection(client, first)
+        response = await client.put(
+            f"/api/collections/{created['id']}",
+            json={"sub_category_ids": [first, second]},
+        )
+        assert response.status_code == 200
+        assert set(response.json()["sub_category_ids"]) == {first, second}

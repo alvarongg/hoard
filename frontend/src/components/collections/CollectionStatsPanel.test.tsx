@@ -35,6 +35,9 @@ const buildStats = (overrides: Partial<CollectionStats> = {}): CollectionStats =
   roiPercentage: 50,
   completeItems: 30,
   gradedItems: 12,
+  currency: "USD",
+  itemsWithoutRate: 0,
+  assumedCurrencyItems: 0,
   ...overrides,
 });
 

@@ -23,6 +23,7 @@ export const fxApi = {
         display: data.display,
         base_currency: data.baseCurrency,
         online_provider: data.onlineProvider,
+        dollar_sign_currency: data.dollarSignCurrency,
       }),
     }),
 

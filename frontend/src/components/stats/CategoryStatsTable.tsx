@@ -1,3 +1,4 @@
+import { amountOrDash } from "../../lib/format";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
 import { EmptyState } from "../ui/EmptyState";
@@ -28,7 +29,7 @@ export function CategoryStatsTable({ entries }: CategoryStatsTableProps) {
     {
       key: "currentValue",
       header: t("stats.totalValue"),
-      accessor: (r) => r.currentValue,
+      accessor: (r) => amountOrDash(r.currentValue),
     },
   ];
 

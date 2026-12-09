@@ -1,5 +1,6 @@
 import { useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
+import { RowItem, RowList } from "../motion";
 
 export type SortDirection = "ascending" | "descending" | "none";
 
@@ -81,10 +82,11 @@ export function Table<T>({
   const resolveRowKey = getRowKey ?? defaultGetRowKey;
 
   return (
-    <div className={`overflow-x-auto ${className}`}>
-      <table className="min-w-full divide-y divide-gray-200">
+    <div>
+    <div tabIndex={0} className={`overflow-x-auto ${className}`}>
+      <table className="min-w-full divide-y divide-border">
         <caption className="sr-only">{caption}</caption>
-        <thead className="bg-gray-50">
+        <thead className="bg-surface-muted">
           <tr>
             {columns.map((column) => {
               const columnKey = String(column.key);
@@ -96,8 +98,8 @@ export function Table<T>({
                   scope="col"
                   style={column.width ? { width: column.width } : undefined}
                   aria-sort={isSortable ? getAriaSort(columnKey) : undefined}
-                  className={`px-4 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-700 ${
-                    isSortable ? "cursor-pointer select-none hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" : ""
+                  className={`px-4 py-3 text-left text-xs font-medium uppercase tracking-wider text-content ${
+                    isSortable ? "cursor-pointer select-none hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent" : ""
                   }`}
                   {...(isSortable && {
                     tabIndex: 0,
@@ -114,7 +116,7 @@ export function Table<T>({
                   <div className="flex items-center gap-2">
                     <span>{column.header}</span>
                     {isSortable && (
-                      <span className="text-gray-400" aria-hidden="true">
+                      <span className="text-content-muted" aria-hidden="true">
                         {sortColumn === columnKey && sortDirection === "ascending" && "↑"}
                         {sortColumn === columnKey && sortDirection === "descending" && "↓"}
                         {sortColumn !== columnKey && "↕"}
@@ -126,35 +128,47 @@ export function Table<T>({
             })}
           </tr>
         </thead>
-        <tbody className="divide-y divide-gray-200 bg-white">
+        <tbody className="divide-y divide-border bg-surface">
           {rows.length === 0 ? (
             <tr>
-              <td colSpan={columns.length} className="px-4 py-8 text-center text-gray-500">
+              <td colSpan={columns.length} className="px-4 py-8 text-center text-content-muted">
                 {t("common.noResults")}
               </td>
             </tr>
           ) : (
-            rows.map((row, rowIndex) => {
+            <RowList count={rows.length}>
+            {rows.map((row, rowIndex) => {
               const rowKey = resolveRowKey(row, rowIndex);
               return (
-                <tr key={rowKey} className="hover:bg-gray-50">
+                <RowItem
+                  as="tr"
+                  key={rowKey}
+                  index={rowIndex}
+                  count={rows.length}
+                  className="transition-colors hover:bg-surface-muted"
+                >
                   {columns.map((column) => {
                     const columnKey = String(column.key);
                     return (
                       <td
                         key={`${rowKey}-${columnKey}`}
-                        className="whitespace-nowrap px-4 py-3 text-sm text-gray-900"
+                        className="whitespace-nowrap px-4 py-3 text-sm text-content"
                       >
                         {column.accessor(row)}
                       </td>
                     );
                   })}
-                </tr>
+                </RowItem>
               );
-            })
+            })}
+            </RowList>
           )}
         </tbody>
       </table>
+    </div>
+    <p className="mt-1 text-xs text-content-muted sm:hidden" aria-hidden="true">
+      {t("r24c.scrollHint")}
+    </p>
     </div>
   );
 }

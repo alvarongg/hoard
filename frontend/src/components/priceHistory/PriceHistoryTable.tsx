@@ -18,7 +18,7 @@ export function PriceHistoryTable({ entries, onDelete }: PriceHistoryTableProps)
   const { t } = useTranslation();
 
   if (entries.length === 0) {
-    return <EmptyState title={t("priceHistory.empty")} />;
+    return <EmptyState title={t("priceHistory.empty")} description={t("priceHistory.emptyHint")} />;
   }
 
   const columns: TableColumn<PriceHistoryEntry>[] = [
@@ -58,7 +58,7 @@ export function PriceHistoryTable({ entries, onDelete }: PriceHistoryTableProps)
       key: "actions",
       header: t("common.actions"),
       accessor: (row) => (
-        <Button
+        <Button requiresWrite
           variant="danger"
           onClick={() => onDelete(row.id)}
           aria-label={t("priceHistory.deleteEntry", { date: row.priceDate })}

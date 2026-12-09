@@ -1,26 +1,36 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { collectionFormErrors } from "../../lib/collectionFormErrors";
 import type { CollectionType } from "../../types/collection";
 import type { MainCategory, SubCategory } from "../../types/category";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
+import type { Catalog } from "../../types/catalog";
+import { SubCategoryCheckboxGroup } from "./SubCategoryCheckboxGroup";
+import { AutoCatalogsPreview } from "./AutoCatalogsPreview";
 import { Button } from "../ui/Button";
 
 interface CollectionFormData {
   name: string;
   description: string;
   collectionType: CollectionType;
+  /** First selected sub-category (legacy single-value field). */
   restrictedToSubCategoryId: string;
+  subCategoryIds: string[];
 }
 
 interface CollectionFormProps {
   initialData?: Partial<CollectionFormData>;
+  /** Catalogs known to the app; used to preview which ones get linked automatically. */
+  catalogs?: Catalog[];
   mainCategories: MainCategory[];
   subCategories: SubCategory[];
   onMainCategoryChange: (mainCategoryId: string) => void;
   onSubmit: (data: CollectionFormData) => void;
   onCancel: () => void;
   isLoading: boolean;
+  /** Error returned by the last submit; shown next to the field it concerns. */
+  submitError?: unknown;
 }
 
 const COLLECTION_TYPE_OPTIONS: CollectionType[] = [
@@ -31,14 +41,17 @@ const COLLECTION_TYPE_OPTIONS: CollectionType[] = [
 
 export function CollectionForm({
   initialData,
+  catalogs = [],
   mainCategories,
   subCategories,
   onMainCategoryChange,
   onSubmit,
   onCancel,
   isLoading,
+  submitError,
 }: CollectionFormProps) {
   const { t } = useTranslation();
+  const serverErrors = collectionFormErrors(submitError, t);
 
   const [name, setName] = useState(initialData?.name ?? "");
   const [description, setDescription] = useState(
@@ -48,16 +61,18 @@ export function CollectionForm({
     initialData?.collectionType ?? "single_category",
   );
   const [mainCategoryId, setMainCategoryId] = useState("");
-  const [subCategoryId, setSubCategoryId] = useState(
-    initialData?.restrictedToSubCategoryId ?? "",
+  const [subCategoryIds, setSubCategoryIds] = useState<string[]>(
+    initialData?.subCategoryIds ??
+      (initialData?.restrictedToSubCategoryId
+        ? [initialData.restrictedToSubCategoryId]
+        : []),
   );
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-  useEffect(() => {
-    setSubCategoryId("");
-  }, [mainCategoryId]);
-
+  // Sub-categories belong to one category: changing it clears the selection
+  // (done here, not in an effect, so initial values survive the first render).
   function handleMainCategoryChange(id: string) {
+    if (id !== mainCategoryId) setSubCategoryIds([]);
     setMainCategoryId(id);
     onMainCategoryChange(id);
   }
@@ -69,7 +84,7 @@ export function CollectionForm({
       newErrors.name = t("collections.form.nameRequired");
     }
 
-    if (collectionType === "single_category" && !subCategoryId) {
+    if (collectionType === "single_category" && subCategoryIds.length === 0) {
       newErrors.subCategory = t("collections.form.subCategoryRequired");
     }
 
@@ -81,11 +96,15 @@ export function CollectionForm({
     event.preventDefault();
     if (!validate()) return;
 
+    // Only single-category collections are restricted; a selection made before
+    // switching type must not leak into multi-category or mixed ones.
+    const chosen = collectionType === "single_category" ? subCategoryIds : [];
     onSubmit({
       name: name.trim(),
       description: description.trim(),
       collectionType,
-      restrictedToSubCategoryId: subCategoryId,
+      restrictedToSubCategoryId: chosen[0] ?? "",
+      subCategoryIds: chosen,
     });
   }
 
@@ -99,11 +118,6 @@ export function CollectionForm({
     label: mc.name,
   }));
 
-  const subCategoryOptions = subCategories.map((sc) => ({
-    value: sc.id,
-    label: sc.name,
-  }));
-
   const showCategorySelectors = collectionType === "single_category";
 
   return (
@@ -112,7 +126,7 @@ export function CollectionForm({
         label={t("collections.name")}
         value={name}
         onChange={(e) => setName(e.target.value)}
-        error={errors.name}
+        error={errors.name ?? serverErrors.name}
         required
       />
 
@@ -142,20 +156,29 @@ export function CollectionForm({
             error={errors.mainCategory}
           />
 
-          <Select
-            label={t("collections.form.subCategory")}
-            options={subCategoryOptions}
-            value={subCategoryId}
-            onChange={(e) => setSubCategoryId(e.target.value)}
-            placeholder={t("collections.form.selectSubCategory")}
-            error={errors.subCategory}
+          <SubCategoryCheckboxGroup
+            options={subCategories}
+            selectedIds={subCategoryIds}
+            onChange={setSubCategoryIds}
+            error={errors.subCategory ?? serverErrors.subCategory}
             disabled={!mainCategoryId}
+          />
+
+          <AutoCatalogsPreview
+            catalogs={catalogs}
+            selectedSubCategoryIds={subCategoryIds}
           />
         </>
       )}
 
+      {serverErrors.general && (
+        <p role="alert" className="text-sm text-danger-fg">
+          {serverErrors.general}
+        </p>
+      )}
+
       <div className="flex gap-2 pt-2">
-        <Button type="submit" isLoading={isLoading}>
+        <Button requiresWrite type="submit" isLoading={isLoading}>
           {t("common.save")}
         </Button>
         <Button type="button" variant="secondary" onClick={onCancel}>

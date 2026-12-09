@@ -139,6 +139,32 @@ describe("GlobalPriceCard", () => {
     expect(rows.some((r) => r.includes("globalPrice.conditions.graded"))).toBe(false);
     expect(await axe(container)).toHaveNoViolations();
   });
+
+  it("shows a tooltip with value, date, currency, condition and source on each chart point", async () => {
+    server.use(
+      http.get(`${API_URL}/catalog-items/i1/global-price`, () =>
+        HttpResponse.json({
+          ...baseGlobal,
+          state: "ok",
+          latest: { observed_at: "2026-12-01T10:00:00", prices: { cib: 30 }, usd_to_ars: 1000 },
+          history: [
+            { date: "2026-11-30", condition: "cib", price: 28 },
+            { date: "2026-12-01", condition: "cib", price: 30 },
+          ],
+        }),
+      ),
+    );
+    const { container } = wrap(<GlobalPriceCard catalogItemId="i1" />);
+    await screen.findByRole("img", { name: "globalPrice.chartTitle" });
+    const points = container.querySelectorAll("svg circle");
+    expect(points).toHaveLength(2);
+    await userEvent.hover(points[1]!.parentElement as Element);
+    const tip = await screen.findByRole("tooltip");
+    expect(tip).toHaveTextContent("01/12/2026");
+    expect(tip).toHaveTextContent("globalPrice.conditions.cib");
+    expect(tip).toHaveTextContent("PriceCharting");
+    expect(tip).toHaveTextContent("USD");
+  });
 });
 
 const types = [

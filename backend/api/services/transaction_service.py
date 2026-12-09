@@ -111,57 +111,29 @@ class TransactionService:
         Raises:
             NotFoundError: If the collection item does not exist.
         """
-        item = await self._ensure_collection_item(collection_item_id)
-        transactions = await self.list(collection_item_id)
+        from api.services.currency_adapter import CurrencyConverter
+        from api.services.item_money import ItemMoneyService
 
-        market_value = (
-            Decimal(str(item.current_market_value))
-            if item.current_market_value is not None
-            else None
+        await self._ensure_collection_item(collection_item_id)
+        converter = await CurrencyConverter.for_display(self._db)
+        (money,) = await ItemMoneyService(self._db, converter).load(
+            CollectionItem.id == collection_item_id
         )
-
-        if not transactions:
-            purchase = (
-                Decimal(str(item.purchase_price))
-                if item.purchase_price is not None
-                else Decimal("0")
-            )
-            roi = (
-                roi_percentage(purchase, market_value)
-                if market_value is not None
-                else None
-            )
-            return ItemInvestment(
-                real_invested=purchase,
-                total_outflow=purchase,
-                total_inflow=Decimal("0"),
-                current_market_value=market_value,
-                roi_percentage=roi,
-                source="purchase_price",
-            )
-
-        total_outflow = Decimal("0")
-        total_inflow = Decimal("0")
-        for tx in transactions:
-            total = Decimal(str(tx.total_amount or 0))
-            if tx.transaction_type in INFLOW_TYPES:
-                total_inflow += total
-            else:
-                total_outflow += total
-
-        real_invested = total_outflow - total_inflow
+        real_invested = money.outflow - money.inflow
         roi = (
-            roi_percentage(real_invested, market_value)
-            if market_value is not None
+            roi_percentage(real_invested, money.value).quantize(Decimal("0.01"))
+            if money.value is not None and not money.unconverted and real_invested > 0
             else None
         )
         return ItemInvestment(
             real_invested=real_invested,
-            total_outflow=total_outflow,
-            total_inflow=total_inflow,
-            current_market_value=market_value,
+            total_outflow=money.outflow,
+            total_inflow=money.inflow,
+            current_market_value=money.value,
             roi_percentage=roi,
-            source="transactions",
+            source="transactions" if money.source == "transactions" else "purchase_price",
+            currency=converter.target,
+            incomplete=money.unconverted,
         )
 
     # ------------------------------------------------------------------

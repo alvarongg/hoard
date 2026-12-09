@@ -315,6 +315,13 @@ class CatalogImageService:
         path = Path(self._upload_dir) / relative_path(digest)
         await asyncio.to_thread(_write_atomic, path, webp)
         local = local_url_for(digest)
+        await self.register_local(digest, local, len(webp), width, height)
+        return {"url": local, "width": width, "height": height}
+
+    async def register_local(
+        self, digest: str, local: str, size: int, width: int, height: int
+    ) -> None:
+        """Record a locally stored file in the mirror table (idempotent)."""
         exists = (
             await self._db.execute(
                 select(CatalogImage.id).where(CatalogImage.url_hash == digest)
@@ -324,11 +331,10 @@ class CatalogImageService:
             self._db.add(
                 CatalogImage(
                     url_hash=digest, source_url=local, status=STATUS_DONE,
-                    size_bytes=len(webp), width=width, height=height,
+                    size_bytes=size, width=width, height=height,
                 )
             )
             await self._db.flush()
-        return {"url": local, "width": width, "height": height}
 
     # -- queue ---------------------------------------------------------
 

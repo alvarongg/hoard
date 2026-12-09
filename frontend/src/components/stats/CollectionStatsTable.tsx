@@ -1,3 +1,5 @@
+import { amountOrDash } from "../../lib/format";
+import { PercentValue } from "../ui/PercentValue";
 import { useTranslation } from "react-i18next";
 import { Table, type TableColumn } from "../ui/Table";
 import { EmptyState } from "../ui/EmptyState";
@@ -28,20 +30,19 @@ export function CollectionStatsTable({ entries }: CollectionStatsTableProps) {
     {
       key: "totalInvested",
       header: t("stats.totalInvested"),
-      accessor: (r) => r.totalInvested,
+      accessor: (r) => amountOrDash(r.totalInvested, r.currency),
     },
     {
       key: "currentValue",
       header: t("stats.totalValue"),
-      accessor: (r) => r.currentValue,
+      accessor: (r) => amountOrDash(r.currentValue, r.currency),
     },
     {
       key: "roiPercentage",
       header: t("stats.roi"),
-      accessor: (r) =>
-        r.roiPercentage === null
-          ? t("stats.roiUnavailable")
-          : `${r.roiPercentage}%`,
+      accessor: (r) => (
+        <PercentValue value={r.roiPercentage} unavailable={t("stats.roiUnavailable")} />
+      ),
     },
   ];
 

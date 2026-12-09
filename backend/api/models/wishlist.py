@@ -104,6 +104,29 @@ class WishlistItem(UUIDMixin, TimestampMixin, SoftDeleteMixin, Base):
         return f"<WishlistItem(id={self.id!r}, collection_id={self.collection_id!r})>"
 
 
+class WishlistItemCollection(Base):
+    """Link: one wishlist entry is sought for N collections (registered once)."""
+
+    __tablename__ = "wishlist_item_collections"
+
+    wishlist_item_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("wishlist_items.id", ondelete="CASCADE"),
+        primary_key=True,
+    )
+    collection_id: Mapped[str] = mapped_column(
+        DBUUID(),
+        ForeignKey("collections.id", ondelete="CASCADE"),
+        primary_key=True,
+    )
+
+    def __repr__(self) -> str:
+        return (
+            f"<WishlistItemCollection(wishlist_item_id={self.wishlist_item_id!r}, "
+            f"collection_id={self.collection_id!r})>"
+        )
+
+
 class WishlistSighting(UUIDMixin, Base):
     """A sighting of a wishlist item at a supplier or location."""
 

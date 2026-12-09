@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../lib/format";
 import { useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -148,15 +149,15 @@ export function WipeCollectionCard() {
   return (
     <Card className="border-danger">
       <CardHeader>
-        <CardTitle className="text-danger">{t("wipe.title")}</CardTitle>
+        <CardTitle className="text-danger-fg">{t("wipe.title")}</CardTitle>
         <CardDescription>{t("wipe.description")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
-        <Button variant="destructive" disabled={busy} onClick={() => void start()}>
+        <Button requiresWrite variant="destructive" disabled={busy} onClick={() => void start()}>
           {t("wipe.start")}
         </Button>
         {error && step === "idle" && (
-          <p role="alert" className="text-sm text-danger">
+          <p role="alert" className="text-sm text-danger-fg">
             {error}
           </p>
         )}
@@ -221,7 +222,7 @@ export function WipeCollectionCard() {
               <Button type="button" variant="outline" onClick={close}>
                 {t("common.cancel")}
               </Button>
-              <Button type="submit" variant="destructive" disabled={!phraseOk || !answerOk}>
+              <Button requiresWrite type="submit" variant="destructive" disabled={!phraseOk || !answerOk}>
                 {t("wipe.next")}
               </Button>
             </div>
@@ -237,12 +238,12 @@ export function WipeCollectionCard() {
                 {challenge.latestBackup
                   ? t("wipe.backupExisting", {
                       file: challenge.latestBackup.filename,
-                      date: new Date(challenge.latestBackup.createdAt).toLocaleString(),
+                      date: formatDateTime(challenge.latestBackup.createdAt),
                     })
                   : t("wipe.backupNone")}
               </p>
               {!backup ? (
-                <Button onClick={() => void makeBackup()} disabled={busy}>
+                <Button requiresWrite onClick={() => void makeBackup()} disabled={busy}>
                   {busy ? t("wipe.backupMaking") : t("wipe.backupMake")}
                 </Button>
               ) : (
@@ -258,7 +259,7 @@ export function WipeCollectionCard() {
                 </div>
               )}
             </section>
-            <p role="alert" className="font-medium text-danger">
+            <p role="alert" className="font-medium text-danger-fg">
               {t("wipe.areYouSure", { items: challenge.counts.items })}
             </p>
             {!downloaded && <p className="text-sm text-content-muted">{t("wipe.backupFirst")}</p>}
@@ -266,7 +267,7 @@ export function WipeCollectionCard() {
               <Button variant="outline" onClick={close} disabled={busy}>
                 {t("wipe.noKeep")}
               </Button>
-              <Button variant="destructive" onClick={() => void wipe()} disabled={busy || !downloaded}>
+              <Button requiresWrite variant="destructive" onClick={() => void wipe()} disabled={busy || !downloaded}>
                 {busy && downloaded ? t("wipe.deleting") : t("wipe.yesDelete")}
               </Button>
             </div>

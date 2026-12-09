@@ -1,3 +1,4 @@
+import { formatDate } from "../../../lib/format";
 import { useMemo } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -52,8 +53,13 @@ export function FxTab() {
           <CardDescription>{t("fx.description")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div
+            className="overflow-x-auto rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            role="region"
+            aria-label={t("fx.title")}
+            tabIndex={0}
+          >
+            <table className="w-full min-w-[26rem] whitespace-nowrap text-left text-sm">
               <thead>
                 <tr className="border-b border-border">
                   <th className="py-1 pr-4">{t("fx.rateType")}</th>
@@ -70,22 +76,23 @@ export function FxTab() {
                       <td className="py-1 pr-4">{t(`fx.types.${r}`)}</td>
                       <td className="py-1 pr-4">{v?.buy != null ? formatCurrency(v.buy, "ARS") : "—"}</td>
                       <td className="py-1 pr-4">{v?.sell != null ? formatCurrency(v.sell, "ARS") : "—"}</td>
-                      <td className="py-1">{v?.date}</td>
+                      <td className="whitespace-nowrap py-1">{v?.date ? formatDate(v.date) : "—"}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-content-muted sm:hidden">{t("fx.scrollHint")}</p>
           {user?.role === "admin" &&
             latest.data?.settings.onlineProvider !== "off" &&
             !latest.data?.offline && (
-            <Button variant="outline" size="sm" disabled={refresh.isPending} onClick={() => refresh.mutate()}>
+            <Button requiresWrite variant="outline" size="sm" disabled={refresh.isPending} onClick={() => refresh.mutate()}>
               {refresh.isPending ? t("fx.refreshing") : t("fx.refresh")}
             </Button>
           )}
           {refresh.isError && (
-            <p role="alert" className="text-sm text-danger">
+            <p role="alert" className="text-sm text-danger-fg">
               {t("fx.refreshError")}
             </p>
           )}

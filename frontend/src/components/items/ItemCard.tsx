@@ -1,10 +1,20 @@
 import { useTranslation } from "react-i18next";
+import { useCanWrite } from "../../hooks/useCanWrite";
 import { Link } from "react-router-dom";
 import type { CollectionItem, ItemCondition } from "../../types/item";
 import { uploadUrl } from "../../services/imagesApi";
 import { ItemBadges } from "./ItemBadges";
 import { ItemCover } from "../ui/ItemCover";
+import { ItemOriginChips } from "./ItemOriginChips";
 import { Money } from "../ui/Money";
+import { cn } from "../../lib/utils";
+import {
+  CARD_ACTION,
+  CARD_FOOTER,
+  CARD_PRICE_BLOCK,
+  CARD_SHELL_OWNED,
+  CARD_TITLE,
+} from "../../lib/layout";
 
 interface ItemCardProps {
   item: CollectionItem;
@@ -14,6 +24,7 @@ interface ItemCardProps {
   onEdit?: (id: string) => void;
   /** When set, the title links to the item page inside this collection. */
   collectionId?: string;
+  className?: string;
 }
 
 const CONDITION_KEYS: Record<ItemCondition, string> = {
@@ -33,14 +44,16 @@ export function ItemCard({
   primaryImageUrl,
   onEdit,
   collectionId,
+  className,
 }: ItemCardProps) {
+  const canWrite = useCanWrite();
   const { t } = useTranslation();
   const headingId = `item-${item.id}`;
 
   return (
     <article
       aria-labelledby={headingId}
-      className="rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
+      className={cn(CARD_SHELL_OWNED, className)}
     >
       <div className="mb-3 flex justify-center">
         <ItemCover
@@ -48,12 +61,17 @@ export function ItemCard({
             primaryImageUrl ??
             (item.primaryImagePath ? uploadUrl(item.primaryImagePath) : item.catalogCoverImageUrl)
           }
-          fallbackSrc={item.catalogCoverImageUrl}
+          fallbackSrc={
+            primaryImageUrl || item.primaryImagePath
+              ? item.catalogCoverImageUrl
+              : item.catalogCoverFallbackUrl
+          }
           title={catalogTitle ?? item.catalogTitle ?? ""}
-          size="lg"
+          size="fluid"
+          className="max-w-[10rem]"
         />
       </div>
-      <h3 id={headingId} className="text-base font-semibold text-gray-900">
+      <h3 id={headingId} className={CARD_TITLE}>
         {collectionId ? (
           <Link
             to={`/collections/${collectionId}/items/${item.id}`}
@@ -65,33 +83,38 @@ export function ItemCard({
           (catalogTitle ?? item.catalogTitle ?? item.catalogItemId)
         )}
       </h3>
-      {(catalogName ?? item.catalogName) && (
-        <p className="text-xs text-gray-400">
+      <ItemOriginChips origin={item.origin} className="mt-1" />
+      {!item.origin && (catalogName ?? item.catalogName) && (
+        <p className="text-xs text-content-muted">
           {catalogName ?? item.catalogName}
         </p>
       )}
-      <p className="mt-1 text-sm text-gray-500">
+      <p className="mt-1 text-sm text-content-muted">
         {t("items.condition")}: {t(CONDITION_KEYS[item.condition])}
       </p>
       <ItemBadges item={item} />
-      {item.purchasePrice !== null && (
-        <p className="mt-1 text-sm text-gray-600">
-          {t("items.price")}:{" "}
-          <Money
-            amount={item.purchasePrice}
-            currency={item.purchaseCurrency}
-            date={item.purchaseDate ?? undefined}
-          />
-        </p>
-      )}
+      <div className={CARD_PRICE_BLOCK}>
+        {item.purchasePrice !== null && (
+          <p className="mt-1 text-sm text-content-muted">
+            {t("items.price")}:{" "}
+            <Money
+              amount={item.purchasePrice}
+              currency={item.purchaseCurrency}
+              date={item.purchaseDate ?? undefined}
+            />
+          </p>
+        )}
+      </div>
       {onEdit && (
-        <button
-          onClick={() => onEdit(item.id)}
-          aria-label={t("items.edit")}
-          className="mt-2 rounded-md bg-blue-600 px-3 py-1 text-sm text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-        >
-          {t("common.edit")}
-        </button>
+        <div className={CARD_FOOTER}>
+          <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
+            onClick={() => onEdit(item.id)}
+            aria-label={t("items.edit")}
+            className={CARD_ACTION.primary}
+          >
+            {t("common.edit")}
+          </button>
+        </div>
       )}
     </article>
   );

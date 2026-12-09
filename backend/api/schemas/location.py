@@ -62,6 +62,7 @@ class LocationItem(BaseModel):
     id: str
     title: str
     collection_id: str
+    collection_name: str | None = None
     condition: str | None = None
     location_id: str | None = None
     location_path: str | None = None

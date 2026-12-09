@@ -1,7 +1,8 @@
+import { useCanWrite } from "../hooks/useCanWrite";
 import { useState } from "react";
+import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
 import { useSuppliers } from "../hooks/useSuppliers";
-import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Modal } from "../components/ui/Modal";
@@ -11,6 +12,7 @@ import { SupplierForm } from "../components/suppliers/SupplierForm";
 import { SupplierFilters } from "../components/suppliers/SupplierFilters";
 import { Button } from "../components/ui/Button";
 import type { Supplier, SupplierCreate, SupplierUpdate } from "../types/supplier";
+import { CARD_GRID } from "../lib/layout";
 
 /**
  * SuppliersPage - Page for managing suppliers.
@@ -26,6 +28,7 @@ import type { Supplier, SupplierCreate, SupplierUpdate } from "../types/supplier
  */
 export function SuppliersPage() {
   const { t } = useTranslation();
+  const canWrite = useCanWrite();
   const announce = useAnnouncement();
 
   // Filter state
@@ -134,41 +137,43 @@ export function SuppliersPage() {
   // Loading state
   if (isLoading) {
     return (
-      <main>
-        <h1 className="text-2xl font-bold text-gray-900">
+      <div>
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
-        <LoadingSpinner />
-      </main>
+        <CardGridSkeleton />
+      </div>
     );
   }
 
   // Error state
   if (error) {
     return (
-      <main>
-        <h1 className="text-2xl font-bold text-gray-900">
+      <div>
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
         <ErrorMessage
           message={t("errors.loadFailed")}
           onRetry={() => refetch()}
         />
-      </main>
+      </div>
     );
   }
 
   const isSubmitting = create.isPending || update.isPending;
 
   return (
-    <main>
+    <div>
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-900">
+        <h1 className="text-2xl font-bold text-content">
           {t("suppliers.title")}
         </h1>
-        <Button onClick={handleCreate}>
-          {t("suppliers.create")}
-        </Button>
+        {canWrite && (
+          <Button requiresWrite onClick={handleCreate}>
+            {t("suppliers.create")}
+          </Button>
+        )}
       </div>
 
       {suppliers && suppliers.length > 0 && (
@@ -189,19 +194,27 @@ export function SuppliersPage() {
         {!suppliers || suppliers.length === 0 ? (
           <EmptyState
             title={t("suppliers.empty")}
-            action={<Button onClick={handleCreate}>{t("suppliers.create")}</Button>}
+            action={canWrite ? <Button requiresWrite onClick={handleCreate}>{t("suppliers.create")}</Button> : undefined}
           />
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {suppliers.map((supplier) => (
-              <SupplierCard
-                key={supplier.id}
-                supplier={supplier}
-                onEdit={handleEdit}
-                onDelete={handleDelete}
-                onToggleFavorite={handleToggleFavorite}
-              />
-            ))}
+          <div className={CARD_GRID}>
+            <CardGrid count={suppliers.length}>
+              {suppliers.map((supplier, index) => (
+                <CardItem
+                  key={supplier.id}
+                  index={index}
+                  count={suppliers.length}
+                  lift={false}
+                >
+                  <SupplierCard
+                    supplier={supplier}
+                    onEdit={handleEdit}
+                    onDelete={handleDelete}
+                    onToggleFavorite={handleToggleFavorite}
+                  />
+                </CardItem>
+              ))}
+            </CardGrid>
           </div>
         )}
       </div>
@@ -227,16 +240,16 @@ export function SuppliersPage() {
         title={t("suppliers.delete")}
       >
         <div className="space-y-4">
-          <p className="text-gray-600">
+          <p className="text-content-muted">
             {t("suppliers.deleteConfirm", { name: deletingSupplier?.name })}
           </p>
           {remove.isError && (
-            <p className="text-sm text-red-600">
+            <p className="text-sm text-danger-fg">
               {remove.error?.message || t("errors.deleteFailed")}
             </p>
           )}
           <div className="flex gap-2">
-            <Button
+            <Button requiresWrite
               variant="danger"
               onClick={handleConfirmDelete}
               isLoading={remove.isPending}
@@ -252,6 +265,6 @@ export function SuppliersPage() {
           </div>
         </div>
       </Modal>
-    </main>
+    </div>
   );
 }

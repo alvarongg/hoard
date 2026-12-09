@@ -82,7 +82,9 @@ describe("motion layer", () => {
         <Skeleton className="h-4 w-10" />
       </MotionProvider>,
     );
-    expect(screen.getByRole("progressbar", { name: "Progress" })).toHaveAttribute("aria-valuenow", "50");
+    expect(
+      screen.getByRole("progressbar", { name: "Progress" }),
+    ).toHaveAttribute("aria-valuenow", "50");
     expect(await axe(container)).toHaveNoViolations();
   });
 });

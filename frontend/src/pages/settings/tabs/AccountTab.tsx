@@ -51,7 +51,7 @@ export function AccountTab() {
         <CardHeader>
           <CardTitle>{t("account.changePassword")}</CardTitle>
           {user?.mustChangePassword && (
-            <CardDescription role="alert" className="text-danger">
+            <CardDescription role="alert" className="text-danger-fg">
               {t("account.mustChange")}
             </CardDescription>
           )}
@@ -82,11 +82,11 @@ export function AccountTab() {
               />
             </label>
             {message && (
-              <p role={message.ok ? "status" : "alert"} className={message.ok ? "text-success" : "text-danger"}>
+              <p role={message.ok ? "status" : "alert"} className={message.ok ? "text-success-fg" : "text-danger-fg"}>
                 {message.text}
               </p>
             )}
-            <Button type="submit">{t("account.save")}</Button>
+            <Button type="submit">{t("r26c.changePasswordButton")}</Button>
           </form>
         </CardContent>
       </Card>

@@ -43,10 +43,10 @@ export function BackupList({
           <Button variant="secondary" onClick={() => onDownload(r.id)}>
             {t("backups.download")}
           </Button>
-          <Button variant="secondary" onClick={() => onRestore(r)}>
+          <Button requiresWrite variant="secondary" onClick={() => onRestore(r)}>
             {t("backups.restore")}
           </Button>
-          <Button variant="danger" onClick={() => onDelete(r.id)}>
+          <Button requiresWrite variant="danger" onClick={() => onDelete(r.id)}>
             {t("common.delete")}
           </Button>
         </span>

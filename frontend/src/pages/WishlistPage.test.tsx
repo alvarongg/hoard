@@ -157,6 +157,27 @@ describe("WishlistPage", () => {
     expect(mockNavigate).toHaveBeenCalledWith("/wishlist/wish-1");
   });
 
+  it("switches to the list view, remembers it and opens a row", async () => {
+    localStorage.clear();
+    const user = userEvent.setup();
+    renderWithProviders(<WishlistPage />);
+    await screen.findByText("Item wish-1");
+    await user.click(screen.getByRole("button", { name: "wishlist.view.list" }));
+    expect(screen.getByRole("table")).toBeInTheDocument();
+    expect(localStorage.getItem("hoard.wishlist.view")).toBe("list");
+    await user.click(screen.getAllByRole("row")[1] as HTMLElement);
+    expect(mockNavigate).toHaveBeenCalledWith("/wishlist/wish-1");
+    localStorage.clear();
+  });
+
+  it("filters by the search box", async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<WishlistPage />);
+    await screen.findByText("Item wish-1");
+    await user.type(screen.getByRole("searchbox", { name: "wishlist.search.label" }), "zzzz");
+    expect(screen.queryByText("Item wish-1")).not.toBeInTheDocument();
+  });
+
   it("has no accessibility violations", async () => {
     const { container } = renderWithProviders(<WishlistPage />);
     await screen.findByText("Item wish-1");

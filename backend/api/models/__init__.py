@@ -14,6 +14,7 @@ from api.models.collection import (
     CollectionItem,
     CollectionItemMembership,
 )
+from api.models.consumable import Consumable, ConsumableMovement
 from api.models.dashboard import DismissedAlert
 from api.models.fx import FxManualRate, FxRate
 from api.models.image import ItemImage
@@ -21,16 +22,21 @@ from api.models.item_attachment import ItemAttachment
 from api.models.item_relation import ItemRelation
 from api.models.loan import ItemLoan
 from api.models.location import AuditEntry, AuditSession, Location
-from api.models.maintenance import MaintenanceSchedule
+from api.models.maintenance import MaintenanceMaterial, MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
 from api.models.price_history import CatalogPriceHistory
-from api.models.price_watch import PriceObservation, PriceWatch
+from api.models.price_watch import (
+    PriceDailyEntry,
+    PriceObservation,
+    PriceWatch,
+    PriceWatchConfigVersion,
+)
 from api.models.standard_component import StandardComponent
 from api.models.supplier import Supplier
 from api.models.transaction import ItemTransaction
 from api.models.user import ApiToken, User
-from api.models.wishlist import WishlistItem, WishlistSighting
+from api.models.wishlist import WishlistItem, WishlistItemCollection, WishlistSighting
 
 __all__ = [
     "AuditEntry",
@@ -61,11 +67,16 @@ __all__ = [
     "ItemLoan",
     "ItemTransaction",
     "MainCategory",
+    "MaintenanceMaterial",
     "MaintenanceSchedule",
+    "Consumable",
+    "ConsumableMovement",
     "PartType",
     "PendingCompletion",
     "PriceObservation",
     "PriceWatch",
+    "PriceWatchConfigVersion",
+    "PriceDailyEntry",
     "User",
     "StandardComponent",
     "SubCategory",
@@ -74,6 +85,7 @@ __all__ = [
     "TimestampMixin",
     "UUIDMixin",
     "WishlistItem",
+    "WishlistItemCollection",
     "WishlistSighting",
 ]
 

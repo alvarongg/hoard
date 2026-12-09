@@ -1,3 +1,4 @@
+import { formatDateTime } from "../../../lib/format";
 import { useEffect, useState, type FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -6,7 +7,9 @@ import { Button } from "../../../components/ui/shadcn/button";
 import { Badge } from "../../../components/ui/shadcn/badge";
 import { authApi } from "../../../services/authApi";
 import {
+  isOlderVersion,
   linkExtension,
+  MIN_RECAPTURE_VERSION,
   pingExtension,
   type ExtensionStatus,
 } from "../../../lib/extensionLink";
@@ -74,9 +77,14 @@ export function ExtensionTab() {
               <Badge variant="secondary">{t("extension.notDetected")}</Badge>
             )}
           </p>
+          {status?.installed && isOlderVersion(status.version) && (
+            <p role="alert" className="text-warning-fg">
+              {t("extension.outdated", { version: status.version ?? "?", minimum: MIN_RECAPTURE_VERSION })}
+            </p>
+          )}
           <ol className="list-decimal space-y-1 pl-5">
             <li>
-              <a href="/downloads/hoard-price-watch.zip" className="text-accent underline" download>
+              <a href="/downloads/hoard-price-watch.zip" className="text-accent-fg underline" download>
                 {t("extension.download")}
               </a>{" "}
               {t("extension.installHint")}
@@ -103,7 +111,7 @@ export function ExtensionTab() {
                 className="rounded-md border border-border bg-surface px-3 py-2"
               />
             </label>
-            <Button type="submit" disabled={create.isPending}>
+            <Button requiresWrite type="submit" disabled={create.isPending}>
               {t("extension.createToken")}
             </Button>
           </form>
@@ -120,12 +128,12 @@ export function ExtensionTab() {
                 >
                   {t("extension.copy")}
                 </Button>
-                <Button size="sm" onClick={() => void link()}>
+                <Button requiresWrite size="sm" onClick={() => void link()}>
                   {t("extension.linkOneClick")}
                 </Button>
-                {linkResult === "ok" && <span className="text-success">{t("extension.linkedOk")}</span>}
+                {linkResult === "ok" && <span className="text-success-fg">{t("extension.linkedOk")}</span>}
                 {linkResult === "fail" && (
-                  <span role="alert" className="text-danger">
+                  <span role="alert" className="text-danger-fg">
                     {t("extension.linkFailed")}
                   </span>
                 )}
@@ -141,11 +149,11 @@ export function ExtensionTab() {
                   <code className="text-content-muted">{tk.tokenPrefix}…</code>{" "}
                   <span className="text-content-muted">
                     {tk.lastUsedAt
-                      ? t("extension.lastUsed", { when: new Date(tk.lastUsedAt).toLocaleString() })
+                      ? t("extension.lastUsed", { when: formatDateTime(tk.lastUsedAt) })
                       : t("extension.neverUsed")}
                   </span>
                 </span>
-                <Button size="sm" variant="ghost" onClick={() => revoke.mutate(tk.id)}>
+                <Button requiresWrite size="sm" variant="ghost" onClick={() => revoke.mutate(tk.id)}>
                   {t("extension.revoke")}
                 </Button>
               </li>

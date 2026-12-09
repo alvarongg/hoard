@@ -41,7 +41,7 @@ export function DashboardWidget({ widget, title, seeAllTo, className, actions, c
           {seeAllTo && (
             <Link
               to={seeAllTo}
-              className="text-sm text-accent underline hover:text-accent-hover"
+              className="text-sm text-accent-fg underline hover:text-accent-hover"
               aria-label={`${t("dashboard.seeAll")}: ${title}`}
             >
               {t("dashboard.seeAll")}

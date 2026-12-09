@@ -16,6 +16,18 @@ export interface Collection {
   theme: string | null;
   themeDescription: string | null;
   restrictedToSubCategoryId: string | null;
+  /** All sub-categories of a single_category collection. */
+  subCategoryIds?: string[];
+  /** Category shared by those sub-categories. */
+  mainCategoryId?: string | null;
+  /** Catalogs linked automatically by the last create/update. */
+  autoAssignedCatalogIds?: string[];
+  /** Items kept although their sub-category was removed (last update). */
+  orphanedItemCount?: number;
+  /** Items held (collection list endpoint only). */
+  itemCount?: number;
+  /** Pending wishlist entries linked to the collection (list only). */
+  wishlistCount?: number;
   goalDescription: string | null;
   goalItemsCount: number | null;
   displayOrder: DisplayOrder;
@@ -31,6 +43,7 @@ export interface CollectionCreate {
   collectionType: CollectionType;
   theme?: string;
   restrictedToSubCategoryId?: string;
+  subCategoryIds?: string[];
   goalDescription?: string;
   goalItemsCount?: number;
   displayOrder?: DisplayOrder;
@@ -46,6 +59,9 @@ export interface CollectionUpdate {
   displayOrder?: DisplayOrder;
   isPublic?: boolean;
   isActive?: boolean;
+  subCategoryIds?: string[];
+  /** Widen a single-category collection (explicit, never automatic). */
+  collectionType?: "multi_category" | "mixed";
 }
 
 /**
@@ -60,6 +76,9 @@ export interface CollectionStats {
   roiPercentage: number | null;
   completeItems: number;
   gradedItems: number;
+  currency: string;
+  itemsWithoutRate: number;
+  assumedCurrencyItems: number;
 }
 
 /**

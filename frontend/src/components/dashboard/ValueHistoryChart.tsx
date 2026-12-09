@@ -2,15 +2,15 @@ import { useId, useMemo } from "react";
 import { extent, max } from "d3-array";
 import { scaleLinear, scaleTime } from "d3-scale";
 import { area as d3area, line as d3line } from "d3-shape";
-import { timeFormat } from "d3-time-format";
+import { formatDate, formatShortDate } from "../../lib/format";
 import { useTranslation } from "react-i18next";
+import { DrawLine, RevealArea } from "../motion/charts";
 import { formatCurrency } from "../../lib/money";
 import type { ValuePoint } from "../../types/dashboard";
 
 const W = 720;
 const H = 240;
-const M = { top: 12, right: 12, bottom: 26, left: 72 };
-const fmtDate = timeFormat("%d/%m/%y");
+const M = { top: 12, right: 28, bottom: 26, left: 72 };
 
 interface Props {
   points: ValuePoint[];
@@ -61,7 +61,13 @@ export function ValueHistoryChart({ points, currency }: Props) {
   if (!model) return null;
   const fmt = (v: number) => formatCurrency(v, currency);
   const yTicks = model.y.ticks(4);
-  const xTicks = model.x.ticks(5);
+  const seenLabels = new Set<string>();
+  const xTicks = model.x.ticks(5).filter((d) => {
+    const label = formatShortDate(d);
+    if (seenLabels.has(label)) return false;
+    seenLabels.add(label);
+    return true;
+  });
   const last = data[data.length - 1]!;
   const summary = t("dashboard.valueChart.summary", {
     paid: fmt(last.paid),
@@ -81,7 +87,7 @@ export function ValueHistoryChart({ points, currency }: Props) {
         {yTicks.map((v) => (
           <g key={v} transform={`translate(0 ${model.y(v)})`}>
             <line x1={M.left} x2={W - M.right} stroke="var(--color-border)" strokeDasharray="2 3" />
-            <text x={M.left - 6} dy="0.32em" textAnchor="end" fontSize={10} fill="var(--color-content-muted)">
+            <text x={M.left - 6} dy="0.32em" textAnchor="end" fontSize={11} fill="var(--color-content-muted)">
               {fmt(v)}
             </text>
           </g>
@@ -92,16 +98,16 @@ export function ValueHistoryChart({ points, currency }: Props) {
             x={model.x(d)}
             y={H - 8}
             textAnchor="middle"
-            fontSize={10}
+            fontSize={11}
             fill="var(--color-content-muted)"
           >
-            {fmtDate(d)}
+            {formatShortDate(d)}
           </text>
         ))}
-        <path d={model.valueArea} fill="var(--color-accent)" fillOpacity={0.2} />
-        <path d={model.paidArea} fill="var(--color-content-muted)" fillOpacity={0.2} />
-        <path d={model.valueLine} fill="none" stroke="var(--color-accent)" strokeWidth={2} />
-        <path d={model.paidLine} fill="none" stroke="var(--color-content-muted)" strokeWidth={2} />
+        <RevealArea d={model.valueArea} fill="var(--color-accent)" fillOpacity={0.2} />
+        <RevealArea d={model.paidArea} fill="var(--color-content-muted)" fillOpacity={0.2} />
+        <DrawLine d={model.valueLine} stroke="var(--color-accent)" />
+        <DrawLine d={model.paidLine} stroke="var(--color-content-muted)" />
       </svg>
       <figcaption className="mt-1 flex flex-wrap gap-4 text-xs text-content-muted">
         <span>
@@ -113,7 +119,8 @@ export function ValueHistoryChart({ points, currency }: Props) {
           {t("dashboard.valueChart.paid")}
         </span>
       </figcaption>
-      <table className="sr-only">
+      <div className="sr-only">
+      <table>
         <caption>{t("dashboard.valueChart.title")}</caption>
         <thead>
           <tr>
@@ -125,13 +132,14 @@ export function ValueHistoryChart({ points, currency }: Props) {
         <tbody>
           {data.map((d) => (
             <tr key={d.x.getTime()}>
-              <td>{fmtDate(d.x)}</td>
+              <td>{formatDate(d.x)}</td>
               <td>{fmt(d.paid)}</td>
               <td>{fmt(d.value)}</td>
             </tr>
           ))}
         </tbody>
       </table>
+      </div>
     </figure>
   );
 }

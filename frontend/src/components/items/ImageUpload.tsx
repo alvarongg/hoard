@@ -104,15 +104,15 @@ export function ImageUpload({ onUpload, isLoading }: ImageUploadProps) {
         onDragLeave={handleDragLeave}
         className={`flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-dashed p-6 text-center transition-colors ${
           isDragging
-            ? "border-blue-500 bg-blue-50"
-            : "border-gray-300 hover:border-gray-400"
+            ? "border-accent bg-accent-soft"
+            : "border-border-strong hover:border-border-strong"
         }`}
       >
-        <p className="text-sm text-gray-600">{t("images.dropzone")}</p>
+        <p className="text-sm text-content-muted">{t("images.dropzone")}</p>
       </div>
 
       {error && (
-        <p role="alert" className="text-sm text-red-600">
+        <p role="alert" className="text-sm text-danger-fg">
           {error}
         </p>
       )}
@@ -124,7 +124,7 @@ export function ImageUpload({ onUpload, isLoading }: ImageUploadProps) {
             alt={t("images.preview")}
             className="h-40 w-auto rounded-md object-cover"
           />
-          <Button onClick={handleUploadClick} isLoading={isLoading}>
+          <Button requiresWrite onClick={handleUploadClick} isLoading={isLoading}>
             {t("images.upload")}
           </Button>
         </div>

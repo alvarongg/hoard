@@ -253,6 +253,15 @@ async def list_catalog_item_variants(
     return await service.variants(item_id)
 
 
+@catalog_items_router.get("/{item_id}/regional-variants")
+async def list_regional_variants(
+    item_id: str,
+    service: CatalogSearchService = Depends(get_catalog_search_service),
+) -> dict:
+    """Same product in other regions/languages, with the fields that differ."""
+    return await service.regional_variants(item_id)
+
+
 @catalog_items_router.get("/{item_id}/components")
 async def get_catalog_item_components(
     item_id: str,

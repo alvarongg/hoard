@@ -8,6 +8,7 @@ import {
   YAxis,
 } from "recharts";
 import type { ChartSeries } from "../../types/chart";
+import { useRechartsMotion } from "../motion/charts";
 
 interface RechartsAreaProps {
   series: ChartSeries[];
@@ -15,6 +16,7 @@ interface RechartsAreaProps {
 
 /** Area chart renderer. Default export for React.lazy code-splitting. */
 export default function RechartsArea({ series }: RechartsAreaProps) {
+  const chartMotion = useRechartsMotion();
   const first = series[0];
   if (!first) return null;
   const data = first.points.map((p) => ({ label: p.label, value: p.value }));
@@ -25,12 +27,13 @@ export default function RechartsArea({ series }: RechartsAreaProps) {
         <CartesianGrid strokeDasharray="3 3" />
         <XAxis dataKey="label" />
         <YAxis />
-        <Tooltip />
+        <Tooltip isAnimationActive={chartMotion.isAnimationActive} animationDuration={150} />
         <Area
           dataKey="value"
           stroke="#2563eb"
           fill="#93c5fd"
-          isAnimationActive={false}
+          activeDot={{ r: 6 }}
+          {...chartMotion}
         />
       </AreaChart>
     </ResponsiveContainer>

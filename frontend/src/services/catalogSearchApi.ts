@@ -6,6 +6,7 @@ import type {
   ComponentTemplateEntry,
   MirrorFailure,
   MirrorStatus,
+  RegionalVariants,
 } from "../types/catalogSearch";
 
 export interface ImageInput {
@@ -21,6 +22,9 @@ export const catalogSearchApi = {
 
   variants: (itemId: string): Promise<CatalogSearchCard[]> =>
     fetchApi<CatalogSearchCard[]>(`/catalog-items/${itemId}/variants`),
+
+  regionalVariants: (itemId: string): Promise<RegionalVariants> =>
+    fetchApi<RegionalVariants>(`/catalog-items/${itemId}/regional-variants`),
 
   components: (
     itemId: string,

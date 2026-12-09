@@ -25,6 +25,10 @@ class ValuationStats(BaseModel):
     current_value: Decimal
     value_gain: Decimal
     roi_percentage: Decimal | None = None
+    currency: str = "USD"
+    valued_items: int = 0
+    items_without_rate: int = 0
+    assumed_currency_items: int = 0
 
 
 class CollectionItemSummary(BaseModel):
@@ -47,6 +51,10 @@ class DashboardStats(BaseModel):
     roi_percentage: Decimal | None = None
     complete_items: int
     graded_items: int
+    currency: str = "USD"
+    valued_items: int = 0
+    items_without_rate: int = 0
+    assumed_currency_items: int = 0
 
 
 class CollectionStatsEntry(BaseModel):
@@ -58,6 +66,10 @@ class CollectionStatsEntry(BaseModel):
     total_invested: Decimal
     current_value: Decimal
     roi_percentage: Decimal | None = None
+    currency: str = "USD"
+    valued_items: int = 0
+    items_without_rate: int = 0
+    assumed_currency_items: int = 0
 
 
 class CategoryStatsEntry(BaseModel):
@@ -67,6 +79,8 @@ class CategoryStatsEntry(BaseModel):
     sub_category_name: str
     item_count: int
     current_value: Decimal
+    currency: str = "USD"
+    items_without_rate: int = 0
 
 
 class TimelineEntry(BaseModel):
@@ -75,3 +89,4 @@ class TimelineEntry(BaseModel):
     period: str
     item_count: int
     invested: Decimal
+    currency: str = "USD"

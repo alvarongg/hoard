@@ -41,8 +41,10 @@ from api.routes.collector_workflow import (
 from api.routes.collector_workflow import (
     suppliers_router as cw_suppliers_router,
 )
+from api.routes.consumables import router as consumables_router
 from api.routes.dashboard import router as dashboard_router
 from api.routes.export import router as export_router
+from api.routes.extension_images import router as extension_images_router
 from api.routes.field_schemas import router as field_schemas_router
 from api.routes.fx import router as fx_router
 from api.routes.gaps import router as gaps_router
@@ -53,6 +55,7 @@ from api.routes.item_components import (
     collection_items_router as item_components_collection_router,
 )
 from api.routes.item_components import item_components_router
+from api.routes.item_copies import router as item_copies_router
 from api.routes.item_relations import relations_router
 from api.routes.loans import router as loans_router
 from api.routes.locations import audits_router as audits_router
@@ -139,10 +142,14 @@ async def lifespan(_app: FastAPI):
     """Create missing tables and the first admin before serving requests."""
     from api.services.catalog_image_service import kick_mirror, mirror_runner
     from core.bootstrap import ensure_admin, ensure_schema
+    from core.currency_backfill import start_currency_backfill
     from core.database import async_session_factory, engine
     from core.reference_data import ensure_reference_data
+    from core.variant_backfill import start_background_backfill
 
     await ensure_schema(engine)
+    variants = start_background_backfill(engine)
+    currencies = start_currency_backfill(async_session_factory)
     async with async_session_factory() as session:
         await ensure_admin(session)
         await ensure_reference_data(session)
@@ -160,6 +167,8 @@ async def lifespan(_app: FastAPI):
         yield
     finally:
         mirror_runner.stop()
+        variants.cancel()
+        currencies.cancel()
         resume.cancel()
         retry_loop.cancel()
         task.cancel()
@@ -199,6 +208,7 @@ app.include_router(fx_router, prefix="/api", dependencies=_AUTH)
 app.include_router(part_types_router, prefix="/api", dependencies=_AUTH)
 app.include_router(price_watches_router, prefix="/api", dependencies=_AUTH)
 app.include_router(extension_router, prefix="/api", dependencies=_AUTH)
+app.include_router(extension_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(lookup_router, prefix="/api", dependencies=_AUTH)
 app.include_router(categories_router, prefix="/api", dependencies=_AUTH)
 app.include_router(subcategories_router, prefix="/api", dependencies=_AUTH)
@@ -208,6 +218,7 @@ app.include_router(catalog_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collections_router, prefix="/api", dependencies=_AUTH)
 app.include_router(collection_items_router, prefix="/api", dependencies=_AUTH)
+app.include_router(item_copies_router, prefix="/api", dependencies=_AUTH)
 app.include_router(item_images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(images_router, prefix="/api", dependencies=_AUTH)
 app.include_router(suppliers_router, prefix="/api", dependencies=_AUTH)
@@ -226,6 +237,7 @@ app.include_router(collection_search_router, prefix="/api", dependencies=_AUTH)
 app.include_router(gaps_router, prefix="/api", dependencies=_AUTH)
 app.include_router(shelf_router, prefix="/api", dependencies=_AUTH)
 app.include_router(accessories_router, prefix="/api", dependencies=_AUTH)
+app.include_router(consumables_router, prefix="/api", dependencies=_AUTH)
 app.include_router(export_router, prefix="/api", dependencies=_AUTH)
 app.include_router(import_router, prefix="/api", dependencies=_AUTH)
 app.include_router(catalog_library_router, prefix="/api", dependencies=_AUTH)
