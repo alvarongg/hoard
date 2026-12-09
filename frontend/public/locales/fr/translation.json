@@ -1264,6 +1264,7 @@
     "refresh": "Actualiser les taux",
     "refreshing": "Actualisation…",
     "refreshError": "Impossible de joindre le fournisseur de taux.",
+    "scrollHint": "Faites défiler le tableau latéralement pour voir toutes les colonnes.",
     "chartTitle": "Dollar {{type}}, dernière année (ARS)",
     "noData": "Pas encore de données. Actualisez les taux."
   },

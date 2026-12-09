@@ -71,7 +71,7 @@ describe("SearchResultList", () => {
     render(
       <SearchResultList
         items={[
-          { ...mockItems[0], platform: "Nintendo 64", region: "PAL", releaseYear: 1998 },
+          { id: "item-1", title: "Zelda", subtitle: null, catalogId: "N64-001", platform: "Nintendo 64", region: "PAL", releaseYear: 1998 },
         ]}
       />,
     );

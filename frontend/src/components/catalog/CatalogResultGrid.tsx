@@ -26,7 +26,7 @@ function RegionChips({ item }: { item: CatalogSearchCard }) {
   return (
     <>
       {regions.map((r) => (
-        <Badge key={r} label={r} tone={r === item.region ? "success" : "neutral"} />
+        <Badge key={r} label={r} tone="neutral" />
       ))}
       <span className="sr-only">
         {t("catalogUx.regional.count", { count: item.variantCount })}

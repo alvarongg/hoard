@@ -1264,6 +1264,7 @@
     "refresh": "Atualizar cotações",
     "refreshing": "Atualizando…",
     "refreshError": "Não foi possível consultar o provedor de cotações.",
+    "scrollHint": "Deslize a tabela para os lados para ver todas as colunas.",
     "chartTitle": "Dólar {{type}}, último ano (ARS)",
     "noData": "Sem dados ainda. Atualize as cotações."
   },

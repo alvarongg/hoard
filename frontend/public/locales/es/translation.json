@@ -1264,6 +1264,7 @@
     "refresh": "Actualizar cotizaciones",
     "refreshing": "Actualizando…",
     "refreshError": "No se pudo consultar el proveedor de cotizaciones.",
+    "scrollHint": "Deslizá la tabla hacia los lados para ver todas las columnas.",
     "chartTitle": "Dólar {{type}}, último año (ARS)",
     "noData": "Sin datos todavía. Actualizá las cotizaciones."
   },

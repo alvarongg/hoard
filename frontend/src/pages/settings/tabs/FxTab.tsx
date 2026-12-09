@@ -53,8 +53,13 @@ export function FxTab() {
           <CardDescription>{t("fx.description")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div
+            className="overflow-x-auto rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            role="region"
+            aria-label={t("fx.title")}
+            tabIndex={0}
+          >
+            <table className="w-full min-w-[26rem] whitespace-nowrap text-left text-sm">
               <thead>
                 <tr className="border-b border-border">
                   <th className="py-1 pr-4">{t("fx.rateType")}</th>
@@ -78,6 +83,7 @@ export function FxTab() {
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-content-muted sm:hidden">{t("fx.scrollHint")}</p>
           {user?.role === "admin" &&
             latest.data?.settings.onlineProvider !== "off" &&
             !latest.data?.offline && (

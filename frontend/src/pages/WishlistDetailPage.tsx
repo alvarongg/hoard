@@ -164,7 +164,7 @@ export function WishlistDetailPage() {
   return (
     <div
       style={{ "--r26b-bar-h": String(actionBarHeight) + "px" } as CSSProperties}
-      className="space-y-6 pb-[calc(var(--r26b-bar-h,4.5rem)+4.5rem+env(safe-area-inset-bottom))] sm:pb-[calc(8rem+env(safe-area-inset-bottom))] lg:pb-0"
+      className="space-y-6 pb-[calc(var(--r26b-bar-h,4.5rem)+6rem+env(safe-area-inset-bottom))] sm:pb-[calc(8rem+env(safe-area-inset-bottom))] lg:pb-0"
     >
       <div className="flex items-center gap-2">
         <Link
