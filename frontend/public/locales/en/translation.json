@@ -2909,6 +2909,16 @@
       "wishlistShort": "Wishlist"
     }
   },
+  "r26b": {
+    "search": {
+      "start": "Start by typing a search term"
+    },
+    "stats": {
+      "noValueData": "no data",
+      "chartsEmpty": "No chart data yet. Charts appear once your items have a purchase price or a value.",
+      "chartsEmptySome": "No data yet for: {{charts}}."
+    }
+  },
   "r26c": {
     "changePasswordButton": "Change password"
   },

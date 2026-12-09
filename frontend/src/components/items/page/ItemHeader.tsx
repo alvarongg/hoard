@@ -31,7 +31,7 @@ export function ItemHeader({ item, message }: ItemHeaderProps) {
         size="lg"
       />
       <div className="min-w-0 flex-1">
-        <h1 className="text-2xl font-bold text-content">{item.catalogTitle}</h1>
+        <h1 className="line-clamp-2 break-words text-xl font-bold text-content sm:text-2xl" title={item.catalogTitle ?? undefined}>{item.catalogTitle}</h1>
         {item.catalogName && <p className="text-sm text-content-muted">{item.catalogName}</p>}
         <ItemOriginChips origin={item.origin} className="mt-1" />
         <ItemBadges item={item} />

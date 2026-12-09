@@ -42,7 +42,7 @@ export function HomePage() {
     <div>
       <h1 className="text-2xl font-bold text-content">{t("home.welcome")}</h1>
       <p className="mt-1 text-content-muted">{t("home.description")}</p>
-      <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2 2xl:grid-cols-4">
+      <div className="mt-6 grid grid-cols-1 items-start gap-4 lg:grid-cols-2 2xl:grid-flow-row-dense 2xl:grid-cols-4">
         <SummaryWidget data={d.summary} />
         <ValueHistoryWidget data={d.valueHistory} />
         <MoversWidget data={d.movers} />

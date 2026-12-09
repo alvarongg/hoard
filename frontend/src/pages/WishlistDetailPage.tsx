@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
+import { useElementHeight } from "../hooks/useElementHeight";
 import { useCanWrite } from "../hooks/useCanWrite";
 import { useParams, Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -52,6 +53,8 @@ export function WishlistDetailPage() {
   const [isEditOpen, setIsEditOpen] = useState(false);
   const [actionError, setActionError] = useState<string | null>(null);
   const acquireAndAdd = useAcquireAndAdd(id ?? "");
+  // Phones: the action bar is fixed above the bottom nav; pad the page by its real height.
+  const [actionBarRef, actionBarHeight] = useElementHeight<HTMLDivElement>();
 
   const {
     data: item,
@@ -159,7 +162,10 @@ export function WishlistDetailPage() {
   if (!item) return <ErrorMessage message={t("errors.wishlist.notFound")} />;
 
   return (
-    <div className="space-y-6 pb-[calc(8rem+env(safe-area-inset-bottom))] lg:pb-0">
+    <div
+      style={{ "--r26b-bar-h": String(actionBarHeight) + "px" } as CSSProperties}
+      className="space-y-6 pb-[calc(var(--r26b-bar-h,4.5rem)+4.5rem+env(safe-area-inset-bottom))] sm:pb-[calc(8rem+env(safe-area-inset-bottom))] lg:pb-0"
+    >
       <div className="flex items-center gap-2">
         <Link
           to="/wishlist"
@@ -200,7 +206,7 @@ export function WishlistDetailPage() {
             <WishlistCollectionChips collections={item.collections} />
           </div>
 
-          <div className="fixed inset-x-0 bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-30 flex gap-2 border-t border-border bg-surface p-2 sm:static sm:z-auto sm:flex-wrap sm:justify-end sm:border-0 sm:bg-transparent sm:p-0" role="group" aria-label={t("wishlist.detail.actions")}>
+          <div ref={actionBarRef} className="fixed inset-x-0 bottom-[calc(3.5rem+env(safe-area-inset-bottom))] z-30 flex gap-2 border-t border-border bg-surface p-2 sm:static sm:z-auto sm:flex-wrap sm:justify-end sm:border-0 sm:bg-transparent sm:p-0" role="group" aria-label={t("wishlist.detail.actions")}>
             <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
               type="button"
               onClick={() => setIsEditOpen(true)}

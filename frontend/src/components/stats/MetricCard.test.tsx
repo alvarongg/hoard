@@ -38,6 +38,17 @@ describe("MetricCard", () => {
     expect(screen.getByText("no data")).toBeInTheDocument();
   });
 
+  it("renders a missing value smaller and muted than real data", () => {
+    render(<MetricCard label="ROI" value="no data" empty />);
+    expect(screen.getByText("no data")).toHaveClass("text-base", "text-content-muted");
+    expect(screen.getByText("no data")).not.toHaveClass("text-2xl");
+  });
+
+  it("renders real data in the large figure style", () => {
+    render(<MetricCard label="Items" value="5" />);
+    expect(screen.getByText("5")).toHaveClass("text-2xl");
+  });
+
   it("has no accessibility violations", async () => {
     const { container } = render(<MetricCard label="Items" value="5" />);
     expect(await axe(container)).toHaveNoViolations();

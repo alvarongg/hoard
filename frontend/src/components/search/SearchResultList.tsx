@@ -18,6 +18,10 @@ interface SearchResultListProps {
   isLoading?: boolean;
   /** Empty state message */
   emptyMessage?: string;
+  /** Hint under the empty message; null hides it (e.g. before any search). */
+  emptyHint?: string | null;
+  /** When set, the empty state offers a "clear filters" button. */
+  onClearFilters?: () => void;
 }
 
 /**
@@ -28,6 +32,8 @@ export function SearchResultList({
   onSelect,
   isLoading = false,
   emptyMessage,
+  emptyHint,
+  onClearFilters,
 }: SearchResultListProps) {
   const { t } = useTranslation();
 
@@ -71,7 +77,18 @@ export function SearchResultList({
         className="py-12 text-center text-content-muted"
       >
         <p>{emptyMessage ?? t("search.noResults")}</p>
-        <p className="mt-2 text-sm">{t("search.noResultsHint")}</p>
+        {emptyHint !== null && (
+          <p className="mt-2 text-sm">{emptyHint ?? t("search.noResultsHint")}</p>
+        )}
+        {onClearFilters && (
+          <button
+            type="button"
+            onClick={onClearFilters}
+            className="mt-3 min-h-11 rounded-md border border-border-strong px-4 py-2 text-sm font-medium text-content hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-accent"
+          >
+            {t("search.clearFilters")}
+          </button>
+        )}
       </div>
     );
   }

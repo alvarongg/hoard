@@ -15,6 +15,8 @@ interface MetricCardProps {
   hint?: string;
   /** When set, the visible figure counts up/changes smoothly; `value` stays the accessible text. */
   numeric?: NumericMetric;
+  /** The figure is missing: shown smaller and muted so it does not read as data. */
+  empty?: boolean;
 }
 
 function MetricFigure({ value, numeric }: { value: string; numeric?: NumericMetric }) {
@@ -23,7 +25,7 @@ function MetricFigure({ value, numeric }: { value: string; numeric?: NumericMetr
 }
 
 /** MetricCard - a single labelled metric. Null-ROI callers pass explanatory text as value. */
-export function MetricCard({ label, value, hint, numeric }: MetricCardProps) {
+export function MetricCard({ label, value, hint, numeric, empty = false }: MetricCardProps) {
   return (
     <motion.div
       variants={fadeUp}
@@ -32,7 +34,13 @@ export function MetricCard({ label, value, hint, numeric }: MetricCardProps) {
       className="rounded-lg border border-border bg-surface p-4"
     >
       <p className="text-sm text-content-muted">{label}</p>
-      <p className="mt-1 text-2xl font-semibold text-content">
+      <p
+        className={
+          empty
+            ? "mt-1 text-base font-normal text-content-muted"
+            : "mt-1 text-2xl font-semibold text-content"
+        }
+      >
         <MetricFigure value={value} numeric={numeric} />
       </p>
       {hint && (

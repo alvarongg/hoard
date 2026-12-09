@@ -8,12 +8,7 @@ import { RoiSection } from "../components/stats/RoiSection";
 import { InsuranceReportPanel } from "../components/stats/InsuranceReportPanel";
 import { CollectionStatsTable } from "../components/stats/CollectionStatsTable";
 import { CategoryStatsTable } from "../components/stats/CategoryStatsTable";
-import {
-  InvestmentVsValueChart,
-  CategoryDistributionChart,
-  ValuationOverTimeChart,
-  AcquisitionTimelineChart,
-} from "../components/charts/StatsCharts";
+import { StatsChartsGrid } from "../components/charts/StatsChartsGrid";
 import { formatPercent } from "../lib/formatPercent";
 import { decimalMetric, formatInteger, percentMetric, withSuffix } from "../lib/metricFormat";
 import {
@@ -61,6 +56,7 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalValue")}
+              empty={amountOrDash(dashboard.data.currentValue) === "—"}
               hint={
                 amountOrDash(dashboard.data.currentValue) === "—"
                   ? t("r24c.valueDefinitionMissing")
@@ -75,6 +71,7 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.totalInvested")}
+              empty={amountOrDash(dashboard.data.totalInvested) === "—"}
               value={amountOrDash(dashboard.data.totalInvested, dashboard.data.currency)}
               numeric={
                 amountOrDash(dashboard.data.totalInvested) === "—"
@@ -84,6 +81,7 @@ export function StatsPage() {
             />
             <MetricCard
               label={t("stats.roi")}
+              empty={dashboard.data.roiPercentage === null}
               numeric={
                 dashboard.data.roiPercentage === null
                   ? undefined
@@ -145,12 +143,7 @@ export function StatsPage() {
           <h2 className="mb-2 text-lg font-semibold text-content">
             {t("stats.timeline")}
           </h2>
-          <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
-            <InvestmentVsValueChart />
-            <CategoryDistributionChart />
-            <ValuationOverTimeChart />
-            <AcquisitionTimelineChart />
-          </div>
+          <StatsChartsGrid />
         </section>
       )}
       <RoiSection />

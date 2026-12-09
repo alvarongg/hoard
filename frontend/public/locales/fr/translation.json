@@ -2909,6 +2909,16 @@
       "wishlistShort": "Souhaits"
     }
   },
+  "r26b": {
+    "search": {
+      "start": "Commencez par saisir un terme de recherche"
+    },
+    "stats": {
+      "noValueData": "aucune donnée",
+      "chartsEmpty": "Pas encore de données pour les graphiques. Ils apparaîtront lorsque vos objets auront un prix d’achat ou une valeur.",
+      "chartsEmptySome": "Pas encore de données pour : {{charts}}."
+    }
+  },
   "r26c": {
     "changePasswordButton": "Changer le mot de passe"
   },
