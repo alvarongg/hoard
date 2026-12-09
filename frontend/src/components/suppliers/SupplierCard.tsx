@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import type { Supplier } from "../../types/supplier";
 import { Badge } from "../ui/Badge";
+import { formatCountryName } from "../../lib/format";
 import { FavoriteToggle } from "./FavoriteToggle";
 
 interface SupplierCardProps {
@@ -42,14 +43,14 @@ export function SupplierCard({
     ? t(SUPPLIER_TYPE_LABELS[supplier.type] ?? supplier.type)
     : null;
 
-  const location = [supplier.city, supplier.country]
+  const location = [supplier.city, supplier.country ? formatCountryName(supplier.country) : null]
     .filter(Boolean)
     .join(", ");
 
   return (
     <article
       aria-labelledby={headingId}
-      className="rounded-lg border border-border bg-surface p-4 shadow-sm"
+      className="flex h-full flex-col rounded-lg border border-border bg-surface p-4 shadow-sm"
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex-1">
@@ -103,7 +104,7 @@ export function SupplierCard({
         </a>
       )}
 
-      <div className="mt-4 flex gap-2">
+      <div className="mt-auto flex gap-2 pt-4">
         <button disabled={!canWrite} title={canWrite ? undefined : t("readOnly.actionDisabled")}
           onClick={() => onEdit(supplier.id)}
           aria-label={t("suppliers.edit")}

@@ -2911,5 +2911,13 @@
   },
   "r26c": {
     "changePasswordButton": "Alterar senha"
+  },
+  "r26a": {
+    "variants": {
+      "code": "Código (EAN/SKU)",
+      "link": "Link",
+      "open": "Abrir",
+      "openNamed": "Abrir {{name}}"
+    }
   }
 }

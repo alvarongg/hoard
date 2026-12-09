@@ -95,9 +95,9 @@ describe("SupplierFilters", () => {
     const countrySelect = screen.getByLabelText("By country");
 
     expect(countrySelect).toHaveDisplayValue("All");
-    expect(screen.getByRole("option", { name: "US" })).toBeInTheDocument();
-    expect(screen.getByRole("option", { name: "ES" })).toBeInTheDocument();
-    expect(screen.getByRole("option", { name: "MX" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "United States" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "Spain" })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: "Mexico" })).toBeInTheDocument();
   });
 
   it("shows checkbox as checked when favoritesOnly is true", () => {

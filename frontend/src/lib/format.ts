@@ -90,3 +90,14 @@ export function pnlOrDash(pnl: string | null | undefined, roi: string | null | u
   const isZero = !Number.isFinite(Number(pnl)) || Number(pnl) === 0;
   return isZero && (roi === null || roi === undefined) ? EMPTY_VALUE : String(pnl);
 }
+
+/** Country name in the UI language from an ISO 3166-1 alpha-2 code; the code itself if unknown. */
+export function formatCountryName(code: string | null | undefined, language?: string): string {
+  if (!code) return EMPTY_VALUE;
+  try {
+    const names = new Intl.DisplayNames([resolveLocale(language)], { type: "region" });
+    return names.of(code.toUpperCase()) ?? code;
+  } catch {
+    return code;
+  }
+}

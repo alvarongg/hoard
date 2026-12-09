@@ -9,8 +9,7 @@ import { Breadcrumb } from "../components/catalog/Breadcrumb";
 import { UnassignedImages } from "../components/catalog/UnassignedImages";
 import { PhotoEditor } from "../components/catalog/PhotoEditor";
 import { PhotoGallery } from "../components/catalog/PhotoGallery";
-import { RegionalVariantsSection } from "../components/catalog/RegionalVariantsSection";
-import { VariantsSection } from "../components/catalog/VariantsSection";
+import { VariantsOverview } from "../components/catalog/VariantsOverview";
 import { PriceHistorySection } from "../components/priceHistory/PriceHistorySection";
 import { useCollections } from "../hooks/useCollections";
 import { useOwnership } from "../hooks/useCollectorWorkflow";
@@ -103,14 +102,14 @@ export function CatalogItemDetailPage() {
           ]}
         />
       </div>
-      <div className="grid items-start gap-6 md:grid-cols-[minmax(12rem,20rem)_minmax(0,1fr)]">
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(14rem,18rem)_minmax(0,1fr)]">
         <PhotoGallery
           images={item.images ?? []}
           coverUrl={item.coverImageUrl}
           coverLocalUrl={item.coverLocalUrl}
           title={item.title}
         />
-        <div className="min-w-0">
+        <div className="flex min-w-0 flex-col gap-3">
         <h1 className="text-2xl font-bold">{item.title}</h1>
         {item.subtitle && <p className="text-content-muted">{item.subtitle}</p>}
         <div className="mt-1 flex flex-wrap gap-2 text-sm">
@@ -143,44 +142,45 @@ export function CatalogItemDetailPage() {
             </a>
           </p>
         )}
+
+        {ownership?.owned ? (
+          <Card>
+            <p className="font-medium text-success-fg">
+              {t("collector.ownership.owned", { count: ownership.count })}
+            </p>
+            <ul className="mt-1 list-disc pl-5 text-sm">
+              {ownership.entries.map((e) => (
+                <li key={e.collectionItemId}>
+                  {e.collectionName} — {t(`items.${e.condition}`)}
+                </li>
+              ))}
+            </ul>
+          </Card>
+        ) : (
+          <p className="text-sm text-content-muted">
+            {t("collector.ownership.notOwned")}
+          </p>
+        )}
+
+        <div className="flex flex-wrap gap-2">
+          <Button requiresWrite onClick={() => setShowAdd(true)}>
+            {t("collector.actions.addToCollection")}
+          </Button>
+          <Button requiresWrite variant="secondary" onClick={() => setShowWishlist(true)}>
+            {t("collector.actions.addToWishlist")}
+          </Button>
+          {isAdmin && (
+            <Button requiresWrite variant="secondary" onClick={() => setShowEdit(true)}>
+              {t("catalogItemEdit.edit")}
+            </Button>
+          )}
+        </div>
+
+        <GlobalPriceCard catalogItemId={item.id} />
+
+        <VariantsOverview itemId={item.id} catalogId={item.catalogId} />
         </div>
       </div>
-
-      {ownership?.owned ? (
-        <Card>
-          <p className="font-medium text-success-fg">
-            {t("collector.ownership.owned", { count: ownership.count })}
-          </p>
-          <ul className="mt-1 list-disc pl-5 text-sm">
-            {ownership.entries.map((e) => (
-              <li key={e.collectionItemId}>
-                {e.collectionName} — {t(`items.${e.condition}`)}
-              </li>
-            ))}
-          </ul>
-        </Card>
-      ) : (
-        <p className="text-sm text-content-muted">
-          {t("collector.ownership.notOwned")}
-        </p>
-      )}
-
-      <div className="flex flex-wrap gap-2">
-        <Button requiresWrite onClick={() => setShowAdd(true)}>
-          {t("collector.actions.addToCollection")}
-        </Button>
-        <Button requiresWrite variant="secondary" onClick={() => setShowWishlist(true)}>
-          {t("collector.actions.addToWishlist")}
-        </Button>
-        {isAdmin && (
-          <Button requiresWrite variant="secondary" onClick={() => setShowEdit(true)}>
-            {t("catalogItemEdit.edit")}
-          </Button>
-        )}
-      </div>
-
-
-      <GlobalPriceCard catalogItemId={item.id} />
 
       <UnassignedImages itemId={item.id} images={item.images ?? []} canEdit={isAdmin} />
 
@@ -188,9 +188,6 @@ export function CatalogItemDetailPage() {
 
       <ItemSources item={item} />
 
-      <RegionalVariantsSection itemId={item.id} catalogId={item.catalogId} />
-
-      <VariantsSection itemId={item.id} />
 
       {isAdmin && (
         <CatalogItemPartsEditor itemId={item.id} catalogId={item.catalogId} />
