@@ -22,3 +22,26 @@ export function entryLink(entry: MaintenanceEntry): string {
     ? `/collections/${entry.collectionId}/items/${entry.collectionItemId}`
     : "/maintenance";
 }
+
+/** Day an entry is drawn on: a done task sits on the day it was done, not on its planned date. */
+export function entryDate(entry: MaintenanceEntry): string {
+  return entry.isDone && entry.doneDate ? entry.doneDate : entry.dueDate;
+}
+
+/** Groups entries by the day they are drawn on. */
+export function groupEntriesByDate(entries: MaintenanceEntry[]): Map<string, MaintenanceEntry[]> {
+  const byDate = new Map<string, MaintenanceEntry[]>();
+  for (const entry of entries) {
+    const date = entryDate(entry);
+    byDate.set(date, [...(byDate.get(date) ?? []), entry]);
+  }
+  return byDate;
+}
+
+/** Text prefix (icon + word, never colour alone): done, overdue, or next occurrence of a recurring task. */
+export function entryPrefix(entry: MaintenanceEntry, t: (key: string) => string): string {
+  if (entry.isDone) return `✓ ${t("maintenance.entryDone")}: `;
+  if (entry.isOverdue) return `${t("maintenance.overdue")}: `;
+  if (entry.intervalDays) return `↻ ${t("maintenance.entryNext")}: `;
+  return "";
+}

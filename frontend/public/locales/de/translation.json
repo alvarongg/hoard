@@ -2317,7 +2317,8 @@
     "today": "Heute",
     "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat.",
     "agendaTodayEmpty": "Heute ist nichts geplant.",
-    "entryDone": "Erledigt"
+    "entryDone": "Erledigt",
+    "entryNext": "Nächste"
   },
   "tags": {
     "title": "Tags",

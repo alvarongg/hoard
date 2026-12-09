@@ -2317,7 +2317,8 @@
     "today": "Hoy",
     "agendaEmpty": "No hay tareas ni vencimientos este mes.",
     "agendaTodayEmpty": "Nada programado para hoy.",
-    "entryDone": "Hecho"
+    "entryDone": "Hecho",
+    "entryNext": "Próxima"
   },
   "tags": {
     "title": "Etiquetas",

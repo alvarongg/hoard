@@ -2317,7 +2317,8 @@
     "today": "Aujourd'hui",
     "agendaEmpty": "Aucune tâche ni échéance ce mois-ci.",
     "agendaTodayEmpty": "Rien de prévu aujourd'hui.",
-    "entryDone": "Terminé"
+    "entryDone": "Terminé",
+    "entryNext": "Prochaine"
   },
   "tags": {
     "title": "Étiquettes",

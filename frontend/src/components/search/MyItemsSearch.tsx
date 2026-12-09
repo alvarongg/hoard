@@ -255,7 +255,7 @@ export function MyItemsSearch({ collectionId, renderExtra }: Props) {
             </fieldset>
           ))}
 
-        <fieldset className="grid min-w-0 grid-cols-2 gap-2 text-sm">
+        <fieldset className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(11rem,100%),1fr))] gap-2 text-sm">
           <legend className="mb-1 font-medium">{t("mySearch.ranges")}</legend>
           {RANGE_KEYS.map((k) => (
             <label key={k} className="flex min-w-0 flex-col gap-0.5 text-xs">

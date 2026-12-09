@@ -99,6 +99,15 @@ describe("MyItemsSearch", () => {
     expect(select.parentElement?.className).toContain("flex-wrap");
   });
 
+  it("lays the range inputs out in an auto-fit grid so a date never overflows the panel", async () => {
+    renderSearch();
+    await screen.findByText("Tetris");
+    const to = screen.getByLabelText("mySearch.acquiredTo");
+    const grid = to.closest("fieldset");
+    expect(grid?.className).toContain("grid-cols-[repeat(auto-fit,minmax(min(11rem,100%),1fr))]");
+    expect(to.className).toContain("min-w-0");
+  });
+
   it("shows value, paid and change of each hit", async () => {
     renderSearch();
     await screen.findByText("Tetris");
