@@ -257,4 +257,7 @@ class SearchService:
             subtitle=item.subtitle,
             catalog_id=item.catalog_id,
             cover_image_url=item.cover_image_url,
+            platform=(item.custom_fields or {}).get("platform") if isinstance(item.custom_fields, dict) else None,
+            region=item.region,
+            release_year=item.release_year,
         )
