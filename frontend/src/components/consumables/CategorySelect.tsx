@@ -4,7 +4,6 @@ import {
   CATEGORY_GROUP_ORDER,
   CATEGORY_META,
   categoryGroup,
-  categoryIcon,
 } from "../../lib/consumableCategories";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
@@ -33,7 +32,7 @@ export function CategorySelect({ value, categories, onChange }: CategorySelectPr
   );
   const options = ordered.map((category) => ({
     value: category,
-    label: `${categoryIcon(category)} ${t(`consumables.categories.${category}`, { defaultValue: category })}`,
+    label: `${t(`consumables.categories.${category}`, { defaultValue: category })}`,
     group: t(`consumables.categoryGroups.${categoryGroup(category)}`),
   }));
   options.push({

@@ -60,7 +60,7 @@ export function ConsumableCard({ consumable, onMove, onHistory, onEdit, onDelete
           {consumable.locationPath ?? t("consumables.noLocation")}
         </dd>
       </dl>
-      <p className="line-clamp-2 min-h-[2.5rem] text-sm text-content-muted">{consumable.notes}</p>
+      {consumable.notes && <p className="line-clamp-2 text-sm text-content-muted">{consumable.notes}</p>}
       <div className="mt-auto flex flex-wrap gap-2">
         <Button variant="primary" requiresWrite onClick={() => onMove(consumable)} aria-label={t("consumables.moveFor", { name: consumable.name })}>
           {t("consumables.move")}

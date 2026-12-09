@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatDate, formatDateTime, formatNumber, parseApiDate } from "./format";
+import { formatCountryName, formatDate, formatDateTime, formatNumber, parseApiDate } from "./format";
 
 describe("format helpers", () => {
   it("formats date-only strings as dd/mm/yyyy in Spanish", () => {
@@ -44,5 +44,17 @@ describe("pnlOrDash", () => {
     expect(pnlOrDash("0.00", null)).toBe("—");
     expect(pnlOrDash("0.00", "0.0")).toBe("0.00");
     expect(pnlOrDash("12.50", null)).toBe("12.50");
+  });
+});
+
+describe("formatCountryName", () => {
+  it("names the country in the requested language", () => {
+    expect(formatCountryName("AR", "es")).toBe("Argentina");
+    expect(formatCountryName("DE", "es")).toBe("Alemania");
+    expect(formatCountryName("DE", "en")).toBe("Germany");
+  });
+  it("falls back to the code or a dash", () => {
+    expect(formatCountryName("zz-invalid-code", "en")).toBe("zz-invalid-code");
+    expect(formatCountryName(null, "en")).toBe("—");
   });
 });

@@ -68,8 +68,7 @@ export function OfficialCatalogList() {
             <div>
               <p className="font-medium text-content">{c.name}</p>
               <p className="text-sm text-content-muted">
-                {c.system} · v{c.version} ·
-                {t("catalogLibrary.items", { count: c.itemCount ?? 0 })}
+                {[c.system, `v${c.version}`, t("catalogLibrary.items", { count: c.itemCount ?? 0 })].join(" · ")}
               </p>
             </div>
             <button

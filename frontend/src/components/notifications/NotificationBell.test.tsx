@@ -63,6 +63,15 @@ describe("NotificationBell", () => {
     expect(screen.getByRole("button", { name: /notifications\.bell.*"count":2/ })).toBeInTheDocument();
   });
 
+  it("exposes a named popup button of type button with a hidden emoji", () => {
+    renderBell();
+    const button = screen.getByRole("button", { name: /notifications\.bell/ });
+    expect(button).toHaveAttribute("type", "button");
+    expect(button).toHaveAttribute("aria-haspopup", "true");
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    expect(button.querySelector('[aria-hidden="true"]')).toHaveTextContent("🔔");
+  });
+
   it("opens the list and links reminders to the item or the planner page", async () => {
     renderBell();
     await userEvent.click(screen.getByRole("button", { name: /notifications\.bell/ }));

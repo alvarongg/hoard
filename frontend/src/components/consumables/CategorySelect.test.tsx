@@ -50,7 +50,7 @@ describe("CategorySelect", () => {
 
   it("shows a translated label with its icon, never the raw key as the only text", () => {
     render(<Harness />);
-    expect(screen.getByRole("option", { name: /🔋/ })).toBeInTheDocument();
+    expect(screen.getByRole("option", { name: /batteries/i })).toBeInTheDocument();
   });
 
   it("selects a built-in category", async () => {

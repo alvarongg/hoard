@@ -2209,7 +2209,6 @@
   },
   "notifications": {
     "title": "Avisos",
-    "bell": "Avisos: {{count, number}}",
     "empty": "Nada requiere tu atención.",
     "kind": {
       "loan_overdue": "{{title}} lleva {{days}} días vencido (prestado a {{detail}})",
@@ -2222,7 +2221,10 @@
       "consumable_out": "{{title}}: sin stock ({{detail}})",
       "consumable_expiring": "{{title}}: vence pronto ({{detail}})",
       "consumable_expired": "{{title}}: vencido ({{detail}})"
-    }
+    },
+    "bell_one": "Avisos, {{count}} sin leer",
+    "bell_other": "Avisos, {{count}} sin leer",
+    "bell_many": "Avisos, {{count}} sin leer"
   },
   "loans": {
     "title": "Préstamos",
@@ -2915,6 +2917,17 @@
       "noValueData": "sin dato",
       "chartsEmpty": "Todavía no hay datos para los gráficos. Aparecerán cuando tus ítems tengan precio de compra o valor.",
       "chartsEmptySome": "Sin datos todavía para: {{charts}}."
+    }
+  },
+  "r26c": {
+    "changePasswordButton": "Cambiar contraseña"
+  },
+  "r26a": {
+    "variants": {
+      "code": "Código (EAN/SKU)",
+      "link": "Enlace",
+      "open": "Abrir",
+      "openNamed": "Abrir {{name}}"
     }
   }
 }
