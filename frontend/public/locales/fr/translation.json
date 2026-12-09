@@ -2906,5 +2906,13 @@
     "navigation": {
       "wishlistShort": "Souhaits"
     }
+  },
+  "r26a": {
+    "variants": {
+      "code": "Code (EAN/SKU)",
+      "link": "Lien",
+      "open": "Ouvrir",
+      "openNamed": "Ouvrir {{name}}"
+    }
   }
 }
