@@ -89,4 +89,21 @@ describe("VariantsOverview", () => {
     await screen.findByRole("table");
     expect(await axe(container)).toHaveNoViolations();
   });
+
+  it("omits fully empty columns instead of filling them with dashes", async () => {
+    setup([reg("a", "PAL"), reg("b", "JP"), reg("c", "NA")], []);
+    const table = await screen.findByRole("table");
+    const headers = within(table).getAllByRole("columnheader").map((h) => h.textContent);
+    expect(headers).not.toContain("catalogUx.regional.fields.language");
+    expect(headers).not.toContain("catalogUx.regional.fields.releaseDate");
+    expect(headers).not.toContain("r26a.variants.code");
+    expect(within(table).queryByText("—")).toBeNull();
+  });
+
+  it("keeps a column with data and dashes only in isolated cells", async () => {
+    setup([reg("a", "PAL"), reg("b", "JP", { barcode: "4974365" })], []);
+    const table = await screen.findByRole("table");
+    expect(within(table).getByText("r26a.variants.code")).toBeInTheDocument();
+    expect(within(table).getAllByText("—")).toHaveLength(1);
+  });
 });

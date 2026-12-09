@@ -90,18 +90,18 @@ export function SupplierFilters({
         />
       </div>
 
-      <div className="flex items-center gap-2 pb-1">
+      <div className="flex items-center pb-1">
+        <label
+          htmlFor="favorites-only"
+          className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm font-medium text-content"
+        >
         <input
           type="checkbox"
           id="favorites-only"
           checked={favoritesOnly}
           onChange={(e) => onFavoritesChange(e.target.checked)}
-          className="h-4 w-4 rounded border-border-strong text-accent-fg focus:ring-2 focus:ring-accent"
+          className="h-5 w-5 shrink-0 rounded border-border-strong text-accent-fg focus:ring-2 focus:ring-accent"
         />
-        <label
-          htmlFor="favorites-only"
-          className="text-sm font-medium text-content"
-        >
           {t("suppliers.filters.favorites")}
         </label>
       </div>

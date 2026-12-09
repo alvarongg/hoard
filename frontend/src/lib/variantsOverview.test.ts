@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { groupVariants, mergeVariants } from "./variantsOverview";
+import { groupVariants, mergeVariants, visibleColumns } from "./variantsOverview";
 import type { CatalogSearchCard, RegionalVariant } from "../types/catalogSearch";
 
 const reg = (id: string, over: Partial<RegionalVariant> = {}): RegionalVariant => ({
@@ -48,5 +48,26 @@ describe("variantsOverview", () => {
   it("prefers the current item as representative", () => {
     const groups = groupVariants(mergeVariants([reg("a"), reg("b")], [], "b"));
     expect(groups[0]?.representative.id).toBe("b");
+  });
+});
+
+describe("visibleColumns", () => {
+  // Anonymised shape of the real Dino Crisis item: only region is filled in production.
+  const dino = ["PAL", "NA", "JP", "PAL"].map((region, i) => reg(`d${i}`, { region }));
+
+  it("hides language, year and code when no variant has them", () => {
+    const cols = visibleColumns(groupVariants(mergeVariants(dino, [], "d0")));
+    expect(cols).toEqual({ language: false, year: false, code: false });
+  });
+
+  it("shows only the columns that have data in some row", () => {
+    const rows = [...dino, reg("x", { region: "JP", barcode: "4974365", releaseDate: "2000-07-20" })];
+    const cols = visibleColumns(groupVariants(mergeVariants(rows, [], "d0")));
+    expect(cols).toEqual({ language: false, year: true, code: true });
+  });
+
+  it("treats country alone as language-column data", () => {
+    const cols = visibleColumns(groupVariants(mergeVariants([reg("a"), reg("b", { country: "ES" })], [], "a")));
+    expect(cols.language).toBe(true);
   });
 });

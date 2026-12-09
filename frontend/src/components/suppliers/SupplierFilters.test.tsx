@@ -46,6 +46,12 @@ describe("SupplierFilters", () => {
     expect(screen.getByLabelText("By country")).toBeInTheDocument();
   });
 
+  it("makes the whole favorites label a 44px hit area", () => {
+    render(<SupplierFilters {...defaultProps} />);
+    const label = screen.getByLabelText("Favorites only").closest("label");
+    expect(label).toHaveClass("min-h-11");
+  });
+
   it("renders favorites checkbox", () => {
     render(<SupplierFilters {...defaultProps} />);
     expect(screen.getByLabelText("Favorites only")).toBeInTheDocument();

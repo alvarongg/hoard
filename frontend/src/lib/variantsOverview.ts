@@ -96,3 +96,19 @@ export function groupVariants(entries: VariantEntry[]): VariantGroup[] {
     return { ...g, label: [base(g), ...hints.filter((h) => h !== null && h !== "")].join(" · ") };
   });
 }
+
+export interface VisibleColumns {
+  language: boolean;
+  year: boolean;
+  code: boolean;
+}
+
+/** Optional table columns that have data in at least one row (empty ones are hidden). */
+export function visibleColumns(groups: VariantGroup[]): VisibleColumns {
+  const reps = groups.map((g) => g.representative);
+  return {
+    language: reps.some((r) => Boolean(r.language || r.country)),
+    year: reps.some((r) => r.year !== null),
+    code: reps.some((r) => Boolean(r.code)),
+  };
+}
