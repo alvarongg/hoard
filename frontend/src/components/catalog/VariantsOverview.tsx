@@ -1,7 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useRegionalVariants, useVariants } from "../../hooks/useCatalogSearch";
-import { groupVariants, mergeVariants } from "../../lib/variantsOverview";
+import { groupVariants, mergeVariants, visibleColumns } from "../../lib/variantsOverview";
 import type { VariantEntry, VariantGroup } from "../../lib/variantsOverview";
 import { PHOTO_GRID } from "../../lib/layout";
 import { Badge } from "../ui/Badge";
@@ -44,6 +44,7 @@ function VariantChips({ groups, catalogId, from }: { groups: VariantGroup[]; cat
 
 function VariantsTable({ groups, catalogId, from }: { groups: VariantGroup[]; catalogId: string; from?: string }) {
   const { t } = useTranslation();
+  const show = visibleColumns(groups);
   return (
     <div className="mt-3 overflow-x-auto">
       <table className="w-full text-left text-sm">
@@ -52,9 +53,9 @@ function VariantsTable({ groups, catalogId, from }: { groups: VariantGroup[]; ca
           <tr>
             <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.coverImageUrl")}</th>
             <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.region")}</th>
-            <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.language")}</th>
-            <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.releaseDate")}</th>
-            <th scope="col" className="py-1 pr-3">{t("r26a.variants.code")}</th>
+            {show.language && <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.language")}</th>}
+            {show.year && <th scope="col" className="py-1 pr-3">{t("catalogUx.regional.fields.releaseDate")}</th>}
+            {show.code && <th scope="col" className="py-1 pr-3">{t("r26a.variants.code")}</th>}
             <th scope="col" className="py-1">{t("r26a.variants.link")}</th>
           </tr>
         </thead>
@@ -72,9 +73,11 @@ function VariantsTable({ groups, catalogId, from }: { groups: VariantGroup[]; ca
                   {g.count > 1 && <span className="ml-1 text-content-muted">×{g.count}</span>}
                   {g.hasCurrent && <> <Badge label={t("catalogUx.regional.current")} tone="success" /></>}
                 </th>
-                <td className="py-1 pr-3">{[r.language, r.country].filter(Boolean).join(" · ") || "—"}</td>
-                <td className="py-1 pr-3">{r.year ?? "—"}</td>
-                <td className="py-1 pr-3">{r.code ?? "—"}</td>
+                {show.language && (
+                  <td className="py-1 pr-3">{[r.language, r.country].filter(Boolean).join(" · ") || "—"}</td>
+                )}
+                {show.year && <td className="py-1 pr-3">{r.year ?? "—"}</td>}
+                {show.code && <td className="py-1 pr-3">{r.code || "—"}</td>}
                 <td className="py-1">
                   {g.hasCurrent ? (
                     <span className="text-content-muted">{t("catalogUx.regional.current")}</span>
