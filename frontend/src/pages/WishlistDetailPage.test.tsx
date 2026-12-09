@@ -96,6 +96,16 @@ describe("WishlistDetailPage", () => {
     expect(screen.queryByRole("button", { name: "wishlist.acquire.button" })).not.toBeInTheDocument();
   });
 
+  it("pads the page by the measured height of the fixed action bar", async () => {
+    vi.spyOn(HTMLElement.prototype, "getBoundingClientRect").mockReturnValue({ height: 72 } as DOMRect);
+    mockApi(base);
+    renderPage();
+    const bar = await screen.findByRole("group", { name: "wishlist.detail.actions" });
+    const page = bar.closest("[style]") as HTMLElement | null;
+    expect(page?.style.getPropertyValue("--r26b-bar-h")).toBe("72px");
+    vi.mocked(HTMLElement.prototype.getBoundingClientRect).mockRestore();
+  });
+
   it("opens the edit form prefilled with the search and saves with PUT", async () => {
     const calls = mockApi(base);
     renderPage();

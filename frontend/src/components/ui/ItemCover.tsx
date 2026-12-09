@@ -6,6 +6,8 @@ const SIZES = {
   sm: "h-16 w-12",
   md: "h-28 w-20",
   lg: "h-56 w-40",
+  /** Uniform square frame: landscape and portrait covers waste the same space. */
+  square: "h-24 w-24",
   fluid: "aspect-[3/4] w-full",
 } as const;
 
@@ -26,6 +28,8 @@ interface ItemCoverProps {
   title: string;
   size?: keyof typeof SIZES;
   className?: string;
+  /** Fill the letterbox with a blurred copy of the cover (decorative, hidden from AT). */
+  blurredFill?: boolean;
 }
 
 /** Cover/photo of a catalog item with a neutral placeholder when missing or broken. */
@@ -36,6 +40,7 @@ export function ItemCover({
   size = "md",
   className,
   kind,
+  blurredFill = false,
 }: ItemCoverProps) {
   const PlaceholderIcon = (kind && KIND_ICONS[kind]) || ImageOff;
   const sources = [src, fallbackSrc].filter(
@@ -72,6 +77,16 @@ export function ItemCover({
         >
           <PlaceholderIcon size={iconSize} aria-hidden="true" />
         </span>
+      )}
+      {blurredFill && loadedSrc === current && (
+        <img
+          src={current}
+          alt=""
+          aria-hidden="true"
+          data-testid="item-cover-fill"
+          referrerPolicy="no-referrer"
+          className="absolute inset-0 h-full w-full scale-110 object-cover opacity-40 blur-md"
+        />
       )}
       <img
         key={current}

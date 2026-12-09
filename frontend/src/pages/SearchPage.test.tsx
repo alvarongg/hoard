@@ -4,7 +4,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { http, HttpResponse } from "msw";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, useLocation } from "react-router-dom";
 import { SearchPage } from "./SearchPage";
 import { server } from "../test/mocks/server";
 
@@ -22,6 +22,9 @@ vi.mock("react-i18next", () => ({
         "search.noResults": "No results found",
         "search.noResultsHint": "Try adjusting your filters",
         "search.enterQuery": "Enter a query to search",
+        "r26b.search.start": "Start typing to search",
+        "search.clearFilters": "Clear all filters",
+        "ui.filtersToggle": `Filters (${opts?.count ?? 0})`,
         "search.searching": "Searching...",
         "search.pagination": "Search results pagination",
         "search.resultsLabel": "Search results",
@@ -51,13 +54,20 @@ vi.mock("react-i18next", () => ({
 /** Base URL used by the MSW handlers (matches services/api base). */
 const API_URL = "http://localhost:8000/api";
 
-function renderWithProviders(ui: React.ReactElement) {
+function UrlProbe() {
+  return <p data-testid="url">{useLocation().search}</p>;
+}
+
+function renderWithProviders(ui: React.ReactElement, url = "/search") {
   const queryClient = new QueryClient({
     defaultOptions: { queries: { retry: false } },
   });
   return render(
     <QueryClientProvider client={queryClient}>
-      <MemoryRouter>{ui}</MemoryRouter>
+      <MemoryRouter initialEntries={[url]}>
+        {ui}
+        <UrlProbe />
+      </MemoryRouter>
     </QueryClientProvider>,
   );
 }
@@ -103,11 +113,65 @@ describe("SearchPage", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders an empty-state prompt before any query is entered", () => {
+  it("shows only the start prompt before any query is entered", () => {
     renderWithProviders(<SearchPage />);
-    expect(
-      screen.getByText("Enter a query to search"),
-    ).toBeInTheDocument();
+    expect(screen.getByText("Start typing to search")).toBeInTheDocument();
+    expect(screen.queryByText("Try adjusting your filters")).not.toBeInTheDocument();
+    expect(screen.queryByText("No results found")).not.toBeInTheDocument();
+  });
+
+  it("shows no-results with a hint and a clear-filters action for a query without matches", async () => {
+    server.use(
+      http.get(`${API_URL}/search/catalog-items`, () =>
+        HttpResponse.json({ items: [], total: 0, search_mode: "full_text" }),
+      ),
+    );
+    const user = userEvent.setup();
+    renderWithProviders(<SearchPage />, "/search?q=nothing&brand=Acme");
+    expect((await screen.findAllByText("No results found")).length).toBeGreaterThan(0);
+    expect(screen.getByText("Try adjusting your filters")).toBeInTheDocument();
+    expect(screen.queryByText("Start typing to search")).not.toBeInTheDocument();
+    const clear = screen.getAllByRole("button", { name: "Clear all filters" });
+    const emptyStateClear = clear[clear.length - 1];
+    if (!emptyStateClear) throw new Error("missing clear button");
+    await user.click(emptyStateClear);
+    // Filters are cleared but the search term is kept.
+    await waitFor(() => expect(screen.getByTestId("url")).toHaveTextContent(/^\?q=nothing$/));
+  });
+
+  it("reads ?q= and filters from the URL on mount and runs the search", async () => {
+    let seen = "";
+    server.use(
+      http.get(`${API_URL}/search/catalog-items`, ({ request }) => {
+        seen = new URL(request.url).search;
+        return HttpResponse.json({
+          items: [{ id: "z", title: "Zelda from URL", subtitle: null, catalog_id: "c" }],
+          total: 1,
+          search_mode: "full_text",
+        });
+      }),
+    );
+    renderWithProviders(<SearchPage />, "/search?q=zelda&brand=Nintendo");
+    expect(screen.getByRole("searchbox")).toHaveValue("zelda");
+    expect(await screen.findByText("Zelda from URL")).toBeInTheDocument();
+    expect(seen).toContain("zelda");
+    expect(seen).toContain("Nintendo");
+  });
+
+  it("keeps the URL in sync with the query", async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<SearchPage />);
+    await user.type(screen.getByRole("searchbox"), "mario");
+    await waitFor(() => expect(screen.getByTestId("url")).toHaveTextContent("?q=mario"));
+  });
+
+  it("collapses the filters behind a Filters (N) toggle on small screens", async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<SearchPage />, "/search?brand=Nintendo");
+    const toggle = screen.getByRole("button", { name: "Filters (1)" });
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    await user.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
   });
 
   it("exposes the results region with an accessible name", () => {

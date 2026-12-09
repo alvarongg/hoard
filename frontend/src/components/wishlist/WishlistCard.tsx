@@ -56,7 +56,8 @@ export function WishlistCard({ item, onEdit, onDelete, onView, onAddOwnedCopy, b
           src={item.catalogCoverImageUrl}
           fallbackSrc={item.catalogCoverFallbackUrl}
           title={item.catalogTitle ?? ""}
-          size="md"
+          size="square"
+          blurredFill
         />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">

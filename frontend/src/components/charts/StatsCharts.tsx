@@ -36,7 +36,10 @@ export function InvestmentVsValueChart() {
               value: Number(valuation.data.totalInvested),
             },
             {
-              label: t("stats.totalValue"),
+              // No market value yet: say so on the axis instead of an unexplained empty slot.
+              label: Number(valuation.data.currentValue)
+                ? t("stats.totalValue")
+                : `${t("stats.totalValue")} (${t("r26b.stats.noValueData")})`,
               value: Number(valuation.data.currentValue),
             },
           ],

@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router-dom";
 import {
   ITEM_TABS,
+  centeredScrollLeft,
   ITEM_TAB_LABEL_KEYS,
   ITEM_TAB_PARAM,
   parseItemTab,
@@ -39,9 +40,10 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const active = listRef.current?.querySelector<HTMLElement>('[data-state="active"]');
-    if (typeof active?.scrollIntoView !== "function") return;
-    active.scrollIntoView({ block: "nearest", inline: "center", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    const list = listRef.current;
+    const active = list?.querySelector<HTMLElement>('[data-state="active"]');
+    if (!list || !active || typeof list.scrollTo !== "function") return;
+    list.scrollTo({ left: centeredScrollLeft(list, active), behavior: prefersReducedMotion() ? "auto" : "smooth" });
   }, [current]);
 
   const select = (value: string) => {
@@ -52,7 +54,7 @@ export function ItemTabs({ counts = {}, panels }: ItemTabsProps) {
 
   return (
     <Tabs value={current} onValueChange={select} className="mt-4">
-      <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={`flex-nowrap overflow-x-auto ${MOBILE_FADE}`}>
+      <TabsList ref={listRef} aria-label={t("itemTabs.label")} className={`relative flex-nowrap overflow-x-auto overscroll-x-contain scroll-px-6 [scrollbar-width:none] ${MOBILE_FADE}`}>
         {ITEM_TABS.map((id) => (
           <TabsTrigger key={id} value={id} className="shrink-0 whitespace-nowrap max-sm:min-h-11">
             {t(ITEM_TAB_LABEL_KEYS[id])}

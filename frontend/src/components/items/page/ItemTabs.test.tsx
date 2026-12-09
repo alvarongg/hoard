@@ -4,6 +4,7 @@ import { axe } from "jest-axe";
 import { MemoryRouter, useLocation } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
 import { ItemTabs } from "./ItemTabs";
+import { centeredScrollLeft } from "../../../lib/itemTabs";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
@@ -40,11 +41,19 @@ describe("ItemTabs", () => {
     expect(screen.getByText("general body")).toBeInTheDocument();
   });
 
-  it("scrolls the active tab into view so it is never cut off on phones", () => {
+  it("scrolls the tab strip (not the page) so the active tab is centred on phones", () => {
     const spy = vi.fn();
-    Element.prototype.scrollIntoView = spy;
+    Element.prototype.scrollTo = spy as unknown as typeof Element.prototype.scrollTo;
     renderTabs("/x?tab=historial");
-    expect(spy).toHaveBeenCalledWith(expect.objectContaining({ inline: "center" }));
+    expect(spy).toHaveBeenCalledWith(expect.objectContaining({ left: expect.any(Number) }));
+  });
+
+  it("centres the active tab and clamps to the scrollable range", () => {
+    const list = { clientWidth: 300, scrollWidth: 600 } as HTMLElement;
+    const tab = (left: number) => ({ offsetLeft: left, offsetWidth: 100 }) as HTMLElement;
+    expect(centeredScrollLeft(list, tab(350))).toBe(250);
+    expect(centeredScrollLeft(list, tab(0))).toBe(0);
+    expect(centeredScrollLeft(list, tab(550))).toBe(300);
   });
 
   it("opens the tab named in ?tab= and mounts only that panel", () => {

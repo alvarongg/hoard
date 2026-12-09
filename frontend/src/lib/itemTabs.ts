@@ -22,3 +22,10 @@ export function parseItemTab(value: string | null | undefined): ItemTabId {
     ? (value as ItemTabId)
     : DEFAULT_ITEM_TAB;
 }
+
+/** scrollLeft that centres ``active`` inside ``list`` (clamped to the scrollable range). */
+export function centeredScrollLeft(list: HTMLElement, active: HTMLElement): number {
+  const target = active.offsetLeft - (list.clientWidth - active.offsetWidth) / 2;
+  const max = Math.max(0, list.scrollWidth - list.clientWidth);
+  return Math.min(max, Math.max(0, target));
+}

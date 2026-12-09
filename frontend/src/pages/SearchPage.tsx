@@ -4,7 +4,11 @@
  * Requirements: 6.7, 6.8, 6.10
  */
 
+import { useEffect, useMemo } from "react";
 import { useTranslation } from "react-i18next";
+import { useSearchParams } from "react-router-dom";
+import { MobileFiltersPanel } from "../components/ui/MobileFiltersPanel";
+import { filtersFromParams, filtersToParams, countActiveFilters } from "../lib/searchUrlState";
 import { LiveRegion } from "../components/ui/LiveRegion";
 import { ListSkeleton } from "../components/motion";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
@@ -19,6 +23,8 @@ const PAGE_SIZE = 20;
 
 export function SearchPage() {
   const { t } = useTranslation();
+  const [params, setParams] = useSearchParams();
+  const initialFilters = useMemo(() => filtersFromParams(params), []); // eslint-disable-line react-hooks/exhaustive-deps
   const {
     filters,
     updateFilters,
@@ -29,7 +35,17 @@ export function SearchPage() {
     isLoading,
     isError,
     refetch,
-  } = useSearchState({}, PAGE_SIZE);
+  } = useSearchState(initialFilters, PAGE_SIZE);
+
+  // Keep the URL in sync with the filters (replace: no history spam while typing).
+  const serialized = filtersToParams(filters).toString();
+  useEffect(() => {
+    if (serialized !== params.toString()) setParams(new URLSearchParams(serialized), { replace: true });
+  }, [serialized]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const hasTerm = Boolean(filters.q?.trim());
+  const activeCount = countActiveFilters(filters);
+  const hasCriteria = hasTerm || activeCount > 0;
 
   // Handle search query change
   const handleQueryChange = (q: string) => {
@@ -48,7 +64,7 @@ export function SearchPage() {
   // Derive the screen-reader announcement from current state (no effect needed):
   // once results settle, announce the count or the empty-state message.
   const announcement =
-    !isLoading && data
+    !isLoading && data && hasCriteria
       ? data.total === 0
         ? t("search.noResults")
         : t("search.resultCount", { count: data.total })
@@ -56,6 +72,11 @@ export function SearchPage() {
 
   const handleClearFilters = () => {
     clearFilters();
+  };
+  // Empty-state action: drop the filters but keep what the user typed.
+  const handleClearOnlyFilters = () => {
+    clearFilters();
+    if (filters.q) updateFilters({ q: filters.q });
   };
 
   if (isError) {
@@ -93,7 +114,7 @@ export function SearchPage() {
       )}
 
       {/* Filters */}
-      <div className="mt-6">
+      <MobileFiltersPanel count={activeCount} className="mt-6">
         <SearchFilters
           filters={filters}
           onFiltersChange={updateFilters}
@@ -105,7 +126,7 @@ export function SearchPage() {
         >
           {t("search.clearFilters")}
         </button>
-      </div>
+      </MobileFiltersPanel>
 
       {/* Results */}
       <section aria-labelledby="results-heading" className="mt-6">
@@ -120,11 +141,9 @@ export function SearchPage() {
             <SearchResultList
               items={data?.items ?? []}
               onSelect={handleItemSelect}
-              emptyMessage={
-                filters.q || Object.keys(filters).length > 1
-                  ? t("search.noResults")
-                  : t("search.enterQuery")
-              }
+              emptyMessage={hasCriteria ? t("search.noResults") : t("r26b.search.start")}
+              emptyHint={hasCriteria ? t("search.noResultsHint") : null}
+              onClearFilters={activeCount > 0 ? handleClearOnlyFilters : undefined}
             />
 
             {/* Pagination */}
