@@ -50,7 +50,7 @@ export function IsoSelect({
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? errorId : undefined}
         onChange={(e) => onChange(e.target.value)}
-        className={`hoard-select rounded-md border bg-surface px-3 py-2 text-sm text-content focus:outline-none focus:ring-2 focus:ring-accent ${
+        className={`hoard-select min-w-[min(100%,13rem)] rounded-md border bg-surface px-3 py-2 text-sm text-content focus:outline-none focus:ring-2 focus:ring-accent ${
           error ? "border-danger" : "border-border-strong"
         } ${className}`}
       >

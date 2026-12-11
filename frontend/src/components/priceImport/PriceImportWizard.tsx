@@ -130,7 +130,7 @@ export function PriceImportWizard() {
           <CardDescription>{t("priceImport.defaultsHint")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <div className="grid gap-2 sm:grid-cols-3">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2">
             <CurrencySelect
               id={`${uid}-cur`}
               label={t("priceImport.defaultCurrency")}
