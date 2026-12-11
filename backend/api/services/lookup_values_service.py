@@ -23,6 +23,7 @@ LOOKUP_FIELDS: dict[str, InstrumentedAttribute] = {
     "publisher": CatalogItem.publisher,
     "developer": CatalogItem.developer,
     "variation": CatalogItem.variation,
+    "brand": CatalogItem.brand,
 }
 
 

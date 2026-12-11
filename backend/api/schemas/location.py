@@ -7,20 +7,22 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from api.schemas._types import StrUUID
+from api.schemas._types import LocationKindValue, StrUUID
 
 
 class LocationCreate(BaseModel):
     name: str = Field(..., min_length=1, max_length=200)
     parent_id: str | None = None
-    kind: str | None = Field(None, max_length=30, description="house, room, furniture, box...")
+    kind: LocationKindValue = Field(
+        None, max_length=30, description="Stable key (house, room, shelf, box...) or custom text"
+    )
     notes: str | None = None
 
 
 class LocationUpdate(BaseModel):
     name: str | None = Field(None, min_length=1, max_length=200)
     parent_id: str | None = Field(None, description="New parent (null = move to the root)")
-    kind: str | None = Field(None, max_length=30)
+    kind: LocationKindValue = Field(None, max_length=30)
     notes: str | None = None
     sort_order: int | None = None
 
@@ -31,7 +33,7 @@ class LocationResponse(BaseModel):
     id: StrUUID
     parent_id: StrUUID | None = None
     name: str
-    kind: str | None = None
+    kind: LocationKindValue = None
     notes: str | None = None
     sort_order: int = 0
 
@@ -47,7 +49,7 @@ class LocationNode(LocationResponse):
 class Breadcrumb(BaseModel):
     id: str
     name: str
-    kind: str | None = None
+    kind: LocationKindValue = None
 
 
 class LocationDetail(LocationResponse):

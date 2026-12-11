@@ -90,6 +90,14 @@ class TestLookupValues:
         response = await client.get("/api/lookup/values", params={"field": "collection_theme"})
         assert response.json() == [{"value": "Zelda", "count": 1}]
 
+    async def test_brand_field_is_listed(self, client: AsyncClient) -> None:
+        catalog_id = await _seed_catalog()
+        async with _Session() as s:
+            s.add(CatalogItem(catalog_id=catalog_id, title="H", brand="Hot Wheels"))
+            await s.commit()
+        response = await client.get("/api/lookup/values", params={"field": "brand"})
+        assert response.json() == [{"value": "Hot Wheels", "count": 1}]
+
     async def test_unknown_field_is_rejected(self, client: AsyncClient) -> None:
         response = await client.get("/api/lookup/values", params={"field": "password_hash"})
         assert response.status_code == 422

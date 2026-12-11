@@ -76,3 +76,13 @@ LanguageCode = Annotated[str | None, BeforeValidator(_normalize_language_input)]
 
 #: Optional canonical region ('NA', 'NA/PAL'); legacy NTSC-* aliases are mapped.
 RegionCode = Annotated[str | None, BeforeValidator(_normalize_region_input)]
+
+
+def _normalize_location_kind(value: object) -> object:
+    from core.location_kinds import normalize_location_kind
+
+    return normalize_location_kind(value)
+
+
+#: Location kind: stable key (room, shelf...) or custom text; legacy translations map to keys.
+LocationKindValue = Annotated[str | None, BeforeValidator(_normalize_location_kind)]
