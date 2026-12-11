@@ -69,6 +69,7 @@ export function MaintenanceLinks({ scheduleId, links = [] }: MaintenanceLinksPro
                 <>
                   <Select
                     label={t("maintenance.links.kind")}
+                    aria-label={`${t("maintenance.links.kind")}: ${linkLabel(link)}`}
                     value={link.kind}
                     options={kindOptions(t)}
                     onChange={(e) => update.mutate({ id: link.id, kind: e.target.value as LinkKind })}

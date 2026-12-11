@@ -9,6 +9,7 @@ import { ItemTabs } from "../components/items/page/ItemTabs";
 import { PricesTab } from "../components/items/page/PricesTab";
 import { LoanPanel } from "../components/loans/LoanPanel";
 import { MaintenancePanel } from "../components/maintenance/MaintenancePanel";
+import { MutationError } from "../components/ui/MutationError";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { useCollection } from "../hooks/useCollection";
@@ -78,6 +79,7 @@ export function CollectionItemPage() {
         ]}
       />
       <ItemHeader item={data} message={message} />
+      <MutationError error={update.error ?? updateParts.error} />
       <ItemTabs
         counts={{ mantenimiento: pendingTasks, prestamo: activeLoans }}
         panels={{

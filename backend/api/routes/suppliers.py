@@ -61,12 +61,13 @@ async def get_supplier(
 
 
 @router.put("/{supplier_id}", response_model=SupplierResponse)
+@router.patch("/{supplier_id}", response_model=SupplierResponse)
 async def update_supplier(
     supplier_id: str,
     data: SupplierUpdate,
     service: SupplierService = Depends(get_supplier_service),
 ) -> SupplierResponse:
-    """Update a supplier."""
+    """Update a supplier (PUT and PATCH are both partial; unset fields are kept)."""
     return await service.update(supplier_id, data)
 
 

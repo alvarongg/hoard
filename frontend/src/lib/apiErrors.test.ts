@@ -93,3 +93,42 @@ describe("collectionFormErrors", () => {
     expect(collectionFormErrors(null, t)).toEqual({});
   });
 });
+
+describe("describeApiError never returns an empty message", () => {
+  const FALLBACK = "No se pudo guardar";
+
+  it("formats a real FastAPI 422 issue list by field", () => {
+    const body = {
+      detail: [
+        {
+          type: "value_error",
+          loc: ["body", "region"],
+          msg: "Value error, 'ZZ-BAD' is not a valid region",
+          input: "ZZ-BAD",
+        },
+      ],
+    };
+    const parsed = parseErrorDetail(body);
+    const error = new ApiError(422, "Unprocessable Entity", parsed.detail ?? "", parsed.fieldErrors);
+    const text = describeApiError(error, t, FALLBACK);
+    expect(text).toContain("region");
+    expect(text).toContain("not a valid region");
+    expect(text).not.toContain("Value error");
+  });
+
+  it("uses the fallback for a 405 (Method Not Allowed)", () => {
+    const error = new ApiError(405, "Method Not Allowed", "Method Not Allowed");
+    expect(describeApiError(error, t, FALLBACK)).toBe(FALLBACK);
+  });
+
+  it("uses the translated server text for a 500", () => {
+    const error = new ApiError(500, "Internal Server Error", "boom");
+    expect(describeApiError(error, t, FALLBACK)).toBe("errors.api.server");
+  });
+
+  it("uses the fallback when detail is blank or the error has no message", () => {
+    expect(describeApiError(new ApiError(422, "x", "  "), t, FALLBACK)).toBe(FALLBACK);
+    expect(describeApiError(new Error(""), t, FALLBACK)).toBe(FALLBACK);
+    expect(describeApiError(undefined, t, "")).toBe("errors.saveFailed");
+  });
+});

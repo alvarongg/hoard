@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { describeApiError } from "../../lib/apiErrors";
 
 interface MutationErrorProps {
   /** ``error`` of a React Query mutation; nothing is rendered while it is empty. */
@@ -11,7 +12,7 @@ export function MutationError({ error }: MutationErrorProps) {
   if (!error) return null;
   return (
     <p role="alert" className="text-sm text-danger-fg">
-      {t("errors.actionFailed", { message: error.message || t("errors.generic") })}
+      {t("errors.actionFailed", { message: describeApiError(error, t, t("errors.saveFailed")) })}
     </p>
   );
 }
