@@ -288,7 +288,7 @@ async def list_pending(
     entity_type: str | None = Query(None),
     service: PendingService = Depends(get_pending_service),
 ) -> list[PendingResponse]:
-    return await service.list(status=status, entity_type=entity_type)
+    return await service.list_enriched(status=status, entity_type=entity_type)
 
 
 @pending_router.put("/{pending_id}/resolve", response_model=PendingResponse)
