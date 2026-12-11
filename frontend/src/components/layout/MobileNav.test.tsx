@@ -5,6 +5,7 @@ import { axe } from "jest-axe";
 import { MemoryRouter } from "react-router-dom";
 import { MobileNav } from "./MobileNav";
 
+vi.mock("../../hooks/useAuth", () => ({ useAuth: () => ({ user: { role: "viewer", username: "u" } }) }));
 vi.mock("react-i18next", () => ({ useTranslation: () => ({ t: (key: string) => key }) }));
 
 const renderNav = () =>
@@ -28,7 +29,9 @@ describe("MobileNav", () => {
     renderNav();
     await userEvent.click(screen.getByRole("button", { name: "navigation.more" }));
     expect(screen.getByRole("dialog", { name: "navigation.more" })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "navigation.groups.system" }));
     expect(screen.getByRole("link", { name: "navigation.settings" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "navigation.catalogManagement" })).toBeInTheDocument();
     await userEvent.keyboard("{Escape}");
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });

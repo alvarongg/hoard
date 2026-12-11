@@ -5,7 +5,8 @@
     "sortDescending": "{{column}}, ordenado decrescente, clique para remover ordenação",
     "sortNone": "{{column}}, não ordenado, clique para ordenar crescente",
     "tableCaptionFallback": "Tabela de dados",
-    "closeTooltip": "Fechar dica"
+    "closeTooltip": "Fechar dica",
+    "skipToNav": "Pular para a navegação"
   },
   "theme": {
     "label": "Tema",
@@ -61,7 +62,20 @@
     "locations": "Locais",
     "scan": "Escanear",
     "quick": "Acesso rápido",
-    "more": "Mais"
+    "more": "Mais",
+    "groups": {
+      "overview": "Resumo",
+      "collection": "Minha coleção",
+      "explore": "Explorar",
+      "care": "Cuidado e uso",
+      "system": "Sistema"
+    },
+    "labels": "Etiquetas QR",
+    "audits": "Auditorias",
+    "users": "Usuários",
+    "data": "Dados",
+    "collapse": "Recolher menu",
+    "expand": "Expandir menu"
   },
   "home": {
     "welcome": "Bem-vindo ao H.O.A.R.D.",

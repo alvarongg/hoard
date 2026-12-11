@@ -5,7 +5,8 @@
     "sortDescending": "{{column}}, sorted descending, click to remove sort",
     "sortNone": "{{column}}, not sorted, click to sort ascending",
     "tableCaptionFallback": "Data table",
-    "closeTooltip": "Close tooltip"
+    "closeTooltip": "Close tooltip",
+    "skipToNav": "Skip to navigation"
   },
   "theme": {
     "label": "Theme",
@@ -61,7 +62,20 @@
     "locations": "Locations",
     "scan": "Scan",
     "quick": "Quick access",
-    "more": "More"
+    "more": "More",
+    "groups": {
+      "overview": "Overview",
+      "collection": "My collection",
+      "explore": "Explore",
+      "care": "Care & use",
+      "system": "System"
+    },
+    "labels": "QR labels",
+    "audits": "Audits",
+    "users": "Users",
+    "data": "Data",
+    "collapse": "Collapse menu",
+    "expand": "Expand menu"
   },
   "home": {
     "welcome": "Welcome to H.O.A.R.D.",

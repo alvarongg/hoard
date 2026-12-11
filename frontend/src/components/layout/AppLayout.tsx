@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { Outlet, NavLink, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Navigation } from "./Navigation";
+import { Sidebar } from "./Sidebar";
 import { HeaderSearch } from "./HeaderSearch";
 import { MobileNav } from "./MobileNav";
 import { SkipLink } from "../ui/SkipLink";
@@ -27,25 +27,25 @@ export function AppLayout() {
 
   return (
     <AnnouncementProvider>
-      <div className="min-h-screen bg-surface">
+      <div className="min-h-screen bg-surface lg:flex">
         <SkipLink targetId="main-content" />
+        <div className="hidden lg:contents">
+          <SkipLink targetId="sidebar-nav" labelKey="a11y.skipToNav" leftClass="focus:left-64" />
+        </div>
+        <Sidebar />
+        <div className="min-w-0 flex-1">
         <OfflineBanner />
         <ReadOnlyBanner />
         <OperationQueuedAnnouncer />
         <header className="border-b border-border bg-surface shadow-sm">
-          <div className="mx-auto flex max-w-[120rem] items-center justify-between px-4 py-3">
-            <div className="flex min-w-0 items-center gap-6">
-              <NavLink to="/" className="inline-flex min-h-11 items-center text-xl font-bold text-accent-fg">
-                H.O.A.R.D.
-              </NavLink>
-              <div className="hidden lg:block">
-                <Navigation />
-              </div>
+          <div className="flex items-center justify-between gap-4 px-4 py-2 lg:px-8">
+            <NavLink to="/" className="inline-flex min-h-11 items-center text-xl font-bold text-accent-fg lg:hidden">
+              H.O.A.R.D.
+            </NavLink>
+            <div className="hidden sm:block lg:flex-1">
+              <HeaderSearch />
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <div className="hidden sm:block">
-                <HeaderSearch />
-              </div>
               <NotificationBell />
               <SyncStatusPanel />
               {user && (
@@ -71,7 +71,7 @@ export function AppLayout() {
         <main
           ref={mainRef}
           id="main-content"
-          className="mx-auto max-w-[120rem] px-4 py-6 pb-28 outline-none sm:px-6 lg:pb-6 lg:px-8"
+          className="mx-auto max-w-[120rem] lg:mx-0 lg:max-w-none px-4 py-6 pb-28 outline-none sm:px-6 lg:pb-6 lg:px-8"
           tabIndex={-1}
         >
           <PageTransition routeKey={routeKey}>
@@ -80,6 +80,7 @@ export function AppLayout() {
         </main>
         <AutoAssignNotice />
         <MobileNav />
+        </div>
       </div>
     </AnnouncementProvider>
   );
