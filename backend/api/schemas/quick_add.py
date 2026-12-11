@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, Field
 
-from api.schemas._types import Barcode
+from api.schemas._types import Barcode, CountryCode
 from api.schemas.collection_item import CollectionItemCreate
 
 
@@ -12,9 +12,7 @@ class SupplierQuickAdd(BaseModel):
     """Minimal supplier creation: name (+ optional country)."""
 
     name: str = Field(..., min_length=1, max_length=200)
-    country: str | None = Field(
-        None, min_length=2, max_length=2, description="ISO 3166-1 alpha-2"
-    )
+    country: CountryCode = Field(None, description="ISO 3166-1 alpha-2")
 
 
 class CatalogQuickAdd(BaseModel):

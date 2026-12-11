@@ -522,3 +522,13 @@ En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**,
 
 ### Componentes compartidos (para desarrolladores)
 `frontend/src/components/ui/index.ts` exporta `CurrencySelect` (ISO 4217, «USD -- US Dollar», grupos *Habituales/Todas*), `CountrySelect` (ISO 3166-1 alfa-2; un valor antiguo como «Japan» se muestra como JP) y `LanguageSelect` (ISO 639-1), todos con la misma API: `value`, `onChange(value)`, `label`, `id?`, `required?`, `includeEmpty?`, `disabled?`, `error?`. Los nombres salen de `Intl.DisplayNames` en el idioma activo. `CurrencyChangeField` envuelve a `CurrencySelect` con la casilla de conversión. En el backend, `core/currencies.py` y el tipo `CurrencyCode` (`api/schemas/_types.py`) validan los códigos.
+
+## Región, idioma, país y listas de valores en los formularios
+
+- **Región**: en la copia y en la ficha de catálogo se eligen con casillas (JP, NA, PAL, TW, CN, ASIA, KR, BR, RU, WORLD), una o varias. Se guarda con `/` en un orden fijo (por ejemplo `JP/NA/PAL`). Los valores antiguos `NTSC-U/J/K/C` y `Region free` se muestran y se guardan como `NA/JP/KR/CN/WORLD`. Un valor fuera de la lista queda visible como casilla marcada hasta que lo quites.
+- **Idiomas** (ficha de catálogo): se agregan de una lista (ISO 639-1) y se ven como etiquetas con una ✕ para quitarlas. Se guardan como `En,Fr,De`.
+- **País** y **moneda**: listas ISO (por ejemplo `JP`, `AR`, `USD`). El servidor rechaza con error 422 códigos que no existen.
+- **Editorial, desarrollador, fabricante, variante**: lista con los valores que ya usaste (más usados primero) y la opción «Otro…» para escribir uno nuevo.
+- En la copia, el estado de cada componente es una lista (sellado, mint, near mint, excellent, good, fair, poor).
+- La ficha de catálogo solo envía región, idioma y país si los cambiaste, así un dato importado antiguo no impide guardar otros cambios.
+- Script de normalización (no se ejecuta solo): `scripts/normalize_regions_languages.py` (`--dry-run` por defecto) lista los cambios `antes -> después`; `--apply` los escribe.

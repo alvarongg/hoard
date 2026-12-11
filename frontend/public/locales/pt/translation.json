@@ -320,6 +320,18 @@
     },
     "select": {
       "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "valor anterior"
+    },
+    "languageMulti": {
+      "remove": "Remover {{name}}",
+      "selected": "Idiomas escolhidos",
+      "add": "Adicionar idioma…"
+    },
+    "comboBox": {
+      "other": "Outro…",
+      "customName": "{{label}} (outro)"
     }
   },
   "suppliers": {
@@ -1218,7 +1230,9 @@
     "variationPlaceholder": "ex.: com jogo / teclado / top-loader",
     "variationDetails": "Detalhes da variante",
     "pricechartingLink": "Link do PriceCharting",
-    "invalidUrl": "Deve começar com http:// ou https://"
+    "invalidUrl": "Deve começar com http:// ou https://",
+    "language": "Idiomas",
+    "country": "País de publicação"
   },
   "auth": {
     "subtitle": "Acesse sua coleção",
@@ -2962,5 +2976,17 @@
     "preview": "{{from}} → {{to}}",
     "relabel": "Só a moeda muda; o valor é mantido ({{currency}}).",
     "saved": "Moeda atualizada"
+  },
+  "regions": {
+    "NA": "América do Norte",
+    "PAL": "Europa/PAL",
+    "JP": "Japão",
+    "KR": "Coreia",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Ásia",
+    "BR": "Brasil",
+    "RU": "Rússia",
+    "WORLD": "Mundial / sem região"
   }
 }
