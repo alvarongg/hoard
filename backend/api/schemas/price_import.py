@@ -7,6 +7,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
+from api.schemas._types import CurrencyCode
+
 IMPORT_FIELDS = (
     "item_id", "ean", "upc", "sku", "isbn", "name",
     "price", "currency", "condition", "price_date", "is_complete", "source", "region", "notes",
@@ -19,7 +21,7 @@ class PriceImportOptions(BaseModel):
     mapping: dict[str, str] = Field(
         default_factory=dict, description="Field name -> column/key name in the file"
     )
-    currency: str = Field("USD", min_length=3, max_length=3)
+    currency: CurrencyCode = Field("USD", min_length=3, max_length=3)
     condition: str = Field("good", min_length=1, max_length=50)
     is_complete: bool = True
     source: str | None = Field(None, max_length=200)
