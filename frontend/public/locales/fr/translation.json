@@ -1190,14 +1190,51 @@
     "title": "En attente",
     "description": "Données manquantes que vous pouvez compléter quand vous voulez.",
     "empty": "Aucun élément en attente.",
-    "missing": "Manquant",
+    "missing": "Manque",
     "markDone": "Renseigner {{field}}",
     "entity": {
       "supplier": "Fournisseurs",
       "catalog": "Catalogues",
       "catalog_item": "Articles de catalogue",
       "collection_item": "Articles de collection"
-    }
+    },
+    "entityOne": {
+      "supplier": "Fournisseur",
+      "catalog": "Catalogue",
+      "catalog_item": "Élément de catalogue",
+      "collection_item": "Élément de collection"
+    },
+    "field": {
+      "type": "type",
+      "city": "ville",
+      "country": "pays",
+      "website": "site web",
+      "email": "e-mail",
+      "description": "description",
+      "sourceUrl": "URL source",
+      "region": "région",
+      "manufacturer": "fabricant",
+      "publisher": "éditeur",
+      "releaseDate": "date de sortie"
+    },
+    "complete": "Compléter",
+    "completeTitle": "Compléter : {{name}}",
+    "completeHelp": "Ne remplissez que ce qui manque. Ce qui reste vide reste en attente.",
+    "choose": "Choisir…",
+    "skip": "Marquer comme terminé sans données",
+    "skipExplain": "Cela retire l'élément en attente sans enregistrer de données : les champs restent vides.",
+    "skipConfirm": "Oui, retirer l'élément en attente",
+    "openItem": "Ouvrir l'élément",
+    "openOwned": "Voir dans ma collection",
+    "gone": "Cet élément n'existe plus.",
+    "unknownEntity": "(sans nom)",
+    "filterType": "Type",
+    "filterField": "Donnée manquante",
+    "filterCollection": "Collection",
+    "all": "Tous",
+    "count": "{{shown}} affichés sur {{total}}",
+    "noMatch": "Aucun élément en attente ne correspond aux filtres.",
+    "showMore": "Afficher plus"
   },
   "catalogItemEdit": {
     "edit": "Modifier l'article",
@@ -1211,7 +1248,8 @@
     "variationPlaceholder": "p.ex. avec jeu / clavier / top-loader",
     "variationDetails": "Détails de la variante",
     "pricechartingLink": "Lien PriceCharting",
-    "invalidUrl": "Doit commencer par http:// ou https://"
+    "invalidUrl": "Doit commencer par http:// ou https://",
+    "releaseDate": "Date de sortie"
   },
   "auth": {
     "subtitle": "Accédez à votre collection",

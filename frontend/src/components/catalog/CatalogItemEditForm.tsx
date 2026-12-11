@@ -11,6 +11,8 @@ interface CatalogItemEditFormProps {
   onSubmit: (data: CatalogItemUpdate) => void;
   onCancel: () => void;
   isLoading?: boolean;
+  /** Field to focus on open (deep link from the Pending page). */
+  focusField?: string;
 }
 
 export function CatalogItemEditForm({
@@ -18,10 +20,12 @@ export function CatalogItemEditForm({
   onSubmit,
   onCancel,
   isLoading = false,
+  focusField,
 }: CatalogItemEditFormProps) {
   const { t } = useTranslation();
   const [title, setTitle] = useState(item.title);
   const [description, setDescription] = useState(item.description ?? "");
+  const [releaseDate, setReleaseDate] = useState(item.releaseDate ?? "");
   const [region, setRegion] = useState(item.region ?? "");
   const [manufacturer, setManufacturer] = useState(item.manufacturer ?? "");
   const [publisher, setPublisher] = useState(item.publisher ?? "");
@@ -54,6 +58,7 @@ export function CatalogItemEditForm({
       ...linkChange,
       title: title.trim(),
       description: description.trim() || null,
+      releaseDate: releaseDate || null,
       region: region.trim() || null,
       manufacturer: manufacturer.trim() || null,
       publisher: publisher.trim() || null,
@@ -79,11 +84,13 @@ export function CatalogItemEditForm({
       <div className="flex gap-2">
         <Input
           label={t("catalogItemEdit.region")}
+          autoFocus={focusField === "region"}
           value={region}
           onChange={(e) => setRegion(e.target.value)}
         />
         <Input
           label={t("catalogItemEdit.manufacturer")}
+          autoFocus={focusField === "manufacturer"}
           value={manufacturer}
           onChange={(e) => setManufacturer(e.target.value)}
         />
@@ -91,6 +98,7 @@ export function CatalogItemEditForm({
       <div className="flex gap-2">
         <Input
           label={t("catalogItemEdit.publisher")}
+          autoFocus={focusField === "publisher"}
           value={publisher}
           onChange={(e) => setPublisher(e.target.value)}
         />
@@ -100,6 +108,13 @@ export function CatalogItemEditForm({
           onChange={(e) => setDeveloper(e.target.value)}
         />
       </div>
+      <Input
+        label={t("catalogItemEdit.releaseDate")}
+        type="date"
+        value={releaseDate}
+        autoFocus={focusField === "release_date"}
+        onChange={(e) => setReleaseDate(e.target.value)}
+      />
       <Input
         label={t("catalogItemEdit.variation")}
         value={variation}

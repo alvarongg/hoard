@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 
 import { useCatalog } from "../hooks/useCatalog";
 import { useCatalogItem } from "../hooks/useCatalogItem";
@@ -50,7 +50,9 @@ export function CatalogItemDetailPage() {
 
   const [showAdd, setShowAdd] = useState(false);
   const [showWishlist, setShowWishlist] = useState(false);
-  const [showEdit, setShowEdit] = useState(false);
+  const [searchParams] = useSearchParams();
+  const focusField = searchParams.get("focus") ?? undefined;
+  const [showEdit, setShowEdit] = useState(Boolean(focusField));
   const updateItem = useUpdateCatalogItem(itemId as string);
   const [wishlistCollection, setWishlistCollection] = useState("");
   const [addError, setAddError] = useState<string | null>(null);
@@ -273,6 +275,7 @@ export function CatalogItemDetailPage() {
       >
         <CatalogItemEditForm
           item={item}
+          focusField={focusField}
           isLoading={updateItem.isPending}
           onSubmit={(data) =>
             updateItem.mutate(data, { onSuccess: () => setShowEdit(false) })

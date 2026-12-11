@@ -25,6 +25,23 @@ export interface CatalogQuickAdd {
   isPrimary?: boolean;
 }
 
+export interface PendingEntityInfo {
+  exists: boolean;
+  title?: string | null;
+  subtitle?: string | null;
+  coverUrl?: string | null;
+  coverFallbackUrl?: string | null;
+  catalogId?: string | null;
+  catalogName?: string | null;
+  subCategoryName?: string | null;
+  year?: number | null;
+  region?: string | null;
+  collectionId?: string | null;
+  collectionName?: string | null;
+  collectionItemId?: string | null;
+  currentValues: Record<string, string | null>;
+}
+
 export interface Pending {
   id: string;
   entityType: "collection_item" | "catalog" | "catalog_item" | "supplier";
@@ -33,6 +50,7 @@ export interface Pending {
   status: string;
   createdAt: string;
   resolvedAt?: string | null;
+  entity?: PendingEntityInfo | null;
 }
 
 export interface MaintenanceSchedule {

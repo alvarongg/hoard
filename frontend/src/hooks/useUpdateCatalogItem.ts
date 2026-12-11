@@ -7,6 +7,7 @@ export interface CatalogItemUpdate {
   title?: string;
   subtitle?: string | null;
   description?: string | null;
+  releaseDate?: string | null;
   region?: string | null;
   manufacturer?: string | null;
   publisher?: string | null;

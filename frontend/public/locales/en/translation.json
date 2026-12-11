@@ -1197,7 +1197,44 @@
       "catalog": "Catalogs",
       "catalog_item": "Catalog items",
       "collection_item": "Collection items"
-    }
+    },
+    "entityOne": {
+      "supplier": "Supplier",
+      "catalog": "Catalog",
+      "catalog_item": "Catalog item",
+      "collection_item": "Collection item"
+    },
+    "field": {
+      "type": "type",
+      "city": "city",
+      "country": "country",
+      "website": "website",
+      "email": "email",
+      "description": "description",
+      "sourceUrl": "source URL",
+      "region": "region",
+      "manufacturer": "manufacturer",
+      "publisher": "publisher",
+      "releaseDate": "release date"
+    },
+    "complete": "Complete",
+    "completeTitle": "Complete: {{name}}",
+    "completeHelp": "Fill in only what is missing. Anything left empty stays pending.",
+    "choose": "Choose…",
+    "skip": "Mark as done without data",
+    "skipExplain": "This removes the pending without saving any data: the fields stay empty.",
+    "skipConfirm": "Yes, remove the pending",
+    "openItem": "Open item",
+    "openOwned": "View in my collection",
+    "gone": "This item no longer exists.",
+    "unknownEntity": "(unnamed)",
+    "filterType": "Type",
+    "filterField": "Missing data",
+    "filterCollection": "Collection",
+    "all": "All",
+    "count": "Showing {{shown}} of {{total}}",
+    "noMatch": "No pending matches the filters.",
+    "showMore": "Show more"
   },
   "catalogItemEdit": {
     "edit": "Edit item",
@@ -1211,7 +1248,8 @@
     "variationPlaceholder": "e.g. with game / keyboard / top-loader",
     "variationDetails": "Variant details",
     "pricechartingLink": "PriceCharting link",
-    "invalidUrl": "Must start with http:// or https://"
+    "invalidUrl": "Must start with http:// or https://",
+    "releaseDate": "Release date"
   },
   "auth": {
     "subtitle": "Sign in to your collection",
