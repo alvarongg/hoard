@@ -7,7 +7,7 @@ from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field, field_validator
 
-from api.schemas._types import StrUUID
+from api.schemas._types import CountryCode, StrUUID
 
 # ---------------------------------------------------------------------------
 # Allowed values
@@ -40,9 +40,8 @@ class SupplierBase(BaseModel):
             "private_seller, auction)"
         ),
     )
-    country: str | None = Field(
+    country: CountryCode = Field(
         None,
-        max_length=2,
         description="ISO 3166-1 alpha-2 country code",
     )
     state_province: str | None = Field(
@@ -149,9 +148,8 @@ class SupplierUpdate(BaseModel):
         max_length=50,
         description="Type of supplier",
     )
-    country: str | None = Field(
+    country: CountryCode = Field(
         None,
-        max_length=2,
         description="ISO 3166-1 alpha-2 country code",
     )
     state_province: str | None = Field(
@@ -237,6 +235,8 @@ class SupplierUpdate(BaseModel):
 class SupplierResponse(SupplierBase):
     """Schema returned when reading a supplier."""
 
+    # Reads stay tolerant: legacy values are shown as stored.
+    country: str | None = Field(None, description="Country code as stored")
     id: StrUUID = Field(..., description="UUID primary key")
     created_at: datetime = Field(..., description="Creation timestamp")
     updated_at: datetime = Field(..., description="Last update timestamp")

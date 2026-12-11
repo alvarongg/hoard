@@ -341,6 +341,18 @@
     },
     "select": {
       "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "ancienne valeur"
+    },
+    "languageMulti": {
+      "remove": "Retirer {{name}}",
+      "selected": "Langues choisies",
+      "add": "Ajouter une langue…"
+    },
+    "comboBox": {
+      "other": "Autre…",
+      "customName": "{{label}} (autre)"
     }
   },
   "suppliers": {
@@ -1240,7 +1252,9 @@
     "variationPlaceholder": "p.ex. avec jeu / clavier / top-loader",
     "variationDetails": "Détails de la variante",
     "pricechartingLink": "Lien PriceCharting",
-    "invalidUrl": "Doit commencer par http:// ou https://"
+    "invalidUrl": "Doit commencer par http:// ou https://",
+    "language": "Langues",
+    "country": "Pays de publication"
   },
   "auth": {
     "subtitle": "Accédez à votre collection",
@@ -2364,7 +2378,35 @@
     "agendaEmpty": "Aucune tâche ni échéance ce mois-ci.",
     "agendaTodayEmpty": "Rien de prévu aujourd'hui.",
     "entryDone": "Terminé",
-    "entryNext": "Prochaine"
+    "entryNext": "Prochaine",
+    "links": {
+      "title": "Liens et manuels",
+      "url": "URL",
+      "kind": "Type",
+      "titleOptional": "Titre (facultatif)",
+      "add": "Ajouter un lien",
+      "none": "Aucun lien pour le moment.",
+      "invalidUrl": "Saisissez une adresse http(s) valide.",
+      "detected": "Détecté : {{provider}} · type suggéré : {{kind}}",
+      "kinds": {
+        "manual": "Manuel",
+        "diagram": "Schéma",
+        "video": "Vidéo",
+        "purchase": "Achat",
+        "other": "Autre"
+      },
+      "filter": "Filtrer par type",
+      "all": "Tous",
+      "opensNewTab": "s'ouvre dans un nouvel onglet",
+      "watch": "Voir la vidéo",
+      "youtubeNotice": "Cela chargera du contenu depuis YouTube.",
+      "openYoutube": "Ouvrir sur YouTube",
+      "confirmDelete": "Confirmer la suppression",
+      "deleteNamed": "Supprimer le lien {{name}}",
+      "buy": "Acheter",
+      "count_one": "{{count}} lien",
+      "count_other": "{{count}} liens"
+    }
   },
   "tags": {
     "title": "Étiquettes",
@@ -2984,5 +3026,17 @@
     "preview": "{{from}} → {{to}}",
     "relabel": "Seule la devise change ; le montant est conservé ({{currency}}).",
     "saved": "Devise mise à jour"
+  },
+  "regions": {
+    "NA": "Amérique du Nord",
+    "PAL": "Europe/PAL",
+    "JP": "Japon",
+    "KR": "Corée",
+    "TW": "Taïwan",
+    "CN": "Chine",
+    "ASIA": "Asie",
+    "BR": "Brésil",
+    "RU": "Russie",
+    "WORLD": "Mondial / sans région"
   }
 }

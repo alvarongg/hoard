@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { useQuickAddSupplier } from "../../hooks/useCollectorWorkflow";
 import { Button } from "../ui/Button";
+import { CountrySelect } from "../ui/CountrySelect";
 import { Input } from "../ui/Input";
 
 interface SupplierQuickAddProps {
@@ -39,12 +40,11 @@ export function SupplierQuickAdd({
           onChange={(e) => setName(e.target.value)}
           required
         />
-        <Input
+        <CountrySelect
           label={t("collector.supplierQuickAdd.country")}
           value={country}
-          maxLength={2}
-          placeholder="JP"
-          onChange={(e) => setCountry(e.target.value.toUpperCase())}
+          includeEmpty
+          onChange={setCountry}
         />
         <div className="flex gap-2">
           <Button requiresWrite

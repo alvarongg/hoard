@@ -8,6 +8,8 @@ export interface CatalogItemUpdate {
   subtitle?: string | null;
   description?: string | null;
   region?: string | null;
+  language?: string | null;
+  country?: string | null;
   manufacturer?: string | null;
   publisher?: string | null;
   developer?: string | null;

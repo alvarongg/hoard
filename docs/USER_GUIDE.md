@@ -227,6 +227,7 @@ Los precios importados o cargados a mano también disparan alertas en el centro 
 
 - **Préstamos** (menú *Préstamos* y panel en la página de cada ejemplar): registrá a quién se lo prestaste, fecha, devolución esperada y contacto. Un ejemplar solo puede estar prestado una vez a la vez. La vista *Prestados ahora* ordena por devolución esperada y destaca los **vencidos** (con texto "N días vencido", no solo color); *Marcar devuelto* cierra el préstamo. El historial por ejemplar conserva todos los préstamos anteriores.
 - **Mantenimiento** (menú *Mantenimiento* y panel en cada ejemplar): programá tareas con fecha límite y, opcionalmente, un **intervalo en días**. Al marcar una tarea recurrente como hecha se crea sola la siguiente (fecha de hecho + intervalo). El planificador ofrece vista **lista** (pendientes, vencidos, hechos) y vista **calendario** mensual.
+- **Links y manuales de una tarea**: cada tarea de mantenimiento admite links externos (manual, diagrama, video, compra u otro). Al pegar la URL el sistema detecta si es YouTube (o Vimeo) o una web normal y sugiere el tipo (por ejemplo tiendas como Amazon o MercadoLibre → *Compra*, un `.pdf` → *Manual*); el tipo se puede cambiar con el selector. Los links de YouTube tienen el botón **Ver video**, que abre un reproductor embebido (youtube-nocookie) solo después de tu clic y avisa que cargará contenido de YouTube; sin conexión queda solo el enlace. Los links de *Compra* aparecen como atajo **Comprar** junto a los materiales. Al completar una tarea recurrente, los links se copian a la siguiente. El servidor nunca visita las URL (solo valida su sintaxis). Migración: `027_maintenance_links`.
 - **Avisos** (campana del encabezado): lista préstamos vencidos o por vencer (3 días) y mantenimientos vencidos o próximos (14 días). Se calcula en el servidor al consultar (`GET /api/notifications`), sin servicios externos ni internet.
 - Para desarrolladores: `backend/core/events.py` es un bus de eventos interno (`loan.created`, `loan.returned`, `maintenance.created`, `maintenance.completed`) donde otros módulos pueden suscribirse con `subscribe()`; no envía nada fuera del servidor.
 - Migración: `010_loans_maintenance` (tabla `item_loans`, columna `maintenance_schedules.interval_days`); en producción también se aplica de forma idempotente al arrancar.
@@ -530,3 +531,13 @@ En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**,
 - **Estado de un precio** (historial e importación): lista del mercado PriceCharting (Nuevo, Graduado, Solo caja, Completo en caja, Suelto, Solo manual) más los estados de coleccionista.
 - **Método de contacto** de un avistamiento: correo, teléfono, mensaje o en persona.
 - Los informes de ROI y seguro aceptan cualquier moneda; las filas sin tipo de cambio guardado quedan fuera y se informan.
+
+## Región, idioma, país y listas de valores en los formularios
+
+- **Región**: en la copia y en la ficha de catálogo se eligen con casillas (JP, NA, PAL, TW, CN, ASIA, KR, BR, RU, WORLD), una o varias. Se guarda con `/` en un orden fijo (por ejemplo `JP/NA/PAL`). Los valores antiguos `NTSC-U/J/K/C` y `Region free` se muestran y se guardan como `NA/JP/KR/CN/WORLD`. Un valor fuera de la lista queda visible como casilla marcada hasta que lo quites.
+- **Idiomas** (ficha de catálogo): se agregan de una lista (ISO 639-1) y se ven como etiquetas con una ✕ para quitarlas. Se guardan como `En,Fr,De`.
+- **País** y **moneda**: listas ISO (por ejemplo `JP`, `AR`, `USD`). El servidor rechaza con error 422 códigos que no existen.
+- **Editorial, desarrollador, fabricante, variante**: lista con los valores que ya usaste (más usados primero) y la opción «Otro…» para escribir uno nuevo.
+- En la copia, el estado de cada componente es una lista (sellado, mint, near mint, excellent, good, fair, poor).
+- La ficha de catálogo solo envía región, idioma y país si los cambiaste, así un dato importado antiguo no impide guardar otros cambios.
+- Script de normalización (no se ejecuta solo): `scripts/normalize_regions_languages.py` (`--dry-run` por defecto) lista los cambios `antes -> después`; `--apply` los escribe.

@@ -11,7 +11,10 @@ import { Badge } from "../ui/Badge";
 import { MutationError } from "../ui/MutationError";
 import { Button } from "../ui/Button";
 import { Input } from "../ui/Input";
-import type { MaterialInput } from "../../types/maintenance";
+import type { LinkInput, MaterialInput } from "../../types/maintenance";
+import { LinkAddForm } from "./LinkAddForm";
+import { BuyShortcuts } from "./LinkChips";
+import { MaintenanceLinks } from "./MaintenanceLinks";
 import { CompleteMaintenanceButton } from "./CompleteMaintenanceButton";
 import { MaterialsList } from "./MaterialsList";
 import { MaterialsPicker } from "./MaterialsPicker";
@@ -30,6 +33,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
   const [due, setDue] = useState("");
   const [interval, setIntervalDays] = useState("");
   const [materials, setMaterials] = useState<MaterialInput[]>([]);
+  const [draftLinks, setDraftLinks] = useState<LinkInput[]>([]);
   const today = toIsoDate(new Date());
 
   const submit = (event: FormEvent) => {
@@ -40,6 +44,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
         dueDate: due,
         intervalDays: interval ? Number(interval) : null,
         materials,
+        links: draftLinks,
       },
       {
         onSuccess: () => {
@@ -47,6 +52,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           setDue("");
           setIntervalDays("");
           setMaterials([]);
+          setDraftLinks([]);
         },
       },
     );
@@ -77,6 +83,25 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
         <div className="md:col-span-4">
           <MaterialsPicker value={materials} onChange={setMaterials} />
         </div>
+        <fieldset className="md:col-span-4">
+          <legend className="mb-1 text-sm font-semibold">{t("maintenance.links.title")}</legend>
+          <ul className="mb-2 flex flex-wrap gap-2 text-sm">
+            {draftLinks.map((l, i) => (
+              <li key={`${l.url}-${i}`} className="flex items-center gap-1">
+                {l.title || l.url} · {t(`maintenance.links.kinds.${l.kind ?? "other"}`)}
+                <Button
+                  type="button"
+                  variant="secondary"
+                  aria-label={t("maintenance.links.deleteNamed", { name: l.title || l.url })}
+                  onClick={() => setDraftLinks(draftLinks.filter((_, n) => n !== i))}
+                >
+                  {t("common.delete")}
+                </Button>
+              </li>
+            ))}
+          </ul>
+          <LinkAddForm onAdd={(l) => setDraftLinks([...draftLinks, l])} />
+        </fieldset>
       </form>
       )}
       <MutationError error={create.error ?? complete.error} />
@@ -92,6 +117,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
               {s.intervalDays ? <span>{formatInterval(t, s.intervalDays)}</span> : null}
               {s.dueDate < today && <Badge tone="danger" label={t("maintenance.overdue")} icon="⚠" />}
               <MaterialsList materials={s.materials} />
+              <BuyShortcuts links={s.links} />
               <CompleteMaintenanceButton
                 scheduleId={s.id}
                 materials={s.materials}
@@ -99,6 +125,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
                 label={t("maintenance.markDone")}
                 onComplete={complete.mutate}
               />
+              <MaintenanceLinks scheduleId={s.id} links={s.links} />
             </RowItem>
           ))}
 </RowList>

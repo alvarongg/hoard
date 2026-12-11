@@ -341,6 +341,18 @@
     },
     "select": {
       "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "valor anterior"
+    },
+    "languageMulti": {
+      "remove": "Remover {{name}}",
+      "selected": "Idiomas escolhidos",
+      "add": "Adicionar idioma…"
+    },
+    "comboBox": {
+      "other": "Outro…",
+      "customName": "{{label}} (outro)"
     }
   },
   "suppliers": {
@@ -1240,7 +1252,9 @@
     "variationPlaceholder": "ex.: com jogo / teclado / top-loader",
     "variationDetails": "Detalhes da variante",
     "pricechartingLink": "Link do PriceCharting",
-    "invalidUrl": "Deve começar com http:// ou https://"
+    "invalidUrl": "Deve começar com http:// ou https://",
+    "language": "Idiomas",
+    "country": "País de publicação"
   },
   "auth": {
     "subtitle": "Acesse sua coleção",
@@ -2364,7 +2378,35 @@
     "agendaEmpty": "Não há tarefas nem vencimentos este mês.",
     "agendaTodayEmpty": "Nada agendado para hoje.",
     "entryDone": "Concluído",
-    "entryNext": "Próxima"
+    "entryNext": "Próxima",
+    "links": {
+      "title": "Links e manuais",
+      "url": "URL",
+      "kind": "Tipo",
+      "titleOptional": "Título (opcional)",
+      "add": "Adicionar link",
+      "none": "Ainda não há links.",
+      "invalidUrl": "Insira um endereço http(s) válido.",
+      "detected": "Detectado: {{provider}} · tipo sugerido: {{kind}}",
+      "kinds": {
+        "manual": "Manual",
+        "diagram": "Diagrama",
+        "video": "Vídeo",
+        "purchase": "Compra",
+        "other": "Outro"
+      },
+      "filter": "Filtrar por tipo",
+      "all": "Todos",
+      "opensNewTab": "abre em uma nova aba",
+      "watch": "Ver vídeo",
+      "youtubeNotice": "Isto carregará conteúdo do YouTube.",
+      "openYoutube": "Abrir no YouTube",
+      "confirmDelete": "Confirmar exclusão",
+      "deleteNamed": "Excluir link {{name}}",
+      "buy": "Comprar",
+      "count_one": "{{count}} link",
+      "count_other": "{{count}} links"
+    }
   },
   "tags": {
     "title": "Etiquetas",
@@ -2984,5 +3026,17 @@
     "preview": "{{from}} → {{to}}",
     "relabel": "Só a moeda muda; o valor é mantido ({{currency}}).",
     "saved": "Moeda atualizada"
+  },
+  "regions": {
+    "NA": "América do Norte",
+    "PAL": "Europa/PAL",
+    "JP": "Japão",
+    "KR": "Coreia",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Ásia",
+    "BR": "Brasil",
+    "RU": "Rússia",
+    "WORLD": "Mundial / sem região"
   }
 }

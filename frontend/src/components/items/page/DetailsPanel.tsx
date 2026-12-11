@@ -2,6 +2,8 @@ import { useTranslation } from "react-i18next";
 import type { ItemEditForm } from "../../../hooks/useItemEditForm";
 import { CONDITIONS, CONDITION_KEYS } from "../../../lib/parts";
 import type { Authenticity, ItemCondition } from "../../../types/item";
+import { useExistingValues } from "../../../hooks/useExistingValues";
+import { ComboBox } from "../../ui/ComboBox";
 import { Input } from "../../ui/Input";
 import { Select } from "../../ui/Select";
 import { ItemIdentityFields } from "../ItemIdentityFields";
@@ -18,6 +20,7 @@ interface DetailsPanelProps {
 /** Main data of the copy: condition, authenticity, edition, source and identity. */
 export function DetailsPanel({ form, supplierName }: DetailsPanelProps) {
   const { t } = useTranslation();
+  const fetchVariations = useExistingValues("variation");
   return (
     <ItemPanel id="item-details" title={t("itemPage.details")}>
       <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2">
@@ -34,7 +37,13 @@ export function DetailsPanel({ form, supplierName }: DetailsPanelProps) {
           options={AUTHENTICITY.map((a) => ({ value: a, label: t(`parts.authenticity.${a}`) }))}
         />
         <Input label={t("items.storage")} value={form.storage} onChange={(e) => form.setStorage(e.target.value)} />
-        <Input label={t("itemPage.edition")} value={form.variant} onChange={(e) => form.setVariant(e.target.value)} />
+        <ComboBox
+          label={t("itemPage.edition")}
+          value={form.variant}
+          onChange={form.setVariant}
+          fetchOptions={fetchVariations}
+          maxLength={200}
+        />
         <Input label={t("items.notes")} value={form.notes} onChange={(e) => form.setNotes(e.target.value)} />
         <div className="md:col-span-2 xl:col-span-1 2xl:col-span-2">
           <PurchaseSourceSelect value={form.source} onChange={form.setSource} />

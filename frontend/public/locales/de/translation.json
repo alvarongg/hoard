@@ -341,6 +341,18 @@
     },
     "select": {
       "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "früherer Wert"
+    },
+    "languageMulti": {
+      "remove": "{{name}} entfernen",
+      "selected": "Gewählte Sprachen",
+      "add": "Sprache hinzufügen…"
+    },
+    "comboBox": {
+      "other": "Andere…",
+      "customName": "{{label}} (andere)"
     }
   },
   "suppliers": {
@@ -1240,7 +1252,9 @@
     "variationPlaceholder": "z.B. mit Spiel / Tastatur / Top-Loader",
     "variationDetails": "Variantendetails",
     "pricechartingLink": "PriceCharting-Link",
-    "invalidUrl": "Muss mit http:// oder https:// beginnen"
+    "invalidUrl": "Muss mit http:// oder https:// beginnen",
+    "language": "Sprachen",
+    "country": "Land der Veröffentlichung"
   },
   "auth": {
     "subtitle": "Zugang zu deiner Sammlung",
@@ -2364,7 +2378,35 @@
     "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat.",
     "agendaTodayEmpty": "Heute ist nichts geplant.",
     "entryDone": "Erledigt",
-    "entryNext": "Nächste"
+    "entryNext": "Nächste",
+    "links": {
+      "title": "Links und Handbücher",
+      "url": "URL",
+      "kind": "Typ",
+      "titleOptional": "Titel (optional)",
+      "add": "Link hinzufügen",
+      "none": "Noch keine Links.",
+      "invalidUrl": "Gültige http(s)-Adresse eingeben.",
+      "detected": "Erkannt: {{provider}} · vorgeschlagener Typ: {{kind}}",
+      "kinds": {
+        "manual": "Handbuch",
+        "diagram": "Diagramm",
+        "video": "Video",
+        "purchase": "Kauf",
+        "other": "Sonstiges"
+      },
+      "filter": "Nach Typ filtern",
+      "all": "Alle",
+      "opensNewTab": "öffnet in neuem Tab",
+      "watch": "Video ansehen",
+      "youtubeNotice": "Dadurch werden Inhalte von YouTube geladen.",
+      "openYoutube": "Auf YouTube öffnen",
+      "confirmDelete": "Löschen bestätigen",
+      "deleteNamed": "Link {{name}} löschen",
+      "buy": "Kaufen",
+      "count_one": "{{count}} Link",
+      "count_other": "{{count}} Links"
+    }
   },
   "tags": {
     "title": "Tags",
@@ -2984,5 +3026,17 @@
     "preview": "{{from}} → {{to}}",
     "relabel": "Nur die Währung ändert sich; der Betrag bleibt ({{currency}}).",
     "saved": "Währung aktualisiert"
+  },
+  "regions": {
+    "NA": "Nordamerika",
+    "PAL": "Europa/PAL",
+    "JP": "Japan",
+    "KR": "Korea",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Asien",
+    "BR": "Brasilien",
+    "RU": "Russland",
+    "WORLD": "Weltweit / regionsfrei"
   }
 }

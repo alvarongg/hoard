@@ -22,7 +22,7 @@ from api.models.item_attachment import ItemAttachment
 from api.models.item_relation import ItemRelation
 from api.models.loan import ItemLoan
 from api.models.location import AuditEntry, AuditSession, Location
-from api.models.maintenance import MaintenanceMaterial, MaintenanceSchedule
+from api.models.maintenance import MaintenanceLink, MaintenanceMaterial, MaintenanceSchedule
 from api.models.part_type import PartType
 from api.models.pending import PendingCompletion
 from api.models.price_history import CatalogPriceHistory
@@ -67,6 +67,7 @@ __all__ = [
     "ItemLoan",
     "ItemTransaction",
     "MainCategory",
+    "MaintenanceLink",
     "MaintenanceMaterial",
     "MaintenanceSchedule",
     "Consumable",

@@ -9,4 +9,7 @@ export { CurrencySelect } from "./CurrencySelect";
 export { CountrySelect } from "./CountrySelect";
 export { LanguageSelect } from "./LanguageSelect";
 export type { IsoSelectProps } from "./IsoSelect";
+export { RegionSelect } from "./RegionSelect";
+export { LanguageMultiSelect } from "./LanguageMultiSelect";
+export { ComboBox } from "./ComboBox";
 export { CurrencyChangeField } from "./CurrencyChangeField";
