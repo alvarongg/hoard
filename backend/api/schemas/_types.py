@@ -28,3 +28,13 @@ def _normalize_barcode_input(value: object) -> str | None:
 
 #: EAN-13 canonical barcode (UPC-A and ISBN-10 are converted on input).
 Barcode = Annotated[str | None, BeforeValidator(_normalize_barcode_input)]
+
+
+def _normalize_currency_input(value: object) -> str:
+    from core.currencies import normalize_currency
+
+    return normalize_currency(str(value))
+
+
+#: Upper-cased ISO 4217 currency code; unknown codes are rejected (HTTP 422).
+CurrencyCode = Annotated[str, BeforeValidator(_normalize_currency_input)]

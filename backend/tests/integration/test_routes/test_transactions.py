@@ -159,3 +159,50 @@ async def test_investment_endpoint(client: AsyncClient) -> None:
     resp = await client.get(f"/api/collection-items/{item}/investment")
     assert resp.status_code == 200
     assert resp.json()["source"] == "transactions"
+
+
+@pytest.mark.asyncio
+async def test_create_unknown_currency_422(client: AsyncClient) -> None:
+    item = await _seed_collection_item()
+    resp = await client.post(
+        f"/api/collection-items/{item}/transactions", json=_payload(currency="QQQ")
+    )
+    assert resp.status_code == 422
+
+
+@pytest.mark.asyncio
+async def test_update_currency_relabels_transaction_keeping_amount(
+    client: AsyncClient,
+) -> None:
+    item = await _seed_collection_item()
+    created = await client.post(
+        f"/api/collection-items/{item}/transactions", json=_payload()
+    )
+    tx_id = created.json()["id"]
+
+    resp = await client.put(
+        f"/api/transactions/{tx_id}",
+        json={"currency": "ars"},
+    )
+
+    assert resp.status_code == 200
+    assert resp.json()["currency"] == "ARS"
+    assert resp.json()["amount"] == "100.00"
+
+
+@pytest.mark.asyncio
+async def test_collection_item_currency_update_validates_and_persists(
+    client: AsyncClient,
+) -> None:
+    item = await _seed_collection_item()
+
+    ok = await client.put(
+        f"/api/items/{item}",
+        json={"purchase_currency": "ars", "current_value_currency": "eur"},
+    )
+    bad = await client.put(f"/api/items/{item}", json={"purchase_currency": "QQQ"})
+
+    assert ok.status_code == 200
+    assert ok.json()["purchase_currency"] == "ARS"
+    assert ok.json()["current_value_currency"] == "EUR"
+    assert bad.status_code == 422

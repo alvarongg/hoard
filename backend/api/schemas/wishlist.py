@@ -8,7 +8,7 @@ from decimal import Decimal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from api.schemas._loaded import loaded_attr
-from api.schemas._types import StrUUID
+from api.schemas._types import CurrencyCode, StrUUID
 from api.schemas.auto_assign import AutoAssigned
 from api.schemas.collection_item import CollectionItemCreate
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
@@ -54,7 +54,7 @@ class WishlistItemBase(BaseModel):
         decimal_places=2,
         description="Maximum price willing to pay",
     )
-    currency: str = Field(
+    currency: CurrencyCode = Field(
         "USD",
         max_length=3,
         description="ISO 4217 currency code",
@@ -154,7 +154,7 @@ class WishlistItemUpdate(BaseModel):
         decimal_places=2,
         description="Maximum price willing to pay",
     )
-    currency: str | None = Field(
+    currency: CurrencyCode | None = Field(
         None,
         max_length=3,
         description="ISO 4217 currency code",
@@ -472,7 +472,7 @@ class SightingBase(BaseModel):
         decimal_places=2,
         description="Price of the item at sighting",
     )
-    currency: str = Field(
+    currency: CurrencyCode = Field(
         "USD",
         max_length=3,
         description="ISO 4217 currency code",
@@ -581,7 +581,7 @@ class SightingUpdate(BaseModel):
     price: Decimal | None = Field(
         None, ge=0, decimal_places=2, description="Price of the item"
     )
-    currency: str | None = Field(
+    currency: CurrencyCode | None = Field(
         None, max_length=3, description="ISO 4217 currency code"
     )
     condition: str | None = Field(None, max_length=50, description="Condition")

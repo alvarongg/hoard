@@ -8,7 +8,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from api.schemas._types import Barcode, StrUUID
+from api.schemas._types import Barcode, CurrencyCode, StrUUID
 from api.schemas.auto_assign import AutoAssigned
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 from api.schemas.smart_list import normalize_tags
@@ -82,7 +82,7 @@ class CollectionItemBase(BaseModel):
         ge=0,
         description="Purchase price of the item",
     )
-    purchase_currency: str = Field(
+    purchase_currency: CurrencyCode = Field(
         "USD",
         max_length=3,
         description="Currency code for the purchase price",
@@ -188,10 +188,15 @@ class CollectionItemUpdate(BaseModel):
         ge=0,
         description="Purchase price of the item",
     )
-    purchase_currency: str | None = Field(
+    purchase_currency: CurrencyCode | None = Field(
         None,
         max_length=3,
         description="Currency code for the purchase price",
+    )
+    current_value_currency: CurrencyCode | None = Field(
+        None,
+        max_length=3,
+        description="Currency code of the current market value",
     )
     purchase_date: date | None = Field(
         None,
@@ -259,6 +264,7 @@ class CollectionItemResponse(BaseModel):
     notes: str | None = Field(None, description="Optional notes")
     purchase_price: Decimal | None = Field(None, description="Purchase price")
     purchase_currency: str = Field("USD", description="Currency code")
+    current_value_currency: str = Field("USD", description="Currency of the current value")
     purchase_date: date | None = Field(None, description="Purchase date")
     acquisition_type: str | None = Field(None, description="Acquisition type")
     storage_location: str | None = Field(None, description="Storage location")
