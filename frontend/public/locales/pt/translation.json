@@ -1231,14 +1231,51 @@
     "title": "Pendentes",
     "description": "Dados faltantes que você pode completar quando quiser.",
     "empty": "Não há pendências.",
-    "missing": "Faltam",
+    "missing": "Falta",
     "markDone": "Preencher {{field}}",
     "entity": {
       "supplier": "Fornecedores",
       "catalog": "Catálogos",
       "catalog_item": "Itens de catálogo",
       "collection_item": "Itens de coleção"
-    }
+    },
+    "entityOne": {
+      "supplier": "Fornecedor",
+      "catalog": "Catálogo",
+      "catalog_item": "Item de catálogo",
+      "collection_item": "Item da coleção"
+    },
+    "field": {
+      "type": "tipo",
+      "city": "cidade",
+      "country": "país",
+      "website": "site",
+      "email": "e-mail",
+      "description": "descrição",
+      "sourceUrl": "URL de origem",
+      "region": "região",
+      "manufacturer": "fabricante",
+      "publisher": "editora",
+      "releaseDate": "data de lançamento"
+    },
+    "complete": "Completar",
+    "completeTitle": "Completar: {{name}}",
+    "completeHelp": "Preencha só o que falta. O que ficar vazio continua pendente.",
+    "choose": "Escolher…",
+    "skip": "Marcar como concluído sem dados",
+    "skipExplain": "Isto remove a pendência sem guardar dados: os campos continuam vazios.",
+    "skipConfirm": "Sim, remover a pendência",
+    "openItem": "Abrir item",
+    "openOwned": "Ver na minha coleção",
+    "gone": "Este elemento já não existe.",
+    "unknownEntity": "(sem nome)",
+    "filterType": "Tipo",
+    "filterField": "Dado em falta",
+    "filterCollection": "Coleção",
+    "all": "Todos",
+    "count": "A mostrar {{shown}} de {{total}}",
+    "noMatch": "Nenhuma pendência corresponde aos filtros.",
+    "showMore": "Mostrar mais"
   },
   "catalogItemEdit": {
     "edit": "Editar item",
@@ -1253,6 +1290,7 @@
     "variationDetails": "Detalhes da variante",
     "pricechartingLink": "Link do PriceCharting",
     "invalidUrl": "Deve começar com http:// ou https://",
+    "releaseDate": "Data de lançamento",
     "language": "Idiomas",
     "country": "País de publicação"
   },

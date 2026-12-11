@@ -13,6 +13,8 @@ from api.models.pending import (
     STATUS_RESOLVED,
     PendingCompletion,
 )
+from api.schemas.pending import PendingResponse
+from api.services.pending_enricher import PendingEnricher
 from core.exceptions import NotFoundError, ValidationError
 
 
@@ -64,6 +66,13 @@ class PendingService:
         stmt = stmt.order_by(PendingCompletion.created_at.desc())
         result = await self._db.execute(stmt)
         return list(result.scalars().all())
+
+    async def list_enriched(
+        self, status: str = STATUS_OPEN, entity_type: str | None = None
+    ) -> list[PendingResponse]:
+        """List pendings with a description of the entity each refers to."""
+        pendings = await self.list(status=status, entity_type=entity_type)
+        return await PendingEnricher(self._db).enrich(pendings)
 
     async def resolve(
         self, pending_id: str, completed_fields: list[str]

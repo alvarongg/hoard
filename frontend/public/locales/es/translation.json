@@ -1231,14 +1231,51 @@
     "title": "Pendientes",
     "description": "Datos faltantes que podés completar cuando quieras.",
     "empty": "No hay pendientes.",
-    "missing": "Faltan",
+    "missing": "Falta",
     "markDone": "Completar {{field}}",
     "entity": {
       "supplier": "Proveedores",
       "catalog": "Catálogos",
       "catalog_item": "Ítems de catálogo",
       "collection_item": "Ítems de colección"
-    }
+    },
+    "entityOne": {
+      "supplier": "Proveedor",
+      "catalog": "Catálogo",
+      "catalog_item": "Ítem de catálogo",
+      "collection_item": "Ítem de colección"
+    },
+    "field": {
+      "type": "tipo",
+      "city": "ciudad",
+      "country": "país",
+      "website": "sitio web",
+      "email": "correo",
+      "description": "descripción",
+      "sourceUrl": "URL de origen",
+      "region": "región",
+      "manufacturer": "fabricante",
+      "publisher": "editor",
+      "releaseDate": "fecha de lanzamiento"
+    },
+    "complete": "Completar",
+    "completeTitle": "Completar: {{name}}",
+    "completeHelp": "Rellená solo lo que falta. Lo que dejes vacío sigue pendiente.",
+    "choose": "Elegir…",
+    "skip": "Marcar como completado sin datos",
+    "skipExplain": "Esto quita el pendiente sin guardar ningún dato: los campos seguirán vacíos.",
+    "skipConfirm": "Sí, quitar el pendiente",
+    "openItem": "Abrir ítem",
+    "openOwned": "Ver en mi colección",
+    "gone": "Este elemento ya no existe.",
+    "unknownEntity": "(sin nombre)",
+    "filterType": "Tipo",
+    "filterField": "Dato que falta",
+    "filterCollection": "Colección",
+    "all": "Todos",
+    "count": "Mostrando {{shown}} de {{total}}",
+    "noMatch": "Ningún pendiente coincide con los filtros.",
+    "showMore": "Mostrar más"
   },
   "catalogItemEdit": {
     "edit": "Editar ítem",
@@ -1253,6 +1290,7 @@
     "variationDetails": "Detalle de la variante",
     "pricechartingLink": "Enlace de PriceCharting",
     "invalidUrl": "Debe empezar con http:// o https://",
+    "releaseDate": "Fecha de lanzamiento",
     "language": "Idiomas",
     "country": "País de publicación"
   },

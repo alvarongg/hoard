@@ -20,6 +20,7 @@ export interface ComboBoxProps {
   disabled?: boolean;
   error?: string;
   id?: string;
+  autoFocus?: boolean;
 }
 
 /**
@@ -29,7 +30,7 @@ export interface ComboBoxProps {
  */
 export function ComboBox({
   label, value, onChange, options = [], fetchOptions, customLabel, maxLength = 200,
-  disabled, error, id,
+  disabled, error, id, autoFocus,
 }: ComboBoxProps) {
   const { t } = useTranslation();
   const [loaded, setLoaded] = useState<string[]>([]);
@@ -66,6 +67,7 @@ export function ComboBox({
     <div className="flex flex-col gap-3">
       <Select
         id={id}
+        autoFocus={autoFocus}
         label={label}
         options={selectOptions}
         value={custom ? COMBO_CUSTOM : value}

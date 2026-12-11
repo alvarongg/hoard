@@ -1231,14 +1231,51 @@
     "title": "Ausstehend",
     "description": "Fehlende Daten, die Sie jederzeit ergänzen können.",
     "empty": "Keine ausstehenden Elemente.",
-    "missing": "Fehlend",
+    "missing": "Fehlt",
     "markDone": "{{field}} ergänzen",
     "entity": {
       "supplier": "Lieferanten",
       "catalog": "Kataloge",
       "catalog_item": "Katalogeinträge",
       "collection_item": "Sammlungseinträge"
-    }
+    },
+    "entityOne": {
+      "supplier": "Lieferant",
+      "catalog": "Katalog",
+      "catalog_item": "Katalogeintrag",
+      "collection_item": "Sammlungseintrag"
+    },
+    "field": {
+      "type": "Typ",
+      "city": "Stadt",
+      "country": "Land",
+      "website": "Website",
+      "email": "E-Mail",
+      "description": "Beschreibung",
+      "sourceUrl": "Quell-URL",
+      "region": "Region",
+      "manufacturer": "Hersteller",
+      "publisher": "Verlag",
+      "releaseDate": "Erscheinungsdatum"
+    },
+    "complete": "Vervollständigen",
+    "completeTitle": "Vervollständigen: {{name}}",
+    "completeHelp": "Nur Fehlendes ausfüllen. Leere Felder bleiben offen.",
+    "choose": "Auswählen…",
+    "skip": "Ohne Daten als erledigt markieren",
+    "skipExplain": "Das entfernt den offenen Punkt, ohne Daten zu speichern: Die Felder bleiben leer.",
+    "skipConfirm": "Ja, offenen Punkt entfernen",
+    "openItem": "Eintrag öffnen",
+    "openOwned": "In meiner Sammlung ansehen",
+    "gone": "Dieser Eintrag existiert nicht mehr.",
+    "unknownEntity": "(ohne Namen)",
+    "filterType": "Typ",
+    "filterField": "Fehlende Angabe",
+    "filterCollection": "Sammlung",
+    "all": "Alle",
+    "count": "{{shown}} von {{total}} angezeigt",
+    "noMatch": "Kein offener Punkt passt zu den Filtern.",
+    "showMore": "Mehr anzeigen"
   },
   "catalogItemEdit": {
     "edit": "Element bearbeiten",
@@ -1253,6 +1290,7 @@
     "variationDetails": "Variantendetails",
     "pricechartingLink": "PriceCharting-Link",
     "invalidUrl": "Muss mit http:// oder https:// beginnen",
+    "releaseDate": "Erscheinungsdatum",
     "language": "Sprachen",
     "country": "Land der Veröffentlichung"
   },

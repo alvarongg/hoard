@@ -25,6 +25,8 @@ interface CatalogItemEditFormProps {
   onSubmit: (data: CatalogItemUpdate) => void;
   onCancel: () => void;
   isLoading?: boolean;
+  /** Field to focus on open (deep link from the Pending page). */
+  focusField?: string;
 }
 
 export function CatalogItemEditForm({
@@ -32,10 +34,12 @@ export function CatalogItemEditForm({
   onSubmit,
   onCancel,
   isLoading = false,
+  focusField,
 }: CatalogItemEditFormProps) {
   const { t } = useTranslation();
   const [title, setTitle] = useState(item.title);
   const [description, setDescription] = useState(item.description ?? "");
+  const [releaseDate, setReleaseDate] = useState(item.releaseDate ?? "");
   const initialRegion = normalizeRegion(item.region);
   const [region, setRegion] = useState(initialRegion);
   const initialLanguage = item.language ?? "";
@@ -85,6 +89,7 @@ export function CatalogItemEditForm({
       ...vocabularyChange,
       title: title.trim(),
       description: description.trim() || null,
+      releaseDate: releaseDate || null,
       manufacturer: manufacturer.trim() || null,
       publisher: publisher.trim() || null,
       developer: developer.trim() || null,
@@ -125,12 +130,14 @@ export function CatalogItemEditForm({
       <div className="grid gap-2 md:grid-cols-3">
         <ComboBox
           label={t("catalogItemEdit.manufacturer")}
+          autoFocus={focusField === "manufacturer"}
           value={manufacturer}
           onChange={setManufacturer}
           fetchOptions={fetchManufacturers}
         />
         <ComboBox
           label={t("catalogItemEdit.publisher")}
+          autoFocus={focusField === "publisher"}
           value={publisher}
           onChange={setPublisher}
           fetchOptions={fetchPublishers}
@@ -142,6 +149,13 @@ export function CatalogItemEditForm({
           fetchOptions={fetchDevelopers}
         />
       </div>
+      <Input
+        label={t("catalogItemEdit.releaseDate")}
+        type="date"
+        value={releaseDate}
+        autoFocus={focusField === "release_date"}
+        onChange={(e) => setReleaseDate(e.target.value)}
+      />
       <ComboBox
         label={t("catalogItemEdit.variation")}
         value={variation}
