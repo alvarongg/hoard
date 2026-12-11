@@ -121,7 +121,7 @@ export function Sidebar() {
   return (
     <aside
       data-collapsed={collapsed}
-      className={`sticky top-0 hidden h-screen shrink-0 flex-col self-start border-r border-border bg-surface transition-[width] duration-200 motion-reduce:transition-none lg:flex ${collapsed ? "w-[4.5rem]" : "w-64"}`}
+      className={`sticky top-0 z-40 hidden h-screen shrink-0 flex-col self-start border-r border-border bg-surface transition-[width] duration-200 motion-reduce:transition-none lg:flex ${collapsed ? "w-[4.5rem]" : "w-64"}`}
     >
       <NavLink
         to="/"
