@@ -1,3 +1,5 @@
+import { ComboBox } from "../ui/ComboBox";
+import { useExistingValues } from "../../hooks/useExistingValues";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -18,6 +20,7 @@ export function CatalogQuickAdd({
   const { t } = useTranslation();
   const [name, setName] = useState("");
   const [tematica, setTematica] = useState("");
+  const fetchThemes = useExistingValues("collection_theme");
 
   return (
     <fieldset className="rounded border border-border-strong p-3">
@@ -31,11 +34,12 @@ export function CatalogQuickAdd({
           onChange={(e) => setName(e.target.value)}
           required
         />
-        <Input
+        <ComboBox
           label={t("collector.catalogQuickAdd.tematica")}
           value={tematica}
-          onChange={(e) => setTematica(e.target.value)}
-          required
+          onChange={setTematica}
+          fetchOptions={fetchThemes}
+          maxLength={100}
         />
         <div className="flex gap-2">
           <Button requiresWrite

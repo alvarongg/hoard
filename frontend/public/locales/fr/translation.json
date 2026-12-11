@@ -865,7 +865,14 @@
     "assign": "Attribuer",
     "unassign": "Retirer",
     "quantityUsed": "Quantité utilisée",
-    "empty": "Aucun accessoire"
+    "empty": "Aucun accessoire",
+    "categories": {
+      "protective_case": "Boîtier de protection",
+      "sleeve": "Pochette",
+      "display_stand": "Support d'exposition",
+      "storage_box": "Boîte de rangement",
+      "grading_holder": "Boîtier de gradation"
+    }
   },
   "consumables": {
     "title": "Stock",
@@ -2444,13 +2451,20 @@
       "buy": "Acheter",
       "count_one": "{{count}} lien",
       "count_other": "{{count}} liens"
+    },
+    "types": {
+      "battery_change": "Changement de pile",
+      "cleaning": "Nettoyage",
+      "lubrication": "Lubrification",
+      "calibration": "Étalonnage"
     }
   },
   "tags": {
     "title": "Étiquettes",
     "add": "Ajouter une étiquette",
     "placeholder": "Nouvelle étiquette puis Entrée",
-    "remove": "Retirer l'étiquette {{tag}}"
+    "remove": "Retirer l'étiquette {{tag}}",
+    "pickExisting": "Étiquette existante…"
   },
   "smartLists": {
     "title": "Listes intelligentes",
@@ -2545,7 +2559,9 @@
       "room": "pièce",
       "furniture": "meuble",
       "shelf": "étagère",
-      "box": "boîte"
+      "box": "boîte",
+      "cabinet": "armoire",
+      "drawer": "tiroir"
     },
     "itemsTable": "Objets dans cet emplacement",
     "selectAll": "Sélectionner tous les objets",

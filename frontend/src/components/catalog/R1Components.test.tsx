@@ -201,7 +201,7 @@ describe("CatalogItemPartsEditor", () => {
     const user = userEvent.setup();
     wrap(<CatalogItemPartsEditor itemId="i1" catalogId="c1" />);
     await screen.findByTestId("part-row-box");
-    await user.type(screen.getByLabelText("partsEditor.addFromLibrary"), "Garantía");
+    await user.selectOptions(screen.getByLabelText("partsEditor.addFromLibrary"), "warranty_card");
     await user.click(screen.getByRole("button", { name: "partsEditor.add" }));
     expect(await screen.findByTestId("part-row-warranty_card")).toBeInTheDocument();
     await user.click(screen.getByLabelText("partsEditor.defaultOf:parts.names.warranty_card"));

@@ -21,6 +21,8 @@ export interface ComboBoxProps {
   error?: string;
   id?: string;
   autoFocus?: boolean;
+  /** Display label of a stored value (e.g. stable key -> translated text); defaults to the value. */
+  getLabel?: (value: string) => string;
 }
 
 /**
@@ -30,7 +32,7 @@ export interface ComboBoxProps {
  */
 export function ComboBox({
   label, value, onChange, options = [], fetchOptions, customLabel, maxLength = 200,
-  disabled, error, id, autoFocus,
+  disabled, error, id, autoFocus, getLabel,
 }: ComboBoxProps) {
   const { t } = useTranslation();
   const [loaded, setLoaded] = useState<string[]>([]);
@@ -49,7 +51,7 @@ export function ComboBox({
   if (value && !known.includes(value) && !custom) known.unshift(value);
   const selectOptions = [
     { value: "", label: t("ui.select.none") },
-    ...known.map((v) => ({ value: v, label: v })),
+    ...known.map((v) => ({ value: v, label: getLabel ? getLabel(v) : v })),
     { value: COMBO_CUSTOM, label: `✏ ${t("ui.comboBox.other")}` },
   ];
 

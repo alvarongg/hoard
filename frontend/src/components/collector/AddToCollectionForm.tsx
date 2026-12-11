@@ -1,3 +1,4 @@
+import { MaintenanceTypeCombo } from "../maintenance/MaintenanceTypeCombo";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -265,10 +266,10 @@ export function AddToCollectionForm({
       </label>
       {needsMaintenance && (
         <div className="flex gap-2 pl-6">
-          <Input
+          <MaintenanceTypeCombo
             label={t("collector.addToCollection.maintenanceType")}
             value={maintenanceType}
-            onChange={(e) => setMaintenanceType(e.target.value)}
+            onChange={setMaintenanceType}
           />
           <Input
             label={t("collector.addToCollection.maintenanceDue")}

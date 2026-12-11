@@ -34,6 +34,18 @@ describe("TagsEditor", () => {
     expect(onChange).not.toHaveBeenCalled();
   });
 
+  it("adds an existing tag chosen from the list and hides already used ones", async () => {
+    const onChange = vi.fn();
+    render(<TagsEditor tags={["boxed"]} onChange={onChange} />);
+    await userEvent.selectOptions(screen.getByLabelText("tags.pickExisting"), "rare");
+    expect(onChange).toHaveBeenCalledWith(["boxed", "rare"]);
+  });
+
+  it("hides the existing-tag list when every known tag is already used", () => {
+    render(<TagsEditor tags={["rare"]} onChange={vi.fn()} />);
+    expect(screen.queryByLabelText("tags.pickExisting")).not.toBeInTheDocument();
+  });
+
   it("removes a tag with its button", async () => {
     const onChange = vi.fn();
     render(<TagsEditor tags={["a", "b"]} onChange={onChange} />);

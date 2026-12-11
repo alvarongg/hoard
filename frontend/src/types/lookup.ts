@@ -23,7 +23,8 @@ export type LookupValueField =
   | "manufacturer"
   | "publisher"
   | "developer"
-  | "variation";
+  | "variation"
+  | "brand";
 
 export interface ExistingValue {
   value: string;
