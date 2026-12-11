@@ -28,7 +28,7 @@ function readFileText(file: File): Promise<string> {
 }
 
 const FIELD_CLASS =
-  "w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-content focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent";
+  "w-full min-w-0 rounded-md border border-border bg-surface px-3 py-2 text-sm text-content focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent";
 
 export function PriceImportWizard() {
   const { t } = useTranslation();
@@ -72,7 +72,7 @@ export function PriceImportWizard() {
   const canCommit = ready && report !== null && !report.committed && report.ok + report.duplicates > 0;
 
   return (
-    <div className="grid gap-4 lg:grid-cols-2">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
       <Card>
         <CardHeader>
           <CardTitle>{t("priceImport.fileTitle")}</CardTitle>
@@ -130,7 +130,7 @@ export function PriceImportWizard() {
           <CardDescription>{t("priceImport.defaultsHint")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
-          <div className="grid gap-2 sm:grid-cols-3">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2">
             <CurrencySelect
               id={`${uid}-cur`}
               label={t("priceImport.defaultCurrency")}

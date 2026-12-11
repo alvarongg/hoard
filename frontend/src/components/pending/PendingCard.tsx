@@ -12,7 +12,7 @@ interface PendingCardProps {
   onComplete: (pending: Pending) => void;
 }
 
-const LINK_CLASS = "font-medium text-accent underline-offset-2 hover:underline";
+const LINK_CLASS = "font-medium text-accent-fg underline-offset-2 hover:underline";
 
 /** One pending: WHAT it refers to, WHAT is missing, and how to open / complete it. */
 export function PendingCard({ pending, onComplete }: PendingCardProps) {

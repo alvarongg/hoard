@@ -37,7 +37,7 @@ export function IsoSelect({
   const selectId = id ?? generated;
   const errorId = `${selectId}-error`;
   return (
-    <div className="flex flex-col gap-1">
+    <div className="flex min-w-0 max-w-full flex-col gap-1">
       <label htmlFor={selectId} className="text-sm font-medium text-content">
         {label}
         {required && <span aria-hidden="true"> *</span>}
@@ -50,7 +50,7 @@ export function IsoSelect({
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? errorId : undefined}
         onChange={(e) => onChange(e.target.value)}
-        className={`hoard-select rounded-md border bg-surface px-3 py-2 text-sm text-content focus:outline-none focus:ring-2 focus:ring-accent ${
+        className={`hoard-select min-w-[min(100%,13rem)] rounded-md border bg-surface px-3 py-2 text-sm text-content focus:outline-none focus:ring-2 focus:ring-accent ${
           error ? "border-danger" : "border-border-strong"
         } ${className}`}
       >
