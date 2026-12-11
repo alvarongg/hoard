@@ -320,6 +320,18 @@
     },
     "select": {
       "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "previous value"
+    },
+    "languageMulti": {
+      "remove": "Remove {{name}}",
+      "selected": "Selected languages",
+      "add": "Add language…"
+    },
+    "comboBox": {
+      "other": "Other…",
+      "customName": "{{label}} (other)"
     }
   },
   "suppliers": {
@@ -1218,7 +1230,9 @@
     "variationPlaceholder": "e.g. with game / keyboard / top-loader",
     "variationDetails": "Variant details",
     "pricechartingLink": "PriceCharting link",
-    "invalidUrl": "Must start with http:// or https://"
+    "invalidUrl": "Must start with http:// or https://",
+    "language": "Languages",
+    "country": "Country of publication"
   },
   "auth": {
     "subtitle": "Sign in to your collection",
@@ -2962,5 +2976,17 @@
     "preview": "{{from}} → {{to}}",
     "relabel": "Only the currency changes; the amount stays as it is ({{currency}}).",
     "saved": "Currency updated"
+  },
+  "regions": {
+    "NA": "North America",
+    "PAL": "Europe/PAL",
+    "JP": "Japan",
+    "KR": "Korea",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Asia",
+    "BR": "Brazil",
+    "RU": "Russia",
+    "WORLD": "Worldwide / region free"
   }
 }

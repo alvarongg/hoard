@@ -23,6 +23,7 @@ import { Input } from "../ui/Input";
 import { ItemCover } from "../ui/ItemCover";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { Modal } from "../ui/Modal";
+import { CountrySelect } from "../ui/CountrySelect";
 import { CurrencySelect } from "../ui/CurrencySelect";
 import { Select } from "../ui/Select";
 import { CustomFieldsEditor } from "./CustomFieldsEditor";
@@ -372,11 +373,11 @@ function ItemFormStep({
             />
           )}
           <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
-            <Input
+            <CountrySelect
               label={t("addItem.country")}
-              maxLength={2}
               value={country}
-              onChange={(e) => setCountry(e.target.value)}
+              includeEmpty
+              onChange={setCountry}
             />
             <Input label={t("items.storage")} value={storage} onChange={(e) => setStorage(e.target.value)} />
             <Input

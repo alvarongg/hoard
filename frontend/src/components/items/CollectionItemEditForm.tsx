@@ -6,20 +6,15 @@ import type {
   CollectionItemUpdate,
   ItemCondition,
 } from "../../types/item";
+import { countryCodeFromName } from "../../lib/countries";
+import { CONDITIONS } from "../../lib/parts";
+import { normalizeRegion } from "../../lib/regions";
+import { RegionSelect } from "../ui/RegionSelect";
 import { Button } from "../ui/Button";
 import { CountrySelect } from "../ui/CountrySelect";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 
-const CONDITIONS: ItemCondition[] = [
-  "sealed",
-  "mint",
-  "near_mint",
-  "excellent",
-  "good",
-  "fair",
-  "poor",
-];
 
 interface CollectionItemEditFormProps {
   item: CollectionItem;
@@ -47,8 +42,10 @@ export function CollectionItemEditForm({
     item.storageLocation ?? "",
   );
   const [countryOfOrigin, setCountryOfOrigin] = useState(
-    item.countryOfOrigin ?? "",
+    () => countryCodeFromName(item.countryOfOrigin ?? "") ?? item.countryOfOrigin ?? "",
   );
+  const initialRegion = normalizeRegion(item.region);
+  const [region, setRegion] = useState(initialRegion);
   const [isAuthentic, setIsAuthentic] = useState(item.isAuthentic);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -61,6 +58,8 @@ export function CollectionItemEditForm({
       storageLocation: storageLocation.trim() || undefined,
       countryOfOrigin: countryOfOrigin.trim().toUpperCase() || undefined,
       isAuthentic,
+      // Only sent when changed, so a legacy value is never rejected by an unrelated edit.
+      ...(region !== initialRegion ? { region } : {}),
     });
   };
 
@@ -88,6 +87,11 @@ export function CollectionItemEditForm({
         value={countryOfOrigin}
         includeEmpty
         onChange={setCountryOfOrigin}
+      />
+      <RegionSelect
+        label={t("itemExtras.identity.region")}
+        value={region}
+        onChange={setRegion}
       />
       <Input
         label={t("collector.addToCollection.price")}

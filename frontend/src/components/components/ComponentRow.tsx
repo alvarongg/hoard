@@ -10,6 +10,8 @@ import { useTranslation } from "react-i18next";
 import type { ComponentTemplateEntry } from "../../types/itemComponent";
 import { useItemComponentMutations, type OnCompletenessChange } from "../../hooks/useItemComponents";
 import { useAnnouncement } from "../../hooks/useAnnouncement";
+import { CONDITIONS, CONDITION_KEYS } from "../../lib/parts";
+import { SelectControl } from "../ui/Select";
 
 interface ComponentRowProps {
   /** The template entry for this component */
@@ -126,13 +128,20 @@ export function ComponentRow({
               >
                 {t("components.condition")}
               </label>
-              <input
-                type="text"
+              <SelectControl
                 id={`condition-${entry.standardComponentId}`}
                 value={condition}
                 onChange={(e) => setCondition(e.target.value)}
-                className="mt-1 block w-full rounded-md border-border-strong shadow-sm focus:border-accent focus:ring-accent sm:text-sm"
-              />
+                className="mt-1 block min-h-[44px] w-full"
+              >
+                <option value="">{t("ui.select.none")}</option>
+                {condition && !CONDITIONS.some((c) => c === condition) && (
+                  <option value={condition}>{condition}</option>
+                )}
+                {CONDITIONS.map((c) => (
+                  <option key={c} value={c}>{t(CONDITION_KEYS[c])}</option>
+                ))}
+              </SelectControl>
             </div>
             <div>
               <label
