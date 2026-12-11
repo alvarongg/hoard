@@ -67,7 +67,7 @@ describe("CatalogItemEditForm", () => {
     await userEvent.selectOptions(screen.getByLabelText("catalogItemEdit.country"), "ES");
     await userEvent.click(screen.getByRole("button", { name: "common.save" }));
     expect(onSubmit).toHaveBeenCalledWith(
-      expect.objectContaining({ region: "NA/PAL/JP", language: "En,Fr,De", country: "ES" }),
+      expect.objectContaining({ region: "JP/NA/PAL", language: "En,Fr,De", country: "ES" }),
     );
   });
 

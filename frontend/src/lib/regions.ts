@@ -3,7 +3,7 @@
  * Mirrors backend/core/regions.py (a parity test keeps both in sync).
  */
 export const CANONICAL_REGIONS: readonly string[] = [
-  "NA", "PAL", "JP", "KR", "TW", "CN", "ASIA", "BR", "RU", "WORLD",
+  "JP", "NA", "PAL", "TW", "CN", "ASIA", "KR", "BR", "RU", "WORLD",
 ];
 
 /** Legacy values of the old copy form, mapped on read and on save. */

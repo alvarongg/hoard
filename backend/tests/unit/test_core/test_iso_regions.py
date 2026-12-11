@@ -124,3 +124,11 @@ class TestSchemas:
     def test_importer_schema_stays_tolerant(self) -> None:
         item = CatalogItemCreate(catalog_id="c", title="T", region="NTSC", language="English")
         assert (item.region, item.language) == ("NTSC", "English")
+
+
+class TestCanonicalOrderMatchesCatalog:
+    def test_order_follows_the_existing_catalog_combinations(self) -> None:
+        assert normalize_region("NA/JP") == "JP/NA"
+        assert normalize_region("PAL/BR") == "PAL/BR"
+        assert normalize_region("BR/PAL") == "PAL/BR"
+        assert normalize_region("KR/ASIA") == "ASIA/KR"

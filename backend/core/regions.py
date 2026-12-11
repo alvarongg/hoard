@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
-#: Canonical order; combinations are stored joined with '/' in this order.
+#: Canonical order; combinations are stored joined with '/' in this order. It is the
+#: order most imported catalog rows already use ('JP/NA/PAL', 'NA/PAL/BR', 'JP/ASIA').
 CANONICAL_REGIONS: tuple[str, ...] = (
-    "NA", "PAL", "JP", "KR", "TW", "CN", "ASIA", "BR", "RU", "WORLD",
+    "JP", "NA", "PAL", "TW", "CN", "ASIA", "KR", "BR", "RU", "WORLD",
 )
 
 #: Legacy values of the copy form, mapped on read and on save.
