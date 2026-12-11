@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { WishlistItem, WishlistItemCreate, WishlistItemUpdate, Priority, Urgency } from "../../types/wishlist";
+import { CurrencyChangeField } from "../ui/CurrencyChangeField";
 import { Input } from "../ui/Input";
 import { useCollections } from "../../hooks/useCollections";
 import { SelectControl } from "../ui/Select";
@@ -199,21 +200,19 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
           error={errors.maxPrice}
         />
 
-        <div>
-          <label htmlFor="currency" className="block text-sm font-medium text-content">
-            {t("wishlist.form.currency")}
-          </label>
-          <SelectControl
-            id="currency"
-            value={formData.currency}
-            onChange={(e) => handleChange("currency", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          >
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
-            <option value="GBP">GBP</option>
-          </SelectControl>
-        </div>
+        <CurrencyChangeField
+          id="currency"
+          label={t("wishlist.form.currency")}
+          currency={formData.currency}
+          amount={item?.maxPrice != null ? Number(item.maxPrice) : null}
+          onChange={({ currency, amount }) =>
+            setFormData((prev) => ({
+              ...prev,
+              currency,
+              maxPrice: amount !== undefined ? String(amount) : prev.maxPrice,
+            }))
+          }
+        />
       </div>
 
       <Input

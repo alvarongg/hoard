@@ -313,7 +313,14 @@
     "clearFilters": "Clear filters",
     "filtersToggle": "Filters ({{count}})",
     "moreActions": "More actions",
-    "tabsScrollHint": "Scroll to see more tabs"
+    "tabsScrollHint": "Scroll to see more tabs",
+    "currencySelect": {
+      "common": "Common",
+      "all": "All currencies"
+    },
+    "select": {
+      "none": "—"
+    }
   },
   "suppliers": {
     "title": "Suppliers",
@@ -2945,5 +2952,15 @@
       "open": "Open",
       "openNamed": "Open {{name}}"
     }
+  },
+  "currencyChange": {
+    "title": "Currency",
+    "purchase": "Purchase currency",
+    "value": "Current value currency",
+    "convert": "Convert the amount at the current rate",
+    "noRate": "No exchange rate available for this pair: the amount is kept and only the currency changes.",
+    "preview": "{{from}} → {{to}}",
+    "relabel": "Only the currency changes; the amount stays as it is ({{currency}}).",
+    "saved": "Currency updated"
   }
 }

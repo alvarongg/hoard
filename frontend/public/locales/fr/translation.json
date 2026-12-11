@@ -313,7 +313,14 @@
     "clearFilters": "Effacer les filtres",
     "filtersToggle": "Filtres ({{count}})",
     "moreActions": "Plus d’actions",
-    "tabsScrollHint": "Faites défiler pour voir plus d'onglets"
+    "tabsScrollHint": "Faites défiler pour voir plus d'onglets",
+    "currencySelect": {
+      "common": "Courantes",
+      "all": "Toutes les devises"
+    },
+    "select": {
+      "none": "—"
+    }
   },
   "suppliers": {
     "title": "Fournisseurs",
@@ -2945,5 +2952,15 @@
       "open": "Ouvrir",
       "openNamed": "Ouvrir {{name}}"
     }
+  },
+  "currencyChange": {
+    "title": "Devise",
+    "purchase": "Devise d’achat",
+    "value": "Devise de la valeur actuelle",
+    "convert": "Convertir le montant au taux actuel",
+    "noRate": "Aucun taux de change pour cette paire : le montant est conservé et seule la devise change.",
+    "preview": "{{from}} → {{to}}",
+    "relabel": "Seule la devise change ; le montant est conservé ({{currency}}).",
+    "saved": "Devise mise à jour"
   }
 }

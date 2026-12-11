@@ -7,6 +7,7 @@ import type {
   ItemCondition,
 } from "../../types/item";
 import { Button } from "../ui/Button";
+import { CountrySelect } from "../ui/CountrySelect";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 
@@ -82,11 +83,11 @@ export function CollectionItemEditForm({
         />
         {t("collector.addToCollection.bootleg")}
       </label>
-      <Input
+      <CountrySelect
         label={t("collector.addToCollection.country")}
         value={countryOfOrigin}
-        maxLength={2}
-        onChange={(e) => setCountryOfOrigin(e.target.value.toUpperCase())}
+        includeEmpty
+        onChange={setCountryOfOrigin}
       />
       <Input
         label={t("collector.addToCollection.price")}

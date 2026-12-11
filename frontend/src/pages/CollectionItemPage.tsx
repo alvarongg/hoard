@@ -109,7 +109,11 @@ export function CollectionItemPage() {
           ),
           precios: (
             <ReadOnlyFieldset>
-              <PricesTab item={data} />
+              <PricesTab
+                item={data}
+                onSave={(payload, done) => update.mutate(payload, { onSuccess: done })}
+                isSaving={update.isPending}
+              />
             </ReadOnlyFieldset>
           ),
           historial: (
