@@ -75,10 +75,10 @@ export function CollectionDetailPage() {
         <div className="flex flex-wrap items-center gap-2 sm:gap-3">
         <MoreActionsMenu>
         <nav aria-label={t("gaps.views")} className="flex flex-wrap items-center gap-3">
-          <Link to={`/collections/${id}/gaps`} className="inline-flex min-h-11 items-center text-sm text-accent-fg underline sm:min-h-0">
+          <Link to={`/collections/${id}/gaps`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-sm text-accent-fg underline sm:min-h-0 sm:min-w-0">
             {t("gaps.title")}
           </Link>
-          <Link to={`/collections/${id}/shelf`} className="inline-flex min-h-11 items-center text-sm text-accent-fg underline sm:min-h-0">
+          <Link to={`/collections/${id}/shelf`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-sm text-accent-fg underline sm:min-h-0 sm:min-w-0">
             {t("shelf.title")}
           </Link>
         </nav>

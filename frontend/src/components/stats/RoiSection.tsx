@@ -55,7 +55,7 @@ export function RoiSection() {
     <section aria-label={t("roi.title")} className="mt-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h2 className="text-lg font-semibold text-content">{t("roi.title")}</h2>
-        <div className="flex items-end gap-3">
+        <div className="flex min-w-0 max-w-full flex-wrap items-end gap-3">
           <CurrencySelect
             label={t("roi.currency")}
             value={currency}
