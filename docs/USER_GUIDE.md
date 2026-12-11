@@ -259,7 +259,7 @@ Las portadas de wishlist, ejemplares, "Mis ítems", estantería y faltantes usan
 ## Otras secciones
 
 - **Proveedores**: tiendas y vendedores con país; alta rápida desde el formulario de compra; listado de compras por proveedor.
-- **Pendientes**: registros creados con datos faltantes (por ejemplo desde las altas rápidas de proveedor o catálogo) que podés completar cuando quieras; se cierran solos al completar todos los campos.
+- **Pendientes** (`/pending`): datos faltantes de altas rápidas (proveedores, catálogos, ítems de catálogo). Cada tarjeta muestra **a qué se refiere** (portada, título, catálogo, región, año, colección y subcategoría) y **qué falta** como chips con el nombre del campo. El título y **Abrir ítem** llevan a la ficha (el ítem de catálogo se abre con el editor y el foco en el primer campo que falta; si lo tenés en una colección, «Ver en mi colección» abre tu ejemplar). **Completar** abre un formulario solo con los campos faltantes (desplegable cuando la lista es cerrada, p. ej. tipo de proveedor); al guardar se escriben en el ítem real y el pendiente se cierra por esos campos. **Marcar como completado sin datos** (con confirmación) quita el pendiente sin guardar nada. Filtros por tipo, dato faltante y colección; «Mostrar más» de a 20. Una cuenta de solo lectura puede abrir los ítems pero no completar.
 - **Accesorios**: stock de protectores (cajas, fundas) con alerta de stock bajo y asignación a ítems.
 - **Estadísticas** (`/stats`): totales por colección y categoría, valoración, línea de tiempo y ROI.
 
