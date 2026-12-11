@@ -2,6 +2,9 @@ import { useState, useId } from "react";
 import { useTranslation } from "react-i18next";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
+import { CurrencySelect } from "../ui/CurrencySelect";
+import { VocabSelect } from "../ui/VocabSelect";
+import { CONDITION_OPTIONS, PRICE_CONDITION_OPTIONS } from "../../lib/conditions";
 import type { PriceHistoryCreate } from "../../types/priceHistory";
 
 interface PriceHistoryFormProps {
@@ -67,10 +70,14 @@ export function PriceHistoryForm({
         {t("priceHistory.add")}
       </h3>
       <div className="space-y-3">
-        <Input
+        <VocabSelect
           label={t("priceHistory.condition")}
           value={condition}
-          onChange={(e) => setCondition(e.target.value)}
+          onChange={setCondition}
+          options={PRICE_CONDITION_OPTIONS}
+          mainGroupLabel={t("vocab.groupMarket")}
+          extraOptions={CONDITION_OPTIONS}
+          extraGroupLabel={t("vocab.groupCollector")}
           error={errors.condition}
         />
         <label className="flex items-center gap-2 text-sm">
@@ -90,11 +97,10 @@ export function PriceHistoryForm({
           onChange={(e) => setPrice(e.target.value)}
           error={errors.price}
         />
-        <Input
+        <CurrencySelect
           label={t("priceHistory.currency")}
           value={currency}
-          maxLength={3}
-          onChange={(e) => setCurrency(e.target.value.toUpperCase())}
+          onChange={setCurrency}
         />
         <Input
           label={t("priceHistory.source")}

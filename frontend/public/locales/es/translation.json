@@ -304,6 +304,27 @@
       "incomplete": "El artículo está incompleto. Faltan: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Sellado",
+    "legacyValue": "{{value}} (anterior)",
+    "groupMarket": "Mercado (PriceCharting)",
+    "groupCollector": "Condición de coleccionista",
+    "automatic": "Automática",
+    "priceCondition": {
+      "new": "Nuevo (sellado)",
+      "graded": "Graduado",
+      "box_only": "Solo caja",
+      "cib": "Completo en caja (CIB)",
+      "loose": "Suelto",
+      "manual_only": "Solo manual"
+    },
+    "contactMethod": {
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "in_person": "En persona"
+    }
+  },
   "ui": {
     "loading": "Cargando",
     "close": "Cerrar",
@@ -411,6 +432,7 @@
       "maxPrice": "Precio máximo",
       "currency": "Moneda",
       "desiredCondition": "Condición deseada",
+      "desiredConditionMin": "Condición mínima",
       "mustBeComplete": "Debe estar completo",
       "completenessDescription": "Requisitos de completitud",
       "specificVariantRequired": "Se requiere variante específica",

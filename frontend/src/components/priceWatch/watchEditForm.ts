@@ -14,9 +14,6 @@ export const MIN_INTERVAL_MINUTES = 15;
 export const MAX_REGEX_LENGTH = 200;
 export const EDITABLE_FIELDS = ["name", "price", "stock"] as const;
 export type EditableField = (typeof EDITABLE_FIELDS)[number];
-export const CURRENCY_OPTIONS = [
-  "ARS", "USD", "EUR", "GBP", "BRL", "MXN", "CLP", "COP", "UYU", "JPY", "CAD", "AUD",
-] as const;
 export const NUMBER_FORMATS: NumberFormat[] = ["auto", "eu", "us"];
 export const PATTERN_STATUSES: Exclude<StockStatus, "unknown">[] = [
   "in_stock", "low", "last_one", "out_of_stock", "preorder",
