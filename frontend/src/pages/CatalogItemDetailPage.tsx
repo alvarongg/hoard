@@ -27,6 +27,7 @@ import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
+import { MutationError } from "../components/ui/MutationError";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { Modal } from "../components/ui/Modal";
 import { Select } from "../components/ui/Select";
@@ -282,6 +283,7 @@ export function CatalogItemDetailPage() {
           }
           onCancel={() => setShowEdit(false)}
         />
+        <MutationError error={updateItem.error} />
       </Modal>
     </div>
   );

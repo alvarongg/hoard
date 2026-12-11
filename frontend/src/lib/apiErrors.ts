@@ -15,20 +15,36 @@ const KNOWN_DETAILS: ReadonlyArray<[RegExp, string]> = [
 
 const SERVER_ERROR_MIN = 500;
 
-/** A readable, translated message for an error thrown by ``fetchApi``. */
+const METHOD_NOT_ALLOWED = 405;
+const VALUE_ERROR_PREFIX = /Value error, /g;
+
+/** Strips pydantic noise ("Value error, ...") so the message reads as a sentence. */
+function cleanDetail(detail: string): string {
+  return detail.replace(VALUE_ERROR_PREFIX, "").trim();
+}
+
+/**
+ * A readable, translated message for an error thrown by ``fetchApi``.
+ * Never returns an empty string: with no usable text it returns ``fallback``
+ * (or the generic "could not save" text when ``fallback`` is blank).
+ */
 export function describeApiError(error: unknown, t: TFunction, fallback: string): string {
+  const safeFallback = fallback.trim() || t("errors.saveFailed");
   if (!(error instanceof ApiError)) {
-    return error instanceof Error && error.message ? error.message : fallback;
+    return error instanceof Error && error.message.trim() ? error.message : safeFallback;
   }
   if (error.status >= SERVER_ERROR_MIN) return t("errors.api.server");
+  if (error.status === METHOD_NOT_ALLOWED) return safeFallback;
   const known = KNOWN_DETAILS.find(([pattern]) => pattern.test(error.detail));
   if (known) {
     const match = known[0].exec(error.detail);
     return t(known[1], { item: match?.[1], collection: match?.[2] });
   }
-  const fields = Object.keys(error.fieldErrors);
-  if (fields.length > 0) return t("errors.api.validationFields", { fields: error.detail });
-  return error.detail || fallback;
+  const detail = cleanDetail(error.detail);
+  if (Object.keys(error.fieldErrors).length > 0 && detail) {
+    return t("errors.api.validationFields", { fields: detail });
+  }
+  return detail || safeFallback;
 }
 
 /** True when a single-category collection rejected an item of another main category. */

@@ -4,6 +4,7 @@ import { CardGrid, CardItem, CardGridSkeleton } from "../components/motion";
 import { useTranslation } from "react-i18next";
 import { useSuppliers } from "../hooks/useSuppliers";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
+import { MutationError } from "../components/ui/MutationError";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Modal } from "../components/ui/Modal";
 import { useAnnouncement } from "../hooks/useAnnouncement";
@@ -130,6 +131,8 @@ export function SuppliersPage() {
   }
 
   function handleModalClose() {
+    create.reset();
+    update.reset();
     setIsModalOpen(false);
     setEditingSupplier(null);
   }
@@ -190,6 +193,7 @@ export function SuppliersPage() {
         </div>
       )}
 
+      <MutationError error={toggleFavorite.error} />
       <div className="mt-6">
         {!suppliers || suppliers.length === 0 ? (
           <EmptyState
@@ -231,6 +235,7 @@ export function SuppliersPage() {
           onCancel={handleModalClose}
           isLoading={isSubmitting}
         />
+        <MutationError error={create.error ?? update.error} />
       </Modal>
 
       {/* Delete Confirmation Modal */}
