@@ -119,7 +119,7 @@ function EditionCards({ groups, catalogId, from }: { groups: VariantGroup[]; cat
                 className="flex h-full flex-col gap-2 rounded-lg border border-border p-2 hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
               >
                 <ItemCover src={cover.src} fallbackSrc={cover.fallback} title={r.title} size="fluid" />
-                <span className="line-clamp-2 text-sm font-medium">{r.title}</span>
+                <span className="line-clamp-2 break-words text-sm font-medium">{r.title}</span>
                 <span className="flex flex-wrap gap-1">
                   {r.region && <Badge label={r.region} tone="neutral" />}
                   {r.country && <Badge label={r.country} tone="neutral" />}

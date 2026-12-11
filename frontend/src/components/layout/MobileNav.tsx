@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Navigation } from "./Navigation";
+import { useAuth } from "../../hooks/useAuth";
+import { NavTree } from "./NavTree";
+import { activeGroupId, visibleNavTree } from "./navTree";
 
 const TAB_CLASS = ({ isActive }: { isActive: boolean }): string =>
   `flex min-h-[3.5rem] flex-1 flex-col items-center justify-center gap-0.5 px-1 min-w-0 text-sm ${
@@ -29,10 +31,21 @@ const KEY_LINKS: readonly KeyLink[] = [
 export function MobileNav() {
   const { t } = useTranslation();
   const { pathname } = useLocation();
+  const { user } = useAuth();
   const [open, setOpen] = useState(false);
+  const groups = visibleNavTree(user?.role === "admin");
+  const [openGroups, setOpenGroups] = useState<string[]>([]);
+  const activeGroup = activeGroupId(groups, pathname);
   const closeRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => setOpen(false), [pathname]);
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setOpen(false);
+  }
+  if (open && activeGroup && !openGroups.includes(activeGroup)) {
+    setOpenGroups([...openGroups, activeGroup]);
+  }
   useEffect(() => {
     if (!open) return;
     closeRef.current?.focus();
@@ -96,7 +109,14 @@ export function MobileNav() {
             >
               {t("ui.close")}
             </button>
-            <Navigation orientation="sheet" />
+            <nav aria-label={t("navigation.main")}>
+              <NavTree
+                groups={groups}
+                openGroups={openGroups}
+                onToggleGroup={(id) => setOpenGroups((prev) => (prev.includes(id) ? prev.filter((g) => g !== id) : [...prev, id]))}
+                variant="sheet"
+              />
+            </nav>
           </section>
         </div>
       )}

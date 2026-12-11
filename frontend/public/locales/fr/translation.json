@@ -5,7 +5,8 @@
     "sortDescending": "{{column}}, tri décroissant, cliquez pour supprimer le tri",
     "sortNone": "{{column}}, non trié, cliquez pour tri croissant",
     "tableCaptionFallback": "Tableau de données",
-    "closeTooltip": "Fermer l'infobulle"
+    "closeTooltip": "Fermer l'infobulle",
+    "skipToNav": "Aller à la navigation"
   },
   "theme": {
     "label": "Thème",
@@ -61,7 +62,20 @@
     "locations": "Emplacements",
     "scan": "Scanner",
     "quick": "Accès rapide",
-    "more": "Plus"
+    "more": "Plus",
+    "groups": {
+      "overview": "Aperçu",
+      "collection": "Ma collection",
+      "explore": "Explorer",
+      "care": "Entretien et usage",
+      "system": "Système"
+    },
+    "labels": "Étiquettes QR",
+    "audits": "Audits",
+    "users": "Utilisateurs",
+    "data": "Données",
+    "collapse": "Réduire le menu",
+    "expand": "Développer le menu"
   },
   "home": {
     "welcome": "Bienvenue sur H.O.A.R.D.",
