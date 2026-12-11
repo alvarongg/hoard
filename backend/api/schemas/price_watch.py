@@ -42,10 +42,9 @@ def _check_stock_pattern(pattern: object) -> None:
 def _check_currency(value: str | None) -> str | None:
     if value is None:
         return None
-    code = value.strip().upper()
-    if not re.fullmatch(r"[A-Z]{3}", code):
-        raise ValueError("currency must be a 3-letter ISO code")
-    return code
+    from core.currencies import normalize_currency
+
+    return normalize_currency(value)
 
 
 def _check_number_format(value: str | None) -> str | None:
@@ -92,7 +91,7 @@ class WatchCreate(BaseModel):
     def _completeness(cls, v: str | None) -> str | None:
         return _check_choice(v, COMPLETENESS, "item_completeness")
 
-    @field_validator("currency_override")
+    @field_validator("currency_override", "currency_hint")
     @classmethod
     def _override(cls, v: str | None) -> str | None:
         return _check_currency(v) if v else None
@@ -167,7 +166,7 @@ class WatchUpdate(BaseModel):
     def _url(cls, v: str | None) -> str | None:
         return _check_url(v) if v else None
 
-    @field_validator("currency_override")
+    @field_validator("currency_override", "currency_hint")
     @classmethod
     def _override(cls, v: str | None) -> str | None:
         return _check_currency(v) if v else v

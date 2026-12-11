@@ -20,6 +20,53 @@ from core.image_roles import count_unassigned
 
 VALID_URGENCY = frozenset({"low", "medium", "high", "critical"})
 VALID_DECISIONS = frozenset({"buy", "pass", "wait", "negotiate"})
+#: Same vocabulary as owned copies (collection_item.VALID_CONDITIONS).
+VALID_CONDITION_VALUES = frozenset(
+    {"sealed", "mint", "near_mint", "excellent", "good", "fair", "poor"}
+)
+#: Old wishlist vocabulary still accepted on input and mapped to the item enum.
+LEGACY_CONDITIONS = {"new": "sealed", "like_new": "mint", "acceptable": "fair"}
+VALID_CONTACT_METHODS = frozenset({"email", "phone", "message", "in_person"})
+
+
+def normalize_condition(value: str | None) -> str | None:
+    """Map legacy values to the item enum; reject anything else with a clear message."""
+    if value is None:
+        return None
+    clean = LEGACY_CONDITIONS.get(value.strip().lower(), value.strip().lower())
+    if clean not in VALID_CONDITION_VALUES:
+        allowed = ", ".join(sorted(VALID_CONDITION_VALUES))
+        raise ValueError(f"condition must be one of: {allowed}")
+    return clean
+
+
+def normalize_contact_method(value: str | None) -> str | None:
+    """Validate the contact method against the closed vocabulary."""
+    if value is None:
+        return None
+    clean = value.strip().lower()
+    if clean not in VALID_CONTACT_METHODS:
+        allowed = ", ".join(sorted(VALID_CONTACT_METHODS))
+        raise ValueError(f"contact_method must be one of: {allowed}")
+    return clean
+
+
+class _ConditionInput(BaseModel):
+    """Mixin validating wishlist condition fields on write schemas only."""
+
+    @field_validator("desired_condition", "desired_condition_min", "condition", check_fields=False)
+    @classmethod
+    def _check_condition(cls, value: str | None) -> str | None:
+        return normalize_condition(value)
+
+
+class _ContactInput(BaseModel):
+    """Mixin validating the sighting contact method on write schemas only."""
+
+    @field_validator("contact_method", check_fields=False)
+    @classmethod
+    def _check_contact(cls, value: str | None) -> str | None:
+        return normalize_contact_method(value)
 
 
 # ---------------------------------------------------------------------------
@@ -33,7 +80,7 @@ class WishlistItemBase(BaseModel):
     desired_condition: str | None = Field(
         None,
         max_length=50,
-        description="Desired condition (e.g., 'new', 'like_new', 'good', 'acceptable')",
+        description="Desired condition (sealed, mint, near_mint, excellent, good, fair, poor)",
     )
     desired_condition_min: str | None = Field(
         None,
@@ -106,7 +153,7 @@ class WishlistItemBase(BaseModel):
         return value
 
 
-class WishlistItemCreate(WishlistItemBase):
+class WishlistItemCreate(_ConditionInput, WishlistItemBase):
     """Schema for creating a new wishlist item."""
 
     collection_id: StrUUID = Field(
@@ -123,7 +170,7 @@ class WishlistItemCreate(WishlistItemBase):
     )
 
 
-class WishlistItemUpdate(BaseModel):
+class WishlistItemUpdate(_ConditionInput):
     """Schema for partially updating a wishlist item.
 
     All fields are optional so callers can send only the fields they
@@ -518,7 +565,7 @@ class SightingBase(BaseModel):
     contact_method: str | None = Field(
         None,
         max_length=50,
-        description="Method of contact",
+        description="Method of contact: email, phone, message, in_person",
     )
     response_notes: str | None = Field(
         None,
@@ -548,7 +595,7 @@ class SightingBase(BaseModel):
         return value
 
 
-class SightingCreate(SightingBase):
+class SightingCreate(_ConditionInput, _ContactInput, SightingBase):
     """Schema for creating a new sighting."""
 
     wishlist_item_id: StrUUID = Field(
@@ -557,13 +604,13 @@ class SightingCreate(SightingBase):
     )
 
 
-class SightingBody(SightingBase):
+class SightingBody(_ConditionInput, _ContactInput, SightingBase):
     """Schema for sighting creation body (without wishlist_item_id in body)."""
 
     pass
 
 
-class SightingUpdate(BaseModel):
+class SightingUpdate(_ConditionInput, _ContactInput):
     """Schema for partially updating a sighting.
 
     All fields are optional so callers can send only the fields they

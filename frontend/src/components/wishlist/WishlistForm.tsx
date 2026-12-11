@@ -5,6 +5,8 @@ import { CurrencyChangeField } from "../ui/CurrencyChangeField";
 import { Input } from "../ui/Input";
 import { useCollections } from "../../hooks/useCollections";
 import { SelectControl } from "../ui/Select";
+import { VocabSelect } from "../ui/VocabSelect";
+import { CONDITION_OPTIONS, normalizeCondition } from "../../lib/conditions";
 
 /** "a, b ,, c" -> ["a", "b", "c"]; no tags -> null. */
 function parseTags(raw: string): string[] | null {
@@ -35,8 +37,8 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
   const [collectionIds, setCollectionIds] = useState<string[]>(item?.collectionIds ?? []);
 
   const [formData, setFormData] = useState({
-    desiredCondition: item?.desiredCondition ?? "",
-    desiredConditionMin: item?.desiredConditionMin ?? "",
+    desiredCondition: normalizeCondition(item?.desiredCondition),
+    desiredConditionMin: normalizeCondition(item?.desiredConditionMin),
     mustBeComplete: item?.mustBeComplete?.toString() ?? "true",
     desiredCompletenessDescription: item?.desiredCompletenessDescription ?? "",
     maxPrice: item?.maxPrice?.toString() ?? "",
@@ -215,12 +217,22 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
         />
       </div>
 
-      <Input
-        id="desiredCondition"
-        label={t("wishlist.form.desiredCondition")}
-        value={formData.desiredCondition}
-        onChange={(e) => handleChange("desiredCondition", e.target.value)}
-      />
+      <div className="grid gap-4 sm:grid-cols-2">
+        <VocabSelect
+          id="desiredCondition"
+          label={t("wishlist.form.desiredCondition")}
+          value={formData.desiredCondition}
+          onChange={(value) => handleChange("desiredCondition", value)}
+          options={CONDITION_OPTIONS}
+        />
+        <VocabSelect
+          id="desiredConditionMin"
+          label={t("wishlist.form.desiredConditionMin")}
+          value={formData.desiredConditionMin}
+          onChange={(value) => handleChange("desiredConditionMin", value)}
+          options={CONDITION_OPTIONS}
+        />
+      </div>
 
       <div className="flex items-center gap-2">
         <input

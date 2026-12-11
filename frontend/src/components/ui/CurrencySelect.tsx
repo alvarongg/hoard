@@ -30,5 +30,5 @@ export function CurrencySelect({ priority = [], value, ...rest }: CurrencySelect
       { label: t("ui.currencySelect.all"), options: others.map(toOption) },
     ];
   }, [locale, settings.baseCurrency, priorityKey, value, t]);
-  return <IsoSelect {...rest} value={value} groups={groups} emptyLabel={t("ui.select.none")} />;
+  return <IsoSelect {...rest} value={value} groups={groups} emptyLabel={rest.emptyLabel ?? t("ui.select.none")} />;
 }

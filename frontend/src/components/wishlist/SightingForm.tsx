@@ -3,6 +3,9 @@ import { useTranslation } from "react-i18next";
 import type { Sighting, SightingCreate, SightingUpdate } from "../../types/wishlist";
 import { Input } from "../ui/Input";
 import { SelectControl } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
+import { VocabSelect } from "../ui/VocabSelect";
+import { CONDITION_OPTIONS, CONTACT_METHOD_OPTIONS, normalizeCondition } from "../../lib/conditions";
 
 interface SightingFormProps {
   sighting?: Sighting | null;
@@ -27,7 +30,7 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
   const [formData, setFormData] = useState({
     price: sighting?.price?.toString() ?? "",
     currency: sighting?.currency ?? "USD",
-    condition: sighting?.condition ?? "",
+    condition: normalizeCondition(sighting?.condition),
     isComplete: sighting?.isComplete?.toString() ?? "",
     isAvailable: sighting?.isAvailable?.toString() ?? "true",
     url: sighting?.url ?? "",
@@ -100,28 +103,20 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
           required
         />
 
-        <div>
-          <label htmlFor="currency" className="block text-sm font-medium text-content">
-            {t("wishlist.sightings.form.currency")}
-          </label>
-          <SelectControl
-            id="currency"
-            value={formData.currency}
-            onChange={(e) => handleChange("currency", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          >
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
-            <option value="GBP">GBP</option>
-          </SelectControl>
-        </div>
+        <CurrencySelect
+          id="currency"
+          label={t("wishlist.sightings.form.currency")}
+          value={formData.currency}
+          onChange={(value) => handleChange("currency", value)}
+        />
       </div>
 
-      <Input
+      <VocabSelect
         id="condition"
         label={t("wishlist.sightings.form.condition")}
         value={formData.condition}
-        onChange={(e) => handleChange("condition", e.target.value)}
+        onChange={(value) => handleChange("condition", value)}
+        options={CONDITION_OPTIONS}
       />
 
       <Input
@@ -175,11 +170,12 @@ export function SightingForm({ sighting, onSubmit, onCancel, isLoading }: Sighti
 
           {formData.contacted === "true" && (
             <>
-              <Input
+              <VocabSelect
                 id="contactMethod"
                 label={t("wishlist.sightings.form.contactMethod")}
                 value={formData.contactMethod}
-                onChange={(e) => handleChange("contactMethod", e.target.value)}
+                onChange={(value) => handleChange("contactMethod", value)}
+                options={CONTACT_METHOD_OPTIONS}
               />
 
               <div>

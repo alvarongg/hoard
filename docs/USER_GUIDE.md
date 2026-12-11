@@ -524,6 +524,14 @@ En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**,
 ### Componentes compartidos (para desarrolladores)
 `frontend/src/components/ui/index.ts` exporta `CurrencySelect` (ISO 4217, «USD -- US Dollar», grupos *Habituales/Todas*), `CountrySelect` (ISO 3166-1 alfa-2; un valor antiguo como «Japan» se muestra como JP) y `LanguageSelect` (ISO 639-1), todos con la misma API: `value`, `onChange(value)`, `label`, `id?`, `required?`, `includeEmpty?`, `disabled?`, `error?`. Los nombres salen de `Intl.DisplayNames` en el idioma activo. `CurrencyChangeField` envuelve a `CurrencySelect` con la casilla de conversión. En el backend, `core/currencies.py` y el tipo `CurrencyCode` (`api/schemas/_types.py`) validan los códigos.
 
+## Monedas y estados en listas cerradas (wishlist y precios)
+
+- **Moneda**: en historial de precios, importación de precios, avistamientos, watches (moneda manual, con «Automática» como opción vacía), informes de ROI y seguro, y tipos de cambio manuales, la moneda se elige de una lista ISO 4217 (con las más usadas arriba). Un código antiguo fuera de la lista se conserva como opción al editar. El servidor rechaza códigos inexistentes (`XX`) y pasa `usd` a `USD`.
+- **Estado deseado, estado mínimo y estado del avistamiento** usan los mismos valores que las copias: Sellado, Mint, Near Mint, Excelente, Bueno, Regular y Malo. Los valores viejos se leen como equivalentes (`new` → Sellado, `like_new` → Mint, `acceptable` → Regular).
+- **Estado de un precio** (historial e importación): lista del mercado PriceCharting (Nuevo, Graduado, Solo caja, Completo en caja, Suelto, Solo manual) más los estados de coleccionista.
+- **Método de contacto** de un avistamiento: correo, teléfono, mensaje o en persona.
+- Los informes de ROI y seguro aceptan cualquier moneda; las filas sin tipo de cambio guardado quedan fuera y se informan.
+
 ## Región, idioma, país y listas de valores en los formularios
 
 - **Región**: en la copia y en la ficha de catálogo se eligen con casillas (JP, NA, PAL, TW, CN, ASIA, KR, BR, RU, WORLD), una o varias. Se guarda con `/` en un orden fijo (por ejemplo `JP/NA/PAL`). Los valores antiguos `NTSC-U/J/K/C` y `Region free` se muestran y se guardan como `NA/JP/KR/CN/WORLD`. Un valor fuera de la lista queda visible como casilla marcada hasta que lo quites.

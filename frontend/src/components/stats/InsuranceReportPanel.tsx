@@ -2,14 +2,10 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
 import { Select } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { useCollections } from "../../hooks/useCollections";
 import { useInsuranceReport } from "../../hooks/useRoiReport";
 import type { ReportCurrency } from "../../types/roi";
-
-const CURRENCY_OPTIONS = [
-  { value: "USD", label: "USD" },
-  { value: "ARS", label: "ARS" },
-];
 
 export function InsuranceReportPanel() {
   const { t } = useTranslation();
@@ -36,11 +32,10 @@ export function InsuranceReportPanel() {
           value={collectionId}
           onChange={(e) => setCollectionId(e.target.value)}
         />
-        <Select
+        <CurrencySelect
           label={t("roi.currency")}
-          options={CURRENCY_OPTIONS}
           value={currency}
-          onChange={(e) => setCurrency(e.target.value as ReportCurrency)}
+          onChange={setCurrency}
         />
         <Button disabled={!collectionId} isLoading={report.isPending} onClick={() => generate("pdf")}>
           {t("insurance.downloadPdf")}

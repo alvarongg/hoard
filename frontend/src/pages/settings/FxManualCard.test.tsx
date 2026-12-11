@@ -63,16 +63,27 @@ describe("FxManualCard", () => {
     expect(JSON.parse(post?.body ?? "{}")).toMatchObject({ base: "EUR", quote: "USD", rate: "1.1" });
   });
 
-  it("rejects an invalid currency code without calling the API", async () => {
+  it("rejects a missing rate without calling the API", async () => {
     const calls = stub(false, []);
     renderCard();
     await screen.findByText("fxManual.empty");
-    await userEvent.clear(screen.getByLabelText("fxManual.base"));
-    await userEvent.type(screen.getByLabelText("fxManual.base"), "E1");
-    await userEvent.type(screen.getByLabelText("fxManual.rate"), "2");
     await userEvent.click(screen.getByRole("button", { name: "fxManual.add" }));
     expect(await screen.findByRole("alert")).toHaveTextContent("fxManual.invalid");
     expect(calls.some((c) => c.method === "POST")).toBe(false);
+  });
+
+  it("offers ISO currencies as dropdowns for the pair and posts the chosen codes", async () => {
+    const calls = stub(false, []);
+    renderCard();
+    await screen.findByText("fxManual.empty");
+    expect(screen.getByLabelText("fxManual.base").tagName).toBe("SELECT");
+    await userEvent.selectOptions(screen.getByLabelText("fxManual.base"), "GBP");
+    await userEvent.selectOptions(screen.getByLabelText("fxManual.quote"), "BRL");
+    await userEvent.type(screen.getByLabelText("fxManual.rate"), "6.5");
+    await userEvent.click(screen.getByRole("button", { name: "fxManual.add" }));
+    await waitFor(() => expect(calls.some((c) => c.method === "POST")).toBe(true));
+    const post = calls.find((c) => c.method === "POST");
+    expect(JSON.parse(post?.body ?? "{}")).toMatchObject({ base: "GBP", quote: "BRL" });
   });
 
   it("disables the online provider and explains why when the server is offline", async () => {

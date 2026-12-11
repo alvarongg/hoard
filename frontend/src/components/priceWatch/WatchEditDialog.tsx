@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Modal } from "../ui/Modal";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { Button } from "../ui/shadcn/button";
 import { ConfigHistory } from "./ConfigHistory";
 import { ReadingTester } from "./ReadingTester";
@@ -10,7 +11,6 @@ import { RecaptureControls } from "./RecaptureControls";
 import { WatchConditionFields } from "./WatchConditionFields";
 import {
   buildPatch,
-  CURRENCY_OPTIONS,
   EDITABLE_FIELDS,
   formFromWatch,
   invalidatesReadings,
@@ -56,11 +56,12 @@ export function WatchEditDialog({ watch, isOpen, saving, onClose, onSave }: Watc
           <Input label={t("priceWatch.edit.url")} type="url" value={form.url} onChange={(e) => set("url", e.target.value)} />
           <Input label={t("priceWatch.edit.label")} value={form.label} onChange={(e) => set("label", e.target.value)} />
           <Input label={t("priceWatch.edit.interval")} type="number" min={15} value={form.intervalMinutes} onChange={(e) => set("intervalMinutes", e.target.value)} />
-          <Select
+          <CurrencySelect
             label={t("priceWatch.edit.currency")}
             value={form.currencyOverride}
-            onChange={(e) => set("currencyOverride", e.target.value)}
-            options={[{ value: "", label: t("priceWatch.edit.currencyAuto") }, ...CURRENCY_OPTIONS.map((c) => ({ value: c, label: c }))]}
+            includeEmpty
+            emptyLabel={t("priceWatch.edit.currencyAuto")}
+            onChange={(code) => set("currencyOverride", code)}
           />
           <Select
             label={t("priceWatch.edit.numberFormat")}

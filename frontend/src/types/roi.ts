@@ -1,4 +1,4 @@
-export type ReportCurrency = "USD" | "ARS";
+export type ReportCurrency = string;
 
 export interface PnlTotals {
   itemCount: number;

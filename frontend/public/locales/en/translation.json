@@ -304,6 +304,27 @@
       "incomplete": "Item is incomplete. Missing: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Sealed",
+    "legacyValue": "{{value}} (legacy)",
+    "groupMarket": "Market (PriceCharting)",
+    "groupCollector": "Collector condition",
+    "automatic": "Automatic",
+    "priceCondition": {
+      "new": "New (sealed)",
+      "graded": "Graded",
+      "box_only": "Box only",
+      "cib": "Complete in box (CIB)",
+      "loose": "Loose",
+      "manual_only": "Manual only"
+    },
+    "contactMethod": {
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "in_person": "In person"
+    }
+  },
   "ui": {
     "loading": "Loading",
     "close": "Close",
@@ -423,6 +444,7 @@
       "maxPrice": "Maximum Price",
       "currency": "Currency",
       "desiredCondition": "Desired Condition",
+      "desiredConditionMin": "Minimum condition",
       "mustBeComplete": "Must be complete",
       "completenessDescription": "Completeness Requirements",
       "specificVariantRequired": "Specific variant required",

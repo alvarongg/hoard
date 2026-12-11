@@ -304,6 +304,27 @@
       "incomplete": "Der Artikel ist unvollständig. Fehlend: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Versiegelt",
+    "legacyValue": "{{value}} (veraltet)",
+    "groupMarket": "Markt (PriceCharting)",
+    "groupCollector": "Sammlerzustand",
+    "automatic": "Automatisch",
+    "priceCondition": {
+      "new": "Neu (versiegelt)",
+      "graded": "Bewertet (Grading)",
+      "box_only": "Nur Karton",
+      "cib": "Komplett in Box (CIB)",
+      "loose": "Lose",
+      "manual_only": "Nur Anleitung"
+    },
+    "contactMethod": {
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "in_person": "Persönlich"
+    }
+  },
   "ui": {
     "loading": "Laden",
     "close": "Schließen",
@@ -423,6 +444,7 @@
       "maxPrice": "Maximalpreis",
       "currency": "Währung",
       "desiredCondition": "Gewünschter Zustand",
+      "desiredConditionMin": "Mindestzustand",
       "mustBeComplete": "Muss vollständig sein",
       "completenessDescription": "Vollständigkeitsanforderungen",
       "specificVariantRequired": "Spezifische Variante erforderlich",

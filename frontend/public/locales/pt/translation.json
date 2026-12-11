@@ -304,6 +304,27 @@
       "incomplete": "O item está incompleto. Faltando: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Lacrado",
+    "legacyValue": "{{value}} (antigo)",
+    "groupMarket": "Mercado (PriceCharting)",
+    "groupCollector": "Condição de colecionador",
+    "automatic": "Automática",
+    "priceCondition": {
+      "new": "Novo (lacrado)",
+      "graded": "Graduado",
+      "box_only": "Apenas caixa",
+      "cib": "Completo na caixa (CIB)",
+      "loose": "Solto",
+      "manual_only": "Apenas manual"
+    },
+    "contactMethod": {
+      "email": "E-mail",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "in_person": "Pessoalmente"
+    }
+  },
   "ui": {
     "loading": "Carregando",
     "close": "Fechar",
@@ -423,6 +444,7 @@
       "maxPrice": "Preço máximo",
       "currency": "Moeda",
       "desiredCondition": "Condição desejada",
+      "desiredConditionMin": "Condição mínima",
       "mustBeComplete": "Deve estar completo",
       "completenessDescription": "Requisitos de completude",
       "specificVariantRequired": "Variante específica necessária",
