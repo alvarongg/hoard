@@ -87,9 +87,9 @@ describe("RegionSelect", () => {
     const spy = vi.fn();
     const { container } = render(<RegionHarness initial="" spy={spy} />);
     await userEvent.tab();
-    expect(screen.getByRole("checkbox", { name: /^NA/ })).toHaveFocus();
+    expect(screen.getByRole("checkbox", { name: /^JP/ })).toHaveFocus();
     await userEvent.keyboard(" ");
-    expect(spy).toHaveBeenLastCalledWith("NA");
+    expect(spy).toHaveBeenLastCalledWith("JP");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
