@@ -398,3 +398,54 @@ class TestSupplierPurchases:
         response = await client.get("/api/suppliers/nonexistent-uuid/purchases")
 
         assert response.status_code == 404
+
+
+class TestPatchSupplier:
+    """Tests for PATCH /api/suppliers/{id} (used by the frontend)."""
+
+    @pytest.mark.asyncio
+    async def test_patch_partial_update_keeps_other_fields(
+        self, client: AsyncClient
+    ) -> None:
+        created = await client.post(
+            "/api/suppliers", json={"name": "Famicom", "country": "AR", "city": "BA"}
+        )
+        supplier_id = created.json()["id"]
+
+        response = await client.patch(
+            f"/api/suppliers/{supplier_id}", json={"country": "JP"}
+        )
+
+        assert response.status_code == 200
+        data = response.json()
+        assert data["country"] == "JP"
+        assert data["name"] == "Famicom"
+        assert data["city"] == "BA"
+
+    @pytest.mark.asyncio
+    async def test_patch_returns_422_with_invalid_country(
+        self, client: AsyncClient
+    ) -> None:
+        created = await client.post("/api/suppliers", json={"name": "X"})
+        response = await client.patch(
+            f"/api/suppliers/{created.json()['id']}", json={"country": "ZZ"}
+        )
+        assert response.status_code == 422
+
+    @pytest.mark.asyncio
+    async def test_patch_returns_404_for_nonexistent_supplier(
+        self, client: AsyncClient
+    ) -> None:
+        response = await client.patch("/api/suppliers/nope", json={"city": "x"})
+        assert response.status_code == 404
+
+    @pytest.mark.asyncio
+    async def test_put_still_works_after_adding_patch(
+        self, client: AsyncClient
+    ) -> None:
+        created = await client.post("/api/suppliers", json={"name": "Old"})
+        response = await client.put(
+            f"/api/suppliers/{created.json()['id']}", json={"name": "New"}
+        )
+        assert response.status_code == 200
+        assert response.json()["name"] == "New"
