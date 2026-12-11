@@ -8,6 +8,8 @@
 
 import { useTranslation } from "react-i18next";
 import type { CatalogSearchFilters } from "../../types/search";
+import { useExistingValues } from "../../hooks/useExistingValues";
+import { ComboBox } from "../ui/ComboBox";
 import { SelectControl } from "../ui/Select";
 
 interface SearchFiltersProps {
@@ -34,6 +36,10 @@ export function SearchFilters({
   options,
 }: SearchFiltersProps) {
   const { t } = useTranslation();
+  const fetchManufacturer = useExistingValues("manufacturer");
+  const fetchPublisher = useExistingValues("publisher");
+  const fetchDeveloper = useExistingValues("developer");
+  const fetchBrand = useExistingValues("brand");
 
   const handleFilterChange = (
     key: keyof CatalogSearchFilters,
@@ -253,71 +259,41 @@ export function SearchFilters({
         </div>
 
         {/* Text Filters */}
-        <div>
-          <label
-            htmlFor="filter-manufacturer"
-            className="block text-sm font-medium text-content"
-          >
-            {t("search.filters.manufacturer")}
-          </label>
-          <input
-            id="filter-manufacturer"
-            type="text"
-            value={filters.manufacturer ?? ""}
-            onChange={(e) =>
-              handleFilterChange("manufacturer", e.target.value)
-            }
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          />
-        </div>
+        <ComboBox
+          id="filter-manufacturer"
+          label={t("search.filters.manufacturer")}
+          value={filters.manufacturer ?? ""}
+          onChange={(value) => handleFilterChange("manufacturer", value)}
+          fetchOptions={fetchManufacturer}
+          maxLength={200}
+        />
 
-        <div>
-          <label
-            htmlFor="filter-publisher"
-            className="block text-sm font-medium text-content"
-          >
-            {t("search.filters.publisher")}
-          </label>
-          <input
-            id="filter-publisher"
-            type="text"
-            value={filters.publisher ?? ""}
-            onChange={(e) => handleFilterChange("publisher", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          />
-        </div>
+        <ComboBox
+          id="filter-publisher"
+          label={t("search.filters.publisher")}
+          value={filters.publisher ?? ""}
+          onChange={(value) => handleFilterChange("publisher", value)}
+          fetchOptions={fetchPublisher}
+          maxLength={200}
+        />
 
-        <div>
-          <label
-            htmlFor="filter-developer"
-            className="block text-sm font-medium text-content"
-          >
-            {t("search.filters.developer")}
-          </label>
-          <input
-            id="filter-developer"
-            type="text"
-            value={filters.developer ?? ""}
-            onChange={(e) => handleFilterChange("developer", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          />
-        </div>
+        <ComboBox
+          id="filter-developer"
+          label={t("search.filters.developer")}
+          value={filters.developer ?? ""}
+          onChange={(value) => handleFilterChange("developer", value)}
+          fetchOptions={fetchDeveloper}
+          maxLength={200}
+        />
 
-        <div>
-          <label
-            htmlFor="filter-brand"
-            className="block text-sm font-medium text-content"
-          >
-            {t("search.filters.brand")}
-          </label>
-          <input
-            id="filter-brand"
-            type="text"
-            value={filters.brand ?? ""}
-            onChange={(e) => handleFilterChange("brand", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          />
-        </div>
+        <ComboBox
+          id="filter-brand"
+          label={t("search.filters.brand")}
+          value={filters.brand ?? ""}
+          onChange={(value) => handleFilterChange("brand", value)}
+          fetchOptions={fetchBrand}
+          maxLength={200}
+        />
       </div>
     </section>
   );

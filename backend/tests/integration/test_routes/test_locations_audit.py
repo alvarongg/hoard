@@ -459,3 +459,10 @@ async def test_shelf_and_unassigned_list_agree_on_unplaced_items(client: AsyncCl
     }
 
     assert unassigned == shelf_unassigned == set(ids[1:])
+
+
+async def test_create_location_with_legacy_kind_text_stores_stable_key(client: AsyncClient) -> None:
+    created = await _loc(client, "Sala", kind="habitación")
+    assert created["kind"] == "room"
+    custom = await _loc(client, "Rack", kind="bodega")
+    assert custom["kind"] == "bodega"

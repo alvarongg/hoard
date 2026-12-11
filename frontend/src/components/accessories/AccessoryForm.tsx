@@ -2,6 +2,9 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Input } from "../ui/Input";
 import { Button } from "../ui/Button";
+import { ComboBox } from "../ui/ComboBox";
+import { useExistingValues } from "../../hooks/useExistingValues";
+import { ACCESSORY_CATEGORY_KEYS, accessoryCategoryLabel } from "../../lib/accessoryCategories";
 import type { Accessory, AccessoryCreate } from "../../types/accessory";
 
 interface AccessoryFormProps {
@@ -18,6 +21,7 @@ export function AccessoryForm({
   isLoading,
 }: AccessoryFormProps) {
   const { t } = useTranslation();
+  const fetchCategories = useExistingValues("accessory_category");
   const [name, setName] = useState(initialData?.name ?? "");
   const [category, setCategory] = useState(initialData?.category ?? "");
   const [quantityTotal, setQuantityTotal] = useState(
@@ -54,10 +58,14 @@ export function AccessoryForm({
           onChange={(e) => setName(e.target.value)}
           error={errors.name}
         />
-        <Input
+        <ComboBox
           label={t("accessories.category")}
           value={category}
-          onChange={(e) => setCategory(e.target.value)}
+          onChange={setCategory}
+          options={[...ACCESSORY_CATEGORY_KEYS]}
+          fetchOptions={fetchCategories}
+          getLabel={(v) => accessoryCategoryLabel(t, v)}
+          maxLength={100}
         />
         <Input
           label={t("accessories.quantityTotal")}

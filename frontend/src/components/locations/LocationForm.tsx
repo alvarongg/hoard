@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
+import { normalizeLocationKind } from "../../lib/locationKinds";
 import { Button } from "../ui/Button";
-
-const KIND_SUGGESTIONS = ["house", "room", "furniture", "shelf", "box"] as const;
+import { LocationKindCombo } from "./LocationKindCombo";
 
 interface LocationFormProps {
   initialName?: string;
@@ -23,7 +23,7 @@ export function LocationForm({
 }: LocationFormProps) {
   const { t } = useTranslation();
   const [name, setName] = useState(initialName);
-  const [kind, setKind] = useState(initialKind ?? "");
+  const [kind, setKind] = useState(normalizeLocationKind(initialKind));
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
@@ -44,21 +44,7 @@ export function LocationForm({
           className="rounded border border-border bg-surface px-2 py-1"
         />
       </label>
-      <label className="flex flex-col gap-1 text-sm">
-        {t("locations.kind")}
-        <input
-          list="location-kinds"
-          maxLength={30}
-          value={kind}
-          onChange={(e) => setKind(e.target.value)}
-          className="rounded border border-border bg-surface px-2 py-1"
-        />
-        <datalist id="location-kinds">
-          {KIND_SUGGESTIONS.map((k) => (
-            <option key={k} value={t(`locations.kinds.${k}`)} />
-          ))}
-        </datalist>
-      </label>
+      <LocationKindCombo value={kind} onChange={setKind} />
       <Button requiresWrite type="submit" isLoading={isPending}>
         {submitLabel}
       </Button>

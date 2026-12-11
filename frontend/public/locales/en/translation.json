@@ -865,7 +865,14 @@
     "assign": "Assign",
     "unassign": "Remove",
     "quantityUsed": "Quantity used",
-    "empty": "No accessories"
+    "empty": "No accessories",
+    "categories": {
+      "protective_case": "Protective case",
+      "sleeve": "Sleeve",
+      "display_stand": "Display stand",
+      "storage_box": "Storage box",
+      "grading_holder": "Grading holder"
+    }
   },
   "consumables": {
     "title": "Stock",
@@ -2444,13 +2451,20 @@
       "buy": "Buy",
       "count_one": "{{count}} link",
       "count_other": "{{count}} links"
+    },
+    "types": {
+      "battery_change": "Battery change",
+      "cleaning": "Cleaning",
+      "lubrication": "Lubrication",
+      "calibration": "Calibration"
     }
   },
   "tags": {
     "title": "Tags",
     "add": "Add tag",
     "placeholder": "New tag and Enter",
-    "remove": "Remove tag {{tag}}"
+    "remove": "Remove tag {{tag}}",
+    "pickExisting": "Existing tag…"
   },
   "smartLists": {
     "title": "Smart lists",
@@ -2545,7 +2559,9 @@
       "room": "room",
       "furniture": "furniture",
       "shelf": "shelf",
-      "box": "box"
+      "box": "box",
+      "cabinet": "cabinet",
+      "drawer": "drawer"
     },
     "itemsTable": "Items in this location",
     "selectAll": "Select all items",

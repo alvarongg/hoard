@@ -34,7 +34,7 @@ async def lookup_title(
 
 ValueField = Literal[
     "maintenance_type", "accessory_category", "collection_theme",
-    "manufacturer", "publisher", "developer", "variation",
+    "manufacturer", "publisher", "developer", "variation", "brand",
 ]
 
 

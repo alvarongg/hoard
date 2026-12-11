@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { locationKindLabel } from "../../lib/locationKinds";
 import { Button } from "../ui/Button";
 import { EmptyState } from "../ui/EmptyState";
 import { ErrorMessage } from "../ui/ErrorMessage";
@@ -69,7 +70,7 @@ export function LocationPanel({ locationId, tree }: LocationPanelProps) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="location-title" className="text-xl font-bold">
           {loc.name}
-          {loc.kind && <span className="ml-2 text-sm font-normal text-content-muted">({loc.kind})</span>}
+          {loc.kind && <span className="ml-2 text-sm font-normal text-content-muted">({locationKindLabel(t, loc.kind)})</span>}
         </h2>
         <div className="flex flex-wrap gap-2">
           <Button requiresWrite variant="secondary" onClick={() => setMode("assign")}>{t("locations.assign.open")}</Button>

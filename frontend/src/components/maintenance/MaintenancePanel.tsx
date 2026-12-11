@@ -18,6 +18,8 @@ import { MaintenanceLinks } from "./MaintenanceLinks";
 import { CompleteMaintenanceButton } from "./CompleteMaintenanceButton";
 import { MaterialsList } from "./MaterialsList";
 import { MaterialsPicker } from "./MaterialsPicker";
+import { MaintenanceTypeCombo } from "./MaintenanceTypeCombo";
+import { maintenanceTypeLabel } from "../../lib/maintenanceTypes";
 
 interface MaintenancePanelProps {
   collectionItemId: string;
@@ -68,7 +70,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
       </h2>
       {canWrite && (
       <form onSubmit={submit} className="mb-4 grid gap-3 md:grid-cols-4 md:items-end">
-        <Input label={t("maintenance.type")} value={type} onChange={(e) => setType(e.target.value)} required />
+        <MaintenanceTypeCombo value={type} onChange={setType} />
         <Input label={t("maintenance.dueDate")} type="date" value={due} onChange={(e) => setDue(e.target.value)} required />
         <Input
           label={t("maintenance.intervalDays")}
@@ -112,7 +114,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           <RowList count={pending.length}>
 {pending.map((s, index) => (
             <RowItem key={s.id} index={index} count={pending.length} className="flex flex-wrap items-center gap-3 text-sm">
-              <span className="font-medium">{s.maintenanceType}</span>
+              <span className="font-medium">{maintenanceTypeLabel(t, s.maintenanceType)}</span>
               <span>{formatDate(s.dueDate)}</span>
               {s.intervalDays ? <span>{formatInterval(t, s.intervalDays)}</span> : null}
               {s.dueDate < today && <Badge tone="danger" label={t("maintenance.overdue")} icon="⚠" />}
@@ -137,7 +139,7 @@ export function MaintenancePanel({ collectionItemId }: MaintenancePanelProps) {
           <ul className="flex flex-col gap-1 text-sm">
             {done.map((s) => (
               <li key={s.id}>
-                {s.maintenanceType} · {formatDate(s.doneDate ?? s.dueDate)}
+                {maintenanceTypeLabel(t, s.maintenanceType)} · {formatDate(s.doneDate ?? s.dueDate)}
                 {s.stockDeductedAt ? ` · ${t("maintenance.materials.deducted")}` : ""}
               </li>
             ))}

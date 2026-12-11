@@ -247,25 +247,19 @@ export function CatalogItemPartsEditor({ itemId, catalogId }: CatalogItemPartsEd
           <label htmlFor={`${listId}-add`} className="text-sm font-medium">
             {t("partsEditor.addFromLibrary")}
           </label>
-          <input
+          <SelectControl
             id={`${listId}-add`}
-            list={`${listId}-types`}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter") {
-                e.preventDefault();
-                addFromSearch();
-              }
-            }}
-            className="rounded-md border border-border-strong px-3 py-2 text-sm"
-            placeholder={t("partsEditor.searchPlaceholder")}
-          />
-          <datalist id={`${listId}-types`}>
+            disabled={available.length === 0}
+          >
+            <option value="">{t("partsEditor.searchPlaceholder")}</option>
             {available.map((x) => (
-              <option key={x.key} value={x.nameEs} />
+              <option key={x.key} value={x.key}>
+                {x.nameEs}
+              </option>
             ))}
-          </datalist>
+          </SelectControl>
         </div>
         <Button requiresWrite type="button" variant="secondary" onClick={addFromSearch} disabled={!search.trim()}>
           {t("partsEditor.add")}

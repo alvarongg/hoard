@@ -4,7 +4,7 @@
  * Requirements: 6.4, 6.7, 6.10, 19.2, 19.3
  */
 
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { useState } from "react";
@@ -41,6 +41,10 @@ function ControlledFilters({
     />
   );
 }
+
+vi.mock("../../services/lookupApi", () => ({
+  lookupApi: { values: vi.fn().mockResolvedValue([{ value: "Nintendo", count: 3 }]) },
+}));
 
 // Mock i18next
 vi.mock("react-i18next", () => ({
@@ -231,12 +235,24 @@ describe("SearchFilters", () => {
 
     render(<ControlledFilters onChange={onChange} options={mockOptions} />);
 
-    const manufacturerInput = screen.getByLabelText("Manufacturer");
-    await user.type(manufacturerInput, "Nintendo");
+    const manufacturer = screen.getByLabelText("Manufacturer");
+    await within(manufacturer).findByRole("option", { name: "Nintendo" });
+    await user.selectOptions(manufacturer, "Nintendo");
 
-    expect(onChange).toHaveBeenCalled();
     const lastCall = onChange.mock.calls[onChange.mock.calls.length - 1]?.[0];
     expect(lastCall.manufacturer).toBe("Nintendo");
+  });
+
+  it("accepts a custom publisher through the Other option", async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(<ControlledFilters onChange={onChange} options={mockOptions} />);
+
+    await user.selectOptions(screen.getByLabelText("Publisher"), "__custom__");
+    await user.type(screen.getByLabelText("ui.comboBox.customName"), "Rare");
+
+    const lastCall = onChange.mock.calls[onChange.mock.calls.length - 1]?.[0];
+    expect(lastCall.publisher).toBe("Rare");
   });
 
   it("has no accessibility violations", async () => {

@@ -1,4 +1,5 @@
 import { useId, useState } from "react";
+import { SelectControl } from "../ui/Select";
 import { useCanWrite } from "../../hooks/useCanWrite";
 import { useTranslation } from "react-i18next";
 import { useTags } from "../../hooks/useSmartLists";
@@ -14,8 +15,10 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
   const canWrite = useCanWrite();
   const { t } = useTranslation();
   const [draft, setDraft] = useState("");
-  const listId = useId();
-  const known = useTags().data ?? [];
+  const pickId = useId();
+  const unused = (useTags().data ?? []).filter(
+    (k) => !tags.some((x) => x.toLowerCase() === k.tag.toLowerCase()),
+  );
 
   const add = (raw: string) => {
     const tag = raw.trim();
@@ -47,7 +50,6 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
       </ul>
       <div className="mt-2 flex gap-2">
         <input
-          list={listId}
           value={draft}
           disabled={disabled}
           maxLength={30}
@@ -63,11 +65,26 @@ export function TagsEditor({ tags, onChange, disabled = false }: TagsEditorProps
           }}
           onBlur={() => add(draft)}
         />
-        <datalist id={listId}>
-          {known.map((k) => (
-            <option key={k.tag} value={k.tag} />
-          ))}
-        </datalist>
+        {unused.length > 0 && (
+          <>
+            <label htmlFor={pickId} className="sr-only">
+              {t("tags.pickExisting")}
+            </label>
+            <SelectControl
+              id={pickId}
+              value=""
+              disabled={disabled || !canWrite}
+              onChange={(e) => add(e.target.value)}
+            >
+              <option value="">{t("tags.pickExisting")}</option>
+              {unused.map((k) => (
+                <option key={k.tag} value={k.tag}>
+                  {k.tag} ({k.count})
+                </option>
+              ))}
+            </SelectControl>
+          </>
+        )}
       </div>
     </div>
   );
