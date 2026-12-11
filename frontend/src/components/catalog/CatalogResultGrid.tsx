@@ -66,7 +66,7 @@ export function CatalogResultGrid({
                 size="fluid"
               />
               <div className="flex min-w-0 flex-1 flex-col gap-1">
-                <span className="line-clamp-2 text-sm font-semibold text-content">
+                <span className="line-clamp-2 break-words text-sm font-semibold text-content">
                   <Highlighted
                     text={item.title}
                     ranges={item.highlight?.title}
