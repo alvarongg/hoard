@@ -18,6 +18,7 @@ CHAIN = (
     ("018_wishlist_collections", "017_pricecharting_url", "wishlist_item_collections"),
     ("019_collection_subcategories", "018_wishlist_collections", "collection_sub_categories"),
     ("021_price_daily", "019_collection_subcategories", "price_daily_entries"),
+    ("027_maintenance_links", "026_consumables_v2", "maintenance_links"),
 )
 
 
