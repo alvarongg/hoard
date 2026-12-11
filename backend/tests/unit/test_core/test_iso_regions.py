@@ -52,10 +52,10 @@ class TestParity:
         assert pairs == LEGACY_REGION_ALIASES
 
     def test_conditions_match_frontend(self) -> None:
-        text = (FRONTEND_SRC / "lib" / "parts.ts").read_text()
-        listed = re.search(r"CONDITIONS[^=]*=\s*\[(.*?)\]", text, re.S)
+        text = (FRONTEND_SRC / "lib" / "conditions.ts").read_text()
+        listed = re.search(r"CONDITION_OPTIONS[^=]*=\s*\[(.*?)\n\];", text, re.S)
         assert listed
-        assert tuple(re.findall(r'"([^"]+)"', listed.group(1))) == VALID_CONDITIONS.__args__
+        assert tuple(re.findall(r'value:\s*"([^"]+)"', listed.group(1))) == VALID_CONDITIONS.__args__
 
 
 class TestCountry:
