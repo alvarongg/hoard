@@ -2335,7 +2335,35 @@
     "agendaEmpty": "Aucune tâche ni échéance ce mois-ci.",
     "agendaTodayEmpty": "Rien de prévu aujourd'hui.",
     "entryDone": "Terminé",
-    "entryNext": "Prochaine"
+    "entryNext": "Prochaine",
+    "links": {
+      "title": "Liens et manuels",
+      "url": "URL",
+      "kind": "Type",
+      "titleOptional": "Titre (facultatif)",
+      "add": "Ajouter un lien",
+      "none": "Aucun lien pour le moment.",
+      "invalidUrl": "Saisissez une adresse http(s) valide.",
+      "detected": "Détecté : {{provider}} · type suggéré : {{kind}}",
+      "kinds": {
+        "manual": "Manuel",
+        "diagram": "Schéma",
+        "video": "Vidéo",
+        "purchase": "Achat",
+        "other": "Autre"
+      },
+      "filter": "Filtrer par type",
+      "all": "Tous",
+      "opensNewTab": "s'ouvre dans un nouvel onglet",
+      "watch": "Voir la vidéo",
+      "youtubeNotice": "Cela chargera du contenu depuis YouTube.",
+      "openYoutube": "Ouvrir sur YouTube",
+      "confirmDelete": "Confirmer la suppression",
+      "deleteNamed": "Supprimer le lien {{name}}",
+      "buy": "Acheter",
+      "count_one": "{{count}} lien",
+      "count_other": "{{count}} liens"
+    }
   },
   "tags": {
     "title": "Étiquettes",

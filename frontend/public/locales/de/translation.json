@@ -2335,7 +2335,35 @@
     "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat.",
     "agendaTodayEmpty": "Heute ist nichts geplant.",
     "entryDone": "Erledigt",
-    "entryNext": "Nächste"
+    "entryNext": "Nächste",
+    "links": {
+      "title": "Links und Handbücher",
+      "url": "URL",
+      "kind": "Typ",
+      "titleOptional": "Titel (optional)",
+      "add": "Link hinzufügen",
+      "none": "Noch keine Links.",
+      "invalidUrl": "Gültige http(s)-Adresse eingeben.",
+      "detected": "Erkannt: {{provider}} · vorgeschlagener Typ: {{kind}}",
+      "kinds": {
+        "manual": "Handbuch",
+        "diagram": "Diagramm",
+        "video": "Video",
+        "purchase": "Kauf",
+        "other": "Sonstiges"
+      },
+      "filter": "Nach Typ filtern",
+      "all": "Alle",
+      "opensNewTab": "öffnet in neuem Tab",
+      "watch": "Video ansehen",
+      "youtubeNotice": "Dadurch werden Inhalte von YouTube geladen.",
+      "openYoutube": "Auf YouTube öffnen",
+      "confirmDelete": "Löschen bestätigen",
+      "deleteNamed": "Link {{name}} löschen",
+      "buy": "Kaufen",
+      "count_one": "{{count}} Link",
+      "count_other": "{{count}} Links"
+    }
   },
   "tags": {
     "title": "Tags",
