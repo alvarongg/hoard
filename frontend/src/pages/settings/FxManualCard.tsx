@@ -7,6 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../..
 import { fxApi } from "../../services/fxApi";
 import type { FxProvider } from "../../types/fx";
 import { SelectControl } from "../../components/ui/Select";
+import { CurrencySelect } from "../../components/ui/CurrencySelect";
 
 const DOLLAR_CURRENCIES = ["ARS", "USD", "MXN", "CLP", "COP", "UYU", "CAD", "AUD"] as const;
 const FIELD_CLASS =
@@ -68,8 +69,6 @@ export function FxManualCard({ isAdmin }: Props) {
             {(
               [
                 ["rateDate", "date", "fxManual.date"],
-                ["base", "text", "fxManual.base"],
-                ["quote", "text", "fxManual.quote"],
                 ["rate", "number", "fxManual.rate"],
                 ["source", "text", "fxManual.source"],
               ] as const
@@ -82,13 +81,24 @@ export function FxManualCard({ isAdmin }: Props) {
                   id={`${uid}-${key}`}
                   type={type}
                   step={type === "number" ? "any" : undefined}
-                  maxLength={key === "base" || key === "quote" ? 3 : undefined}
                   value={form[key]}
                   onChange={(e) => setForm({ ...form, [key]: e.target.value })}
                   className={FIELD_CLASS}
                 />
               </div>
             ))}
+            <CurrencySelect
+              id={`${uid}-pair-base`}
+              label={t("fxManual.base")}
+              value={form.base}
+              onChange={(base) => setForm({ ...form, base })}
+            />
+            <CurrencySelect
+              id={`${uid}-pair-quote`}
+              label={t("fxManual.quote")}
+              value={form.quote}
+              onChange={(quote) => setForm({ ...form, quote })}
+            />
             <div className="flex items-end">
               <Button requiresWrite type="submit" disabled={add.isPending}>
                 {t("fxManual.add")}
@@ -146,22 +156,14 @@ export function FxManualCard({ isAdmin }: Props) {
         {cfg && (
           <div className="grid gap-3 sm:grid-cols-2">
             <div>
-              <label htmlFor={`${uid}-base`} className="block text-xs text-content-muted">
-                {t("fxManual.baseCurrency")}
-              </label>
-              <SelectControl
+              <CurrencySelect
                 id={`${uid}-base`}
-                className={FIELD_CLASS}
+                label={t("fxManual.baseCurrency")}
                 disabled={!isAdmin}
                 value={cfg.baseCurrency}
-                onChange={(e) => settings.mutate({ baseCurrency: e.target.value })}
-              >
-                {[...new Set(["USD", ...(latest.data?.currencies ?? []), cfg.baseCurrency])].map((c) => (
-                  <option key={c} value={c}>
-                    {c}
-                  </option>
-                ))}
-              </SelectControl>
+                priority={latest.data?.currencies ?? []}
+                onChange={(baseCurrency) => settings.mutate({ baseCurrency })}
+              />
             </div>
             <div>
               <label htmlFor={`${uid}-dollar`} className="block text-xs text-content-muted">

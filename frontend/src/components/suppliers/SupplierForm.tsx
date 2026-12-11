@@ -1,6 +1,8 @@
 import { useState, useId } from "react";
 import { useTranslation } from "react-i18next";
 import type { Supplier, SupplierType, SupplierCreate, SupplierUpdate } from "../../types/supplier";
+import { countryCodeFromName } from "../../lib/countries";
+import { CountrySelect } from "../ui/CountrySelect";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 import { Button } from "../ui/Button";
@@ -43,7 +45,9 @@ export function SupplierForm({
 
   const [name, setName] = useState(initialData?.name ?? "");
   const [type, setType] = useState<SupplierType | "">(initialData?.type ?? "");
-  const [country, setCountry] = useState(initialData?.country ?? "");
+  const [country, setCountry] = useState(
+    () => countryCodeFromName(initialData?.country ?? "") ?? initialData?.country ?? "",
+  );
   const [stateProvince, setStateProvince] = useState(
     initialData?.stateProvince ?? "",
   );
@@ -148,10 +152,11 @@ export function SupplierForm({
       />
 
       <div className="grid grid-cols-2 gap-4">
-        <Input
+        <CountrySelect
           label={t("suppliers.country")}
           value={country}
-          onChange={(e) => setCountry(e.target.value)}
+          includeEmpty
+          onChange={setCountry}
         />
         <Input
           label={t("suppliers.city")}

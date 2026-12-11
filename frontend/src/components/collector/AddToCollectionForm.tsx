@@ -8,6 +8,9 @@ import { useSuppliers } from "../../hooks/useSuppliers";
 import type { CollectionItemCreate, ItemCondition, PartInput } from "../../types/item";
 import type { MaintenanceCreate } from "../../types/collectorWorkflow";
 import { Button } from "../ui/Button";
+import { CountrySelect } from "../ui/CountrySelect";
+import { CurrencySelect } from "../ui/CurrencySelect";
+import { RegionSelect } from "../ui/RegionSelect";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 import { SupplierQuickAdd } from "./SupplierQuickAdd";
@@ -58,6 +61,7 @@ export function AddToCollectionForm({
   const [condition, setCondition] = useState<ItemCondition>("good");
   const [isAuthentic, setIsAuthentic] = useState(true);
   const [countryOfOrigin, setCountryOfOrigin] = useState("");
+  const [region, setRegion] = useState("");
   const [purchasePrice, setPurchasePrice] = useState("");
   const [purchaseCurrency, setPurchaseCurrency] = useState("USD");
   const [supplierId, setSupplierId] = useState("");
@@ -99,6 +103,7 @@ export function AddToCollectionForm({
     if (partsTouched && parts.length > 0) data.parts = parts;
     if (countryOfOrigin.trim())
       data.countryOfOrigin = countryOfOrigin.trim().toUpperCase();
+    if (region) data.region = region;
     if (purchasePrice.trim()) data.purchasePrice = Number(purchasePrice);
     data.purchaseCurrency = purchaseCurrency;
     if (supplierId) data.supplierId = supplierId;
@@ -179,12 +184,16 @@ export function AddToCollectionForm({
         </label>
       </fieldset>
 
-      <Input
+      <CountrySelect
         label={t("collector.addToCollection.country")}
         value={countryOfOrigin}
-        maxLength={2}
-        placeholder="JP"
-        onChange={(e) => setCountryOfOrigin(e.target.value.toUpperCase())}
+        includeEmpty
+        onChange={setCountryOfOrigin}
+      />
+      <RegionSelect
+        label={t("itemExtras.identity.region")}
+        value={region}
+        onChange={setRegion}
       />
 
       <div className="flex gap-2">
@@ -196,11 +205,10 @@ export function AddToCollectionForm({
           value={purchasePrice}
           onChange={(e) => setPurchasePrice(e.target.value)}
         />
-        <Input
+        <CurrencySelect
           label={t("collector.addToCollection.currency")}
           value={purchaseCurrency}
-          maxLength={3}
-          onChange={(e) => setPurchaseCurrency(e.target.value.toUpperCase())}
+          onChange={setPurchaseCurrency}
         />
       </div>
 

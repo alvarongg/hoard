@@ -4,11 +4,14 @@ from __future__ import annotations
 
 from datetime import date
 
-from fastapi import APIRouter, Depends, Query
+from fastapi import APIRouter, Depends, Query, Response
 
 from api.dependencies import get_consumable_service, get_maintenance_service
 from api.schemas.consumable import ExpiryEvent
 from api.schemas.maintenance import (
+    LinkInput,
+    LinkResponse,
+    LinkUpdate,
     MaintenanceComplete,
     MaintenanceCompleteResult,
     MaintenanceEntry,
@@ -48,3 +51,42 @@ async def complete_maintenance(
 ) -> MaintenanceCompleteResult:
     """Mark done; recurring schedules automatically create the next date."""
     return await service.complete(schedule_id, body or MaintenanceComplete())
+
+
+@router.get("/maintenance/{schedule_id}/links", response_model=list[LinkResponse])
+async def list_maintenance_links(
+    schedule_id: str,
+    service: MaintenanceService = Depends(get_maintenance_service),
+) -> list[LinkResponse]:
+    """External links (manuals, videos, purchase...) of a task."""
+    return await service.links.list(schedule_id)
+
+
+@router.post(
+    "/maintenance/{schedule_id}/links", response_model=LinkResponse, status_code=201
+)
+async def add_maintenance_link(
+    schedule_id: str,
+    body: LinkInput,
+    service: MaintenanceService = Depends(get_maintenance_service),
+) -> LinkResponse:
+    """Add a link; the provider and (unless given) the kind are detected from the URL."""
+    return await service.links.add(schedule_id, body)
+
+
+@router.put("/maintenance/links/{link_id}", response_model=LinkResponse)
+async def update_maintenance_link(
+    link_id: str,
+    body: LinkUpdate,
+    service: MaintenanceService = Depends(get_maintenance_service),
+) -> LinkResponse:
+    return await service.links.update(link_id, body)
+
+
+@router.delete("/maintenance/links/{link_id}", status_code=204, response_class=Response)
+async def delete_maintenance_link(
+    link_id: str,
+    service: MaintenanceService = Depends(get_maintenance_service),
+) -> Response:
+    await service.links.delete(link_id)
+    return Response(status_code=204)

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import date, datetime
+from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -37,6 +38,38 @@ class MaterialResponse(BaseModel):
     expired: bool = Field(False, description="Expired (or expires before the task is due)")
 
 
+LinkKind = Literal["manual", "diagram", "video", "purchase", "other"]
+
+
+class LinkInput(BaseModel):
+    """An external link of a task. ``kind`` defaults to the detected suggestion."""
+
+    url: str = Field(..., min_length=1, max_length=2000)
+    title: str | None = Field(None, max_length=200)
+    kind: LinkKind | None = Field(None, description="Defaults to the detected kind")
+
+
+class LinkUpdate(BaseModel):
+    """Edit the type and/or title of a link (the URL is immutable)."""
+
+    title: str | None = Field(None, max_length=200)
+    kind: LinkKind | None = None
+
+
+class LinkResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: StrUUID
+    maintenance_id: StrUUID
+    url: str
+    title: str | None = None
+    kind: LinkKind
+    provider: str
+    video_id: str | None = None
+    host: str | None = None
+    created_at: datetime
+
+
 class MaintenanceCreate(BaseModel):
     """Schedule a maintenance review for a collection item."""
 
@@ -47,6 +80,7 @@ class MaintenanceCreate(BaseModel):
         None, ge=1, le=3650, description="Repeat every N days once completed"
     )
     materials: list[MaterialInput] = Field(default_factory=list)
+    links: list[LinkInput] = Field(default_factory=list)
 
 
 class MaintenanceUpdate(BaseModel):
@@ -86,6 +120,7 @@ class MaintenanceResponse(BaseModel):
     done_notes: str | None = None
     stock_deducted_at: datetime | None = None
     materials: list[MaterialResponse] = Field(default_factory=list)
+    links: list[LinkResponse] = Field(default_factory=list)
     has_shortage: bool = False
     has_expired_material: bool = False
     created_at: datetime

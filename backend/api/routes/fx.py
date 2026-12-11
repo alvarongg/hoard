@@ -7,12 +7,14 @@ from decimal import Decimal
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, status
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.auth import require_admin
+from api.schemas._types import CurrencyCode
 from api.services.currency_recalc_service import MODE_ASSUMED, CurrencyRecalcService
 from api.services.fx_service import PROVIDERS, RATE_TYPES, FxService, since_days
+from core.currencies import normalize_currency
 from core.database import get_async_session
 from core.exceptions import DomainError
 from core.offline import is_offline
@@ -28,16 +30,21 @@ class FxSettings(BaseModel):
     rate_type: Literal[*RATE_TYPES] | None = None  # type: ignore[valid-type]
     side: Literal["buy", "sell"] | None = None
     display: Literal["usd", "ars", "both"] | None = None
-    base_currency: str | None = Field(None, min_length=3, max_length=3)
+    base_currency: CurrencyCode | None = Field(None, min_length=3, max_length=3)
     online_provider: Literal[*PROVIDERS] | None = None  # type: ignore[valid-type]
     # "" clears it (automatic); otherwise the ISO code a bare "$" stands for.
     dollar_sign_currency: str | None = Field(None, max_length=3)
 
+    @field_validator("dollar_sign_currency")
+    @classmethod
+    def _check_dollar_currency(cls, value: str | None) -> str | None:
+        return normalize_currency(value) if value else value
+
 
 class ManualRateIn(BaseModel):
     rate_date: date
-    base: str = Field(min_length=3, max_length=3)
-    quote: str = Field(min_length=3, max_length=3)
+    base: CurrencyCode = Field(min_length=3, max_length=3)
+    quote: CurrencyCode = Field(min_length=3, max_length=3)
     rate: Decimal = Field(gt=0, max_digits=18, decimal_places=8)
     source: str | None = Field(None, max_length=200)
 

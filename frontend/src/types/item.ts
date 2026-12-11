@@ -93,6 +93,8 @@ export interface CollectionItem {
   notes: string | null;
   purchasePrice: number | null;
   purchaseCurrency: string;
+  /** Currency of the current market value (ISO 4217). */
+  currentValueCurrency?: string;
   purchaseDate: string | null;
   acquisitionType: AcquisitionType | null;
   storageLocation: string | null;
@@ -179,6 +181,7 @@ export interface CollectionItemUpdate {
   notes?: string;
   purchasePrice?: number;
   purchaseCurrency?: string;
+  currentValueCurrency?: string;
   purchaseDate?: string | null;
   acquisitionType?: AcquisitionType;
   storageLocation?: string;

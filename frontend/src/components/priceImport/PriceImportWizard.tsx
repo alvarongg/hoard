@@ -14,6 +14,9 @@ import {
   type PriceImportReport,
 } from "../../types/priceImport";
 import { SelectControl } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
+import { VocabSelect } from "../ui/VocabSelect";
+import { CONDITION_OPTIONS, PRICE_CONDITION_OPTIONS } from "../../lib/conditions";
 
 function readFileText(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -128,29 +131,23 @@ export function PriceImportWizard() {
         </CardHeader>
         <CardContent className="space-y-3">
           <div className="grid gap-2 sm:grid-cols-3">
-            <div>
-              <label htmlFor={`${uid}-cur`} className="block text-xs text-content-muted">
-                {t("priceImport.defaultCurrency")}
-              </label>
-              <input
-                id={`${uid}-cur`}
-                maxLength={3}
-                value={currency}
-                onChange={(e) => setCurrency(e.target.value)}
-                className={FIELD_CLASS}
-              />
-            </div>
-            <div>
-              <label htmlFor={`${uid}-cond`} className="block text-xs text-content-muted">
-                {t("priceImport.defaultCondition")}
-              </label>
-              <input
-                id={`${uid}-cond`}
-                value={condition}
-                onChange={(e) => setCondition(e.target.value)}
-                className={FIELD_CLASS}
-              />
-            </div>
+            <CurrencySelect
+              id={`${uid}-cur`}
+              label={t("priceImport.defaultCurrency")}
+              value={currency}
+              onChange={setCurrency}
+            />
+            <VocabSelect
+              id={`${uid}-cond`}
+              label={t("priceImport.defaultCondition")}
+              value={condition}
+              onChange={setCondition}
+              options={PRICE_CONDITION_OPTIONS}
+              mainGroupLabel={t("vocab.groupMarket")}
+              extraOptions={CONDITION_OPTIONS}
+              extraGroupLabel={t("vocab.groupCollector")}
+              allowEmpty={false}
+            />
             <div>
               <label htmlFor={`${uid}-src`} className="block text-xs text-content-muted">
                 {t("priceImport.defaultSource")}

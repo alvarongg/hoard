@@ -304,6 +304,27 @@
       "incomplete": "O item está incompleto. Faltando: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Lacrado",
+    "legacyValue": "{{value}} (antigo)",
+    "groupMarket": "Mercado (PriceCharting)",
+    "groupCollector": "Condição de colecionador",
+    "automatic": "Automática",
+    "priceCondition": {
+      "new": "Novo (lacrado)",
+      "graded": "Graduado",
+      "box_only": "Apenas caixa",
+      "cib": "Completo na caixa (CIB)",
+      "loose": "Solto",
+      "manual_only": "Apenas manual"
+    },
+    "contactMethod": {
+      "email": "E-mail",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "in_person": "Pessoalmente"
+    }
+  },
   "ui": {
     "loading": "Carregando",
     "close": "Fechar",
@@ -313,7 +334,26 @@
     "clearFilters": "Limpar filtros",
     "filtersToggle": "Filtros ({{count}})",
     "moreActions": "Mais ações",
-    "tabsScrollHint": "Deslize para ver mais abas"
+    "tabsScrollHint": "Deslize para ver mais abas",
+    "currencySelect": {
+      "common": "Habituais",
+      "all": "Todas as moedas"
+    },
+    "select": {
+      "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "valor anterior"
+    },
+    "languageMulti": {
+      "remove": "Remover {{name}}",
+      "selected": "Idiomas escolhidos",
+      "add": "Adicionar idioma…"
+    },
+    "comboBox": {
+      "other": "Outro…",
+      "customName": "{{label}} (outro)"
+    }
   },
   "suppliers": {
     "title": "Fornecedores",
@@ -404,6 +444,7 @@
       "maxPrice": "Preço máximo",
       "currency": "Moeda",
       "desiredCondition": "Condição desejada",
+      "desiredConditionMin": "Condição mínima",
       "mustBeComplete": "Deve estar completo",
       "completenessDescription": "Requisitos de completude",
       "specificVariantRequired": "Variante específica necessária",
@@ -1249,7 +1290,9 @@
     "variationDetails": "Detalhes da variante",
     "pricechartingLink": "Link do PriceCharting",
     "invalidUrl": "Deve começar com http:// ou https://",
-    "releaseDate": "Data de lançamento"
+    "releaseDate": "Data de lançamento",
+    "language": "Idiomas",
+    "country": "País de publicação"
   },
   "auth": {
     "subtitle": "Acesse sua coleção",
@@ -2373,7 +2416,35 @@
     "agendaEmpty": "Não há tarefas nem vencimentos este mês.",
     "agendaTodayEmpty": "Nada agendado para hoje.",
     "entryDone": "Concluído",
-    "entryNext": "Próxima"
+    "entryNext": "Próxima",
+    "links": {
+      "title": "Links e manuais",
+      "url": "URL",
+      "kind": "Tipo",
+      "titleOptional": "Título (opcional)",
+      "add": "Adicionar link",
+      "none": "Ainda não há links.",
+      "invalidUrl": "Insira um endereço http(s) válido.",
+      "detected": "Detectado: {{provider}} · tipo sugerido: {{kind}}",
+      "kinds": {
+        "manual": "Manual",
+        "diagram": "Diagrama",
+        "video": "Vídeo",
+        "purchase": "Compra",
+        "other": "Outro"
+      },
+      "filter": "Filtrar por tipo",
+      "all": "Todos",
+      "opensNewTab": "abre em uma nova aba",
+      "watch": "Ver vídeo",
+      "youtubeNotice": "Isto carregará conteúdo do YouTube.",
+      "openYoutube": "Abrir no YouTube",
+      "confirmDelete": "Confirmar exclusão",
+      "deleteNamed": "Excluir link {{name}}",
+      "buy": "Comprar",
+      "count_one": "{{count}} link",
+      "count_other": "{{count}} links"
+    }
   },
   "tags": {
     "title": "Etiquetas",
@@ -2983,5 +3054,27 @@
       "open": "Abrir",
       "openNamed": "Abrir {{name}}"
     }
+  },
+  "currencyChange": {
+    "title": "Moeda",
+    "purchase": "Moeda da compra",
+    "value": "Moeda do valor atual",
+    "convert": "Converter o valor pela taxa atual",
+    "noRate": "Não há taxa de câmbio para este par: o valor é mantido e só a moeda muda.",
+    "preview": "{{from}} → {{to}}",
+    "relabel": "Só a moeda muda; o valor é mantido ({{currency}}).",
+    "saved": "Moeda atualizada"
+  },
+  "regions": {
+    "NA": "América do Norte",
+    "PAL": "Europa/PAL",
+    "JP": "Japão",
+    "KR": "Coreia",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Ásia",
+    "BR": "Brasil",
+    "RU": "Rússia",
+    "WORLD": "Mundial / sem região"
   }
 }

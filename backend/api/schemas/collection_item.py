@@ -8,7 +8,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from api.schemas._types import Barcode, StrUUID
+from api.schemas._types import Barcode, CountryCode, CurrencyCode, RegionCode, StrUUID
 from api.schemas.auto_assign import AutoAssigned
 from api.schemas.item_origin import DISPLAY_FIELDS, ItemOrigin, catalog_display_fields
 from api.schemas.smart_list import normalize_tags
@@ -82,7 +82,7 @@ class CollectionItemBase(BaseModel):
         ge=0,
         description="Purchase price of the item",
     )
-    purchase_currency: str = Field(
+    purchase_currency: CurrencyCode = Field(
         "USD",
         max_length=3,
         description="Currency code for the purchase price",
@@ -115,10 +115,8 @@ class CollectionItemBase(BaseModel):
         None,
         description="Notes on authenticity / bootleg details",
     )
-    country_of_origin: str | None = Field(
+    country_of_origin: CountryCode = Field(
         None,
-        min_length=2,
-        max_length=2,
         description="ISO 3166-1 alpha-2 country where the item was made/sold",
     )
     condition_notes: str | None = Field(
@@ -127,8 +125,8 @@ class CollectionItemBase(BaseModel):
     )
     serial_number: str | None = Field(None, max_length=100, description="Serial number")
     lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
-    region: str | None = Field(
-        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    region: RegionCode = Field(
+        None, description="Region of this copy: NA, PAL, JP, KR... ('NA/PAL' for several)"
     )
     warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
@@ -188,10 +186,15 @@ class CollectionItemUpdate(BaseModel):
         ge=0,
         description="Purchase price of the item",
     )
-    purchase_currency: str | None = Field(
+    purchase_currency: CurrencyCode | None = Field(
         None,
         max_length=3,
         description="Currency code for the purchase price",
+    )
+    current_value_currency: CurrencyCode | None = Field(
+        None,
+        max_length=3,
+        description="Currency code of the current market value",
     )
     purchase_date: date | None = Field(
         None,
@@ -224,16 +227,14 @@ class CollectionItemUpdate(BaseModel):
     authenticity_notes: str | None = Field(
         None, description="Notes on authenticity / bootleg details"
     )
-    country_of_origin: str | None = Field(
-        None, min_length=2, max_length=2, description="ISO-2 country of origin"
-    )
+    country_of_origin: CountryCode = Field(None, description="ISO-2 country of origin")
     condition_notes: str | None = Field(
         None, description="Free-text notes about the item's condition"
     )
     serial_number: str | None = Field(None, max_length=100, description="Serial number")
     lot_number: str | None = Field(None, max_length=100, description="Production lot / batch")
-    region: str | None = Field(
-        None, max_length=50, description="Region of this copy (PAL, NTSC-U, NTSC-J...)"
+    region: RegionCode = Field(
+        None, description="Region of this copy: NA, PAL, JP, KR... ('NA/PAL' for several)"
     )
     warranty_expires_on: date | None = Field(None, description="Warranty expiry date")
     custom_fields: dict | None = Field(
@@ -259,6 +260,7 @@ class CollectionItemResponse(BaseModel):
     notes: str | None = Field(None, description="Optional notes")
     purchase_price: Decimal | None = Field(None, description="Purchase price")
     purchase_currency: str = Field("USD", description="Currency code")
+    current_value_currency: str = Field("USD", description="Currency of the current value")
     purchase_date: date | None = Field(None, description="Purchase date")
     acquisition_type: str | None = Field(None, description="Acquisition type")
     storage_location: str | None = Field(None, description="Storage location")

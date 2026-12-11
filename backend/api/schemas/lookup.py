@@ -27,3 +27,10 @@ class LookupResponse(BaseModel):
         default_factory=list,
         description="Collection items already carrying this barcode",
     )
+
+
+class ExistingValue(BaseModel):
+    """A distinct value already stored for a free-text field, with its usage count."""
+
+    value: str
+    count: int

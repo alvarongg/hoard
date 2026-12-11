@@ -1,9 +1,12 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { WishlistItem, WishlistItemCreate, WishlistItemUpdate, Priority, Urgency } from "../../types/wishlist";
+import { CurrencyChangeField } from "../ui/CurrencyChangeField";
 import { Input } from "../ui/Input";
 import { useCollections } from "../../hooks/useCollections";
 import { SelectControl } from "../ui/Select";
+import { VocabSelect } from "../ui/VocabSelect";
+import { CONDITION_OPTIONS, normalizeCondition } from "../../lib/conditions";
 
 /** "a, b ,, c" -> ["a", "b", "c"]; no tags -> null. */
 function parseTags(raw: string): string[] | null {
@@ -34,8 +37,8 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
   const [collectionIds, setCollectionIds] = useState<string[]>(item?.collectionIds ?? []);
 
   const [formData, setFormData] = useState({
-    desiredCondition: item?.desiredCondition ?? "",
-    desiredConditionMin: item?.desiredConditionMin ?? "",
+    desiredCondition: normalizeCondition(item?.desiredCondition),
+    desiredConditionMin: normalizeCondition(item?.desiredConditionMin),
     mustBeComplete: item?.mustBeComplete?.toString() ?? "true",
     desiredCompletenessDescription: item?.desiredCompletenessDescription ?? "",
     maxPrice: item?.maxPrice?.toString() ?? "",
@@ -199,29 +202,37 @@ export function WishlistForm({ item, onSubmit, onCancel, isLoading }: WishlistFo
           error={errors.maxPrice}
         />
 
-        <div>
-          <label htmlFor="currency" className="block text-sm font-medium text-content">
-            {t("wishlist.form.currency")}
-          </label>
-          <SelectControl
-            id="currency"
-            value={formData.currency}
-            onChange={(e) => handleChange("currency", e.target.value)}
-            className="mt-1 block w-full rounded-md border border-border-strong px-3 py-2 text-content focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-          >
-            <option value="USD">USD</option>
-            <option value="EUR">EUR</option>
-            <option value="GBP">GBP</option>
-          </SelectControl>
-        </div>
+        <CurrencyChangeField
+          id="currency"
+          label={t("wishlist.form.currency")}
+          currency={formData.currency}
+          amount={item?.maxPrice != null ? Number(item.maxPrice) : null}
+          onChange={({ currency, amount }) =>
+            setFormData((prev) => ({
+              ...prev,
+              currency,
+              maxPrice: amount !== undefined ? String(amount) : prev.maxPrice,
+            }))
+          }
+        />
       </div>
 
-      <Input
-        id="desiredCondition"
-        label={t("wishlist.form.desiredCondition")}
-        value={formData.desiredCondition}
-        onChange={(e) => handleChange("desiredCondition", e.target.value)}
-      />
+      <div className="grid gap-4 sm:grid-cols-2">
+        <VocabSelect
+          id="desiredCondition"
+          label={t("wishlist.form.desiredCondition")}
+          value={formData.desiredCondition}
+          onChange={(value) => handleChange("desiredCondition", value)}
+          options={CONDITION_OPTIONS}
+        />
+        <VocabSelect
+          id="desiredConditionMin"
+          label={t("wishlist.form.desiredConditionMin")}
+          value={formData.desiredConditionMin}
+          onChange={(value) => handleChange("desiredConditionMin", value)}
+          options={CONDITION_OPTIONS}
+        />
+      </div>
 
       <div className="flex items-center gap-2">
         <input

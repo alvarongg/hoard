@@ -1,7 +1,7 @@
 import { lazy, Suspense, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "../ui/Button";
-import { Select } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { ChartSkeleton } from "../motion/charts";
 import { decimalMetric, signedDecimalMetric, percentMetric, withSuffix } from "../../lib/metricFormat";
 import { amountOrDash, pnlOrDash } from "../../lib/format";
@@ -15,11 +15,6 @@ import type { ChartSeries } from "../../types/chart";
 import type { GroupPnl, ReportCurrency } from "../../types/roi";
 
 const RechartsPnl = lazy(() => import("../charts/RechartsPnl"));
-
-const CURRENCY_OPTIONS = [
-  { value: "USD", label: "USD" },
-  { value: "ARS", label: "ARS" },
-];
 
 function pnlSeries(groups: GroupPnl[], realized: string, unrealized: string): ChartSeries[] {
   return [
@@ -61,11 +56,10 @@ export function RoiSection() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h2 className="text-lg font-semibold text-content">{t("roi.title")}</h2>
         <div className="flex items-end gap-3">
-          <Select
+          <CurrencySelect
             label={t("roi.currency")}
-            options={CURRENCY_OPTIONS}
             value={currency}
-            onChange={(e) => setCurrency(e.target.value as ReportCurrency)}
+            onChange={setCurrency}
           />
           <Button requiresWrite variant="secondary" isLoading={csv.isPending} onClick={() => csv.mutate(currency)}>
             {t("roi.exportCsv")}

@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Select } from "../ui/Select";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { Button } from "../ui/shadcn/button";
-import { CURRENCY_OPTIONS } from "./watchEditForm";
 import type { PriceWatch } from "../../types/priceWatch";
 
 interface CurrencyChipProps {
@@ -35,15 +34,13 @@ export function CurrencyChip({ watch, saving, onChange }: CurrencyChipProps) {
       </span>
       {editing ? (
         <>
-          <Select
+          <CurrencySelect
             label={t("priceWatch.currency.selectLabel")}
             value={watch.currencyOverride ?? ""}
             disabled={saving}
-            onChange={(e) => void choose(e.target.value)}
-            options={[
-              { value: "", label: t("priceWatch.currency.automatic") },
-              ...CURRENCY_OPTIONS.map((c) => ({ value: c, label: c })),
-            ]}
+            includeEmpty
+            emptyLabel={t("priceWatch.currency.automatic")}
+            onChange={(code) => void choose(code)}
           />
           <Button size="sm" variant="ghost" onClick={() => setEditing(false)}>
             {t("common.cancel")}

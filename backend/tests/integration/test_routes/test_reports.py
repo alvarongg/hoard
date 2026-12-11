@@ -72,7 +72,12 @@ async def test_roi_returns_totals_and_groups(client, db):
 
 
 async def test_roi_invalid_currency_422(client):
-    assert (await client.get("/api/reports/roi?currency=EUR")).status_code == 422
+    assert (await client.get("/api/reports/roi?currency=XX1")).status_code == 422
+
+
+async def test_roi_accepts_any_iso_currency_and_normalizes_case(client):
+    data = (await client.get("/api/reports/roi?currency=eur")).json()
+    assert data["currency"] == "EUR"
 
 
 async def test_roi_csv_download(client, db):

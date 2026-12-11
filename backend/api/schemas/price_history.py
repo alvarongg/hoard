@@ -7,7 +7,7 @@ from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from api.schemas._types import StrUUID
+from api.schemas._types import CurrencyCode, StrUUID
 
 # ---------------------------------------------------------------------------
 # Price history schemas
@@ -39,7 +39,7 @@ class PriceHistoryBase(BaseModel):
         decimal_places=2,
         description="Recorded market price",
     )
-    currency: str = Field(
+    currency: CurrencyCode = Field(
         default="USD",
         min_length=3,
         max_length=3,

@@ -1,15 +1,10 @@
 import type { TFunction } from "i18next";
+import { CONDITION_OPTIONS } from "./conditions";
 import type { CollectionItem, ItemCondition, PartsSummaryCode } from "../types/item";
 
-export const CONDITIONS: ItemCondition[] = [
-  "sealed",
-  "mint",
-  "near_mint",
-  "excellent",
-  "good",
-  "fair",
-  "poor",
-];
+export const CONDITIONS: ItemCondition[] = CONDITION_OPTIONS.map(
+  (o) => o.value as ItemCondition,
+);
 
 export const CONDITION_KEYS: Record<ItemCondition, string> = {
   sealed: "items.sealed",

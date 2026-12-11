@@ -13,7 +13,7 @@ from api.dependencies import (
 from api.schemas.catalog import (
     IMAGE_TYPES,
     CatalogCreate,
-    CatalogItemCreate,
+    CatalogItemCreateApi,
     CatalogItemImagesUpdate,
     CatalogItemResponse,
     CatalogItemUpdate,
@@ -132,7 +132,7 @@ async def list_catalog_items(
 )
 async def create_catalog_item(
     catalog_id: str,
-    data: CatalogItemCreate,
+    data: CatalogItemCreateApi,
     service: CatalogService = Depends(get_catalog_service),
 ) -> CatalogItemResponse:
     """Create a new item in a catalog."""

@@ -64,6 +64,7 @@ export interface MaintenanceEntry {
   doneNotes?: string | null;
   stockDeductedAt?: string | null;
   materials: MaintenanceMaterial[];
+  links?: MaintenanceLink[];
   hasShortage: boolean;
   hasExpiredMaterial?: boolean;
   itemTitle: string;
@@ -76,4 +77,26 @@ export interface MaintenanceRange {
   state: MaintenanceState;
   start?: string;
   end?: string;
+}
+
+export type LinkKind = "manual" | "diagram" | "video" | "purchase" | "other";
+export type LinkProvider = "youtube" | "vimeo" | "web";
+
+export interface MaintenanceLink {
+  id: string;
+  maintenanceId: string;
+  url: string;
+  title?: string | null;
+  kind: LinkKind;
+  provider: LinkProvider;
+  videoId?: string | null;
+  host?: string | null;
+  createdAt: string;
+}
+
+export interface LinkInput {
+  url: string;
+  title?: string | null;
+  /** Omit to use the kind detected by the server. */
+  kind?: LinkKind | null;
 }

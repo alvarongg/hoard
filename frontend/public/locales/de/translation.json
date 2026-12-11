@@ -304,6 +304,27 @@
       "incomplete": "Der Artikel ist unvollständig. Fehlend: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Versiegelt",
+    "legacyValue": "{{value}} (veraltet)",
+    "groupMarket": "Markt (PriceCharting)",
+    "groupCollector": "Sammlerzustand",
+    "automatic": "Automatisch",
+    "priceCondition": {
+      "new": "Neu (versiegelt)",
+      "graded": "Bewertet (Grading)",
+      "box_only": "Nur Karton",
+      "cib": "Komplett in Box (CIB)",
+      "loose": "Lose",
+      "manual_only": "Nur Anleitung"
+    },
+    "contactMethod": {
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "in_person": "Persönlich"
+    }
+  },
   "ui": {
     "loading": "Laden",
     "close": "Schließen",
@@ -313,7 +334,26 @@
     "clearFilters": "Filter zurücksetzen",
     "filtersToggle": "Filter ({{count}})",
     "moreActions": "Weitere Aktionen",
-    "tabsScrollHint": "Scrollen für weitere Tabs"
+    "tabsScrollHint": "Scrollen für weitere Tabs",
+    "currencySelect": {
+      "common": "Häufig",
+      "all": "Alle Währungen"
+    },
+    "select": {
+      "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "früherer Wert"
+    },
+    "languageMulti": {
+      "remove": "{{name}} entfernen",
+      "selected": "Gewählte Sprachen",
+      "add": "Sprache hinzufügen…"
+    },
+    "comboBox": {
+      "other": "Andere…",
+      "customName": "{{label}} (andere)"
+    }
   },
   "suppliers": {
     "title": "Anbieter",
@@ -404,6 +444,7 @@
       "maxPrice": "Maximalpreis",
       "currency": "Währung",
       "desiredCondition": "Gewünschter Zustand",
+      "desiredConditionMin": "Mindestzustand",
       "mustBeComplete": "Muss vollständig sein",
       "completenessDescription": "Vollständigkeitsanforderungen",
       "specificVariantRequired": "Spezifische Variante erforderlich",
@@ -1249,7 +1290,9 @@
     "variationDetails": "Variantendetails",
     "pricechartingLink": "PriceCharting-Link",
     "invalidUrl": "Muss mit http:// oder https:// beginnen",
-    "releaseDate": "Erscheinungsdatum"
+    "releaseDate": "Erscheinungsdatum",
+    "language": "Sprachen",
+    "country": "Land der Veröffentlichung"
   },
   "auth": {
     "subtitle": "Zugang zu deiner Sammlung",
@@ -2373,7 +2416,35 @@
     "agendaEmpty": "Keine Aufgaben oder Abläufe in diesem Monat.",
     "agendaTodayEmpty": "Heute ist nichts geplant.",
     "entryDone": "Erledigt",
-    "entryNext": "Nächste"
+    "entryNext": "Nächste",
+    "links": {
+      "title": "Links und Handbücher",
+      "url": "URL",
+      "kind": "Typ",
+      "titleOptional": "Titel (optional)",
+      "add": "Link hinzufügen",
+      "none": "Noch keine Links.",
+      "invalidUrl": "Gültige http(s)-Adresse eingeben.",
+      "detected": "Erkannt: {{provider}} · vorgeschlagener Typ: {{kind}}",
+      "kinds": {
+        "manual": "Handbuch",
+        "diagram": "Diagramm",
+        "video": "Video",
+        "purchase": "Kauf",
+        "other": "Sonstiges"
+      },
+      "filter": "Nach Typ filtern",
+      "all": "Alle",
+      "opensNewTab": "öffnet in neuem Tab",
+      "watch": "Video ansehen",
+      "youtubeNotice": "Dadurch werden Inhalte von YouTube geladen.",
+      "openYoutube": "Auf YouTube öffnen",
+      "confirmDelete": "Löschen bestätigen",
+      "deleteNamed": "Link {{name}} löschen",
+      "buy": "Kaufen",
+      "count_one": "{{count}} Link",
+      "count_other": "{{count}} Links"
+    }
   },
   "tags": {
     "title": "Tags",
@@ -2983,5 +3054,27 @@
       "open": "Öffnen",
       "openNamed": "{{name}} öffnen"
     }
+  },
+  "currencyChange": {
+    "title": "Währung",
+    "purchase": "Kaufwährung",
+    "value": "Währung des aktuellen Werts",
+    "convert": "Betrag zum aktuellen Kurs umrechnen",
+    "noRate": "Für dieses Paar gibt es keinen Wechselkurs: Der Betrag bleibt, nur die Währung ändert sich.",
+    "preview": "{{from}} → {{to}}",
+    "relabel": "Nur die Währung ändert sich; der Betrag bleibt ({{currency}}).",
+    "saved": "Währung aktualisiert"
+  },
+  "regions": {
+    "NA": "Nordamerika",
+    "PAL": "Europa/PAL",
+    "JP": "Japan",
+    "KR": "Korea",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Asien",
+    "BR": "Brasilien",
+    "RU": "Russland",
+    "WORLD": "Weltweit / regionsfrei"
   }
 }

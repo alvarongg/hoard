@@ -19,6 +19,7 @@ from api.schemas.maintenance import (
     MaintenanceUpdate,
     StockDeduction,
 )
+from api.services.maintenance_link_service import MaintenanceLinkService
 from api.services.maintenance_material_service import MaintenanceMaterialService
 from core import events
 from core.exceptions import NotFoundError, ValidationError
@@ -32,6 +33,7 @@ class MaintenanceService:
     def __init__(self, db: AsyncSession) -> None:
         self._db = db
         self._materials = MaintenanceMaterialService(db)
+        self.links = MaintenanceLinkService(db)
 
     async def list_for_item(
         self, collection_item_id: str
@@ -54,9 +56,10 @@ class MaintenanceService:
         await self._get_item(collection_item_id)
         sched = MaintenanceSchedule(
             collection_item_id=collection_item_id,
-            **data.model_dump(exclude={"materials"}),
+            **data.model_dump(exclude={"materials", "links"}),
         )
         await self._materials.set_materials(sched, data.materials)
+        self.links.attach(sched, data.links)
         self._db.add(sched)
         await self._db.commit()
         await self._db.refresh(sched)
@@ -126,6 +129,7 @@ class MaintenanceService:
                 interval_days=sched.interval_days,
             )
             self._materials.copy_materials(sched, following)
+            self.links.copy_links(sched, following)
             self._db.add(following)
         deduction: StockDeduction | None = None
         if data.deduct_stock:

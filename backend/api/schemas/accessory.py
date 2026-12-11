@@ -7,7 +7,7 @@ from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from api.schemas._types import StrUUID
+from api.schemas._types import CurrencyCode, StrUUID
 
 
 class AccessoryBase(BaseModel):
@@ -22,7 +22,7 @@ class AccessoryBase(BaseModel):
     minimum_stock_alert: int = Field(5, ge=0)
     reorder_quantity: int | None = Field(None, ge=0)
     unit_cost: Decimal | None = Field(None, max_digits=10, decimal_places=2)
-    currency: str = Field("USD", min_length=3, max_length=3)
+    currency: CurrencyCode = Field("USD", min_length=3, max_length=3)
     supplier_id: StrUUID | None = Field(None)
     supplier_sku: str | None = Field(None, max_length=100)
     supplier_url: str | None = Field(None, max_length=500)
@@ -45,7 +45,7 @@ class AccessoryUpdate(BaseModel):
     minimum_stock_alert: int | None = Field(None, ge=0)
     reorder_quantity: int | None = Field(None, ge=0)
     unit_cost: Decimal | None = Field(None, max_digits=10, decimal_places=2)
-    currency: str | None = Field(None, min_length=3, max_length=3)
+    currency: CurrencyCode | None = Field(None, min_length=3, max_length=3)
     supplier_id: StrUUID | None = Field(None)
     supplier_sku: str | None = Field(None, max_length=100)
     supplier_url: str | None = Field(None, max_length=500)

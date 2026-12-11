@@ -46,8 +46,8 @@ describe("ItemIdentityFields", () => {
     wrap(<ItemIdentityFields values={EMPTY} onChange={onChange} />);
     await user.type(screen.getByLabelText("itemExtras.identity.serial"), "A");
     expect(onChange).toHaveBeenLastCalledWith({ ...EMPTY, serialNumber: "A" });
-    await user.type(screen.getByLabelText("itemExtras.identity.region"), "P");
-    expect(onChange).toHaveBeenLastCalledWith({ ...EMPTY, region: "P" });
+    await user.click(screen.getByRole("checkbox", { name: /^PAL/ }));
+    expect(onChange).toHaveBeenLastCalledWith({ ...EMPTY, region: "PAL" });
   });
 
   it("shows the warranty status for an expired date", () => {

@@ -3,8 +3,22 @@ import { useTranslation } from "react-i18next";
 
 import type { CatalogItem } from "../../types/item";
 import type { CatalogItemUpdate } from "../../hooks/useUpdateCatalogItem";
+import { useExistingValues } from "../../hooks/useExistingValues";
+import { countryCodeFromName } from "../../lib/countries";
+import { formatLanguages, parseLanguages } from "../../lib/languageList";
+import { normalizeRegion } from "../../lib/regions";
 import { Button } from "../ui/Button";
+import { ComboBox } from "../ui/ComboBox";
+import { CountrySelect } from "../ui/CountrySelect";
 import { Input } from "../ui/Input";
+import { LanguageMultiSelect } from "../ui/LanguageMultiSelect";
+import { RegionSelect } from "../ui/RegionSelect";
+
+/** Canonical stored list ('En,Fr') keeping values that are not ISO codes. */
+function formatLanguageValue(value: string): string | null {
+  const { codes, unknown } = parseLanguages(value);
+  return [formatLanguages(codes), ...unknown].filter(Boolean).join(",") || null;
+}
 
 interface CatalogItemEditFormProps {
   item: CatalogItem;
@@ -26,7 +40,16 @@ export function CatalogItemEditForm({
   const [title, setTitle] = useState(item.title);
   const [description, setDescription] = useState(item.description ?? "");
   const [releaseDate, setReleaseDate] = useState(item.releaseDate ?? "");
-  const [region, setRegion] = useState(item.region ?? "");
+  const initialRegion = normalizeRegion(item.region);
+  const [region, setRegion] = useState(initialRegion);
+  const initialLanguage = item.language ?? "";
+  const [language, setLanguage] = useState(initialLanguage);
+  const initialCountry = countryCodeFromName(item.country ?? "") ?? item.country ?? "";
+  const [country, setCountry] = useState(initialCountry);
+  const fetchManufacturers = useExistingValues("manufacturer");
+  const fetchPublishers = useExistingValues("publisher");
+  const fetchDevelopers = useExistingValues("developer");
+  const fetchVariations = useExistingValues("variation");
   const [manufacturer, setManufacturer] = useState(item.manufacturer ?? "");
   const [publisher, setPublisher] = useState(item.publisher ?? "");
   const [developer, setDeveloper] = useState(item.developer ?? "");
@@ -54,12 +77,19 @@ export function CatalogItemEditForm({
                 : []),
             ],
           };
+    // Region, language and country are sent only when edited: imported legacy values
+    // would otherwise be rejected by the stricter API vocabulary on an unrelated edit.
+    const vocabularyChange: Partial<CatalogItemUpdate> = {
+      ...(region !== initialRegion ? { region: region.trim() || null } : {}),
+      ...(language !== initialLanguage ? { language: formatLanguageValue(language) } : {}),
+      ...(country !== initialCountry ? { country: country.trim() || null } : {}),
+    };
     onSubmit({
       ...linkChange,
+      ...vocabularyChange,
       title: title.trim(),
       description: description.trim() || null,
       releaseDate: releaseDate || null,
-      region: region.trim() || null,
       manufacturer: manufacturer.trim() || null,
       publisher: publisher.trim() || null,
       developer: developer.trim() || null,
@@ -81,31 +111,42 @@ export function CatalogItemEditForm({
         value={description}
         onChange={(e) => setDescription(e.target.value)}
       />
-      <div className="flex gap-2">
-        <Input
-          label={t("catalogItemEdit.region")}
-          autoFocus={focusField === "region"}
-          value={region}
-          onChange={(e) => setRegion(e.target.value)}
-        />
-        <Input
+      <RegionSelect
+        label={t("catalogItemEdit.region")}
+        value={region}
+        onChange={setRegion}
+      />
+      <LanguageMultiSelect
+        label={t("catalogItemEdit.language")}
+        value={language}
+        onChange={setLanguage}
+      />
+      <CountrySelect
+        label={t("catalogItemEdit.country")}
+        value={country}
+        includeEmpty
+        onChange={setCountry}
+      />
+      <div className="grid gap-2 md:grid-cols-3">
+        <ComboBox
           label={t("catalogItemEdit.manufacturer")}
           autoFocus={focusField === "manufacturer"}
           value={manufacturer}
-          onChange={(e) => setManufacturer(e.target.value)}
+          onChange={setManufacturer}
+          fetchOptions={fetchManufacturers}
         />
-      </div>
-      <div className="flex gap-2">
-        <Input
+        <ComboBox
           label={t("catalogItemEdit.publisher")}
           autoFocus={focusField === "publisher"}
           value={publisher}
-          onChange={(e) => setPublisher(e.target.value)}
+          onChange={setPublisher}
+          fetchOptions={fetchPublishers}
         />
-        <Input
+        <ComboBox
           label={t("catalogItemEdit.developer")}
           value={developer}
-          onChange={(e) => setDeveloper(e.target.value)}
+          onChange={setDeveloper}
+          fetchOptions={fetchDevelopers}
         />
       </div>
       <Input
@@ -115,11 +156,11 @@ export function CatalogItemEditForm({
         autoFocus={focusField === "release_date"}
         onChange={(e) => setReleaseDate(e.target.value)}
       />
-      <Input
+      <ComboBox
         label={t("catalogItemEdit.variation")}
         value={variation}
-        placeholder={t("catalogItemEdit.variationPlaceholder")}
-        onChange={(e) => setVariation(e.target.value)}
+        onChange={setVariation}
+        fetchOptions={fetchVariations}
       />
       <Input
         label={t("catalogItemEdit.variationDetails")}

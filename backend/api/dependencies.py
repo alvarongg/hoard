@@ -2,7 +2,7 @@
 
 from collections.abc import AsyncGenerator
 
-from fastapi import Depends, Query
+from fastapi import Depends, HTTPException, Query
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.services.accessory_service import AccessoryService
@@ -42,6 +42,7 @@ from api.services.label_service import LabelService
 from api.services.loan_service import LoanService
 from api.services.location_service import LocationService
 from api.services.lookup_service import LookupService
+from api.services.lookup_values_service import LookupValuesService
 from api.services.maintenance_service import MaintenanceService
 from api.services.ownership_service import OwnershipService
 from api.services.part_type_service import PartTypeService
@@ -57,6 +58,7 @@ from api.services.transaction_service import TransactionService
 from api.services.trash_service import TrashService
 from api.services.wishlist_service import WishlistService
 from core.config import Settings, get_settings
+from core.currencies import normalize_currency
 from core.database import get_async_session
 
 
@@ -338,12 +340,21 @@ def get_field_schema_service(db: AsyncSession = Depends(get_db)) -> FieldSchemaS
 def get_lookup_service(db: AsyncSession = Depends(get_db)) -> LookupService:
     """Provide a LookupService instance."""
     return LookupService(db)
+def get_lookup_values_service(db: AsyncSession = Depends(get_db)) -> LookupValuesService:
+    """Provide a LookupValuesService instance."""
+    return LookupValuesService(db)
+
+
 def get_report_converter(
     db: AsyncSession = Depends(get_db),
-    currency: str = Query("USD", pattern=r"^(USD|ARS)$"),
+    currency: str = Query("USD", min_length=3, max_length=3),
 ) -> CurrencyConverter:
-    """Provide the FX adapter targeting the requested report currency."""
-    return CurrencyConverter(db, currency)
+    """Provide the FX adapter targeting the requested report currency (any ISO 4217)."""
+    try:
+        code = normalize_currency(currency)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    return CurrencyConverter(db, code)
 
 
 def get_roi_service(

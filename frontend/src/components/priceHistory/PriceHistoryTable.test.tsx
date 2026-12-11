@@ -139,7 +139,7 @@ describe("PriceHistoryForm", () => {
     render(
       <PriceHistoryForm onSubmit={onSubmit} onCancel={vi.fn()} isLoading={false} />,
     );
-    await user.type(screen.getByLabelText("Condition"), "good");
+    await user.selectOptions(screen.getByLabelText("Condition"), "good");
     await user.type(screen.getByLabelText("Price"), "50");
     await user.type(screen.getByLabelText("Date"), "2026-03-01");
     await user.click(screen.getByRole("button", { name: "Save" }));

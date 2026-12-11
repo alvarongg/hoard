@@ -23,6 +23,8 @@ import { Input } from "../ui/Input";
 import { ItemCover } from "../ui/ItemCover";
 import { LoadingSpinner } from "../ui/LoadingSpinner";
 import { Modal } from "../ui/Modal";
+import { CountrySelect } from "../ui/CountrySelect";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { Select } from "../ui/Select";
 import { CustomFieldsEditor } from "./CustomFieldsEditor";
 import { DuplicateNotice } from "./DuplicateNotice";
@@ -44,7 +46,6 @@ interface AddItemDialogProps {
 }
 
 const AUTHENTICITY: Authenticity[] = ["original", "repro", "bootleg"];
-const CURRENCIES = ["USD", "ARS"];
 
 /**
  * "Agregar ítem": search the collection's catalogs with photos and filters, then a short form
@@ -320,11 +321,10 @@ function ItemFormStep({
           value={price}
           onChange={(e) => setPrice(e.target.value)}
         />
-        <Select
+        <CurrencySelect
           label={t("addItem.currency")}
           value={currency}
-          onChange={(e) => setCurrency(e.target.value)}
-          options={CURRENCIES.map((c) => ({ value: c, label: c }))}
+          onChange={setCurrency}
         />
         <Select
           label={t("parts.authenticity.label")}
@@ -373,11 +373,11 @@ function ItemFormStep({
             />
           )}
           <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
-            <Input
+            <CountrySelect
               label={t("addItem.country")}
-              maxLength={2}
               value={country}
-              onChange={(e) => setCountry(e.target.value)}
+              includeEmpty
+              onChange={setCountry}
             />
             <Input label={t("items.storage")} value={storage} onChange={(e) => setStorage(e.target.value)} />
             <Input

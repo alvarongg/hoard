@@ -1,18 +1,21 @@
 import { useTranslation } from "react-i18next";
 import { formatDate } from "../../../lib/format";
-import type { CollectionItem } from "../../../types/item";
+import type { CollectionItem, CollectionItemUpdate } from "../../../types/item";
 import { GlobalPriceCard } from "../../priceHistory/GlobalPriceCard";
 import { PriceChartingUrlEditor } from "../../priceHistory/PriceChartingUrlEditor";
 import { ItemTransactionsSection } from "../../transactions/ItemTransactionsSection";
 import { Money } from "../../ui/Money";
+import { ItemCurrencyPanel } from "./ItemCurrencyPanel";
 import { ItemColumn, ItemPanel } from "./ItemPanel";
 
 interface PricesTabProps {
   item: CollectionItem;
+  onSave: (data: CollectionItemUpdate, done: () => void) => void;
+  isSaving: boolean;
 }
 
 /** Purchase, market value (PriceCharting) and transactions / ROI of the copy. */
-export function PricesTab({ item }: PricesTabProps) {
+export function PricesTab({ item, onSave, isSaving }: PricesTabProps) {
   const { t } = useTranslation();
   return (
     <div className="grid grid-cols-1 items-start gap-4 xl:grid-cols-2">
@@ -27,6 +30,7 @@ export function PricesTab({ item }: PricesTabProps) {
             </p>
           )}
         </ItemPanel>
+        <ItemCurrencyPanel item={item} onSave={onSave} isSaving={isSaving} />
         <GlobalPriceCard catalogItemId={item.catalogItemId} />
         <PriceChartingUrlEditor kind="collection" targetId={item.id} />
       </ItemColumn>

@@ -56,3 +56,17 @@ async def test_series_and_convert(client: AsyncClient) -> None:
     assert (await client.get("/api/fx/series?rate_type=zzz")).status_code == 422
     conv = (await client.get("/api/fx/convert?amount=2&currency=USD")).json()
     assert conv["ars"] == 2200
+
+
+async def test_settings_reject_unknown_currency_codes(client: AsyncClient) -> None:
+    bad_base = await client.put("/api/fx/settings", json={"base_currency": "XX1"})
+    assert bad_base.status_code == 422
+    bad_sign = await client.put("/api/fx/settings", json={"dollar_sign_currency": "QQQ"})
+    assert bad_sign.status_code == 422
+    ok = await client.put("/api/fx/settings", json={"base_currency": "eur"})
+    assert ok.json()["base_currency"] == "EUR"
+
+
+async def test_manual_rate_rejects_unknown_currency_codes(client: AsyncClient) -> None:
+    payload = {"rate_date": "2026-01-01", "base": "usd", "quote": "XX1", "rate": "1.5"}
+    assert (await client.post("/api/fx/manual", json=payload)).status_code == 422

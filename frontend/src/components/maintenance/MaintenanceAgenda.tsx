@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import type { ExpiryEvent } from "../../types/consumable";
 import type { MaintenanceEntry } from "../../types/maintenance";
+import { LinkCount } from "./LinkChips";
 import { entryLink, entryPrefix, entryTone, expiryLink, expiryTone } from "./calendarEvents";
 
 interface MaintenanceAgendaProps {
@@ -55,6 +56,7 @@ export function MaintenanceAgenda({ title, days, today, entriesByDate, expiriesB
                       {entryPrefix(entry, t)}
                       {entry.itemTitle} · {entry.maintenanceType}
                     </span>
+                    <LinkCount links={entry.links} />
                   </Link>
                 </li>
               ))}

@@ -227,6 +227,7 @@ Los precios importados o cargados a mano también disparan alertas en el centro 
 
 - **Préstamos** (menú *Préstamos* y panel en la página de cada ejemplar): registrá a quién se lo prestaste, fecha, devolución esperada y contacto. Un ejemplar solo puede estar prestado una vez a la vez. La vista *Prestados ahora* ordena por devolución esperada y destaca los **vencidos** (con texto "N días vencido", no solo color); *Marcar devuelto* cierra el préstamo. El historial por ejemplar conserva todos los préstamos anteriores.
 - **Mantenimiento** (menú *Mantenimiento* y panel en cada ejemplar): programá tareas con fecha límite y, opcionalmente, un **intervalo en días**. Al marcar una tarea recurrente como hecha se crea sola la siguiente (fecha de hecho + intervalo). El planificador ofrece vista **lista** (pendientes, vencidos, hechos) y vista **calendario** mensual.
+- **Links y manuales de una tarea**: cada tarea de mantenimiento admite links externos (manual, diagrama, video, compra u otro). Al pegar la URL el sistema detecta si es YouTube (o Vimeo) o una web normal y sugiere el tipo (por ejemplo tiendas como Amazon o MercadoLibre → *Compra*, un `.pdf` → *Manual*); el tipo se puede cambiar con el selector. Los links de YouTube tienen el botón **Ver video**, que abre un reproductor embebido (youtube-nocookie) solo después de tu clic y avisa que cargará contenido de YouTube; sin conexión queda solo el enlace. Los links de *Compra* aparecen como atajo **Comprar** junto a los materiales. Al completar una tarea recurrente, los links se copian a la siguiente. El servidor nunca visita las URL (solo valida su sintaxis). Migración: `027_maintenance_links`.
 - **Avisos** (campana del encabezado): lista préstamos vencidos o por vencer (3 días) y mantenimientos vencidos o próximos (14 días). Se calcula en el servidor al consultar (`GET /api/notifications`), sin servicios externos ni internet.
 - Para desarrolladores: `backend/core/events.py` es un bus de eventos interno (`loan.created`, `loan.returned`, `maintenance.created`, `maintenance.completed`) donde otros módulos pueden suscribirse con `subscribe()`; no envía nada fuera del servidor.
 - Migración: `010_loans_maintenance` (tabla `item_loans`, columna `maintenance_schedules.interval_days`); en producción también se aplica de forma idempotente al arrancar.
@@ -511,3 +512,32 @@ En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**,
 - Todos los colores salen de una sola paleta de tokens (superficie, texto, borde, acento, peligro, éxito, aviso) pensada para cumplir contraste **WCAG AA** (4,5:1 en texto normal) en ambos temas.
 - Las listas desplegables comparten un mismo estilo: la flecha tiene su propio espacio, el texto largo se recorta con «…» y nunca queda debajo de la flecha.
 - Auditoría automática: `npm run test:theme` (con `THEME_AUDIT=1`, `BASE_URL` y `THEME_TOKEN`) recorre todas las rutas en claro y oscuro a 1920×1080, 1280×800 y 390×844, ejecuta axe `color-contrast` y revisa el solapamiento de los desplegables. Ver `frontend/tests/e2e/theme-contrast.spec.ts`.
+
+## Moneda por ítem y listas desplegables
+
+### Cambiar la moneda de un ítem
+- **Wishlist**: en el formulario de alta/edición, junto al precio máximo, el desplegable *Moneda* lista todas las monedas ISO 4217 (primero las habituales: moneda base, ARS, USD, EUR, JPY, GBP, BRL, MXN, CLP, UYU; luego el resto por orden alfabético).
+- **Ítem de la colección**: solapa *Precios*, panel *Moneda*: moneda de compra y moneda del valor actual. Las transacciones eligen su moneda al crearlas.
+- Por defecto el cambio **solo reetiqueta**: el importe se conserva (corrige un «puse mal la moneda»). Si hay un importe y una tasa USD/ARS, aparece la casilla *Convertir el importe con la tasa actual* con una vista previa (por ejemplo `$ 95.000 → US$ 56,55`). Sin tasa para ese par la casilla queda deshabilitada y se explica por qué. Los totales, ROI, estadísticas y la comparación con PriceCharting se recalculan al leerlos; el cambio queda en el historial de auditoría. Las cuentas de solo lectura no pueden guardar.
+- La API rechaza con 422 un código que no sea ISO 4217. Los códigos ya guardados se conservan.
+
+### Componentes compartidos (para desarrolladores)
+`frontend/src/components/ui/index.ts` exporta `CurrencySelect` (ISO 4217, «USD -- US Dollar», grupos *Habituales/Todas*), `CountrySelect` (ISO 3166-1 alfa-2; un valor antiguo como «Japan» se muestra como JP) y `LanguageSelect` (ISO 639-1), todos con la misma API: `value`, `onChange(value)`, `label`, `id?`, `required?`, `includeEmpty?`, `disabled?`, `error?`. Los nombres salen de `Intl.DisplayNames` en el idioma activo. `CurrencyChangeField` envuelve a `CurrencySelect` con la casilla de conversión. En el backend, `core/currencies.py` y el tipo `CurrencyCode` (`api/schemas/_types.py`) validan los códigos.
+
+## Monedas y estados en listas cerradas (wishlist y precios)
+
+- **Moneda**: en historial de precios, importación de precios, avistamientos, watches (moneda manual, con «Automática» como opción vacía), informes de ROI y seguro, y tipos de cambio manuales, la moneda se elige de una lista ISO 4217 (con las más usadas arriba). Un código antiguo fuera de la lista se conserva como opción al editar. El servidor rechaza códigos inexistentes (`XX`) y pasa `usd` a `USD`.
+- **Estado deseado, estado mínimo y estado del avistamiento** usan los mismos valores que las copias: Sellado, Mint, Near Mint, Excelente, Bueno, Regular y Malo. Los valores viejos se leen como equivalentes (`new` → Sellado, `like_new` → Mint, `acceptable` → Regular).
+- **Estado de un precio** (historial e importación): lista del mercado PriceCharting (Nuevo, Graduado, Solo caja, Completo en caja, Suelto, Solo manual) más los estados de coleccionista.
+- **Método de contacto** de un avistamiento: correo, teléfono, mensaje o en persona.
+- Los informes de ROI y seguro aceptan cualquier moneda; las filas sin tipo de cambio guardado quedan fuera y se informan.
+
+## Región, idioma, país y listas de valores en los formularios
+
+- **Región**: en la copia y en la ficha de catálogo se eligen con casillas (JP, NA, PAL, TW, CN, ASIA, KR, BR, RU, WORLD), una o varias. Se guarda con `/` en un orden fijo (por ejemplo `JP/NA/PAL`). Los valores antiguos `NTSC-U/J/K/C` y `Region free` se muestran y se guardan como `NA/JP/KR/CN/WORLD`. Un valor fuera de la lista queda visible como casilla marcada hasta que lo quites.
+- **Idiomas** (ficha de catálogo): se agregan de una lista (ISO 639-1) y se ven como etiquetas con una ✕ para quitarlas. Se guardan como `En,Fr,De`.
+- **País** y **moneda**: listas ISO (por ejemplo `JP`, `AR`, `USD`). El servidor rechaza con error 422 códigos que no existen.
+- **Editorial, desarrollador, fabricante, variante**: lista con los valores que ya usaste (más usados primero) y la opción «Otro…» para escribir uno nuevo.
+- En la copia, el estado de cada componente es una lista (sellado, mint, near mint, excellent, good, fair, poor).
+- La ficha de catálogo solo envía región, idioma y país si los cambiaste, así un dato importado antiguo no impide guardar otros cambios.
+- Script de normalización (no se ejecuta solo): `scripts/normalize_regions_languages.py` (`--dry-run` por defecto) lista los cambios `antes -> después`; `--apply` los escribe.

@@ -24,6 +24,7 @@ const ALLOWED_FILES = [
   /ui\/(Modal|Dialog|ConfirmDialog|ErrorBoundary|Toast)/,
   /components\/ui\/shadcn\//,
   /components\/ui\/Button\.tsx/,
+  /components\/ui\/LanguageMultiSelect/, // form control: chips are disabled with its fieldset
   /components\/auth\//,
   /components\/layout\//,
   /components\/motion\//,

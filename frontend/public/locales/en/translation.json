@@ -304,6 +304,27 @@
       "incomplete": "Item is incomplete. Missing: {{missing}}"
     }
   },
+  "vocab": {
+    "sealed": "Sealed",
+    "legacyValue": "{{value}} (legacy)",
+    "groupMarket": "Market (PriceCharting)",
+    "groupCollector": "Collector condition",
+    "automatic": "Automatic",
+    "priceCondition": {
+      "new": "New (sealed)",
+      "graded": "Graded",
+      "box_only": "Box only",
+      "cib": "Complete in box (CIB)",
+      "loose": "Loose",
+      "manual_only": "Manual only"
+    },
+    "contactMethod": {
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "in_person": "In person"
+    }
+  },
   "ui": {
     "loading": "Loading",
     "close": "Close",
@@ -313,7 +334,26 @@
     "clearFilters": "Clear filters",
     "filtersToggle": "Filters ({{count}})",
     "moreActions": "More actions",
-    "tabsScrollHint": "Scroll to see more tabs"
+    "tabsScrollHint": "Scroll to see more tabs",
+    "currencySelect": {
+      "common": "Common",
+      "all": "All currencies"
+    },
+    "select": {
+      "none": "—"
+    },
+    "regionSelect": {
+      "legacy": "previous value"
+    },
+    "languageMulti": {
+      "remove": "Remove {{name}}",
+      "selected": "Selected languages",
+      "add": "Add language…"
+    },
+    "comboBox": {
+      "other": "Other…",
+      "customName": "{{label}} (other)"
+    }
   },
   "suppliers": {
     "title": "Suppliers",
@@ -404,6 +444,7 @@
       "maxPrice": "Maximum Price",
       "currency": "Currency",
       "desiredCondition": "Desired Condition",
+      "desiredConditionMin": "Minimum condition",
       "mustBeComplete": "Must be complete",
       "completenessDescription": "Completeness Requirements",
       "specificVariantRequired": "Specific variant required",
@@ -1249,7 +1290,9 @@
     "variationDetails": "Variant details",
     "pricechartingLink": "PriceCharting link",
     "invalidUrl": "Must start with http:// or https://",
-    "releaseDate": "Release date"
+    "releaseDate": "Release date",
+    "language": "Languages",
+    "country": "Country of publication"
   },
   "auth": {
     "subtitle": "Sign in to your collection",
@@ -2373,7 +2416,35 @@
     "agendaEmpty": "No tasks or expiries this month.",
     "agendaTodayEmpty": "Nothing scheduled today.",
     "entryDone": "Done",
-    "entryNext": "Next"
+    "entryNext": "Next",
+    "links": {
+      "title": "Links and manuals",
+      "url": "URL",
+      "kind": "Type",
+      "titleOptional": "Title (optional)",
+      "add": "Add link",
+      "none": "No links yet.",
+      "invalidUrl": "Enter a valid http(s) address.",
+      "detected": "Detected: {{provider}} · suggested type: {{kind}}",
+      "kinds": {
+        "manual": "Manual",
+        "diagram": "Diagram",
+        "video": "Video",
+        "purchase": "Purchase",
+        "other": "Other"
+      },
+      "filter": "Filter by type",
+      "all": "All",
+      "opensNewTab": "opens in a new tab",
+      "watch": "Watch video",
+      "youtubeNotice": "This will load content from YouTube.",
+      "openYoutube": "Open on YouTube",
+      "confirmDelete": "Confirm delete",
+      "deleteNamed": "Delete link {{name}}",
+      "buy": "Buy",
+      "count_one": "{{count}} link",
+      "count_other": "{{count}} links"
+    }
   },
   "tags": {
     "title": "Tags",
@@ -2983,5 +3054,27 @@
       "open": "Open",
       "openNamed": "Open {{name}}"
     }
+  },
+  "currencyChange": {
+    "title": "Currency",
+    "purchase": "Purchase currency",
+    "value": "Current value currency",
+    "convert": "Convert the amount at the current rate",
+    "noRate": "No exchange rate available for this pair: the amount is kept and only the currency changes.",
+    "preview": "{{from}} → {{to}}",
+    "relabel": "Only the currency changes; the amount stays as it is ({{currency}}).",
+    "saved": "Currency updated"
+  },
+  "regions": {
+    "NA": "North America",
+    "PAL": "Europe/PAL",
+    "JP": "Japan",
+    "KR": "Korea",
+    "TW": "Taiwan",
+    "CN": "China",
+    "ASIA": "Asia",
+    "BR": "Brazil",
+    "RU": "Russia",
+    "WORLD": "Worldwide / region free"
   }
 }

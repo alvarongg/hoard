@@ -14,3 +14,18 @@ export interface LookupResponse {
   matches: LookupMatch[];
   ownedItemIds: string[];
 }
+
+/** Free-text fields whose existing values can be listed (backend allow-list). */
+export type LookupValueField =
+  | "maintenance_type"
+  | "accessory_category"
+  | "collection_theme"
+  | "manufacturer"
+  | "publisher"
+  | "developer"
+  | "variation";
+
+export interface ExistingValue {
+  value: string;
+  count: number;
+}

@@ -7,7 +7,7 @@ from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-from api.schemas._types import StrUUID
+from api.schemas._types import CurrencyCode, StrUUID
 
 TRANSACTION_TYPES = frozenset(
     {
@@ -31,7 +31,7 @@ class TransactionBase(BaseModel):
     transaction_type: str = Field(..., max_length=50)
     transaction_date: date = Field(...)
     amount: Decimal | None = Field(None, max_digits=10, decimal_places=2)
-    currency: str = Field(default="USD", min_length=3, max_length=3)
+    currency: CurrencyCode = Field(default="USD", min_length=3, max_length=3)
     shipping_cost: Decimal | None = Field(None, max_digits=10, decimal_places=2)
     tax_amount: Decimal | None = Field(None, max_digits=10, decimal_places=2)
     other_fees: Decimal | None = Field(None, max_digits=10, decimal_places=2)
@@ -61,7 +61,7 @@ class TransactionUpdate(BaseModel):
     transaction_type: str | None = Field(None, max_length=50)
     transaction_date: date | None = Field(None)
     amount: Decimal | None = Field(None, max_digits=10, decimal_places=2)
-    currency: str | None = Field(None, min_length=3, max_length=3)
+    currency: CurrencyCode | None = Field(None, min_length=3, max_length=3)
     shipping_cost: Decimal | None = Field(None, max_digits=10, decimal_places=2)
     tax_amount: Decimal | None = Field(None, max_digits=10, decimal_places=2)
     other_fees: Decimal | None = Field(None, max_digits=10, decimal_places=2)
