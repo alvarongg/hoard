@@ -511,3 +511,14 @@ En **Ajustes → General** (y en el selector del encabezado) se elige **Claro**,
 - Todos los colores salen de una sola paleta de tokens (superficie, texto, borde, acento, peligro, éxito, aviso) pensada para cumplir contraste **WCAG AA** (4,5:1 en texto normal) en ambos temas.
 - Las listas desplegables comparten un mismo estilo: la flecha tiene su propio espacio, el texto largo se recorta con «…» y nunca queda debajo de la flecha.
 - Auditoría automática: `npm run test:theme` (con `THEME_AUDIT=1`, `BASE_URL` y `THEME_TOKEN`) recorre todas las rutas en claro y oscuro a 1920×1080, 1280×800 y 390×844, ejecuta axe `color-contrast` y revisa el solapamiento de los desplegables. Ver `frontend/tests/e2e/theme-contrast.spec.ts`.
+
+## Moneda por ítem y listas desplegables
+
+### Cambiar la moneda de un ítem
+- **Wishlist**: en el formulario de alta/edición, junto al precio máximo, el desplegable *Moneda* lista todas las monedas ISO 4217 (primero las habituales: moneda base, ARS, USD, EUR, JPY, GBP, BRL, MXN, CLP, UYU; luego el resto por orden alfabético).
+- **Ítem de la colección**: solapa *Precios*, panel *Moneda*: moneda de compra y moneda del valor actual. Las transacciones eligen su moneda al crearlas.
+- Por defecto el cambio **solo reetiqueta**: el importe se conserva (corrige un «puse mal la moneda»). Si hay un importe y una tasa USD/ARS, aparece la casilla *Convertir el importe con la tasa actual* con una vista previa (por ejemplo `$ 95.000 → US$ 56,55`). Sin tasa para ese par la casilla queda deshabilitada y se explica por qué. Los totales, ROI, estadísticas y la comparación con PriceCharting se recalculan al leerlos; el cambio queda en el historial de auditoría. Las cuentas de solo lectura no pueden guardar.
+- La API rechaza con 422 un código que no sea ISO 4217. Los códigos ya guardados se conservan.
+
+### Componentes compartidos (para desarrolladores)
+`frontend/src/components/ui/index.ts` exporta `CurrencySelect` (ISO 4217, «USD -- US Dollar», grupos *Habituales/Todas*), `CountrySelect` (ISO 3166-1 alfa-2; un valor antiguo como «Japan» se muestra como JP) y `LanguageSelect` (ISO 639-1), todos con la misma API: `value`, `onChange(value)`, `label`, `id?`, `required?`, `includeEmpty?`, `disabled?`, `error?`. Los nombres salen de `Intl.DisplayNames` en el idioma activo. `CurrencyChangeField` envuelve a `CurrencySelect` con la casilla de conversión. En el backend, `core/currencies.py` y el tipo `CurrencyCode` (`api/schemas/_types.py`) validan los códigos.

@@ -456,3 +456,48 @@ async def test_wishlist_response_includes_catalog_title_and_cover(
 
     detail = (await client.get(f"/api/wishlist/{sample_wishlist_item.id}")).json()
     assert detail["catalog_title"] == "Test Catalog Item"
+
+
+class TestWishlistItemCurrency:
+    """Per-item currency: validated, relabelled in place, audited."""
+
+    async def test_update_currency_keeps_amount_and_normalizes_case(
+        self, client: AsyncClient, sample_wishlist_item: WishlistItem
+    ) -> None:
+        url = f"/api/wishlist/{sample_wishlist_item.id}"
+        await client.put(url, json={"max_price": "95000.00", "currency": "USD"})
+
+        response = await client.put(url, json={"currency": "ars"})
+
+        assert response.status_code == 200
+        assert response.json()["currency"] == "ARS"
+        assert response.json()["max_price"] == "95000.00"
+        detail = (await client.get(url)).json()
+        assert detail["currency"] == "ARS"
+
+    async def test_update_currency_unknown_code_returns_422(
+        self, client: AsyncClient, sample_wishlist_item: WishlistItem
+    ) -> None:
+        response = await client.put(
+            f"/api/wishlist/{sample_wishlist_item.id}", json={"currency": "QQQ"}
+        )
+
+        assert response.status_code == 422
+        assert "ISO 4217" in response.text
+
+    async def test_create_with_unknown_currency_returns_422(
+        self,
+        client: AsyncClient,
+        sample_collection: Collection,
+        sample_catalog_item: CatalogItem,
+    ) -> None:
+        response = await client.post(
+            "/api/wishlist",
+            json={
+                "collection_id": sample_collection.id,
+                "catalog_item_id": sample_catalog_item.id,
+                "currency": "pesos",
+            },
+        )
+
+        assert response.status_code == 422

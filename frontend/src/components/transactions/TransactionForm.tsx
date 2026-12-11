@@ -1,5 +1,6 @@
 import { useState, useId } from "react";
 import { useTranslation } from "react-i18next";
+import { CurrencySelect } from "../ui/CurrencySelect";
 import { Input } from "../ui/Input";
 import { Select } from "../ui/Select";
 import { Button } from "../ui/Button";
@@ -140,11 +141,10 @@ export function TransactionForm({
             {liveTotal} {currency}
           </output>
         </div>
-        <Input
+        <CurrencySelect
           label={t("transactions.currency")}
           value={currency}
-          maxLength={3}
-          onChange={(e) => setCurrency(e.target.value.toUpperCase())}
+          onChange={setCurrency}
         />
       </div>
       <div className="mt-4 flex gap-2">
