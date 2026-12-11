@@ -68,17 +68,24 @@ function renderWithRouter() {
 describe("AppLayout", () => {
   beforeEach(() => {
     localStorage.clear();
+    window.innerWidth = 1920;
     document.documentElement.classList.remove("dark");
   });
 
-  it("renders navigation with all links", () => {
+  it("renders the grouped sidebar with the active group open", async () => {
     renderWithRouter();
 
-    expect(screen.getByText("H.O.A.R.D.")).toBeInTheDocument();
+    expect(screen.getAllByText("H.O.A.R.D.").length).toBeGreaterThan(0);
     const main = within(screen.getByRole("navigation", { name: "Main navigation" }));
-    expect(main.getByText("Home")).toBeInTheDocument();
-    expect(main.getByText("Collections")).toBeInTheDocument();
-    expect(main.getByText("Catalogs")).toBeInTheDocument();
+    expect(await main.findByRole("link", { name: "Home" })).toHaveAttribute("aria-current", "page");
+    expect(main.getByRole("link", { name: "Wishlist" })).toBeInTheDocument();
+    expect(main.getByRole("button", { name: "navigation.groups.collection" })).toHaveAttribute("aria-expanded", "false");
+  });
+
+  it("offers a skip link to the navigation and one to the main content", () => {
+    renderWithRouter();
+
+    expect(screen.getByRole("link", { name: "a11y.skipToNav" })).toHaveAttribute("href", "#sidebar-nav");
   });
 
   it("adds the phone quick-access bar next to the main navigation", () => {

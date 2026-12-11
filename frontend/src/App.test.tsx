@@ -93,9 +93,10 @@ describe("appRoutes", () => {
   });
 
   it("renders the settings navigation link inside the layout", async () => {
+    window.innerWidth = 1920;
     renderAt("/settings");
 
-    expect(screen.getByText("navigation.settings")).toHaveAttribute(
+    expect(await screen.findByRole("link", { name: "navigation.settings" })).toHaveAttribute(
       "href",
       "/settings",
     );
