@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
@@ -221,10 +221,9 @@ describe("SearchPage", () => {
     );
 
     await screen.findByText("Super Mario 64");
-    expect(
-      screen.getByRole("listbox", { name: "Search results" }),
-    ).toBeInTheDocument();
-    expect(screen.getAllByRole("option")).toHaveLength(2);
+    const listbox = screen.getByRole("listbox", { name: "Search results" });
+    expect(listbox).toBeInTheDocument();
+    expect(within(listbox).getAllByRole("option")).toHaveLength(2);
   });
 
   it("shows an error state with a retry action when the search fails", async () => {
