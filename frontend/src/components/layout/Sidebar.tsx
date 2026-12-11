@@ -30,7 +30,11 @@ function RailGroups({ groups }: { groups: readonly NavGroup[] }) {
     triggerRef.current?.focus();
   };
 
-  useEffect(() => setFlyout(null), [pathname]);
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setFlyout(null);
+  }
   useEffect(() => {
     if (!flyout) return;
     panelRef.current?.querySelector<HTMLElement>("a")?.focus();

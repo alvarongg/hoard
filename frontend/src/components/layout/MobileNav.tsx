@@ -38,10 +38,14 @@ export function MobileNav() {
   const activeGroup = activeGroupId(groups, pathname);
   const closeRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => setOpen(false), [pathname]);
-  useEffect(() => {
-    if (open && activeGroup) setOpenGroups((prev) => (prev.includes(activeGroup) ? prev : [...prev, activeGroup]));
-  }, [open, activeGroup]);
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setOpen(false);
+  }
+  if (open && activeGroup && !openGroups.includes(activeGroup)) {
+    setOpenGroups([...openGroups, activeGroup]);
+  }
   useEffect(() => {
     if (!open) return;
     closeRef.current?.focus();
