@@ -2356,7 +2356,35 @@
     "agendaEmpty": "No hay tareas ni vencimientos este mes.",
     "agendaTodayEmpty": "Nada programado para hoy.",
     "entryDone": "Hecho",
-    "entryNext": "Próxima"
+    "entryNext": "Próxima",
+    "links": {
+      "title": "Links y manuales",
+      "url": "URL",
+      "kind": "Tipo",
+      "titleOptional": "Título (opcional)",
+      "add": "Agregar link",
+      "none": "Todavía no hay links.",
+      "invalidUrl": "Ingresá una dirección http(s) válida.",
+      "detected": "Detectado: {{provider}} · tipo sugerido: {{kind}}",
+      "kinds": {
+        "manual": "Manual",
+        "diagram": "Diagrama",
+        "video": "Video",
+        "purchase": "Compra",
+        "other": "Otro"
+      },
+      "filter": "Filtrar por tipo",
+      "all": "Todos",
+      "opensNewTab": "se abre en una pestaña nueva",
+      "watch": "Ver video",
+      "youtubeNotice": "Esto cargará contenido de YouTube.",
+      "openYoutube": "Abrir en YouTube",
+      "confirmDelete": "Confirmar eliminación",
+      "deleteNamed": "Eliminar link {{name}}",
+      "buy": "Comprar",
+      "count_one": "{{count}} link",
+      "count_other": "{{count}} links"
+    }
   },
   "tags": {
     "title": "Etiquetas",

@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { CompleteMaintenanceButton } from "../components/maintenance/CompleteMaintenanceButton";
 import { MaintenanceCalendar } from "../components/maintenance/MaintenanceCalendar";
+import { BuyShortcuts, LinkCount } from "../components/maintenance/LinkChips";
 import { MaterialsList } from "../components/maintenance/MaterialsList";
 import { Badge } from "../components/ui/Badge";
 import { Button } from "../components/ui/Button";
@@ -128,6 +129,8 @@ export function MaintenancePage() {
               {entry.isDone && <Badge tone="success" label={t("maintenance.done")} />}
               {entry.intervalDays ? <span className="text-content-muted">{formatInterval(t, entry.intervalDays)}</span> : null}
               <MaterialsList materials={entry.materials} />
+              <BuyShortcuts links={entry.links} />
+              <LinkCount links={entry.links} />
               {!entry.isDone && (
                 <CompleteMaintenanceButton
                   scheduleId={entry.id}

@@ -2356,7 +2356,35 @@
     "agendaEmpty": "No tasks or expiries this month.",
     "agendaTodayEmpty": "Nothing scheduled today.",
     "entryDone": "Done",
-    "entryNext": "Next"
+    "entryNext": "Next",
+    "links": {
+      "title": "Links and manuals",
+      "url": "URL",
+      "kind": "Type",
+      "titleOptional": "Title (optional)",
+      "add": "Add link",
+      "none": "No links yet.",
+      "invalidUrl": "Enter a valid http(s) address.",
+      "detected": "Detected: {{provider}} · suggested type: {{kind}}",
+      "kinds": {
+        "manual": "Manual",
+        "diagram": "Diagram",
+        "video": "Video",
+        "purchase": "Purchase",
+        "other": "Other"
+      },
+      "filter": "Filter by type",
+      "all": "All",
+      "opensNewTab": "opens in a new tab",
+      "watch": "Watch video",
+      "youtubeNotice": "This will load content from YouTube.",
+      "openYoutube": "Open on YouTube",
+      "confirmDelete": "Confirm delete",
+      "deleteNamed": "Delete link {{name}}",
+      "buy": "Buy",
+      "count_one": "{{count}} link",
+      "count_other": "{{count}} links"
+    }
   },
   "tags": {
     "title": "Tags",

@@ -15,6 +15,7 @@ from sqlalchemy import (
     String,
     Text,
     UniqueConstraint,
+    func,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -58,6 +59,13 @@ class MaintenanceSchedule(UUIDMixin, TimestampMixin, Base):
         lazy="selectin",
         order_by="MaintenanceMaterial.name",
     )
+    links: Mapped[list[MaintenanceLink]] = relationship(
+        back_populates="schedule",
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+        lazy="selectin",
+        order_by="MaintenanceLink.created_at",
+    )
 
     def __repr__(self) -> str:
         return (
@@ -89,3 +97,25 @@ class MaintenanceMaterial(UUIDMixin, Base):
     unit: Mapped[str] = mapped_column(String(30), nullable=False, default="u")
 
     schedule: Mapped[MaintenanceSchedule] = relationship(back_populates="materials")
+
+
+class MaintenanceLink(UUIDMixin, Base):
+    """An external link (manual, diagram, video, purchase...) attached to a task."""
+
+    __tablename__ = "maintenance_links"
+
+    maintenance_id: Mapped[str] = mapped_column(
+        DBUUID(), ForeignKey("maintenance_schedules.id", ondelete="CASCADE"), nullable=False,
+        index=True,
+    )
+    url: Mapped[str] = mapped_column(String(2000), nullable=False)
+    title: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    kind: Mapped[str] = mapped_column(String(20), nullable=False, default="other")
+    provider: Mapped[str] = mapped_column(String(20), nullable=False, default="web")
+    video_id: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    host: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime, server_default=func.now(), nullable=False
+    )
+
+    schedule: Mapped[MaintenanceSchedule] = relationship(back_populates="links")

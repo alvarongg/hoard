@@ -1,4 +1,4 @@
-import type { MaintenanceMaterial, MaterialInput } from "./maintenance";
+import type { LinkInput, MaintenanceLink, MaintenanceMaterial, MaterialInput } from "./maintenance";
 
 export interface OwnershipEntry {
   collectionItemId: string;
@@ -47,6 +47,7 @@ export interface MaintenanceSchedule {
   doneNotes?: string | null;
   stockDeductedAt?: string | null;
   materials: MaintenanceMaterial[];
+  links?: MaintenanceLink[];
   hasShortage: boolean;
   createdAt: string;
   updatedAt: string;
@@ -58,4 +59,5 @@ export interface MaintenanceCreate {
   notes?: string | null;
   intervalDays?: number | null;
   materials?: MaterialInput[];
+  links?: LinkInput[];
 }
