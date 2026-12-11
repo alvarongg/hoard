@@ -6,7 +6,7 @@ from datetime import date, datetime
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-from api.schemas._types import Barcode, StrUUID
+from api.schemas._types import Barcode, CountryCode, LanguageCode, RegionCode, StrUUID
 from core.text_clean import clean_optional_title, clean_title
 
 
@@ -216,6 +216,22 @@ class CatalogItemCreate(CatalogItemBase):
     )
 
 
+class CatalogItemCreateApi(CatalogItemCreate):
+    """Create payload of the REST API: language, region and country are validated.
+
+    Importers keep using :class:`CatalogItemCreate`, which stays tolerant of the
+    free vocabulary they produce.
+    """
+
+    language: LanguageCode = Field(
+        None, max_length=50, description="ISO 639-1 languages, stored as 'En,Fr,De'"
+    )
+    region: RegionCode = Field(
+        None, max_length=50, description="Region code: NA, PAL, JP... ('NA/PAL' for several)"
+    )
+    country: CountryCode = Field(None, description="ISO 3166-1 alpha-2 country")
+
+
 class CatalogItemUpdate(BaseModel):
     """Schema for partially updating a catalog item.
 
@@ -263,15 +279,15 @@ class CatalogItemUpdate(BaseModel):
         max_length=200,
         description="Brand name",
     )
-    language: str | None = Field(
+    language: LanguageCode = Field(
         None,
         max_length=50,
-        description="Primary language",
+        description="ISO 639-1 languages, comma separated and stored as 'En,Fr,De'",
     )
-    region: str | None = Field(
+    region: RegionCode = Field(
         None,
         max_length=50,
-        description="Region code (e.g., NTSC, PAL)",
+        description="Region code: NA, PAL, JP... ('NA/PAL' for several)",
     )
     rarity: str | None = Field(
         None,
@@ -298,7 +314,7 @@ class CatalogItemUpdate(BaseModel):
         description="Shared id grouping an item with its variants",
     )
     release_year: int | None = Field(None, ge=1000, le=2200)
-    country: str | None = Field(None, max_length=100)
+    country: CountryCode = None
     components: list[dict] | None = None
     barcode: Barcode = None
     external_links: list[ExternalLink] | None = Field(
@@ -363,7 +379,6 @@ class CatalogItemImagesUpdate(BaseModel):
 
 class CatalogItemResponse(CatalogItemBase):
     """Schema returned when reading a catalog item."""
-
     id: StrUUID = Field(..., description="UUID primary key")
     catalog_id: StrUUID = Field(
         ..., description="UUID of the parent catalog"
